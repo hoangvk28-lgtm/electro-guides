@@ -815,6 +815,50 @@ an explicit instruction not to fix it with a script, because a regex swap would
 have put one sentence shape on sixty pages and converted a voice problem into a
 template frame.
 
+### A named-forbidden example is the likeliest sentence a writer will write
+
+The brief cites specific sentences as what NOT to write. Wave 2's writer D put
+two of them on most of its list: "a cheaper sensor saves money in specific
+places" on **22 of 25 guides**, which is the brief's own named example of the
+trap, and "the cap is a ceiling and not a quote" on **12**, which is one of the
+four portable closers the brief lists as having had to be rewritten after the
+fact on the predecessor site.
+
+The mechanism is obvious once seen: a worked example in a brief is the nearest
+available wording when a writer needs that thought, and a negative example is
+indistinguishable from a positive one at the moment of writing. So:
+
+- **Never put a forbidden sentence in a brief as a quotable string.** Describe
+  the shape and give the GOOD version in full. The lean brief now does this for
+  the sourcing narration and should do it everywhere.
+- **Grep the wave for the brief's own forbidden examples before registering.**
+  It takes seconds and it is the highest-yield grep available, because those are
+  the exact strings a writer has been handed.
+
+### The frame bar and the dupe bar are not the same kind of rule
+
+`cross-dupe` must reach zero: an identical sentence on two of our own competing
+pages is duplicate content and there is no acceptable residue. `template-frame`
+has a bar of 3 that this site has not yet met on a list over 20 guides, and its
+residue is often shared product facts about a unit several guides legitimately
+rank.
+
+Treat them differently when a repair round has to be scoped. Wave 1 and 2's
+four writers finished at:
+
+```
+             cross-dupe   frames@4   list size
+writer A          0           50         27
+writer B          0            0         17
+writer C          0           41         20
+writer D         37          115         25
+```
+
+Writer B is the proof that zero frames is reachable on a single-pool list, and
+it took two rounds plus a correction of the coordinator's own miscount. Writer
+D is the proof that the frame count tracks list length more than writer skill:
+same instructions, 25 guides, 115 frames.
+
 ### Never pipe a gate's output through `tail`
 
 The coordinator ran `template-frame.mjs <list> 4 | tail -22`, read the seven

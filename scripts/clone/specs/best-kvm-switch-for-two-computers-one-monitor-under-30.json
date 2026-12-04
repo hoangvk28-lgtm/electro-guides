@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "Switching method sorted first",
-      "description": "We read each record for how the box changes computers and ranked the lineup on that before cables or ports. A reachable controller counted higher than a front button, and an infrared remote counted higher still but only where line of sight is plausible. Hotkeys and auto-switching were treated as hazards and never as extras, because both depend on software behaviour that a bare box cannot promise. The two wired options came out ahead of the infrared one on that logic."
+      "description": "We checked each pick for how the box changes computers and ranked the lineup on that before cables or ports. A reachable controller counted higher than a front button, and an infrared remote counted higher still but only where line of sight is plausible. Hotkeys and auto-switching were treated as hazards and never as extras, because both depend on software behaviour that a bare box cannot promise. The two wired options came out ahead of the infrared one on that logic."
     },
     {
       "title": "The cap treated as a ceiling",
@@ -525,7 +525,7 @@
           ]
         ]
       },
-      "note": "The BINZET record quotes a 3 to 5 second delay after pressing the remote, which is normal and not a fault."
+      "note": "BINZET quotes a 3 to 5 second delay after pressing the remote, which is normal and not a fault."
     },
     {
       "subheading": "Button versus remote versus controller",
@@ -618,7 +618,7 @@
     {
       "spec": "USB 3.0, 5Gbps",
       "meaning": "PVBCTCSID and Buerlaseul both give four such ports, which suits a webcam and a drive.",
-      "watchFor": "A hub described as USB 3.0 with only one such port, as in the BINZET record."
+      "watchFor": "A hub described as USB 3.0 with only one such port, as on the BINZET."
     },
     {
       "spec": "1920 x 1440, DDC",

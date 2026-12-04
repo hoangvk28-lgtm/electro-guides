@@ -384,7 +384,7 @@
           "value": "0.3 pounds"
         }
       ],
-      "description": "IOGEAR is the other USB selector here, and it is the only record that talks about hot plugging in terms a desk user cares about. Computers can be added or removed without powering down the switch, which suits a bench where machines come and go. Over-current protection is stated as well, so a faulty device cannot take the whole selector with it.\n\nThe ports are USB 3.0 at up to 5Gbps, so a portable drive and a high resolution webcam both fit, and four USB 3.0 cables plus a selector button ship in the carton. An optional micro USB cable adds power, up to 2.5W through a USB 2.0 port or 4.5W through a USB 3.0 port. Those two figures tell you what a bus powered selector can supply, and they are small.\n\nIt carries no video, so it is a companion to monitors that switch their own inputs, not a replacement for a KVM. It is dearer than the plain two computer selectors, and the extra goes on the four host design and the protection. Choose it for a shared bench and the Cable Matters if you prefer a remote and a USB-C adapter.",
+      "description": "IOGEAR is the other USB selector here, and it is the only maker that talks about hot plugging in terms a desk user cares about. Computers can be added or removed without powering down the switch, which suits a bench where machines come and go. Over-current protection is stated as well, so a faulty device cannot take the whole selector with it.\n\nThe ports are USB 3.0 at up to 5Gbps, so a portable drive and a high resolution webcam both fit, and four USB 3.0 cables plus a selector button ship in the carton. An optional micro USB cable adds power, up to 2.5W through a USB 2.0 port or 4.5W through a USB 3.0 port. Those two figures tell you what a bus powered selector can supply, and they are small.\n\nIt carries no video, so it is a companion to monitors that switch their own inputs, not a replacement for a KVM. It is dearer than the plain two computer selectors, and the extra goes on the four host design and the protection. Choose it for a shared bench and the Cable Matters if you prefer a remote and a USB-C adapter.",
       "bestFor": "A shared bench where machines are added and removed and only peripherals need to move.",
       "pros": [
         "States hot plugging, so machines can come and go without powering down",
@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Enumeration and hot plugging",
-      "explanation": "USB enumeration is whether a peripheral stays registered on the machine that is not using it. When it does not, a drive disconnects and reconnects at each switch, which can corrupt a transfer. IOGEAR states hot plugging for adding and removing computers, but none of the six records in this guide states how an idle computer sees its peripherals. Never switch during a file copy, whatever the box. Eject first, switch second, and expect a short reconnect pause on the other machine."
+      "explanation": "USB enumeration is whether a peripheral stays registered on the machine that is not using it. When it does not, a drive disconnects and reconnects at each switch, which can corrupt a transfer. IOGEAR states hot plugging for adding and removing computers, but none of the six makers in this guide states how an idle computer sees its peripherals. Never switch during a file copy, whatever the box. Eject first, switch second, and expect a short reconnect pause on the other machine."
     },
     {
       "criterion": "KVM or USB selector",
@@ -449,7 +449,7 @@
       "description": "We read the power arrangement as a figure where one was given. PVBCTCSID ships a 12V adapter, IOGEAR names 2.5W and 4.5W per port, and the UGREEN boxes need a charger the carton omits. A figure beat a vague promise, and a box with no power statement at all was treated as bus powered."
     },
     {
-      "title": "What the records leave out",
+      "title": "What the makers leave out",
       "description": "None of the six states how peripherals behave on an idle computer. We said so and treated it as an open risk, since enumeration is the property that decides whether a drive survives a switch. It is the most useful fact about any peripheral hub and the one least often printed."
     },
     {
@@ -529,7 +529,7 @@
           ]
         ]
       },
-      "note": "The UGREEN DisplayPort record states that switching does not work in sleep mode, which strands the keyboard as well as the picture."
+      "note": "The UGREEN DisplayPort box states that switching does not work in sleep mode, which strands the keyboard as well as the picture."
     },
     {
       "subheading": "KVM versus USB selector",
@@ -571,7 +571,7 @@
         },
         {
           "label": "Switching during transfers",
-          "text": "No record here, including PVBCTCSID's, says how an idle computer sees its devices, so never switch with a file copy under way."
+          "text": "None of the six, PVBCTCSID included, says how an idle computer sees its devices, so never switch with a file copy under way."
         }
       ]
     },
@@ -661,7 +661,7 @@
     {
       "task": "Eject drives before switching",
       "interval": "Every time",
-      "why": "No record here explains how PVBCTCSID or the others hand a drive to the idle computer, so ejecting avoids a corrupted copy."
+      "why": "Nothing here explains how PVBCTCSID or the others hand a drive to the idle computer, so ejecting avoids a corrupted copy."
     },
     {
       "task": "Keep the power adapter connected",
@@ -681,7 +681,7 @@
     {
       "task": "Test a drive at the first switch",
       "interval": "The first week",
-      "why": "No record states how PVBCTCSID or the UGREEN boxes treat a drive on the idle machine, so copy a harmless file and switch to learn the behaviour."
+      "why": "Nothing states how PVBCTCSID or the UGREEN boxes treat a drive on the idle machine, so copy a harmless file and switch to learn the behaviour."
     },
     {
       "task": "Update the order of devices on the hub",
@@ -692,7 +692,7 @@
   "faq": [
     {
       "q": "What is USB enumeration and does it matter?",
-      "a": "Enumeration is the computer registering a device. A KVM that drops the device from the idle computer makes it re-register at every switch, which can interrupt a file copy. No record here states how an idle computer sees its peripherals, so test it and never switch during a transfer."
+      "a": "Enumeration is the computer registering a device. A KVM that drops the device from the idle computer makes it re-register at every switch, which can interrupt a file copy. Nothing here states how an idle computer sees its peripherals, so test it and never switch during a transfer."
     },
     {
       "q": "Is a USB selector the same as a KVM?",

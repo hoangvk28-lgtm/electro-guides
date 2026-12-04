@@ -517,7 +517,7 @@
           ]
         ]
       },
-      "note": "The Aoyvsktv record names a two metre limit for 4K at 60Hz on DisplayPort, so a longer cable run is the first thing to shorten."
+      "note": "Aoyvsktv names a two metre limit for 4K at 60Hz on DisplayPort, so a longer cable run is the first thing to shorten."
     },
     {
       "subheading": "USB 2.0 versus USB 3.0 at this price",
@@ -595,7 +595,7 @@
     {
       "spec": "4K@60Hz",
       "meaning": "On Aoyvsktv this holds only if the computer, the cable and the monitor all support it, with a DisplayPort cable of two metres or less.",
-      "watchFor": "A fallback to 30Hz, which the UGREEN record names and others imply."
+      "watchFor": "A fallback to 30Hz, which UGREEN names and others imply."
     },
     {
       "spec": "HDMI 2.1, 8K@60Hz",
@@ -651,7 +651,7 @@
     },
     {
       "q": "Do I need to buy HDMI cables separately?",
-      "a": "Often, yes. UGREEN states that HDMI cables are not included, PVBCTCSID lists only USB leads, and the BMKZAYR record lists no contents at all. Buerlaseul is the exception, shipping two HDMI 2.0 cables. Three cables can cost as much as the switch, so count them in before choosing on price. A cheap cable can also be the very reason a 4K picture shimmers, so buy a decent one before blaming the switch."
+      "a": "Often, yes. UGREEN states that HDMI cables are not included, PVBCTCSID lists only USB leads, and BMKZAYR lists no contents at all. Buerlaseul is the exception, shipping two HDMI 2.0 cables. Three cables can cost as much as the switch, so count them in before choosing on price. A cheap cable can also be the very reason a 4K picture shimmers, so buy a decent one before blaming the switch."
     },
     {
       "q": "Will these switches keep my window layout?",

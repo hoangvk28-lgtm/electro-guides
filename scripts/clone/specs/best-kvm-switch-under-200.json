@@ -533,7 +533,7 @@
           ]
         ]
       },
-      "note": "UGREEN's four way record states that a laptop must be awake before you switch, so test sleep before relying on it."
+      "note": "UGREEN's four way box states that a laptop must be awake before you switch, so test sleep before relying on it."
     },
     {
       "subheading": "Aluminium versus metal versus plastic",
@@ -685,7 +685,7 @@
     {
       "task": "Enable EDID emulation on the four way box",
       "interval": "At setup",
-      "why": "UGREEN's four way record says to hold the first button for about five seconds, and without that step the feature stays off."
+      "why": "UGREEN's four way box says to hold the first button for about five seconds, and without that step the feature stays off."
     },
     {
       "task": "Check the adapter voltage",

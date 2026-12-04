@@ -254,7 +254,7 @@
           "value": "Aluminium"
         }
       ],
-      "description": "BINZET is the HDMI 2.1 option, and it goes further than most by admitting where it stops. The title and record state 4K at 165Hz and 8K at 60Hz with full 4:4:4 colour, and they also warn that a 5120 by 1440 ultrawide above 100Hz is not guaranteed. That caveat is the sort of specific limit that makes the 4K at 165Hz figure worth trusting.\n\nSwitching takes three to five seconds because of the monitor handshake and USB re-enumeration, which the brand calls normal. An adaptive EDID is named in the title, so windows should keep their layout. An infrared remote and a front button handle the switching, and an aluminium case suits a shelf, though the remote only works with line of sight.\n\nThe USB hub is described as USB 3.0, but only one high speed port is named, so a keyboard, mouse and webcam may outrun it. HDMI 2.1 cables are not in the description, and a 4K at 165Hz picture needs them. If the monitor tops out at 60Hz, the money buys headroom you cannot use, and the GREATHTEK does the same job for less. Choose this when the monitor and graphics card are HDMI 2.1.",
+      "description": "BINZET is the HDMI 2.1 option, and it goes further than most by admitting where it stops. The title and notes state 4K at 165Hz and 8K at 60Hz with full 4:4:4 colour, and they also warn that a 5120 by 1440 ultrawide above 100Hz is not guaranteed. That caveat is the sort of specific limit that makes the 4K at 165Hz figure worth trusting.\n\nSwitching takes three to five seconds because of the monitor handshake and USB re-enumeration, which the brand calls normal. An adaptive EDID is named in the title, so windows should keep their layout. An infrared remote and a front button handle the switching, and an aluminium case suits a shelf, though the remote only works with line of sight.\n\nThe USB hub is described as USB 3.0, but only one high speed port is named, so a keyboard, mouse and webcam may outrun it. HDMI 2.1 cables are not in the description, and a 4K at 165Hz picture needs them. If the monitor tops out at 60Hz, the money buys headroom you cannot use, and the GREATHTEK does the same job for less. Choose this when the monitor and graphics card are HDMI 2.1.",
       "bestFor": "An HDMI 2.1 gaming monitor at 4K above 60Hz shared by a console or tower and a laptop.",
       "pros": [
         "States 4K at 165Hz with full 4:4:4 colour, a figure rare on HDMI boxes",
@@ -525,7 +525,7 @@
           ]
         ]
       },
-      "note": "The UGREEN record asks you to match input and output resolutions, which cures more flicker than any cable upgrade."
+      "note": "UGREEN asks you to match input and output resolutions, which cures more flicker than any cable upgrade."
     },
     {
       "subheading": "HDMI 2.0 versus HDMI 2.1 versus DisplayPort",
@@ -635,7 +635,7 @@
     {
       "task": "Match input and output resolutions",
       "interval": "When the picture flickers",
-      "why": "The UGREEN record asks for the same resolution on both computers and the monitor, and a mismatch is the commonest cause of a flicker."
+      "why": "UGREEN asks for the same resolution on both computers and the monitor, and a mismatch is the commonest cause of a flicker."
     },
     {
       "task": "Label and keep the certified cables",

@@ -438,11 +438,11 @@
   "howWeEvaluated": [
     {
       "title": "Reading 60Hz against 30Hz",
-      "description": "We read each record for the refresh rate paired with 4K and for any fallback it names. UGREEN and MLEEDA state 30Hz outright, and the others state only the top mode. A stated fallback counted in a box's favour, since it makes a fault diagnosable. We also gave credit to any box that named the time it takes to switch, as Closs does, because that stops a normal pause being mistaken for a fault."
+      "description": "We checked each pick for the refresh rate paired with 4K and for any fallback it names. UGREEN and MLEEDA state 30Hz outright, and the others state only the top mode. A stated fallback counted in a box's favour, since it makes a fault diagnosable. We also gave credit to any box that named the time it takes to switch, as Closs does, because that stops a normal pause being mistaken for a fault."
     },
     {
       "title": "Cable conditions as part of the spec",
-      "description": "We treated cable length and quality as part of each specification and not as advice. PVBCTCSID and UGREEN both name 5 metres, and MLEEDA names HDMI 2.0 or 2.1. A box that names a condition is checkable, and one that does not is a gamble. The Rantecks and BMKZAYR records name none, which is why they sit in the lower half despite sound video lines."
+      "description": "We treated cable length and quality as part of each specification and not as advice. PVBCTCSID and UGREEN both name 5 metres, and MLEEDA names HDMI 2.0 or 2.1. A box that names a condition is checkable, and one that does not is a gamble. Rantecks and BMKZAYR name none, which is why they sit in the lower half despite sound video lines."
     },
     {
       "title": "The cap treated as a ceiling",
@@ -529,7 +529,7 @@
           ]
         ]
       },
-      "note": "The BMKZAYR record warns that adapters cause flicker and dropouts, which is the commonest cause of an unstable cheap 4K picture."
+      "note": "BMKZAYR warns that adapters cause flicker and dropouts, which is the commonest cause of an unstable cheap 4K picture."
     },
     {
       "subheading": "The 60Hz test, step by step",

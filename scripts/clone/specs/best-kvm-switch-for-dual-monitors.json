@@ -433,7 +433,7 @@
   ],
   "howWeEvaluated": [
     {
-      "title": "The monitor handshake read per record",
+      "title": "The monitor handshake read per pick",
       "description": "We checked each pick for any statement about EDID and sorted the six on it. Three state that emulation is not supported, three are silent, and none names per port handling. That result is the reason the ranking rests on cables, refresh and build, not on a feature no one can claim. We also kept the three silent units off the top three for the same reason, since silence on a handshake is a risk, not a pass."
     },
     {
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The Performance Score is an editorial ranking that combines what the team found about each box's cables, outputs and hub with what each brand states about refresh and handshake. It was weighted toward the cable bundle and the honesty of the limits, not toward headline resolution, and no lab bench produced it. A box with a stated limit scored above a box that hid one, since the honest record lets a buyer plan around the gap."
+      "description": "The Performance Score is an editorial ranking that combines what the team found about each box's cables, outputs and hub with what each brand states about refresh and handshake. It was weighted toward the cable bundle and the honesty of the limits, not toward headline resolution, and no lab bench produced it. A box with a stated limit scored above a box that hid one, since an honest limit lets a buyer plan around the gap."
     }
   ],
   "howToChoose": [
@@ -589,7 +589,7 @@
         },
         {
           "label": "Handshake",
-          "text": "UGREEN and Acer state that EDID emulation is missing, which the JCYMELE record leaves unsaid."
+          "text": "UGREEN and Acer state that EDID emulation is missing, which JCYMELE leaves unsaid."
         }
       ]
     }

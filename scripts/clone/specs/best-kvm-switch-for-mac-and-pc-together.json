@@ -10,7 +10,7 @@
   "introParagraphs": [
     "Sharing one monitor between a Mac and a Windows PC sounds like a solved problem, and on the shelf every KVM claims to support both. The trouble shows up on the first working day, when a Command key behaves like a Windows key, a laptop refuses to wake through the switch, or a USB-C Mac sits there waiting for a video signal that an adapter has quietly mangled.",
     "The specific failures are worth naming because they are specific. Modifier keys can map the wrong way round, because the Mac expects Command and Option where Windows expects Control and Alt. A Mac asleep behind a switch can fail to wake when you press a key, because the switch is not passing the wake signal. And a Mac that only has USB-C ports needs a proper USB-C input on the switch, because a USB-C to HDMI adapter in the chain is where the picture goes wrong.",
-    "This page ranks six boxes with those failures in mind. Each one is judged on how it connects a USB-C laptop, what it says about sleep and keyboards, and whether it gives you charging as well as video. Where a record says nothing about a Mac specific behaviour, we say so, because a missing statement is a risk you carry, not a feature you receive."
+    "This page ranks six boxes with those failures in mind. Each one is judged on how it connects a USB-C laptop, what it says about sleep and keyboards, and whether it gives you charging as well as video. Where a maker says nothing about a Mac specific behaviour, we say so, because a missing statement is a risk you carry, not a feature you receive."
   ],
   "expertTake": "Start with the ports on the Mac, not with the box. A Mac with video over USB-C wants a switch with a real USB-C input, and a Mac with HDMI wants an HDMI box. Then check what each brand says about sleep and keyboards, because those are the two daily irritations. Ignore any claim of Mac compatibility that does not name the behaviour, since every box claims it and few explain it.",
   "products": [
@@ -124,7 +124,7 @@
           "value": "18 months stated"
         }
       ],
-      "description": "BENFEI also pairs a USB-C laptop with an HDMI desktop, and it adds a second power output that Anker lacks: 18W for a phone or camera alongside 70W for the laptop. For a desk where the Mac and a phone both need power, that is a convenience worth paying for. Seven USB ports in total share a keyboard, printer, drive and webcam.\n\nThe notes carry the details a Mac owner needs. The laptop must be awake before you switch, which is the closest any record in this guide comes to naming the wake problem. The USB-C port on PC1 must support full audio and video through DisplayPort Alt Mode, and a monitor above 4K at 60Hz on PC2 must be set lower and reconnected. Hotkeys and EDID emulation are stated as unsupported, so a laptop may redraw windows.\n\nHDMI and USB-A to USB-C cables for PC2 are not included, so budget for them. A power adapter is not included either, and BENFEI asks for external power with hard drives, while the brand states an eighteen month warranty that covers hardware only. It supports one HDMI monitor only, so a dual monitor Mac setup needs another box, but for one laptop and one desktop it is the more flexible alternative to the Anker.",
+      "description": "BENFEI also pairs a USB-C laptop with an HDMI desktop, and it adds a second power output that Anker lacks: 18W for a phone or camera alongside 70W for the laptop. For a desk where the Mac and a phone both need power, that is a convenience worth paying for. Seven USB ports in total share a keyboard, printer, drive and webcam.\n\nThe notes carry the details a Mac owner needs. The laptop must be awake before you switch, which is the closest any pick in this guide comes to naming the wake problem. The USB-C port on PC1 must support full audio and video through DisplayPort Alt Mode, and a monitor above 4K at 60Hz on PC2 must be set lower and reconnected. Hotkeys and EDID emulation are stated as unsupported, so a laptop may redraw windows.\n\nHDMI and USB-A to USB-C cables for PC2 are not included, so budget for them. A power adapter is not included either, and BENFEI asks for external power with hard drives, while the brand states an eighteen month warranty that covers hardware only. It supports one HDMI monitor only, so a dual monitor Mac setup needs another box, but for one laptop and one desktop it is the more flexible alternative to the Anker.",
       "bestFor": "A MacBook that needs charging and a phone dock beside it, sharing one HDMI monitor with a desktop.",
       "pros": [
         "100W power input with up to 70W for the laptop and 18W for a phone",
@@ -384,7 +384,7 @@
           "value": "1 pound"
         }
       ],
-      "description": "IOGEAR is the only record here that says anything direct about the Mac keyboard, and it is a VGA box from another era. It states full Mac keyboard support and programmable mouse support, which addresses the modifier key problem at the source. It supports Mac OS 9.0 or later, and the vintage of that line tells you how long this design has existed.\n\nVideo is VGA at up to 2048 by 1536, which suits an older monitor or a lab bench and does nothing for a modern 4K display. The cabled design needs no additional cables and no power adapter, and a six foot remote switch button sits on the desk. It is a simple, durable box that has been solving the same problem for years.\n\nIt will not carry HDMI or USB-C video, so a current MacBook has no way into it without adapters that defeat the point. Choose it only when your monitor and both computers have VGA outputs, which is rare today. For a modern Mac and PC pair, the Anker and BENFEI are the right boxes, and this one is the pick for legacy hardware.",
+      "description": "IOGEAR is the only pick here that says anything direct about the Mac keyboard, and it is a VGA box from another era. It states full Mac keyboard support and programmable mouse support, which addresses the modifier key problem at the source. It supports Mac OS 9.0 or later, and the vintage of that line tells you how long this design has existed.\n\nVideo is VGA at up to 2048 by 1536, which suits an older monitor or a lab bench and does nothing for a modern 4K display. The cabled design needs no additional cables and no power adapter, and a six foot remote switch button sits on the desk. It is a simple, durable box that has been solving the same problem for years.\n\nIt will not carry HDMI or USB-C video, so a current MacBook has no way into it without adapters that defeat the point. Choose it only when your monitor and both computers have VGA outputs, which is rare today. For a modern Mac and PC pair, the Anker and BENFEI are the right boxes, and this one is the pick for legacy hardware.",
       "bestFor": "An older Mac and PC on a VGA monitor, such as a lab bench or a legacy workstation.",
       "pros": [
         "States full Mac keyboard support and programmable mouse support",
@@ -416,7 +416,7 @@
     },
     {
       "criterion": "Keyboard modifier handling",
-      "explanation": "Command and Option map to Windows and Alt, and a switch that emulates a generic keyboard can leave them reversed. IOGEAR states full Mac keyboard support, and the other five say nothing about it. Per machine keyboard mapping is rare and worth naming where it exists, which here is nowhere. Plan to remap keys in the operating system, and treat silence as an unanswered question. Five of the six records say nothing at all about modifier keys, which is a larger gap than any spec on the carton."
+      "explanation": "Command and Option map to Windows and Alt, and a switch that emulates a generic keyboard can leave them reversed. IOGEAR states full Mac keyboard support, and the other five say nothing about it. Per machine keyboard mapping is rare and worth naming where it exists, which here is nowhere. Plan to remap keys in the operating system, and treat silence as an unanswered question. Five of the six makers say nothing at all about modifier keys, which is a larger gap than any spec on the carton."
     },
     {
       "criterion": "Charging through the switch",
@@ -616,7 +616,7 @@
     },
     {
       "spec": "Full Mac keyboard support",
-      "meaning": "IOGEAR states it, which addresses the modifier key mapping that other records ignore.",
+      "meaning": "IOGEAR states it, which addresses the modifier key mapping that the other makers ignore.",
       "watchFor": "A Mac claim that never names the keyboard."
     },
     {

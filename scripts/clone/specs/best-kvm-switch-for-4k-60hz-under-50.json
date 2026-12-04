@@ -416,7 +416,7 @@
     },
     {
       "criterion": "Cable length limits",
-      "explanation": "A 4K at 60Hz link is unforgiving about cable length, and each record names its limit. Aoyvsktv wants a DisplayPort cable of two metres or less, CMSTEDCD wants a DP 1.4 cable, and BINZET needs HDMI 2.1 leads for its high refresh claim. Long or cheap cables drop the picture to 30Hz without an error, so keep runs short and buy leads that print their bandwidth. Measure the distance from each computer to the box before you shop. A tower under the desk and a monitor on a stand often add up to more than a short lead covers, which is where a clean 4K picture first falls apart."
+      "explanation": "A 4K at 60Hz link is unforgiving about cable length, and each maker names its own limit. Aoyvsktv wants a DisplayPort cable of two metres or less, CMSTEDCD wants a DP 1.4 cable, and BINZET needs HDMI 2.1 leads for its high refresh claim. Long or cheap cables drop the picture to 30Hz without an error, so keep runs short and buy leads that print their bandwidth. Measure the distance from each computer to the box before you shop. A tower under the desk and a monitor on a stand often add up to more than a short lead covers, which is where a clean 4K picture first falls apart."
     },
     {
       "criterion": "What ships in the carton",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "EDID and layout memory",
-      "explanation": "Only BINZET names an adaptive EDID among these six, and the rest are silent. At this cap, silence should be read as absent, which means a laptop may rearrange windows after each switch. A desktop pair with a fixed layout will not notice. If a laptop is one of your two machines, put BINZET at the top of the list. The cost is a few seconds of delay on each switch, which its own record calls normal, and a hub that names only one high speed port."
+      "explanation": "Only BINZET names an adaptive EDID among these six, and the rest are silent. At this cap, silence should be read as absent, which means a laptop may rearrange windows after each switch. A desktop pair with a fixed layout will not notice. If a laptop is one of your two machines, put BINZET at the top of the list. The cost is a few seconds of delay on each switch, which BINZET itself calls normal, and a hub that names only one high speed port."
     }
   ],
   "howWeEvaluated": [
@@ -525,7 +525,7 @@
           ]
         ]
       },
-      "note": "The Aoyvsktv record names a two metre limit for 4K at 60Hz, so a long DisplayPort run is the first thing to shorten."
+      "note": "Aoyvsktv names a two metre limit for 4K at 60Hz, so a long DisplayPort run is the first thing to shorten."
     },
     {
       "subheading": "HDMI versus DisplayPort under a tight cap",
