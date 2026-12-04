@@ -652,6 +652,158 @@ on and no script defends them.
 
 ---
 
+---
+
+## 4c. What ElectroGuides' own waves 1 to 3 got wrong
+
+Section 4b is inherited. This section is ours, paid for here, and every rule in
+it was found in the first three waves of this site. Read it before any wave
+that opens a product type the filter has not met.
+
+### Predict the junk collision from the phrase list BEFORE you fetch
+
+This is the single highest-value thirty seconds in Stage A and it was learned
+twice, the second time cheaply because the first was expensive.
+
+**The shape: a product class whose own name contains a word another category's
+reject list throws away.** Section 4b's gate bugs were all "the record states a
+figure in a form the gate cannot parse". This is the filter's equivalent, and it
+does not announce itself, because an over-filtered pool and a thin market print
+the same item count.
+
+Two instances, both on this site:
+
+- **KVM switch.** KVM is Keyboard, Video, Mouse. The `networking-storage`
+  `WRONG_CATEGORY` list rejects `keyboard` and `laptop`, and every real KVM
+  listing names the keyboard and mouse it shares. It discarded **45 of 47 real
+  switches** and put nine of fifteen KVM topics under the four-item floor.
+  Found only by printing `junkReason` per candidate.
+- **Surge protector.** A surge protector IS a power strip, and `power strip` is
+  a global `NOT_A_PRODUCT` phrase. **77 drops, all five pools emptied to one,
+  one and zero items.** This one was predicted from the phrase list before the
+  fetch ran, by reading the lists against the product class's own name, and the
+  fetch merely confirmed it.
+
+So the procedure, before `fetch.mjs` on any wave with a new product type:
+
+1. Write down what the product class is literally called, expanded. KVM is a
+   keyboard switch. A surge protector is a power strip. A docking station is a
+   laptop accessory. A motion sensor light is a light.
+2. Grep `junk.mjs` for each of those words.
+3. Any hit is the bug. Add a `junkProfile` before you fetch, not after.
+
+`junkReason` now lets a profile carry its **own** `WRONG_CATEGORY` list rather
+than inheriting from the real category, which is what makes the fix possible.
+A profile key must also exist in `ACCESSORY_EXEMPT`, even as an empty array, or
+it is not recognised at all.
+
+### A phrase filter cannot draw a product-class line. Say so in the brief.
+
+Some distinctions need a number read off the record, and no phrase reaches
+them. These belong in `docs/research/<cluster>.md` and the writer's axes file as
+an explicit instruction, never in `junk.mjs`:
+
+- A plain power strip is not a surge protector. The test is a joule rating, and
+  loosening the filter to rescue surge protectors necessarily let plain strips
+  back in. That is the correct trade and the writer has to finish the job.
+- A plain HDMI switch moves video only and is not a KVM switch.
+- A 50 x 60 heated throw is the right answer for a recliner guide and the wrong
+  answer for a queen bed guide. **Same pool, opposite verdicts, decided by a
+  dimension.** No phrase can do that.
+- A USB-C hub with no power passthrough is not a docking station.
+- A driveway alarm with its own chime is a real product and not a
+  hub-connected sensor.
+
+When you loosen the filter to rescue a class, write down in the brief what the
+writer now has to reject by hand.
+
+### Global or profile: the rejected candidates are the useful half
+
+`junk.mjs` phrases are global by default and that is wrong more often than it
+looks. Scope a phrase to a profile whenever the word is a real product
+elsewhere on this site.
+
+- Light-fixture terms (`ceiling light`, `garage light`, `night light`) are junk
+  in a motion sensor pool and are products in home-appliances. Profile scoped.
+- `hdmi switch` is junk everywhere except the `kvm` profile.
+- `power strip` and `extension cord` are junk everywhere except
+  `surge-protector`.
+- **Tested and rejected:** `lumens` and `lm,` as a way of catching motion sensor
+  lights. Both match real projectors by the dozen. `no drill` was also rejected:
+  every instance in the corpus was a doorbell mount, but it describes an install
+  experience a real battery doorbell could claim, and `doorbell mount` plus
+  `adhesive mount` already caught all ten. Bare `ceiling mount` was rejected
+  because it matched four real projectors that list ceiling mounting as a
+  feature they have.
+
+### A phrase cannot reach a term the title interpolates
+
+`replacement battery for` could not catch **Replacement UPS Battery for APC**,
+because the product name sits inside the phrase. When a phrase fails on an
+obvious accessory, check whether the title has split it before you widen the
+phrase, and reach for a fragment the interpolation cannot break: `ah
+replacement` caught all three cells and nothing else.
+
+The inverse is the best phrase this site has found. **A product that declares in
+its own title that it is not the product.** `non-heated` on a blanket, in an
+electric blanket pool. One hit in 96 items, zero risk, and it is worth looking
+for that shape first in any category where the real product has an obvious
+unpowered twin.
+
+### The keyword can be the bug rather than the market
+
+Wave 2's `motion-sensor` pools were up to 100 percent light fixtures, and the
+`for-hallway-lights` pools contained no sensors at all. The plan's keyword was
+light-shaped, so the SERP answered with lights. Sensor-shaped keywords
+(`zigbee motion sensor hub required`, `pet immune pir motion sensor alarm`)
+returned Aqara, SONOFF, THIRDREALITY and Aeotec in volume across all fourteen
+pools.
+
+So before accepting that a category is thin or contaminated, **re-run
+`search.mjs` with keywords written around the product you want rather than
+around the modifier in the slug.** It costs no AI tokens. Section 4b already
+says retry before skipping; this is the sharper version: retry with a keyword
+aimed at a different product class.
+
+### Audit the PLAN for split clusters once, not each wave
+
+`generate.mjs` filled every wave to exactly 50 and spilled the remainder, which
+split **37 of 111 clusters** across two consecutive waves while its own section
+heading said clusters are never split. A split cluster is section 4b's family
+problem at wave scale: two writers, two rounds, neither able to see the other,
+producing lineups that argue the same thing in the same words.
+
+The packer now ends a wave early rather than cut a cluster, and `PER_WAVE` is a
+target instead of a quota, so wave sizes run 27 to 50 across 46 waves. Two
+clusters remain split because waves 1 to 3 are frozen, and the generator now
+**names every remaining split cluster in its report** so the next one cannot be
+discovered by accident.
+
+Two standing rules out of it:
+
+- Read the generator's `clusters split across waves` line on every run. It
+  should name only frozen-prefix artefacts.
+- Where a split survives, brief the second writer on the first: which guide
+  owns which mechanism, and which of its slugs are capped siblings of a base
+  guide it does not own. Have it `ls data/guides/` and read the base before
+  writing the caps, or write those slugs last.
+
+### Never run `compact.mjs --all` while writers are running
+
+Writers read `scripts/clone/work/<slug>.compact.json` throughout their run.
+`--all` rewrites every one of them, including the files the current wave's
+writers are mid-way through. Compact the new wave's slugs by name instead. The
+same applies to `search.mjs`: only touch pools nobody is holding.
+
+### Check the drop reasons on a NEW category even when the count looks fine
+
+Section 4b says to skim kept titles for pools whose count is unusual. On a
+category the filter has never seen, that is not enough, because a uniformly
+wrong pool looks uniformly healthy. Wave 2's portable projector pools held a
+normal-looking 100 items, nineteen of which were galaxy and star night lights.
+Read the kept titles of **every** pool in a new category, and grep them for the
+product class's unpowered or decorative twin.
+
 ## 5. Slugs, links, redirects
 - Slugs are lowercase kebab-case.
 - **Never rename a published slug without adding a 301 to `public/_redirects`**,

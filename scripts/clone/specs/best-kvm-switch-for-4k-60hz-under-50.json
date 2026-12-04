@@ -1,0 +1,706 @@
+{
+  "guideSlug": "best-kvm-switch-for-4k-60hz-under-50",
+  "categorySlug": "networking-storage",
+  "mainKeyword": "kvm switch for 4k 60hz under $50",
+  "guideTitle": "Best KVM Switches for 4K 60Hz Under $50 (2026)",
+  "metaTitle": "Best 4K 60Hz KVM Switch Under $50",
+  "metaDescription": "Six 4K 60Hz KVM switches under $50, split between HDMI and DisplayPort, with the cable, USB speed and refresh trade offs spelled out for each.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "At this budget, 4K at 60Hz is the entry ticket rather than the prize. Nearly every switch under the cap claims it, so the interesting question moves on to which connector you are using and what that connector can reach. HDMI is the default on office monitors and DisplayPort is the default on gaming ones, and the two behave differently when you start asking for more than 60Hz.",
+    "DisplayPort boxes commonly reach higher refresh rates for the same money, because the connector has more bandwidth to spend and the makers know gamers read the figure. HDMI boxes at this price usually stop at HDMI 2.0, which carries 4K at 60Hz and nothing beyond it. A few HDMI 2.1 units exist, and their claims depend on cables most buyers do not own.",
+    "That is the lens for this page. Each pick below says which connector it uses, what refresh rate it reaches at 4K, and what the cable and USB situation looks like once you open the box. A price cap leaves little spare for mistakes, so the ranking leans on the details that decide whether the first evening ends in a working desk or a return."
+  ],
+  "expertTake": "Match the connector first: use DisplayPort if both computers and the monitor have it, and HDMI if they do not. Then check the USB hub, because several boxes at this price fit slower USB 2.0 ports. Finally count the cables in the carton, since a 4K at 60Hz chain needs three good video leads. Ignore any 8K figure unless you own an 8K display, because the cap rarely leaves a cable budget for it.",
+  "products": [
+    {
+      "asin": "B0H3ZT7H2Z",
+      "badge": "Best overall",
+      "name": "Aoyvsktv DisplayPort KVM 1 Monitor 2 PCs, 4K60, 4 USB 3.0",
+      "specs": [
+        "DisplayPort, 4K@60Hz",
+        "4 USB 3.0 at 5Gbps",
+        "Metal housing, side vents",
+        "Desktop controller",
+        "0.48 pounds"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 1 out, DisplayPort"
+        },
+        {
+          "label": "Maximum video",
+          "value": "3840 x 2160 at 60Hz, also 4K@30Hz and 1080p at 60Hz"
+        },
+        {
+          "label": "Cable guidance",
+          "value": "DisplayPort cable of 2 metres or less for 4K@60Hz"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, up to 5Gbps"
+        },
+        {
+          "label": "Switching",
+          "value": "Panel button and desktop controller, no hotkeys"
+        },
+        {
+          "label": "Housing",
+          "value": "Metal with ventilation on both sides"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB 3.0; DisplayPort cables bought separately"
+        },
+        {
+          "label": "Weight",
+          "value": "0.48 pounds"
+        }
+      ],
+      "description": "Aoyvsktv leads because it is a DisplayPort box that keeps a USB 3.0 hub and a metal case at a price where most DisplayPort units cut one of them. If both computers and the monitor speak DisplayPort, you skip every converter cable and the flicker those converters cause. That alone is worth a first place at a cap where the cheapest HDMI units rely on adapters.\n\nThe record states 4K at 60Hz and ties it to a chain that must support it end to end, with a DisplayPort cable of two metres or less. Four USB 3.0 ports at 5Gbps share a keyboard, mouse, webcam and drive, and the metal housing has vents on both sides to shed heat. A panel button and a desktop controller handle switching, and keyboard hotkeys are not supported.\n\nThe record does not ship DisplayPort cables, so you must buy them, and it warns that docking stations, USB hubs and adapters are not supported. Many Macs have no DisplayPort output, which the brand notes itself, so a MacBook owner should skip this one. For an all DisplayPort Windows desk it is the most complete box under the cap, and the CMSTEDCD below is the one to choose if you want refresh above 60Hz.",
+      "bestFor": "Two Windows computers with DisplayPort outputs feeding a 4K DisplayPort monitor at 60Hz.",
+      "pros": [
+        "DisplayPort in and out avoids the converter cables that cause flicker",
+        "Four USB 3.0 ports at 5Gbps carry a webcam and a drive together",
+        "Metal housing with side vents handles a full day of use",
+        "States the 4K at 60Hz conditions clearly, down to the two metre cable"
+      ],
+      "cons": [
+        "DisplayPort cables are not included, so two or three are extra",
+        "Docking stations, hubs and adapters are listed as unsupported",
+        "Many Macs lack a DisplayPort output, which rules it out for them"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0H3ZT7H2Z?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41PO-8Fq8mL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H5BY6N2K",
+      "badge": "Best for refresh above 60Hz",
+      "name": "CMSTEDCD DisplayPort KVM 1 Monitor 2 PCs, 8K60, 4K120",
+      "specs": [
+        "DisplayPort, 8K@60Hz",
+        "4K@120Hz stated",
+        "4 USB 3.0 at 5Gbps",
+        "12V adapter included",
+        "Two switching methods"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz, 4K@120Hz"
+        },
+        {
+          "label": "Connector",
+          "value": "DisplayPort, standard Super Speed DP 1.4 cable advised"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, 5Gbps, backward compatible"
+        },
+        {
+          "label": "Switching",
+          "value": "Panel button and desktop wire controller, no hotkeys"
+        },
+        {
+          "label": "Power",
+          "value": "DC 12V adapter included"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB 3.0; DisplayPort leads bought separately"
+        },
+        {
+          "label": "Display modes",
+          "value": "Extended and duplicate"
+        },
+        {
+          "label": "Dimensions",
+          "value": "5.9 x 2.55 x 0.86 inches"
+        }
+      ],
+      "description": "CMSTEDCD is the answer when 60Hz is not enough, because it prints 4K at 120Hz on a DisplayPort link. At a cap where HDMI boxes stop at HDMI 2.0, that headroom is the single largest reason to prefer a DisplayPort unit. The 8K at 60Hz line is a bonus most buyers will never use.\n\nThe record tells you to use a standard Super Speed DisplayPort 1.4 cable, bought separately, and to connect the 12V adapter when in use. That adapter keeps the four USB 3.0 ports steady when a drive is attached, which matters because the record admits the host computer's own port supplies little current. Switching is by a panel button and a desktop wire controller, with LED indicators showing the active port, and hotkeys are not supported.\n\nThere is no statement about EDID, so a laptop that rearranges windows may still do so here. It sits at the upper end of the cap, so confirm the price before ordering. Choose it over the Aoyvsktv only if your monitor runs above 60Hz, since otherwise you pay for headroom you cannot use, and a 120Hz panel shows the gain at once in cursor movement.",
+      "bestFor": "A 4K DisplayPort gaming monitor running above 60Hz and shared with a work machine.",
+      "pros": [
+        "DisplayPort 1.4 reaches 4K at 120Hz, which HDMI 2.0 boxes cannot",
+        "A 12V adapter is included, so a bus hungry drive stays connected",
+        "Four USB 3.0 ports at 5Gbps share a webcam, keyboard and mouse",
+        "Names a DP 1.4 cable, which makes its refresh claim checkable"
+      ],
+      "cons": [
+        "DisplayPort cables are not included and cheap ones cap the refresh rate",
+        "No EDID statement, so layout memory on a high refresh panel is unproven",
+        "Sits near the top of the cap, so a price drift is likely to hit it first"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0H5BY6N2K?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41s-Hv3NOuL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HJC66Y2F",
+      "badge": "Best HDMI 2.1 option",
+      "name": "BINZET HDMI 2.1 KVM 8K60 4K165, IR Remote, Aluminium",
+      "specs": [
+        "HDMI 2.1, 4K@165Hz stated",
+        "8K@60Hz, 4:4:4 colour",
+        "EDID 2.2 adaptive in title",
+        "IR remote + button",
+        "USB 3.0 hub"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz or 4K@165Hz, 4:4:4 colour"
+        },
+        {
+          "label": "Connector",
+          "value": "HDMI 2.1, HDR10, HDCP 2.2"
+        },
+        {
+          "label": "EDID",
+          "value": "EDID 2.2 adaptive named in title"
+        },
+        {
+          "label": "USB hub",
+          "value": "USB 3.0 hub, one high speed port described"
+        },
+        {
+          "label": "Switching",
+          "value": "Front button or infrared remote"
+        },
+        {
+          "label": "Power",
+          "value": "No external power needed"
+        },
+        {
+          "label": "Switch time",
+          "value": "3 to 5 seconds, stated as normal"
+        },
+        {
+          "label": "Limit",
+          "value": "5120 x 1440 above 100Hz not guaranteed"
+        }
+      ],
+      "description": "BINZET is the HDMI answer to the DisplayPort boxes, and it is the only HDMI unit in this lineup that reaches beyond 60Hz. It prints 4K at 165Hz with full 4:4:4 colour, which needs an HDMI 2.1 output on the computer, an HDMI 2.1 cable and a monitor to match. Without all three it runs at 60Hz like its cheaper rivals.\n\nIt also names an adaptive EDID in its title, which makes it the better pick when a laptop is one of your two machines. The record is blunt about the delay when switching, three to five seconds, and about two limits: a 5120 by 1440 ultrawide above 100Hz is not guaranteed, and Samsung DeX is unsupported. An infrared remote supplements the front button, though it needs line of sight.\n\nThe USB 3.0 hub names only one high speed port in the record, so a keyboard, mouse and webcam may not all get 5Gbps. It needs no external power, which suits a tidy desk. If you have an HDMI 2.0 monitor, the Jancane below does the same job for less, and this one is wasted.",
+      "bestFor": "An HDMI 2.1 monitor above 60Hz shared between a tower and a laptop that needs a stable layout.",
+      "pros": [
+        "Reaches 4K at 165Hz on HDMI 2.1, which no other HDMI pick here can",
+        "Names an adaptive EDID, so windows keep their layout across switching",
+        "Admits that ultrawide modes above 100Hz may not work, so the limit is known",
+        "An infrared remote and a front button give two ways to switch"
+      ],
+      "cons": [
+        "Needs an HDMI 2.1 output, cable and monitor to reach the headline figure",
+        "Only one high speed USB port is described in the record",
+        "A 3 to 5 second switch delay is normal, and Samsung DeX is unsupported"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJC66Y2F?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41daUPMS58L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09SCSKV1R",
+      "badge": "Best HDMI 2.0 with cables",
+      "name": "Jancane 4K HDMI KVM Switch 2 Port, USB 2.0, Cables Included",
+      "specs": [
+        "HDMI, 4K@60Hz",
+        "4K@30Hz fallback",
+        "USB 2.0 cables",
+        "2 HDMI cables included",
+        "No external power"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 1 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, also 4K@30Hz and 1080p"
+        },
+        {
+          "label": "Switching",
+          "value": "Single front button, green or blue LED"
+        },
+        {
+          "label": "USB",
+          "value": "2 x USB 2.0 cables for keyboard, mouse and printer"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x 1.2m HDMI, 2 x 1.2m USB 2.0"
+        },
+        {
+          "label": "Power",
+          "value": "No external power required"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Windows, macOS, Linux, Chrome OS, consoles"
+        },
+        {
+          "label": "Support",
+          "value": "Lifetime technical support stated"
+        }
+      ],
+      "description": "Jancane is the plain HDMI 2.0 choice for a desk that wants 4K at 60Hz and nothing else. It is the only HDMI box here that ships its video cables, two 1.2 metre HDMI leads and two 1.2 metre USB 2.0 leads, so you can plug it in the day it arrives. For the cap, that is a real advantage over boxes that leave you to shop for cables.\n\nVideo is 4K at 60Hz with a fallback to 4K at 30Hz, and the record also states 1080p. The USB side is 2.0, so a keyboard, mouse and printer are fine and a drive or a 4K webcam will feel slow. A single button with a green or blue LED switches the computer, and no external power is needed.\n\nThe brand states lifetime technical support, which is a promise of help and not a firmware window. It has no remote or controller, so the box must sit where your hand can reach it. If you have a DisplayPort monitor, the Aoyvsktv suits you better, and if you need a Type-C hub the sibling UGREEN does.",
+      "bestFor": "A compact HDMI desk where a keyboard, mouse and printer are the only shared devices.",
+      "pros": [
+        "Two HDMI and two USB cables are included, so day one costs nothing extra",
+        "A single button with a colour LED makes the active computer obvious",
+        "No external power is required, so there is one less adapter to find",
+        "4K at 60Hz is stated with 4K at 30Hz as an honest fallback"
+      ],
+      "cons": [
+        "USB 2.0 cables suggest a slow hub unsuited to drives or webcams",
+        "No remote or controller, so the box must stay within arm's reach",
+        "No EDID statement, so window layouts may shuffle on switching"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B09SCSKV1R?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41aorZe7k+L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G2BJHM1Y",
+      "badge": "Best infrared remote",
+      "name": "Rantecks HDMI KVM 4K60 USB 2.0, IR Remote, 4 USB Ports",
+      "specs": [
+        "HDMI 2.0, 4K@60Hz",
+        "HDCP 2.2",
+        "4 USB 2.0 ports",
+        "IR remote + buttons",
+        "LED indicators"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 1 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "3840 x 2160 at 60Hz"
+        },
+        {
+          "label": "Standards",
+          "value": "HDMI 2.0, HDCP 2.2"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 2.0"
+        },
+        {
+          "label": "Switching",
+          "value": "Front panel buttons or infrared remote"
+        },
+        {
+          "label": "Indicators",
+          "value": "LEDs show the active device"
+        },
+        {
+          "label": "Drivers",
+          "value": "None required"
+        },
+        {
+          "label": "Cables included",
+          "value": "Not listed"
+        }
+      ],
+      "description": "Rantecks gives you an infrared remote at a price where most boxes make you reach behind the monitor. You can switch from across the room without touching the unit, which suits a shelf mounted box and a sofa based desk. It uses HDMI 2.0 with HDCP 2.2, so 4K at 60Hz is the ceiling and protected streams still play.\n\nThe USB side is four USB 2.0 ports, which handle a keyboard, mouse and printer and nothing heavier. LED indicators show the active computer, and the box needs no drivers. The record does not list the contents of the box, so assume the HDMI and USB cables are separate purchases.\n\nInfrared needs line of sight, so a box tucked behind a metal stand will ignore the remote. It is the cheapest way here to gain remote switching, but the Jancane gives you cables where this gives you a remote. If you want both a wired controller and a faster hub, the Aoyvsktv is the better choice. The unit is sized for a home office or a console shelf, and it is the one I would recommend for a living room desk.",
+      "bestFor": "A shelf mounted box that you switch from the sofa between a console and a laptop.",
+      "pros": [
+        "An infrared remote lets you switch computers without touching the box",
+        "HDMI 2.0 with HDCP 2.2 keeps protected streams playing at 4K and 60Hz",
+        "LED indicators make the active computer obvious from across a room",
+        "Needs no drivers, so setup is a matter of plugging in the cables"
+      ],
+      "cons": [
+        "USB 2.0 ports are too slow for backups or high resolution webcams",
+        "Contents are not listed, so cables are likely a separate purchase",
+        "Infrared needs line of sight, so a hidden box can ignore the remote"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0G2BJHM1Y?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ZE+IYcqKL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FXY39SD1",
+      "badge": "Best for four computers",
+      "name": "upxuntek 4 Port HDMI KVM 4 Computers 1 Monitor 4K60",
+      "specs": [
+        "4 computers, 1 monitor",
+        "HDMI, 4K@60Hz",
+        "USB 2.0 ports",
+        "Aluminium alloy body",
+        "4 KVM cables included"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "4 in, 1 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz"
+        },
+        {
+          "label": "USB hub",
+          "value": "USB 2.0 ports for keyboard, mouse, printer and drives"
+        },
+        {
+          "label": "Switching",
+          "value": "Front panel buttons or wired remote"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium alloy unibody"
+        },
+        {
+          "label": "Cables included",
+          "value": "4 x combined HDMI and USB cables, remote"
+        },
+        {
+          "label": "Weight",
+          "value": "0.25 pounds"
+        },
+        {
+          "label": "Dimensions",
+          "value": "5.16 x 2.13 x 0.65 inches"
+        }
+      ],
+      "description": "upxuntek is the budget route to four computers on one monitor, and it ships four combined HDMI and USB cables, which is the part that usually costs the most. For a bench with a tower, a laptop, a mini PC and a console, that is a clear saving. The box is aluminium alloy, small at 5.16 inches long and light at 0.25 pounds.\n\nVideo is HDMI at 4K and 60Hz, and the USB hub is the older USB 2.0 generation, so peripherals work and drives are slow. Front panel buttons and a wired remote switch between the four ports. No battery comes with the remote, which suits a wired design but is worth knowing.\n\nThe record says nothing about EDID, so layouts may shift when you hop between machines. It is the only four computer box under the cap here, and for two computers it is overkill. If you only have two machines, the Jancane costs less and the Aoyvsktv has a faster hub. Choose this one when the machine count is the problem, and keep the four cables labelled so a swap during troubleshooting does not scramble the order.",
+      "bestFor": "A bench with four machines sharing one 4K monitor, a keyboard and a mouse.",
+      "pros": [
+        "Four combined HDMI and USB cables are included for a four machine bench",
+        "Aluminium alloy unibody sheds heat and looks tidy beside a monitor",
+        "A wired remote and panel buttons switch between four ports",
+        "Light at 0.25 pounds, so it hides behind a monitor easily"
+      ],
+      "cons": [
+        "USB 2.0 hub is slow for drives and high resolution cameras",
+        "No EDID statement, so layouts may reshuffle between four machines",
+        "Overbuilt for two computers, where a cheaper box does the job"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0FXY39SD1?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/410XU96GOlL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "HDMI version against DisplayPort",
+      "explanation": "HDMI 2.0 carries 4K at 60Hz and nothing more, which describes Jancane, Rantecks and upxuntek. HDMI 2.1 carries 4K at 165Hz on BINZET, and DisplayPort 1.4 carries 4K at 120Hz on CMSTEDCD. At this cap, DisplayPort boxes commonly reach higher refresh for the same money, but they need DisplayPort on both computers and the monitor. Check the back of each machine first, because an adapter in the chain defeats the point. A box that matches your connector beats one that has more headroom you cannot use. If the monitor is a 4K office panel at 60Hz, none of the extra bandwidth on CMSTEDCD or BINZET will ever show on screen."
+    },
+    {
+      "criterion": "USB hub generation",
+      "explanation": "Under this cap the hub is the easiest place for a maker to cut. Aoyvsktv and CMSTEDCD give four USB 3.0 ports at 5Gbps, BINZET describes a USB 3.0 hub with one named high speed port, and Jancane, Rantecks and upxuntek use USB 2.0. A keyboard and mouse do not care. A backup drive or a 4K webcam does, so count what must follow the switch before you accept a slower hub. A fifty gigabyte backup that finishes while you make coffee on a 5Gbps port can take far longer over USB 2.0, and the delay compounds across a week."
+    },
+    {
+      "criterion": "Cable length limits",
+      "explanation": "A 4K at 60Hz link is unforgiving about cable length, and each record names its limit. Aoyvsktv wants a DisplayPort cable of two metres or less, CMSTEDCD wants a DP 1.4 cable, and BINZET needs HDMI 2.1 leads for its high refresh claim. Long or cheap cables drop the picture to 30Hz without an error, so keep runs short and buy leads that print their bandwidth. Measure the distance from each computer to the box before you shop. A tower under the desk and a monitor on a stand often add up to more than a short lead covers, which is where a clean 4K picture first falls apart."
+    },
+    {
+      "criterion": "What ships in the carton",
+      "explanation": "A 4K at 60Hz chain needs three video leads and two USB leads, and the carton rarely holds them all. Jancane ships two HDMI and two USB cables, upxuntek ships four combined cables, and CMSTEDCD and Aoyvsktv ship USB cables only. Rantecks lists nothing. Add the cost of missing cables to the price before comparing boxes, because it can change the order. Three decent HDMI leads can cost as much as Jancane itself, which is why a box that ships them can be the cheaper purchase overall."
+    },
+    {
+      "criterion": "Switching method",
+      "explanation": "A front button works if the box is within reach, and a controller or remote works if it is not. Aoyvsktv and CMSTEDCD give a desktop controller, BINZET and Rantecks give an infrared remote, and upxuntek gives a wired remote. Jancane gives only a button. None of the six supports keyboard hotkeys, so choose the method that fits the place where the box will sit. A box behind a monitor wants a lead, a box on a shelf wants infrared, and a box at arm's length needs only a button."
+    },
+    {
+      "criterion": "EDID and layout memory",
+      "explanation": "Only BINZET names an adaptive EDID among these six, and the rest are silent. At this cap, silence should be read as absent, which means a laptop may rearrange windows after each switch. A desktop pair with a fixed layout will not notice. If a laptop is one of your two machines, put BINZET at the top of the list. The cost is a few seconds of delay on each switch, which its own record calls normal, and a hub that names only one high speed port."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Connector first",
+      "description": "We sorted the six by connector, because HDMI and DisplayPort buy different things at this cap. Two units are DisplayPort, one is HDMI 2.1 and three are HDMI 2.0. A box that matched a common connector and kept its USB 3.0 hub ranked above one that only had headroom. We also looked for any statement of what the box does when the link cannot hold 4K at 60Hz, since a stated fallback makes a fault diagnosable."
+    },
+    {
+      "title": "Refresh read with the cable",
+      "description": "Every refresh claim was read beside the cable that would carry it. CMSTEDCD names a DisplayPort 1.4 lead, BINZET needs HDMI 2.1, and Aoyvsktv limits the DisplayPort run to two metres. Claims with no cable condition earned no extra credit, and a refresh figure that depended on cables the carton did not include was scored as a conditional claim rather than a feature."
+    },
+    {
+      "title": "Reading the cap honestly",
+      "description": "Every pick sits at or under $50 in the data we used, and the cap is a ceiling, not a quote. CMSTEDCD and upxuntek sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering, and treat CMSTEDCD as the first pick likely to leave the cap if the price lifts even a little."
+    },
+    {
+      "title": "Cables and hub counted",
+      "description": "We counted the cables each box ships and the speed of each hub. Jancane and upxuntek ship video leads, Aoyvsktv and CMSTEDCD ship faster hubs, and the sums changed the order of the middle three. A box with a slower hub but a full set of cables beat a faster box with none for anyone starting from scratch."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is an editorial ranking that combines what the team found with what each brand states about connector, refresh, hub and cables. It was weighted toward a working desk on day one, and no lab bench produced it. A box that states its limits ranked above one that hid them, which is why the Aoyvsktv, with its two metre cable note, edged ahead of units that printed a bigger figure."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the connector on your computers",
+      "intro": "Look at the video ports on both computers and the monitor, because the connector chooses the switch before anything else does.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Two DisplayPort computers and a 4K monitor",
+            "DisplayPort at 60Hz with USB 3.0",
+            "Aoyvsktv DisplayPort KVM"
+          ],
+          [
+            "A DisplayPort gaming monitor above 60Hz",
+            "DisplayPort 1.4 and a DP 1.4 cable",
+            "CMSTEDCD DisplayPort KVM"
+          ],
+          [
+            "An HDMI 2.1 monitor above 60Hz",
+            "HDMI 2.1 and a named EDID",
+            "BINZET HDMI 2.1 KVM"
+          ],
+          [
+            "Two HDMI computers, cables wanted in the box",
+            "HDMI 2.0 and bundled leads",
+            "Jancane 4K HDMI KVM"
+          ],
+          [
+            "Four machines on one monitor",
+            "Four inputs and bundled cables",
+            "upxuntek 4 Port HDMI KVM"
+          ]
+        ]
+      },
+      "note": "Rantecks is the pick when the box will sit on a shelf and you want to switch from across the room."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "A slow or flickering 4K picture usually points to one of four causes, and each has a pick that avoids it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The picture drops to 30Hz",
+            "A cable runs past its length limit",
+            "Aoyvsktv DisplayPort KVM"
+          ],
+          [
+            "The drive disconnects after switching",
+            "The hub is starved of power",
+            "CMSTEDCD DisplayPort KVM"
+          ],
+          [
+            "Windows rearrange on switching",
+            "The monitor handshake is missing",
+            "BINZET HDMI 2.1 KVM"
+          ],
+          [
+            "The mouse is fine but a drive crawls",
+            "The hub is USB 2.0",
+            "Aoyvsktv DisplayPort KVM"
+          ]
+        ]
+      },
+      "note": "The Aoyvsktv record names a two metre limit for 4K at 60Hz, so a long DisplayPort run is the first thing to shorten."
+    },
+    {
+      "subheading": "HDMI versus DisplayPort under a tight cap",
+      "intro": "The two connectors cost about the same in a box and behave differently in use, so choose by what your gear supports.",
+      "cards": [
+        {
+          "label": "DisplayPort at 60Hz",
+          "text": "Aoyvsktv keeps a USB 3.0 hub and a metal case at this cap, and it avoids converter cables on an all DisplayPort desk."
+        },
+        {
+          "label": "DisplayPort above 60Hz",
+          "text": "CMSTEDCD reaches 4K at 120Hz, which no HDMI 2.0 unit here matches, and it ships a 12V adapter for the hub."
+        },
+        {
+          "label": "HDMI 2.1",
+          "text": "BINZET reaches 4K at 165Hz on HDMI 2.1, and it needs matching cables and a monitor to prove it."
+        },
+        {
+          "label": "HDMI 2.0",
+          "text": "Jancane, Rantecks and upxuntek stop at 4K at 60Hz, which suits most monitors and costs the least."
+        }
+      ]
+    },
+    {
+      "subheading": "Cables and hub, counted together",
+      "intro": "The sticker leaves out leads and hub speed, so tally both before you compare.",
+      "cards": [
+        {
+          "label": "Cables in the box",
+          "text": "Jancane and upxuntek ship video cables, which makes them cheaper in practice than boxes such as Aoyvsktv that ship none."
+        },
+        {
+          "label": "Fast hub",
+          "text": "Aoyvsktv and CMSTEDCD ship USB 3.0 hubs at 5Gbps, where Jancane, Rantecks and upxuntek use USB 2.0."
+        },
+        {
+          "label": "Remote reach",
+          "text": "Rantecks and BINZET use infrared, while upxuntek uses a wired remote that never loses its signal."
+        },
+        {
+          "label": "Power",
+          "text": "CMSTEDCD ships a 12V adapter, and Jancane needs none, which changes how a drive on the hub behaves."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The cheapest picks save money in specific places, and each one shows up in daily use.",
+      "cards": [
+        {
+          "label": "Hub speed",
+          "text": "Jancane, Rantecks and upxuntek use USB 2.0, so a drive that runs at 5Gbps on the Aoyvsktv crawls on them."
+        },
+        {
+          "label": "Refresh",
+          "text": "Every HDMI 2.0 pick stops at 60Hz, which CMSTEDCD and BINZET exceed at a higher price."
+        },
+        {
+          "label": "Handshake",
+          "text": "Only BINZET names an adaptive EDID, so a laptop on Jancane or Rantecks may redraw windows."
+        },
+        {
+          "label": "Cables",
+          "text": "Rantecks lists no cables, so its true cost is higher than Jancane's all in carton."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "4K@60Hz over DisplayPort",
+      "meaning": "On Aoyvsktv it holds when the computer, cable and monitor all support it, with a DisplayPort cable of two metres or less.",
+      "watchFor": "A refresh figure with no cable length named, since long runs drop to 30Hz."
+    },
+    {
+      "spec": "4K@120Hz",
+      "meaning": "On CMSTEDCD it is a DisplayPort 1.4 figure that needs a standard Super Speed DP 1.4 cable.",
+      "watchFor": "An HDMI 2.0 box claiming 120Hz, which cannot carry it at 4K."
+    },
+    {
+      "spec": "HDMI 2.1, 4K@165Hz",
+      "meaning": "BINZET prints this as a ceiling that needs HDMI 2.1 leads and a monitor to match.",
+      "watchFor": "A claim with no mention of the cable standard."
+    },
+    {
+      "spec": "USB 2.0 ports",
+      "meaning": "Jancane, Rantecks and upxuntek run at 480Mbps, which suits a keyboard and mouse and not a drive.",
+      "watchFor": "A hub described only as USB, with no generation."
+    },
+    {
+      "spec": "Infrared remote",
+      "meaning": "Rantecks and BINZET let you switch from across the room if the receiver can see you.",
+      "watchFor": "A box tucked behind a metal monitor stand."
+    },
+    {
+      "spec": "4 computers, 1 monitor",
+      "meaning": "upxuntek routes four inputs to one output, with four combined cables in the carton.",
+      "watchFor": "A four computer box that ships only one video lead."
+    },
+    {
+      "spec": "Standard Super Speed DP 1.4 cable",
+      "meaning": "CMSTEDCD asks for this exact type for its 8K and 4K at 120Hz claims, which means a loose DisplayPort lead can lower the whole chain.",
+      "watchFor": "A cable that lists only DisplayPort with no version, which may be 1.2."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Confirm the refresh rate in display settings",
+      "interval": "After setup and every cable change",
+      "why": "A DisplayPort link on the Aoyvsktv that falls to 30Hz still shows a picture, so the settings page is the only way to find out."
+    },
+    {
+      "task": "Keep the 12V adapter with the box",
+      "interval": "Always",
+      "why": "CMSTEDCD relies on its adapter for the USB hub, and a borrowed charger of the wrong voltage can harm it."
+    },
+    {
+      "task": "Reposition the infrared receiver",
+      "interval": "After moving the desk",
+      "why": "Rantecks and BINZET need line of sight, so a new monitor stand is the usual reason the remote stops working."
+    },
+    {
+      "task": "Test each port after setup",
+      "interval": "The first week",
+      "why": "upxuntek has four inputs, and one bad cable looks like a fault in the box until you test each in turn."
+    },
+    {
+      "task": "Relabel the video cables",
+      "interval": "After any reconnect",
+      "why": "upxuntek ships four near identical combined cables, and swapping two during cleaning sends the wrong computer to the wrong port."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is DisplayPort better than HDMI for a 4K KVM?",
+      "a": "It is better when your gear supports it and you want more than 60Hz. DisplayPort 1.4 carries 4K at 120Hz, as CMSTEDCD states, while HDMI 2.0 stops at 60Hz. If your monitor and computers are HDMI only, there is no benefit in switching connector. Match the box to the ports you already have. A new graphics card is a far bigger expense than any switch, so do not buy hardware to suit a connector."
+    },
+    {
+      "q": "Does a cheap KVM really reach 4K at 60Hz?",
+      "a": "Yes, if the cable supports it. All six here state 4K at 60Hz, and the common failure is a cable that drops the link to 30Hz. Keep runs short, buy certified leads and check the display settings after setup. Jancane and Aoyvsktv both document the 30Hz fallback. If the settings page shows 30Hz, the cable is the first suspect, then the input on the monitor, and the box last."
+    },
+    {
+      "q": "Do I need USB 3.0 on a budget KVM?",
+      "a": "Only if you share drives or high resolution webcams. A keyboard, mouse and printer work fine on USB 2.0, which describes Jancane, Rantecks and upxuntek. Aoyvsktv and CMSTEDCD give four USB 3.0 ports at 5Gbps for the same cap, so the faster hub is cheap insurance. A drive that becomes useful a year from now will not need a new switch."
+    },
+    {
+      "q": "Will these keep my window layout after switching?",
+      "a": "Only BINZET names an adaptive EDID, and the other five are silent. A desktop with a fixed layout will not notice, but a laptop may rearrange windows on every switch. Test with the second computer asleep before the return window closes. That is when a missing handshake is hardest to hide."
+    },
+    {
+      "q": "Can I use these with a USB-C laptop?",
+      "a": "Only through an adapter, and that adds a point of failure. Aoyvsktv states that docking stations, hubs and adapters are unsupported. If both machines are USB-C laptops, a dedicated USB-C KVM is a better choice than any box here. Those boxes take video from the laptop's USB-C port directly and avoid the adapter altogether."
+    },
+    {
+      "q": "What does the support period cover?",
+      "a": "Support is a hardware matter. Jancane states lifetime technical support, which is help rather than updates, and none of the six lists a firmware window. If a future computer changes its handshake, nothing can be patched. Keep the receipt and test every port in the first fortnight. The return window is the only warranty most buyers will ever use at this price."
+    },
+    {
+      "q": "Which one would I buy first?",
+      "a": "For an all DisplayPort desk, the Aoyvsktv, because it keeps a USB 3.0 hub and a metal case at this cap. For a plain HDMI desk that wants cables in the box, Jancane. If I sat on a sofa with a console and a laptop, I would take Rantecks and its infrared remote. None of them states a firmware window, so choose on cables and hub."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switches for 4K 60Hz",
+      "href": "/guide/best-kvm-switch-for-4k-60hz"
+    },
+    {
+      "title": "Best KVM Switches for Two Computers and One Monitor Under $50",
+      "href": "/guide/best-kvm-switch-for-two-computers-one-monitor-under-50"
+    },
+    {
+      "title": "Best KVM Switches for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41PO-8Fq8mL._SL500_.jpg"
+}

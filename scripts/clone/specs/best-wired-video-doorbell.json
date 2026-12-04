@@ -59,7 +59,7 @@
           "value": "0.27 pounds"
         }
       ],
-      "description": "The wired Nest Doorbell is the clearest example of what continuous power buys. It supports 24/7 streaming and continuous video recording, so the picture is always live and you can go back through a 3 hour snapshot history to see what you missed. A battery doorbell cannot offer either without wearing itself flat.\n\nThe 4:3 frame is the part that makes it good at a front door, since the aspect ratio shows a person head to toe and a package on the ground. HDR keeps a bright doorway readable, and person alerts tell a visitor from a thing, even if nobody rings. HD Talk and Listen carries a conversation, with prerecorded replies when you cannot answer.\n\nThe free tier stops at the short history. Package detection and smarter alerts need a Nest Aware subscription, sold separately, and the doorbell requires the Nest app, not the Google Home app, which catches buyers out. It suits a household already in the Nest app that wants a live feed and a short rewind, and it is the wrong pick for anyone who wants a long history on their own card.",
+      "description": "The wired Nest Doorbell is the clearest example of what continuous power buys. It supports 24/7 streaming and continuous video recording, so the picture is always live and you can go back through a 3 hour snapshot history to see what you missed. A battery doorbell cannot offer either without wearing itself flat.\n\nThe 4:3 frame is the part that makes it good at a front door, since the aspect ratio shows a person head to toe and a package on the ground. HDR keeps a bright doorway readable, and person alerts tell a visitor from a thing, even if nobody rings. HD Talk and Listen carries a conversation, with prerecorded replies when you cannot answer.\n\nThe free tier stops at the short history. Package detection and smarter alerts need a Nest Aware subscription, sold separately, and the doorbell requires the Nest app, not the Google Home app, which catches buyers out. A Nest household gets a live feed and a short rewind, while anyone who wants a long history on their own card should look at the Wyze or the Kasa.",
       "bestFor": "A Nest household that wants an always-live feed and a short rewind from the front door.",
       "pros": [
         "24/7 streaming means the picture is live the moment you open the app",
@@ -189,7 +189,7 @@
           "value": "0.77 pounds"
         }
       ],
-      "description": "Reolink's wired doorbell puts a lot of the continuous-power benefit into hardware you own. The 4:3 frame at 180 degrees gives the vertical field real height, and the maker says distortion correction and HDR are applied, which matters because a 180 degree lens bends at the edges. A 15 degree wedge kit helps aim it at the step.\n\nPower accepts 12 to 24 VAC at 50 or 60 Hz, or 24V DC, a wide window that suits an ageing supply. Dual band Wi-Fi covers a crowded home, and the Chime V2 in the box plugs into any socket with 10 tunes. Local storage with no subscription and AI detection with event-triggered spotlights add to the always-on case.\n\nThe record recommends pairing it with Reolink's own chime, NVR and accessories for full compatibility, which tells you it is happiest inside that ecosystem. A rich notification service is free to subscribe to, though its terms are not stated. At 0.77 pounds it is a hefty unit that wants a firm mount. It suits a home that wants local recording and an NVR, and it is not for anyone who wants Alexa or HomeKit routines.",
+      "description": "Reolink's wired doorbell puts a lot of the continuous-power benefit into hardware you own. The 4:3 frame at 180 degrees gives the vertical field real height, and the maker says distortion correction and HDR are applied, which matters because a 180 degree lens bends at the edges. A 15 degree wedge kit helps aim it at the step.\n\nPower accepts 12 to 24 VAC at 50 or 60 Hz, or 24V DC, a wide window that suits an ageing supply. Dual band Wi-Fi covers a crowded home, and the Chime V2 in the box plugs into any socket with 10 tunes. Local storage with no subscription and AI detection with event-triggered spotlights add to the always-on case.\n\nThe record recommends pairing it with Reolink's own chime, NVR and accessories for full compatibility, which tells you it is happiest inside that ecosystem. A rich notification service is free to subscribe to, though its terms are not stated. At 0.77 pounds it is a hefty unit that wants a firm mount. A home that wants local recording and an NVR is the target, and Alexa or HomeKit routines are not on offer.",
       "bestFor": "A home that wants local recording, a tall frame and a wide supply window without a plan.",
       "pros": [
         "4:3 frame at 180 degrees gives real vertical height with correction applied",
@@ -254,7 +254,7 @@
           "value": "Alexa and Google Assistant"
         }
       ],
-      "description": "The Kasa KD110 is the wired pick that states its requirement plainly: a 16 to 24V AC transformer with 10 VA minimum for continuous power, with no batteries and no recharging. It records continuously to a microSD card up to 256GB, noting that version 1 only supports 128GB, which turns always-on power into a full rolling record you own. The box includes a chime, a 15 degree wedge, jumpers for an existing chime and wire extensions.\n\nThe picture is 2K at 3MP with a 160 degree diagonal view, and infrared night vision reaches 30 feet. IP64 is a modest weather rating, which resists splashes better than a hose, so an exposed doorstep needs a sheltered position. Alexa and Google Assistant both work, and the doorbell can play video on a compatible display.\n\nA paid Kasa Care plan adds cloud history, though the free tier is a live view and the card. It suits a house that wants continuous recording with the least setup, and it is not for anyone who wants a diagonal angle proved tall, since the record gives no ratio. The card is not included, and the older version of the unit tops out at a smaller capacity.",
+      "description": "The Kasa KD110 is the wired pick that states its requirement plainly: a 16 to 24V AC transformer with 10 VA minimum for continuous power, with no batteries and no recharging. It records continuously to a microSD card up to 256GB, noting that version 1 only supports 128GB, which turns always-on power into a full rolling record you own. The box includes a chime, a 15 degree wedge, jumpers for an existing chime and wire extensions.\n\nThe picture is 2K at 3MP with a 160 degree diagonal view, and infrared night vision reaches 30 feet. IP64 is a modest weather rating, which resists splashes better than a hose, so an exposed doorstep needs a sheltered position. Alexa and Google Assistant both work, and the doorbell can play video on a compatible display.\n\nA paid Kasa Care plan adds cloud history, though the free tier is a live view and the card. Continuous recording with the least setup is what it does well, and a diagonal angle proved tall is not something the record can offer. The card is not included, and the older version of the unit tops out at a smaller capacity.",
       "bestFor": "A wired house that wants continuous recording to its own card and a chime in the box.",
       "pros": [
         "Records continuously to a card up to 256GB, so a full day is kept",
@@ -319,7 +319,7 @@
           "value": "Existing doorbell wiring and chime"
         }
       ],
-      "description": "Wyze offers the same always-on recording as the Kasa, with a better weather rating and a package monitor named in the title. The doorbell takes 16 to 24 VAC with a 10 VA minimum and records 24/7 to a microSD card sold separately, so the continuous-power benefit is a rolling day of footage on a card you control. For a front door that is the core reason to go wired.\n\nIP65 is a step above the Kasa's IP64, so a wet doorstep is better served here, and colour night vision with a starlight sensor holds the step readable at night. The 2K picture is described as head-to-toe, with no aspect ratio given, so the vertical coverage is a claim to test. Alexa and Google Assistant both work for voice checks.\n\nThe chime handling is the install detail to watch, since a mechanical chime may want a supplied kit fitted inside. There is no battery to ride out a dip, so a weak supply will reboot it, a point covered in our existing wiring guide. It is not for a house with no doorbell wiring, and not for anyone who wants cloud history without a plan.",
+      "description": "Wyze offers the same always-on recording as the Kasa, with a better weather rating and a package monitor named in the title. The doorbell takes 16 to 24 VAC with a 10 VA minimum and records 24/7 to a microSD card sold separately, so the continuous-power benefit is a rolling day of footage on a card you control. For a front door that is the core reason to go wired.\n\nIP65 is a step above the Kasa's IP64, so a wet doorstep is better served here, and colour night vision with a starlight sensor holds the step readable at night. The 2K picture is described as head-to-toe, with no aspect ratio given, so the vertical coverage is a claim to test. Alexa and Google Assistant both work for voice checks.\n\nThe chime handling is the install detail to watch, since a mechanical chime may want a supplied kit fitted inside. There is no battery to ride out a dip, so a weak supply will reboot it, a point covered in our existing wiring guide. A house with no doorbell wiring cannot use it, and cloud history without a plan is not part of the deal.",
       "bestFor": "A wired house that wants 24/7 card recording and a better weather rating at a modest outlay.",
       "pros": [
         "24/7 recording to a card keeps a rolling day of footage you own",
@@ -384,7 +384,7 @@
           "value": "Alexa"
         }
       ],
-      "description": "The Ring Wired Doorbell 2K Plus is the most house-proud pick, with four finishes to match a front door and Retinal 2K video. Hardwiring taps your existing doorbell system for power and convenience, so the doorbell is never flat and Low-Light Sight can hold true colour with only a little ambient light. In total darkness it falls back to black and white.\n\nThe zoom figure is inconsistent in the record, with up to 6x in the title and 4x in the feature text, so I would trust the lower number. Instant mobile alerts come from Motion Detection, and Alexa lets an Echo announce a visitor. The record gives no input voltage or aspect ratio, so the supply and the vertical field are both items to check.\n\nVideo Descriptions, which put a plain sentence in your notification, need a compatible Ring subscription and are not offered in Illinois. Scrolling back through history and the smarter alerts also sit behind a plan. It suits a Ring household that wants a wired unit to match a door, and it does not suit anyone who wants continuous local recording, since the record names none.",
+      "description": "The Ring Wired Doorbell 2K Plus is the most house-proud pick, with four finishes to match a front door and Retinal 2K video. Hardwiring taps your existing doorbell system for power and convenience, so the doorbell is never flat and Low-Light Sight can hold true colour with only a little ambient light. In total darkness it falls back to black and white.\n\nThe zoom figure is inconsistent in the record, with up to 6x in the title and 4x in the feature text, so I would trust the lower number. Instant mobile alerts come from Motion Detection, and Alexa lets an Echo announce a visitor. The record gives no input voltage or aspect ratio, so the supply and the vertical field are both items to check.\n\nVideo Descriptions, which put a plain sentence in your notification, need a compatible Ring subscription and are not offered in Illinois. Scrolling back through history and the smarter alerts also sit behind a plan. A Ring household wanting a wired unit to match the door will be pleased, though continuous local recording is nowhere in the record.",
       "bestFor": "A Ring household that wants a wired unit with a finish to match the door and good colour at night.",
       "pros": [
         "Four premium finishes let it match a painted or metal front door",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Hands-on with a real doorstep",
-      "description": "The team assessed the doorbells as people live with them: a night approach, a parcel on the step, a mid-day visitor and a rewind the next morning. The things that mattered were the retrieval, the night image and how the unit copes with its own supply. Where we hold no reading, the judgement rests on the stated figures."
+      "description": "We judged these by what happens the morning after: can you rewind to the minute a parcel arrived, does the doorbell stay online, does the footage belong to you. Retrieval, night image and how each unit copes with its own supply decided the order. Anything we could not read ourselves comes from the stated figures, and the text says which."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an opinion about always-on usefulness and not a bench figure. It credits continuous recording, local storage, PoE and a stated frame shape, and it takes marks off for plan walls and unstated electrical limits, drawing on the stated figures and the team's handling of the hardware. A high score here may still need a card."
+      "description": "This score is an opinion about always-on usefulness. Continuous recording, local storage, PoE and a stated frame shape raise it, plan walls and unstated electrical limits lower it, and both the team's handling and the published figures feed it. Nothing on a bench produced it."
     }
   ],
   "howToChoose": [
@@ -706,11 +706,27 @@
       "a": "On a sheltered porch, yes. The Kasa's IP64 resists splashes and not jets of water, so a fully exposed door in a storm country is better served by the Wyze's IP65. The Ring and Nest records here give no rating, so confirm the figure on the box before relying on them outside."
     },
     {
-      "q": "How long will these doorbells keep getting updates?",
-      "a": "No software support window is stated for any of the six, so none should be assumed. The hardware warranty is a separate matter and is not stated here either. A doorbell that records to its own card, like the Wyze or the Kasa, keeps working if a cloud service or an app changes."
+      "q": "Will a wired doorbell outlast its app?",
+      "a": "The wire will, the app may not, and the record states no support window for any of the six. The Wyze and the Kasa write to a card and keep recording through a service change. The Nest and both Rings lean on a subscription for their longer history, so they are the ones whose usefulness is tied to the maker's plans. A hardware warranty is a separate promise and is not given."
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best Video Doorbells for Existing Doorbell Wiring",
+      "href": "/guide/best-video-doorbell-with-existing-wiring"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    },
+    {
+      "title": "Best Video Doorbells for Homes Without a Chime",
+      "href": "/guide/best-video-doorbell-for-homes-without-a-chime"
+    },
+    {
+      "title": "Best Video Doorbells With Head-to-Toe View",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view"
+    },
     {
       "title": "Best Video Doorbells Without a Subscription",
       "href": "/guide/best-video-doorbell-without-subscription"

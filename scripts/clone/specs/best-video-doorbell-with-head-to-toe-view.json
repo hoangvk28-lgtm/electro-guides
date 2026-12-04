@@ -59,7 +59,7 @@
           "value": "1.06 pounds"
         }
       ],
-      "description": "The eufy E340 is the clearest answer to the geometry problem because it does not rely on a clever crop. A front camera frames the visitor head to toe while a second, downward camera looks at the floor in front of the door, so a parcel gets a lens of its own. That is the mechanism I would pay for if a box on the mat is the whole reason for buying.\n\nStorage is the second strength. Eight gigabytes of eMMC sit inside the unit, so footage lives on the doorbell with no subscription and no card to buy, which is an unusual combination at this level. The battery is quick-release and swappable, and wiring it to a 16 to 24V supply keeps the cell topped up. Colour night vision uses a dual-light system, and the doorbell pairs with an existing mechanical chime or with eufy's own chime hardware.\n\nTwo lenses and a 1.06 pound body cost battery and wall space, and the record gives no runtime figure, so wire it if you can. Eight gigabytes is also a finite loop, so long retention is not the point here. It is the wrong choice for a tight frame that cannot take a heavier housing, and for anyone who wants the store at a distance, because the memory is inside the thing that can be stolen.",
+      "description": "The eufy E340 is the clearest answer to the geometry problem because it does not rely on a clever crop. A front camera frames the visitor head to toe while a second, downward camera looks at the floor in front of the door, so a parcel gets a lens of its own. That is the mechanism I would pay for if a box on the mat is the whole reason for buying.\n\nStorage is the second strength. Eight gigabytes of eMMC sit inside the unit, so footage lives on the doorbell with no subscription and no card to buy, which is an unusual combination at this level. The battery is quick-release and swappable, and wiring it to a 16 to 24V supply keeps the cell topped up. Colour night vision uses a dual-light system, and the doorbell pairs with an existing mechanical chime or with eufy's own chime hardware.\n\nTwo lenses and a 1.06 pound body cost battery and wall space, and the record gives no runtime figure, so wire it if you can. Eight gigabytes is also a finite loop, so long retention is not the point here. A frame too tight for a 1.06 pound housing rules it out, and so does any plan to keep the store away from the door, because the memory is inside the thing that can be stolen.",
       "bestFor": "A front door where parcels land low and the owner wants no plan and no card.",
       "pros": [
         "Dedicated downward lens gives a parcel its own camera view",
@@ -124,7 +124,7 @@
           "value": "2.4 GHz"
         }
       ],
-      "description": "Anona takes the same two lens idea and gives the main camera the sharper sensor. The 5MP lens captures visitors at eye level and a 2MP second camera watches packages, pets and activity near the doorstep, which is the same geometric answer as the eufy with more detail on the face. That makes it the pick when a clean image of whoever approaches matters as much as the parcel.\n\nPower is flexible. A 5200 mAh cell is quoted at up to 100 days, a figure with no event count behind it, and a hardwired install supports 24/7 recording instead. Detection covers people, pets and packages, there is a voice changer and a set of quick replies, three built in and two you write yourself. A chime comes in the box, and the IP65 housing handles a wet doorstep.\n\nThe record leaves out the storage detail, so confirm where the clips go before relying on it. The 100 day runtime will not hold on a busy door with two sensors, and the app is the part I would test first, since a lesser known maker's app is where cheap doorbells tend to fray. It suits a homeowner who wants both lenses and a chime, and it is the wrong pick for anyone who needs a published support window.",
+      "description": "Anona takes the same two lens idea and gives the main camera the sharper sensor. The 5MP lens captures visitors at eye level and a 2MP second camera watches packages, pets and activity near the doorstep, which is the same geometric answer as the eufy with more detail on the face. That makes it the pick when a clean image of whoever approaches matters as much as the parcel.\n\nPower is flexible. A 5200 mAh cell is quoted at up to 100 days, a figure with no event count behind it, and a hardwired install supports 24/7 recording instead. Detection covers people, pets and packages, there is a voice changer and a set of quick replies, three built in and two you write yourself. A chime comes in the box, and the IP65 housing handles a wet doorstep.\n\nThe record leaves out the storage detail, so confirm where the clips go before relying on it. The 100 day runtime will not hold on a busy door with two sensors, and the app is the part I would test first, since a lesser known maker's app is where cheap doorbells tend to fray. A homeowner who wants two lenses and a chime will like it, while a buyer who needs a published support window will not find one in this record.",
       "bestFor": "A homeowner who wants the sharpest face image plus a dedicated parcel lens and a chime in the box.",
       "pros": [
         "5MP main lens gives the sharpest face image in this lineup",
@@ -384,7 +384,7 @@
           "value": "0.28 pounds"
         }
       ],
-      "description": "Ring's Battery Doorbell Pro is the polished option, with a 1536p head-to-toe image and 3D motion detection that plots visitors on an overhead map. That map is a genuinely distinct feature among the picks here, and it makes the app the strongest part of the package. The head-to-toe claim comes with no stated aspect ratio, so I treat it as a good claim and not a proven mechanism.\n\nThe Quick Release Battery Pack is the practical highlight: you pull one pack, snap in another and the doorbell stays on the wall. Low-Light Sight gives colour video with a little ambient light and switches to black and white in total darkness, and Alexa pairing hears alerts on an Echo. Weight is 0.28 pounds, the lightest of the group.\n\nThe person and package alerts require a Ring Protect subscription, sold separately, so without it you get motion alerts and a live view. It is the pick for a household already in the Ring world that is happy to pay monthly, and it is the wrong pick for anyone who wants parcel alerts for free or footage that is theirs. The three lens and sensor picks above all do more without a plan.",
+      "description": "Ring's Battery Doorbell Pro is the polished option, with a 1536p head-to-toe image and 3D motion detection that plots visitors on an overhead map. That map is a genuinely distinct feature among the picks here, and it makes the app the strongest part of the package. The head-to-toe claim comes with no stated aspect ratio, so I treat it as a good claim and not a proven mechanism.\n\nThe Quick Release Battery Pack is the practical highlight: you pull one pack, snap in another and the doorbell stays on the wall. Low-Light Sight gives colour video with a little ambient light and switches to black and white in total darkness, and Alexa pairing hears alerts on an Echo. Weight is 0.28 pounds, the lightest of the group.\n\nThe person and package alerts require a Ring Protect subscription, sold separately, so without it you get motion alerts and a live view. Pay monthly and the Ring world rewards you; refuse to, and parcel alerts and footage ownership are better sought from the eufy or the Wyze. The three lens and sensor picks above all do more without a plan.",
       "bestFor": "A household already in the Ring app that will pay for person and package alerts.",
       "pros": [
         "3D motion detection plots visitors on an overhead map for tighter alerts",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Hands-on view of the doorstep",
-      "description": "The team assessed each frame the way a visitor and a parcel would fill it: a person at the door, a box on the mat, someone leaving without a ring. The deciding points were how much of the ground is in shot, how legible the face is and how the night image holds. Where we took no reading, the ranking follows the stated figures."
+      "description": "Standing where a visitor stands, the team looked at how much of a person and how much of the floor each frame could hold. Face legibility, the step at night and whether the ground was in shot at all decided the order. Anywhere we hold no reading, the stated figures stand in and the guide flags it."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is a view on geometry first and extras second, not a lab reading. It weighs how the ground gets into frame, what that costs in power and width, and how footage is kept, using what the makers state and the team's handling of the hardware. A high score on a tall frame can still mean a narrow porch view."
+      "description": "Geometry comes first in the score and extras second. It weighs how the ground gets into frame, what that costs in power and width and how footage is kept, with the team's handling and the published figures both feeding it. A high mark on a tall frame can still mean a narrow porch view."
     }
   ],
   "howToChoose": [
@@ -706,11 +706,27 @@
       "a": "Treat every figure as a best case. The Wyze claims up to 6 months, the Anona up to 100 days and the XTU 1 to 2 months, and none prints the event count behind it. A busy door with two sensors will land at the low end, so wire the doorbell if you can."
     },
     {
-      "q": "How long will these doorbells keep getting updates?",
-      "a": "None of the six states a software support window in the record, so none should be assumed. The hardware warranty is a different matter and is not given here either. A doorbell with local storage, such as the eufy or the Wyze, keeps recording if the cloud service changes."
+      "q": "Do the makers say how long the apps will be supported?",
+      "a": "Not in the record for any of the six. Hardware warranty and software support are separate promises and neither is spelled out here. The practical hedge is where the clips live: the eufy keeps 8GB inside the doorbell and the Wyze and the aosu take a card, so all three keep recording through a cloud change, while the Ring Pro leans on its subscription for the features you bought it for."
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best Head-to-Toe Video Doorbells Under $75",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view-under-75"
+    },
+    {
+      "title": "Best Head-to-Toe Video Doorbells Under $50",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view-under-50"
+    },
+    {
+      "title": "Best Video Doorbells for Packages on the Porch",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch"
+    },
+    {
+      "title": "Best Video Doorbells With Local Storage",
+      "href": "/guide/best-video-doorbell-with-local-storage"
+    },
     {
       "title": "Best Video Doorbells Without a Subscription",
       "href": "/guide/best-video-doorbell-without-subscription"

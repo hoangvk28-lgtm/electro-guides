@@ -1,0 +1,728 @@
+{
+  "guideSlug": "best-av-receiver-for-5-1-setups",
+  "categorySlug": "audio-video",
+  "mainKeyword": "av receiver for 5.1 setups",
+  "guideTitle": "Best AV Receivers for 5.1 Setups (2026)",
+  "metaTitle": "Best AV Receivers for 5.1 Setups",
+  "metaDescription": "Six AV receivers for 5.1 speaker setups: what five channels and a sub output really need, power with its conditions, and which units decode Dolby and DTS.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A five point one setup is the most common home theatre layout there is, and it asks surprisingly little of a receiver. Five speakers, one subwoofer output and a decoder that can turn a Dolby or DTS soundtrack into five separate feeds. That is the whole job, and a great deal of what is sold to 5.1 buyers is therefore a matter of paying for channels, features and a headline wattage that the layout will never use.",
+    "The first thing to settle is whether the box in front of you is a receiver at all. A receiver decodes the soundtrack, switches the video and amplifies the result. A multichannel amplifier only amplifies, and it expects an external processor to do the rest. Several products sold under the heading 5.1 home theatre are of the second kind, with no HDMI and no decoding, and they will play a stereo signal across five speakers and nothing more. The label on the box rarely draws that line.",
+    "The second thing is power. A wattage figure tells you nothing without the impedance it was measured into, the number of channels driven at once and the distortion it was held to. A five channel receiver quoting its two channel number is a very different thing from one quoting all five driven, and a surprising amount of the category rests on that gap. This guide ranks six real receivers on what five channels actually need, and it says where the record leaves the conditions out."
+  ],
+  "expertTake": "Count the channels you will really use, which is five plus a sub output, and treat anything beyond that as spare. Then demand the three conditions behind any wattage: impedance, channels driven and distortion. Check that the unit has HDMI and decodes Dolby and DTS, which separates a receiver from an amplifier. Last, look at the HDMI generation and whether room correction is named, because those are what age first on a 5.1 box. Buy the receiver for the room you have today and the HDMI generation you will need in three years.",
+  "products": [
+    {
+      "asin": "B0CCQM6BNG",
+      "badge": "Best overall for 5.1",
+      "name": "Denon AVR-S670H 5.2 channel, 75W x 5, 8K and 4K120 HDMI",
+      "specs": [
+        "5.2 channel, 75W x 5",
+        "8K/60 and 4K/120 pass-through",
+        "VRR, ALLM and QFT",
+        "Dolby TrueHD, DTS Neo:6",
+        "HEOS, Wi-Fi, Bluetooth"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2, two subwoofer outputs"
+        },
+        {
+          "label": "Power",
+          "value": "75W x 5, impedance and distortion not stated"
+        },
+        {
+          "label": "HDMI",
+          "value": "8K/60 and 4K/120 pass-through, eARC"
+        },
+        {
+          "label": "Gaming",
+          "value": "VRR, ALLM, QFT"
+        },
+        {
+          "label": "Decoding",
+          "value": "Dolby TrueHD, Dolby Pro Logic II, DTS Neo:6"
+        },
+        {
+          "label": "Streaming",
+          "value": "HEOS, Wi-Fi, Bluetooth, Alexa"
+        },
+        {
+          "label": "Copy protection",
+          "value": "HDCP 2.3"
+        },
+        {
+          "label": "Weight",
+          "value": "20.69 pounds"
+        }
+      ],
+      "description": "This is the receiver I would buy for a 5.1 room that needs to last. It decodes Dolby TrueHD and Pro Logic II and upmixes with DTS Neo:6, so a stereo source can fill five speakers, and it passes 8K at 60Hz or 4K at 120Hz with VRR, ALLM and QFT stated as separate features. Two subwoofer outputs mean a second sub can join later without a new receiver.\n\nThe power rating is 75W across five channels, and the record leaves out the impedance, the channels driven and the distortion, so I read it as a marketing line and not a bench figure. That is worth saying because 5 x 75W is 375 watts of claimed output, and what matters for a small room is how it behaves at 6 or 8 ohms with all five working. Wi-Fi, Bluetooth, HEOS streaming, Alexa voice control and HDCP 2.3 round out the connections.\n\nThe cost is bulk. At 20.69 pounds it is the heaviest 5.1 unit here, and it needs cabinet clearance above the chassis because receivers run hot. It does not say how many of its HDMI inputs are the fast kind, so confirm before connecting a console and a PC. Anyone who wants Atmos height speakers will find the 5.2 layout stops short, and the Onkyo TX-NR6100 is the answer there.",
+      "bestFor": "A living room with five speakers and a sub, a console and a streaming habit, where the receiver has to last a decade.",
+      "pros": [
+        "Decodes Dolby TrueHD and upmixes with Pro Logic II and DTS Neo:6",
+        "Two subwoofer outputs let a second sub join the room later",
+        "8K/60 and 4K/120 pass-through with VRR, ALLM and QFT listed separately",
+        "HEOS and Wi-Fi streaming add multi-room music without extra boxes"
+      ],
+      "cons": [
+        "The 75W rating gives no impedance, channels driven or distortion figure",
+        "At 20.69 pounds it needs a roomy cabinet with clearance above it",
+        "The record does not say how many HDMI inputs carry full bandwidth"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0CCQM6BNG?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31fgy0ErSCL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0B9QF1L4K",
+      "badge": "Best for HDMI inputs counted",
+      "name": "Denon AVR-S570BT 5.2 channel, 70W x 5, four 8K HDMI inputs",
+      "specs": [
+        "5.2 channel, 70W x 5",
+        "Four HDMI 2.1 8K inputs",
+        "eARC up to 40 Gbps",
+        "VRR and QFT",
+        "310W power draw"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "70W x 5, conditions not stated"
+        },
+        {
+          "label": "HDMI",
+          "value": "Four HDMI 2.1 8K inputs, one output, eARC up to 40 Gbps"
+        },
+        {
+          "label": "Gaming",
+          "value": "VRR and QFT"
+        },
+        {
+          "label": "Video",
+          "value": "HDR, HLG, Dolby Vision, HDR10+"
+        },
+        {
+          "label": "Audio",
+          "value": "DTS-HD Master Audio, Dolby TrueHD"
+        },
+        {
+          "label": "Power draw",
+          "value": "310W, 0.1W standby"
+        },
+        {
+          "label": "Streaming",
+          "value": "Bluetooth only"
+        }
+      ],
+      "description": "The standout line on this record is that all four HDMI inputs are 8K capable and HDMI 2.1, which is the most honest count of fast ports in this guide. A buyer with a console, a PC and a streaming box can connect all three without working out which socket is the fast one. VRR and QFT are listed, and so are Dolby Vision and HDR10+ for the TV side.\n\nThe record also gives the wattage conditions away by accident. It states 70W across five channels and a power draw from the wall of 310 watts, and five times 70 is 350, which is more than the unit consumes, so the rating cannot describe all five channels driven at once. That is a useful piece of arithmetic for a buyer comparing it with a receiver that states more, and it says that this figure, like most, is a best case. The Denon AVR-S670H is 5 watts higher on paper and carries no better evidence.\n\nIt streams over Bluetooth only, with no Wi-Fi or HEOS, which is the compromise against the AVR-S670H, and it ships with an on-screen setup assistant and basic EQ settings but no named room correction. It is the pick for a smaller room where the HDMI count matters more than network features. Anyone who wants Wi-Fi streaming or two sub outputs should buy the S670H.",
+      "bestFor": "A small to mid-sized room with a console, a PC and a streamer where every input needs to be fast.",
+      "pros": [
+        "All four HDMI inputs are HDMI 2.1 8K capable, so no port is a trap",
+        "VRR, QFT, Dolby Vision and HDR10+ cover the gaming and HDR side",
+        "Power draw of 310W is stated, which lets you sanity-check the 70W rating",
+        "DTS-HD Master Audio and Dolby TrueHD decode lossless soundtracks"
+      ],
+      "cons": [
+        "Bluetooth only, so there is no Wi-Fi, AirPlay or HEOS multi-room",
+        "The 70W x 5 rating cannot be all channels driven at 310W draw",
+        "No named room correction system, only a setup assistant and EQ"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0B9QF1L4K?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31ICOIxBRVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D7RGK7YF",
+      "badge": "Best plain decoder",
+      "name": "JBL MA310 5.2 channel, 60W x 5, native Dolby and DTS decoding",
+      "specs": [
+        "5.2 channel, 60W x 5",
+        "Native 5-channel Dolby and DTS decoding",
+        "4 HDMI in, 1 out, ARC",
+        "Bluetooth 5.1",
+        "11.2 pounds"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "60W x 5, conditions not stated"
+        },
+        {
+          "label": "Decoding",
+          "value": "Native 5-channel Dolby and DTS"
+        },
+        {
+          "label": "HDMI",
+          "value": "Four inputs, one output, ARC"
+        },
+        {
+          "label": "Video",
+          "value": "4K, HDR support not detailed"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.1 with Low Energy"
+        },
+        {
+          "label": "Room correction",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "11.24 pounds"
+        }
+      ],
+      "description": "A short record that says the one thing a 5.1 buyer needs: native five channel decoding of Dolby and DTS, with four HDMI inputs and one output and ARC. That makes it a receiver and not an amplifier, which in this category is already a distinction worth stating. At 11.24 pounds it is light for the class and fits a shallow cabinet.\n\nThe weak points are the things left unsaid. Sixty watts across five channels is quoted without impedance or distortion, the 4K statement does not say whether HDR or 4K at 120Hz passes, and the ARC is plain ARC, so lossless Dolby TrueHD from the TV is not promised. No room correction is named, which on a 5.1 box is the feature that most changes the sound. Bluetooth 5.1 is the only wireless option.\n\nIt is the lightest and most plainly described of the real receivers, and the right choice for a bedroom or a small lounge with an existing TV and a modest speaker set. A buyer with a console that runs 4K at 120Hz should look at the Denon AVR-S570BT, whose HDMI ports state the generation. Anyone who wants calibration should pick the Yamaha RX-V385, which names YPAO.",
+      "bestFor": "A bedroom or small lounge with a TV, a streaming box and five modest speakers.",
+      "pros": [
+        "States native Dolby and DTS decoding, so it is a receiver and not an amplifier",
+        "At 11.24 pounds it fits a shallow cabinet or a bedroom shelf",
+        "Four HDMI inputs and ARC cover a TV, a console and a streamer",
+        "Bluetooth 5.1 with Low Energy keeps the wireless side simple"
+      ],
+      "cons": [
+        "60W x 5 gives no impedance, channels driven or distortion figure",
+        "Plain ARC and no stated HDR or 4K120 pass-through for new consoles",
+        "No room correction is named, so setup is by ear and tape measure"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0D7RGK7YF?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21e9H3AlyaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07BNXXJKB",
+      "badge": "Best named room correction",
+      "name": "Yamaha RX-V385 5.1 channel, 4K HDR, YPAO, HDMI 4 in 1 out",
+      "specs": [
+        "5.1 channel",
+        "YPAO auto-calibration",
+        "4 HDMI in, 1 out",
+        "4K, HDR10, Dolby Vision, HLG",
+        "Audio delay 0 to 500ms"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.1"
+        },
+        {
+          "label": "Power",
+          "value": "Not stated"
+        },
+        {
+          "label": "Room correction",
+          "value": "YPAO auto-calibration"
+        },
+        {
+          "label": "HDMI",
+          "value": "Four inputs, one output, HDCP 2.2, CEC"
+        },
+        {
+          "label": "Video",
+          "value": "4K, HDR10, Dolby Vision, HLG, BT.2020"
+        },
+        {
+          "label": "Audio delay",
+          "value": "0 to 500ms"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Weight",
+          "value": "16.3 pounds"
+        }
+      ],
+      "description": "YPAO is the reason this one earns a place: a named auto-calibration system that measures your room with a microphone and sets levels and distances, which on a 5.1 box fixes the most common faults, a loud centre and mistimed surrounds. The audio delay range of 0 to 500ms is also stated, a useful figure when a projector or TV lags behind the sound.\n\nThe record contradicts itself on HDMI, calling the ports HDMI 2.1 and then pairing them with HDCP 2.2 and a 4K-only description, which does not match, so I treat the 2.1 label as unproven and the sockets as the 4K60 kind. It states HDR10, Dolby Vision and HLG support, four inputs and one output, and HDMI CEC. No wattage is given, which makes it impossible to rank on power, and Bluetooth is the only wireless.\n\nAt 16.3 pounds it is mid-weight, and it is the oldest design in the guide, so check the model year. Against the JBL MA310 it adds calibration and costs 5 pounds; against the Denon AVR-S570BT it gives up the 8K ports and the stated gaming features. A buyer with a current console should step up, while a buyer with a Blu-ray player and a 4K TV gets what they need.",
+      "bestFor": "A living room with a 4K TV and a Blu-ray player where calibration matters and gaming does not.",
+      "pros": [
+        "YPAO is a named auto-calibration system, rare among cheaper receivers",
+        "A stated 0 to 500ms audio delay fixes lip-sync with a slow display",
+        "HDR10, Dolby Vision and HLG are listed for the video side",
+        "HDMI CEC lets one TV remote handle volume and power for the whole stack"
+      ],
+      "cons": [
+        "The HDMI 2.1 label sits against a 4K-only description, so it is unproven",
+        "No power figure is stated, so it cannot be ranked on wattage",
+        "Bluetooth is the only wireless, and 4K at 120Hz is not promised"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B07BNXXJKB?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31kGJ2iLkJL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0141JVEHS",
+      "badge": "Best for an older 4K TV",
+      "name": "Pioneer VSX-530-K 5.1 channel, Dolby TrueHD, 4K/60p, Bluetooth",
+      "specs": [
+        "5.1 channel",
+        "Dolby TrueHD",
+        "4K/60p pass-through, 4:2:0",
+        "HDCP 2.2",
+        "Bluetooth with aptX"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.1"
+        },
+        {
+          "label": "Power",
+          "value": "Not stated"
+        },
+        {
+          "label": "Decoding",
+          "value": "Dolby TrueHD"
+        },
+        {
+          "label": "HDMI",
+          "value": "4K/60p/4:2:0 pass-through, HDCP 2.2"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth with aptX"
+        },
+        {
+          "label": "Setup",
+          "value": "Simplified connection and setup"
+        },
+        {
+          "label": "Room correction",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "18.25 pounds"
+        }
+      ],
+      "description": "The record is short and the one number in it is a warning: 4K/60p at 4:2:0, which is the reduced chroma format that older HDMI ports used to fit 4K60 down the cable. That is fine for most films and streaming, and it rules out the full-quality signals a modern console or PC can send, so this is a receiver for an older 4K TV and a Blu-ray player and not for a gaming setup. It does not state HDR or Dolby Vision at all.\n\nWhat it states well is the audio: Dolby TrueHD decoding and Bluetooth with aptX, a codec that carries better quality than plain Bluetooth to a phone that supports it. At 18.25 pounds it is heavier than the JBL and Yamaha pair, no power figure is printed, and no room correction is named. It is the cheapest honest route to a decoded 5.1 soundtrack with a 4K pass-through.\n\nI would choose it only if the display is an older 4K set that cannot take better, and if the speakers are modest. A buyer with a PS5 or an Xbox Series X should skip it for the Denon AVR-S570BT, and anyone who wants calibration should pick the Yamaha RX-V385. The model is older than most of the field, so check that the unit you receive has current firmware.",
+      "bestFor": "A 5.1 system for a Blu-ray player and an older 4K TV, with no gaming console in the chain.",
+      "pros": [
+        "Dolby TrueHD decoding is stated, so lossless Blu-ray audio works",
+        "Bluetooth with aptX carries better quality to a supporting phone",
+        "HDCP 2.2 and 4K/60p pass-through cover a standard 4K TV",
+        "Simplified connection and setup suit a first receiver for a beginner"
+      ],
+      "cons": [
+        "4:2:0 chroma at 4K60 rules out full-quality console and PC signals",
+        "No HDR, Dolby Vision, power figure or room correction is named",
+        "It is the oldest design here, and 18.25 pounds is heavy for its features"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0141JVEHS?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41b77BQXkgL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09LH9XZJ5",
+      "badge": "Best if you may add height speakers",
+      "name": "Onkyo TX-NR6100 7.2 channel, 210W per channel, THX Select",
+      "specs": [
+        "7.2 channel, 210 W per channel",
+        "5.2.2 Atmos and DTS:X",
+        "Three HDMI 2.1 40 Gbps inputs",
+        "THX Select certified",
+        "Discrete Zone 2 audio and video"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "7.2, plays 5.2.2 with Atmos"
+        },
+        {
+          "label": "Power",
+          "value": "210 W per channel, conditions not stated"
+        },
+        {
+          "label": "HDMI",
+          "value": "8K with HDMI 2.1 40 Gbps on three inputs"
+        },
+        {
+          "label": "Immersive audio",
+          "value": "Dolby Atmos and DTS:X"
+        },
+        {
+          "label": "Certification",
+          "value": "THX Select"
+        },
+        {
+          "label": "Zone 2",
+          "value": "Discrete audio and video"
+        },
+        {
+          "label": "Network",
+          "value": "Network AV receiver"
+        },
+        {
+          "label": "Weight",
+          "value": "22.93 pounds"
+        }
+      ],
+      "description": "This is the overbuy, and I list it because it shows what a 5.1 buyer pays for channels they do not use. Seven amplified channels, 210W each in the maker's words, Atmos at 5.2.2 and a discrete Zone 2 are a great deal of receiver for a layout that stops at five speakers, though the two spare channels are the only route to height speakers later without replacing the box.\n\nThe 210 W per channel figure comes with no impedance, channel count or distortion beside it, and a seven channel receiver at that weight cannot deliver it with all channels driven, so I read it as the best case. THX Select is a certification named in the record, and it describes a performance threshold for rooms up to a stated size and not a guarantee of a sound. Three HDMI 2.1 inputs at 40 Gbps are stated, which is a specific count of fast ports.\n\nAt 22.93 pounds it is the heaviest unit here and needs the most cabinet. A buyer who is sure of five speakers should take the Denon AVR-S670H for less weight and more streaming, and one who might add heights next year gets real value here. Anyone with a small room will find a seven channel amplifier idling most of the time.",
+      "bestFor": "A 5.1 room that may grow to 5.1.2 or 5.2.2 within a few years and has the cabinet for a heavy receiver.",
+      "pros": [
+        "Two spare amplified channels allow Atmos height speakers later",
+        "THX Select certification and three HDMI 2.1 inputs are both named",
+        "Discrete Zone 2 for audio and video is stated outright in the record",
+        "210 W per channel leaves headroom for demanding speakers"
+      ],
+      "cons": [
+        "The 210 W figure has no impedance, channels driven or distortion",
+        "At 22.93 pounds it is the heaviest and needs a deep, ventilated cabinet",
+        "A 5.1 buyer pays for two channels that they may never use"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B09LH9XZJ5?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31aHQG8L0HL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Receiver or amplifier",
+      "explanation": "A receiver decodes Dolby and DTS, switches HDMI and amplifies. An amplifier only amplifies. The JBL MA310 states native five channel Dolby and DTS decoding, the Pioneer VSX-530-K and Denon AVR-S670H state Dolby TrueHD, and all six picks here have HDMI. Several 5.1 amplifiers sold nearby have no HDMI and no decoding at all, such as one that says in its own text there is no HDMI input or Dolby decoding. That unit plays stereo across five speakers. Check for the word decoding before you buy."
+    },
+    {
+      "criterion": "What five channels need",
+      "explanation": "A 5.1 layout drives five speakers and sends one low-frequency feed to a powered sub, so a 5.2 receiver such as the Denon AVR-S570BT has one spare sub output and no spare speaker channel. A 7.2 receiver such as the Onkyo TX-NR6100 has two spare speaker channels. Paying for those only makes sense if height speakers or a second zone are coming, and that is a budget question and not a sound-quality one."
+    },
+    {
+      "criterion": "Power with its conditions",
+      "explanation": "A watts-per-channel figure needs the impedance, the number of channels driven and the distortion. The Denon AVR-S570BT states 70W x 5 and a 310W draw, which shows the rating cannot be all five driven, since 5 x 70 is 350. The Denon AVR-S670H states 75W x 5, the JBL MA310 60W x 5, the Onkyo TX-NR6100 210 W per channel, and none gives its conditions. The Yamaha RX-V385 and Pioneer VSX-530-K state no power at all."
+    },
+    {
+      "criterion": "HDMI generation and fast inputs",
+      "explanation": "Count inputs that carry the full signal, not sockets. The Denon AVR-S570BT states four HDMI 2.1 8K inputs and the Onkyo TX-NR6100 three at 40 Gbps. The Denon AVR-S670H states 8K/60 and 4K/120 pass-through without a count, the JBL MA310 and Yamaha RX-V385 state 4K only, and the Pioneer VSX-530-K passes 4K60 at 4:2:0. A console at 4K and 120Hz needs the first three."
+    },
+    {
+      "criterion": "Named room correction",
+      "explanation": "Room correction measures the room and sets levels, distances and equalisation. The Yamaha RX-V385 names YPAO, and the Denon AVR-S570BT mentions an on-screen setup assistant with EQ settings, while the others name none. On a 5.1 system correction fixes a loud centre and mistimed surrounds more than any extra wattage does. Without it, use a tape measure and a free phone app."
+    },
+    {
+      "criterion": "Streaming and network features",
+      "explanation": "The Denon AVR-S670H offers HEOS, Wi-Fi, Bluetooth and Alexa, the Onkyo TX-NR6100 is a network receiver, and the Denon AVR-S570BT, JBL MA310, Yamaha RX-V385 and Pioneer VSX-530-K are Bluetooth only. A network receiver gets feature updates for a few years, but no maker here prints a software support window, and the warranty is a separate hardware matter. Of the six picks, only 2 offer anything beyond Bluetooth, so for most buyers the choice is simpler than the feature lists suggest. If you stream music from a phone, Bluetooth is enough, and if you want multi-room playback, the Denon AVR-S670H is the one to choose."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Receiver or amplifier first",
+      "description": "The axis for this guide is what 5.1 actually needs, so each record was read first for decoding and HDMI, which separates a receiver from an amplifier. All six picks qualified, and a 5.1 home theatre amplifier in the same search with no HDMI and no decoding was kept out of the lineup entirely."
+    },
+    {
+      "title": "Power read with its conditions",
+      "description": "Each wattage was checked for impedance, channels driven and distortion. The Denon AVR-S570BT's 310W draw against a 5 x 70W rating gave a rare cross-check, and the others printed none of the three conditions. We evaluated power as a line to be discounted, since none of these records supports a fair comparison."
+    },
+    {
+      "title": "Spare channels counted",
+      "description": "We counted amplified channels beyond five and sub outputs beyond one for each pick, so the Onkyo TX-NR6100's two spare channels were credited for future height speakers and debited for paying for them now. The team's view is that a 5.1 room should buy for the layout it has."
+    },
+    {
+      "title": "HDMI and calibration as ageing features",
+      "description": "HDMI generation and named room correction were scored as the features that age first. The Denon AVR-S570BT's four stated 8K ports and the Yamaha RX-V385's YPAO led their axes, and the Pioneer VSX-530-K's 4:2:0 ceiling cost it. Software support windows were not credited because none is printed."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is an editorial ordering from what each maker states about decoding, HDMI, power conditions, calibration and ownership. It is not a bench result, and the weights lean on decoding and HDMI before wattage. A record that prints less is scored on less."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the layout you actually have",
+      "intro": "Count your speakers, then decide whether you want room to grow before you pick a channel count.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Five speakers, a console and a PC",
+            "Several fast HDMI inputs",
+            "Denon AVR-S570BT"
+          ],
+          [
+            "Five speakers, streaming and a long-lived box",
+            "Network features and a second sub output",
+            "Denon AVR-S670H"
+          ],
+          [
+            "Five modest speakers, a TV and a Blu-ray player",
+            "Native decoding in a light box",
+            "JBL MA310"
+          ],
+          [
+            "Five speakers in an untreated room",
+            "A named calibration system",
+            "Yamaha RX-V385"
+          ],
+          [
+            "Five speakers now, heights later",
+            "Two spare amplified channels",
+            "Onkyo TX-NR6100"
+          ]
+        ]
+      },
+      "note": "If you are sure you will never add a speaker, the spare channels on a seven channel receiver are money spent on idle amplifiers."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "These are the usual disappointments on a 5.1 system, with the mechanism behind each.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Dialogue is too quiet",
+            "An uncalibrated centre level",
+            "Yamaha RX-V385 with YPAO"
+          ],
+          [
+            "Console drops below 4K 120Hz",
+            "A port that is not full bandwidth",
+            "Denon AVR-S570BT"
+          ],
+          [
+            "TV audio comes out of two speakers only",
+            "No Dolby or DTS decoding in the chain",
+            "JBL MA310"
+          ],
+          [
+            "Picture loses colour on a new console",
+            "A 4:2:0 chroma limit at 4K60",
+            "Denon AVR-S670H"
+          ],
+          [
+            "Sound is thin at volume",
+            "A wattage rating with no conditions",
+            "Onkyo TX-NR6100"
+          ]
+        ]
+      },
+      "note": "Thin sound at volume is more often a sensitivity or impedance issue than a wattage one."
+    },
+    {
+      "subheading": "Five channels against seven",
+      "intro": "The most common 5.1 overspend is on channels the layout cannot use.",
+      "cards": [
+        {
+          "label": "Five channels, 5.2",
+          "text": "The Denon AVR-S670H and Denon AVR-S570BT drive five speakers and offer two sub outputs. They suit a room that will stay at 5.1."
+        },
+        {
+          "label": "Five channels, no sub detail",
+          "text": "The JBL MA310, Yamaha RX-V385 and Pioneer VSX-530-K are five-channel boxes with simpler layouts. They suit a modest room and say less about sub outputs."
+        },
+        {
+          "label": "Seven channels",
+          "text": "The Onkyo TX-NR6100 offers two spare amplified channels for Atmos height speakers or a second zone, at the price of weight and cabinet space."
+        },
+        {
+          "label": "Zone 2 borrowing",
+          "text": "A second zone on a seven channel receiver usually takes channels from the main room, so the Onkyo TX-NR6100's discrete Zone 2 is the exception worth knowing."
+        }
+      ]
+    },
+    {
+      "subheading": "Reading a power figure properly",
+      "intro": "A wattage number needs three conditions. Here is what each record gives.",
+      "table": {
+        "headers": [
+          "Receiver",
+          "Stated power",
+          "Conditions given"
+        ],
+        "rows": [
+          [
+            "Denon AVR-S570BT",
+            "70W x 5, 310W draw",
+            "None, but the draw shows it is not all channels"
+          ],
+          [
+            "Denon AVR-S670H",
+            "75W x 5",
+            "None"
+          ],
+          [
+            "JBL MA310",
+            "60W x 5",
+            "None"
+          ],
+          [
+            "Onkyo TX-NR6100",
+            "210 W per channel",
+            "None"
+          ],
+          [
+            "Yamaha RX-V385 and Pioneer VSX-530-K",
+            "Not stated",
+            "Not applicable"
+          ]
+        ]
+      },
+      "note": "The only cross-check available is the Denon AVR-S570BT's wall draw, which caps what it can deliver."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Cheaper picks give up channels, HDMI generation or paperwork. These are the specifics.",
+      "cards": [
+        {
+          "label": "HDMI generation",
+          "text": "The JBL MA310 and Yamaha RX-V385 state 4K only, and the Pioneer VSX-530-K stops at 4:2:0. The Denon AVR-S570BT keeps the fast ports."
+        },
+        {
+          "label": "Streaming",
+          "text": "The Denon AVR-S570BT drops HEOS and Wi-Fi, which the Denon AVR-S670H keeps."
+        },
+        {
+          "label": "Calibration",
+          "text": "Only the Yamaha RX-V385 names a system, so the cheaper JBL MA310 and Pioneer VSX-530-K are set by ear."
+        },
+        {
+          "label": "Weight and power",
+          "text": "The lighter JBL MA310 at 11.24 pounds gives up wattage headroom against the 22.93 pound Onkyo TX-NR6100."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "75W x 5",
+      "meaning": "The Denon AVR-S670H gives a per-channel figure for five channels with no impedance or distortion. It tells you a class of unit and not a power you can count on.",
+      "watchFor": "A rating that cannot be reconciled with the wall draw."
+    },
+    {
+      "spec": "5.2 channel",
+      "meaning": "Five amplified speaker channels and two sub preamp outputs, as on the Denon AVR-S570BT. The 2 is outputs, not included subwoofers.",
+      "watchFor": "A 5.2 label read as five speakers plus two subs in the box."
+    },
+    {
+      "spec": "Native 5-channel decoding of Dolby and DTS",
+      "meaning": "The JBL MA310 turns a soundtrack into five separate feeds itself. An amplifier without this would pass stereo only.",
+      "watchFor": "5.1 on a box with no HDMI and no decoding named."
+    },
+    {
+      "spec": "HDMI 2.1 40 Gbps",
+      "meaning": "The Onkyo TX-NR6100 states this on three inputs, enough for 4K/120. It is below the standard's 48 Gbps ceiling.",
+      "watchFor": "An HDMI 2.1 label with no count of which inputs carry it."
+    },
+    {
+      "spec": "4K/60p/4:2:0",
+      "meaning": "The Pioneer VSX-530-K passes 4K at 60Hz with reduced colour data. It suits films, and it limits a console.",
+      "watchFor": "A 4K label with no chroma format printed."
+    },
+    {
+      "spec": "YPAO",
+      "meaning": "The Yamaha RX-V385 measures the room with a microphone and sets levels, distances and equalisation.",
+      "watchFor": "Room correction named with no word on the bands or seats it covers."
+    },
+    {
+      "spec": "THX Select",
+      "meaning": "A certification on the Onkyo TX-NR6100 for rooms up to a stated size. It describes a performance threshold, not a sound.",
+      "watchFor": "THX claimed with no tier named."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Leave clearance above the chassis",
+      "interval": "At installation",
+      "why": "The 22.93 pound Onkyo TX-NR6100 and 20.69 pound Denon AVR-S670H run hot, and a closed cabinet cuts their life."
+    },
+    {
+      "task": "Update the firmware",
+      "interval": "Twice a year",
+      "why": "HDMI handshakes with new TVs and consoles are fixed in firmware, and the Denon AVR-S570BT's stated 8K ports depend on it."
+    },
+    {
+      "task": "Rerun room correction after moving a speaker",
+      "interval": "Whenever a speaker moves",
+      "why": "The Yamaha RX-V385's YPAO measurement is only as good as the layout it measured, and a moved sub changes the bass."
+    },
+    {
+      "task": "Check speaker terminals and cables",
+      "interval": "Every year",
+      "why": "A loose strand at a Denon AVR-S670H terminal can short two channels and trigger protection, which looks like a dead receiver."
+    },
+    {
+      "task": "Retest an HDMI input after a TV update",
+      "interval": "After each TV firmware update",
+      "why": "A handshake failure after a TV update is the classic receiver fault, and the Pioneer VSX-530-K, as an older design, is the likeliest to need a power cycle."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a 7.2 receiver for a 5.1 system?",
+      "a": "No. A 5.2 receiver such as the Denon AVR-S670H drives all five speakers and has two sub outputs. A 7.2 receiver only pays off if you will add height speakers or a second zone. The Onkyo TX-NR6100 is the one to consider if that is likely within a few years. Whatever you choose, count the speakers you own before you count the channels you could buy."
+    },
+    {
+      "q": "Is a 5.1 amplifier the same as a 5.1 receiver?",
+      "a": "No. An amplifier only amplifies, and many sold as 5.1 have no HDMI and no Dolby decoding. A receiver decodes the soundtrack and switches video. The JBL MA310 states native decoding, which is the phrase to look for."
+    },
+    {
+      "q": "How many watts do I need?",
+      "a": "Less than you think for a small room, and more than the headline suggests for a large one. Check the conditions: impedance, channels driven and distortion. The Denon AVR-S570BT's 70W x 5 against a 310W draw shows that a five channel rating is a best case, so judge on speaker sensitivity too. Ask for the figure at 8 ohms with all channels driven if you can find it."
+    },
+    {
+      "q": "Which is best for a console?",
+      "a": "The Denon AVR-S570BT, which states four HDMI 2.1 8K inputs with VRR and QFT. The Denon AVR-S670H also states 4K/120 pass-through. The Pioneer VSX-530-K's 4:2:0 limit rules it out for a modern console."
+    },
+    {
+      "q": "Does room correction matter?",
+      "a": "A great deal on 5.1. The Yamaha RX-V385 names YPAO, which sets the centre level and speaker distances automatically. Without it you set them by hand, which is possible but slow. No record here states how many seats or bands its correction covers."
+    },
+    {
+      "q": "How long will the receiver be supported?",
+      "a": "No maker here prints a software support window, and the warranty is a separate matter. The network units, the Denon AVR-S670H and Onkyo TX-NR6100, receive firmware updates, while the Bluetooth-only boxes have less to update. Buy for the HDMI generation you need now. A receiver that is two generations behind on HDMI is the usual reason a buyer replaces one early."
+    },
+    {
+      "q": "Can I use a 5.1 receiver with Atmos?",
+      "a": "Not without extra channels. A 5.2 receiver cannot add height speakers, and the Onkyo TX-NR6100 can play 5.2.2. Virtual height processing, where offered, is a software effect on the existing speakers and not the same as real height channels."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best AV Receivers for 4K 120Hz",
+      "href": "/guide/best-av-receiver-for-4k-120hz-passthrough"
+    },
+    {
+      "title": "Best 4K Projectors for Low Ceilings",
+      "href": "/guide/best-4k-projector-for-low-ceilings"
+    },
+    {
+      "title": "Best 4K Projectors for Gaming with Low Input Lag",
+      "href": "/guide/best-4k-projector-for-gaming-with-low-input-lag"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31fgy0ErSCL._SL500_.jpg"
+}

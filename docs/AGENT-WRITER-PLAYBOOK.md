@@ -129,6 +129,44 @@ per writer, same as section 3.
   39's writer A simply missed a slug on its own list. Diff the finished slugs
   against the list file before registering. Do not take "done" on faith.
 
+## 3b. Stage A is where this site's rounds actually go wrong
+
+Waves 1 to 3 produced four junk-filter bugs and one plan bug, and not one of
+them was a writing problem. CLAUDE.md section 4c holds the full account. The
+coordinator's checklist that came out of it, in order:
+
+1. **Before fetching a wave with a new product type**, expand the product
+   class's literal name and grep `junk.mjs` for each word. KVM is a keyboard
+   switch; a surge protector is a power strip. A hit is a bug, and the fix is a
+   `junkProfile` added before the fetch rather than after.
+2. **Read the generator's `clusters split across waves` line.** It should name
+   only frozen-prefix artefacts. Where a split survives, brief the second
+   writer on which guide owns which mechanism.
+3. **Never `compact.mjs --all` while writers are running.** It rewrites the
+   files they are reading. Compact the new wave's slugs by name.
+4. **Print drop reasons on every pool of a new category**, not just the thin
+   ones. A uniformly wrong pool looks uniformly healthy: one wave's projector
+   pools held a normal 100 items of which nineteen were galaxy night lights.
+5. **If a pool is contaminated, suspect the keyword before the market.** A
+   light-shaped keyword returns lights. Re-run `search.mjs` with keywords
+   written around the product class you want.
+6. **Write down what the filter cannot decide**, and put it in the cluster's
+   research file and the writer's axes brief. Loosening a phrase to rescue a
+   class always lets its lookalike back in.
+
+## 3c. The axes brief, which is now a required artefact
+
+Each writer gets `scripts/clone/axes-b<N>-<x>.md` alongside its list, written
+by the coordinator before spawning. One entry per slug naming the figure that
+guide ranks on, plus the cluster's spec traps and the lineups of any published
+sibling. It exists because a wave of 18 guides from one product pool will
+otherwise converge, and because the writer cannot see the published set.
+
+An axes entry says three things: the axis this guide owns, which argument
+belongs to a sibling and must not be rebuilt here, and who the guide's picks
+do not suit. Write the deepest treatment of a shared mechanism into ONE named
+guide and tell the others to cite it.
+
 ## 4. The lean brief (the biggest saving)
 `docs/BEST-GUIDE-BRIEF-LEAN.md` holds every rule a writer needs. Writers read
 only that file, never `CLAUDE.md`.

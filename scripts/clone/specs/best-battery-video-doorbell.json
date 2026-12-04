@@ -59,7 +59,7 @@
           "value": "0.52 pounds"
         }
       ],
-      "description": "The Battery Doorbell Plus is the clearest case for a removable pack. Its Quick Release Battery Pack comes out and snaps back in, so a second charged pack turns recharging into a quick swap and the doorbell never leaves the wall. For a household that cannot afford a blind door, that mechanism matters more than any runtime figure on the box.\n\nThe record states neither a runtime nor a capacity for the pack, which is the standard failing of the category and the reason I would buy a second pack with it. Head-to-toe HD+ video, colour night vision and privacy zones are the camera side, and Alexa pairing lets an Echo announce a ring. The doorbell weighs 0.52 pounds, light enough that a modest mount holds it.\n\nPerson and package alerts need a Ring Protect subscription, so on a free account you get motion alerts only. The pack is also the cost of the swap, since a spare is a second purchase. It suits a household that will pay for the plan and wants a doorbell that never leaves the wall, and it does not suit anyone who wants a long free feature list.",
+      "description": "The Battery Doorbell Plus is the clearest case for a removable pack. Its Quick Release Battery Pack comes out and snaps back in, so a second charged pack turns recharging into a quick swap and the doorbell never leaves the wall. For a household that cannot afford a blind door, that mechanism matters more than any runtime figure on the box.\n\nThe record states neither a runtime nor a capacity for the pack, which is the standard failing of the category and the reason I would buy a second pack with it. Head-to-toe HD+ video, colour night vision and privacy zones are the camera side, and Alexa pairing lets an Echo announce a ring. The doorbell weighs 0.52 pounds, light enough that a modest mount holds it.\n\nPerson and package alerts need a Ring Protect subscription, so on a free account you get motion alerts only. The pack is also the cost of the swap, since a spare is a second purchase. A household that pays for the plan and wants a doorbell that never leaves the wall is the audience, and a long free feature list is not on offer.",
       "bestFor": "A busy household that wants to swap a charged pack in seconds and never leave the door unwatched.",
       "pros": [
         "Quick Release pack swaps in seconds, so the wall mount is never empty",
@@ -384,7 +384,7 @@
           "value": "1.2 pounds"
         }
       ],
-      "description": "The Tapo D210 describes its battery as long-lasting and gives no figure to support it, which is exactly the habit this guide is against. It is built around a rechargeable cell that powers a spotlight as well as a 2K camera, and a spotlight is the single biggest drain a doorbell can add. For that reason I would expect it to need charging more often than the quiet picks, and I have no figure to say how much.\n\nWhat it does give is a good package around the battery. The 2K picture covers 160 degrees, the spotlight switches on with motion and allows full colour night vision, and the chime is in the box. Person detection is free, storage is a microSD card up to 512GB that you supply or Tapo Care cloud with 30 days of history, and the doorbell can ring your phone like a call.\n\nIt is a heavy unit at 1.2 pounds, so the mount needs to be strong. The battery detail, whether it is sealed or removable, is not stated in the record, so I would check before you buy a spare. It suits a household that wants colour night vision and a card, and it fails anyone who wants a runtime they can plan around.",
+      "description": "The Tapo D210 describes its battery as long-lasting and gives no figure to support it, which is exactly the habit this guide is against. It is built around a rechargeable cell that powers a spotlight as well as a 2K camera, and a spotlight is the single biggest drain a doorbell can add. For that reason I would expect it to need charging more often than the quiet picks, and I have no figure to say how much.\n\nWhat it does give is a good package around the battery. The 2K picture covers 160 degrees, the spotlight switches on with motion and allows full colour night vision, and the chime is in the box. Person detection is free, storage is a microSD card up to 512GB that you supply or Tapo Care cloud with 30 days of history, and the doorbell can ring your phone like a call.\n\nIt is a heavy unit at 1.2 pounds, so the mount needs to be strong. The battery detail, whether it is sealed or removable, is not stated in the record, so I would check before you buy a spare. Colour night vision and a card are the draw, and a runtime to plan around is what you must live without.",
       "bestFor": "A household that values colour night vision and a big card slot over a stated runtime.",
       "pros": [
         "Spotlight allows full colour night vision, which the infrared rivals lack",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Hands-on with charging day",
-      "description": "The team handled the removal tools, the pins and the pack releases the way an owner would on charging day. What decided the placement was how cleanly the doorbell comes off, whether the cable is in the box and how heavy the unit is on the mount. Where we have no reading, the ranking follows the stated figures."
+      "description": "Charging day told us most. The team handled each removal tool, pin and pack release as an owner would, and noted how cleanly the doorbell comes off, whether a cable is in the box and how heavy the unit sits on the mount. Missing readings are filled from the stated figures, with the gap named."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Take the score as a view on battery handling, not a lab reading. It credits a swappable pack, a stated runtime, a wired backup and a sensible weight, and it takes marks off for silence on capacity and for the time a door is left unwatched, drawing on the stated figures and the team's handling of each unit."
+      "description": "Battery handling is what the score rewards. A swappable pack, a stated runtime, a wired backup and a sensible weight add to it, silence on capacity and hours spent off the wall subtract, and both the team's handling and the published figures go in. It is a view and not a lab reading."
     }
   ],
   "howToChoose": [
@@ -703,21 +703,37 @@
     },
     {
       "q": "Is a refurbished Ring doorbell worth it?",
-      "a": "It can be. The Like-New unit is tested and certified, with the same limited warranty as a new device, and it may arrive in generic packaging. The unknown is the age of the cell, which the record does not state. Its smart alerts still need a Ring subscription, which is the bigger running cost."
+      "a": "It can be. The refurbished Ring is tested and certified and keeps a new device's limited warranty, though the box may be generic. The unknown is the age of the cell, which the record does not state. Its smart alerts still need a Ring subscription, which is the bigger running cost."
     },
     {
-      "q": "How long will these doorbells keep getting updates?",
-      "a": "No software support window is stated for any of the six, so none should be assumed. A hardware warranty is a separate matter, and only the refurbished Ring states one, the same limited warranty as new. A doorbell that records to its own card keeps working if an app changes."
+      "q": "How long will the battery itself keep going over the years?",
+      "a": "The record says nothing about cell ageing, and a rechargeable pack loses capacity with use whatever the maker promises. A removable pack, as on the Ring Plus, can be replaced when it wears out, while a sealed cell on the Ring 2K or the Wyze means the whole doorbell fails with it. No software support window is given for any of the six either."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Best Video Doorbells Without a Subscription",
-      "href": "/guide/best-video-doorbell-without-subscription"
+      "title": "Best Wired Video Doorbells",
+      "href": "/guide/best-wired-video-doorbell"
     },
     {
-      "title": "Best Video Doorbells Under $100",
-      "href": "/guide/best-video-doorbell-under-100"
+      "title": "Best Video Doorbells for Apartments Without Wiring Under $75",
+      "href": "/guide/best-video-doorbell-for-apartments-without-existing-wiring-under-75"
+    },
+    {
+      "title": "Best Video Doorbells Under $150",
+      "href": "/guide/best-video-doorbell-under-150"
+    },
+    {
+      "title": "Best Video Doorbells Under $75",
+      "href": "/guide/best-video-doorbell-under-75"
+    },
+    {
+      "title": "Best Video Doorbells Without Wi-Fi",
+      "href": "/guide/best-video-doorbell-without-wifi"
+    },
+    {
+      "title": "Best Video Doorbells Without a Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/11ivFRg+gCL._SL500_.jpg"

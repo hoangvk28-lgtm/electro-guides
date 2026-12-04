@@ -1,0 +1,728 @@
+{
+  "guideSlug": "best-av-receiver-for-two-zone-audio-under-300",
+  "categorySlug": "audio-video",
+  "mainKeyword": "av receiver for two zone audio under $300",
+  "guideTitle": "Best AV Receivers for Two Zone Audio Under $300 (2026)",
+  "metaTitle": "Best Two Zone AV Receivers Under $300",
+  "metaDescription": "Two zone audio under $300 reduced to channel arithmetic: for each box, what the main room is left with once a second pair of speakers is wired in.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "At the lowest prices a second zone stops being a feature and becomes a wiring decision. None of the boxes in this price band has a labelled Zone 2 output, and most do not use the word at all. What they have is a number of amplified channels and a set of speaker terminals, and a second room means taking some of those channels away from the first. The only real question is how many are left in the room that matters.",
+    "That makes this guide a piece of arithmetic more than a comparison of features. A five channel box with a second pair wired in is a three channel box in the lounge. A seven channel box becomes five. A nine channel box becomes seven. The sums are simple, but they are rarely done in a shop, and a buyer who skips them can end up with a film room that has lost its surrounds the moment the kitchen is switched on.",
+    "The honest framing also means saying what these boxes are. Several are amplifiers that sell themselves with an HDMI label, and none states a second source or a video path. A second room on any of them plays what the first room plays, in sound only. The value of the guide is to name what the main room is left with on every pick and to flag the records that say too little to check. That is the whole spirit of the page."
+  ],
+  "expertTake": "Count the amplified channels, subtract two for the second pair, and read what the main room keeps. A five channel box leaves three, a seven channel box five and a nine channel box seven. Then check the speaker load, because two pairs on a shared amplifier halve the impedance, and prefer the records that state an impedance. Ignore every thousand-watt headline, which is a peak, and assume the second room plays the same source as the first. At this price a second room is a wiring job, and the arithmetic of channels is the only reliable guide to what you keep.",
+  "products": [
+    {
+      "asin": "B0H2XP6LBK",
+      "badge": "Best stated channel power",
+      "name": "Donner MAMP8 5.2 channel amplifier, 75W x 2 at 4 ohms, HDMI ARC",
+      "specs": [
+        "5.2 channel amplifier",
+        "75W x 2 at 4 ohms, 38W x 3",
+        "2 HDMI in, 1 out, ARC",
+        "4K HDR pass-through",
+        "No Dolby or DTS decoding"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2, two active subwoofer outputs"
+        },
+        {
+          "label": "Power",
+          "value": "75W x 2 front, 38W x 3 centre and surround, at 4 ohms"
+        },
+        {
+          "label": "HDMI",
+          "value": "Two in, one out, ARC, 4K HDR pass-through"
+        },
+        {
+          "label": "Decoding",
+          "value": "Dolby and DTS not supported"
+        },
+        {
+          "label": "Inputs",
+          "value": "Phono, RCA, optical, coaxial, USB to 64GB, FM"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.3"
+        },
+        {
+          "label": "Memory",
+          "value": "Saves mode, volume and EQ"
+        },
+        {
+          "label": "Weight",
+          "value": "19.27 pounds"
+        }
+      ],
+      "description": "This is the clearest record in the guide, and the clarity starts with what it cannot do: Dolby and DTS decoding are not supported. It then gives power per channel at a stated load, 75W for each of the front pair and 38W for each of the centre and two surrounds, all at 4 ohms. That is more honest than any peak figure, and it means the arithmetic here can be done with real numbers.\n\nFive channels, so a second stereo pair costs the main room two, and the lounge is left with three. In practice the sensible wiring is to give the second room the surround channels, which leaves the front pair and the centre in the main room, so a film plays as a three channel mix. A 4 ohm rating is also the figure that makes two pairs in parallel safer, since a pair of 8 ohm speakers on one channel pair presents about 4 ohms.\n\nHDMI is two inputs and one output with ARC and 4K HDR pass-through, Bluetooth 5.3, a phono input and a saved-settings memory, at 19.27 pounds, the heaviest here. It has no zone feature and no way to play a different source in the second room. A buyer who wants real surround should look at the SOBATTY or the Pyle 9.1, and one who wants honest power ratings should start here.",
+      "bestFor": "A music-first house with a TV that outputs PCM and a second room that takes the surround pair.",
+      "pros": [
+        "States power per channel at 4 ohms, so the arithmetic uses real numbers",
+        "Says plainly that Dolby and DTS decoding are not supported",
+        "Two HDMI inputs with ARC and 4K HDR pass-through suit a TV and a console",
+        "Two active subwoofer outputs allow a second sub for either room"
+      ],
+      "cons": [
+        "No zone feature, so a second room takes two of the five channels",
+        "No decoding, so the TV must output PCM for any surround",
+        "At 19.27 pounds it is the heaviest here for a box with no decoder"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0H2XP6LBK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31pE8b9H9rL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H8N3PGWP",
+      "badge": "Best channel count left in the lounge",
+      "name": "SOBATTY 7.1 channel AV receiver, HDMI 2.0, 3 in 1 out, 4K60",
+      "specs": [
+        "7.1 channel",
+        "HDMI 2.0, 3 in 1 out",
+        "4K60 HDR pass-through",
+        "Optical and coaxial inputs",
+        "Decoding chip claimed"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "7.1"
+        },
+        {
+          "label": "Power",
+          "value": "Not stated"
+        },
+        {
+          "label": "HDMI",
+          "value": "HDMI 2.0, three inputs, one output, 4K60 HDR"
+        },
+        {
+          "label": "Decoding",
+          "value": "Built-in chip, uncompressed 7.1 claimed"
+        },
+        {
+          "label": "Digital audio",
+          "value": "Optical and coaxial"
+        },
+        {
+          "label": "Zone 2",
+          "value": "Not stated"
+        },
+        {
+          "label": "Wireless",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "19 pounds"
+        }
+      ],
+      "description": "Seven amplified channels give this the best arithmetic of the real HDMI boxes: wire a stereo pair into the second room and the lounge keeps five, a 5.1 layout. That is the sum that matters and the reason it ranks second, and the record states HDMI 2.0 with three inputs and one output at 4K60 with HDR, which is honest about being the previous generation.\n\nIt then says almost nothing else. No power figure, no impedance, no named decoding formats beyond a built-in chip claimed to process uncompressed 7.1, no zone feature, no room correction and no wireless. I cannot tell you what each channel delivers or whether it handles a second pair at volume. The 19 pound weight and the HDMI 2.0 statement are the only physical facts.\n\nThe second zone would play the same source as the first, in sound only, so for a buyer who knows the manual and accepts an undocumented brand, it is the pick that leaves the lounge strongest. For anyone who wants an amplifier with stated power, the Donner MAMP8 is the clearer purchase, and one who needs a nine channel layout should look at the Pyle 9.1, with the same caveat about claims. Test it before the return window closes.",
+      "bestFor": "A 5.1 lounge that wants a second pair of speakers elsewhere and accepts an undocumented amplifier.",
+      "pros": [
+        "Seven channels leave five in the lounge after a second pair is wired in",
+        "States HDMI 2.0 and 4K60 HDR plainly rather than inflating the label",
+        "Optical and coaxial inputs cover older sources and a CD player",
+        "Three HDMI inputs and one output cover a TV, a console and a streamer"
+      ],
+      "cons": [
+        "No power, impedance, decoding formats or zone feature are stated",
+        "No wireless and no room correction are mentioned in the record",
+        "An undocumented brand with no stated warranty or support"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0H8N3PGWP?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31TEsk5+XIL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H4MMKV5N",
+      "badge": "Most channels, least proof",
+      "name": "Pyle 9.1 channel AV receiver, 3000W max, HDMI 2.1, Bluetooth",
+      "specs": [
+        "9.1 channel, 3000W max",
+        "HDMI 2.1 8K/4K pass-through",
+        "Class D amplification",
+        "Bluetooth streaming",
+        "USB, optical, coaxial"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "9.1 Class D"
+        },
+        {
+          "label": "Power",
+          "value": "3000W max, no continuous figure"
+        },
+        {
+          "label": "HDMI",
+          "value": "HDMI 2.1, 8K/4K pass-through, no count"
+        },
+        {
+          "label": "Zone 2",
+          "value": "Not stated"
+        },
+        {
+          "label": "Inputs",
+          "value": "HDMI, optical, coaxial, USB, analog"
+        },
+        {
+          "label": "Processing",
+          "value": "Built-in DSP"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Weight",
+          "value": "Not stated"
+        }
+      ],
+      "description": "Nine channels is the headline and the best arithmetic in the guide: wire a stereo pair into the second room and the lounge keeps seven, a full 7.1 layout. If the box delivers nine real amplified channels, it is the only one here that can feed a second room without costing a 5.1 lounge anything. That is a large if, and the record is where the doubt starts.\n\nThe power is 3000W max, a peak figure with no continuous number, and spread over nine channels it works out at about 333W each, a figure no chassis in this class can deliver continuously. HDMI 2.1 with 8K and 4K pass-through is claimed without an input count, a bandwidth figure or any gaming feature named. The record never states decoding, a zone or a weight, and it appears in the published 4K 120Hz guide with the same caution.\n\nI would only buy it with a good return policy, and I would test nine channels with a multichannel test track before wiring a second room. If the claims hold, it beats the SOBATTY on channels left, and if not, the Donner MAMP8 is the honest purchase, while anyone with a modest room and a stereo second pair should not pay for nine channels they will not drive.",
+      "bestFor": "A buyer with a generous return window who wants to test a nine channel box before trusting it.",
+      "pros": [
+        "Nine channels leave seven in the lounge after a second pair is wired in",
+        "Offers HDMI, optical, coaxial, USB and analog inputs on one chassis",
+        "Class D amplification keeps the chassis cooler than its channel count suggests",
+        "Built-in DSP and a remote make everyday operation simple to learn"
+      ],
+      "cons": [
+        "3000W max is a peak figure, about 333W a channel, with no continuous number",
+        "HDMI 2.1 is claimed with no input count, bandwidth or features named",
+        "Decoding, zone feature and weight are never stated in the record"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H4MMKV5N?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31QN2m-1QrL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CWHGVB78",
+      "badge": "Smallest HDMI-capable five channel",
+      "name": "Pyle 5.2 channel Hi-Fi receiver, 2000W max, 4K pass-through, DAC",
+      "specs": [
+        "5.2 channel, 2000W max",
+        "4K Ultra HD pass-through",
+        "USB DAC from a computer",
+        "Bluetooth streaming",
+        "Overcurrent and short-circuit protection"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "2000W max, no continuous figure"
+        },
+        {
+          "label": "Video",
+          "value": "4K Ultra HD pass-through"
+        },
+        {
+          "label": "Digital audio",
+          "value": "DAC interface from a computer"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Protection",
+          "value": "Overcurrent, short circuit, overvoltage"
+        },
+        {
+          "label": "Zone 2",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "11.08 pounds"
+        }
+      ],
+      "description": "Five channels and a weight of 11.08 pounds make this the lightest HDMI-capable five channel box here, and the arithmetic is plain: a second pair costs the lounge two channels and leaves three. That is the same sum as the Donner MAMP8, with less stated about the amplifier. The 2000W max is a peak with no continuous number and no impedance, so the three channels left cannot be sized.\n\nThe record states 4K Ultra HD pass-through and a USB DAC interface that lets a computer feed digital audio, and the protection list is one of the more honest parts: overcurrent, short circuit and overvoltage. It does not say whether it decodes Dolby or DTS, names no HDMI generation, and does not mention a zone. Bluetooth handles wireless.\n\nIt makes sense as a small system for a computer desk or a bedroom, where a second pair covers a bathroom or a balcony. For a film lounge it gives up too much, and the Donner MAMP8 states its power far better. A buyer who wants a computer-fed DAC input at a low price will find it useful, and one who wants a second room with any confidence should look at a box whose power is stated at an impedance.",
+      "bestFor": "A desk or bedroom system where a computer feeds the DAC and a second pair covers an adjoining space.",
+      "pros": [
+        "At 11.08 pounds it is the lightest HDMI-capable five channel box here",
+        "A USB DAC interface lets a computer feed digital audio directly",
+        "Overcurrent, short circuit and overvoltage protection are all listed",
+        "Bluetooth streaming keeps the wireless side simple to set up"
+      ],
+      "cons": [
+        "2000W max is a peak with no impedance, so the three channels left cannot be sized",
+        "Decoding, HDMI generation and zone feature are never stated",
+        "A second pair leaves the lounge with only three channels"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0CWHGVB78?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31yawkOWIOL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07FK3G173",
+      "badge": "Best simple six channel",
+      "name": "Pyle 6 channel Bluetooth amplifier, 750W peak, 4 to 8 ohms, sub out",
+      "specs": [
+        "6 channel, 750W peak",
+        "4 to 8 ohm speakers",
+        "Bluetooth, USB, micro SD, AUX",
+        "RCA subwoofer output",
+        "Two microphone inputs, talk-over"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "6"
+        },
+        {
+          "label": "Power",
+          "value": "750W peak, 4 to 8 ohm speakers"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Inputs",
+          "value": "iPod or MP3, USB, micro SD, AUX, FM"
+        },
+        {
+          "label": "Output",
+          "value": "RCA subwoofer output, record output"
+        },
+        {
+          "label": "Microphones",
+          "value": "Two 1/4 inch inputs with talk-over"
+        },
+        {
+          "label": "Video",
+          "value": "None"
+        },
+        {
+          "label": "Weight",
+          "value": "9.59 pounds"
+        }
+      ],
+      "description": "Six channels leave four in the lounge after a stereo pair goes next door, and the 4 to 8 ohm speaker range stated in the record is the useful part: it names the load it expects, so two 8 ohm pairs sharing channels, which present about 4 ohms, fall inside it. That makes it the safest of the Pyle boxes for a shared-amplifier second room, and the only one among them to state a load.\n\nWhat it carries is audio only, from Bluetooth, an MP3 or iPod input, USB, micro SD, AUX and FM, with an RCA subwoofer output and two microphone inputs with a talk-over function that cuts the music for announcements. No HDMI, no decoding and no video are stated. The 750W is a peak figure. A talk-over feature suits a house with a party room, and the equaliser and remote are the only controls.\n\nAt 9.59 pounds it is light and simple. It beats the Pyle 5.2 on channels left and states a load where the 5.2 does not, and it gives up the 4K pass-through. A buyer who wants a TV picture through the amplifier should choose the SOBATTY, and one who wants two rooms of music, a sub and a microphone for parties will find the six channels fit.",
+      "bestFor": "A music-and-parties house with a sub and a second room, where HDMI is not needed.",
+      "pros": [
+        "Six channels leave four in the lounge after a second pair is wired in",
+        "States a 4 to 8 ohm speaker range, which covers two pairs sharing channels",
+        "An RCA subwoofer output adds bass to the main room of the house",
+        "Talk-over with two microphone inputs suits announcements and karaoke"
+      ],
+      "cons": [
+        "750W peak has no continuous figure, so judge it by the speaker range",
+        "No HDMI, decoding or video, so the second room is sound only",
+        "Both rooms play the same source, from a shared input selector"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B07FK3G173?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41zEEB9keRL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F7GY4TM7",
+      "badge": "Best honest stereo pair of rooms",
+      "name": "Donner MAMP2 2 channel amplifier, 60W x 2 RMS, 2 groups of 4 speakers",
+      "specs": [
+        "2 channel, 60W x 2 RMS",
+        "2 groups of 4 speakers, 4 to 16 ohms",
+        "Bluetooth 5.3, phono, optical, coaxial",
+        "USB to 64GB",
+        "No HDMI"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "2, independently controlled"
+        },
+        {
+          "label": "Power",
+          "value": "60W x 2 RMS, 600W peak, 4 to 16 ohms"
+        },
+        {
+          "label": "Speaker groups",
+          "value": "Up to two groups of four speakers, one subwoofer"
+        },
+        {
+          "label": "Inputs",
+          "value": "Phono, optical, coaxial, RCA, USB to 64GB, AUX, FM"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.3"
+        },
+        {
+          "label": "Microphones",
+          "value": "Two with talk-over"
+        },
+        {
+          "label": "Video",
+          "value": "None, no HDMI"
+        },
+        {
+          "label": "Weight",
+          "value": "10.36 pounds"
+        }
+      ],
+      "description": "A stereo amplifier is the simplest answer to the arithmetic, because it has nothing to lose: two channels, two pairs of speakers, and the same music in both rooms. The record states 60W per channel RMS and a 600W peak, and a speaker range of 4 to 16 ohms across two groups of four speakers, which is the clearest load statement in the Donner family. Wiring two pairs of 8 ohm speakers in parallel presents about 4 ohms, inside the stated range.\n\nWhat it gives the main room is stereo only, so there is no surround to lose and none to gain. The second room is a second pair on the same channels, with the same source and a halved load. A phono input, optical and coaxial inputs, USB to 64GB, Bluetooth 5.3 and two microphone inputs with talk-over make a complete music box, and it saves its settings after power-off.\n\nIt weighs 10.36 pounds and has no HDMI, so a TV connects through optical. The channel arithmetic says it loses nothing, which is true and also the point, because it started with only stereo. A buyer who wants film in surround should look at the Donner MAMP8 or the SOBATTY, and one who wants two rooms of music with honest power figures will find this the safest of the six.",
+      "bestFor": "A music-only house with a turntable and stereo speakers in two rooms.",
+      "pros": [
+        "States 60W x 2 RMS and a 4 to 16 ohm range for up to two speaker groups",
+        "Two pairs of 8 ohm speakers in parallel sit inside its stated load",
+        "Phono, optical, coaxial and Bluetooth 5.3 cover most music sources",
+        "Saves mode, volume and EQ after power-off for easy daily use"
+      ],
+      "cons": [
+        "Stereo only, so there is no surround in either of the two rooms",
+        "No HDMI at all, so a TV must connect through the optical input",
+        "Both rooms play the same source, so it is not a true second zone"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0F7GY4TM7?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/418fpXgf1DL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Channels left in the main room",
+      "explanation": "Subtract two for a second pair. The Pyle 9.1 leaves seven, the SOBATTY five, the Pyle 6 channel four, and the Donner MAMP8 and Pyle 5.2 three. The Donner MAMP2 has two channels and loses none, because it never had surround. A lounge that watches films wants five or more, which only the Pyle 9.1 and SOBATTY keep. Do the sum before you wire anything."
+    },
+    {
+      "criterion": "Which channels go next door",
+      "explanation": "On a five channel box such as the Donner MAMP8 the second room usually takes the surround pair, because the front pair and centre carry the dialogue. That leaves a three channel mix in the lounge. The record never states a zone feature, so the wiring is yours to choose, and a surround test track will show which channels you can spare."
+    },
+    {
+      "criterion": "Speaker load with a shared channel pair",
+      "explanation": "Two 8 ohm pairs in parallel present about 4 ohms. The Donner MAMP8 states its power at 4 ohms, the Donner MAMP2 states 4 to 16 ohms and the Pyle 6 channel states 4 to 8 ohms. The Pyle 9.1, SOBATTY and Pyle 5.2 state nothing. A protection shutdown at volume is the symptom of a load that is too low."
+    },
+    {
+      "criterion": "Power stated with conditions",
+      "explanation": "The Donner MAMP8 gives 75W and 38W per channel at 4 ohms, and the Donner MAMP2 gives 60W x 2 RMS. The Pyle 9.1's 3000W max, the Pyle 5.2's 2000W max and the Pyle 6 channel's 750W peak are peaks, and the SOBATTY states none. A peak figure has no continuous number behind it, so prefer the picks that name a load."
+    },
+    {
+      "criterion": "Decoding and what the TV must do",
+      "explanation": "The Donner MAMP8 states that Dolby and DTS decoding are not supported, so the TV must send PCM. The SOBATTY claims a decoding chip, and the Pyle 9.1 and Pyle 5.2 state nothing. A box that cannot decode will play a stereo downmix across its channels. If the main room's surround matters, test it with a Dolby trailer before wiring a second room."
+    },
+    {
+      "criterion": "Same source in both rooms",
+      "explanation": "None of the six states a second source or a video path. Every one plays what the main room plays, in sound only, through a shared selector. A second room that needs its own source needs a receiver with a stated zone, which sits above this cap. Under $300 the realistic aim is music in two rooms, and the arithmetic is the whole decision. The Donner MAMP2 and Pyle 6 channel are the two with a stated load, which makes them the safest to leave running in a second room all evening."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Channel arithmetic as the axis",
+      "description": "The axis for this guide is what the main room is left with after the zone is on. We counted amplified channels, subtracted two for a second pair and ranked the picks on what remained, then adjusted for how plainly each record stated its power and load. The Pyle 9.1 led the sum and lost marks for its claims."
+    },
+    {
+      "title": "Load and power read with their conditions",
+      "description": "Only the Donner MAMP8, Donner MAMP2 and Pyle 6 channel state a load, and we treated those as the safer picks for a shared-amplifier second room. The peak figures on the Pyle boxes were set aside, since a peak is a marketing line. We evaluated what each unit could deliver continuously, not what it printed. A higher number with no load beside it was always treated as the weaker claim."
+    },
+    {
+      "title": "No zone credited without a statement",
+      "description": "None of the records states a Zone 2, a second source or a video path, so none was credited with one. The team's view is that a second room on any of these boxes is a wiring choice, not a feature, and the ranking reflects how well each box supports that choice."
+    },
+    {
+      "title": "Decoding and the TV chain",
+      "description": "We read each record for decoding and for what the TV has to send. The Donner MAMP8 stated PCM only and earned trust for it, and the SOBATTY's claimed chip and the Pyle boxes' silence were treated as unproven. A surround film in the main room depends on that chain."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is an editorial ordering from channels left, stated load and power, decoding honesty and weight. It is not a bench result, and no second room was wired to produce it. A pick that states less is scored on less, whatever its headline wattage."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the main room must keep",
+      "intro": "Decide how many channels the lounge needs, then count what each pick leaves after a second pair.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Full 7.1 lounge plus a second room",
+            "Nine channels",
+            "Pyle 9.1 channel receiver"
+          ],
+          [
+            "5.1 lounge plus a second room",
+            "Seven channels",
+            "SOBATTY 7.1 receiver"
+          ],
+          [
+            "Four channel lounge and sub",
+            "Six channels and a sub output",
+            "Pyle 6 channel amplifier"
+          ],
+          [
+            "Three channel lounge with honest power",
+            "A stated load and per-channel power",
+            "Donner MAMP8"
+          ],
+          [
+            "Stereo music in two rooms",
+            "A stated 4 to 16 ohm range",
+            "Donner MAMP2"
+          ]
+        ]
+      },
+      "note": "If the lounge needs surround after the second room is on, only the first two rows qualify."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "These are the usual disappointments with a second room on a budget amplifier.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Surround vanishes when the kitchen is on",
+            "The zone took two channels",
+            "SOBATTY 7.1 receiver"
+          ],
+          [
+            "Amplifier shuts down at volume",
+            "Two pairs halve the load",
+            "Donner MAMP2"
+          ],
+          [
+            "Film plays in stereo only",
+            "No decoding in the box",
+            "SOBATTY 7.1 receiver"
+          ],
+          [
+            "Second room is louder than the first",
+            "Uneven power per channel",
+            "Donner MAMP8"
+          ],
+          [
+            "Bass is weak in the lounge",
+            "No sub output on the main channels",
+            "Pyle 6 channel amplifier"
+          ]
+        ]
+      },
+      "note": "A shutdown at volume with two pairs wired is protection working, not a fault."
+    },
+    {
+      "subheading": "Nine channels against five",
+      "intro": "More channels leave more in the lounge, if the claims hold.",
+      "cards": [
+        {
+          "label": "Nine channels",
+          "text": "The Pyle 9.1 leaves seven in the lounge after a second pair, but its 3000W max and silent record make it a gamble."
+        },
+        {
+          "label": "Seven channels",
+          "text": "The SOBATTY leaves five in the lounge and states HDMI 2.0 honestly, though it says nothing about power."
+        },
+        {
+          "label": "Five channels",
+          "text": "The Donner MAMP8 and Pyle 5.2 leave three in the lounge. The Donner states real power at 4 ohms."
+        },
+        {
+          "label": "Stereo",
+          "text": "The Donner MAMP2 has nothing to lose and states its load, which makes it the safest answer for music."
+        }
+      ]
+    },
+    {
+      "subheading": "What the main room is left with",
+      "intro": "The sum, pick by pick, assuming a stereo pair is wired in for the second room.",
+      "table": {
+        "headers": [
+          "Pick",
+          "Amplified channels",
+          "Main room after a second pair"
+        ],
+        "rows": [
+          [
+            "Pyle 9.1 channel receiver",
+            "9",
+            "7"
+          ],
+          [
+            "SOBATTY 7.1 receiver",
+            "7",
+            "5"
+          ],
+          [
+            "Pyle 6 channel amplifier",
+            "6",
+            "4"
+          ],
+          [
+            "Donner MAMP8 and Pyle 5.2 channel receiver",
+            "5",
+            "3"
+          ],
+          [
+            "Donner MAMP2",
+            "2",
+            "2, sharing the load"
+          ]
+        ]
+      },
+      "note": "No record states a zone feature, so every figure here is the arithmetic of wiring a second pair yourself."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Under $300 every pick has traded a stated feature for its price.",
+      "cards": [
+        {
+          "label": "Zone feature",
+          "text": "None of the six, from the Donner MAMP8 to the Pyle 9.1, states a Zone 2, which the Onkyo TX-NR6100 above the cap does, so the second room is a wiring job."
+        },
+        {
+          "label": "Power honesty",
+          "text": "The Pyle 9.1, Pyle 5.2 and Pyle 6 channel print peaks only, while the Donner MAMP8 and MAMP2 print per-channel power at a load."
+        },
+        {
+          "label": "Decoding",
+          "text": "The Donner MAMP8 and MAMP2 give up decoding openly, and the SOBATTY and Pyle boxes leave it unstated."
+        },
+        {
+          "label": "Documentation",
+          "text": "The SOBATTY gives up almost every stated figure, which is the cost of an undocumented brand."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "75W x 2 and 38W x 3 at 4 ohms",
+      "meaning": "The Donner MAMP8 states power per channel at a named load. The 4 ohm load is the one two parallel pairs present.",
+      "watchFor": "A power figure with no impedance, as on the SOBATTY."
+    },
+    {
+      "spec": "Dolby and DTS decoding not supported",
+      "meaning": "The Donner MAMP8 and MAMP2 state they cannot decode. The TV must send PCM, so surround is limited.",
+      "watchFor": "5.2 on a box that says nothing about decoding."
+    },
+    {
+      "spec": "3000W max",
+      "meaning": "The Pyle 9.1 states a peak across nine channels, about 333W each. No continuous number is given.",
+      "watchFor": "Thousands of watts from a small chassis."
+    },
+    {
+      "spec": "4 to 8 ohm speakers",
+      "meaning": "The Pyle 6 channel states a load range that two 8 ohm pairs in parallel fit, at about 4 ohms.",
+      "watchFor": "A speaker range that excludes 4 ohms."
+    },
+    {
+      "spec": "HDMI 2.0, 4K60",
+      "meaning": "The SOBATTY states the generation honestly. It carries 4K at 60Hz.",
+      "watchFor": "An HDMI 2.1 label with no count of inputs."
+    },
+    {
+      "spec": "2 groups of 4 speakers",
+      "meaning": "The Donner MAMP2 supports two groups on the same two channels, so the load halves and the source is shared.",
+      "watchFor": "Groups described as zones."
+    },
+    {
+      "spec": "Overcurrent, short circuit, overvoltage protection",
+      "meaning": "The Pyle 5.2 lists the three protections that trip when a load is too low. They are why a shutdown is not a fault.",
+      "watchFor": "Protection named with no load range stated."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check speaker wire joints",
+      "interval": "Every year",
+      "why": "A long run to a second room from the Pyle 6 channel sees damp and heat, and a loose joint can short two channels."
+    },
+    {
+      "task": "Keep the vents clear",
+      "interval": "Every six months",
+      "why": "The Donner MAMP8 at 19.27 pounds and the Pyle 9.1 run warm with two rooms on, and a dusty vent raises temperature before it affects sound."
+    },
+    {
+      "task": "Retest surround after any TV update",
+      "interval": "After each TV update",
+      "why": "A TV update can switch its audio output from PCM to bitstream, which the Donner MAMP8 cannot read, and the surround silently disappears."
+    },
+    {
+      "task": "Test the second room at volume",
+      "interval": "After wiring",
+      "why": "The Donner MAMP2 and Pyle 6 channel state a load range, and the quickest check of a shared pair is a loud evening."
+    },
+    {
+      "task": "Replace speaker wire that has stiffened",
+      "interval": "Every five years",
+      "why": "Old wire to a patio or garage corrodes, and a SOBATTY with no stated protection has no warning if it shorts."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a second zone leave my lounge?",
+      "a": "Two fewer channels. A five channel box such as the Donner MAMP8 leaves three, the SOBATTY five and the Pyle 9.1 seven. The Donner MAMP2 and the other stereo amplifiers lose nothing because they have no surround. Do the sum before you wire. A house that wants film in the lounge and music in the kitchen should buy for the lounge first and treat the kitchen as the optional extra."
+    },
+    {
+      "q": "Can the second room play a different source?",
+      "a": "No record here states it. Every pick shares one selector, so both rooms play the same source. A different source in the second room needs a receiver with a stated discrete zone, which sits above this cap. That arithmetic holds whichever brand you choose, which is the only reason it is worth doing before you buy."
+    },
+    {
+      "q": "Which has the safest speaker load?",
+      "a": "The Donner MAMP2, which states 4 to 16 ohms for two groups of four speakers, and the Donner MAMP8, which states power at 4 ohms. The Pyle 6 channel states 4 to 8 ohms. The Pyle 9.1, SOBATTY and Pyle 5.2 state nothing. Pairs of 8 ohm speakers on a shared channel are the usual way to meet that limit without extra gear."
+    },
+    {
+      "q": "Is 3000 watts real?",
+      "a": "No. The Pyle 9.1's 3000W max is a peak across nine channels, about 333W each. Treat any thousand-watt headline as marketing and look for a figure with an impedance. Even then, a number printed in capitals is a number printed to be read, and not one printed to be measured."
+    },
+    {
+      "q": "Do any of these decode Dolby?",
+      "a": "The Donner MAMP8 and MAMP2 say they do not. The SOBATTY claims a decoding chip without naming formats, and the Pyle boxes say nothing. If surround matters, test a Dolby trailer on day one. The simplest check is to play the Dolby demo track from any streaming service and look at the display."
+    },
+    {
+      "q": "How long will they be supported?",
+      "a": "No maker prints a warranty length or a software window. These are simple amplifiers with little software, so the return window is the real protection. Test both rooms at volume in the first week. If a seller cannot state a warranty length in writing, the return window is the only promise you have."
+    },
+    {
+      "q": "Is it worth paying more for a real zone?",
+      "a": "If the second room needs its own source or a picture, yes. The Onkyo TX-NR6100 above the cap states a discrete Zone 2 for audio and video. If you only want the same music in two rooms, the Donner MAMP2 is plenty. Because the second room plays the same source, a stereo amplifier like the Donner MAMP2 often does the job better than a large receiver."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best AV Receivers for Two Zone Audio",
+      "href": "/guide/best-av-receiver-for-two-zone-audio"
+    },
+    {
+      "title": "Best AV Receivers for Two Zone Audio Under $500",
+      "href": "/guide/best-av-receiver-for-two-zone-audio-under-500"
+    },
+    {
+      "title": "Best AV Receivers for 5.1 Setups Under $300",
+      "href": "/guide/best-av-receiver-for-5-1-setups-under-300"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31pE8b9H9rL._SL500_.jpg"
+}

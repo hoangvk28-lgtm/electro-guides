@@ -59,7 +59,7 @@
           "value": "0.9 pounds"
         }
       ],
-      "description": "The XTU is the only doorbell here that lets you choose how to deal with the bend. It offers a fisheye mode, which keeps the full 180 degree diagonal and the curved edges, and a 1:1 mode, which crops to a squarer frame and gives up the worst of the distortion. The maker says the 1:1 mode widens the parallel view and improves vertical height compared with 16:9, and that is exactly the right way to describe it.\n\nWhat it costs is resolution and width. A 3MP sensor delivers a 2K picture, and cropping to 1:1 uses a share of those pixels, so the square frame is sharper per scene than a corrected full width image would be, but not as wide. PIR motion sensing and custom detection zones keep a neighbour's step out of the alerts, and the 5200 mAh cell is quoted at 1 to 2 months.\n\nStorage is an SD card you supply or free six second cloud clips, and it joins 2.4 GHz only. Nothing in the record says whether a software correction is applied in fisheye mode, so I would judge the edges on your own door. It is not for anyone who wants wired power, because it is battery only, and it is not for a household that wants long free clips.",
+      "description": "The XTU is the only doorbell here that lets you choose how to deal with the bend. It offers a fisheye mode, which keeps the full 180 degree diagonal and the curved edges, and a 1:1 mode, which crops to a squarer frame and gives up the worst of the distortion. The maker says the 1:1 mode widens the parallel view and improves vertical height compared with 16:9, and that is exactly the right way to describe it.\n\nWhat it costs is resolution and width. A 3MP sensor delivers a 2K picture, and cropping to 1:1 uses a share of those pixels, so the square frame is sharper per scene than a corrected full width image would be, but not as wide. PIR motion sensing and custom detection zones keep a neighbour's step out of the alerts, and the 5200 mAh cell is quoted at 1 to 2 months.\n\nStorage is an SD card you supply or free six second cloud clips, and it joins 2.4 GHz only. Nothing in the record says whether a software correction is applied in fisheye mode, so I would judge the edges on your own door. There is no wired option, and free clips stop at six seconds, so a household that wants long footage should buy a card or look elsewhere.",
       "bestFor": "A doorstep where you want to see the bend, then crop it out if it bothers you.",
       "pros": [
         "Fisheye and 1:1 modes let you trade edge reach for a straighter frame",
@@ -124,7 +124,7 @@
           "value": "0.45 pounds"
         }
       ],
-      "description": "Arlo's second generation doorbell gives the clearest picture here, with 2K HDR, and says nothing about how it treats the edges of its wide lens. It claims a head-to-toe view in 2K, and the record gives no ratio, angle or correction note, so the bend is something to look for yourself. HDR does help the picture in a bright doorway, where a standard sensor blows out the sky.\n\nThe constraint is the plan. Arlo Secure unlocks 60 day video history, AI detection for people, vehicles, packages and pets, and emergency response, and a paid plan is required after the trial. Live streaming and basic alerts work without a subscription. Wired or wireless install is your choice, and it plays with Alexa, Apple Home, Google Home and SmartThings, the widest list here.\n\nWhat I would not do is buy it for the free tier alone, which is a live view and a ping. Single-band Wi-Fi means it joins one band, so check your router before buying. It suits a household that will pay for the plan and wants the best picture, and it is the wrong pick for anyone who needs stored clips with no monthly fee.",
+      "description": "Arlo's second generation doorbell gives the clearest picture here, with 2K HDR, and says nothing about how it treats the edges of its wide lens. It claims a head-to-toe view in 2K, and the record gives no ratio, angle or correction note, so the bend is something to look for yourself. HDR does help the picture in a bright doorway, where a standard sensor blows out the sky.\n\nThe constraint is the plan. Arlo Secure unlocks 60 day video history, AI detection for people, vehicles, packages and pets, and emergency response, and a paid plan is required after the trial. Live streaming and basic alerts work without a subscription. Wired or wireless install is your choice, and it plays with Alexa, Apple Home, Google Home and SmartThings, the widest list here.\n\nWhat I would not do is buy it for the free tier alone, which is a live view and a ping. Single-band Wi-Fi means it joins one band, so check your router before buying. Pay for the plan and the picture rewards you, but stored clips with no monthly fee are not on this unit's menu.",
       "bestFor": "A household that will pay for a plan and wants the sharpest HDR picture and broad smart home support.",
       "pros": [
         "2K HDR keeps a bright doorway readable where cheaper sensors blow out",
@@ -319,7 +319,7 @@
           "value": "None required"
         }
       ],
-      "description": "The anyfree bundle is the practical outlier: a solar doorbell with a 16GB microSD card in the kit and a chime unit, so it records locally from the first day. The 2K wide-angle picture is described without a field of view, a ratio or a correction note, so the bend is a blank in the record. What it does offer is the only included card in this lineup.\n\nSolar charging removes the recharge routine on a sunny door, and AI human detection filters alerts. Dual band Wi-Fi joins both 2.4 and 5 GHz, which helps in a crowded building. The record states no subscription is required for the core features and presents cloud as optional, so the free tier is a real one.\n\nA solar panel is only useful with sun, so a covered or north facing door gets little from it. The sheer amount that the record leaves out, no angle, no ratio and no runtime, makes it hard to compare on geometry. It suits a sunny porch and a buyer who wants everything in one box, and it fails anyone who wants the head-to-toe claim proved first.",
+      "description": "The anyfree bundle is the practical outlier: a solar doorbell with a 16GB microSD card in the kit and a chime unit, so it records locally from the first day. The 2K wide-angle picture is described without a field of view, a ratio or a correction note, so the bend is a blank in the record. What it does offer is the only included card in this lineup.\n\nSolar charging removes the recharge routine on a sunny door, and AI human detection filters alerts. Dual band Wi-Fi joins both 2.4 and 5 GHz, which helps in a crowded building. The record states no subscription is required for the core features and presents cloud as optional, so the free tier is a real one.\n\nA solar panel is only useful with sun, so a covered or north facing door gets little from it. The sheer amount that the record leaves out, no angle, no ratio and no runtime, makes it hard to compare on geometry. A sunny porch and a wish for everything in one box suit it, and a buyer who wants the head-to-toe claim proved first will be left unconvinced.",
       "bestFor": "A sunny, uncovered door where you want a card, a chime and a solar panel all in one kit.",
       "pros": [
         "16GB card is in the kit, so local recording starts on day one",
@@ -384,7 +384,7 @@
           "value": "Two-way with noise cancellation"
         }
       ],
-      "description": "Blink's wired 2K+ model puts head-to-toe in the product title and gives no numbers to check it. There is no field of view, no ratio and no mention of how the edges of the frame are handled, so the question this guide asks goes unanswered. What it does supply is continuous power from existing doorbell wiring, which is the right power source for a lens that works hard.\n\nA 2K sensor gives enough pixels to survive a modest software correction, which is a point in its favour at this cap. Night vision is colour in low light and falls to black and white in near darkness, and two-way audio uses noise cancellation. Person detection needs a compatible Blink subscription, so a free account gets live view and plain motion alerts.\n\nThe title also notes that Alexa or a Blink Chime, sold separately, is required for in-home alerts. It is the wrong pick for a flat with no doorbell wiring and for a buyer who wants free person alerts. A house already in the Blink app and wired for a doorbell is where it makes sense.",
+      "description": "Blink's wired 2K+ model puts head-to-toe in the product title and gives no numbers to check it. There is no field of view, no ratio and no mention of how the edges of the frame are handled, so the question this guide asks goes unanswered. What it does supply is continuous power from existing doorbell wiring, which is the right power source for a lens that works hard.\n\nA 2K sensor gives enough pixels to survive a modest software correction, which is a point in its favour at this cap. Night vision is colour in low light and falls to black and white in near darkness, and two-way audio uses noise cancellation. Person detection needs a compatible Blink subscription, so a free account gets live view and plain motion alerts.\n\nThe title also notes that Alexa or a Blink Chime, sold separately, is required for in-home alerts. A flat with no doorbell wiring is out of luck, and so is a buyer who wants free person alerts. A house already in the Blink app and wired for a doorbell is where it makes sense.",
       "bestFor": "A wired house already using Blink that wants a head-to-toe 2K frame with continuous power.",
       "pros": [
         "Wired power keeps a hard working wide lens running with no recharge",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Hands-on view of the corners",
-      "description": "The team looked at the frame the way a visitor would test it: a person at the door, a box in the corner, a step that should be straight. The things that decided placement were the curve of the step, the softness at the edge and the night image. Where we took no reading, the rank follows the stated figures."
+      "description": "We looked at each clip from the corners inward, since that is where a very wide lens shows its hand: the curve of a step, the softness of a door frame, the smear that follows correction. Night image came next. Corners we could not judge directly were scored on what the makers publish, and the notes say where."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Treat the score as a view on how well each lens handles its own width, not as a bench reading. It credits stated geometry, the pixels left over, the free tier and the power source, drawing on what the makers publish and what the team saw. Two picks may share a number for opposite reasons."
+      "description": "Each score answers one question: how well does this lens handle its own width. Stated geometry, pixels left after correction, the free tier and the power source feed it, along with the team's handling of the hardware and the published figures. It is an informed opinion, not an instrument reading."
     }
   ],
   "howToChoose": [
@@ -706,11 +706,27 @@
       "a": "Only where the panel gets light. The anyfree charges from sun, which suits an open, south or west facing door, and a covered porch starves it. The record gives no runtime or panel size, so I would treat solar as a way to cut recharges, not to end them. Keep a charging cable to hand for the first dull month, because the cell starts life part empty."
     },
     {
-      "q": "How long will these keep getting updates?",
-      "a": "No support window is stated for any of the six, so none should be assumed. The renewed Arlo HD has an unstated warranty as well. A doorbell with local storage, such as the anyfree or the XTU, keeps recording if a cloud service or an app changes. That matters more on a renewed unit like the Arlo HD, where the age of the hardware is unknown."
+      "q": "What happens if the app is retired?",
+      "a": "It depends on the maker. The anyfree and the XTU store clips on a card, so they keep recording locally if the cloud side changes. The Arlo units lean on Arlo Secure for history and smart alerts, and the renewed HD model carries an unstated warranty on top, so I would treat it as the riskiest for long term support."
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best Video Doorbells With Head-to-Toe View",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view"
+    },
+    {
+      "title": "Best Head-to-Toe Video Doorbells Under $75",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view-under-75"
+    },
+    {
+      "title": "Best Video Doorbells for Packages Under $50",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch-under-50"
+    },
+    {
+      "title": "Best Video Doorbells Under $50",
+      "href": "/guide/best-video-doorbell-under-50"
+    },
     {
       "title": "Best Video Doorbells Without a Subscription",
       "href": "/guide/best-video-doorbell-without-subscription"

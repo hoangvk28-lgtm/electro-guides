@@ -188,3 +188,136 @@ folded into `docs/AGENT-WRITER-PLAYBOOK.md` section 3a, plus a new gate.
   is real and the hands-on voice is this site's differentiator. Corrected to the
   real line, which is that an invented measurement, protocol, duration or
   incident is banned, not the first person.
+
+## Wave 1, writing (2026-12-04)
+
+### The five-guide pilot, written in the main session before any writer spawned
+
+`best-4k-projector-for-daylight-viewing`, `-for-short-throw-setups`,
+`best-av-receiver-for-4k-120hz-passthrough`,
+`best-video-doorbell-without-subscription`, `best-video-doorbell-under-100`.
+
+Chosen to span three clusters, include two siblings of one cluster so lineup
+overlap could be checked, and include one capped slug so the Amazon rule could
+be checked. 5,134 to 5,841 words. metaTitle + 12 between 42 and 51,
+metaDescription 147 to 156. 28 distinct ASINs across 29 product entries.
+
+Gates: cross-dupe zero, near-dupe zero pairs at 0.9 across 977 sentences,
+asin-provenance zero, numeric-provenance zero fabricated product figures,
+template-frame clean at threshold 4, lineup-overlap zero pairs sharing four
+picks. typecheck, lint and build clean; voice gate zero hits; zero full-width
+brackets; zero dashes.
+
+`numeric-provenance` raised three JUDGE lines, all correct arithmetic on two
+published figures (87 inches of screen width, 43 inches of throw distance, a
+700 lumen difference between siblings), plus two hits on the string `120Hz`
+inside a `relatedGuides` title. Both classes are the known gate blind spots
+recorded in CLAUDE.md section 4b.
+
+`$100` appears in all five guides, and in the four uncapped ones only inside
+the `relatedGuides` link title for the capped sibling. Also a known 4b
+false positive.
+
+### opening-repeat earned its port on its first run
+
+Ported from MachineFanatic and run over the five pilot specs: "Here is what
+each" opened a sentence in 4 of 5 guides and "This is the pick" in 3. Both are
+under the ship limit of 6 and both are exactly the template frame the gate
+exists to catch, so all ten instances were rewritten by hand. Top opening is
+now 2. `cross-dupe` and `template-frame` were silent on all of them.
+
+### Batch 1, 45 topics, two writers
+
+Writer A: 27 slugs, both audio-video clusters (13 projector, 14 receiver).
+Writer B: 18 slugs, the doorbell cluster. Split by cluster with every topic
+family kept whole, which is the only split of these three clusters that leaves
+no family straddling two writers. `scripts/clone/axes-b1-a.md` and
+`axes-b1-b.md` give each of the 45 guides the axis it owns.
+
+### Pipeline bug found while splitting
+
+`scripts/clone/plan/generate.mjs` emitted only slug, categorySlug and keywords
+into the wave files, so every wave 1 compact file read `cluster: null` and no
+writer could have located its research file. Fixed, all wave files regenerated,
+and the 100 existing work files backfilled.
+
+## Wave 2, Stage A (2026-12-04)
+
+50 topics: portable-projector 18, kvm-switch 15, motion-sensor 14,
+docking-station 3. Three of the four clusters were categories `junk.mjs` had
+never seen and two of them broke it. Full account in CLAUDE.md section 4c.
+
+```
+KVM switch       45 of 47 real switches dropped as "keyboard" or "laptop",
+                 nine of fifteen topics pushed under the four-item floor
+motion sensor    the for-hallway-lights pools were 100 percent light fixtures
+portable proj.   19 of 100 items were galaxy and star night lights
+corpus diff      1,778 candidates, 307 verdicts changed
+                 153 recoveries, all real KVM switches and docks
+                 154 new drops, all luminaires, galaxy lamps or spare sensor
+                 heads, confined to the two clusters they target
+                 zero real products lost, checked item by item
+```
+
+All 14 motion-sensor pools were re-searched with sensor-shaped keywords rather
+than light-shaped ones, which returned Aqara, SONOFF, THIRDREALITY and Aeotec
+in volume. **Wave 2 finished 50 of 50 READY with no skips.**
+
+Writer C: 21 slugs (portable-projector + docking-station). Writer D: 29 slugs
+(kvm-switch + motion-sensor).
+
+**The owner elected to run four writers at once** rather than wait for wave 1,
+against the playbook's two-agent limit. The measured risk was that 39 of the
+100 products in writer C's portable-projector pool were already in front of
+wave 1's writer A. Mitigation written into writer C's prompt: `ls data/guides/`
+three times during the run, read any 4K projector guide that has appeared, give
+a shared product a different reason for being in the lineup, and report every
+overlapping product with the axis used. The published-set `cross-dupe` run is
+the backstop.
+
+## Wave 3, Stage A (2026-12-04)
+
+50 topics: ups-battery-backup 17, docking-station 14, electric-blanket 14,
+surge-protector 5. **50 of 50 READY, no skips.** `compact.mjs` was run per slug
+rather than with `--all`, because four writers were reading those files.
+
+**The surge protector collision was predicted from the phrase list before the
+fetch**, by reading `junk.mjs` against the product class's own name, which is
+the technique that came out of the KVM bug. A surge protector is a power strip
+and `power strip` is a global phrase. The fetch confirmed it: 77 drops, pools
+reduced to one, one and zero items.
+
+Two further findings, both tested against the 2,123 then-kept titles:
+- Spare UPS batteries evaded `replacement battery for` because the titles
+  interpolate the product name: `Replacement UPS Battery for APC`. Four narrow
+  phrases catch the three Mighty Max cells and the RBC4 pack and nothing else.
+- `non-heated`, a blanket declaring in its own title that it is not the
+  product. One hit in 96 electric blanket items. The cleanest phrase found so
+  far and now the shape to look for first.
+
+```
+corpus diff      2,713 candidates, 83 verdicts changed
+                 79 recoveries, all real surge protectors
+                 4 new drops, all spare UPS batteries
+                 zero real products lost
+```
+
+### The plan generator was splitting 37 of 111 clusters
+
+It filled every wave to exactly 50 and spilled the remainder into the next,
+while its own section heading claimed clusters are never split. That is section
+4b's family problem at wave scale. The packer now ends a wave early rather than
+cut a cluster, `PER_WAVE` is a target, and the report names every remaining
+split. 46 waves, sizes 27 to 50, 2 clusters still split: `docking-station`
+across waves 2 and 3 and `surge-protector` across 3 and 4, both artefacts of
+the frozen prefix. Waves 1 to 3 were verified byte-identical after regenerating.
+
+The surviving split is handled in the briefs:
+`best-docking-station-for-dual-4k-monitors-under-100` and `-under-50` are
+capped siblings of a base guide writer C is producing, so writer F is told to
+read the base first or write those two last, and that the heat and
+two-power-figures arguments belong to guides it does not own.
+
+Writer E: 22 slugs (ups-battery-backup + surge-protector). Writer F: 28 slugs
+(docking-station + electric-blanket). Lists, axes briefs and three research
+files are written and ready; spawning waits on wave 1 and 2 reporting.

@@ -189,7 +189,7 @@
           "value": "0.9 pounds"
         }
       ],
-      "description": "XTU is the strongest hardware here and the least transparent on runtime. The cell is a real 5200 mAh and the claim is one to two months, yet no activation count is given, so the gap between those two months is a coin toss decided by your door. If the record gave an event count I would rank it first, because everything else about the unit is better.\n\nThe 180 degree diagonal view comes with a 1:1 mode, which widens the vertical field and shows a parcel on the mat instead of cropping at the knees, something the 16:9 modes of the others here cannot do. Motion is triggered by PIR, a heat-sensing method that ignores rain and passing headlights but can miss a visitor standing behind glass. Customisable detection zones let you cut off a neighbour's doormat, which in a shared hallway is half the false alerts.\n\nStorage is a card you supply or six second free cloud clips per event. Six seconds is enough to see who rang and not enough to see what they did next, so buy the card. It is the wrong pick for anyone who needs a runtime they can plan around, since the one to two month range has no condition behind it and no way to check it.",
+      "description": "XTU is the strongest hardware here and the least transparent on runtime. The cell is a real 5200 mAh and the claim is one to two months, yet no activation count is given, so the gap between those two months is a coin toss decided by your door. If the record gave an event count I would rank it first, because everything else about the unit is better.\n\nThe 180 degree diagonal view comes with a 1:1 mode, which widens the vertical field and shows a parcel on the mat instead of cropping at the knees, something the 16:9 modes of the others here cannot do. Motion is triggered by PIR, a heat-sensing method that ignores rain and passing headlights but can miss a visitor standing behind glass. Customisable detection zones let you cut off a neighbour's doormat, which in a shared hallway is half the false alerts.\n\nStorage is a card you supply or six second free cloud clips per event. Six seconds is enough to see who rang and not enough to see what they did next, so buy the card. Anyone who plans around a runtime is better served by the BOIFUN, because the one to two month range here has no condition behind it and no way to check it.",
       "bestFor": "A renter whose door opens onto a parcel-heavy landing and who values the vertical view over a printed runtime.",
       "pros": [
         "1:1 mode widens the vertical field so a parcel on the mat stays in frame",
@@ -319,7 +319,7 @@
           "value": "IP65"
         }
       ],
-      "description": "TKMARS takes a different route to the same problem: no home network and no phone. The outdoor unit talks to an indoor monitor over a private 2.4 GHz link, which suits a landlord-managed building where you cannot change the router and a tenant who does not want an account. The cost is that the 1,000 mAh cell is the smallest of the group, and the record says only about 2 months depending on use.\n\nIt does not stream to a cloud, so nothing is uploaded, but it still wakes on every press and the 4.3 inch monitor has to stay on USB-C power. An activation count is missing here as well, so a busy door will land nearer the bottom of the range than the top.\n\nRecording is by ring: the bell takes a photo with no card, holds about 40 to 50 photos in internal memory, then overwrites. Video needs an 8 to 32GB FAT32 TF card, which is not included. Walls change the range sharply, from 50 to 80 meters in open air to 5 to 30 through obstacles, so test it at the planned spots. It will not suit anyone who wants to check the door from work, since there is no remote view at all.",
+      "description": "TKMARS takes a different route to the same problem: no home network and no phone. The outdoor unit talks to an indoor monitor over a private 2.4 GHz link, which suits a landlord-managed building where you cannot change the router and a tenant who does not want an account. The cost is that the 1,000 mAh cell is the smallest of the group, and the record says only about 2 months depending on use.\n\nIt does not stream to a cloud, so nothing is uploaded, but it still wakes on every press and the 4.3 inch monitor has to stay on USB-C power. An activation count is missing here as well, so a busy door will land nearer the bottom of the range than the top.\n\nRecording is by ring: the bell takes a photo with no card, holds about 40 to 50 photos in internal memory, then overwrites. Video needs an 8 to 32GB FAT32 TF card, which is not included. Walls change the range sharply, from 50 to 80 meters in open air to 5 to 30 through obstacles, so test it at the planned spots. There is no remote view at all, so a tenant who wants to check the door from work has nothing to open.",
       "bestFor": "A tenant who wants no app, no account and no router involvement, and is happy to check the door from a screen.",
       "pros": [
         "Works with no router, app or account, so a locked-down building is fine",
@@ -384,7 +384,7 @@
           "value": "Up to 50 photos"
         }
       ],
-      "description": "Qawtor is the only unit here that gives battery figures for both halves of the system. The outdoor camera holds 1,000 mAh for 30 to 60 days of standby, and the indoor monitor carries 600 mAh for 1 to 2 hours if the power fails. A standby range is not an activation count, so I read it as the best case for a door that rarely rings.\n\nThat honesty about the second half is useful in an apartment, where a building power cut takes down the router first and a phone-based bell goes with it. This one has no app and no Wi-Fi, so it keeps working off its own link and the monitor's reserve. The 130 degree view is the narrowest in the lineup, which means a wide landing can hide a visitor at the edge.\n\nStorage is a TF card up to 128GB, plus up to 50 photos held in memory. Range is stated honestly too, at 16 to 262 ft in open air and 16 to 98 ft through wood or walls, so a concrete party wall will cut it hard. It is the wrong choice for anyone who wants remote alerts, because there is no phone link of any kind.",
+      "description": "Qawtor is the only unit here that gives battery figures for both halves of the system. The outdoor camera holds 1,000 mAh for 30 to 60 days of standby, and the indoor monitor carries 600 mAh for 1 to 2 hours if the power fails. A standby range is not an activation count, so I read it as the best case for a door that rarely rings.\n\nThat honesty about the second half is useful in an apartment, where a building power cut takes down the router first and a phone-based bell goes with it. This one has no app and no Wi-Fi, so it keeps working off its own link and the monitor's reserve. The 130 degree view is the narrowest in the lineup, which means a wide landing can hide a visitor at the edge.\n\nStorage is a TF card up to 128GB, plus up to 50 photos held in memory. Range is stated honestly too, at 16 to 262 ft in open air and 16 to 98 ft through wood or walls, so a concrete party wall will cut it hard. Alerts that reach you away from home are not part of this system, since no phone link of any kind exists.",
       "bestFor": "A tenant in an older building where a power cut should not blind the doorbell, and who wants a screen rather than a phone.",
       "pros": [
         "States battery figures for both the camera and the monitor, which is rare",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Read the score as an argument about renters, not a bench result. It weighs the stated battery capacity against its activation count, how a tenant can mount it without drilling, and what recording costs, all taken from what each maker publishes together with how the team handled the units. A pick scoring high here can still lose elsewhere."
+      "description": "Our Performance Score is a judgement made for tenants: battery capacity weighed against its printed activation count, mounting without tools, and what recording costs on day one. It mixes what the team saw handling the units with what each maker publishes, and it is not a laboratory measurement."
     }
   ],
   "howToChoose": [
@@ -711,6 +711,22 @@
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best Video Doorbells for Apartments Without Wiring Under $50",
+      "href": "/guide/best-video-doorbell-for-apartments-without-existing-wiring-under-50"
+    },
+    {
+      "title": "Best Video Doorbells Without Wi-Fi",
+      "href": "/guide/best-video-doorbell-without-wifi"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    },
+    {
+      "title": "Best Video Doorbells Under $75",
+      "href": "/guide/best-video-doorbell-under-75"
+    },
     {
       "title": "Best Video Doorbells Without a Subscription",
       "href": "/guide/best-video-doorbell-without-subscription"

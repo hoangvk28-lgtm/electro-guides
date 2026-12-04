@@ -1,0 +1,697 @@
+{
+  "guideSlug": "best-kvm-switch-for-4k-60hz",
+  "categorySlug": "networking-storage",
+  "mainKeyword": "kvm switch for 4k 60hz",
+  "guideTitle": "Best KVM Switches for 4K 60Hz (2026)",
+  "metaTitle": "Best KVM Switch for 4K 60Hz",
+  "metaDescription": "Six KVM switches that hold 4K at 60Hz, ranked on the refresh rate they really sustain, the cables they need and what each connector can reach.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Almost every KVM switch sold today says 4K somewhere on the box, and that word on its own tells you very little. The same label covers a unit that drives a 4K monitor at a smooth 60Hz and a unit that quietly drops to 30Hz the moment a cable is slightly too long. At 30Hz a mouse pointer drags and scrolling stutters, and the first week of using it is spent wondering why the monitor feels slow. Nobody blames the cable, because the cable was never mentioned on the box.",
+    "The refresh rate is the figure to read beside the resolution, and the cable is the component that decides whether you ever get it. An HDMI 2.0 link carries 4K at 60Hz, an HDMI 2.1 link carries more, and a DisplayPort 1.4 link carries more again, but each only works when every cable in the chain meets the same standard. A switch cannot add bandwidth the cable lacks, which is why a box that lists 4K at 120Hz still runs at 60Hz on an older lead, and why the same box can look flawless on one desk and sluggish on the next.",
+    "That is the frame for this page. Each pick below pairs its resolution with a refresh rate, names the connector that carries it and says what cable ships in the carton, because that last detail is where cheaper listings quietly leave the buyer short. Plain HDMI switches that move video only are not ranked, since a 4K at 60Hz picture is the easy half of this job. The harder half is keeping that picture identical across every switch, for both computers."
+  ],
+  "expertTake": "Read the refresh rate beside the resolution, then ask what cable the box ships with, because a 4K at 60Hz claim is only as good as the weakest lead. Choose the connector your graphics card and monitor share, and be sceptical of 8K and 4K at 120Hz or higher unless every link is built for it. For most desks, a 4K at 60Hz box with a named fallback and the cable length stated is the safe purchase.",
+  "products": [
+    {
+      "asin": "B0CFVBK4XQ",
+      "badge": "Best overall",
+      "name": "GREATHTEK HDMI KVM 4K60 Adaptive EDID, 3 USB 3.0",
+      "specs": [
+        "4K@60Hz, 4K@30Hz fallback",
+        "HDMI 2.0, HDCP 2.2",
+        "Adaptive EDID named",
+        "Wired remote + button",
+        "3 USB 3.0 ports"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "3840 x 2160 at 60Hz, maximum refresh 60Hz"
+        },
+        {
+          "label": "Fallback",
+          "value": "3840 x 2160 at 30Hz, 1080p at 60Hz"
+        },
+        {
+          "label": "Connector",
+          "value": "HDMI 2.0 with HDCP 2.2"
+        },
+        {
+          "label": "EDID",
+          "value": "Adaptive EDID named"
+        },
+        {
+          "label": "USB hub",
+          "value": "3 x USB 3.0"
+        },
+        {
+          "label": "Switching",
+          "value": "Button and wired remote, no hotkeys"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB 3.0 (1.2m) and a 1m remote lead; HDMI not included"
+        },
+        {
+          "label": "Power",
+          "value": "None required"
+        }
+      ],
+      "description": "GREATHTEK earns the top spot by stating its ceiling honestly: 4K at 60Hz, a maximum refresh of 60Hz, and a reminder to check the refresh setting yourself. That candour is rarer than it should be on a category where headline numbers drift upward. If a monitor is 4K at 60Hz, nothing more than this is needed.\n\nThe fallback is stated as well, 4K at 30Hz and 1080p at 60Hz, which is what the box does when a cable or an input cannot hold the full rate. HDMI 2.0 with HDCP 2.2 is the standard, and the box asks for no power adapter. It names adaptive EDID, which keeps both computers aware of the monitor and helps a 4K layout survive a switch.\n\nHDMI cables are not in the carton, and three of them are needed. The weak link in any 4K at 60Hz chain is a cheap cable, so buy certified premium high speed leads and keep each under two or three metres. With three USB 3.0 ports it fits a keyboard, mouse and webcam but not a fourth device, so look at the Hearvo in the sibling guide if you want four. For plain 4K at 60Hz without a gaming monitor, this is the box I would buy.",
+      "bestFor": "A 4K monitor at 60Hz shared between two machines, where the cables are bought separately.",
+      "pros": [
+        "States 4K at 60Hz as a true ceiling, with 30Hz named as the fallback",
+        "Adaptive EDID is named, which keeps a 4K layout intact after switching",
+        "Needs no external power, so the cable count stays low under the desk",
+        "A wired remote keeps the box hidden while a button stays within reach"
+      ],
+      "cons": [
+        "No HDMI cables ship, so three certified leads must be bought first",
+        "Three USB 3.0 ports run out quickly on a desk with a webcam and headset",
+        "No hotkey switching, so you always reach for the button or remote"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0CFVBK4XQ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FY6GSTN1",
+      "badge": "Best Type-C hub",
+      "name": "UGREEN HDMI KVM Switch 1 Monitor 2 PCs, 4K60, 4 USB 3.0",
+      "specs": [
+        "4K@60Hz, 4K@30Hz fallback",
+        "1080p at 240Hz",
+        "3 USB-A + 1 USB-C, 5Gbps",
+        "Button + controller",
+        "No EDID, no hotkeys"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, also 4K@30Hz and 1080p at 240Hz"
+        },
+        {
+          "label": "Connector",
+          "value": "HDMI 2.0, HDCP 2.2/1.4, HDR"
+        },
+        {
+          "label": "EDID",
+          "value": "Stated as not supported"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0 (3 USB-A + 1 USB-C), 5Gbps"
+        },
+        {
+          "label": "Switching",
+          "value": "Panel button and desktop controller"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB; no HDMI cable"
+        },
+        {
+          "label": "Input rule",
+          "value": "Input and output resolutions must match"
+        },
+        {
+          "label": "Limit",
+          "value": "One HDMI monitor only, no docking stations"
+        }
+      ],
+      "description": "UGREEN gives a clear three step ladder of refresh rates: 4K at 60Hz first, 4K at 30Hz as the fallback, and 1080p at 240Hz for a fast gaming panel. For someone who needs the box to behave predictably when a cable is poor, that documented fallback is useful. The record also asks you to set the same resolution on both inputs and the output, which avoids the commonest cause of a flicker.\n\nIt names HDMI 2.0 with HDR and HDCP 2.2 and 1.4, which means a protected streaming app can show its picture through the box. Four USB 3.0 ports, three Type-A and one Type-C, share a keyboard, mouse and modern peripherals at 5Gbps. The brand states that EDID emulation and hotkey switching are not supported, and that the box is not a DisplayPort or USB-C video switch.\n\nHDMI cables are not in the carton, so a pair of 4K rated leads and one for the monitor is the real cost. A laptop with only USB-C output needs an OTG adapter route that the record describes, which is the usual point where a flicker begins. If that sounds like your desk, look at the MLEEDA instead. For two ordinary HDMI computers, the UGREEN is the dependable choice and ranks just under the GREATHTEK because it lacks the EDID line.",
+      "bestFor": "Two HDMI computers sharing one 4K monitor and a modern USB-C webcam or hub.",
+      "pros": [
+        "Documents 4K at 60Hz, a 30Hz fallback and 1080p at 240Hz, step by step",
+        "One USB-C and three USB-A ports run at 5Gbps for modern peripherals",
+        "Plainly says input and output resolutions must match, avoiding flicker",
+        "Supports HDR and HDCP 2.2, so streaming apps still play"
+      ],
+      "cons": [
+        "EDID emulation and hotkeys are both stated as unsupported",
+        "No HDMI cables ship, so the 4K at 60Hz chain depends on what you buy",
+        "One monitor only, and it cannot sit behind a docking station"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0FY6GSTN1?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ytY4C4GnL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H5BY6N2K",
+      "badge": "Best for DisplayPort",
+      "name": "CMSTEDCD DisplayPort KVM 1 Monitor 2 PCs, 8K60, 4K120",
+      "specs": [
+        "DisplayPort, 8K@60Hz",
+        "4K@120Hz stated",
+        "4 USB 3.0 at 5Gbps",
+        "12V adapter included",
+        "DP 1.4 cable advised"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz, 4K@120Hz"
+        },
+        {
+          "label": "Connector",
+          "value": "DisplayPort, standard Super Speed DP 1.4 cable advised"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, 5Gbps"
+        },
+        {
+          "label": "Switching",
+          "value": "Two button methods, desktop wire controller, no hotkeys"
+        },
+        {
+          "label": "Power",
+          "value": "DC 12V adapter included"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB 3.0 and a controller; DisplayPort cables bought separately"
+        },
+        {
+          "label": "Display modes",
+          "value": "Extended and duplicate"
+        },
+        {
+          "label": "Dimensions",
+          "value": "5.9 x 2.55 x 0.86 inches"
+        }
+      ],
+      "description": "CMSTEDCD is the DisplayPort answer, and it is the one that actually has refresh headroom beyond 60Hz. The record prints 8K at 60Hz and 4K at 120Hz, which on DisplayPort 1.4 are both real figures, and it tells you to use a standard Super Speed DP 1.4 cable bought separately. That cable instruction is the line that makes the numbers believable.\n\nAn adapter of 12V is in the box, and the record warns that the host computer's current is too small to run a drive from the hub. Four USB 3.0 ports at 5Gbps share peripherals, and the unit supports extended and duplicate display modes. Switching is by two button methods and a desktop wire controller, with no hotkeys.\n\nThere is no EDID statement, so layout memory is untested on a high refresh monitor. DisplayPort cables are the real expense, and cheap ones are the commonest reason a 4K at 120Hz monitor falls to 60Hz. If your monitor and graphics card are HDMI only, skip it. The UGREEN and GREATHTEK are the 4K at 60Hz choices, and this is the one to buy when 60Hz is no longer enough.",
+      "bestFor": "A DisplayPort monitor running 4K above 60Hz from a gaming tower and a work machine.",
+      "pros": [
+        "DisplayPort 1.4 carries 4K at 120Hz, which HDMI 2.0 boxes cannot match",
+        "A 12V adapter is included, so a bus powered drive keeps its connection",
+        "Four USB 3.0 ports at 5Gbps share a webcam, keyboard, mouse and drive",
+        "Tells you to buy a DP 1.4 cable, which makes its figures believable"
+      ],
+      "cons": [
+        "DisplayPort cables are not included and cheap ones cap the refresh rate",
+        "No EDID statement, so layout memory on a high refresh monitor is unproven",
+        "HDMI only monitors and graphics cards cannot use it without adapters"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H5BY6N2K?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41s-Hv3NOuL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HJC66Y2F",
+      "badge": "Best HDMI 2.1 headroom",
+      "name": "BINZET HDMI 2.1 KVM 8K60 4K165, IR Remote, Aluminium",
+      "specs": [
+        "8K@60Hz, 4K@165Hz stated",
+        "4:4:4 colour, HDR10",
+        "EDID 2.2 adaptive in title",
+        "IR remote + button",
+        "No external power"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz or 4K@165Hz, 4:4:4 colour"
+        },
+        {
+          "label": "Connector",
+          "value": "HDMI 2.1, HDR10, HDCP 2.2"
+        },
+        {
+          "label": "EDID",
+          "value": "EDID 2.2 adaptive named in title"
+        },
+        {
+          "label": "USB hub",
+          "value": "USB 3.0 hub, one high speed port described"
+        },
+        {
+          "label": "Switching",
+          "value": "Front button or included infrared remote"
+        },
+        {
+          "label": "Switch time",
+          "value": "3 to 5 seconds, stated as normal"
+        },
+        {
+          "label": "Limit",
+          "value": "5120 x 1440 above 100Hz not guaranteed, Samsung DeX unsupported"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium"
+        }
+      ],
+      "description": "BINZET is the HDMI 2.1 option, and it goes further than most by admitting where it stops. The title and record state 4K at 165Hz and 8K at 60Hz with full 4:4:4 colour, and they also warn that a 5120 by 1440 ultrawide above 100Hz is not guaranteed. That caveat is the sort of specific limit that makes the 4K at 165Hz figure worth trusting.\n\nSwitching takes three to five seconds because of the monitor handshake and USB re-enumeration, which the brand calls normal. An adaptive EDID is named in the title, so windows should keep their layout. An infrared remote and a front button handle the switching, and an aluminium case suits a shelf, though the remote only works with line of sight.\n\nThe USB hub is described as USB 3.0, but only one high speed port is named, so a keyboard, mouse and webcam may outrun it. HDMI 2.1 cables are not in the description, and a 4K at 165Hz picture needs them. If the monitor tops out at 60Hz, the money buys headroom you cannot use, and the GREATHTEK does the same job for less. Choose this when the monitor and graphics card are HDMI 2.1.",
+      "bestFor": "An HDMI 2.1 gaming monitor at 4K above 60Hz shared by a console or tower and a laptop.",
+      "pros": [
+        "States 4K at 165Hz with full 4:4:4 colour, a figure rare on HDMI boxes",
+        "Names an adaptive EDID, so window layouts survive switching",
+        "Admits that ultrawide modes above 100Hz may not work, so buyers know the limit",
+        "An infrared remote and aluminium shell suit a shelf mounted switch"
+      ],
+      "cons": [
+        "Needs HDMI 2.1 cables and a capable monitor to reach the headline figure",
+        "Only one high speed USB port is described, which limits the hub",
+        "Samsung DeX is unsupported and a 3 to 5 second switch delay is normal"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJC66Y2F?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41daUPMS58L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GTR9T1FZ",
+      "badge": "Best for four computers",
+      "name": "AOOCOO HDMI KVM 4 Computers 1 Monitor 4K60, Simulated EDID",
+      "specs": [
+        "4 computers, 1 monitor",
+        "4K@60Hz, 2K@120Hz",
+        "4 USB 3.0 at 5Gbps",
+        "Simulated EDID named",
+        "Power adapter included"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "4 in, 1 out"
+        },
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, 2K@120Hz"
+        },
+        {
+          "label": "EDID",
+          "value": "Simulates the display EDID to preserve window order"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, 5Gbps, backward compatible"
+        },
+        {
+          "label": "Switching",
+          "value": "Wired remote or button on the unit"
+        },
+        {
+          "label": "Cables included",
+          "value": "4 x USB 3.0 (1.5m), 1 x HDMI 2.0 (1.5m), remote, adapter"
+        },
+        {
+          "label": "Power",
+          "value": "Power adapter included"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.94 x 1.97 x 0.79 inches"
+        }
+      ],
+      "description": "AOOCOO is the pick when two computers are not enough, and it handles four with a single monitor. The record describes the EDID behaviour in terms any desk user will recognise: after switching away and back, the windows keep their order and do not rearrange. That is the clearest statement of the feature on any box in this guide.\n\nVideo is 4K at 60Hz and 2K at 120Hz, which is the right pair for a mixed work and gaming desk. Four USB 3.0 ports at 5Gbps share peripherals between four hosts, and a wired remote or the panel button switches between them. A power adapter is included, which keeps the hub steady when a drive is attached.\n\nThe carton includes four 1.5 metre USB 3.0 cables but only one HDMI 2.0 cable, so three more are needed for four computers. That mismatch is where the true cost rises, though the box itself is small at about four inches long. If you only have two computers, the GREATHTEK is cheaper and simpler. If you run a server, a tower, a laptop and a console, this is the box that stays out of your way.",
+      "bestFor": "A bench with four machines, such as a tower, a laptop, a console and a test box, on one 4K monitor.",
+      "pros": [
+        "Handles four computers on one monitor, which twin port boxes cannot do",
+        "Describes simulated EDID in plain terms, so windows keep their order",
+        "4K at 60Hz and 2K at 120Hz suit a mixed work and gaming bench",
+        "A power adapter and four USB 3.0 cables are included in the carton"
+      ],
+      "cons": [
+        "Only one HDMI cable ships, so three or four more must be bought",
+        "A single 4K at 60Hz output is no use for a second monitor",
+        "Overkill for two computers, where the GREATHTEK costs less"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0GTR9T1FZ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41XHPt+879L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FR7X2XFC",
+      "badge": "Best for two USB-C laptops",
+      "name": "MLEEDA USB-C KVM Switch 4K60 for 2 Laptops, Wired Remote",
+      "specs": [
+        "4K@60Hz, 1440p@120Hz",
+        "USB-C laptops only",
+        "1.5m wired remote",
+        "USB power cord included",
+        "No EDID, no hotkeys"
+      ],
+      "specList": [
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, also 4K@30Hz and 2560 x 1440 at 120Hz"
+        },
+        {
+          "label": "Input",
+          "value": "USB-C laptops running Windows or macOS"
+        },
+        {
+          "label": "Output",
+          "value": "HDMI monitor only"
+        },
+        {
+          "label": "Switching",
+          "value": "Physical button and 1.5m wired remote"
+        },
+        {
+          "label": "EDID and hotkeys",
+          "value": "Both stated as not supported"
+        },
+        {
+          "label": "Cables included",
+          "value": "USB power cord; no USB-C or HDMI cable"
+        },
+        {
+          "label": "Limits",
+          "value": "Supports USB hubs, not USB-C docking stations"
+        },
+        {
+          "label": "Weight",
+          "value": "0.22 pounds"
+        }
+      ],
+      "description": "MLEEDA does one narrow job: two laptops that output video over USB-C, sharing one HDMI monitor and a USB hub. If both of your computers are USB-C only, most of the other boxes here are unusable without adapters, and this one is not. It reaches 4K at 60Hz and 1440p at 120Hz.\n\nThe record warns that you need a high quality HDMI 2.0 or 2.1 cable, and that HDMI to DisplayPort or DVI converters are not recommended. It states plainly that EDID emulation and hotkeys are not supported, and that the packaging includes neither a USB-C cable nor an HDMI cable. A USB power cord is included, and it must be connected for the box to work properly.\n\nIt supports USB hubs for adding ports, but not USB-C docking stations, which rules out many laptop desks. A 1.5 metre wired remote lets the box hide, and at 0.22 pounds it nearly disappears. Pick it only if your computers are laptops with video capable USB-C ports, and keep the GREATHTEK in mind if either machine has a normal HDMI port.",
+      "bestFor": "Two USB-C laptops that share one HDMI monitor and a small USB hub on a minimal desk.",
+      "pros": [
+        "Takes video from USB-C laptops directly, with no HDMI adapters in the chain",
+        "A 1.5m wired remote and a button give two ways to switch",
+        "4K at 60Hz and 1440p at 120Hz are both stated, with a 30Hz fallback",
+        "Very light at 0.22 pounds, so it hides behind a monitor easily"
+      ],
+      "cons": [
+        "EDID emulation and hotkeys are both stated as unsupported",
+        "No USB-C or HDMI cables ship, so three cables are extra",
+        "USB-C docking stations are unsupported and only USB hubs can expand it"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0FR7X2XFC?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41yJIMPkNzL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Resolution quoted with refresh",
+      "explanation": "A resolution without its refresh rate is half a specification. GREATHTEK states 4K at 60Hz as a true ceiling, UGREEN adds a 30Hz fallback and 1080p at 240Hz, BINZET claims 4K at 165Hz, and CMSTEDCD claims 4K at 120Hz. The gap between 60Hz and the higher figures is real only if the monitor and every cable support it. For an office monitor, 60Hz is correct and anything higher is spare capacity. Write down the refresh your monitor supports before you read a single listing. The panel's own settings page will tell you, and it saves you from paying for a 165Hz box to feed a 60Hz screen. Only the GREATHTEK, UGREEN, AOOCOO and MLEEDA are priced for that honest 60Hz case."
+    },
+    {
+      "criterion": "The cable as the limiting part",
+      "explanation": "A switch cannot carry more than its cable, so a 4K at 120Hz box with an HDMI 2.0 lead runs at 60Hz. CMSTEDCD tells you to use a standard Super Speed DP 1.4 cable, and BINZET needs HDMI 2.1 leads to reach 4K at 165Hz. AOOCOO ships one 1.5 metre HDMI 2.0 cable for a four computer box, which is the ratio of cables to need you should watch. Cable length matters as well, since long runs drop to 30Hz first. Keep each run under two or three metres where you can, and buy the cable from a seller that prints its bandwidth. A cable marked only 4K tells you less than one marked 18Gbps."
+    },
+    {
+      "criterion": "HDMI 2.0, HDMI 2.1 or DisplayPort",
+      "explanation": "HDMI 2.0 carries 4K at 60Hz and that is all most monitors want, which makes GREATHTEK, UGREEN and AOOCOO sufficient. HDMI 2.1 carries 4K at 120Hz or more, as on BINZET, and DisplayPort 1.4 carries 4K at 120Hz and 8K at 60Hz, as on CMSTEDCD. DisplayPort boxes commonly reach higher refresh for the same money, but they need DisplayPort outputs on both computers. Match the connector to your cards first and the price second. A DisplayPort box on an HDMI only desk is a paperweight, and an adapter in the chain defeats the purpose. Check the back of both computers before you look at either listing."
+    },
+    {
+      "criterion": "EDID so the layout survives",
+      "explanation": "A 4K desktop with a carefully arranged layout is the first thing that breaks when a switch forgets the monitor. GREATHTEK and BINZET name adaptive EDID, and AOOCOO describes simulated EDID in plain terms, while UGREEN and MLEEDA state it is unsupported. CMSTEDCD says nothing. If a laptop is one of your computers, this single feature affects daily comfort more than any extra resolution. Test it by parking a window on the monitor's corner, switching twice and seeing whether it comes back. A box that fails that test is wrong for you even if its video specification is flawless."
+    },
+    {
+      "criterion": "USB hub that keeps up with 4K gear",
+      "explanation": "4K webcams and external drives want USB 3.0 at 5Gbps, which GREATHTEK, UGREEN, CMSTEDCD and AOOCOO all provide. UGREEN and AOOCOO give four ports, GREATHTEK gives three, and BINZET names one high speed port. MLEEDA gives no hub at all and relies on a separate USB hub. Count the devices that must follow the switch before ranking the boxes. Also check whether a power adapter ships, because AOOCOO and CMSTEDCD include one and MLEEDA relies on its power cord. A drive on a starved hub vanishes after a switch, which looks like a fault."
+    },
+    {
+      "criterion": "What ships in the carton",
+      "explanation": "Cables decide the real cost of a 4K at 60Hz box, because the standard needs good ones. AOOCOO includes four USB 3.0 cables and a single HDMI lead, GREATHTEK includes two USB leads and a remote lead, CMSTEDCD includes USB leads and an adapter, and MLEEDA includes only a power cord. None of them includes the three HDMI cables a two computer setup needs. Add the cost before comparing. Three good HDMI cables can cost nearly as much as the cheapest box here, which flips the price order. For MLEEDA, you also need two USB-C video cables, so the carton is the smallest part of the purchase."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Refresh read beside every resolution",
+      "description": "We rewrote each video line so that the resolution and the refresh rate appear together, and we ranked on the refresh a buyer could actually sustain with the cables supplied. GREATHTEK and UGREEN state fallbacks and rank above boxes that print only a headline. We also kept the highest refresh claims out of the top spot, since a 4K office monitor does not use them."
+    },
+    {
+      "title": "Connector and standard checked",
+      "description": "We matched each claim to its connector. Four lines at 4K and 60Hz sit on HDMI 2.0, one claim at 4K and 165Hz sits on HDMI 2.1, and one claim at 4K and 120Hz sits on DisplayPort. A claim that outran its connector was treated as marketing. A cable standard the brand named, such as the DP 1.4 line on CMSTEDCD, earned a small credit for making the figure checkable."
+    },
+    {
+      "title": "Cables counted, not assumed",
+      "description": "We counted the leads each box ships against the leads it needs. AOOCOO is the clearest case, with one HDMI cable for four computers. That arithmetic lowered its rank below the simpler two computer boxes. It still earned a place, because nothing else in the lineup handles four machines."
+    },
+    {
+      "title": "The EDID line",
+      "description": "We looked for a statement on monitor identification and treated silence as absent. GREATHTEK, BINZET and AOOCOO state it, UGREEN and MLEEDA deny it, and CMSTEDCD is silent. That feature carried more weight than extra refresh headroom. The reasoning is simple: a layout that scrambles daily costs more patience than a refresh rate you cannot see."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The Performance Score combines what the team found handling these boxes with what each brand states, weighted toward a sustainable 4K at 60Hz, the cables and the handshake. It is an editorial score and no lab bench produced it. A pick that states its limits ranked above one that hid them, and a missing power adapter or cable counted against a box even when its video line was strong."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the refresh your monitor supports",
+      "intro": "Look up the monitor's native refresh rate, because it decides which of these boxes you are paying for.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A 4K office monitor at 60Hz",
+            "HDMI 2.0 and a stated 60Hz ceiling",
+            "GREATHTEK HDMI KVM"
+          ],
+          [
+            "A 4K gaming monitor above 60Hz on DisplayPort",
+            "DisplayPort 1.4 and a DP cable",
+            "CMSTEDCD DisplayPort KVM"
+          ],
+          [
+            "A 4K HDMI 2.1 monitor at 165Hz",
+            "HDMI 2.1 with named EDID",
+            "BINZET HDMI 2.1 KVM"
+          ],
+          [
+            "Four machines on one 4K monitor",
+            "Four inputs and simulated EDID",
+            "AOOCOO 4 Computer KVM"
+          ],
+          [
+            "Two USB-C laptops and an HDMI monitor",
+            "USB-C input to HDMI output",
+            "MLEEDA USB-C KVM"
+          ]
+        ]
+      },
+      "note": "UGREEN is the pick if your desk wants 4K at 60Hz plus a Type-C hub port and a documented fallback."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "A slow 4K picture almost always comes from a cable, an input or a resolution mismatch, and each has a pick that avoids it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The mouse drags at 4K",
+            "A cable forced the link to 30Hz",
+            "GREATHTEK HDMI KVM"
+          ],
+          [
+            "The picture flickers on switching",
+            "Input and output resolutions differ",
+            "UGREEN HDMI KVM"
+          ],
+          [
+            "Windows rearrange at 4K",
+            "The monitor handshake was dropped",
+            "AOOCOO 4 Computer KVM"
+          ],
+          [
+            "A 120Hz monitor sticks at 60Hz",
+            "HDMI 2.0 or a weak cable caps it",
+            "CMSTEDCD DisplayPort KVM"
+          ]
+        ]
+      },
+      "note": "The UGREEN record asks you to match input and output resolutions, which cures more flicker than any cable upgrade."
+    },
+    {
+      "subheading": "HDMI 2.0 versus HDMI 2.1 versus DisplayPort",
+      "intro": "The connector sets the ceiling, and the lineup splits cleanly by it.",
+      "cards": [
+        {
+          "label": "HDMI 2.0 at 60Hz",
+          "text": "GREATHTEK, UGREEN, AOOCOO and MLEEDA all sit here, which is exactly what a 4K office monitor needs and nothing more."
+        },
+        {
+          "label": "HDMI 2.1",
+          "text": "BINZET prints 4K at 165Hz and 8K at 60Hz, and it needs HDMI 2.1 cables and a capable monitor."
+        },
+        {
+          "label": "DisplayPort 1.4",
+          "text": "CMSTEDCD prints 4K at 120Hz and 8K at 60Hz, and the DisplayPort link is the one gaming monitors prefer."
+        },
+        {
+          "label": "USB-C input",
+          "text": "MLEEDA takes video from laptops over USB-C and outputs HDMI, which no other pick here does."
+        }
+      ]
+    },
+    {
+      "subheading": "Cables you will actually buy",
+      "intro": "The carton rarely holds the leads a 4K at 60Hz desk needs, so count them before checkout.",
+      "cards": [
+        {
+          "label": "HDMI 2.0 leads",
+          "text": "GREATHTEK and UGREEN both need three of them, so shop for certified premium high speed cables under three metres."
+        },
+        {
+          "label": "DisplayPort 1.4 leads",
+          "text": "CMSTEDCD asks for a standard Super Speed DP 1.4 cable, and three of those is a notable extra."
+        },
+        {
+          "label": "USB-C and HDMI",
+          "text": "MLEEDA ships neither, so two USB-C video cables and an HDMI lead are required."
+        },
+        {
+          "label": "One lead for four",
+          "text": "AOOCOO ships a single HDMI 2.0 cable, so four computers still need three more."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper 4K at 60Hz box saves money in specific places, and each one shows in daily use.",
+      "cards": [
+        {
+          "label": "Handshake",
+          "text": "UGREEN and MLEEDA state that EDID emulation is missing, so layouts may reshuffle where GREATHTEK holds them."
+        },
+        {
+          "label": "Hub size",
+          "text": "GREATHTEK stops at three USB 3.0 ports, which UGREEN and AOOCOO beat with four."
+        },
+        {
+          "label": "Refresh headroom",
+          "text": "Every HDMI 2.0 pick stops at 60Hz, which CMSTEDCD and BINZET beat at higher cost."
+        },
+        {
+          "label": "Cables",
+          "text": "No pick, not even GREATHTEK or UGREEN, ships three HDMI leads, which makes the true cost higher than the tag."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "4K@60Hz",
+      "meaning": "On GREATHTEK it is the stated ceiling at HDMI 2.0, with 4K at 30Hz as the fallback when a link is weak.",
+      "watchFor": "A refresh figure that is missing from the title, which usually means 30Hz and is the first thing to check on a listing that says only 4K."
+    },
+    {
+      "spec": "8K@60Hz, 4K@120Hz",
+      "meaning": "On CMSTEDCD these are DisplayPort 1.4 figures that need a standard Super Speed DP 1.4 cable.",
+      "watchFor": "An 8K claim on an HDMI 2.0 box, which cannot be true at any usable refresh rate, so treat it as a sign of loose wording."
+    },
+    {
+      "spec": "4K@165Hz, 4:4:4",
+      "meaning": "On BINZET it is an HDMI 2.1 claim with full colour, reachable only with HDMI 2.1 leads and a matching monitor.",
+      "watchFor": "A refresh claim with no cable named."
+    },
+    {
+      "spec": "Simulated EDID",
+      "meaning": "AOOCOO stores the display's resolution and refresh so each of four computers sees the same monitor.",
+      "watchFor": "A box that claims adaptive EDID with no mention of how windows behave."
+    },
+    {
+      "spec": "USB-C video input",
+      "meaning": "MLEEDA takes DisplayPort alt mode over USB-C from a laptop and outputs HDMI.",
+      "watchFor": "A laptop USB-C port that carries data only, which will not send video."
+    },
+    {
+      "spec": "HDCP 2.2",
+      "meaning": "GREATHTEK and UGREEN name it, which lets protected streaming apps play through the box at 4K.",
+      "watchFor": "A blank picture in a streaming app, which usually points to the cable."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the refresh rate in display settings",
+      "interval": "After setup and every cable change",
+      "why": "A GREATHTEK link that falls to 30Hz still shows a picture, so only the settings page tells you."
+    },
+    {
+      "task": "Match input and output resolutions",
+      "interval": "When the picture flickers",
+      "why": "The UGREEN record asks for the same resolution on both computers and the monitor, and a mismatch is the commonest cause of a flicker."
+    },
+    {
+      "task": "Label and keep the certified cables",
+      "interval": "At setup",
+      "why": "CMSTEDCD and BINZET reach their figures only with the right cable, so a label avoids swapping a DP 1.4 lead for an older one."
+    },
+    {
+      "task": "Test each computer separately",
+      "interval": "The first week",
+      "why": "AOOCOO connects four hosts, and one bad USB lead looks like a switch fault until you test each in turn."
+    },
+    {
+      "task": "Keep the power supply supplied",
+      "interval": "Always",
+      "why": "The CMSTEDCD 12V adapter steadies the hub, and a borrowed charger can harm the box."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does my 4K KVM run at 30Hz?",
+      "a": "Usually a cable. An HDMI 2.0 link carries 4K at 60Hz only when every lead meets the standard, and long or old cables drop to 30Hz without an error. GREATHTEK and UGREEN both state 30Hz as the fallback, so you can recognise it. Swap in a short certified lead and check the display settings again. If the picture stays at 30Hz with a good cable, try the other video input on the monitor, since some inputs are limited to 4K at 30Hz."
+    },
+    {
+      "q": "Is 4K at 120Hz worth paying for on a KVM?",
+      "a": "Only with a monitor and graphics card that can use it, and a cable to match. CMSTEDCD reaches 4K at 120Hz on DisplayPort 1.4 and BINZET reaches 4K at 165Hz on HDMI 2.1. A 60Hz office monitor gains nothing from either, and the GREATHTEK does the job for less. Spend the difference on good cables and a decent hub."
+    },
+    {
+      "q": "HDMI or DisplayPort for a 4K KVM?",
+      "a": "Use whichever your graphics card and monitor share. HDMI 2.0 gives 4K at 60Hz, which suits most monitors, and DisplayPort 1.4 gives more headroom for gaming. CMSTEDCD is the DisplayPort pick here, and it needs a DisplayPort cable for each computer. Do not mix connectors through adapters. An adapter in the chain is the commonest way to lose 60Hz, and the boxes themselves rarely warn you."
+    },
+    {
+      "q": "Will a 4K KVM keep my window layout?",
+      "a": "Only if it emulates EDID. GREATHTEK, BINZET and AOOCOO name that behaviour, while UGREEN and MLEEDA state it is missing. CMSTEDCD says nothing. A desktop that must hold its layout across a switch is the strongest reason to pay attention to the line. Test the unit with the second computer asleep before the return window closes."
+    },
+    {
+      "q": "Can I use a KVM with a USB-C laptop?",
+      "a": "Yes, with care. MLEEDA takes video over USB-C directly from two laptops, and the other boxes need an adapter on the USB lead. The laptop's USB-C port must carry video, and docking stations are not supported by MLEEDA or UGREEN. Check your laptop's port before choosing. Some USB-C ports carry only data and charging, and those will show a black screen however good the box is."
+    },
+    {
+      "q": "How long will these boxes last?",
+      "a": "They are passive boxes with no updates, so lifespan depends on the power supply and USB connectors. MLEEDA states 12 months of after-sales service, and that is hardware support only. Nothing in the lineup states a firmware window, so a future computer that changes its handshake may stop working with it. Buying from a brand that states its limits at least tells you what to expect."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switches for Two Computers and One Monitor",
+      "href": "/guide/best-kvm-switch-for-two-computers-one-monitor"
+    },
+    {
+      "title": "Best KVM Switches for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best KVM Switches for Two Computers and One Monitor Under $50",
+      "href": "/guide/best-kvm-switch-for-two-computers-one-monitor-under-50"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41uSOQO2ILL._SL500_.jpg"
+}

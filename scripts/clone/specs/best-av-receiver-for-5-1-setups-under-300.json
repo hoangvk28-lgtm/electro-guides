@@ -1,0 +1,728 @@
+{
+  "guideSlug": "best-av-receiver-for-5-1-setups-under-300",
+  "categorySlug": "audio-video",
+  "mainKeyword": "av receiver for 5.1 setups under $300",
+  "guideTitle": "Best AV Receivers for 5.1 Setups Under $300 (2026)",
+  "metaTitle": "Best 5.1 AV Receivers Under $300",
+  "metaDescription": "Six 5.1 boxes under $300 sorted by who can decode Dolby and DTS: one states it, one says PCM only, one says no decoding, and three say nothing at all.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Under three hundred dollars the phrase 5.1 channel stops describing one product and starts describing two. One is a receiver, which decodes the soundtrack, switches HDMI and amplifies five speakers. The other is a multichannel amplifier, which only amplifies and relies on something upstream to decode. They look alike from the front, they share a search page and they are sold with the same five point one label, and the difference between them decides whether a film plays in surround or in stereo spread across five speakers.",
+    "Decoding is the quiet specification. A Dolby or DTS soundtrack on a disc or a stream is a compressed package that has to be unpacked into separate channels, and the unit that unpacks it has to be told how. Some of these boxes say they do it, some say they cannot and some are silent, and silence on this point is a warning, because a maker that decoded Dolby would normally say so on the front of the box. The TV can sometimes decode for the amplifier, but only into stereo or a limited format.",
+    "That makes this guide an exercise in reading what the record says and what it leaves out. It ranks six candidates on how plainly they state their decoding, keeps the usual honesty about power and HDMI, and reports plainly when a figure is a peak and not a continuous number. The aim is for a buyer to leave knowing which of these boxes will play a film in surround and which will not."
+  ],
+  "expertTake": "Look for the words Dolby, DTS and decoding in the record, and for the word HDMI. A box with HDMI in and a stated decoder is a receiver, and a box with neither is an amplifier that plays stereo across five speakers. Then check that any wattage is continuous and not peak, and ignore anything quoted in thousands of watts. Under this cap, the honest answer is that one pick states its decoding and the rest leave you to guess. Whatever you choose, run the surround test on the first evening, because the return window is your only real protection at this price.",
+  "products": [
+    {
+      "asin": "B0D7RGK7YF",
+      "badge": "Best decoder under the cap",
+      "name": "JBL MA310 5.2 channel, 60W x 5, native Dolby and DTS decoding",
+      "specs": [
+        "Native 5-channel Dolby and DTS decoding",
+        "5.2 channel, 60W x 5",
+        "4 HDMI in, 1 out, ARC",
+        "4K video",
+        "Bluetooth 5.1"
+      ],
+      "specList": [
+        {
+          "label": "Decoding",
+          "value": "Native 5-channel Dolby and DTS"
+        },
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "60W x 5, conditions not stated"
+        },
+        {
+          "label": "HDMI",
+          "value": "Four inputs, one output, ARC"
+        },
+        {
+          "label": "Video",
+          "value": "4K, HDR not detailed"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.1 with Low Energy"
+        },
+        {
+          "label": "Room correction",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "11.24 pounds"
+        }
+      ],
+      "description": "This is the only box in the guide that says, in plain words, that it decodes Dolby and DTS natively in five channels. That makes it a real receiver, with four HDMI inputs, one output and ARC, and the safest buy for someone whose priority is hearing a film in surround, though it sits near the top of the price band, so it is the pick most likely to drift above the $300 cap.\n\nThe things it leaves out matter less than the thing it says. Sixty watts across five channels has no impedance or distortion beside it, the 4K statement does not say whether HDR passes, and the ARC is plain ARC, so lossless audio from a TV is not promised. No room correction is named. At 11.24 pounds it is far lighter than a full receiver, which suggests a modest power supply, so keep it with efficient speakers.\n\nBluetooth 5.1 with Low Energy is the only wireless. I rank it first because decoding is the question this guide asks and it answers it. Against the Sony STR-DH590 it states decoding and loses the published power conditions, and against the Pyle PFA560BT it is simply a different class of product. A buyer with a large room or power-hungry speakers should look beyond the cap.",
+      "bestFor": "A bedroom or small lounge where a film has to play in real surround and the speakers are efficient.",
+      "pros": [
+        "States native Dolby and DTS decoding in five channels outright",
+        "Four HDMI inputs and ARC cover a TV, a console and a streamer",
+        "At 11.24 pounds it fits a shallow shelf or a bedroom cabinet",
+        "Bluetooth 5.1 with Low Energy keeps wireless simple and stable"
+      ],
+      "cons": [
+        "The 60W x 5 rating gives no impedance, channels driven or distortion",
+        "Plain ARC and no stated HDR or 4K120 pass-through for new consoles",
+        "No room correction is named, so levels and distances are set by hand"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0D7RGK7YF?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21e9H3AlyaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B078WG7HZY",
+      "badge": "Best stated power conditions",
+      "name": "Sony STR-DH590 5.2 channel, 725W at 6 ohms, 4K HDR pass-through",
+      "specs": [
+        "5.2 channel, 725W at 6 ohms",
+        "THD 0.9 percent at 1kHz",
+        "4K HDR pass-through",
+        "4 HDMI in, 1 out, ARC",
+        "S-Force PRO virtual surround"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "725W at 6 ohms, 1kHz, 0.9% THD"
+        },
+        {
+          "label": "HDMI",
+          "value": "Four inputs, one output, ARC, 4K HDR pass-through"
+        },
+        {
+          "label": "Decoding",
+          "value": "Formats not named in the record"
+        },
+        {
+          "label": "Surround",
+          "value": "S-Force PRO virtual front surround"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth with standby"
+        },
+        {
+          "label": "Other",
+          "value": "FM tuner, headphone jack, four RCA inputs"
+        },
+        {
+          "label": "Weight",
+          "value": "17.1 pounds"
+        }
+      ],
+      "description": "A named 5.2 channel receiver with four HDMI inputs and ARC, which already puts it ahead of the amplifiers on the page, and the only record to print the conditions behind its power: 725W at 6 ohms, at 1kHz, with 0.9 percent total harmonic distortion. That is more disclosure than any other pick offers, though the distortion limit is loose and the figure reads as a total, so each of five channels would share about 145W if it is a sum.\n\nWhat the record does not say is which formats it decodes, and for this guide that is the central omission. The bullets mention virtual front surround that works from a two-speaker layout, 4K HDR pass-through and Bluetooth standby, and nothing about Dolby or DTS. A maker normally lists the formats it supports, so I would confirm on the box before relying on it, though I expect a receiver of this class to decode the common ones.\n\nIt weighs 17.1 pounds, has an FM tuner and four stereo RCA inputs, and sits at the top of the price band. Compared with the JBL MA310 it is heavier and states its power better, and it states its decoding worse. A buyer who needs the decoding confirmed in writing should take the JBL, and one who wants the more transparent amplifier rating should take this.",
+      "bestFor": "A 5.1 room with a TV and a Blu-ray player where a stated power condition matters and the decoder can be checked on the box.",
+      "pros": [
+        "Power is stated at 6 ohms, 1kHz and 0.9% THD, which is rare under this cap",
+        "Four HDMI inputs with ARC and 4K HDR pass-through cover a TV setup",
+        "Bluetooth standby turns the receiver on from a phone, no remote needed",
+        "A real receiver chassis at 17.1 pounds, not a plastic amplifier box"
+      ],
+      "cons": [
+        "The record never names the Dolby or DTS formats it decodes",
+        "The 0.9% THD limit is loose and the figure reads as a total",
+        "No eARC, 4K at 120Hz or room correction is stated in the record"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B078WG7HZY?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31RgC4qktpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H4MMKV5N",
+      "badge": "Biggest claims, least detail",
+      "name": "Pyle 9.1 channel AV receiver, 3000W max, HDMI 2.1, Bluetooth",
+      "specs": [
+        "9.1 channel, 3000W max",
+        "HDMI 2.1 8K/4K pass-through",
+        "Class D amplification",
+        "Bluetooth streaming",
+        "USB, optical, coaxial"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "9.1 Class D"
+        },
+        {
+          "label": "Power",
+          "value": "3000W max, no continuous figure"
+        },
+        {
+          "label": "HDMI",
+          "value": "HDMI 2.1, 8K/4K pass-through"
+        },
+        {
+          "label": "Decoding",
+          "value": "Not stated"
+        },
+        {
+          "label": "Inputs",
+          "value": "HDMI, optical, coaxial, USB, analog"
+        },
+        {
+          "label": "Processing",
+          "value": "Built-in DSP"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Weight",
+          "value": "Not stated"
+        }
+      ],
+      "description": "Nine channels, 3000 watts and HDMI 2.1 with 8K pass-through is the headline, and none of it is stated in a way I can use. The 3000W is a maximum, which is a peak figure and not continuous power, and spread over nine channels it would be about 333W each, a number no unit of this size and cost can deliver. I read it as a marketing line, and I would plan on a fraction of it.\n\nThe record says HDMI 2.1 with 8K and 4K pass-through for movies, gaming and streaming, without a count of inputs, without a bandwidth figure and without a word on VRR, ALLM or eARC. It lists HDMI, optical, coaxial, USB and analog inputs, a DSP and a remote, and it never says whether it decodes Dolby or DTS. Without that statement, I cannot tell you whether it is a receiver or a very loud amplifier with HDMI sockets.\n\nIt appears in the published 4K 120Hz guide as a cautionary pick, and the same caution applies here. It is the box to buy only if you can return it, and the JBL MA310 is the answer for a buyer who wants decoding stated. A nine channel layout is also far beyond what a 5.1 room uses, and the extra channels are an unprovable benefit.",
+      "bestFor": "A buyer with a generous return window who wants to test a nine channel box before trusting its claims.",
+      "pros": [
+        "Nine amplified channels leave room to add surrounds, centres and heights",
+        "Offers HDMI, optical, coaxial, USB and analog inputs on one chassis",
+        "Built-in DSP and a remote make everyday operation simple to learn",
+        "Class D amplification keeps the chassis cooler than its channel count suggests"
+      ],
+      "cons": [
+        "3000W max is a peak figure, about 333W a channel, and no continuous number is given",
+        "HDMI 2.1 is claimed with no input count, bandwidth or gaming features named",
+        "Dolby and DTS decoding are never stated, so it may only amplify"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H4MMKV5N?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31QN2m-1QrL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H8P4CHS6",
+      "badge": "Clearest about what it cannot do",
+      "name": "AUDISHAKO HZ5800 5.1 amplifier, 180W RMS at 4 ohms, no decoding",
+      "specs": [
+        "5.1 channel amplifier",
+        "180W RMS at 4 ohms total",
+        "No HDMI, no Dolby decoding",
+        "3 karaoke mic inputs",
+        "Optical, coaxial, Bluetooth"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "5.1 channel amplifier, not a receiver"
+        },
+        {
+          "label": "Power",
+          "value": "180W RMS at 4 ohms, 1500W peak"
+        },
+        {
+          "label": "Per channel",
+          "value": "45W x 2 front, 15W x 2 surround, 15W centre, 45W sub"
+        },
+        {
+          "label": "Decoding",
+          "value": "None, no Dolby, no HDMI"
+        },
+        {
+          "label": "Inputs",
+          "value": "Optical, coaxial, USB, SD, FM, Bluetooth"
+        },
+        {
+          "label": "Microphones",
+          "value": "Three inputs with echo and delay"
+        },
+        {
+          "label": "Controls",
+          "value": "Independent channel and subwoofer levels"
+        },
+        {
+          "label": "Weight",
+          "value": "Not stated"
+        }
+      ],
+      "description": "This record does something none of its neighbours does, which is say plainly what it lacks: no HDMI input, no Dolby decoding and no streaming protocol. That is a straight statement of what it is, a multichannel amplifier with a Bluetooth input, and I trust the rest of its figures more for it. It is the pick for a karaoke night and not for a film.\n\nThe power is stated honestly as 180W RMS at 4 ohms with a per-channel breakdown: 45W for each front speaker, 15W for each surround, 15W for the centre and 45W for the subwoofer channel, which adds up to the 180W and is why I believe it. The 1500W peak figure is marketing, and 15W for a surround is modest. Three microphone inputs with separate mic and music volumes, echo and delay make it a party box first.\n\nOptical and coaxial inputs accept a TV or Blu-ray player, though without a decoder a Dolby bitstream will not play in surround, and the TV usually has to be set to output stereo PCM. A buyer who wants film should take the JBL MA310, and one who wants karaoke with a 5.1 layout and honest power will find this suits. Do not buy it for surround movies.",
+      "bestFor": "A karaoke or party room with five speakers and a sub where music matters more than films.",
+      "pros": [
+        "Says plainly it has no HDMI and no Dolby decoding, so there is no surprise",
+        "Per-channel power is itemised and adds up to the 180W RMS total",
+        "Three microphone inputs with echo and delay suit karaoke nights",
+        "Independent controls for surround, centre and subwoofer levels"
+      ],
+      "cons": [
+        "No HDMI and no Dolby or DTS decoding, so films will not play in surround",
+        "Only 15W for each surround and the centre limits a larger room",
+        "The 1500W peak figure is marketing and the weight is not stated"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0H8P4CHS6?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41K2bKREzzL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FKMZ7RTM",
+      "badge": "Best PCM-only amplifier",
+      "name": "Donner MAMP4 5.1 amplifier, 60W/4 ohm fronts, PCM decoding only",
+      "specs": [
+        "5.1 channel amplifier",
+        "60W at 4 ohms fronts, 25W x 3",
+        "PCM decoding only",
+        "Bluetooth 5.3, optical, coaxial",
+        "No HDMI"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "5.1 channel amplifier, no HDMI"
+        },
+        {
+          "label": "Power",
+          "value": "60W at 4 ohms L/R, 25W x 3 surrounds and centre"
+        },
+        {
+          "label": "Decoding",
+          "value": "PCM only, no Dolby or DTS"
+        },
+        {
+          "label": "Inputs",
+          "value": "Optical, coaxial, RCA, AC-3, USB to 64GB, FM"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.3"
+        },
+        {
+          "label": "Microphones",
+          "value": "Two 1/4 inch inputs, talk-over"
+        },
+        {
+          "label": "Memory",
+          "value": "Saves mode, volume and EQ at power-off"
+        },
+        {
+          "label": "Weight",
+          "value": "13.23 pounds"
+        }
+      ],
+      "description": "The note in the record is the whole entry: only PCM decoding is supported, and Dolby and DTS decoding are not. That is the same plain honesty as the AUDISHAKO HZ5800, with slightly better power, 60W at 4 ohms for each front speaker and 25W for each of the three others. It is an amplifier, with no HDMI at all, and a TV has to be set to output PCM over optical for it to work.\n\nWhat it gives you is a tidy music-first system. Bluetooth 5.3 is the newest in the guide, USB plays from drives up to 64GB, two microphone inputs have a talk-over function, and the unit remembers its mode, volume and EQ across power cycles. Relays reduce standby noise, which suits a bedroom. The weight is 13.23 pounds, heavier than the AUDISHAKO and lighter than a receiver.\n\nAn AC-3 input is listed, which is a Dolby format name, but the same record says Dolby decoding is not supported, so I read it as a connector and not a decoder. For a buyer who wants five speakers for music and karaoke and a TV that outputs PCM, it is fine. For films in surround, the JBL MA310 is the only pick here that states what is needed.",
+      "bestFor": "A music-first 5.1 room with a TV that outputs stereo PCM and a taste for karaoke.",
+      "pros": [
+        "States plainly that only PCM decoding is supported, with no surprise",
+        "60W at 4 ohms on the fronts is itemised, which is clearer than a peak",
+        "Bluetooth 5.3 and USB to 64GB cover most modern music sources",
+        "Remembers its mode, volume and EQ settings after every power-off"
+      ],
+      "cons": [
+        "No HDMI and no Dolby or DTS decoding, so surround films need a workaround",
+        "25W for the surrounds and centre is modest for a large room",
+        "An AC-3 input is listed but decoding is not, which can confuse"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FKMZ7RTM?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41fbgI8oFnL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09P8TCTJJ",
+      "badge": "Smallest and least documented",
+      "name": "Pyle PFA560BT 5.1 amplifier, 100W peak, HDMI in and out, 12V",
+      "specs": [
+        "5.1 channel, 100W peak",
+        "2 HDMI in, 1 HDMI out",
+        "RCA subwoofer output",
+        "Bluetooth, FM, 12V adapter",
+        "5 speaker terminal sets"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "5.1 channel amplifier with HDMI sockets"
+        },
+        {
+          "label": "Power",
+          "value": "100W peak, no continuous figure"
+        },
+        {
+          "label": "HDMI",
+          "value": "Two inputs, one output, version not stated"
+        },
+        {
+          "label": "Decoding",
+          "value": "Not stated"
+        },
+        {
+          "label": "Outputs",
+          "value": "RCA subwoofer, five speaker terminal sets"
+        },
+        {
+          "label": "Power supply",
+          "value": "12V adapter"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth, FM antenna input"
+        },
+        {
+          "label": "Weight",
+          "value": "2.6 pounds"
+        }
+      ],
+      "description": "A 12V adapter and a weight of 2.6 pounds tell you what this is: a small amplifier, not a receiver. The record says 100 watts of peak power, which is a figure with no continuous number behind it, and a unit that runs from a 12V supply cannot deliver much more than a few watts a channel into real speakers. Five sets of spring terminals and an RCA sub output give it a 5.1 shape, and the HDMI sockets, two in and one out, give it a receiver's look.\n\nThe record does not say whether it decodes Dolby or DTS, does not name the HDMI generation and does not say what the HDMI sockets do beyond passing a signal. That is three silences on the three questions this guide asks. A front panel with an LCD display, EQ controls and a remote are listed, and Bluetooth and an FM antenna input cover music.\n\nI include it because it is what a shopper meets under this cap, and as the clearest example of a box that looks like a receiver on the outside. The JBL MA310 is the pick for a buyer who wants decoding stated, and this one only suits a small desk system where nothing is expected of it. A budget buyer should treat the HDMI sockets as pass-through until a manual says otherwise.",
+      "bestFor": "A desktop or bedside system with five small speakers where nothing more than basic amplification is expected.",
+      "pros": [
+        "Five sets of spring terminals and an RCA sub output give a 5.1 layout",
+        "Two HDMI inputs and one output allow a simple TV connection",
+        "At 2.6 pounds it fits almost any shelf, desk or bedside table",
+        "Bluetooth and an FM antenna input add a few simple music options"
+      ],
+      "cons": [
+        "100W peak with a 12V adapter means little real power per channel",
+        "Dolby and DTS decoding are never stated, so surround is unconfirmed",
+        "The HDMI generation and function beyond pass-through are not stated"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B09P8TCTJJ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41M0gbaMZtL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Receiver or amplifier",
+      "explanation": "Only the JBL MA310 states native Dolby and DTS decoding, and the Sony STR-DH590 is a receiver that never names its formats. The AUDISHAKO HZ5800 states no HDMI and no Dolby decoding, the Donner MAMP4 states PCM only, and the Pyle 9.1 and Pyle PFA560BT say nothing on decoding. Three silences and two admissions out of six is the real picture. Buy on the word decoding."
+    },
+    {
+      "criterion": "HDMI present and what it does",
+      "explanation": "The JBL MA310 and Sony STR-DH590 each state four HDMI inputs, one output and ARC. The Pyle PFA560BT lists two inputs and one output with no version, the Pyle 9.1 claims HDMI 2.1 with no count, and the AUDISHAKO HZ5800 and Donner MAMP4 have none. A pass-through socket is not a decoder, and an HDMI label with no generation is not a specification."
+    },
+    {
+      "criterion": "Continuous power against peak",
+      "explanation": "The AUDISHAKO HZ5800 itemises 180W RMS at 4 ohms and a 1500W peak, the Donner MAMP4 gives 60W at 4 ohms for the fronts, and the Sony STR-DH590 gives 725W at 6 ohms and 0.9% THD. The Pyle 9.1 states 3000W max and the Pyle PFA560BT 100W peak, with no continuous figure. A peak is a marketing line. Prefer the picks that name an impedance."
+    },
+    {
+      "criterion": "What the TV must do",
+      "explanation": "An amplifier with no decoder needs the TV or player to output PCM, which for surround means a limited format. The AUDISHAKO HZ5800 and Donner MAMP4 both fall in this class, and the Pyle PFA560BT and Pyle 9.1 may. For the JBL MA310 and Sony STR-DH590 the TV can send a bitstream with ARC, and the receiver decodes it. If your TV cannot output PCM over optical, an amplifier is a poor buy."
+    },
+    {
+      "criterion": "Speaker channels against real need",
+      "explanation": "A 5.1 layout needs five amplified channels and a sub output. The JBL MA310 and Sony STR-DH590 are 5.2, the AUDISHAKO HZ5800 and Donner MAMP4 are 5.1 amplifiers, and the Pyle 9.1 offers nine. Spare channels are only worth money if you add speakers, and at this cap the amplifier quality behind each channel matters more than the number of terminals."
+    },
+    {
+      "criterion": "Warranty and support",
+      "explanation": "None of the six records states a warranty length or a software support window. That is a normal gap at this price, and it means the return window is your only protection. Test the surround on the first evening with a Dolby test disc or a streaming trailer, and send it back if the formats you need do not light up. The JBL MA310 and Sony STR-DH590 are the two likeliest to need a return, if the HDMI handshake fails after a TV update."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Decoding as the single axis",
+      "description": "The axis for this guide is decoding, so each record was read for Dolby, DTS, PCM and HDMI. The JBL MA310 stated native decoding and ranked first, the Sony STR-DH590 followed as a receiver that is silent on formats, and the amplifiers that admitted their limits came above the ones that said nothing."
+    },
+    {
+      "title": "Admission counted as credit",
+      "description": "A record that said no HDMI and no decoding, like the AUDISHAKO HZ5800, earned more trust than one that said nothing, like the Pyle PFA560BT. We evaluated the plainness of each statement and not only the features, since a buyer in this price band mostly needs to know what a box cannot do."
+    },
+    {
+      "title": "Power conditions read",
+      "description": "Continuous and peak figures were separated. The AUDISHAKO HZ5800's itemised 45W, 15W and 45W split and the Sony STR-DH590's 6 ohm and THD conditions scored well, and the Pyle 9.1's 3000W max scored as a marketing line. The team's rule is that a peak figure carries no weight."
+    },
+    {
+      "title": "What the TV has to do",
+      "description": "We checked what each box asks of the source. An amplifier with no decoder needs a PCM output from the TV, which limits it to stereo or a basic format, while a receiver can take a bitstream over ARC. That practical cost was counted against the amplifiers for film use."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is an editorial ordering from decoding disclosure, HDMI, power conditions and the clarity of each record. It is not a bench result, and no soundtrack was played to produce it. A pick that states less is scored on less, whatever its headline wattage."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from whether you watch films or play music",
+      "intro": "Decoding decides films, and amplification decides music. Pick the use first.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Films in real surround",
+            "A stated Dolby and DTS decoder",
+            "JBL MA310"
+          ],
+          [
+            "TV and Blu-ray with a published power condition",
+            "A receiver with stated impedance",
+            "Sony STR-DH590"
+          ],
+          [
+            "Karaoke with five speakers",
+            "Microphone inputs and honest RMS",
+            "AUDISHAKO HZ5800"
+          ],
+          [
+            "Music-first, PCM from the TV",
+            "A PCM-only amplifier with Bluetooth 5.3",
+            "Donner MAMP4"
+          ],
+          [
+            "A small desk system",
+            "A low-power box and a few HDMI sockets",
+            "Pyle PFA560BT"
+          ]
+        ]
+      },
+      "note": "If your TV cannot output PCM over optical, an amplifier without a decoder will not play films properly."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "These are the usual disappointments with a so-called 5.1 box under $300.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Film plays in stereo across five speakers",
+            "No decoder in the box",
+            "JBL MA310"
+          ],
+          [
+            "No sound over HDMI at all",
+            "A pass-through socket with no audio decoder",
+            "Sony STR-DH590"
+          ],
+          [
+            "Surround speakers are too quiet",
+            "Only 15W on the surround channels",
+            "Donner MAMP4"
+          ],
+          [
+            "Bass is weak with a bigger room",
+            "A 12V supply that cannot deliver power",
+            "Sony STR-DH590"
+          ],
+          [
+            "Disc audio will not select surround",
+            "A PCM-only input path",
+            "JBL MA310"
+          ]
+        ]
+      },
+      "note": "A film that plays in stereo across five speakers is the classic sign of an amplifier with no decoder."
+    },
+    {
+      "subheading": "Receiver against amplifier",
+      "intro": "The two kinds of box look alike and behave very differently.",
+      "cards": [
+        {
+          "label": "Real receivers",
+          "text": "The JBL MA310 states native decoding and the Sony STR-DH590 is a receiver that leaves its formats unnamed. Both take HDMI in and pass video to the TV with ARC back."
+        },
+        {
+          "label": "Honest amplifiers",
+          "text": "The AUDISHAKO HZ5800 and Donner MAMP4 state no HDMI and no Dolby or DTS decoding, so they are for music, karaoke and PCM sources."
+        },
+        {
+          "label": "Unclear boxes",
+          "text": "The Pyle 9.1 and Pyle PFA560BT show HDMI sockets and never state decoding, so the safe assumption is amplification plus pass-through."
+        },
+        {
+          "label": "What matters",
+          "text": "Decide on films or music first, because a receiver such as the JBL MA310 adds cost and a decoder you may not need if you only play music through the Donner MAMP4 or similar."
+        }
+      ]
+    },
+    {
+      "subheading": "Peak power against continuous power",
+      "intro": "The numbers under this cap vary wildly. Here is what each record gives.",
+      "table": {
+        "headers": [
+          "Pick",
+          "Stated power",
+          "Type of figure"
+        ],
+        "rows": [
+          [
+            "Sony STR-DH590",
+            "725W at 6 ohms, 0.9% THD",
+            "Stated with conditions"
+          ],
+          [
+            "AUDISHAKO HZ5800",
+            "180W RMS at 4 ohms, 1500W peak",
+            "RMS itemised and a peak"
+          ],
+          [
+            "Donner MAMP4",
+            "60W at 4 ohms fronts, 25W x 3",
+            "RMS at a stated load"
+          ],
+          [
+            "JBL MA310",
+            "60W x 5",
+            "No conditions"
+          ],
+          [
+            "Pyle 9.1 and Pyle PFA560BT",
+            "3000W max and 100W peak",
+            "Peak only"
+          ]
+        ]
+      },
+      "note": "A peak figure with no continuous number is marketing, and the Pyle pair give only that."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Under $300 every pick has given up something about decoding, HDMI or power.",
+      "cards": [
+        {
+          "label": "Decoding",
+          "text": "The AUDISHAKO HZ5800, Donner MAMP4 and Pyle boxes give up stated Dolby and DTS decoding, which the JBL MA310 keeps."
+        },
+        {
+          "label": "HDMI",
+          "text": "The AUDISHAKO HZ5800 and Donner MAMP4 give up HDMI altogether, and the Pyle PFA560BT gives up its generation."
+        },
+        {
+          "label": "Power",
+          "text": "The Pyle PFA560BT's 12V supply and 100W peak give up real output, while the Sony STR-DH590 states its conditions."
+        },
+        {
+          "label": "Calibration",
+          "text": "None of the six, from the JBL MA310 to the Pyle PFA560BT, names a room correction system, so every pick is set by hand."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Native 5-channel Dolby and DTS decoding",
+      "meaning": "The JBL MA310 unpacks a soundtrack into five feeds itself. An amplifier without this plays stereo across five speakers.",
+      "watchFor": "5.1 on a box with no decoding stated."
+    },
+    {
+      "spec": "PCM decoding only",
+      "meaning": "The Donner MAMP4 plays uncompressed stereo or multichannel PCM and nothing compressed. The TV must send PCM over optical.",
+      "watchFor": "An AC-3 input listed beside a no-Dolby note."
+    },
+    {
+      "spec": "180W RMS at 4 ohms",
+      "meaning": "The AUDISHAKO HZ5800 itemises it across channels, which adds up. RMS is continuous and the 1500W peak figure is not.",
+      "watchFor": "A peak figure quoted in bold beside an RMS figure in small print."
+    },
+    {
+      "spec": "3000W max",
+      "meaning": "The Pyle 9.1 quotes a maximum, a peak, across nine channels. That is about 333W each in theory and nowhere near that in practice.",
+      "watchFor": "Thousands of watts from a small chassis."
+    },
+    {
+      "spec": "725W at 6 ohms, 1kHz, 0.9% THD",
+      "meaning": "The Sony STR-DH590 states conditions. A single frequency and a loose distortion limit flatter the number.",
+      "watchFor": "A power figure with only an impedance."
+    },
+    {
+      "spec": "12V adapter",
+      "meaning": "The Pyle PFA560BT runs from a small external supply, which limits real output to a few watts a channel.",
+      "watchFor": "A big wattage on a box with a laptop-style brick."
+    },
+    {
+      "spec": "ARC",
+      "meaning": "The JBL MA310 and Sony STR-DH590 send the TV's audio back to the receiver over HDMI. Plain ARC does not carry lossless Dolby TrueHD.",
+      "watchFor": "ARC and eARC treated as the same thing."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Set the TV's audio output correctly",
+      "interval": "At set-up and after TV updates",
+      "why": "The Donner MAMP4 and AUDISHAKO HZ5800 need PCM from the TV, and a TV update can reset that to a bitstream the amplifier cannot read."
+    },
+    {
+      "task": "Check speaker terminals",
+      "interval": "Every year",
+      "why": "The Pyle PFA560BT's spring terminals loosen with use, and a loose strand on a 12V box shorts easily."
+    },
+    {
+      "task": "Leave clearance around the chassis",
+      "interval": "At installation",
+      "why": "The 17.1 pound Sony STR-DH590 runs warm, and a closed cabinet cuts the life of its amplifier."
+    },
+    {
+      "task": "Retest HDMI after a TV firmware update",
+      "interval": "After each TV update",
+      "why": "The JBL MA310's ARC handshake can fail after a TV update, and a power cycle of both devices is the usual fix."
+    },
+    {
+      "task": "Dust the vents",
+      "interval": "Every six months",
+      "why": "The AUDISHAKO HZ5800 and Donner MAMP4 use small passive heat paths, and dust slowly raises their temperature."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a receiver under $300 decode Dolby and DTS?",
+      "a": "One in this guide says so outright. The JBL MA310 states native five channel Dolby and DTS decoding. The Sony STR-DH590 is a receiver that never names its formats, and the amplifiers either say they cannot or say nothing. Check the word decoding before you buy."
+    },
+    {
+      "q": "What is the difference between a receiver and a 5.1 amplifier?",
+      "a": "A receiver decodes the soundtrack, switches HDMI and amplifies. An amplifier only amplifies. The AUDISHAKO HZ5800 states no HDMI and no Dolby decoding, which makes it an amplifier. A film played through it comes out as stereo or PCM, not as separate surround channels. The practical test is simple: play a Dolby trailer and see whether the display on the box lights up a surround format."
+    },
+    {
+      "q": "Is 3000 watts real?",
+      "a": "No. The Pyle 9.1's 3000W max is a peak across nine channels, about 333W each in theory. Continuous power is a small fraction, and the record gives no impedance or distortion. Treat any figure in thousands of watts as a marketing line. If you want a number to hold a seller to, ask for continuous power at 8 ohms with two channels driven."
+    },
+    {
+      "q": "Which is best for films?",
+      "a": "The JBL MA310, because it states native Dolby and DTS decoding with four HDMI inputs and ARC. The Sony STR-DH590 is a receiver and probably decodes the common formats, but its record does not say. The amplifiers are not for films."
+    },
+    {
+      "q": "Which is best for karaoke?",
+      "a": "The AUDISHAKO HZ5800, with three microphone inputs, echo and delay and an itemised 180W RMS at 4 ohms. The Donner MAMP4 has two inputs and talk-over. Both are honest about having no decoding."
+    },
+    {
+      "q": "How long will it be supported?",
+      "a": "No maker prints a warranty length or software window here. The amplifiers have little software to update, and the receivers get HDMI fixes by firmware. The return window is your best protection, so test surround on day one."
+    },
+    {
+      "q": "Do I need room correction?",
+      "a": "It helps, but none of these six names a system. Set levels and distances by hand with a tape measure and a free phone app. If room correction is a priority, the next price band up has named systems and a microphone in the box. Even the Sony STR-DH590, the most receiver-like pick, leaves calibration to you."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best AV Receivers for 5.1 Setups",
+      "href": "/guide/best-av-receiver-for-5-1-setups"
+    },
+    {
+      "title": "Best AV Receivers for 5.1 Setups Under $500",
+      "href": "/guide/best-av-receiver-for-5-1-setups-under-500"
+    },
+    {
+      "title": "Best AV Receivers for 4K 120Hz",
+      "href": "/guide/best-av-receiver-for-4k-120hz-passthrough"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/21e9H3AlyaL._SL500_.jpg"
+}

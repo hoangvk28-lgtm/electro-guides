@@ -1,12 +1,35 @@
 // The single accessory and wrong-category filter, shared by compact.mjs and
 // prefilter.mjs. Phrase based only.
 //
+// ─── READ THIS BEFORE A NEW CATEGORY'S FETCH ─────────────────────────────────
+// The lists are now validated against waves 1 to 3 of this site, which cost
+// four separate bugs to do. THREE of the four were the same shape, and that
+// shape is predictable from this file alone in about thirty seconds:
+//
+//   A PRODUCT CLASS WHOSE OWN NAME CONTAINS A WORD SOME LIST HERE REJECTS.
+//
+//   KVM is Keyboard Video Mouse        -> "keyboard" and "laptop" rejected it,
+//                                         45 of 47 real switches destroyed.
+//   A surge protector IS a power strip -> "power strip" rejected it, 77 drops
+//                                         and all five pools emptied.
+//   A docking station is a laptop dock -> "laptop" would have rejected it.
+//
+// So before `fetch.mjs` on any wave with a product type this file has not met:
+//   a. Write down what the class is literally called, expanded.
+//   b. Grep this file for each of those words.
+//   c. Any hit is the bug. Add a junkProfile BEFORE fetching, not after.
+//
+// A profile may carry its own WRONG_CATEGORY list rather than inheriting from
+// the real category, which is what makes the fix possible. A profile key must
+// also appear in ACCESSORY_EXEMPT, even as an empty array, or junkReason will
+// not recognise it at all.
+//
+// An over-filtered pool and a thin market print the SAME item count, so the
+// count never tells you. Print junkReason per candidate.
+//
 // ─── READ THIS BEFORE ADDING A PHRASE ────────────────────────────────────────
-// This file was seeded for a new site and its phrase lists have NOT yet been
-// validated against a fetched corpus. The predecessor site's lists were paid
-// for one accessory at a time over eleven waves, and every one of its costly
-// mistakes came from a phrase that looked obviously safe. The procedure is
-// fixed and it is not optional:
+// Every costly mistake on the predecessor site came from a phrase that looked
+// obviously safe, and so did ours. The procedure is fixed and not optional:
 //
 //   1. Prefer the narrowest phrase that does the job. "remote" would one day
 //      drop a real TV that ships one; "replacement remote" cannot.
@@ -22,6 +45,32 @@
 // naming a connector spec, a pin count, or "only", "without" and "replacement"
 // almost never does. Reach for the second kind. "with remote" is a real TV
 // feature; "remote only" is a spare part.
+//
+// The best phrase shape found on this site is a product DECLARING IT IS NOT THE
+// PRODUCT in its own title: "non-heated" on a blanket, in an electric blanket
+// pool. One hit in 96 items, zero risk. Look for that first in any category
+// whose real product has an obvious unpowered or decorative twin.
+//
+// A phrase cannot reach a term the title interpolates. "replacement battery
+// for" could not catch "Replacement UPS Battery for APC", because the product
+// name sits inside the phrase. When a phrase fails on an obvious accessory,
+// check for interpolation before you widen it, and pick a fragment the split
+// cannot break: "ah replacement" caught all three cells and nothing else.
+//
+// SCOPE a phrase to a profile whenever the word is a real product elsewhere on
+// this site. Light-fixture terms are junk in a motion sensor pool and products
+// in home-appliances. "hdmi switch" is junk everywhere except the kvm profile.
+// Tested and REJECTED, because they matched real products: "lumens" and "lm,"
+// (dozens of real projectors), bare "no drill" (an install claim a real battery
+// doorbell could make), bare "ceiling mount" (four real projectors list ceiling
+// mounting as a feature they have).
+//
+// Some product-class lines CANNOT be drawn by a phrase and belong in the
+// writer's brief instead: a plain power strip against a surge protector (the
+// test is a joule rating), a plain HDMI switch against a KVM, a 50x60 heated
+// throw which is right for a recliner guide and wrong for a queen bed guide.
+// When you loosen the filter to rescue a class, write down what the writer now
+// has to reject by hand.
 //
 // Before the first wave, run Stage A, print junkReason per candidate for every
 // pool, and read the KEPT titles as well as the dropped ones. A thin pool and

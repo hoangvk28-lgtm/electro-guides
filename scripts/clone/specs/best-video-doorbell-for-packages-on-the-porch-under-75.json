@@ -189,7 +189,7 @@
           "value": "IP65"
         }
       ],
-      "description": "Blink answers the free detection question with a clear no. Person alerts need a compatible subscription, and the record names no package detection at all, so on a free account you get a live view and plain motion alerts. It is a well made wired doorbell, and for this guide it is also the clearest case of detection behind a plan.\n\nWhat it does well is the plumbing. The 2K head-to-toe view runs off existing doorbell wiring, so no battery is ever flat when a courier turns up, and the two-way audio uses noise cancellation that copes with wind. Colour night vision falls back to black and white in near darkness. The IP65 housing suits an exposed doorstep, and the record leaves out an aspect ratio, so the vertical claim is unproven.\n\nIndoor sound is its own gap, because the title says you need Alexa or a Blink Chime, sold separately, to hear a ring in the house. A household that owns neither will find the doorbell works and nobody hears it. It is the wrong pick for anyone who wants package or person alerts for free, and a good pick for someone already paying for Blink and wanting the wired version.",
+      "description": "Blink answers the free detection question with a clear no. Person alerts need a compatible subscription, and the record names no package detection at all, so on a free account you get a live view and plain motion alerts. It is a well made wired doorbell, and for this guide it is also the clearest case of detection behind a plan.\n\nWhat it does well is the plumbing. The 2K head-to-toe view runs off existing doorbell wiring, so no battery is ever flat when a courier turns up, and the two-way audio uses noise cancellation that copes with wind. Colour night vision falls back to black and white in near darkness. The IP65 housing suits an exposed doorstep, and the record leaves out an aspect ratio, so the vertical claim is unproven.\n\nIndoor sound is its own gap, because the title says you need Alexa or a Blink Chime, sold separately, to hear a ring in the house. A household that owns neither will find the doorbell works and nobody hears it. Free person or package alerts are not on offer, so buy it only if you already pay for Blink and want the wired version.",
       "bestFor": "A wired home already paying for Blink that wants the head-to-toe wired model.",
       "pros": [
         "Wired power means the doorbell is never flat when a courier arrives",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Hands-on judgement at the door",
-      "description": "The team compared these as a household would on a delivery afternoon: whether the ring is heard, whether the alert names a person, whether the clip opens without a payment screen. Where no reading was taken, we say the judgement rests on the stated features. No unit here got a rank on a bench figure we do not hold."
+      "description": "Think of a delivery afternoon: the ring, the clip, the question of whether anyone can open it without a payment screen. That is how the team compared these six, and it explains why live view locked behind a plan hurt the Cookedixo more than a soft sensor did. Where no one took a measurement, we ranked on the features each maker states."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Take the score as a ranking of free parcel usefulness, not a lab reading. It adds the named package feature, the free person filter and the footage you can open without paying, and it takes marks off for conditions the record leaves out. It blends the team's handling with each model's stated features, nothing more."
+      "description": "Scores here measure free parcel usefulness. Named package features, free person filtering and footage you can open without paying earn marks, and unstated conditions cost them. The team's handling and the makers' stated features both go in, and neither comes from a bench."
     }
   ],
   "howToChoose": [
@@ -706,11 +706,27 @@
       "a": "It depends on where the footage lives. The Wyze keeps recording to its card without the internet, while cloud-first units like the Orbitell stop storing and the Cookedixo stops showing video. Local storage is the only arrangement that survives both a lapsed plan and a dropped connection."
     },
     {
-      "q": "How long will these keep receiving software updates?",
-      "a": "No support window is stated for any of the six, so none should be assumed. A hardware warranty is a separate matter and is not stated either. If the app were retired, the Wyze's card recording would keep running, which is a reason to value it at this cap."
+      "q": "What if the app stops being updated?",
+      "a": "The record for these six names no update window, so treat any promise of one as unproven. The Wyze is the safest of the group because it records to a card you own and keeps that footage whatever happens to the app. The Cookedixo and the Orbitell lean on a cloud for their useful half, which means a retired service takes the history with it. Buy accordingly."
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best Video Doorbells for Packages on the Porch",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch"
+    },
+    {
+      "title": "Best Video Doorbells for Packages Under $50",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch-under-50"
+    },
+    {
+      "title": "Best Video Doorbells Under $75",
+      "href": "/guide/best-video-doorbell-under-75"
+    },
+    {
+      "title": "Best Head-to-Toe Video Doorbells Under $75",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view-under-75"
+    },
     {
       "title": "Best Video Doorbells Without a Subscription",
       "href": "/guide/best-video-doorbell-without-subscription"

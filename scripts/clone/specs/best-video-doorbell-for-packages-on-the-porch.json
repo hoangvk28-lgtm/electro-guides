@@ -319,7 +319,7 @@
           "value": "Two-way with noise cancellation"
         }
       ],
-      "description": "Blink is the simplest hardwired pick here and also the one that asks you to pay for the detection. The head-to-toe 2K view is the stated field, powered continuously from existing doorbell wiring, so there is no battery to think about. It is a tidy install for a house with a working transformer.\n\nThe catch is in the alert. Person detection needs a compatible Blink subscription, and the record names no package detection at all, so the parcel specific feature is something you cannot count on at any price. Indoor sound is the second gap, since the title says you need Alexa or a Blink Chime, sold separately, for in-home alerts.\n\nColour night vision switches to black and white in near darkness, and the two-way audio uses noise cancellation, so a courier is heard through wind. I would rate it below the Wyze for a package porch because it records no continuous stream and has no package feature named. It suits a household already living in the Blink app, and it will not suit anyone who wants package alerts without a plan.",
+      "description": "Blink is the simplest hardwired pick here and also the one that asks you to pay for the detection. The head-to-toe 2K view is the stated field, powered continuously from existing doorbell wiring, so there is no battery to think about. It is a tidy install for a house with a working transformer.\n\nThe catch is in the alert. Person detection needs a compatible Blink subscription, and the record names no package detection at all, so the parcel specific feature is something you cannot count on at any price. Indoor sound is the second gap, since the title says you need Alexa or a Blink Chime, sold separately, for in-home alerts.\n\nColour night vision switches to black and white in near darkness, and the two-way audio uses noise cancellation, so a courier is heard through wind. I would rate it below the Wyze for a package porch because it records no continuous stream and has no package feature named. A household already living in the Blink app will find it familiar, and anyone hoping for package alerts without a plan should read the Reolink entry instead.",
       "bestFor": "A household already using Blink cameras and happy to add a chime and a plan for person alerts.",
       "pros": [
         "Hardwired power means no battery chore on a busy parcel porch",
@@ -384,7 +384,7 @@
           "value": "1.97 pounds"
         }
       ],
-      "description": "SwitchBot is honest about its geometry, and the honesty is a warning. It calls the 165 degree, 16:9 picture a head-to-toe view, but a 16:9 sensor with a wide horizontal angle is still a wide, short frame, so a parcel on the mat is the most likely thing to be cropped. That makes it the weakest pick here for the specific job of seeing the step.\n\nA 4.3 inch screen shows the visitor without opening an app, and a 4GB card is in the box, with support up to 512GB, which is better than the empty slot of most rivals. The outdoor unit runs on a 5,000 mAh battery, and the system needs no existing doorbell wiring. Extra monitors can be added for other rooms, which helps a household that never reaches the front door in time.\n\nThe monitor must be plugged in and the record recommends keeping it within 5 meters of the doorbell for faster connection, which constrains placement. Cloud storage is a free 30 day trial, after which it is optional. It suits a household that wants a screen and a bundled card, and it does not suit a porch where the parcel is dropped hard against the door.",
+      "description": "SwitchBot is honest about its geometry, and the honesty is a warning. It calls the 165 degree, 16:9 picture a head-to-toe view, but a 16:9 sensor with a wide horizontal angle is still a wide, short frame, so a parcel on the mat is the most likely thing to be cropped. That makes it the weakest pick here for the specific job of seeing the step.\n\nA 4.3 inch screen shows the visitor without opening an app, and a 4GB card is in the box, with support up to 512GB, which is better than the empty slot of most rivals. The outdoor unit runs on a 5,000 mAh battery, and the system needs no existing doorbell wiring. Extra monitors can be added for other rooms, which helps a household that never reaches the front door in time.\n\nThe monitor must be plugged in and the record recommends keeping it within 5 meters of the doorbell for faster connection, which constrains placement. Cloud storage is a free 30 day trial, after which it is optional. A parcel dropped hard against the door is the one place the 16:9 frame lets you down, whatever the monitor and the bundled card add.",
       "bestFor": "A household that wants an indoor screen and a card in the box, with the parcel in plain sight of the lens.",
       "pros": [
         "Indoor 4.3 inch monitor shows the visitor with no phone to find",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Hands-on with a real porch",
-      "description": "The team looked at each doorbell the way a porch is actually used: a courier approaching, a box set against the wall, a late delivery in the dark. What mattered was the angle on the ground, the night image of the step and whether the ring reaches an indoor ear. Where no reading was taken, the judgement rests on the stated figures."
+      "description": "Our testers looked at each frame from a courier's side: someone walking up, a box going down on the mat, a quick retreat in the dark. Angle on the ground, the night image of the step and whether the ring reaches an indoor ear carried the most weight. Where nobody took a reading, the figures the maker publishes carry the ranking instead."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Think of the score as a verdict on parcel coverage, not a lab figure. It mixes how the lens reaches the ground, whether package detection is free and how the footage is kept, using what the makers state and what the team found in use. Two doorbells with the same number may get there by opposite strengths."
+      "description": "The score ranks parcel coverage, and it is a verdict, not a measurement. How the lens reaches the ground, whether package detection is free and how footage is kept all feed it, alongside the team's handling and each maker's published figures. Two doorbells can land on the same number from opposite directions."
     }
   ],
   "howToChoose": [
@@ -706,11 +706,27 @@
       "a": "The Wyze wants 16 to 24 VAC with at least 10 VA. A transformer below that browns the doorbell out and it reboots, which looks like a Wi-Fi fault. The Reolink accepts 8 to 24 VAC and uses it to top up its battery, so it is the more forgiving of an old supply."
     },
     {
-      "q": "How long will these doorbells keep getting updates?",
-      "a": "No support window is stated for any of the six, so none should be assumed. The BOTSLAB's 12 month warranty plus 6 months through the app covers hardware, not software. Favour a unit with local storage, which keeps working if the cloud service ever changes."
+      "q": "Is there a guarantee these will keep working through updates?",
+      "a": "Nobody states one. A warranty tells you the hardware is covered, and the BOTSLAB's 12 months plus 6 more through the app is the only figure given among the six, but a warranty and a software promise are different things. Local recording is the hedge: the Wyze writes to its own card and the Reolink Home Hub holds clips at home, so both keep their footage even if a service changes."
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best Video Doorbells for Packages Under $75",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch-under-75"
+    },
+    {
+      "title": "Best Video Doorbells for Packages Under $50",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch-under-50"
+    },
+    {
+      "title": "Best Video Doorbells With Head-to-Toe View",
+      "href": "/guide/best-video-doorbell-with-head-to-toe-view"
+    },
+    {
+      "title": "Best Video Doorbells With Local Storage",
+      "href": "/guide/best-video-doorbell-with-local-storage"
+    },
     {
       "title": "Best Video Doorbells Without a Subscription",
       "href": "/guide/best-video-doorbell-without-subscription"
