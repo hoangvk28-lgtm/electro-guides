@@ -1,0 +1,692 @@
+{
+  "guideSlug": "best-kvm-switch-under-200",
+  "categorySlug": "networking-storage",
+  "mainKeyword": "kvm switch under $200",
+  "guideTitle": "Best KVM Switches Under $200 (2026)",
+  "metaTitle": "Best KVM Switches Under $200",
+  "metaDescription": "Six KVM switches under $200 ranked on port count and build quality, from four computer boxes to triple monitor units in aluminium and metal housings.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A generous budget changes what a KVM shopper should be asking. At the bottom of the range the question is whether the box works at all, and at this cap almost anything does. The better question is how many computers and monitors the box can carry, and whether it is built to sit on a desk for years or to be replaced after the first warm summer.",
+    "Port count is the first thing a larger budget buys. A basic switch handles two computers, and the bigger boxes handle three or four, or two computers with two or three monitors. Each added input or output multiplies the number of cables behind the desk and the number of places a picture can fail. It is worth deciding the count honestly, because a four way switch bought for two computers is money spent on cabling you will never connect.",
+    "Build is the second thing. Metal housings dissipate heat better than plastic, and a hub with four USB 3.0 ports under load generates enough to matter. A larger power supply and a stated replacement period are the quieter signs of a box meant to last. This page ranks six switches under the cap on port count and build, and it names which ones pay for features you may never use."
+  ],
+  "expertTake": "Decide the number of computers and monitors first, because that fixes the product class. Then look at the housing and the power supply, since a metal case and a stated adapter are what a bigger budget should buy. Treat an EDID statement as a tiebreaker, and ignore 8K claims unless you own an 8K display. The cap is a ceiling, so the right box is the one that matches your desk rather than the one that costs the most.",
+  "products": [
+    {
+      "asin": "B0GTPLMZBC",
+      "badge": "Best for four computers",
+      "name": "UGREEN HDMI KVM 4 Computers 1 Monitor 4K60, EDID Emulation",
+      "specs": [
+        "4 computers, 1 monitor",
+        "4K@60Hz HDMI",
+        "EDID emulation named",
+        "4 USB 3.0 + 2 USB 2.0",
+        "4 USB cables + controller"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "4 in, 1 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, also 4K@30Hz and 1080p at 240Hz"
+        },
+        {
+          "label": "EDID",
+          "value": "EDID emulation supported, enabled by holding button 1 for about 5 seconds"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0 and 2 x USB 2.0 (5 USB-A, 1 USB-C)"
+        },
+        {
+          "label": "Switching",
+          "value": "Button and desktop controller"
+        },
+        {
+          "label": "Cables included",
+          "value": "4 USB A to C cables and a controller; HDMI cables and adapter not included"
+        },
+        {
+          "label": "Standards",
+          "value": "HDMI 2.0, HDCP 2.2/1.4, HDR"
+        },
+        {
+          "label": "Limit",
+          "value": "Docking stations not supported; laptop must be awake before switching"
+        }
+      ],
+      "description": "UGREEN is the only box here that handles four computers on one monitor and names EDID emulation, which makes it the most capable at the cap. Four inputs suit a desk with a tower, a work laptop, a console and a spare machine, and the hub of six ports, four of them USB 3.0, carries a keyboard, mouse, webcam, headset and a drive between them. UGREEN explains how to enable the emulation, by holding the first button for about five seconds until the indicators flash three times.\n\nVideo is 4K at 60Hz over HDMI 2.0 with HDCP 2.2 and HDR, and UGREEN asks that input and output resolutions match. Four USB A to C cables and a desktop controller come in the carton. HDMI cables and the power adapter are not included, and four HDMI leads are the largest extra cost, so budget for them.\n\nUGREEN states that a laptop must be awake before you switch, and that docking stations are not supported. It carries one monitor only, so a dual screen desk needs a different class. If you have two computers, this is more box than you need. For four, nothing else here comes close, and the EDID line keeps your layout intact as you hop between them.",
+      "bestFor": "A desk or bench with four machines sharing one 4K monitor and a keyboard and mouse.",
+      "pros": [
+        "Handles four computers on one monitor, which no other pick here can do",
+        "Names EDID emulation and explains how to enable it, so layouts survive",
+        "Six USB ports, four of them USB 3.0, share a webcam and a drive",
+        "Four USB A to C cables and a controller come in the carton"
+      ],
+      "cons": [
+        "HDMI cables and the power adapter are not included, and four leads cost real money",
+        "Docking stations are not supported, and a laptop must be awake to switch",
+        "One monitor only, so a dual screen desk needs a different class of box"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0GTPLMZBC?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41oRrHrUepL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G34NJ11Y",
+      "badge": "Best for three monitors",
+      "name": "UGREEN 8K HDMI+DP KVM 3 Monitors 2 PCs, Aluminium",
+      "specs": [
+        "3 monitors, 2 computers",
+        "8K@60Hz, 4K@240Hz stated",
+        "2 DisplayPort + 1 HDMI",
+        "Aluminium, adapter included",
+        "EDID not supported"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 3 out: two DisplayPort and one HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz per output, 4K@240Hz"
+        },
+        {
+          "label": "Standards",
+          "value": "DisplayPort 1.4, HDMI 2.1, HDR10+, HDCP 2.3/1.4, VRR, FreeSync, G-Sync"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, 5Gbps"
+        },
+        {
+          "label": "EDID",
+          "value": "Stated as not supported"
+        },
+        {
+          "label": "Cables included",
+          "value": "4 DP, 2 HDMI, 2 USB, power adapter, controller"
+        },
+        {
+          "label": "Switching",
+          "value": "Button and desktop controller, no hotkeys"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium"
+        }
+      ],
+      "description": "UGREEN's triple monitor box is the biggest thing you can buy under this cap, and it is a good example of what the budget can do. Two computers share three monitors, which means each computer needs two DisplayPort outputs and one HDMI output. The carton is generous: four DisplayPort cables, two HDMI cables, two USB cables, a power adapter and a controller.\n\nThe figures are ambitious and conditional. It prints 8K at 60Hz on each output and 4K at 240Hz, with HDR10+, VRR, FreeSync and G-Sync listed, but UGREEN warns that both computers must support triple monitor output and that 8K needs matching cables. EDID emulation is stated as unsupported, which hurts most on a three screen layout where windows are arranged carefully.\n\nThe aluminium case sheds the heat of a six port video path and a four port hub. It is the only pick under the cap that goes past two screens, and it is overbuilt for anyone with fewer. If you have three monitors and two machines, this is the one. For two monitors, the Acer and VPFET below are the better value.",
+      "bestFor": "A trading or editing desk with three monitors shared between a tower and a laptop with three outputs.",
+      "pros": [
+        "Shares three monitors between two computers, which no other pick here can",
+        "Four DisplayPort and two HDMI cables are included, so setup is one trip",
+        "4K at 240Hz and VRR support suit a high refresh gaming display",
+        "Aluminium case and a bundled power adapter handle a warm desk"
+      ],
+      "cons": [
+        "EDID emulation is not supported, which hurts most with three windows",
+        "Each computer must supply two DisplayPort and one HDMI output",
+        "Overbuilt and costly if you only have two screens to share"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0G34NJ11Y?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41r-g4mzwpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HMFZSRXV",
+      "badge": "Best dual monitor with EDID",
+      "name": "GREATHTEK 8K HDMI KVM 2 Monitors 2 PCs, EDID, 3 USB 3.0",
+      "specs": [
+        "2 monitors, 2 computers",
+        "8K@60Hz, 4K@240Hz stated",
+        "Built-in EDID emulation",
+        "3 USB 3.0, HDCP 2.3",
+        "Wired desktop keypad"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 2 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz or 4K@240Hz, plus 4K@144Hz and 4K@120Hz"
+        },
+        {
+          "label": "EDID",
+          "value": "Built in EDID emulation named"
+        },
+        {
+          "label": "USB hub",
+          "value": "3 x USB 3.0, 5Gbps"
+        },
+        {
+          "label": "Switching",
+          "value": "Panel button and wired desktop keypad, no hotkeys"
+        },
+        {
+          "label": "Standards",
+          "value": "HDCP 2.3, certified HDMI 2.1 cables advised for 8K@60Hz"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB 3.0, wired keypad, USB-C power cable; adapter not included"
+        },
+        {
+          "label": "Display modes",
+          "value": "Extended and mirror"
+        }
+      ],
+      "description": "GREATHTEK is the only dual monitor box in this guide that names built in EDID emulation, which is the feature that keeps two screens from scrambling when you switch. GREATHTEK says it helps the computers retain monitor identification, resolution and display configuration, reducing reconnection and window rearrangement. On a pair of monitors that matters twice as much as on one.\n\nVideo is stated at 8K and 60Hz or 4K at 240Hz, with 4K at 144Hz and 120Hz listed too, and GREATHTEK is honest that resolution and refresh depend on the computers, cards, monitors and cables. Certified HDMI 2.1 cables are recommended for 8K at 60Hz. Three USB 3.0 ports at 5Gbps share a keyboard, mouse and webcam, one fewer than the rivals.\n\nA wired desktop keypad lets the box sit under the desk, and a USB-C power cable is included, but the power adapter is not. Keyboard hotkeys are not supported. Each computer must supply two independent video outputs. It is the dual monitor pick for someone who has been burned by scrambled windows, and it gives up one USB port to be so.",
+      "bestFor": "Two HDMI monitors where window layout must survive switching between a laptop and a tower.",
+      "pros": [
+        "Names built in EDID emulation, so two monitors keep their arrangement",
+        "States 8K at 60Hz and 4K at 240Hz with honest conditions attached",
+        "A wired keypad and a USB-C power cable are included in the carton",
+        "HDCP 2.3 compatibility keeps protected streams playing on both screens"
+      ],
+      "cons": [
+        "Only three USB 3.0 ports, one fewer than the other dual boxes here",
+        "The power adapter is not included, so a charger must be supplied",
+        "No hotkey switching, and each computer needs two real video outputs"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0HMFZSRXV?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41hSdJD4hOL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HC1MWQKS",
+      "badge": "Best for DisplayPort metal",
+      "name": "VPFET 8K DisplayPort KVM 2 Monitors 2 PCs, Metal, 4K120",
+      "specs": [
+        "2 DisplayPort monitors",
+        "8K@60Hz, 4K@120Hz",
+        "4 USB 3.0 at 5Gbps",
+        "Metal casing, 12V/1A",
+        "24-month replacement"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 2 out, DisplayPort"
+        },
+        {
+          "label": "Maximum video",
+          "value": "8K@60Hz, 4K@120Hz, backward compatible with 2K@144Hz"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, 5Gbps"
+        },
+        {
+          "label": "Housing",
+          "value": "Metal casing, described as sturdy and quiet"
+        },
+        {
+          "label": "Power",
+          "value": "DC12V/1A supply"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x USB cables; DisplayPort cables not included"
+        },
+        {
+          "label": "Switching",
+          "value": "Push button plus wired extension button, no hotkeys"
+        },
+        {
+          "label": "Replacement",
+          "value": "Replacement within 24 months of use stated"
+        }
+      ],
+      "description": "VPFET builds its DisplayPort dual monitor box in metal and backs it with the longest stated replacement period in the lineup: 24 months. VPFET describes a sturdy, quiet, compact case with heat dissipation and a DC12V/1A supply, which together are the build signals a bigger budget should buy. Four USB 3.0 ports at 5Gbps share a keyboard, mouse, webcam and a drive.\n\nVideo is 8K at 60Hz and 4K at 120Hz over DisplayPort, with backward compatibility for 2K at 144Hz. VPFET asks that each computer has two DisplayPort ports and each monitor has one, and it recommends that all cables stay under 1.5 metres, which is a tight limit worth planning for. Extended and copy modes are both supported.\n\nDisplayPort cables are not included and only two USB cables ship. Keyboard hotkeys are not supported, and nothing is said about EDID. A push button and a wired extension button switch the computers. For a metal dual monitor box with a stated replacement period, this is the one, and the GREATHTEK is the pick if EDID matters more than the shell.",
+      "bestFor": "Two DisplayPort monitors on a gaming tower and a work machine, with cable runs under 1.5 metres.",
+      "pros": [
+        "Metal casing and a stated 24-month replacement period suit a desk box",
+        "4K at 120Hz and 8K at 60Hz over DisplayPort suit gaming monitors",
+        "Four USB 3.0 ports at 5Gbps and a 12V supply keep a drive stable",
+        "A wired extension button lets the box sit under the desk"
+      ],
+      "cons": [
+        "The record asks for cables under 1.5 metres, which limits placement",
+        "DisplayPort cables are not included, and four are needed",
+        "No EDID statement, so window layout across two screens is unproven"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0HC1MWQKS?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41jpN8OSoTL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HD5X5W8P",
+      "badge": "Best value metal single monitor",
+      "name": "Buerlaseul HDMI KVM 4K60, Metal, 2 HDMI Cables, Controller",
+      "specs": [
+        "Metal casing, stable to 50C",
+        "4K@60Hz HDMI",
+        "4 USB 3.0 at 5Gbps",
+        "2 HDMI + 2 USB 3.0 cables",
+        "Desktop controller"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 1 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, backward compatible with 4K@30Hz and 1080p"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0, 5Gbps"
+        },
+        {
+          "label": "Housing",
+          "value": "Metal, stable operation up to 50 degrees C"
+        },
+        {
+          "label": "Cables included",
+          "value": "2 x HDMI, 2 x USB 3.0, USB A to C power lead, controller"
+        },
+        {
+          "label": "Switching",
+          "value": "Button and desktop controller, no hotkeys"
+        },
+        {
+          "label": "Weight",
+          "value": "0.47 pounds"
+        },
+        {
+          "label": "Limit",
+          "value": "HDMI cable of 3m or less, no docking stations"
+        }
+      ],
+      "description": "Buerlaseul is the plain two computer box with the best build per dollar here, and it is a reminder that a bigger cap does not mean a bigger product. A metal casing is stated to run stably up to 50 degrees Celsius, and the carton holds two HDMI cables, two USB 3.0 cables, a power lead and a controller. For a first KVM at this budget, nothing else is as ready to use.\n\nVideo is 4K at 60Hz with fallbacks to 4K at 30Hz and 1080p, and Buerlaseul asks that the computer, cable and monitor all support 4K at 60Hz and that the cable stay within three metres. Four USB 3.0 ports at 5Gbps are plenty. A desktop controller sits on the desk while the box hides below.\n\nIt does not support hotkeys, docking stations or USB hubs on the input side, and no EDID line is printed. It carries one monitor and two computers, so it is the right size for a simple desk. If you want more inputs or outputs, the UGREEN four way and the three monitor box are the ones that use the larger budget properly.",
+      "bestFor": "A simple two computer desk that wants a metal case and every cable but one in the carton.",
+      "pros": [
+        "Metal casing is stated stable up to 50 degrees C on a warm desk",
+        "Two HDMI and two USB 3.0 cables are included, so setup is quick",
+        "Four USB 3.0 ports at 5Gbps share a webcam and a drive together",
+        "A desktop controller lets the box hide while a button stays near"
+      ],
+      "cons": [
+        "Docking stations, hubs and adapters are unsupported on the input side",
+        "No EDID statement, so a laptop may rearrange windows on switching",
+        "Only two computers and one monitor, with no room to grow"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0HD5X5W8P?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41vtkcFzlGL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HJ58W8SW",
+      "badge": "Best dual monitor aluminium",
+      "name": "Acer Dual Monitor HDMI KVM 4K60, Aluminium, Wired Remote",
+      "specs": [
+        "2 monitors, 2 computers",
+        "4K@60Hz YUV 4:4:4, HDR",
+        "3 USB-A + 1 USB-C, 5Gbps",
+        "Aluminium shell",
+        "No EDID, no hotkeys"
+      ],
+      "specList": [
+        {
+          "label": "Computers / monitors",
+          "value": "2 in, 2 out, HDMI"
+        },
+        {
+          "label": "Maximum video",
+          "value": "4K@60Hz, YUV 4:4:4 with HDR"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0 (3 USB-A + 1 USB-C), 5Gbps"
+        },
+        {
+          "label": "Switching",
+          "value": "Wired remote, no hotkeys"
+        },
+        {
+          "label": "EDID",
+          "value": "Stated as not supported"
+        },
+        {
+          "label": "Power",
+          "value": "Adapter not included; 5V/2A charger advised"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium"
+        },
+        {
+          "label": "Weight",
+          "value": "0.5 pounds"
+        }
+      ],
+      "description": "Acer is the best looking dual monitor box and the one that pays most obviously for its housing. The aluminium shell dissipates heat from a four port hub, and a wired remote and an audio output sit on the side. Acer states 4K at 60Hz with full 4:4:4 colour and HDR, which keeps text sharp on a pair of screens.\n\nThe notes in capitals carry the real information. Each computer must connect two HDMI cables and a USB cable, a base M1 or M2 MacBook cannot drive two external displays, the power adapter is not included, and EDID emulation and hotkeys are not supported. Those four lines are why it ranks last of the six on features despite the shell.\n\nA 5V/2A phone charger plugged into the DC input is the fix for power hungry devices, so add that to the price. Against the GREATHTEK it gives up EDID and one wired keypad for a metal shell and an extra USB port. It is the box for a desk where looks matter, and the computers tolerate a redraw.",
+      "bestFor": "A tidy dual monitor desk where the housing matters and both computers tolerate a window redraw.",
+      "pros": [
+        "Aluminium shell sheds the heat of a four port hub on a warm desk",
+        "4K at 60Hz with 4:4:4 colour keeps text sharp on two monitors",
+        "An audio out and a wired remote add two useful desk conveniences",
+        "Supports mixed resolution monitors, so an older second screen still works"
+      ],
+      "cons": [
+        "EDID emulation and hotkeys are both stated as not supported",
+        "The power adapter is not included, so a 5V/2A charger is an extra",
+        "Base M1 and M2 MacBooks cannot drive two external displays"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJ58W8SW?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51urMdz686L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "How many computers and monitors",
+      "explanation": "The count is the product class. Two computers on one monitor is the plain case, covered here by Buerlaseul. Four computers on one monitor is UGREEN's four way box. Two computers on two monitors is GREATHTEK, VPFET and Acer, and two computers on three monitors is UGREEN's triple box. Buying more inputs than you have computers wastes cabling, so decide the count before the budget and let the cap follow."
+    },
+    {
+      "criterion": "Housing and heat",
+      "explanation": "A hub with four USB 3.0 ports under load runs warm, and metal sheds heat better than plastic. UGREEN's triple box and Acer use aluminium, VPFET describes a sturdy metal case, and Buerlaseul states stable operation up to 50 degrees C. A larger budget should buy this, and four of the six do. If your desk sits in a warm room beside a tower, favour a stated housing over an unstated one."
+    },
+    {
+      "criterion": "Power supply in the box",
+      "explanation": "A shared hub needs more current than a computer port gives. UGREEN's triple box and VPFET ship supplies, GREATHTEK ships a USB-C power cable but no adapter, and Acer and UGREEN's four way box ship nothing. A missing adapter looks like a faulty drive, so count it as part of the cost. A hungry device on an unpowered hub is the commonest complaint at any budget."
+    },
+    {
+      "criterion": "EDID emulation, named or not",
+      "explanation": "A bigger budget should buy a monitor handshake that survives a switch. UGREEN's four way box and GREATHTEK name EDID emulation, while UGREEN's triple box and Acer state it is unsupported. VPFET and Buerlaseul say nothing. Two of six name it, and both of those are among the best boxes for a laptop that rearranges windows."
+    },
+    {
+      "criterion": "Cables and what ships",
+      "explanation": "A multi monitor or multi computer box needs many cables. UGREEN's triple box ships four DisplayPort and two HDMI leads, Buerlaseul ships two HDMI cables, and VPFET and UGREEN's four way box ship no video cables at all. At this cap, the cable bill can reach a quarter of the box price, so count it before comparing."
+    },
+    {
+      "criterion": "Stated support",
+      "explanation": "VPFET states replacement within 24 months, the longest here, and the others state shorter or no periods. These are hardware promises, and none of the six names a firmware window. A passive box does not need one, but a stated period tells you the maker expects it to last."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Port count first",
+      "description": "We sorted the six by the number of computers and monitors they carry, because the count fixes the product class. Buerlaseul carries two and one, UGREEN's four way box carries four and one, three boxes carry two and two, and UGREEN's triple box carries two and three."
+    },
+    {
+      "title": "Build read from the specifications",
+      "description": "We checked each pick for housing, heat and power. Aluminium on two boxes, metal on two, a stated 50 degree figure on one, and a 12V supply on two. A box that stated its build ranked above one that did not."
+    },
+    {
+      "title": "The cap treated as a ceiling",
+      "description": "Every pick sits at or under $200 in the data we used, and the cap is a ceiling and not a quote. UGREEN's triple box and GREATHTEK sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering."
+    },
+    {
+      "title": "Cable bills counted",
+      "description": "We counted the cables each box ships against the cables it needs. UGREEN's triple box ships most of what it needs, and VPFET and UGREEN's four way box ship almost none. That count moved the triple box up."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is editorial, combining what the team found with what each brand states about ports, build and EDID. It is not a lab result. A pick that matched its class and stated its limits ranked above one that only had headline numbers."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the number of computers and monitors",
+      "intro": "Count what you have, because the count fixes the product class before any feature matters.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Four computers, one monitor",
+            "Four inputs and named EDID",
+            "UGREEN 4 Computer HDMI KVM"
+          ],
+          [
+            "Two computers, three monitors",
+            "Triple output with a power adapter",
+            "UGREEN 3 Monitor KVM"
+          ],
+          [
+            "Two HDMI monitors, layout must hold",
+            "Built in EDID emulation",
+            "GREATHTEK 8K Dual Monitor KVM"
+          ],
+          [
+            "Two DisplayPort monitors, build matters",
+            "Metal case and a replacement period",
+            "VPFET DisplayPort KVM"
+          ],
+          [
+            "Two computers, one monitor, a simple desk",
+            "A metal case and cables in the box",
+            "Buerlaseul HDMI KVM"
+          ]
+        ]
+      },
+      "note": "Acer is the dual monitor pick when looks matter more than EDID and the computers tolerate a redraw."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "A bigger box fails in bigger ways, and each has a pick that avoids it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Windows jump across three screens",
+            "The monitor handshake is missing",
+            "GREATHTEK 8K Dual Monitor KVM"
+          ],
+          [
+            "A drive drops on the hub",
+            "No power supply is in the box",
+            "VPFET DisplayPort KVM"
+          ],
+          [
+            "A laptop will not switch asleep",
+            "Switching needs the laptop awake",
+            "UGREEN 4 Computer HDMI KVM"
+          ],
+          [
+            "The case runs hot",
+            "A plastic shell traps hub heat",
+            "Acer Dual Monitor KVM"
+          ]
+        ]
+      },
+      "note": "UGREEN's four way record states that a laptop must be awake before you switch, so test sleep before relying on it."
+    },
+    {
+      "subheading": "Aluminium versus metal versus plastic",
+      "intro": "A larger budget should buy a better housing, and the lineup shows what that looks like.",
+      "cards": [
+        {
+          "label": "Aluminium",
+          "text": "UGREEN's triple box and Acer use aluminium, which sheds heat from a six port video path and a four port hub."
+        },
+        {
+          "label": "Metal casing",
+          "text": "VPFET describes a sturdy quiet metal case, and Buerlaseul states stable operation up to 50 degrees C."
+        },
+        {
+          "label": "Unstated",
+          "text": "GREATHTEK and UGREEN's four way box do not state the housing, so check a photo before buying."
+        },
+        {
+          "label": "Why it matters",
+          "text": "A hub under load generates heat, and a stated housing is the quiet sign of a box meant for years."
+        }
+      ]
+    },
+    {
+      "subheading": "What the bigger cap actually buys",
+      "intro": "Compared with the cheaper guides, this cap buys three things, and the lineup shows each one.",
+      "cards": [
+        {
+          "label": "More inputs",
+          "text": "UGREEN's four way box carries four computers, which no cheaper pick here can match."
+        },
+        {
+          "label": "More outputs",
+          "text": "UGREEN's triple box carries three monitors, and GREATHTEK, VPFET and Acer carry two."
+        },
+        {
+          "label": "Better build",
+          "text": "VPFET and Acer pay for metal, and VPFET adds a 24-month replacement period."
+        },
+        {
+          "label": "Named EDID",
+          "text": "UGREEN's four way box and GREATHTEK name it, which the cheapest boxes rarely do."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The less costly picks here save money in specific places, and each one shows in use.",
+      "cards": [
+        {
+          "label": "Capacity",
+          "text": "Buerlaseul carries two computers and one monitor, where UGREEN's four way box carries four."
+        },
+        {
+          "label": "Handshake",
+          "text": "Acer and UGREEN's triple box state EDID is unsupported, which GREATHTEK avoids."
+        },
+        {
+          "label": "Cables",
+          "text": "VPFET ships no video cables, so its true cost rises above Buerlaseul's all in carton."
+        },
+        {
+          "label": "Power",
+          "text": "GREATHTEK and Acer omit an adapter, which UGREEN's triple box bundles."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "4 computers, 1 monitor",
+      "meaning": "On UGREEN's four way box it means four video inputs share one HDMI output and one USB hub.",
+      "watchFor": "A four way box that ships fewer than four cables."
+    },
+    {
+      "spec": "3 monitors, 2 computers",
+      "meaning": "UGREEN's triple box needs two DisplayPort and one HDMI output on each computer.",
+      "watchFor": "A laptop that can only drive two external displays."
+    },
+    {
+      "spec": "Built in EDID emulation",
+      "meaning": "GREATHTEK states it keeps resolution and display configuration across a switch.",
+      "watchFor": "A claim of EDID with no mention of window behaviour."
+    },
+    {
+      "spec": "Metal casing, 50 degrees C",
+      "meaning": "Buerlaseul states stable operation up to 50 degrees Celsius, a rare temperature figure on a KVM.",
+      "watchFor": "A housing described only as premium."
+    },
+    {
+      "spec": "24-month replacement",
+      "meaning": "VPFET states replacement within 24 months of use, which is a hardware promise.",
+      "watchFor": "A support period that is not labelled as hardware or software."
+    },
+    {
+      "spec": "DC12V/1A supply",
+      "meaning": "VPFET states the supply, which keeps the USB hub stable when a drive is attached.",
+      "watchFor": "A supply voltage that differs from the one in the carton."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Place the box in open air",
+      "interval": "At setup",
+      "why": "UGREEN's triple box and Acer rely on aluminium to shed heat, so stacking them under a monitor stand traps it."
+    },
+    {
+      "task": "Keep cable runs short",
+      "interval": "At setup and any move",
+      "why": "VPFET recommends cables under 1.5 metres, so a long run is the first suspect when a screen flickers."
+    },
+    {
+      "task": "Enable EDID emulation on the four way box",
+      "interval": "At setup",
+      "why": "UGREEN's four way record says to hold the first button for about five seconds, and without that step the feature stays off."
+    },
+    {
+      "task": "Check the adapter voltage",
+      "interval": "Whenever the power supply is replaced",
+      "why": "VPFET and UGREEN's triple box depend on the supplied adapters, and a wrong voltage can harm the hub."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a $200 KVM switch better than a $50 one?",
+      "a": "It is bigger and better built rather than faster. The extra buys more inputs and outputs, a metal case, a power supply and sometimes a named EDID line. For two computers on one monitor, Buerlaseul does the job and the rest is capacity you may never use."
+    },
+    {
+      "q": "Do I need a four computer switch?",
+      "a": "Only if you have four machines. UGREEN's four way box handles four and names EDID emulation. For two computers it is overbuilt, and a two way box with the same hub is cheaper. Count your machines first."
+    },
+    {
+      "q": "Can one box drive three monitors?",
+      "a": "Yes, UGREEN's triple box can, with two DisplayPort and one HDMI output per computer. Both computers must support three monitors, and EDID emulation is not supported. It is the only pick here that goes beyond two."
+    },
+    {
+      "q": "Which dual monitor box keeps my layout?",
+      "a": "GREATHTEK names built in EDID emulation, so it is the best bet. Acer states EDID is not supported, and VPFET says nothing. Test any of them with the second computer asleep before the return window closes."
+    },
+    {
+      "q": "How long are these boxes supported?",
+      "a": "VPFET states replacement within 24 months. The others state shorter or no periods, and none names a firmware window. Hardware promises only, so keep the receipt."
+    },
+    {
+      "q": "Does a metal case matter?",
+      "a": "On a hub with four USB 3.0 ports under load, yes, because metal sheds heat. Acer and UGREEN's triple box use aluminium, VPFET uses metal, and Buerlaseul states 50 degrees C operation. Plastic boxes work but run warmer."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switches for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best KVM Switches with USB Peripheral Sharing",
+      "href": "/guide/best-kvm-switch-with-usb-peripheral-sharing"
+    },
+    {
+      "title": "Best KVM Switches for Mac and PC Together",
+      "href": "/guide/best-kvm-switch-for-mac-and-pc-together"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41oRrHrUepL._SL500_.jpg"
+}

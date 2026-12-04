@@ -85,10 +85,31 @@ about itself.
 
 > the listing says / the listing does not support / according to the listing /
 > published specs / the manufacturer claims / the spec sheet / per the listing /
-> the product page / based on buyer feedback
+> the product page / based on buyer feedback / **the record** / in the record /
+> the data shows / the compact file
 
 They are how we work, not what we publish. The reader did not ask where we got
 the number, and saying it in every paragraph reads as a liability notice.
+
+**"the record" is the same sentence wearing a different word, and it is the one
+that got through.** Wave 1 shipped 456 occurrences of it across 60 guides
+before anyone noticed, because the voice gate matched "the listing" and not its
+synonym, and because the coordinator had offered writers "the record" as the
+safe replacement. "The record gives no runtime" is the banned construction. So
+is "where the record is silent". Both are now in the gate.
+
+The fix is never a synonym. Assert the absence in our own voice, or name the
+brand when you are disputing it:
+
+- Wrong: "the record gives no aspect ratio or vertical angle."
+- Right: "no aspect ratio or vertical angle is published, so head to toe is a
+  claim rather than a measurement."
+- Wrong: "the record does not say which chime the Wyze expects."
+- Right: "Wyze does not say which chime type it expects, so read the install
+  sheet before opening the chime cover."
+
+A sentence about a missing figure is good copy. A sentence about our files is
+not, whatever we call them.
 
 **Assert the mechanism, attribute only the contested claim.** A specification is
 just a fact: write "the panel holds 1,000 nits across a full white field" and
@@ -764,6 +785,56 @@ So before accepting that a category is thin or contaminated, **re-run
 around the modifier in the slug.** It costs no AI tokens. Section 4b already
 says retry before skipping; this is the sharper version: retry with a keyword
 aimed at a different product class.
+
+### A banned construction will come back wearing a synonym
+
+Wave 1 shipped **456 occurrences of "the record" across 60 guides** before
+anyone noticed, and the coordinator caused it: told to stop writing "the
+listing", the writers were offered "the record" as the replacement, in their
+prompts, by me. "The record gives no runtime" is the banned sentence. The voice
+gate matched one noun and not the other, so nothing failed.
+
+Three rules out of it:
+
+- **When you ban a phrase, ban the construction, not the noun.** The gate now
+  matches the record, its record, that record, this record, in the record, the
+  data says, the compact file and the product page. Add the next synonym to the
+  gate the day you first see it in a draft.
+- **Never hand a writer a synonym as the fix.** The fix is a different kind of
+  sentence: assert the absence in our own voice, or name the brand when
+  disputing it. "No aspect ratio is published" and "Wyze does not say which
+  chime it expects" are both right; every version that mentions our files is
+  wrong, whatever the files are called.
+- **A rule you enforce by grep is only as wide as the grep.** This is the same
+  lesson as section 4b's "read the record, do not grep it for the shape you
+  expect", arriving from the other direction: a gate that passes is not
+  evidence, it is the absence of one specific kind of evidence.
+
+The repair was sent back to the four writers who still held the context, with
+an explicit instruction not to fix it with a script, because a regex swap would
+have put one sentence shape on sixty pages and converted a voice problem into a
+template frame.
+
+### The first number from a hand audit is usually wrong
+
+CLAUDE.md section 4b says a narrow pattern once reported 120 of 299 products
+missing the excluded-user sentence, and that reading them showed almost all had
+it. That repeated here exactly. A broad-looking pattern reported **67 of 102**
+of one writer's products missing it. Reading the flagged descriptions found the
+sentence present in every one sampled, in forms no pattern would cover:
+
+> "a household that pays for the plan and wants a doorbell that never leaves
+> the wall is the audience, and a long free feature list is not on offer"
+> "a system that must run on battery with no mains socket near the door is
+> where it fails"
+> "a pick for a sunny doorstep and a poor one for a covered porch"
+
+Widening the pattern took it from 67 to 52 and the next sample was clean too.
+**Do not act on the count. Read four or five flagged entries first, every
+time.** And note what the variety means: the writer had rotated the KIND of
+sentence rather than the adjective, which is what the brief asks for and what
+keeps the frame scan clean. A pattern that matches everything would have been
+evidence of a template, not of compliance.
 
 ### Audit the PLAN for split clusters once, not each wave
 

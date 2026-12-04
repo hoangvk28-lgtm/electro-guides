@@ -59,9 +59,20 @@ for (const m of priceScan.matchAll(/\$\s?[\d,]+/g)) {
 // the first person. See CLAUDE.md section 4, "Hands-on voice". What stays
 // banned is narrating where a number came from, which is a liability notice
 // rather than a review.
+//
+// "the record" was added on 2026-12-04 after it reached 456 occurrences across
+// 60 guides in one round. It is the same construction wearing a synonym: "the
+// record gives no runtime" and "the listing does not support this" narrate the
+// sourcing in exactly the same way, and the first was invisible to this gate.
+// The coordinator caused it by offering "the record" to four writers as the
+// replacement for "the listing". The correct form asserts in our own voice, or
+// names the brand when disputing it: "there is no runtime figure behind it",
+// "no aspect ratio is published", "Wyze does not say which chime it expects".
 const BANNED = [
   /the listing/i, /according to the listing/i, /per the listing/i,
   /published spec/i, /the manufacturer claims/i, /the spec sheet/i, /based on buyer feedback/i,
+  /\b(the|its|that|this) record\b/i, /in the record/i, /the data (says|shows|gives)/i,
+  /the compact file/i, /the product page/i,
 ];
 for (const re of BANNED) if (re.test(all)) F(`banned phrase ${re.source}: see CLAUDE.md section 4 Voice`);
 

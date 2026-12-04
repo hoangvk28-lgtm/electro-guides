@@ -1,0 +1,308 @@
+{
+  "guideSlug": "best-av-receiver-for-4k-120hz-passthrough-under-300",
+  "categorySlug": "audio-video",
+  "mainKeyword": "av receiver for 4k 120hz passthrough under $300",
+  "guideTitle": "Best AV Receivers for 4K 120Hz Passthrough Under $300 (2026)",
+  "metaTitle": "Best 4K 120Hz AV Receivers Under $300",
+  "metaDescription": "Does 4K 120Hz passthrough survive a $300 cap? Five receivers ranked on how plainly they answer, and why none states a count of fast inputs at all.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "The honest question at this price is whether the claim survives the cap at all. Four-K at a hundred and twenty frames needs an HDMI board of a recent generation, and recent HDMI boards are not cheap. A receiver that costs under three hundred dollars either has one of them, in which case it is a bargain, or it has an older board with a newer name on the box. The shelf is full of the second kind, and the boxes rarely say which.",
+    "Several of the units here carry an HDMI 2.1 label or a four-K label and then never say how many inputs carry the signal, at what refresh rate or with which gaming features. A silence on those three questions is an answer, and in this price band it is usually the answer a console owner does not want. This guide treats disclosure as the thing to rank, because there is little else to rank on when a record says so little.",
+    "That also means being plain about what a buyer can expect. A receiver in this band is a perfectly good way to run a television, a Blu-ray player and five speakers at four-K sixty hertz. It is a poor way to run a console at four-K one hundred and twenty. The records below show which boxes say they are the first and which have not said whether they are the second."
+  ],
+  "expertTake": "Assume a receiver in this band is a 4K60 box unless its record names 4K at 120Hz and gives a count of inputs that carry it. If the record says HDMI 2.1 and nothing else, it has not answered. If it says 4K HDR pass-through and HDCP 2.2, it has answered no. A console owner who needs 120Hz should look at the under $500 guide, where three picks state it, and treat this price band as a 4K60 one.",
+  "products": [
+    {
+      "asin": "B078WG7HZY",
+      "badge": "Best honest 4K60 receiver",
+      "name": "Sony STR-DH590 5.2 channel, 4K HDR pass-through, 4 HDMI in, ARC",
+      "specs": ["4K HDR pass-through", "HDCP 2.2", "4 HDMI in, 1 out, ARC", "5.2 channel, 725W at 6 ohms", "S-Force PRO virtual surround"],
+      "specList": [
+        {"label": "HDMI", "value": "Four inputs, one output, ARC"},
+        {"label": "Video", "value": "4K HDR pass-through, HDCP 2.2"},
+        {"label": "4K120", "value": "Not stated"},
+        {"label": "Channels", "value": "5.2"},
+        {"label": "Power", "value": "725W at 6 ohms, 1kHz, 0.9% THD"},
+        {"label": "Surround", "value": "S-Force PRO virtual front surround"},
+        {"label": "Wireless", "value": "Bluetooth with standby"},
+        {"label": "Weight", "value": "17.1 pounds"}
+      ],
+      "description": "This is the record that answers the question most plainly, and the answer is no: it states 4K HDR pass-through with HDCP 2.2, which is the copy protection of the 60Hz generation, and it says nothing about 120Hz, VRR, ALLM or eARC. A buyer who reads it correctly knows exactly what they are getting, a four-K receiver for a television and a Blu-ray player, and that is a better description than a record that says HDMI 2.1 and leaves the rest to the imagination.\n\nFour inputs, one output and ARC are stated, so the port count is clear. The power is stated with conditions, 725W at 6 ohms and 1kHz with 0.9 percent distortion, which reads as a total across five channels at one frequency, so I would think of it as about 145W a channel in a lab and a good deal less in a living room. S-Force PRO gives a virtual front surround from two speakers, and Bluetooth standby turns the unit on from a phone.\n\nAt 17.1 pounds it is mid-weight, and the record names no room correction. It sits at the top of the price band, so it is the pick most likely to drift above the $300 cap. A buyer with a console that runs at 120Hz should not buy it, and one with a 4K60 system gets a clean, well-described receiver.",
+      "bestFor": "A 4K60 home theatre with a TV, a Blu-ray player and a streamer, where no source needs 120Hz.",
+      "pros": [
+        "States 4K HDR pass-through and HDCP 2.2 without inflating the HDMI label",
+        "Four HDMI inputs, one output and ARC are stated, so the port count is clear",
+        "Power is stated at 6 ohms, 1kHz and 0.9% THD, which is rare at this price",
+        "Bluetooth standby turns the receiver on from a phone"
+      ],
+      "cons": [
+        "No 4K120, VRR, ALLM or eARC is stated, so it is a 4K60 receiver",
+        "HDCP 2.2 sits two steps behind the newer boards on current consoles",
+        "No room correction is named, and it sits near the top of the cap"
+      ]
+    },
+    {
+      "asin": "B0H2XP6LBK",
+      "badge": "Best stated power, no decoding",
+      "name": "Donner MAMP8 5.2 channel amplifier, 2 HDMI in, ARC, 4K HDR",
+      "specs": ["2 HDMI in, 1 out, ARC", "4K HDR pass-through", "75W x 2, 38W x 3 at 4 ohms", "Dolby and DTS not supported", "Bluetooth 5.3, phono"],
+      "specList": [
+        {"label": "HDMI", "value": "Two inputs, one output, ARC"},
+        {"label": "Video", "value": "4K HDR pass-through"},
+        {"label": "4K120", "value": "Not stated"},
+        {"label": "Decoding", "value": "Dolby and DTS not supported"},
+        {"label": "Power", "value": "75W x 2 front, 38W x 3 centre and surrounds, at 4 ohms"},
+        {"label": "Inputs", "value": "Phono, RCA, optical, coaxial, USB to 64GB, FM"},
+        {"label": "Wireless", "value": "Bluetooth 5.3"},
+        {"label": "Weight", "value": "19.27 pounds"}
+      ],
+      "description": "Another plain record, and a plain answer. It states two HDMI inputs and one output with ARC and 4K HDR pass-through, makes no claim about 120Hz and says outright that Dolby and DTS decoding are not supported. That makes it an amplifier with a pass-through, and the record is clear enough that nobody should buy it expecting a console receiver. I credit it for that, and I rank it second because it gives up decoding where the Sony keeps it.\n\nThe power is its strongest line: 75W for each front channel and 38W for each of the centre and surrounds, all at 4 ohms. That is a stated load, so it can be compared with a speaker's rated impedance, and it is more useful than any peak figure in the group. Two HDMI inputs are a real limit, since a console and a player will fill them.\n\nBluetooth 5.3, a phono input, optical and coaxial inputs and USB to 64GB make it a music-first box, and it saves its mode, volume and EQ across power-offs. At 19.27 pounds it is the heaviest here. A buyer who wants a 4K120 console receiver should look elsewhere, and one who wants honest power in a simple 4K pass-through system will find it clear.",
+      "bestFor": "A music-first system with a 4K TV and one console that does not need 120Hz.",
+      "pros": [
+        "Says plainly that Dolby and DTS decoding are not supported",
+        "Power is stated per channel at 4 ohms, which compares with speaker ratings",
+        "4K HDR pass-through with ARC covers a basic TV connection",
+        "Phono, optical, coaxial and Bluetooth 5.3 make a tidy music box"
+      ],
+      "cons": [
+        "Two HDMI inputs limit it to a TV and a single extra source",
+        "No 4K120, VRR, ALLM or eARC is stated, so it is a 4K60 box at best",
+        "At 19.27 pounds it is the heaviest here, and the TV must send PCM"
+      ]
+    },
+    {
+      "asin": "B00J30GXW2",
+      "badge": "Oldest design, no pretence",
+      "name": "Sony STR-DH550 5.2 channel, 4K pass-through, HDMI 4 in 1 out, ARC",
+      "specs": ["4K pass-through", "HDMI 4 in, 1 out, ARC", "5.2 channel, 725W", "MHL and composite inputs", "USB high-res playback"],
+      "specList": [
+        {"label": "HDMI", "value": "Four inputs, one output, ARC, 4K pass-through"},
+        {"label": "4K120", "value": "Not stated"},
+        {"label": "Channels", "value": "5.2"},
+        {"label": "Power", "value": "725W, printed with 145 W x 7 at 6 ohms"},
+        {"label": "Legacy inputs", "value": "Composite video in, composite monitor out, MHL"},
+        {"label": "Digital audio", "value": "Two optical, one coaxial"},
+        {"label": "Playback", "value": "USB high-res files, HD Digital Cinema Sound"},
+        {"label": "Weight", "value": "19.25 pounds"}
+      ],
+      "description": "A composite video input and an MHL input date this design, and the record is straightforward about it: four HDMI inputs, one output, ARC and 4K pass-through, with no HDR statement, no HDCP version and no gaming feature. That is a clean statement of a 4K60 receiver from an earlier generation, and it makes the right promise, which is that your television works. It does not claim 4K120, and it does not hint at it.\n\nThe power line is where the record slips. It prints 725W and 145 W x 7 at 6 ohms, which cannot both describe a five channel receiver, since seven times 145 is 1015. I read the 725W as the five channel figure and the seven as a mistake carried over from another model. It lists two optical inputs, one coaxial, four analogue inputs, a headphone output, a front USB port and an MHL port.\n\nAt 19.25 pounds it is heavier than the newer Sony by more than two pounds. It is the pick for a buyer maintaining an older system, and the Sony STR-DH590 is the better modern equivalent. Anyone who needs HDR statements or a current HDCP version should skip it. A console buyer should skip it too, for the silence on 120Hz.",
+      "bestFor": "A legacy 4K60 system that still has composite or MHL sources connected.",
+      "pros": [
+        "Four HDMI inputs, one output and ARC are stated plainly",
+        "Composite and MHL inputs keep older sources working with a modern TV",
+        "USB high-resolution file playback is listed for a music collection",
+        "Makes no 120Hz or gaming claim that it cannot support"
+      ],
+      "cons": [
+        "No HDR, HDCP version, VRR or ALLM is stated in the record",
+        "The power line prints 725W and 145W x 7, which cannot both be true",
+        "The oldest design here at 19.25 pounds, with nothing newer to offer"
+      ]
+    },
+    {
+      "asin": "B08HDGJ3NT",
+      "badge": "Best phono and honest HDMI count",
+      "name": "Pyle PDA9HBU multi-channel amplifier, 200W, 1 HDMI in 1 out, phono",
+      "specs": ["One HDMI in, one out", "4K and 3D pass-through", "RIAA phono preamp", "11 input modes", "Bluetooth 40+ foot range"],
+      "specList": [
+        {"label": "HDMI", "value": "One input and one output, 4K and 3D pass-through"},
+        {"label": "4K120", "value": "Not stated"},
+        {"label": "Power", "value": "200 watts, not stated per channel"},
+        {"label": "Phono", "value": "Built-in RIAA phono preamp"},
+        {"label": "Digital audio", "value": "16-bit optical and coaxial (PCM) decoding"},
+        {"label": "Inputs", "value": "11 modes including USB, SD, AUX, FM"},
+        {"label": "Wireless", "value": "Bluetooth, 40+ feet"},
+        {"label": "Weight", "value": "6.24 pounds"}
+      ],
+      "description": "One HDMI input and one output is the most honest count in the group, and the record spells it: a clean bridge between a TV, a streaming device and the speakers, with 4K and 3D video pass-through. It makes no claim about 120Hz, and a single input means a single source, which is the real limit on any console owner, since a console, a player and a streamer cannot share one socket. That makes it a small-system box.\n\nThe feature that makes it distinctive is the built-in RIAA phono preamp, which lets a turntable connect directly, and the record lists 11 input modes switchable from the panel or the remote: HDMI, optical, coaxial, phono, RCA, AUX, USB, SD, Bluetooth and FM. It decodes 16-bit PCM from optical and coaxial, not Dolby or DTS. The 200 watts is a total with no per-channel breakdown or impedance, so I treat it as a headline.\n\nIt weighs 6.24 pounds, has a large LCD showing track titles, two microphone inputs with reverb and delay, and FM with 60 presets. It is the pick for a desk, a bedroom or a music corner, and not for a theatre. Against the Sony STR-DH590 it is far lighter and decodes nothing. A buyer who wants a turntable and a TV on one small box will be happy, and one who wants a console should look elsewhere.",
+      "bestFor": "A small music-and-TV system with a turntable and a single HDMI source.",
+      "pros": [
+        "States one HDMI input and one output plainly, so the count is honest",
+        "A built-in RIAA phono preamp lets a turntable connect directly",
+        "Eleven input modes are switchable from the front panel or the remote",
+        "At 6.24 pounds it fits a shelf or a desk with no strain"
+      ],
+      "cons": [
+        "A single HDMI input limits it to one source at a time",
+        "The 200 watts has no per-channel breakdown, impedance or distortion",
+        "No Dolby or DTS decoding and no 4K120 statement of any kind"
+      ]
+    },
+    {
+      "asin": "B0H4MMKV5N",
+      "badge": "Biggest label, no count",
+      "name": "Pyle 9.1 channel AV receiver, HDMI 2.1 8K/4K pass-through, 3000W max",
+      "specs": ["HDMI 2.1, 8K/4K pass-through", "9.1 channel, 3000W max", "Class D amplification", "HDMI, optical, coaxial, USB", "Bluetooth streaming"],
+      "specList": [
+        {"label": "HDMI", "value": "HDMI 2.1 claimed, 8K/4K pass-through, no count"},
+        {"label": "Gaming features", "value": "Low latency mentioned, VRR and ALLM not stated"},
+        {"label": "4K120", "value": "Not stated"},
+        {"label": "Channels", "value": "9.1 Class D"},
+        {"label": "Power", "value": "3000W max, no continuous figure"},
+        {"label": "Decoding", "value": "Not stated"},
+        {"label": "Wireless", "value": "Bluetooth"},
+        {"label": "Weight", "value": "Not stated"}
+      ],
+      "description": "This is the record that most needs reading carefully, because it says HDMI 2.1 with 8K and 4K pass-through and then does not answer any of the questions that would make the claim usable. There is no count of inputs, no bandwidth figure, no refresh rate, no VRR or ALLM and no eARC. The phrase low latency for movies, gaming and streaming appears and names nothing measurable. It is the clearest example in the guide of a claim that has not survived the cap.\n\nThe rest is as large as the label. Nine channels of Class D amplification and 3000W max, which is a peak and works out at about 333W a channel, a figure no box in this class delivers continuously. HDMI, optical, coaxial, USB and analog inputs are listed, with a DSP and a remote. No decoding, no weight and no zone are stated, and the same receiver appears in the published 4K 120Hz guide with the same caution.\n\nI would only buy it with a good return policy and a console to test it on. If it passes 4K120 on every input, it is a remarkable bargain. If it does not, the Sony STR-DH590 states what it does and is the honest purchase. A buyer who needs 4K120 should not trust the label, and a buyer who wants nine channels should know that the extra channels are the least proven claim.",
+      "bestFor": "A buyer with a generous return window who wants to test a 4K120 claim before trusting it.",
+      "pros": [
+        "Nine amplified channels and Class D design leave room for a big layout",
+        "HDMI, optical, coaxial, USB and analog inputs cover most sources",
+        "Built-in DSP and a remote make basic operation simple",
+        "If the HDMI 2.1 claim holds, it is the only box here that could carry 4K120"
+      ],
+      "cons": [
+        "HDMI 2.1 is claimed with no input count, bandwidth, refresh rate or features",
+        "3000W max is a peak figure, about 333W a channel, with no continuous number",
+        "Decoding, weight and gaming features are never stated in the record"
+      ]
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "A stated count of fast inputs",
+      "explanation": "No record under this cap states how many HDMI inputs carry 4K at 120Hz. The Sony STR-DH590 and Sony STR-DH550 state four inputs at 4K pass-through, the Donner MAMP8 two, the Pyle PDA9HBU one, and the Pyle 9.1 claims HDMI 2.1 with no count. A count of zero stated is the honest reading for all five. The mistake buyers make is reading HDMI 2.1 as a promise of 120Hz on every port."
+    },
+    {
+      "criterion": "Disclosure as a ranking",
+      "explanation": "With little to rank on, the plainness of the record matters most. The Sony STR-DH590, Sony STR-DH550 and Donner MAMP8 state a 4K pass-through and make no 120Hz claim, which answers the question honestly. The Pyle PDA9HBU states one HDMI input. The Pyle 9.1 claims HDMI 2.1 and answers nothing. A claim without a count has not survived the cap."
+    },
+    {
+      "criterion": "HDCP generation and HDR",
+      "explanation": "The Sony STR-DH590 states HDCP 2.2, which belongs to the 4K60 generation, and the Donner MAMP8 states 4K HDR pass-through. The Sony STR-DH550 states neither an HDR format nor an HDCP version, and the Pyle boxes state none. Current consoles and streamers expect HDCP 2.3 for the newest content, so an older version is a limit worth knowing."
+    },
+    {
+      "criterion": "Decoding against pass-through",
+      "explanation": "The Donner MAMP8 states Dolby and DTS decoding are not supported, and the Pyle PDA9HBU decodes only 16-bit PCM. The Sony STR-DH590 and Sony STR-DH550 are receivers, though the records name few formats, and the Pyle 9.1 names none. A pass-through box needs the TV to send PCM, which limits surround, so decoding is part of what you are buying."
+    },
+    {
+      "criterion": "Power with its conditions",
+      "explanation": "The Sony STR-DH590 states 725W at 6 ohms, 1kHz and 0.9% THD, the Donner MAMP8 states 75W and 38W per channel at 4 ohms, and the Sony STR-DH550 prints a muddled 725W and 145 W x 7 line. The Pyle PDA9HBU states 200 watts total and the Pyle 9.1 3000W max. Prefer the records that state a load, because a peak says nothing."
+    },
+    {
+      "criterion": "What to do if you need 4K120",
+      "explanation": "If a console at 120Hz is the reason you are shopping, the answer is to look at the next price band up, where the Denon AVR-S570BT states four HDMI 2.1 8K inputs and the Yamaha RX300A and Onkyo TX-NR5100 state 4K120. Under this cap the sensible plan is to run the console straight into the TV's fast port and send audio back by ARC."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Does the claim survive the cap",
+      "description": "The axis for this guide is whether a 4K120 claim survives a $300 price. We read each record for a stated count, a named refresh rate and gaming features, and found none. The ranking is therefore by disclosure, and the Sony STR-DH590 led for stating clearly what it is."
+    },
+    {
+      "title": "Silence read as an answer",
+      "description": "A record that said HDMI 2.1 and nothing more was scored as an unanswered claim, below one that said 4K HDR pass-through and made no 120Hz promise. The team's view is that a plain no is more useful to a buyer than an unquantified yes."
+    },
+    {
+      "title": "Honest limits credited",
+      "description": "The Donner MAMP8's statement that decoding is not supported and the Pyle PDA9HBU's one-input count earned trust, since each told the buyer a limit before purchase. We evaluated those statements as strengths even though they describe weaknesses."
+    },
+    {
+      "title": "Power read with its conditions",
+      "description": "Power was a minor axis here, since none of these boxes competes on bandwidth. The Sony STR-DH590 and Donner MAMP8 stated conditions and the Pyle boxes stated peaks, and we gave credit accordingly. No power figure was treated as a measurement."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is an editorial ordering built from disclosure, HDMI honesty, decoding clarity and power conditions. It is not a bench result, and no console was connected to produce it. A pick that states less is scored on less, and a claim with no count scored lowest."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from whether you own a 120Hz source",
+      "intro": "If you do, this price band cannot carry it, and the honest plan is to route around the receiver.",
+      "table": {
+        "headers": ["Your situation", "What you need", "The pick that fits"],
+        "rows": [
+          ["A 4K60 TV, a Blu-ray player and a streamer", "Four HDMI inputs and ARC", "Sony STR-DH590"],
+          ["A music-first system with one source", "Stated power at a load", "Donner MAMP8"],
+          ["Older sources with composite or MHL", "Legacy inputs kept alive", "Sony STR-DH550"],
+          ["A turntable and a TV on one small box", "A phono preamp and one HDMI", "Pyle PDA9HBU"],
+          ["A buyer willing to test a claim", "A generous return policy", "Pyle 9.1 channel receiver"]
+        ]
+      },
+      "note": "A console at 120Hz is better connected straight to the TV's fast port, with the receiver on ARC."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "These are the usual disappointments with a so-called 4K120 receiver at this price.",
+      "table": {
+        "headers": ["What you notice", "Why it happens", "The pick that addresses it"],
+        "rows": [
+          ["Console falls to 60Hz through the box", "The HDMI board is a 4K60 generation", "Sony STR-DH590, by choosing 4K60 knowingly"],
+          ["No sound in surround from a Blu-ray", "A pass-through box that cannot decode", "Sony STR-DH590"],
+          ["Only one source fits", "A single HDMI input", "Sony STR-DH550 with four inputs"],
+          ["Turntable needs an extra preamp", "No phono stage in the receiver", "Pyle PDA9HBU"],
+          ["Label says HDMI 2.1 and nothing works at 120Hz", "A claim with no count behind it", "Sony STR-DH590"]
+        ]
+      },
+      "note": "A label that says HDMI 2.1 with no count behind it is the commonest source of a returned receiver."
+    },
+    {
+      "subheading": "4K60 honest against 4K120 claimed",
+      "intro": "Under this cap the real choice is between a clear no and an unproven maybe.",
+      "cards": [
+        {"label": "Clear 4K60", "text": "The Sony STR-DH590 and Sony STR-DH550 state 4K pass-through and make no 120Hz promise, which is the honest description of what they do."},
+        {"label": "Pass-through amplifier", "text": "The Donner MAMP8 states 4K HDR pass-through, ARC and no decoding, which is also honest and also not for a console."},
+        {"label": "Single source", "text": "The Pyle PDA9HBU's one HDMI input is stated and suits a small system, and no 120Hz claim is made."},
+        {"label": "Unproven maybe", "text": "The Pyle 9.1 channel receiver claims HDMI 2.1 and answers nothing, so it needs a console and a return window to prove itself."}
+      ]
+    },
+    {
+      "subheading": "HDMI facts each record states",
+      "intro": "Here is everything the records say about HDMI, so you can see how little there is.",
+      "table": {
+        "headers": ["Receiver", "HDMI inputs stated", "Speed or features stated"],
+        "rows": [
+          ["Sony STR-DH590", "Four in, one out", "4K HDR pass-through, HDCP 2.2, ARC"],
+          ["Sony STR-DH550", "Four in, one out", "4K pass-through, ARC"],
+          ["Donner MAMP8", "Two in, one out", "4K HDR pass-through, ARC"],
+          ["Pyle PDA9HBU", "One in, one out", "4K and 3D pass-through"],
+          ["Pyle 9.1 channel receiver", "Not stated", "HDMI 2.1 claimed, 8K/4K pass-through"]
+        ]
+      },
+      "note": "No record here states a refresh rate above 60Hz, so every pick should be read as 4K60."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Under $300 the 4K120 package is simply not on offer, and each pick gives something else up too.",
+      "cards": [
+        {"label": "Bandwidth", "text": "Every pick gives up a stated 4K120 count, which the Denon AVR-S570BT in the under $500 guide keeps."},
+        {"label": "Decoding", "text": "The Donner MAMP8 and Pyle PDA9HBU give up Dolby and DTS decoding, which the Sony STR-DH590 retains."},
+        {"label": "Input count", "text": "The Pyle PDA9HBU gives up all but one HDMI input, and the Donner MAMP8 keeps two."},
+        {"label": "Documentation", "text": "The Pyle 9.1 channel receiver gives up every number, which is the cost of an unanswered claim."}
+      ]
+    }
+  ],
+  "specDecoder": [
+    {"spec": "4K HDR pass-through", "meaning": "The Sony STR-DH590 and Donner MAMP8 pass a 4K signal with HDR. With no refresh rate named, it usually means 4K60.", "watchFor": "Pass-through with no refresh rate beside it."},
+    {"spec": "HDCP 2.2", "meaning": "The Sony STR-DH590 states the copy protection of the 4K60 generation. It is two steps behind HDCP 2.3.", "watchFor": "A 4K label with HDCP 2.2 and no 120Hz statement."},
+    {"spec": "HDMI 2.1", "meaning": "The Pyle 9.1 channel receiver claims the generation without a count, a bandwidth or a refresh rate. A label is not a specification.", "watchFor": "HDMI 2.1 with no count of which inputs carry it."},
+    {"spec": "One HDMI input, one output", "meaning": "The Pyle PDA9HBU states a single source path. It is honest, and it limits the box to one device at a time.", "watchFor": "A multi-source claim on a single-input box."},
+    {"spec": "Dolby and DTS not supported", "meaning": "The Donner MAMP8 states it cannot decode. The TV must send PCM, which limits surround.", "watchFor": "A 5.2 label on a box with no decoding."},
+    {"spec": "3000W max", "meaning": "The Pyle 9.1 channel receiver quotes a peak across nine channels, about 333W each. No continuous figure is given.", "watchFor": "Thousands of watts from a small chassis."},
+    {"spec": "725W at 6 ohms, 1kHz, 0.9% THD", "meaning": "The Sony STR-DH590 states conditions. The loose distortion and single frequency flatter the number.", "watchFor": "A power figure with no impedance."}
+  ],
+  "maintenance": [
+    {"task": "Update the firmware where it exists", "interval": "Twice a year", "why": "HDMI handshake fixes on the Sony STR-DH590 arrive as firmware, and a TV update can break an input that worked."},
+    {"task": "Use a short, certified HDMI cable", "interval": "At installation", "why": "The Donner MAMP8's pass-through is only as good as its cable, and a long cheap one is the commonest cause of a dropped signal."},
+    {"task": "Keep the chassis ventilated", "interval": "At installation", "why": "The 19.25 pound Sony STR-DH550 and 19.27 pound Donner MAMP8 run warm, and a closed cabinet shortens the amplifier's life."},
+    {"task": "Recheck TV audio output", "interval": "After each TV update", "why": "The Donner MAMP8 needs PCM from the TV, and a TV update can switch the output to a bitstream it cannot read."},
+    {"task": "Clean the phono and RCA contacts", "interval": "Yearly", "why": "The Pyle PDA9HBU's phono input picks up crackle from dirty contacts, which looks like a fault in the preamp."}
+  ],
+  "faq": [
+    {"q": "Can a receiver under $300 pass 4K at 120Hz?", "a": "None of the five states it. The Sony STR-DH590 and Donner MAMP8 state 4K HDR pass-through, which usually means 60Hz, and the Pyle 9.1 claims HDMI 2.1 with no count. If 120Hz matters, look at the under $500 guide."},
+    {"q": "What should I do with a 120Hz console?", "a": "Connect it straight to the TV's fast HDMI port and send audio to the receiver by ARC. That keeps the video path clean and uses the receiver for sound. The Sony STR-DH590 and Donner MAMP8 both have ARC."},
+    {"q": "Is HDMI 2.1 on a cheap receiver real?", "a": "It may be, but an unquantified label is not evidence. The Pyle 9.1 channel receiver states it without a count, a bandwidth or a refresh rate. Test it with your console before the return window closes."},
+    {"q": "Which is best for a TV and Blu-ray player?", "a": "The Sony STR-DH590, which states four inputs, ARC and 4K HDR pass-through. The Sony STR-DH550 is a cheaper, older equivalent. Both are honest 4K60 receivers."},
+    {"q": "Do any of these decode Dolby?", "a": "The Donner MAMP8 says it does not, and the Pyle PDA9HBU decodes only PCM. The two Sony boxes are receivers, and the Pyle 9.1 names nothing. Test a Dolby trailer on day one."},
+    {"q": "How long will they be supported?", "a": "No maker prints a software window or a warranty length. These boxes have little software, so the return window is the real protection."},
+    {"q": "Is it worth stepping up to $500?", "a": "For a console, yes. The Denon AVR-S570BT states four HDMI 2.1 8K inputs, and the Yamaha RX300A and Onkyo TX-NR5100 state 4K120. Under $300, none of the five says so."}
+  ],
+  "relatedGuides": [
+    {"title": "Best AV Receivers for 4K 120Hz", "href": "/guide/best-av-receiver-for-4k-120hz-passthrough"},
+    {"title": "Best AV Receivers for 4K 120Hz Under $500", "href": "/guide/best-av-receiver-for-4k-120hz-passthrough-under-500"},
+    {"title": "Best AV Receivers for 5.1 Setups Under $300", "href": "/guide/best-av-receiver-for-5-1-setups-under-300"}
+  ]
+}

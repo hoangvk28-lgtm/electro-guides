@@ -94,6 +94,23 @@ stains at the basket corners, the fan step that is fine at 2 and unbearable at
 manufacturer claims", "the spec sheet", "based on buyer feedback". That is how
 we work, not what we publish.
 
+**"the record" is banned too, and it is the one writers reach for.** It is the
+same sentence with a different noun, and `selfcheck.mjs` now fails on it. One
+round shipped 456 occurrences of it before it was caught. Never swap in a
+synonym for your own files: assert the absence in your own voice, or name the
+brand when you are disputing something.
+
+- Wrong: "the record gives no aspect ratio or vertical angle."
+- Right: "no aspect ratio or vertical angle is published, so head to toe is a
+  claim rather than a measurement."
+- Wrong: "the record does not say whether a card is included."
+- Right: "no card is included, and nothing on the box says so."
+- Wrong: "the record recommends keeping the monitor within 5 metres."
+- Right: "SwitchBot recommends keeping the monitor within 5 metres."
+
+A sentence about a missing figure is good copy. A sentence about our files is
+not, whatever we call them.
+
 ### The one hard limit: do not invent the team's findings
 
 You are working from the compact file and the research file. **You have no
