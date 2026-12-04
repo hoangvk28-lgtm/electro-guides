@@ -449,16 +449,16 @@
       "description": "We reasoned from each printed figure to a corridor, using the fan width of a 120 degree sensor and the stated reach. A sensor with no figure could not be placed with confidence and was scored down, however good its other points."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we used, and that is a ceiling and not a quote. Tapo and THIRDREALITY sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and the hub is extra, so recheck both before ordering."
+      "title": "Where the $30 line bites",
+      "description": "Tapo and THIRDREALITY sit nearest the $30 line in feature terms, and Tapo is the one whose hub, the H100, is sold apart, so recheck both prices before ordering. A sensor that drifts above the line takes its place in the order with it."
     },
     {
       "title": "Hub cost counted",
       "description": "We counted the hub each sensor needs. Tapo's H100 is sold separately, and the Zigbee picks need a hub that many homes lack. That cost changed the order of the lower half, and it explains why THIRDREALITY outranks sensors with a hub of their own."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about field, battery, hub and presence. It is not a lab result and nobody mapped these sensors in a corridor. A sensor that printed its field ranked above one that hid it, and a stated battery condition counted for a little."
+      "title": "How the field figures steered the score",
+      "description": "How much of the field a maker prints steered this ranking most, so TP-Link Tapo with both angle and range led, THIRDREALITY with one figure followed, and the three that printed neither sat below. Hub cost and battery conditions adjusted the middle. These are my scores from published figures and a sketch of a corridor, not a survey."
     }
   ],
   "howToChoose": [
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in a hallway.",
+      "intro": "A lower priced sensor drops the figures that let you plan a corridor, and the cards show which.",
       "cards": [
         {
           "label": "Printed field",

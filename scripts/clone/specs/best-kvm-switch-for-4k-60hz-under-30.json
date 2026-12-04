@@ -445,16 +445,16 @@
       "description": "We treated cable length and quality as part of each specification and not as advice. PVBCTCSID and UGREEN both name 5 metres, and MLEEDA names HDMI 2.0 or 2.1. A box that names a condition is checkable, and one that does not is a gamble. Rantecks and BMKZAYR name none, which is why they sit in the lower half despite sound video lines."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we used, and that is a ceiling and not a quote. Closs, PVBCTCSID and UGREEN sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering."
+      "title": "Where the $30 line bites",
+      "description": "Closs, PVBCTCSID and UGREEN are the three that sit closest to the $30 line, and PVBCTCSID is the one I would recheck first, since it carries the 12V adapter and the fourth USB 3.0 port that a lower tier would drop. Move any of them above the line and the ranking should be read again."
     },
     {
       "title": "Carton contents counted",
       "description": "We counted the cables and adapters each box ships. Closs and UGREEN ship HDMI leads, PVBCTCSID ships a 12V adapter, and Rantecks and BMKZAYR list nothing. That count moved Closs up and Rantecks down, and it explains why a box with a slower hub can still beat one with a faster hub and an empty carton."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states, and it is weighted toward sustainable 60Hz, the cable situation and the hub. It is not a lab result. A pick that states its limits ranked above one that hid them, and a missing cable list counted as a hidden limit."
+      "title": "What decided the order here",
+      "description": "Sustained 60Hz, the cables in the carton and the USB hub decided this order, and I weighed them the way a buyer with a 4K monitor and a tight budget would. A box that printed its fallback and its cable limit climbed, one that listed no cables slid. Treat the numbers as my ranking argument, built from what each brand publishes."
     }
   ],
   "howToChoose": [
@@ -555,7 +555,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The cheaper picks here save money in specific places, and each one shows up in daily use.",
+      "intro": "Every box here gives something up to reach this price, and the omissions are easy to name once you list them.",
       "cards": [
         {
           "label": "Hub speed",

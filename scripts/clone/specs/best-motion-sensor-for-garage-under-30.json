@@ -449,16 +449,16 @@
       "description": "We labelled each pick as a hub sensor, a siren or a chime, because they solve different garage problems. TECKNET and CPVAN are sirens, METAK is a chime, and the other three need a hub. Mixing them without a label would mislead a buyer, and the three classes cost different amounts to own."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we used, and the cap is a ceiling and not a quote. TECKNET and CPVAN sit nearest the line, so they are the likeliest to drift above it. Prices move, and a hub is extra, which can double the real cost of a Zigbee garage sensor."
+      "title": "Where the $30 line bites",
+      "description": "TECKNET and CPVAN sit nearest the $30 line, and TECKNET is the likelier to drift because USB-C power and a 125dB siren are generous for this band. A Zigbee pick also needs a hub, which can double the real cost of a garage sensor on top of the sticker."
     },
     {
       "title": "Weather claims read literally",
       "description": "We read weather claims as written. Weatherproof is not a rating, indoor only means indoor, and a missing temperature range means unknown. None of the six printed an IP rating, so the weather column of the table is a column of absences."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about battery, power, class and range. It is not a lab result and nobody froze these sensors. A pick that offered a lead or a common cell ranked above a coin cell with a longer claimed life, and a stated warranty counted for a little."
+      "title": "What the garage order rewards",
+      "description": "A lead or a common cell beat a coin cell with a longer claimed life, since the cold hurts coin cells first. Class came next, then reach, and a stated warranty counted for a little. I built each score from published figures and my own view of an unheated garage, and nothing was frozen to get it."
     }
   ],
   "howToChoose": [
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in a garage.",
+      "intro": "Spending less on a garage sensor means a different class or a different cell, and the cards name which.",
       "cards": [
         {
           "label": "Smart features",

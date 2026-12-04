@@ -441,8 +441,8 @@
       "description": "We listed what each of the six leaves out before we ranked any of them: EDID, USB speed, a remote, a modern connector or a cable list, and we counted the omissions per pick. The ranking then favours the box whose omissions hurt a typical desk least. BINZET leaves out the least, and MT-VIKI the most. That ordering held even when we weighted USB speed more heavily, because a named EDID line is rare at this cap."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we used, and that is a ceiling and not a quote. UGREEN, BINZET and IOGEAR sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering, and expect BINZET to be the first of the six to leave the cap if its tier lifts."
+      "title": "Which picks sit nearest $30",
+      "description": "UGREEN, BINZET and IOGEAR sit closest to the $30 line, and BINZET is the one I expect to leave the cap first if its tier lifts, since an infrared remote and a named EDID are rare at this price."
     },
     {
       "title": "Connector and refresh read together",
@@ -453,8 +453,8 @@
       "description": "We counted the cables and adapters each box ships. UGREEN and MT-VIKI ship theirs, IOGEAR is cabled, and BMKZAYR and BENFEI list nothing. That count moved the cabled boxes up and the unlisted ones down, and it explains why UGREEN sits above BMKZAYR despite a similar hub."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about EDID, hub, remote and cables. It is not a lab result. A pick that stated its limits ranked above one that hid them, and every score is weighted toward a desk with a laptop on it. A reader with two desktops should discount the EDID line and read the cable list first."
+      "title": "How the omissions were weighed",
+      "description": "I listed what each box leaves out, then weighted EDID, hub speed, remote and cables for a desk with a laptop on it. A reader with two desktops should discount the EDID line and read the cable list first. Those weights are my own judgement from published figures, and the numbers are an argument, not a reading."
     }
   ],
   "howToChoose": [
@@ -577,7 +577,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The floor is where compromise is the product, and each saving shows up in daily use.",
+      "intro": "At the floor, compromise is the product, and every pick makes a different one.",
       "cards": [
         {
           "label": "Handshake",

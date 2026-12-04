@@ -449,8 +449,8 @@
       "description": "Power adapters and stated support periods were read as stated: 12V adapters on JCYMELE, VPFET and CMSTEDCD, twelve month service on two of them, and none for software. A hardware promise was never treated as an update window, and no pick in this guide states a firmware support period at all. That omission is typical of the class and is part of why the handshake question matters."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The Performance Score is an editorial ranking that combines what the team found about each box's cables, outputs and hub with what each brand states about refresh and handshake. It was weighted toward the cable bundle and the honesty of the limits, not toward headline resolution, and no lab bench produced it. A box with a stated limit scored above a box that hid one, since an honest limit lets a buyer plan around the gap."
+      "title": "What the order rewards",
+      "description": "The order rewards honesty about limits and a full cable bundle more than headline resolution. UGREEN leads because it ships four HDMI leads and a power adapter and says outright that EDID emulation is absent, while an 8K figure with no cable standard behind it earned nothing. Read the scores as my ranking of outputs, cables and hub, drawn from published figures only."
     }
   ],
   "howToChoose": [
@@ -573,7 +573,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The less costly picks here save money in specific places, and each shows up in daily use.",
+      "intro": "The cheaper dual boxes trim the kit around the video path, and the trimming shows up in four places.",
       "cards": [
         {
           "label": "Cables",

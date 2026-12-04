@@ -453,16 +453,16 @@
       "description": "We counted the hub, the gateway or the account each sensor needs. Zecamin needs none, GoveeLife needs a Govee product, and the Zigbee and Tapo sensors need a hub. That arithmetic put the Zigbee sensors first only for buyers who already own a hub, and it lifted Zecamin for everyone else."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $20 in the data we used, and that is a ceiling and not a quote. SONOFF's PR2 and Tapo sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra."
+      "title": "Where the $20 line bites",
+      "description": "SONOFF's PR2 and Tapo sit nearest the $20 line in feature terms, and Tapo's separate H100 hub means its real outlay starts above the cap. Of the six, recheck those two before you order."
     },
     {
       "title": "Battery claims read for conditions",
       "description": "We read each runtime for the condition beside it. Tapo prints a trigger count, SONOFF names a cell, and GoveeLife states months. A figure with a condition outranked a longer figure without one, and a missing figure counted against a sensor."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about field, battery, hub and aiming tools. It is not a lab result and nobody metered these sensors. A pick that printed its limits ranked above one that hid them, and a pick that needed a hub we could not price ranked below one that did not."
+      "title": "What the lowest tier rewards",
+      "description": "At the lowest tier I rewarded aiming tools and printed figures, so SONOFF's PR2 with its rotating head and Tapo with its range settings rose, and a pick that needed a hub I could not price fell below one that did not. The scores are my reasoning from what the brands publish."
     }
   ],
   "howToChoose": [
@@ -585,7 +585,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in use.",
+      "intro": "A lower priced sensor at this cap trims the battery, the printed field or the local running, and each pick shows which.",
       "cards": [
         {
           "label": "Battery life",

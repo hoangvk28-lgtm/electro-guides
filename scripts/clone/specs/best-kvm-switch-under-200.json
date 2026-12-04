@@ -449,16 +449,16 @@
       "description": "We checked each pick for housing, heat and power. Aluminium on two boxes, metal on two, a stated 50 degree figure on one, and a 12V supply on two. A box that stated its build ranked above one that did not, and a stated replacement period, as VPFET offers, counted as a build signal in its own right."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $200 in the data we used, and the cap is a ceiling and not a quote. UGREEN's triple box and GREATHTEK sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering."
+      "title": "Where the $200 line bites",
+      "description": "UGREEN's triple monitor box and GREATHTEK sit nearest the $200 line, so those two are the ones to recheck before ordering. The triple box is the likelier to cross it, since its bundle of four DisplayPort cables, two HDMI cables and an adapter adds up."
     },
     {
       "title": "Cable bills counted",
       "description": "We counted the cables each box ships against the cables it needs. UGREEN's triple box ships most of what it needs, and VPFET and UGREEN's four way box ship almost none. That count moved the triple box up, and it pushed VPFET down despite its metal shell."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about ports, build and EDID. It is not a lab result. A pick that matched its class and stated its limits ranked above one that only had headline numbers, and nothing was scored on an 8K claim without a cable standard attached."
+      "title": "How the scores were built",
+      "description": "Port count, housing and the EDID line shaped the order, with the cable bundle and power supply as tie breakers. A unit that fitted its class and stated its limits beat one that offered an 8K claim with no cable standard attached. These are my scores from published figures, and none came from a bench."
     }
   ],
   "howToChoose": [
@@ -559,7 +559,7 @@
     },
     {
       "subheading": "What the bigger cap actually buys",
-      "intro": "Compared with the cheaper guides, this cap buys three things, and the lineup shows each one.",
+      "intro": "A larger cap buys three things, and the lineup shows each of them in turn.",
       "cards": [
         {
           "label": "More inputs",
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The less costly picks here save money in specific places, and each one shows in use.",
+      "intro": "Choosing a lower priced unit here costs capacity, handshake or cables, depending on the pick.",
       "cards": [
         {
           "label": "Capacity",

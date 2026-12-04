@@ -453,8 +453,8 @@
       "description": "None of the six states how peripherals behave on an idle computer. We said so and treated it as an open risk, since enumeration is the property that decides whether a drive survives a switch. It is the most useful fact about any peripheral hub and the one least often printed."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about ports, generation, power and cables. It is not a lab result. A pick that stated its power and limits ranked above one that hid them, and a missing adapter counted against a box even when its ports looked ideal."
+      "title": "What the hub ranking rewards",
+      "description": "Ports, USB generation and power decided the order here, and I scored a stated power arrangement above a bare port count. A missing adapter cost a box points even when its ports looked ideal, which is why PVBCTCSID leads the KVMs. The numbers express my judgement of the published figures, and nothing was transferred through a hub to produce them."
     }
   ],
   "howToChoose": [
@@ -577,7 +577,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The cheaper boxes here save money in specific places, and each one shows up in the hub.",
+      "intro": "The lower priced boxes in this guide trim the hub, and the trimming is easy to see.",
       "cards": [
         {
           "label": "Generation",

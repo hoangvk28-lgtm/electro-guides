@@ -449,16 +449,16 @@
       "description": "We separated claims with a figure from claims with a label. Generic's 15 kg is a figure, and Besisglas's pet friendly is a label. A figure outranked a label even when the label came from a cheaper box with a better hub list, and a stated warranty counted for a little."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we used, and the cap is a ceiling and not a quote. Shelly and Besisglas sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra, which can double the real outlay for a Zigbee sensor."
+      "title": "Where the $30 line bites",
+      "description": "Shelly and Besisglas sit closest to the $30 line in feature terms, so they are the ones I would recheck, and the Zigbee and Bluetooth picks all need a gateway that can roughly double the outlay."
     },
     {
       "title": "Class stated plainly",
       "description": "We labelled each pick as a smart home sensor or an alarm panel sensor, because Girftong and Generic cannot join a hub. A Zigbee buyer should not land on a panel sensor by mistake, and a panel owner should not buy a hub sensor hoping it will wire in."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about technology, pet claim, range and hub. It is not a lab result, and nobody tested a cat against these units. A pick that printed its limits ranked above one that did not, and a pick with no range or angle was scored as an unknown."
+      "title": "Technology and pet claim in the score",
+      "description": "Technology decided the first cut, one radar sensor against five PIR, and the pet claim decided the second: a printed figure like Generic's 15 kg beat Besisglas's bare label, and a pick with no range or angle was scored unknown. The numbers are my judgement from what each brand publishes, not a cat trial."
     }
   ],
   "howToChoose": [
@@ -559,7 +559,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up around an animal.",
+      "intro": "A lower priced sensor around pets gives up a figure, a mount or a hub, and each pick below shows which.",
       "cards": [
         {
           "label": "Published figures",

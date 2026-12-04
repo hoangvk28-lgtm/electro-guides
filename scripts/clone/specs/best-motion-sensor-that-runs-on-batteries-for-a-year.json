@@ -457,8 +457,8 @@
       "description": "We counted the hub and the cell in the real cost. Aqara and Tapo need dedicated hubs, and GoveeLife needs a Govee product. That moved the cheapest looking sensors down, and it kept GoveeLife in the lower half despite its low shelf price."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about runtime, conditions, protocol and hub. It is not a lab result and nobody ran these sensors for a year. A pick that printed its assumptions ranked above one that did not, and a missing cell name counted a little against a sensor."
+      "title": "How battery conditions set the score",
+      "description": "Battery claims were scored by their conditions, so Tapo's fewer than 100 detections a day and Besisglas's 38 microamps outranked longer figures with nothing printed beside them. Detection method and hub cost then adjusted the order. These are my scores from published figures, and no sensor was run for a year."
     }
   ],
   "howToChoose": [
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in upkeep.",
+      "intro": "A lower priced sensor tends to shorten the runtime or hide its conditions, and the cards show which.",
       "cards": [
         {
           "label": "Stated conditions",

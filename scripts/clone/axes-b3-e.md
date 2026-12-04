@@ -1,21 +1,16 @@
 # Writer E, wave 3: axes and constraints
 
-22 slugs in `scripts/clone/list-b3-e.txt`, in order. Clusters:
-`ups-battery-backup` (17) and `surge-protector` (5). Research:
-`docs/research/ups-battery-backup.md` and `docs/research/surge-protector.md`.
-NO web search.
+10 slugs in `scripts/clone/list-b3-e.txt`, the UPS constraint families.
+Research: `docs/research/ups-battery-backup.md`. NO web search.
 
-Nothing published on this site overlaps your pools, so your duplicate risk is
-entirely internal across your own 22 guides.
+Your ten are the guides that OWN the mechanisms for this cluster. Writer F has
+the gaming family and the bare caps and is told to cite you rather than rebuild
+your arguments, so write the deepest treatment here:
 
-**One thing to know about your surge protector guides:** this cluster is split
-across waves. You have 5 of its 16 topics and the remaining 11 land in wave 4
-under a different writer. Write your five as the ones that own the mechanism,
-so the later writer can cite them: put the joule budget explanation in
-`best-surge-protector-for-home-theatre`, the USB wattage arithmetic in
-`best-surge-protector-with-usb-c-ports`, and the physical constraints in the
-behind-a-desk family. Say so in `howWeEvaluated` so the coordinator can see
-which guide owns what.
+- the waveform mechanism in `with-pure-sine-wave-output`
+- the battery-as-serviceable-part mechanism in `with-replaceable-batteries`
+- the USB monitoring and graceful-shutdown mechanism in `for-nas`
+- motor inrush current in `for-sump-pumps`
 
 ## The axis each guide owns
 
@@ -46,13 +41,6 @@ which guide owns what.
 - `-under-50`: **transfer time and topology**, which is where standby units sit
   and what that costs.
 
-### UPS, gaming PC family
-- base: **watts, not VA, against a GPU transient**, plus pure sine wave for
-  active PFC supplies. This is the highest-load guide in the cluster.
-- `-under-100`: **whether a pure sine unit exists under the cap**, and what the
-  honest alternative is if not.
-- `-under-50`: **what a reader should not expect**, per pick, stated plainly.
-
 ### UPS, standalone use cases
 - `for-sump-pumps`: **motor inrush current**, which is several times the running
   figure, plus pure sine wave for an inductive load and a runtime that covers a
@@ -60,29 +48,6 @@ which guide owns what.
 - `for-nas`: **USB monitoring and operating system support**, because a NAS
   needs to dismount cleanly rather than lose a write. Modest watts, long
   runtime. This guide owns the monitoring mechanism.
-
-### UPS, bare caps
-- `under-300`: **line-interactive and AVR**, which is what the money buys over
-  standby, and why it matters where mains sags.
-- `under-200`: **the watt figure per pick**, and the power factor behind it.
-- `under-100`: **topology**, standby against line-interactive at the cap.
-- `under-50`: **what is actually in the box**, counting battery-backed outlets
-  rather than total outlets.
-
-### Surge protector
-- `with-usb-c-ports`: **USB-C with Power Delivery against USB-C at 5W**, and the
-  shared total wattage across ports, which decides whether two devices charge at
-  full speed. Keep the joule rating present but secondary here.
-- `for-home-theatre`: **the joule budget as a lifetime consumable**, plus coax
-  and Ethernet pass-through protection, because a surge can arrive on an aerial
-  or a network cable. EMI filtering in dB is secondary to joules; say so.
-- `for-behind-a-desk`: **the physical constraints.** Flat or right-angle plug,
-  cord length in feet, outlet spacing for transformer bricks, and mounting
-  holes. The protection indicator light matters more here than anywhere because
-  nobody looks behind a desk.
-- `-under-30`: **joules at the cap**, named per pick, and who publishes none.
-- `-under-20`: **whether it is a surge protector at all.** Several items in this
-  pool are plain power strips with no joule rating. The guide is that line.
 
 ## Specific warnings
 

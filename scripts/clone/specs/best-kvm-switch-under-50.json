@@ -449,16 +449,16 @@
       "description": "We matched each video claim to its connector. HDMI 2.0 stops at 4K and 60Hz, DisplayPort 1.4 carries 4K at 120Hz, and VGA stops at 1920 by 1440. A claim that outran its connector earned no credit, and a claim with no cable standard named was scored as conditional."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $50 in the data we used, and that is a ceiling and not a quote. CMSTEDCD sits nearest the line, so it is the likeliest to drift above it. Prices move, so recheck before ordering."
+      "title": "Where the $50 line bites",
+      "description": "CMSTEDCD is the closest to the $50 line, because DisplayPort 1.4 with a 12V adapter and 4K at 120Hz is more than this band usually carries, so it is the pick that will drift first. GREATHTEK and UGREEN sit comfortably inside it."
     },
     {
       "title": "Cables and power counted",
       "description": "We counted the cables and adapters each box ships. DGODRT ships its cables, CMSTEDCD ships an adapter, and GREATHTEK ships neither video leads nor a plug. That count moved DGODRT up the lower half, and it left GREATHTEK ahead only because of its EDID line."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about class, connector, hub and EDID. It is not a lab result. A pick that stated its class and limits ranked above one that hid them, and UGREEN's selector gained credit for saying outright that it is not a KVM."
+      "title": "What the class label changed",
+      "description": "Class came before score. A KVM that shares video, keyboard and mouse ranked above a selector that shares only peripherals, and UGREEN's USB switch earned credit for saying in its first line that it is not a KVM. Within a class I weighed connector, hub and EDID, from published figures and my own judgement."
     }
   ],
   "howToChoose": [
@@ -559,7 +559,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The cheaper picks save money in specific places, and each shows up in daily use.",
+      "intro": "Spending less here means a narrower product, and the cards show where it narrows.",
       "cards": [
         {
           "label": "Video",

@@ -449,16 +449,16 @@
       "description": "We read angle and range together. SwitchBot printed a vertical angle as well, and Shelly printed nothing. A sensor with a printed field ranked above one without, because a room cannot be planned from silence, and a vertical angle earned extra credit for a high mount."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $50 in the data we used, and the cap is a ceiling and not a quote. Ring and SwitchBot sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra, which can double the true cost of a Tapo or SwitchBot sensor."
+      "title": "Where the $50 line bites",
+      "description": "Ring and SwitchBot sit nearest the $50 line in feature terms, and the hub that SwitchBot needs for Alexa and Tapo needs for everything can double the true cost of either, so recheck both before ordering."
     },
     {
       "title": "Pet and battery claims checked for substance",
       "description": "We separated claims with a figure from claims with a label. Ring's 50 lb setting and Tapo's 100 detections a day are figures, and the rest of the pet and battery lines are silence. A figure beat a label, and a missing battery number counted against a sensor."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about field, battery, pet claim and what the sensor needs. It is not a lab result and nobody ran these sensors side by side. A pick that printed its limits ranked above one that hid them, and a standalone alarm was judged as an alarm and not as a smart sensor."
+      "title": "What the technology audit changed",
+      "description": "Naming the technology of each pick first showed that all six are PIR, so what each needs to work, a hub, a base station or an account, did most of the ranking. A standalone alarm was judged as an alarm. The scores are my reading of what the makers publish, and nothing was run side by side."
     }
   ],
   "howToChoose": [
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in use.",
+      "intro": "A lower priced sensor at this cap gives up printed figures, presence or a hub free setup, and each pick shows which.",
       "cards": [
         {
           "label": "Printed figures",

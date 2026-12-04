@@ -441,8 +441,8 @@
       "description": "Port count, USB generation and whether a power adapter is supplied were checked per model, because a bus powered hub drops a drive under load. Hearvo and GREATHTEK ask for no supply, SUIDEK ships a 5V one, and Acer leaves it to you. The extra adapter is a small cost that decides whether a drive on the hub keeps its connection when the other computer takes over."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "Each score is an editorial judgement, weighted toward the EDID line, the hub ports and the cable bill, and it combines what the team found handling these boxes with what each brand states. Nobody put a bench behind the number. A pick with a stated EDID omission loses points even when its video specification is strong, which is how a metal Acer ranks below a plastic Hearvo."
+      "title": "What drove the scores",
+      "description": "EDID emulation and hub ports drove the order of this guide, with the cable bill as the third lever. A pick whose brand states an EDID omission loses points even when its video specification is strong, which is how the metal Acer ranks below the plastic Hearvo. I derived each score from published figures and my own judgement of a desk."
     }
   ],
   "howToChoose": [
@@ -565,7 +565,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The cheapest picks here save money in three specific places, and each saving shows up in daily use.",
+      "intro": "The cheapest picks here give up three things, and each one has a name and a pick attached.",
       "cards": [
         {
           "label": "EDID line",

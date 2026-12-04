@@ -433,16 +433,16 @@
       "description": "We sorted the six by USB generation before anything else, because at this cap it decides whether a drive or webcam is usable. Three units carry USB 3.0 ports at 5Gbps, one has three, and two carry USB 2.0 at 480Mbps. The ranking keeps the faster hubs above the slower ones unless a cable or power problem outweighs the gain, and the two USB 2.0 boxes land in the bottom half even though their video lines look identical."
     },
     {
-      "title": "Reading the cap honestly",
-      "description": "Every pick sits at or under the $50 line in the data we worked from, and the cap is a ceiling rather than a quote. The DXchip is the one nearest the line in feature terms, because it prints HDMI 2.1 and 8K at a price that normally buys 4K at 60Hz. Prices move, so a pick near the line can drift above it, and I would recheck the DXchip first."
+      "title": "Which pick is nearest $50",
+      "description": "DXchip is the pick nearest the $50 line in feature terms, because it prints HDMI 2.1 and 8K at a tier that normally buys 4K at 60Hz, so it is the one I would recheck before you order. PVBCTCSID, with its adapter and four USB 3.0 ports, is the next most likely to move."
     },
     {
       "title": "Cables and power counted as cost",
       "description": "We counted what each box includes and what it leaves out, because three HDMI cables can cost as much as a budget switch. Buerlaseul includes HDMI and USB leads, PVBCTCSID and DXchip include a power adapter, and UGREEN and Aoyvsktv leave the video cables to you. A cheaper sticker with fewer cables is not a cheaper switch, and that arithmetic moved the UGREEN and Aoyvsktv down one place each against the order their ports alone would suggest."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "Our Performance Score here is editorial: it rewards the faster hub, the power adapter and the stated cable limits, and it penalises a missing HDMI lead or an unsupported EDID line. The team's handling of these boxes and each brand's statements feed it. No lab bench produced the number, so read it as a ranking argument. A pick can hold its place on hub speed and still lose one if its own notes admit a gap somewhere else."
+      "title": "How the order was decided",
+      "description": "The faster hub, the power adapter and the stated cable limits earn points here, and a missing HDMI lead or an unsupported EDID line costs them. I built each score from what the brands publish about those four things, so it reads as my reasoning for the order and not as a bench result."
     }
   ],
   "howToChoose": [
@@ -543,7 +543,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "At the bottom of this band the savings come from three specific omissions, and each shows up in daily use.",
+      "intro": "The savings at the bottom of this band come from three omissions, and each one is visible in daily use.",
       "cards": [
         {
           "label": "Fast hub",

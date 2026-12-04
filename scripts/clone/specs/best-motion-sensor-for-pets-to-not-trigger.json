@@ -453,8 +453,8 @@
       "description": "We read battery lives and lockout times as behaviour. A 6 to 8 year battery is a chore avoided, and Interlogix's three minute lockout is a window in which a second event goes unreported."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about mechanism, coverage, battery and system. It is not a lab result, and nobody tested a cat against these sensors. A pick that named its mechanism ranked above one that did not."
+      "title": "How mechanism set the order",
+      "description": "The mechanism behind the pet claim set this order: DSC's 85 pound limit, Ecolink's 55 pounds, Sengled's dual element sensing and Yosoo's paired weight and range figures rose above THIRDREALITY's bare label. Class and coverage adjusted what remained. The scores are my judgement from published figures, and no animal was tested against any of these sensors."
     }
   ],
   "howToChoose": [
@@ -555,7 +555,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up around an animal.",
+      "intro": "A lower priced pet sensor usually keeps the label and drops the figure behind it.",
       "cards": [
         {
           "label": "A stated limit",

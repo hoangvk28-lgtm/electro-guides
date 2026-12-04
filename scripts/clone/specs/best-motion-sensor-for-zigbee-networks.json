@@ -457,8 +457,8 @@
       "description": "We counted the hub, the adapter and the battery type in the real cost. Aqara's FP1E needs both a hub and an adapter, and Centralite needs only a hub. That arithmetic changed the order of the middle of the table, and it kept the FP1E below sensors that need only a hub."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about hub, ecosystem, field and power. It is not a lab result and nobody paired these sensors on every hub. A pick that stated its limits ranked above one that hid them, and ANGELSHEEL's plain note on ZHA earned a good deal of credit."
+      "title": "What the hub column decided",
+      "description": "The hub column decided this order, then the ecosystem, then the field. ANGELSHEEL's plain note that ZHA loses sensitivity adjustment earned a good deal of credit, and a Matter badge with no controller named earned none. The scores come from my reading of what each maker publishes, and no sensor was paired on every hub."
     }
   ],
   "howToChoose": [
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in a Zigbee house.",
+      "intro": "A cheaper Zigbee sensor trims hub choice, presence or published figures, and the cards name who.",
       "cards": [
         {
           "label": "Hub choice",

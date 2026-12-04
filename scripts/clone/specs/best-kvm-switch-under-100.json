@@ -453,16 +453,16 @@
       "description": "We counted the video outputs each computer must supply and the cables that ship. UGREEN's bundle moved it ahead of JCYMELE, which leaves out the DisplayPort leads that two screens need on each computer, four in all."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $100 in the data we used, and the cap is a ceiling and not a quote. UGREEN and JCYMELE sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering, and treat UGREEN's bundle as the thing most likely to disappear if its tier changes."
+      "title": "Where the $100 line bites",
+      "description": "UGREEN and JCYMELE sit closest to the $100 line among the dual boxes, and the UGREEN bundle of four HDMI leads, an adapter and a controller is the thing most likely to vanish if its tier lifts. If that happens, JCYMELE moves up and the cable bill moves with it."
     },
     {
       "title": "Single monitor boxes as the control",
       "description": "We kept three single monitor boxes in the lineup on purpose, so a reader with one screen can see what the extra money buys. GREATHTEK's named EDID ranked above two dual boxes that stayed silent, and BENFEI's clamp earned credit for solving a real desk problem."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about outputs, cables and EDID. It is not a lab result. A pick that matched a common desk and stated its limits ranked above one that only had headline numbers, and a missing cable list counted against a box."
+      "title": "The reasoning behind the scores",
+      "description": "Dual capability decided the first cut, the outputs each computer must supply decided the second, and the cable bundle broke ties. Each score is my reading of published figures, so a box that matched a common desk and listed its cables ranked above one that offered only headline numbers."
     }
   ],
   "howToChoose": [
@@ -563,7 +563,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The cheaper picks save money in specific places, and each shows up in use.",
+      "intro": "Going cheaper at this cap mostly means giving up a second screen or the cables, and the cards below name who loses what.",
       "cards": [
         {
           "label": "The second screen",

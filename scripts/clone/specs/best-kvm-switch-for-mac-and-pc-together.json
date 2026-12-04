@@ -453,8 +453,8 @@
       "description": "We looked for any statement on monitor identification and treated silence as absent. UGREEN names it, Acer and BENFEI deny it, and the rest are silent. That moved UGREEN above Acer despite weaker USB-C support, since a layout that survives is worth more to a Mac owner than a slightly cleaner cable."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is an editorial ranking combining what the team found about these boxes with what each brand states about USB-C, power and Mac behaviour. It is not a lab result. A pick that named its Mac limits ranked above one that stayed silent, and a box that charged the laptop earned a small premium for removing a second power brick from the desk."
+      "title": "How I scored the Mac fit",
+      "description": "I scored each box on three Mac questions: does it take USB-C video without an adapter, does it say anything about sleep and wake, and does it charge the laptop. A pick that answered more of them rose, and Anker's single cable plus 85W of charging is why it leads. These scores are my judgement from the published figures, and nothing here was timed on a Mac."
     }
   ],
   "howToChoose": [
@@ -577,7 +577,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The simpler picks here save money in specific places, and each one shows up for a Mac owner.",
+      "intro": "A simpler box gives a Mac owner less, and what it withholds is easy to list.",
       "cards": [
         {
           "label": "USB-C video",

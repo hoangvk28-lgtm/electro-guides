@@ -453,8 +453,8 @@
       "description": "We counted the hub each sensor needs and the ecosystem it locks you into. Aqara's P1 is the narrowest, and SONOFF and Shelly are the most open. A hub that costs more than the sensor changes the order, and it pushed Aqara's P1 down despite its excellent timeout."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about detection method, field, timeout and hub. It is not a lab result and nobody timed these sensors in a corridor. A pick that printed its limits ranked above one that hid them, and a missing battery figure counted against a sensor even when its detection was strong."
+      "title": "Why the standing still test led",
+      "description": "I ordered this guide by one test above all: can the sensor hold a light for someone who has stopped moving. The Aqara FP300 and the SONOFF SNZB-06P can, and the four PIR sensors cannot, so field figures, timeouts and hubs sorted each group. The scores are my judgement from what the makers publish about a hallway."
     }
   ],
   "howToChoose": [
@@ -577,7 +577,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in a hallway.",
+      "intro": "A lower priced hallway sensor usually gives up presence, a printed field or an open hub.",
       "cards": [
         {
           "label": "Presence",

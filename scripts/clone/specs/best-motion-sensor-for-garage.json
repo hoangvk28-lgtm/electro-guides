@@ -457,8 +457,8 @@
       "description": "We counted battery chemistry and reach. CR123A and AA cells outranked coin cells for a cold garage, and a long link counted for a detached building. Where a figure came without a condition, it was treated as a best case, as with the five year claim on Aqara's P1."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about temperature, weather, class and reach. It is not a lab result and nobody froze these sensors. A pick that printed a range ranked above one that did not, and a rating beat a claim."
+      "title": "How the temperature order formed",
+      "description": "Temperature came first, so HTZSAFE with its printed minus 30 to 150 degree range led, then the weather rating, then class and reach. A rating beat a claim, and a range beat a living room battery figure. Read the scores as my reasoning from what each maker publishes about its sensor, since none of them has sat through a winter here."
     }
   ],
   "howToChoose": [
@@ -581,7 +581,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in a garage.",
+      "intro": "Going lower priced in a garage mostly costs you a printed range or a rating.",
       "cards": [
         {
           "label": "Printed range",

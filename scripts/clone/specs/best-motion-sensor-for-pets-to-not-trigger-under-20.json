@@ -449,16 +449,16 @@
       "description": "We read range and angle as a pair and scored a sensor with only one as half specified. Gaoducash was the only one with both. THIRDREALITY and Girftong each gave one and the others none, which is why the Zigbee boxes sit lower than their battery lives suggest."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $20 in the data we used, and the cap is a ceiling and not a quote. SONOFF's SNZB-06P sits nearest the line in feature terms. Prices move, and a hub or a panel is extra."
+      "title": "Where the $20 line bites",
+      "description": "SONOFF's SNZB-06P sits nearest the $20 line in feature terms, since radar is not normally a bottom tier feature, and any pick needing a hub or a panel adds to the real outlay beyond it. Recheck the SNZB-06P first."
     },
     {
       "title": "Hub and battery counted",
       "description": "We counted the hub each sensor needs and the battery it burns. Gaoducash needs no hub and burns a battery every four months, where SONOFF's SNZB-03P needs a hub and burns one in three years. Neither is free, and the comparison turns on whether you already own a hub."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about aim, range, battery and hub. It is not a lab result and nobody tested a cat against these units. A pick that printed its limits ranked above one that hid them, and a missing range or angle counted as half a figure."
+      "title": "What aim and range did to the order",
+      "description": "Aim decided this order: SONOFF's SNZB-03P and Gaoducash let you place the sensor above a pet, and Gaoducash prints both range and angle. A missing range or angle counted as half a figure, and a hub cost pulled Zigbee picks down for a buyer with none. These scores are mine, from published figures."
     }
   ],
   "howToChoose": [
@@ -559,7 +559,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up around an animal.",
+      "intro": "Spending under $20 on a pet sensor mostly buys a label, and the cards show what else goes missing.",
       "cards": [
         {
           "label": "Published figures",

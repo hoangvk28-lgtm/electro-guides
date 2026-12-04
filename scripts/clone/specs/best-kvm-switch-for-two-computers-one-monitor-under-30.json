@@ -437,16 +437,16 @@
       "description": "We checked each pick for how the box changes computers and ranked the lineup on that before cables or ports. A reachable controller counted higher than a front button, and an infrared remote counted higher still but only where line of sight is plausible. Hotkeys and auto-switching were treated as hazards and never as extras, because both depend on software behaviour that a bare box cannot promise. The two wired options came out ahead of the infrared one on that logic."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we worked from, and the BINZET, UGREEN and PVBCTCSID sit nearest the line, so they are the ones most likely to drift above it. Prices move, which is why a cable bill matters. We counted leads and adapters as part of the outlay, and that is why the Buerlaseul rose above a cheaper box that leaves the video cables out."
+      "title": "Which picks sit nearest $30",
+      "description": "BINZET, UGREEN and PVBCTCSID are the three closest to the $30 line, so they are the ones I would expect to drift over it. The cable bill matters here for the same reason: I counted leads and adapters as part of the outlay, which is how Buerlaseul rose above a cheaper box that leaves the video cables out."
     },
     {
       "title": "Cables and power counted",
       "description": "We checked what each box includes, because three HDMI cables can cost nearly as much as the switch. Buerlaseul, Jancane and UGREEN ship video cables, PVBCTCSID ships a 12V adapter, and MT-VIKI draws power through its USB lead. The tally changed the order of the bottom three, and it moved the Jancane ahead of the MT-VIKI for anyone with an HDMI monitor."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "Scores are editorial. They combine what the team found in handling these boxes with what each brand states, weighted toward switching method, cable inclusion and the hub. A box that hides its limits loses points to one that states them, which is why UGREEN scores well despite missing EDID. The number is an argument, not a bench result, and a reader with a VGA monitor should ignore the order and start from the MT-VIKI."
+      "title": "What shaped the scores",
+      "description": "Switching method carried the most weight, followed by cable inclusion and the USB hub. UGREEN scores well despite missing EDID because it states the gap plainly, and a box that hid its limits lost points to one that named them. Treat each number as my argument for the order, built only from what the brands publish."
     },
     {
       "title": "What we left out of the ranking",
@@ -551,7 +551,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The bottom of the cap saves money in specific places, and each shows up the first week.",
+      "intro": "At this cap the savings land in a few predictable spots, and you will notice them within the first week.",
       "cards": [
         {
           "label": "Hub speed",

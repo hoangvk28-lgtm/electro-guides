@@ -457,16 +457,16 @@
       "description": "We read each runtime claim against what its protocol can deliver. Zigbee claims of years are plausible, Bluetooth and WiFi claims of months are honest, and a radar claim of two years is notable. A claim out of line with the protocol was discounted, though none of the six was wildly off."
     },
     {
-      "title": "The cap treated as a ceiling",
-      "description": "Every pick sits at or under $30 in the data we used, and that is a ceiling and not a quote. SwitchBot and THIRDREALITY sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra."
+      "title": "Where the $30 line bites",
+      "description": "SwitchBot and THIRDREALITY sit nearest the $30 line in feature terms, and SwitchBot's Bluetooth relay or hub is the extra that can push a purchase past it, so those two deserve a second look at the checkout."
     },
     {
       "title": "Local operation read as value",
       "description": "We counted local operation as a feature. A sensor that works through an internet outage ranked above one that depends on an account. Zecamin sat lower for that reason alone, despite needing no hub."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each maker states about protocol, field, battery and what the sensor needs. It is not a lab result and nobody metered these sensors. A pick that printed its limits ranked above one that hid them, and a standalone alarm was judged as an alarm and not as a smart sensor."
+      "title": "Protocol and need in the ranking",
+      "description": "Protocol and what each sensor needs to work shaped this ranking, with detection method and printed field adjusting it. A driveway alarm was judged as an alarm and not as a smart sensor. Every score is my judgement from published figures, built around a buyer who must also pay for a hub."
     }
   ],
   "howToChoose": [
@@ -545,7 +545,7 @@
     },
     {
       "subheading": "When radar earns its extra",
-      "intro": "Radar appears once in this lineup, and it is worth it only in specific rooms.",
+      "intro": "Radar appears once in this lineup, and it earns its extra only in particular rooms.",
       "cards": [
         {
           "label": "Bathroom or study",
@@ -567,7 +567,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper sensor saves money in specific places, and each shows up in use.",
+      "intro": "Going lower priced here trims the printed field, presence detection or local running, and each pick below shows which.",
       "cards": [
         {
           "label": "Published figures",

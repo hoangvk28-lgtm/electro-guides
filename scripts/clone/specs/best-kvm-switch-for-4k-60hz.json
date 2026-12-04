@@ -449,8 +449,8 @@
       "description": "We looked for a statement on monitor identification and treated silence as absent. GREATHTEK, BINZET and AOOCOO state it, UGREEN and MLEEDA deny it, and CMSTEDCD is silent. That feature carried more weight than extra refresh headroom. The reasoning is simple: a layout that scrambles daily costs more patience than a refresh rate you cannot see."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The Performance Score combines what the team found handling these boxes with what each brand states, weighted toward a sustainable 4K at 60Hz, the cables and the handshake. It is an editorial score and no lab bench produced it. A pick that states its limits ranked above one that hid them, and a missing power adapter or cable counted against a box even when its video line was strong."
+      "title": "What the ranking weighs",
+      "description": "Sustainable 4K at 60Hz, the cable situation and the monitor handshake carry most of the weight in the order below. Each score is my reading of those three against what the brand publishes, so a unit that names its fallback and its cable limit gains, and one that ships without a power adapter or a video lead loses ground. It is an argument for an order, and not a measurement."
     }
   ],
   "howToChoose": [
@@ -573,7 +573,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "A cheaper 4K at 60Hz box saves money in specific places, and each one shows in daily use.",
+      "intro": "Spending less on a 4K at 60Hz box buys a narrower box, and the narrowing falls in four predictable places.",
       "cards": [
         {
           "label": "Handshake",

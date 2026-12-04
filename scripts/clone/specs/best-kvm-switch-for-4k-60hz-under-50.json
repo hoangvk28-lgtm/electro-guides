@@ -441,16 +441,16 @@
       "description": "Every refresh claim was read beside the cable that would carry it. CMSTEDCD names a DisplayPort 1.4 lead, BINZET needs HDMI 2.1, and Aoyvsktv limits the DisplayPort run to two metres. Claims with no cable condition earned no extra credit, and a refresh figure that depended on cables the carton did not include was scored as a conditional claim rather than a feature."
     },
     {
-      "title": "Reading the cap honestly",
-      "description": "Every pick sits at or under $50 in the data we used, and the cap is a ceiling, not a quote. CMSTEDCD and upxuntek sit nearest the line, so they are the likeliest to drift above it. Prices move, so recheck before ordering, and treat CMSTEDCD as the first pick likely to leave the cap if the price lifts even a little."
+      "title": "Where the $50 line bites",
+      "description": "CMSTEDCD sits closest to the $50 line, because a DisplayPort box with a 12V adapter and 4K at 120Hz is the sort of unit that tends to creep up, and upxuntek is a close second with its four bundled cables. If either lifts above the cap, drop it and promote the Jancane."
     },
     {
       "title": "Cables and hub counted",
       "description": "We counted the cables each box ships and the speed of each hub. Jancane and upxuntek ship video leads, Aoyvsktv and CMSTEDCD ship faster hubs, and the sums changed the order of the middle three. A box with a slower hub but a full set of cables beat a faster box with none for anyone starting from scratch."
     },
     {
-      "title": "How the Performance Score is built",
-      "description": "The score is an editorial ranking that combines what the team found with what each brand states about connector, refresh, hub and cables. It was weighted toward a working desk on day one, and no lab bench produced it. A box that states its limits ranked above one that hid them, which is why the Aoyvsktv, with its two metre cable note, edged ahead of units that printed a bigger figure."
+      "title": "What decided the order here",
+      "description": "Connector first, then USB generation, then the cables in the carton. That was the sequence I used to order these six, and it explains why the Aoyvsktv, with its two metre DisplayPort note, sits above boxes that print bigger refresh numbers. The score is my own ranking judgement, drawn from what each brand publishes about its box."
     }
   ],
   "howToChoose": [
@@ -573,7 +573,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The cheapest picks save money in specific places, and each one shows up in daily use.",
+      "intro": "Dropping to the lower tiers costs you three things, and the lineup shows who pays which.",
       "cards": [
         {
           "label": "Hub speed",

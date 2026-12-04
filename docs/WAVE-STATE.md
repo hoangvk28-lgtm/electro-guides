@@ -447,3 +447,31 @@ This was done by the coordinator rather than sent back, which is a deliberate
 exception to the never-hand-rewrite rule: five deletions of filler is not a
 dupe report, and resuming a 684k-token writer for them is worse value. The rule
 stands for anything that needs rewriting rather than removing.
+
+### Wave 3 re-split into four writers (2026-12-04)
+
+The owner's decision after wave 2: about 12 topics per writer, four writers to
+a wave. Wave 3's two lists of 22 and 28 were re-split, with every cluster and
+every topic family kept whole, which is why two lists are 14 rather than 12.
+
+| Writer | Slugs | Content |
+|---|---|---|
+| E | 10 | UPS constraint families: waveform, replaceable battery, router, home office, sump, NAS |
+| F | 12 | UPS gaming family, UPS bare caps, the whole surge protector cluster |
+| G | 14 | the whole remaining docking-station cluster |
+| H | 14 | the whole electric-blanket cluster |
+
+The two axes briefs were split into four so each writer reads only its own
+clusters, and each brief now names which mechanisms belong to a guide the
+writer does not own:
+
+- Writer E owns four mechanisms for the UPS cluster (waveform, battery as a
+  serviceable part, USB monitoring, motor inrush) and writer F is told to cite
+  them in a clause rather than rebuild them, and to read E's pure-sine guide
+  first or write its surge guides while waiting.
+- Writer G is told that three docking guides are already registered from wave 2,
+  that two of its slugs are the capped siblings of a base guide it does not own,
+  and that the heat and two-power-figures arguments belong to those published
+  guides.
+- Writer F's five surge guides own the mechanism for a cluster whose other 11
+  topics land in wave 4, so they are written to be cited rather than repeated.
