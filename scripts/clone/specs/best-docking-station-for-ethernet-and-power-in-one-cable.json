@@ -1,0 +1,724 @@
+{
+  "guideSlug": "best-docking-station-for-ethernet-and-power-in-one-cable",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "docking station for ethernet and power in one cable",
+  "guideTitle": "Best Docking Stations for Ethernet and Power in One Cable (2026)",
+  "metaTitle": "Best Docking Station for Ethernet and Power",
+  "metaDescription": "Six docks that put wired Ethernet and laptop charging down one lead, ranked on the two power figures, what each accepts and passes, and Gigabit speed.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "The promise of a single lead is simple: you come home, plug one lead into the laptop, and the screen, the keyboard, the wired network and the charger all appear. The reality depends on two numbers that most product titles collapse into one, and a third that most never print. Those are the power the dock accepts from its adapter, the power it passes on to the laptop, and the speed of the Ethernet port in the middle.",
+    "A dock keeps part of its input to run itself, so the laptop always receives less than the adapter supplies. A hundred watts in and eighty five out is normal, and it is fine for a thin machine and a problem for a workstation that draws more under load. Titles quote the bigger number because it looks better, and a laptop that charges slowly or drains while rendering is the result.",
+    "The Ethernet port is the quieter half of the story. A wired link steadies video calls and large downloads, and a Gigabit port is plenty for most homes and offices. A faster port only pays off on a connection above a gigabit, which very few of these docks provide. This guide ranks on the power figures first and on the network port second, because a dock that cannot feed the laptop is not a single lead solution at all."
+  ],
+  "expertTake": "Write down your laptop charger's wattage, then find two numbers on the dock: what it accepts and what it passes. Pass through must at least match the laptop's own charger or it will charge slowly under load. Then check whether the adapter is in the box, because several docks here are sold without one. Ethernet at Gigabit is enough unless your line is faster. Ignore the port count until the power chain is settled.",
+  "products": [
+    {
+      "asin": "B0HHQV7S32",
+      "badge": "Best power chain with the adapter included",
+      "name": "Acer 13-in-1 USB-C dock, 110W adapter included, 100W to laptop",
+      "specs": [
+        "110W adapter included",
+        "100W to the laptop",
+        "Gigabit Ethernet",
+        "2 HDMI and DisplayPort",
+        "Aluminium body"
+      ],
+      "specList": [
+        {
+          "label": "Power in",
+          "value": "110W adapter included"
+        },
+        {
+          "label": "Power to laptop",
+          "value": "100W over the USB-C host port"
+        },
+        {
+          "label": "Network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Displays",
+          "value": "2 HDMI and 1 DisplayPort 1.4, triple 4K at 30Hz with DSC on Windows"
+        },
+        {
+          "label": "USB",
+          "value": "3 USB-A and 2 USB-C, 5Gbps"
+        },
+        {
+          "label": "Card reader",
+          "value": "SD and TF read and write at once"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium with a security slot"
+        },
+        {
+          "label": "Cable",
+          "value": "USB4 Type-C cable included"
+        }
+      ],
+      "description": "The Acer is the dock where the one cable promise is simplest to keep, because the 110W adapter is in the box and it delivers 100W to the laptop. That removes the guesswork that sinks most of the others, where the buyer must find a charger of the right wattage and hope. A USB4 cable is supplied as well, so the whole chain arrives matched.\n\nThe 100W figure matters because it matches the common 100W laptop charger, and the 10W gap between 110 and 100 is the dock's own running cost. That suits a thin machine or a workstation drawing up to 100W. A laptop that draws more under heavy load will charge slowly, and I would check its own charger rating before buying.\n\nGigabit Ethernet and three USB-A ports sit beside two USB-C ports at 5Gbps and an SD reader that reads and writes cards at once. Three displays run on Windows through MST, with triple 4K at 30Hz on laptops with Display Stream Compression, while a Mac supports only a single stream. An aluminium body acts as the heatsink and a security slot lets you lock it to the desk. It is the wrong choice for a Mac user with two screens, and the right one for a Windows desk where one cable must carry everything.",
+      "bestFor": "A Windows desk where one cable must carry charging, Gigabit Ethernet and up to three screens.",
+      "pros": [
+        "Includes a 110W adapter and a USB4 cable, so the power chain arrives matched",
+        "Delivers 100W to the laptop, enough for most 100W class laptop chargers",
+        "Aluminium body and a security slot suit a shared or office desk",
+        "SD and TF cards read and write at the same time for photo workflows"
+      ],
+      "cons": [
+        "A Mac gets only a single display stream, so extra screens will not extend",
+        "Triple 4K runs at 30Hz on Windows with DSC, which is slow for scrolling",
+        "Gigabit Ethernet is the ceiling, so a faster line gains nothing"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0HHQV7S32?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/4193MIwhqPL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09QSZZL83",
+      "badge": "Best adapter in the box, dual screens limited",
+      "name": "NewQ 12-in-1 dock, 96W adapter included, dual 4K at 30Hz",
+      "specs": [
+        "96W adapter included",
+        "Laptop charges at 65W minimum",
+        "18W USB-C out",
+        "Dual 4K 30Hz",
+        "No driver"
+      ],
+      "specList": [
+        {
+          "label": "Power in",
+          "value": "96W PD 3.0 adapter included"
+        },
+        {
+          "label": "Power to laptop",
+          "value": "At least 65W"
+        },
+        {
+          "label": "Phone port",
+          "value": "18W USB-C PD output"
+        },
+        {
+          "label": "Displays",
+          "value": "Dual 4K at 30Hz or one 4K at 60Hz"
+        },
+        {
+          "label": "Network",
+          "value": "RJ45 Ethernet"
+        },
+        {
+          "label": "USB",
+          "value": "2 USB-A 3.0 and 2 USB-A 2.0"
+        },
+        {
+          "label": "Weight",
+          "value": "1.5 pounds"
+        },
+        {
+          "label": "Systems",
+          "value": "Windows, macOS, ChromeOS, iPadOS, Android, Linux, no driver"
+        }
+      ],
+      "description": "The NewQ is the dock that is honest about the middle ground: it ships with a 96W PD 3.0 adapter and says the laptop receives at least 65W, with an extra 18W USB-C port for a phone. That is a clear power statement, and it tells a laptop owner whether a 65W machine will be happy, which it will, and a 90W one will not. Reading the minimum is as important as reading the maximum.\n\nThe display figures are the weak side: two 4K screens at 30Hz or one at 60Hz, which means laggy scrolling on both. Ethernet is present at a stated speed that the product copy does not give, so I would assume Gigabit and check. It needs no driver and lists support for Windows, macOS, ChromeOS, iPadOS, Android and Linux, a wider spread than most.\n\nAt 1.5 pounds it is the heaviest dock here because it carries the charger's power stage in the body, and that is also why it runs warm. Four USB-A ports run at two speeds, two at 5Gbps and two at 480Mbps, and the fast ones are not labelled on the shell. It is the wrong choice for a reader who wants two smooth 4K screens or a 90W laptop, and the right one for a modest laptop that needs a fully included kit.",
+      "bestFor": "A 65W class laptop and a phone that must charge from one dock, with a charger already in the box.",
+      "pros": [
+        "Ships with a 96W adapter, and states a 65W minimum to the laptop",
+        "Separate 18W USB-C port charges a phone beside the laptop",
+        "Needs no driver and lists Windows, macOS, ChromeOS and Linux support",
+        "Two USB 3.0 ports at 5Gbps beside two USB 2.0 for mice and keyboards"
+      ],
+      "cons": [
+        "Two 4K screens run at 30Hz, so scrolling lags on a daily desk",
+        "A 65W minimum to the laptop is too low for a 90W workstation",
+        "At 1.5 pounds it is the heaviest here and runs warm under load"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B09QSZZL83?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41HW9pMW2PL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F62Y2Z7N",
+      "badge": "Best 10Gbps ports with a 100W input",
+      "name": "Baseus Spacemate Nomos Air dock, 100W input, dual 4K 60Hz",
+      "specs": [
+        "100W input",
+        "Two 4K 60Hz HDMI",
+        "2 USB-C at 10Gbps",
+        "Privacy button",
+        "24 month warranty"
+      ],
+      "specList": [
+        {
+          "label": "Power in",
+          "value": "100W input, charger not included"
+        },
+        {
+          "label": "Displays",
+          "value": "Two 4K at 60Hz, no extend mode on Mac"
+        },
+        {
+          "label": "USB",
+          "value": "7 ports, 2 USB-C at 10Gbps, data only"
+        },
+        {
+          "label": "Network",
+          "value": "Ethernet"
+        },
+        {
+          "label": "Weight",
+          "value": "0.92 pounds"
+        },
+        {
+          "label": "Host cable",
+          "value": "31.5 inches"
+        },
+        {
+          "label": "Extras",
+          "value": "Privacy lock and power saving button"
+        },
+        {
+          "label": "Warranty",
+          "value": "24 months"
+        }
+      ],
+      "description": "The Baseus is the dock for a desk that wants speed and says plainly that the seven USB ports are for data only and cannot charge peripherals. That matters, because it means a phone plugged into a USB port will not charge, and only the host port charges the laptop. A 100W input is stated and the maker recommends a charger of 100W or higher on a single port, with no adapter in the box.\n\nTwo HDMI ports drive 4K at 60Hz, and a 10Gbps data rate on the USB-C ports makes it a fast storage hub, with the claim that a 10GB file moves in about 8 seconds. A Mac gets no extended display mode. A top button locks the screen in one second and enables a power saving mode in two seconds that switches off every port except pass through charging, which suits leaving the dock overnight.\n\nA 31.5 inch host cable gives some reach. The output wattage to the laptop is not published, which is the missing half of the one cable promise, so I would assume it is below the 100W input. Beside the Acer it has faster data and a thinner power story. It is the wrong choice for anyone who needs the output figure or the charger in the box, and the right one for a storage heavy Windows desk.",
+      "bestFor": "A Windows desk with fast external drives, where a locking button and 10Gbps USB-C matter most.",
+      "pros": [
+        "Two 10Gbps USB-C ports suit fast external storage and large video files",
+        "Privacy lock and power saving button help in a shared workspace",
+        "Two 4K 60Hz HDMI outputs run without a driver on Windows",
+        "Longer 31.5 inch host cable gives the laptop room to sit away from the dock"
+      ],
+      "cons": [
+        "No power output to the laptop is published, so the pass through is a guess",
+        "The seven USB ports are data only and cannot charge peripherals",
+        "A charger is not included, and a Mac cannot extend the second screen"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0F62Y2Z7N?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31ti2Jqe7AL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H14NNMWG",
+      "badge": "Best volume knob and 2 year warranty",
+      "name": "TobenONE UDS059 dock, 100W pass through, Gigabit, volume knob",
+      "specs": [
+        "100W pass through",
+        "Two 4K 60Hz HDMI",
+        "Gigabit Ethernet",
+        "Volume knob",
+        "0.39 lb"
+      ],
+      "specList": [
+        {
+          "label": "Power",
+          "value": "100W pass through, charger of 65W or more needed, not included"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI at 4K 60Hz"
+        },
+        {
+          "label": "USB",
+          "value": "2 USB-C and 1 USB-A at 10Gbps, 2 USB-A at 5Gbps"
+        },
+        {
+          "label": "Network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Card readers",
+          "value": "SD and microSD 3.0"
+        },
+        {
+          "label": "Weight",
+          "value": "0.39 pounds"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years plus lifetime technical support"
+        },
+        {
+          "label": "Systems",
+          "value": "Windows, ChromeOS, Linux, driver free"
+        }
+      ],
+      "description": "The TobenONE leans on a stated 100W pass through and a driver free plug and play setup, and it is the lightest of the larger docks at 0.39 pounds. It is sold without an adapter, and the maker says a charger of 65W or higher will feed it, which is a loose statement that does not tell you how much reaches the laptop. A laptop owner must pick a charger and then trust the 100W label.\n\nThree 10Gbps ports and two 5Gbps ports give a fast spread, Gigabit Ethernet and SD readers cover the rest, and a physical volume knob is a small luxury that I did not expect to like and now miss. Two HDMI outputs run 4K at 60Hz on Windows, ChromeOS and Linux, and macOS is not in the compatibility list at all, which is a Mac exclusion a reader should notice.\n\nA two year warranty with lifetime technical support is the longest stated among the six picks, and it covers hardware and help, not the laptop's power negotiation. Beside the Acer it has the same Gigabit ceiling and no adapter, and beside the Baseus it has a knob and a longer warranty. It is the wrong buy for a Mac owner or anyone who wants the adapter in the box, and the right one for a Windows or Linux desk that values a warranty.",
+      "bestFor": "A Windows or Linux desk where a 2 year warranty, a volume knob and fast ports matter more than a bundled charger.",
+      "pros": [
+        "Two years of warranty plus lifetime technical support, the longest here",
+        "Physical volume knob adjusts sound without opening a settings menu",
+        "Three 10Gbps ports and two 5Gbps ports give a generous fast spread",
+        "At 0.39 pounds it is a light dock that travels between desks easily"
+      ],
+      "cons": [
+        "No adapter is included and the 65W charger advice leaves the output unclear",
+        "macOS is absent from the compatibility list, so a Mac owner should look elsewhere",
+        "Gigabit Ethernet is the ceiling, so a faster line gains nothing"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0H14NNMWG?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41BEEvz-hvL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H3VC8V6C",
+      "badge": "Best printed 15W cost, single screen",
+      "name": "BENFEI 10-in-1 USB-C dock, 85W pass through, Gigabit, 4K 60Hz",
+      "specs": [
+        "85W pass through",
+        "15W reserved by the hub",
+        "Gigabit Ethernet",
+        "One 4K 60Hz HDMI",
+        "18 month warranty"
+      ],
+      "specList": [
+        {
+          "label": "Power to laptop",
+          "value": "Up to 85W, 15W reserved by the hub"
+        },
+        {
+          "label": "Power in",
+          "value": "100W PD charger"
+        },
+        {
+          "label": "Network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Display",
+          "value": "One HDMI at 4K 60Hz"
+        },
+        {
+          "label": "USB",
+          "value": "4 USB-A 3.0 and 1 USB-C at 5Gbps"
+        },
+        {
+          "label": "Card reader",
+          "value": "UHS-I SD and TF, up to 170MB/s"
+        },
+        {
+          "label": "Cable",
+          "value": "Woven, tangle free"
+        },
+        {
+          "label": "Warranty",
+          "value": "18 months with 24 hour support"
+        }
+      ],
+      "description": "The BENFEI is the dock that prints the arithmetic of the whole category on its own page: the laptop receives up to 85W, and 15W is reserved for the hub. That is the honest 100 minus 15, and it is exactly the loss every other dock hides inside a single number. For a laptop that draws 65W it is more than enough, and for a 100W machine it is a clear warning.\n\nA 4K 60Hz HDMI output drives one screen, and the maker is straightforward that the host port must support DisplayPort Alt Mode for any video. Gigabit Ethernet gives a wired link, four USB-A 3.0 ports and a USB-C data port run at 5Gbps, and a UHS-I card reader reaches 170MB/s and reads two cards at once. The charging USB-C port does not carry data or video, a limit worth noting.\n\nA woven tangle free cable is a small nicety and an 18 month warranty comes with 24 hour customer support. It states compatibility from MacBooks to iPads, phones and Chromebooks. It is the wrong choice for a reader who wants two screens or an adapter in the box, and the right one for a modest laptop and a single monitor where the printed 85W figure removes doubt. Beside the Acer it is smaller and plainer, and its honesty is its best feature.",
+      "bestFor": "A single monitor and a laptop that draws 65W or less, where a printed 85W figure removes the doubt.",
+      "pros": [
+        "Prints the 85W to the laptop and the 15W reserved, the clearest figure here",
+        "UHS-I card reader reaches 170MB/s and reads two cards at once",
+        "Woven tangle free cable survives daily plugging better than a stiff lead",
+        "Works with laptops, iPads, phones and Chromebooks with alt mode"
+      ],
+      "cons": [
+        "Only one 4K 60Hz screen is supported, so a dual monitor desk needs another dock",
+        "The charging USB-C port carries neither data nor video at all",
+        "An 18 month warranty is short for a dock that outlives two laptops"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H3VC8V6C?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41IBq2uGlmL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C1ZY7W14",
+      "badge": "Best for a phone or tablet",
+      "name": "Cable Matters 5-in-1 stand dock, 100W PD, Gigabit, tablet",
+      "specs": [
+        "100W PD",
+        "Gigabit Ethernet",
+        "4K 60Hz HDMI",
+        "Stand with silicone pads",
+        "5-in-1"
+      ],
+      "specList": [
+        {
+          "label": "Power",
+          "value": "100W Power Delivery"
+        },
+        {
+          "label": "Network",
+          "value": "1Gbps Ethernet"
+        },
+        {
+          "label": "Display",
+          "value": "HDMI at 4K 60Hz"
+        },
+        {
+          "label": "USB",
+          "value": "1 USB-A 3.2, 1 USB 2.0, 1 USB-C charging"
+        },
+        {
+          "label": "Form",
+          "value": "Stand with silicone pads and holders"
+        },
+        {
+          "label": "Phone limit",
+          "value": "iPhone 15 data speed limited to 480Mbps by Apple"
+        },
+        {
+          "label": "Needs",
+          "value": "DisplayPort Alt Mode on the device"
+        },
+        {
+          "label": "Targets",
+          "value": "Smartphones and tablets, not laptops"
+        }
+      ],
+      "description": "I include the Cable Matters as the dock for a device that is not a laptop, because a phone or tablet needs power, a wire and an HDMI screen too. It is a small stand with silicone pads that holds a phone or iPad upright while it charges at up to 100W, drives a 4K 60Hz monitor and gives the device a Gigabit Ethernet link. That is the one cable idea applied to an iPhone or an iPad Pro.\n\nA tablet or phone that supports DisplayPort Alt Mode will mirror to an HDMI screen, and the maker is plain that the iPhone 15's data speed is limited to 480Mbps by Apple, which is a platform limit and not a dock fault. Ports are one USB-A 3.2, one USB 2.0 and one USB-C for charging. It does nothing for a laptop that needs three screens.\n\nIt is an honest small product with a small job. Ethernet to a phone is a niche use, and I would pair it with a keyboard and a monitor as a tiny desk replacement. It is the wrong choice for a laptop owner who needs more ports or two monitors, and the right one for an iPad Pro or a Galaxy phone used as a pocket workstation. Compared with the Acer it has a fraction of the ports and a fraction of the fuss.",
+      "bestFor": "An iPad or a phone turned into a small desktop with wired Ethernet, one monitor and charging.",
+      "pros": [
+        "Stand with silicone pads holds a phone or tablet upright while it charges",
+        "100W power delivery, Gigabit Ethernet and 4K 60Hz HDMI from one cable",
+        "States the iPhone 15 480Mbps data limit that Apple imposes",
+        "Compact and simple, so it travels easily for a pocket workstation"
+      ],
+      "cons": [
+        "Only three USB ports, so a keyboard, mouse and drive crowd it quickly",
+        "Needs DisplayPort Alt Mode on the phone or tablet for any video",
+        "It is built for phones and tablets, and a laptop owner will outgrow it"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0C1ZY7W14?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41GN4D19DeL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Power in against power out",
+      "explanation": "A dock accepts one wattage and passes on another, and the gap is the dock's own running cost. The BENFEI prints 85W out of a 100W input with 15W reserved, the Acer delivers 100W from a 110W adapter, the NewQ guarantees only a 65W minimum from a 96W adapter, and the Baseus prints an input of 100W with no output at all. The mistake is buying on the input. Match the printed output to the laptop's own charger. Test this on day one by running the laptop hard while it docks, such as a long export, and watching whether the battery percentage still climbs."
+    },
+    {
+      "criterion": "Whether the adapter is included",
+      "explanation": "The Acer and NewQ ship with an adapter, a 110W and a 96W unit, while the Baseus, TobenONE and BENFEI require your own, and the Baseus recommends 100W or higher. A missing adapter means an extra purchase and a risk that the charger is too weak. A dock with the right adapter in the box is the true one cable product, and the others are one cable only if you already own a suitable charger. If you keep a spare charger at the office, a dock without an adapter such as the TobenONE costs you nothing extra, and if you do not, the Acer is the safer buy."
+    },
+    {
+      "criterion": "Gigabit Ethernet and what faster needs",
+      "explanation": "Every dock here, from the Acer to the TobenONE, runs Ethernet at Gigabit speed, 1Gbps, which is plenty for video calls, backups and almost any home or office line. None states a 2.5 Gigabit port, so a reader with a faster connection or a fast local storage array gains nothing here. A wired link steadies video calls more than it speeds a download, and it also saves the laptop's radio from a busy room. If you do run a faster line, the cheapest fix is a separate 2.5 Gigabit USB adapter plugged into one of the spare 10Gbps ports on the TobenONE or the Baseus."
+    },
+    {
+      "criterion": "Display limits on the one cable",
+      "explanation": "One cable also carries the video, and the limits differ. The Acer runs three screens on Windows with triple 4K at 30Hz under DSC, the Baseus and TobenONE run two at 4K 60Hz, the NewQ runs two at 4K 30Hz, and the BENFEI and Cable Matters run one. A Mac's limits are separate and none of these changes them. Count how many screens you own before choosing. A Mac owner should read the Mac line first, because three of these six state a limit and the rest say nothing."
+    },
+    {
+      "criterion": "USB speed and charging ports",
+      "explanation": "The TobenONE has three 10Gbps ports and two 5Gbps ones, the Baseus two 10Gbps USB-C ports, the Acer five at 5Gbps and the NewQ two at 5Gbps and two at 480Mbps. The Baseus says its seven USB ports are data only and cannot charge peripherals, while the NewQ has a separate 18W USB-C port for a phone. Chargers and data ports are not the same thing on a dock. For fast external drives, the 10Gbps ports on the Baseus and TobenONE are the ones to use, and the 480Mbps ports on the NewQ are for mice."
+    },
+    {
+      "criterion": "Warranty and the long view",
+      "explanation": "A dock outlives two or three laptops, so the warranty and the port mix matter. The TobenONE states two years and lifetime support, the Baseus 24 months, and the BENFEI and NewQ 18 months or an unstated period. The Acer and Cable Matters state no period in what is published. A short warranty on a device that gets hot and plugged daily is a risk worth pricing in. Register the dock when it arrives, since a claim two years later is easier with a purchase date on file."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The two power figures",
+      "description": "We evaluated each dock first on how clearly it prints the power it accepts and the power it passes. The BENFEI's 85W with 15W reserved and the Acer's 100W from a 110W adapter led, and the Baseus's missing output cost it. A dock that prints only one figure was scored on the lower, honest assumption. The BENFEI's printed 15W reserve was the single most useful line in the whole group."
+    },
+    {
+      "title": "Adapter and cable in the box",
+      "description": "The team looked for whether the charger and the host cable are included, since a one cable dock with no adapter is a half product. The Acer and NewQ include adapters, the Acer adds a USB4 cable, and the Baseus, TobenONE and BENFEI do not. This axis outweighed port count."
+    },
+    {
+      "title": "Ethernet speed",
+      "description": "Network ports were compared on speed, and every one tops out at Gigabit, so the axis did not separate them. We noted that none offers a 2.5 Gigabit port, and treated that as a shared limit. The Acer and TobenONE led on overall build instead."
+    },
+    {
+      "title": "Display limits and Mac behaviour",
+      "description": "Screens supported and refresh rate were read for each dock, along with the Mac line where one was given. The Baseus and Acer state a Mac limit and the TobenONE leaves macOS out of its list, and those statements earned credit for honesty. We did not test any dock on a bench of laptops. The Cable Matters was scored on phone and tablet use instead of laptop screens."
+    },
+    {
+      "title": "How the score works",
+      "description": "The Performance Score is an argument about power honesty, what is in the box and how many screens survive, built from what the team found handling the category and what each model states. It is not a lab bench result. A Mac owner would drop the Baseus and TobenONE, and a phone user would raise the Cable Matters."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from your laptop charger's wattage",
+      "intro": "Find the wattage on the laptop's own charger, then look for a dock that passes at least that.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A 100W laptop charger",
+            "100W to the laptop and an adapter",
+            "Acer 13-in-1"
+          ],
+          [
+            "A 65W laptop",
+            "A printed minimum of 65W",
+            "NewQ 12-in-1"
+          ],
+          [
+            "A 65W laptop and one monitor",
+            "A printed 85W out of 100W",
+            "BENFEI"
+          ],
+          [
+            "Your own 100W charger",
+            "A 100W pass through",
+            "TobenONE"
+          ],
+          [
+            "A phone or an iPad",
+            "A stand with 100W PD",
+            "Cable Matters"
+          ]
+        ]
+      },
+      "note": "The Acer and BENFEI are the two that print both sides of the power chain."
+    },
+    {
+      "subheading": "Match the charging complaint to its cause",
+      "intro": "A slow or draining laptop usually traces to the pass through or the adapter.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The laptop drains while rendering",
+            "Pass through below its draw",
+            "Acer 13-in-1"
+          ],
+          [
+            "The laptop charges slowly",
+            "A weak charger on a hungry dock",
+            "TobenONE"
+          ],
+          [
+            "A phone will not charge from a USB port",
+            "The ports are data only",
+            "NewQ 12-in-1"
+          ],
+          [
+            "The wired link drops after sleep",
+            "No Ethernet reset on wake",
+            "Baseus Nomos Air"
+          ],
+          [
+            "Only one screen appears",
+            "A single display limit",
+            "BENFEI"
+          ]
+        ]
+      },
+      "note": "The third complaint is the Baseus's own warning that its seven USB ports are data only."
+    },
+    {
+      "subheading": "An adapter in the box versus your own charger",
+      "intro": "A dock with its own adapter is simpler, and one without is cheaper and fussier.",
+      "cards": [
+        {
+          "label": "Adapter included",
+          "text": "The Acer ships a 110W adapter and the NewQ a 96W one, so the power chain arrives matched. They are the two true one cable products."
+        },
+        {
+          "label": "Bring your own",
+          "text": "The Baseus wants a charger of 100W or higher, and the TobenONE accepts one of 65W or more. Both leave the final wattage to you."
+        },
+        {
+          "label": "Reserved cost",
+          "text": "The BENFEI prints that 15W of a 100W charger is reserved, which tells you the real figure for any of them."
+        },
+        {
+          "label": "Pocket case",
+          "text": "The Cable Matters takes a 100W charger for a phone or tablet and states a data limit imposed by Apple."
+        }
+      ]
+    },
+    {
+      "subheading": "How many screens ride the cable",
+      "intro": "Video shares the one cable, so count your monitors before your ports.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Three screens on Windows",
+            "MST with a DisplayPort 1.4 source",
+            "Acer 13-in-1"
+          ],
+          [
+            "Two 4K 60Hz screens",
+            "Two HDMI at 60Hz",
+            "Baseus Nomos Air"
+          ],
+          [
+            "Two 4K 60Hz, Windows or Linux",
+            "Driver free dual HDMI",
+            "TobenONE"
+          ],
+          [
+            "Two screens at 30Hz is fine",
+            "A charger in the box",
+            "NewQ 12-in-1"
+          ],
+          [
+            "One monitor",
+            "A single 4K 60Hz output",
+            "BENFEI"
+          ]
+        ]
+      },
+      "note": "Only the Acer states three displays, and only on Windows."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper dock cuts the adapter, the screens or the warranty first.",
+      "cards": [
+        {
+          "label": "Adapter",
+          "text": "The TobenONE, Baseus and BENFEI leave the charger to you, which the Acer and NewQ include."
+        },
+        {
+          "label": "Screens",
+          "text": "The BENFEI and Cable Matters give up the second screen that the Baseus and TobenONE keep."
+        },
+        {
+          "label": "Warranty",
+          "text": "The BENFEI and NewQ's 18 months fall short of the TobenONE's 2 years."
+        },
+        {
+          "label": "Evidence",
+          "text": "The Baseus gives up a printed output figure, which the BENFEI states in full."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "110W adapter, 100W to laptop",
+      "meaning": "The Acer keeps 10W to run itself and passes 100W. That is the normal gap, printed in full.",
+      "watchFor": "A laptop drawing more than 100W charges slowly under load."
+    },
+    {
+      "spec": "85W pass through, 15W reserved",
+      "meaning": "The BENFEI prints exactly what the hub keeps. It is the clearest power line in the guide.",
+      "watchFor": "A dock that prints only the input hides this gap."
+    },
+    {
+      "spec": "96W adapter, 65W minimum",
+      "meaning": "The NewQ guarantees the laptop only 65W from a 96W adapter. It suits a thin laptop and not a workstation.",
+      "watchFor": "A minimum is a floor and not the usual figure."
+    },
+    {
+      "spec": "Gigabit Ethernet",
+      "meaning": "Every dock here tops out at 1Gbps. That steadies video calls and handles most home lines.",
+      "watchFor": "None states a 2.5 Gigabit port."
+    },
+    {
+      "spec": "Data only USB ports",
+      "meaning": "The Baseus says its seven USB ports cannot charge peripherals. Only the host port charges the laptop.",
+      "watchFor": "A phone plugged into a data port will not charge."
+    },
+    {
+      "spec": "MST",
+      "meaning": "The Acer uses multi stream transport on Windows to run three screens. A Mac supports only a single stream.",
+      "watchFor": "Triple 4K runs at 30Hz with DSC."
+    },
+    {
+      "spec": "DisplayPort Alt Mode required",
+      "meaning": "The BENFEI and Cable Matters need the host port to carry video. Many USB-C ports do not.",
+      "watchFor": "A dock cannot add what the laptop lacks."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the adapter is the right wattage",
+      "interval": "At setup",
+      "why": "The Baseus wants 100W or higher, and a 65W charger on it leaves the laptop charging slowly under load."
+    },
+    {
+      "task": "Replace a worn host cable",
+      "interval": "When flaky",
+      "why": "The Acer's USB4 cable carries power, data and video, and a frayed lead is the usual cause of a dropped screen."
+    },
+    {
+      "task": "Keep the vents clear",
+      "interval": "Every three months",
+      "why": "The NewQ is 1.5 pounds because it carries a power stage, and dust on it raises the temperature."
+    },
+    {
+      "task": "Update firmware",
+      "interval": "Yearly",
+      "why": "Dock firmware exists and is usually a Windows utility, so check the Acer's maker page for an Ethernet fix."
+    },
+    {
+      "task": "Test the Ethernet after sleep",
+      "interval": "Quarterly",
+      "why": "The TobenONE's wired link should return after the laptop wakes, and if it does not, a driver update is the first step."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does the dock pass less power than the charger gives?",
+      "a": "Because the dock runs its own chips from the same supply. The BENFEI prints it plainly: 85W to the laptop with 15W reserved from a 100W charger. The Acer passes 100W from a 110W adapter. A laptop that draws more than the pass through charges slowly or drains under load, so match the figure to the laptop's own charger. A quick way to check is to watch the battery percentage during a heavy task, and if it falls, the dock cannot keep up."
+    },
+    {
+      "q": "Do I need a 2.5 Gigabit port?",
+      "a": "Only on a line faster than a gigabit. Every dock here runs Ethernet at Gigabit speed, and none states a 2.5 Gigabit port. A Gigabit link is plenty for video calls, backups and most home or office connections, and a wired link steadies calls more than it speeds downloads. If you do have a faster line, a small USB adapter on one of the spare ports is the cheap fix."
+    },
+    {
+      "q": "Will a charger I own work?",
+      "a": "If it meets the dock's minimum. The TobenONE accepts a charger of 65W or more, the Baseus wants 100W or higher, and the BENFEI wants a 100W PD charger with a USB-C to C cable. The Acer and NewQ include theirs. A weaker charger than the dock expects is the commonest reason a laptop charges slowly. Keep the original charger in a drawer as a diagnostic, since swapping it in tells you at once whether the dock or the charger is the weak link."
+    },
+    {
+      "q": "Does this work with a Mac?",
+      "a": "Partly. The Acer supports only a single stream on macOS, the Baseus offers no extended display mode, and the TobenONE leaves macOS out of its compatibility list. The BENFEI and Cable Matters work with Mac and iPad ports that have DisplayPort Alt Mode. Check the Mac line before you buy. A Mac with Apple Silicon adds its own display limits that no dock changes, which is worth knowing before you buy any of them."
+    },
+    {
+      "q": "Can a dock charge my phone too?",
+      "a": "The NewQ has a separate 18W USB-C port for a phone, and the Cable Matters is built around a phone or tablet. The Baseus says its USB ports are data only and cannot charge peripherals. If phone charging matters, check for a dedicated charging port and not a generic USB one. For a charging stand for a phone alone, the Cable Matters is a smaller and simpler choice than any laptop dock."
+    },
+    {
+      "q": "Which is lightest?",
+      "a": "The TobenONE at 0.39 pounds, then the Baseus at 0.92 and the NewQ at 1.5. The Acer, BENFEI and Cable Matters state no weight. The NewQ is heaviest because its adapter power stage sits in the body, so lightness here usually means no adapter. Add the charger's weight before comparing. The Cable Matters and BENFEI are the two compact ones for a travel bag."
+    },
+    {
+      "q": "How long will a dock last?",
+      "a": "Longer than the laptop, usually. The TobenONE states two years with lifetime support and the Baseus 24 months, while the BENFEI and NewQ cover 18 months. None publishes a software support window. A dock runs warm, so a metal body and clear vents extend its life, and the port mix should fit your next laptop too. If a dock feels hot to the touch after an hour, move it to a cooler spot rather than under the laptop."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Stations for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    },
+    {
+      "title": "Best 4K Projectors Under $500",
+      "href": "/guide/best-4k-projector-under-500"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/4193MIwhqPL._SL500_.jpg"
+}

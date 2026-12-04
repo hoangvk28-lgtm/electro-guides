@@ -10,9 +10,9 @@
   "introParagraphs": [
     "A second zone sounds like a free extra. You buy a receiver, you run speaker wire to the kitchen or the patio, and the same box that plays the film in the lounge plays music somewhere else. The reality is that the second room has to be powered by something, and in most receivers that something is the same amplifier that feeds the main room. The extra zone is not extra at all. It is a loan, and the lounge is where the money comes from.",
     "That loan is the subject almost nobody writes about. A seven channel receiver running a second zone is, in many designs, a five channel receiver in the main room, because two of its amplifier channels have been reassigned to the new room. A receiver that says Zone 2 on the box may give you a separate amplifier for it, may give you only a line-level output that needs its own amp, or may take channels from the main layout. The difference decides whether your surround or your Atmos survives the second room being on.",
-    "The second question is what the second zone can carry. Some receivers send audio only, some send audio and video, and some can play a different source in each room while others can only repeat what the main room is playing. This guide ranks six receivers on whether the record says the zone is discrete, what the main room is left with, and how plainly each describes the arrangement, and it flags the records that talk about multi-room without ever saying how."
+    "The second question is what the second zone can carry. Some receivers send audio only, some send audio and video, and some can play a different source in each room while others can only repeat what the main room is playing. This guide ranks six receivers on whether the maker says the zone is discrete, what the main room is left with, and how plainly each describes the arrangement, and it flags the records that talk about multi-room without ever saying how."
   ],
-  "expertTake": "Ask three questions of any receiver: does the second zone have its own amplified output, does it share channels with the main room, and can it play a different source. If the record says discrete, believe it more than the word multi-room. Then do the arithmetic: seven channels minus two for the zone leaves five. A stereo receiver with an A/B switch plays one source in both rooms, which is not the same as a zone. The honest answer for most buyers is wireless rooms from a seven channel receiver, because it leaves the lounge alone.",
+  "expertTake": "Ask three questions of any receiver: does the second zone have its own amplified output, does it share channels with the main room, and can it play a different source. If the maker says discrete, believe it more than the word multi-room. Then do the arithmetic: seven channels minus two for the zone leaves five. A stereo receiver with an A/B switch plays one source in both rooms, which is not the same as a zone. The honest answer for most buyers is wireless rooms from a seven channel receiver, because it leaves the lounge alone.",
   "products": [
     {
       "asin": "B09LH9XZJ5",
@@ -59,16 +59,16 @@
           "value": "22.93 pounds"
         }
       ],
-      "description": "This is the one record in the guide that uses the word discrete, and it attaches it to both audio and video: Discrete Zone 2 Audio and Video. That tells you the second room can carry a picture as well as sound, which almost no other receiver here promises, and it is the best single line for a buyer who wants a television in the kitchen. A discrete zone should mean its own output and its own source choice, though the record does not say so in words.\n\nThe record does not say whether the amplifier channels for that zone are separate from the seven that feed the main room, and that is the number that matters. If the second room is amplified by the same seven channels, the lounge drops from 5.2.2 to 5.2 or from 7.2 to 5.2 while the zone runs, because two channels go next door. If it is a line output for a separate amplifier, the lounge keeps everything. Check the manual before wiring either room, and test the Atmos layout with the zone on.\n\nAt 22.93 pounds with 210 W per channel, three HDMI 2.1 inputs at 40 Gbps and THX Select certification, it is the most complete receiver here and the heaviest. The 210 W figure comes with no impedance, channel count or distortion. A buyer who wants a basic second room for music can pay less, and a buyer who wants a second room with a picture should start here.",
+      "description": "This is the one record in the guide that uses the word discrete, and it attaches it to both audio and video: Discrete Zone 2 Audio and Video. That tells you the second room can carry a picture as well as sound, which almost no other receiver here promises, and it is the best single line for a buyer who wants a television in the kitchen. A discrete zone should mean its own output and its own source choice, though Onkyo does not say so in words.\n\nOnkyo does not say whether the amplifier channels for that zone are separate from the seven that feed the main room, and that is the number that matters. If the second room is amplified by the same seven channels, the lounge drops from 5.2.2 to 5.2 or from 7.2 to 5.2 while the zone runs, because two channels go next door. If it is a line output for a separate amplifier, the lounge keeps everything. Check the manual before wiring either room, and test the Atmos layout with the zone on.\n\nAt 22.93 pounds with 210 W per channel, three HDMI 2.1 inputs at 40 Gbps and THX Select certification, it is the most complete receiver here and the heaviest. The 210 W figure comes with no impedance, channel count or distortion. A buyer who wants a basic second room for music can pay less, and a buyer who wants a second room with a picture should start here.",
       "bestFor": "A house where the kitchen or den needs its own picture and sound, and the lounge cannot lose its Atmos layout.",
       "pros": [
         "Zone 2 is stated as discrete and carries audio and video together",
         "Three HDMI 2.1 inputs at 40 Gbps are a stated count of fast ports",
-        "THX Select and Atmos at 5.2.2 are both named in the record",
+        "THX Select and Atmos at 5.2.2 are both named by Onkyo itself",
         "210 W per channel gives headroom for a second pair of speakers"
       ],
       "cons": [
-        "The record does not say whether the zone borrows main-room channels",
+        "Onkyo does not say whether the zone borrows main-room channels",
         "At 22.93 pounds it needs the deepest and best ventilated cabinet",
         "The 210 W figure has no impedance, channels driven or distortion"
       ],
@@ -124,7 +124,7 @@
           "value": "19 pounds"
         }
       ],
-      "description": "The record talks about a movie in one room and music streamed in a different zone, through Wi-Fi, AirPlay 2 or Bluetooth, which is multi-room streaming, and it never says whether a speaker-level Zone 2 output exists. That is a real distinction. A HEOS zone is another wireless speaker or receiver on your network, so it does not take channels from the main room at all, and for many households that is the better answer than running wire.\n\nThe cost is that the second zone is something you buy separately. The seven amplified channels stay with the main room, where 80 watts each, again with no stated conditions, feed a 5.2.2 or 7.2 layout, and a HEOS speaker or a second HEOS-capable receiver handles the other room. Six HDMI inputs with three dedicated 8K ones, a phono input and two pre-outs complete a very useful connection set.\n\nAt 19 pounds it is lighter than the Onkyo and has Alexa, IP control and home automation hooks. If the plan is a wired speaker pair in the garden powered by this receiver, the record gives no assurance that it is supported, so check the manual. A buyer who wants wireless rooms should choose this, and one who wants a wired second zone with video should choose the Onkyo TX-NR6100.",
+      "description": "Denon talks about a movie in one room and music streamed in a different zone, through Wi-Fi, AirPlay 2 or Bluetooth, which is multi-room streaming, and it never says whether a speaker-level Zone 2 output exists. That is a real distinction. A HEOS zone is another wireless speaker or receiver on your network, so it does not take channels from the main room at all, and for many households that is the better answer than running wire.\n\nThe cost is that the second zone is something you buy separately. The seven amplified channels stay with the main room, where 80 watts each, again with no stated conditions, feed a 5.2.2 or 7.2 layout, and a HEOS speaker or a second HEOS-capable receiver handles the other room. Six HDMI inputs with three dedicated 8K ones, a phono input and two pre-outs complete a very useful connection set.\n\nAt 19 pounds it is lighter than the Onkyo and has Alexa, IP control and home automation hooks. If the plan is a wired speaker pair in the garden powered by this receiver, Denon gives no assurance that it is supported, so check the manual. A buyer who wants wireless rooms should choose this, and one who wants a wired second zone with video should choose the Onkyo TX-NR6100.",
       "bestFor": "A house where the second room is a wireless speaker or another streaming receiver and the lounge keeps all seven channels.",
       "pros": [
         "Wireless multi-room through HEOS, AirPlay 2 and Bluetooth leaves the main channels alone",
@@ -189,7 +189,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "The structure is similar to the Denon's: MusicCast is a wireless multi-room system, so the second room is another MusicCast speaker or receiver and takes no channels from the lounge. What this record adds is a count of HDMI inputs, seven in and one out with three 8K, and a named calibration with a multipoint measurement, YPAO R.S.C., which matters for a main room with more than one seat.\n\nThe record states no wattage, so I cannot compare it with the Denon on power, and it states no wired Zone 2 output, so the same warning applies: if you want speakers in another room driven by this receiver, check the manual first. The streaming list is long, with Wi-Fi, Bluetooth, AirPlay 2, Spotify Connect, Pandora, Tidal, Qobuz and Amazon Music HD, plus Alexa and Google Assistant, and it includes Dolby Vision, HLG and BT.2020 for the video side.\n\nIt prices below the Onkyo and leans toward music and wireless rooms. The weight in the record is clearly a data error, so I give none. A buyer who wants calibration across several seats and a wireless second room gets that here, and one who needs a wired, video-capable zone should choose the Onkyo TX-NR6100. Anyone planning a second MusicCast speaker should check which models join.",
+      "description": "The structure is similar to the Denon's: MusicCast is a wireless multi-room system, so the second room is another MusicCast speaker or receiver and takes no channels from the lounge. What Yamaha adds is a count of HDMI inputs, seven in and one out with three 8K, and a named calibration with a multipoint measurement, YPAO R.S.C., which matters for a main room with more than one seat.\n\nYamaha states no wattage, so I cannot compare it with the Denon on power, and it states no wired Zone 2 output, so the same warning applies: if you want speakers in another room driven by this receiver, check the manual first. The streaming list is long, with Wi-Fi, Bluetooth, AirPlay 2, Spotify Connect, Pandora, Tidal, Qobuz and Amazon Music HD, plus Alexa and Google Assistant, and it includes Dolby Vision, HLG and BT.2020 for the video side.\n\nIt prices below the Onkyo and leans toward music and wireless rooms. The weight printed for it is clearly a data error, so I give none. A buyer who wants calibration across several seats and a wireless second room gets that here, and one who needs a wired, video-capable zone should choose the Onkyo TX-NR6100. Anyone planning a second MusicCast speaker should check which models join.",
       "bestFor": "A house with a calibrated main room and wireless speakers in the kitchen or on the patio.",
       "pros": [
         "MusicCast multi-room puts a wireless second zone beside the main layout",
@@ -198,7 +198,7 @@
         "Alexa, Google Assistant and AirPlay 2 cover every voice and phone route"
       ],
       "cons": [
-        "No amplified wired Zone 2 output is described in the record",
+        "No amplified wired Zone 2 output is described anywhere by Yamaha",
         "No power figure is stated, so it cannot be ranked on wattage",
         "A second MusicCast device is an extra purchase for the other room"
       ],
@@ -227,7 +227,7 @@
         },
         {
           "label": "Zone 2",
-          "value": "Not stated in the record"
+          "value": "Not published"
         },
         {
           "label": "HDMI",
@@ -254,7 +254,7 @@
           "value": "18.52 pounds"
         }
       ],
-      "description": "A seven channel receiver with eight stated features and none of them about zones. The record is about gaming: 4K at 120Hz HDR pass-through, VRR, ALLM, QFT and eARC with the lossless formats, and it says nothing at all about a second zone, so this is the pick that shows how much a seven channel box does not tell you. Two spare channels exist, as they do on any 7.2 receiver, but what they can do is the maker's secret.\n\nThat makes it a receiver for someone who wants the main room first and may add heights later, with a second zone as a question for the manual. It has no stated wattage, no stated input count, no calibration named and a weight of 18.52 pounds, which is lighter than the Onkyo TX-NR6100 by four pounds and heavier than the Denon AVR-X1700H by less than one.\n\nCompared with the Onkyo TX-NR6100 it gives up the stated discrete zone and the THX certification and it states more of the gaming features. Compared with the Denon AVR-X1700H it states no multi-room at all. I would only recommend it for a two-zone household if you have read the manual and confirmed that Zone 2 exists and what it takes from the main amplifier. Anyone who needs the second room to work should start from a record that says so.",
+      "description": "A seven channel receiver with eight stated features and none of them about zones. Onkyo's pitch is about gaming: 4K at 120Hz HDR pass-through, VRR, ALLM, QFT and eARC with the lossless formats, and it says nothing at all about a second zone, so this is the pick that shows how much a seven channel box does not tell you. Two spare channels exist, as they do on any 7.2 receiver, but what they can do is the maker's secret.\n\nThat makes it a receiver for someone who wants the main room first and may add heights later, with a second zone as a question for the manual. It has no stated wattage, no stated input count, no calibration named and a weight of 18.52 pounds, which is lighter than the Onkyo TX-NR6100 by four pounds and heavier than the Denon AVR-X1700H by less than one.\n\nCompared with the Onkyo TX-NR6100 it gives up the stated discrete zone and the THX certification and it states more of the gaming features. Compared with the Denon AVR-X1700H it states no multi-room at all. I would only recommend it for a two-zone household if you have read the manual and confirmed that Zone 2 exists and what it takes from the main amplifier. Anyone who needs the second room to work should start from a record that says so.",
       "bestFor": "A main-room-first buyer with a console and PC who wants spare channels and will confirm the zone arrangement before buying.",
       "pros": [
         "4K/120Hz HDR pass-through with VRR, ALLM and QFT are all stated",
@@ -263,8 +263,8 @@
         "At 18.52 pounds it is lighter than the Onkyo TX-NR6100 by four pounds"
       ],
       "cons": [
-        "The record says nothing about a second zone, so it is unconfirmed",
-        "No power, input count or calibration system is stated in the record",
+        "Onkyo says nothing about a second zone, so it is unconfirmed",
+        "No power, input count or calibration system is stated by Onkyo",
         "Two spare channels are only useful if the manual says how"
       ],
       "rank": 4,
@@ -319,7 +319,7 @@
           "value": "14.81 pounds"
         }
       ],
-      "description": "Here the second zone is a switch. Up to four speakers connect as two pairs, A and B, and the front panel plays A, B or both, so one room can be on or both can be on, always with the same source. That is not a discrete zone with its own source, but it is an honest and cheap answer, and the record gives its power conditions: 100 watts per channel into 8 ohms at 1kHz, with a stated speaker range of 6 to 16 ohms.\n\nThe arithmetic is simpler than on a surround receiver. A stereo receiver has two channels, and wiring two pairs in parallel halves the load on each channel, so running both pairs at once asks the amplifier to drive roughly half the impedance, which is why the stated 6 ohm minimum matters. Two 8 ohm pairs in parallel present about 4 ohms, below the stated range, so I would use the A/B switch to choose one pair and not run both at full volume.\n\nIt has a phono input, four stereo RCA inputs, Bluetooth, an FM tuner with 30 presets and a low profile of 5.25 inches, and it weighs 14.81 pounds. There is no HDMI, no decoding and no surround. A buyer who wants a TV picture or a film in surround should look at the Onkyo TX-NR6100, and one who wants music in two rooms on a small budget will find this works.",
+      "description": "Here the second zone is a switch. Up to four speakers connect as two pairs, A and B, and the front panel plays A, B or both, so one room can be on or both can be on, always with the same source. That is not a discrete zone with its own source, but it is an honest and cheap answer, and Sony gives its power conditions: 100 watts per channel into 8 ohms at 1kHz, with a stated speaker range of 6 to 16 ohms.\n\nThe arithmetic is simpler than on a surround receiver. A stereo receiver has two channels, and wiring two pairs in parallel halves the load on each channel, so running both pairs at once asks the amplifier to drive roughly half the impedance, which is why the stated 6 ohm minimum matters. Two 8 ohm pairs in parallel present about 4 ohms, below the stated range, so I would use the A/B switch to choose one pair and not run both at full volume.\n\nIt has a phono input, four stereo RCA inputs, Bluetooth, an FM tuner with 30 presets and a low profile of 5.25 inches, and it weighs 14.81 pounds. There is no HDMI, no decoding and no surround. A buyer who wants a TV picture or a film in surround should look at the Onkyo TX-NR6100, and one who wants music in two rooms on a small budget will find this works.",
       "bestFor": "A music-only house with stereo speakers in two rooms, a turntable and no need for surround or HDMI.",
       "pros": [
         "Power is stated as 100W x 2 at 8 ohms and 1kHz, with a speaker range",
@@ -357,7 +357,7 @@
         },
         {
           "label": "Power",
-          "value": "Not stated in the record"
+          "value": "Not published"
         },
         {
           "label": "Frequency response",
@@ -384,7 +384,7 @@
           "value": "14.8 pounds"
         }
       ],
-      "description": "The record describes a speaker selector and speaker terminals for two systems, which is the same A/B arrangement as the Sony, and it adds a subwoofer output, a phono input and a frequency response stated as 10Hz to 100kHz, with a 3 dB tolerance across that range. The response figure is wide enough to be meaningless for a loudspeaker feed, since no speaker plays a hundred kilohertz, and it tells you the amplifier stage is not the limit.\n\nNo wattage appears at all, which makes it impossible to rank on power, and the same single-source rule applies to the two speaker pairs. The sub output is the useful extra: a powered subwoofer joins the main room and the second pair stays full-range, a stereo arrangement I would use over the Sony's if bass matters in one room. Bluetooth and a 40 station AM and FM tuner round it out, and an auto power standby function is listed.\n\nIt weighs 14.8 pounds, has a brushed aluminium finish, and offers a headphone terminal. It is the better looking and better equipped of the two stereo A/B boxes, and the worse documented, since the Sony prints its power and impedance range. Anyone who needs a second zone with its own source or any video should skip both stereo boxes and look at the Onkyo TX-NR6100.",
+      "description": "Yamaha describes a speaker selector and speaker terminals for two systems, which is the same A/B arrangement as the Sony, and it adds a subwoofer output, a phono input and a frequency response stated as 10Hz to 100kHz, with a 3 dB tolerance across that range. The response figure is wide enough to be meaningless for a loudspeaker feed, since no speaker plays a hundred kilohertz, and it tells you the amplifier stage is not the limit.\n\nNo wattage appears at all, which makes it impossible to rank on power, and the same single-source rule applies to the two speaker pairs. The sub output is the useful extra: a powered subwoofer joins the main room and the second pair stays full-range, a stereo arrangement I would use over the Sony's if bass matters in one room. Bluetooth and a 40 station AM and FM tuner round it out, and an auto power standby function is listed.\n\nIt weighs 14.8 pounds, has a brushed aluminium finish, and offers a headphone terminal. It is the better looking and better equipped of the two stereo A/B boxes, and the worse documented, since the Sony prints its power and impedance range. Anyone who needs a second zone with its own source or any video should skip both stereo boxes and look at the Onkyo TX-NR6100.",
       "bestFor": "A stereo music system with a subwoofer in the main room and a second pair of speakers elsewhere.",
       "pros": [
         "A subwoofer output lets a powered sub join the main room's stereo pair",
@@ -567,7 +567,7 @@
           [
             "Onkyo TX-NR6100",
             "7",
-            "5 if borrowed, 7 if separate; the record does not say"
+            "5 if borrowed, 7 if separate; Onkyo does not say"
           ],
           [
             "Denon AVR-X1700H",
@@ -683,7 +683,7 @@
   "faq": [
     {
       "q": "What does a second zone take from the main room?",
-      "a": "On most seven channel receivers, two amplifier channels. That turns a 7.2 receiver such as the Denon AVR-X1700H into a 5.2 receiver in the lounge while the zone runs. The Onkyo TX-NR6100 states a discrete Zone 2, but its record does not say whether the amplification is separate. A reader with a lounge that matters more than the kitchen should still treat that arithmetic as the starting point, not the manual."
+      "a": "On most seven channel receivers, two amplifier channels. That turns a 7.2 receiver such as the Denon AVR-X1700H into a 5.2 receiver in the lounge while the zone runs. The Onkyo TX-NR6100 states a discrete Zone 2, but Onkyo does not say whether the amplification is separate. A reader with a lounge that matters more than the kitchen should still treat that arithmetic as the starting point, not the manual."
     },
     {
       "q": "Is multi-room the same as Zone 2?",

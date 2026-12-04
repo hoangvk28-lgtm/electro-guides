@@ -815,6 +815,40 @@ an explicit instruction not to fix it with a script, because a regex swap would
 have put one sentence shape on sixty pages and converted a voice problem into a
 template frame.
 
+### Never pipe a gate's output through `tail`
+
+The coordinator ran `template-frame.mjs <list> 4 | tail -22`, read the seven
+frames that survived the pipe as the whole answer, and told a writer its own
+estimate of about forty-five was pessimistic. The true count was **34 frames**.
+The writer, correctly, deferred to the coordinator's number and left roughly
+twenty-five frames alone on bad information.
+
+These tools print a variable number of findings and the interesting ones are at
+the TOP, sorted by how many guides share them. So:
+
+- Count first: `node scripts/clone/template-frame.mjs <list> 4 | grep -c "^x"`.
+- Sweep the thresholds, which is three seconds and tells you the shape of the
+  problem: 25 frames at 4, 12 at 5, 4 at 6, 3 at 7, 0 at 8 is a very different
+  report from 25 frames all sitting at exactly 4.
+- Then read the whole output, or `head` it, never `tail` it.
+
+The same applies to `cross-dupe`, `near-dupe` and both provenance gates. A
+truncated gate report is worse than no gate report, because it carries the
+authority of a measurement.
+
+### Re-run the frame scan after any mass repair
+
+Repairing one fault across a whole writer's list is itself a frame generator.
+One writer removed about 150 banned-phrase occurrences across 17 guides by
+hand, which is the right method, and the frame count still only fell from 34 to
+25, because a hand-written replacement used in several guides is a shared
+skeleton however carefully it was written.
+
+So a repair round is not finished when the thing you asked for is fixed. Re-run
+`template-frame.mjs` and `near-dupe.mjs` afterwards and compare against the
+before figures, which means **taking the before figures before you send the
+work back.**
+
 ### The first number from a hand audit is usually wrong
 
 CLAUDE.md section 4b says a narrow pattern once reported 120 of 299 products

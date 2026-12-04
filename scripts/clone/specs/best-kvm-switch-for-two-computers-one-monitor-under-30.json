@@ -395,7 +395,7 @@
       "cons": [
         "Tops out at 1920 by 1440, so it is no use with a 4K monitor",
         "Mechanical keyboards and mice are stated as unsupported",
-        "The record does not describe a remote or a wired controller"
+        "No remote or wired controller is described for this box at all"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B07T19V4L1?tag=electroguides-20",
@@ -545,7 +545,7 @@
         },
         {
           "label": "Nothing at all",
-          "text": "MT-VIKI does not describe a remote or controller in its record, so assume the box itself is the switch."
+          "text": "MT-VIKI does not describe a remote or controller in its notes, so assume the box itself is the switch."
         }
       ]
     },

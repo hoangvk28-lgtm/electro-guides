@@ -10,9 +10,9 @@
   "introParagraphs": [
     "A generous budget changes what a KVM shopper should be asking. At the bottom of the range the question is whether the box works at all, and at this cap almost anything does. The better question is how many computers and monitors the box can carry, and whether it is built to sit on a desk for years or to be replaced after the first warm summer.",
     "Port count is the first thing a larger budget buys. A basic switch handles two computers, and the bigger boxes handle three or four, or two computers with two or three monitors. Each added input or output multiplies the number of cables behind the desk and the number of places a picture can fail. It is worth deciding the count honestly, because a four way switch bought for two computers is money spent on cabling you will never connect.",
-    "Build is the second thing. Metal housings dissipate heat better than plastic, and a hub with four USB 3.0 ports under load generates enough to matter. A larger power supply and a stated replacement period are the quieter signs of a box meant to last. This page ranks six switches under the cap on port count and build, and it names which ones pay for features you may never use."
+    "Build is the second thing. Metal housings dissipate heat better than plastic, and a hub with four USB 3.0 ports under load generates enough to matter. A larger power supply and a stated replacement period are the quieter signs of a box meant to last. This page ranks six switches under the cap on port count and build, and it names which ones pay for features you may never use. A cap this high rewards a clear plan more than a long wish list."
   ],
-  "expertTake": "Decide the number of computers and monitors first, because that fixes the product class. Then look at the housing and the power supply, since a metal case and a stated adapter are what a bigger budget should buy. Treat an EDID statement as a tiebreaker, and ignore 8K claims unless you own an 8K display. The cap is a ceiling, so the right box is the one that matches your desk rather than the one that costs the most.",
+  "expertTake": "Decide the number of computers and monitors first, because that fixes the product class. Then look at the housing and the power supply, since a metal case and a stated adapter are what a bigger budget should buy. Treat an EDID statement as a tiebreaker, and ignore 8K claims unless you own an 8K display, since both the GREATHTEK and the triple monitor UGREEN print them and almost nobody can use them. The cap is a ceiling, so the right box is the one that matches your desk rather than the one that costs the most.",
   "products": [
     {
       "asin": "B0GTPLMZBC",
@@ -263,7 +263,7 @@
         "A wired extension button lets the box sit under the desk"
       ],
       "cons": [
-        "The record asks for cables under 1.5 metres, which limits placement",
+        "Cables must stay under 1.5 metres, which limits placement",
         "DisplayPort cables are not included, and four are needed",
         "No EDID statement, so window layout across two screens is unproven"
       ],
@@ -408,37 +408,45 @@
   "buyingCriteria": [
     {
       "criterion": "How many computers and monitors",
-      "explanation": "The count is the product class. Two computers on one monitor is the plain case, covered here by Buerlaseul. Four computers on one monitor is UGREEN's four way box. Two computers on two monitors is GREATHTEK, VPFET and Acer, and two computers on three monitors is UGREEN's triple box. Buying more inputs than you have computers wastes cabling, so decide the count before the budget and let the cap follow."
+      "explanation": "The count is the product class, and at this cap there are five classes to choose between. Two computers on one monitor is the plain case, covered here by Buerlaseul. Four computers on one monitor is UGREEN's four way box. Two computers on two monitors is GREATHTEK, VPFET and Acer, and two computers on three monitors is UGREEN's triple box. Buying more inputs than you have computers wastes cabling, so decide the count before the budget and let the cap follow. A four way box on a two computer desk leaves two cable sets unused and a bigger box to find room for."
     },
     {
       "criterion": "Housing and heat",
-      "explanation": "A hub with four USB 3.0 ports under load runs warm, and metal sheds heat better than plastic. UGREEN's triple box and Acer use aluminium, VPFET describes a sturdy metal case, and Buerlaseul states stable operation up to 50 degrees C. A larger budget should buy this, and four of the six do. If your desk sits in a warm room beside a tower, favour a stated housing over an unstated one."
+      "explanation": "A hub with four USB 3.0 ports under load runs warm, and metal sheds heat better than plastic. UGREEN's triple box and Acer use aluminium, VPFET describes a sturdy metal case, and Buerlaseul states stable operation up to 50 degrees C. A larger budget should buy this, and four of the six do. If your desk sits in a warm room beside a tower, favour a stated housing over an unstated one. Warm air from a tower's exhaust lands directly on a box tucked behind it, and plastic cases soften first."
     },
     {
       "criterion": "Power supply in the box",
-      "explanation": "A shared hub needs more current than a computer port gives. UGREEN's triple box and VPFET ship supplies, GREATHTEK ships a USB-C power cable but no adapter, and Acer and UGREEN's four way box ship nothing. A missing adapter looks like a faulty drive, so count it as part of the cost. A hungry device on an unpowered hub is the commonest complaint at any budget."
+      "explanation": "A shared hub needs more current than a computer port gives. UGREEN's triple box and VPFET ship supplies, GREATHTEK ships a USB-C power cable but no adapter, and Acer and UGREEN's four way box ship nothing. A missing adapter looks like a faulty drive, so count it as part of the cost. Of the six, only UGREEN's triple box ships a ready to use supply, and GREATHTEK ships the cable but not the plug. A hungry device on an unpowered hub is the commonest complaint at any budget."
     },
     {
       "criterion": "EDID emulation, named or not",
-      "explanation": "A bigger budget should buy a monitor handshake that survives a switch. UGREEN's four way box and GREATHTEK name EDID emulation, while UGREEN's triple box and Acer state it is unsupported. VPFET and Buerlaseul say nothing. Two of six name it, and both of those are among the best boxes for a laptop that rearranges windows."
+      "explanation": "A bigger budget should buy a monitor handshake that survives a switch. UGREEN's four way box and GREATHTEK name EDID emulation, while UGREEN's triple box and Acer state it is unsupported. VPFET and Buerlaseul say nothing. Two of six name it, and both of those are among the best boxes for a laptop that rearranges windows. If you plan to dock a laptop daily, treat that as the deciding line and let the shell finish matter less."
     },
     {
       "criterion": "Cables and what ships",
-      "explanation": "A multi monitor or multi computer box needs many cables. UGREEN's triple box ships four DisplayPort and two HDMI leads, Buerlaseul ships two HDMI cables, and VPFET and UGREEN's four way box ship no video cables at all. At this cap, the cable bill can reach a quarter of the box price, so count it before comparing."
+      "explanation": "A multi monitor or multi computer box needs many cables. UGREEN's triple box ships four DisplayPort and two HDMI leads, Buerlaseul ships two HDMI cables, and VPFET and UGREEN's four way box ship no video cables at all. At this cap, the cable bill can reach a quarter of the box price, so count it before comparing. Four DisplayPort cables of decent quality are rarely cheap, and VPFET needs them while UGREEN's triple box bundles them."
     },
     {
       "criterion": "Stated support",
       "explanation": "VPFET states replacement within 24 months, the longest here, and the others state shorter or no periods. These are hardware promises, and none of the six names a firmware window. A passive box does not need one, but a stated period tells you the maker expects it to last."
+    },
+    {
+      "criterion": "Video connector and refresh",
+      "explanation": "A bigger cap does not change what the cables can carry. UGREEN's four way box and Buerlaseul stop at 4K at 60Hz over HDMI 2.0, GREATHTEK prints 4K at 240Hz and 8K at 60Hz over HDMI 2.1, VPFET prints 4K at 120Hz over DisplayPort, and UGREEN's triple box prints 4K at 240Hz. Every one of those figures needs cables of the same standard and a monitor to match. Check the monitor's own maximum before paying for headroom, because most 4K office panels top out at 60Hz."
+    },
+    {
+      "criterion": "Switching and where the box sits",
+      "explanation": "A large box is harder to hide, so how you switch matters more here. GREATHTEK ships a wired keypad, UGREEN's triple box and four way box ship desktop controllers, VPFET ships a wired extension button and Acer ships a wired remote. None of the six supports keyboard hotkeys. Measure from the desk edge to where the box will sit before you decide, because a short lead turns a convenience into a stretch."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "Port count first",
-      "description": "We sorted the six by the number of computers and monitors they carry, because the count fixes the product class. Buerlaseul carries two and one, UGREEN's four way box carries four and one, three boxes carry two and two, and UGREEN's triple box carries two and three."
+      "description": "We sorted the six by the number of computers and monitors they carry, because the count fixes the product class and a mismatch is the costliest mistake at this cap. Buerlaseul carries two and one, UGREEN's four way box carries four and one, three boxes carry two and two, and UGREEN's triple box carries two and three."
     },
     {
       "title": "Build read from the specifications",
-      "description": "We checked each pick for housing, heat and power. Aluminium on two boxes, metal on two, a stated 50 degree figure on one, and a 12V supply on two. A box that stated its build ranked above one that did not."
+      "description": "We checked each pick for housing, heat and power. Aluminium on two boxes, metal on two, a stated 50 degree figure on one, and a 12V supply on two. A box that stated its build ranked above one that did not, and a stated replacement period, as VPFET offers, counted as a build signal in its own right."
     },
     {
       "title": "The cap treated as a ceiling",
@@ -446,11 +454,11 @@
     },
     {
       "title": "Cable bills counted",
-      "description": "We counted the cables each box ships against the cables it needs. UGREEN's triple box ships most of what it needs, and VPFET and UGREEN's four way box ship almost none. That count moved the triple box up."
+      "description": "We counted the cables each box ships against the cables it needs. UGREEN's triple box ships most of what it needs, and VPFET and UGREEN's four way box ship almost none. That count moved the triple box up, and it pushed VPFET down despite its metal shell."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is editorial, combining what the team found with what each brand states about ports, build and EDID. It is not a lab result. A pick that matched its class and stated its limits ranked above one that only had headline numbers."
+      "description": "The score is editorial, combining what the team found with what each brand states about ports, build and EDID. It is not a lab result. A pick that matched its class and stated its limits ranked above one that only had headline numbers, and nothing was scored on an 8K claim without a cable standard attached."
     }
   ],
   "howToChoose": [
@@ -545,7 +553,7 @@
         },
         {
           "label": "Why it matters",
-          "text": "A hub under load generates heat, and a stated housing is the quiet sign of a box meant for years."
+          "text": "A hub under load generates heat, and a stated housing, as on Buerlaseul, is the quiet sign of a box meant for years."
         }
       ]
     },
@@ -592,6 +600,28 @@
           "text": "GREATHTEK and Acer omit an adapter, which UGREEN's triple box bundles."
         }
       ]
+    },
+    {
+      "subheading": "Cables and power, counted together",
+      "intro": "A large box needs many cables, so tally them before you compare the shelf prices.",
+      "cards": [
+        {
+          "label": "Almost complete",
+          "text": "UGREEN's triple box ships four DisplayPort, two HDMI and two USB cables plus an adapter, so it is the closest to a box you can use on arrival."
+        },
+        {
+          "label": "Two cables",
+          "text": "Buerlaseul ships two HDMI and two USB 3.0 cables, so a desk needs only one more HDMI lead."
+        },
+        {
+          "label": "USB only",
+          "text": "VPFET and UGREEN's four way box ship USB cables but no video leads, so the bill for four DisplayPort or HDMI cables is real."
+        },
+        {
+          "label": "No adapter",
+          "text": "GREATHTEK and Acer ship no power adapter, so a charger is part of the price."
+        }
+      ]
     }
   ],
   "specDecoder": [
@@ -624,6 +654,21 @@
       "spec": "DC12V/1A supply",
       "meaning": "VPFET states the supply, which keeps the USB hub stable when a drive is attached.",
       "watchFor": "A supply voltage that differs from the one in the carton."
+    },
+    {
+      "spec": "HDCP 2.3",
+      "meaning": "GREATHTEK names it, which lets protected streams play on both screens of the dual box at their highest settings.",
+      "watchFor": "A blank window in a streaming app, which usually points to an older HDCP revision in the chain."
+    },
+    {
+      "spec": "Extended and mirror modes",
+      "meaning": "Acer, VPFET and GREATHTEK all support both, so each computer can send a different desktop to each monitor or the same image to both.",
+      "watchFor": "A computer that supports only one mode, which disables the dual function."
+    },
+    {
+      "spec": "Wired desktop keypad",
+      "meaning": "GREATHTEK ships a small keypad on a lead, so the main unit can sit behind the desk while the keys stay within reach.",
+      "watchFor": "A lead too short to reach from the box to the desk edge."
     }
   ],
   "maintenance": [
@@ -646,11 +691,21 @@
       "task": "Check the adapter voltage",
       "interval": "Whenever the power supply is replaced",
       "why": "VPFET and UGREEN's triple box depend on the supplied adapters, and a wrong voltage can harm the hub."
+    },
+    {
+      "task": "Test every input after setup",
+      "interval": "The first week",
+      "why": "UGREEN's four way box has four hosts, and one loose cable looks like a fault in the box until each input has been tried in turn."
+    },
+    {
+      "task": "Dust the vents and case seams",
+      "interval": "Twice a year",
+      "why": "VPFET and UGREEN's triple box rely on metal to carry heat out, so a layer of dust on a busy desk slows that down."
     }
   ],
   "faq": [
     {
-      "q": "Is a $200 KVM switch better than a $50 one?",
+      "q": "Is a KVM switch at this cap better than a budget one?",
       "a": "It is bigger and better built rather than faster. The extra buys more inputs and outputs, a metal case, a power supply and sometimes a named EDID line. For two computers on one monitor, Buerlaseul does the job and the rest is capacity you may never use."
     },
     {
@@ -672,6 +727,10 @@
     {
       "q": "Does a metal case matter?",
       "a": "On a hub with four USB 3.0 ports under load, yes, because metal sheds heat. Acer and UGREEN's triple box use aluminium, VPFET uses metal, and Buerlaseul states 50 degrees C operation. Plastic boxes work but run warmer."
+    },
+    {
+      "q": "Which one would I buy first at this cap?",
+      "a": "For two computers on two monitors with a laptop in the mix, GREATHTEK, because it names EDID emulation. For four machines, UGREEN's four way box. For three monitors, UGREEN's triple box, and for a simple two computer desk, Buerlaseul. Only VPFET states a replacement period, so factor that in if the box will run daily for years."
     }
   ],
   "relatedGuides": [

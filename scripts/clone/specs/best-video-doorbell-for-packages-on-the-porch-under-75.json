@@ -12,7 +12,7 @@
     "That makes the detection feature the thing to read most carefully on a budget doorbell. The hardware cost of detecting a person is close to nothing, which is why nearly every unit claims it. The cost sits in the software and the cloud, and the maker decides whether to give it away or rent it. Two doorbells with identical lenses can differ completely in what they send to your phone.",
     "So this guide ranks on one question: what do you actually get for free. For each pick we say whether package detection exists at all, whether person detection is included or gated, and what is left if you never pay a monthly fee. A cheap doorbell with honest limits beats an attractive one that goes quiet after a free trial."
   ],
-  "expertTake": "At this cap, check what the doorbell does after the free trial ends. Package detection by name is rare, person detection is common, and live view is sometimes locked. Only the Wyze wired v2 names a package feature, and it needs doorbell wiring, so battery buyers must settle for person alerts. The Cookedixo, the Orbitell and the Lunelyx all lean on a cloud plan for the useful half. The Chamberlain sits highest in this pool, so it is the one to watch against the cap.",
+  "expertTake": "At this cap, check what the doorbell does after the free trial ends. Package detection by name is rare, person detection is common, and live view is sometimes locked. Only the Wyze wired v2 names a package feature, and it needs doorbell wiring, so battery buyers must settle for person alerts. The Cookedixo, the Orbitell and the Lunelyx all lean on a cloud plan for the useful half. The Chamberlain tops the pool on price tier, which makes it the one to watch against the cap.",
   "products": [
     {
       "asin": "B0C896D28H",
@@ -59,7 +59,7 @@
           "value": "Existing doorbell wiring required"
         }
       ],
-      "description": "Wyze is the only doorbell in this pool that puts a package feature in its title, which is why it leads a guide about free detection. The 2K wired v2 is billed as a package monitor, and it pairs that with continuous local recording to a microSD card, so a parcel is on the card even if no alert ever fired. For this question that is the strongest answer at the cap.\n\nWhat the record does not tell me is what the package monitor depends on. Whether it runs on the doorbell, on the app or on a paid plan is not stated, so I would treat the alert as something to confirm and the 24/7 card recording as the part you can rely on. The 2K sensor is called head-to-toe without an aspect ratio, which makes the vertical coverage a claim to test with a real parcel. Colour night vision with a starlight sensor keeps the step readable after dark.\n\nThe constraint is power: it needs existing doorbell wiring at 16 to 24 VAC with a 10 VA minimum, and a weak transformer browns it out in a way that looks like a Wi-Fi fault. There is no battery option, so it will not suit a renter or a house with no wiring. The card is sold separately, and without it you have a bell and a live view, nothing more.",
+      "description": "Wyze is the only doorbell in this pool that puts a package feature in its title, which is why it leads a guide about free detection. The 2K wired v2 is billed as a package monitor, and it pairs that with continuous local recording to a microSD card, so a parcel is on the card even if no alert ever fired. For this question that is the strongest answer at the cap.\n\nWyze never says what the package monitor depends on. Whether it runs on the doorbell, on the app or on a paid plan is not stated, so I would treat the alert as something to confirm and the 24/7 card recording as the part you can rely on. The 2K sensor is called head-to-toe without an aspect ratio, which makes the vertical coverage a claim to test with a real parcel. Colour night vision with a starlight sensor keeps the step readable after dark.\n\nThe constraint is power: it needs existing doorbell wiring at 16 to 24 VAC with a 10 VA minimum, and a weak transformer browns it out in a way that looks like a Wi-Fi fault. There is no battery option, so it will not suit a renter or a house with no wiring. The card is sold separately, and without it you have a bell and a live view, nothing more.",
       "bestFor": "A wired house that wants a named package feature and a full day of footage on its own card.",
       "pros": [
         "Only pick here that names a package feature in its own title",
@@ -124,7 +124,7 @@
           "value": "0.82 pounds"
         }
       ],
-      "description": "The myQ doorbell has the best picture here and the vaguest terms. It gives a 2K image through a 150 degree lens with colour night vision, and it can run on a battery or on wiring. The question for this guide is what detection it gives free, and the record only goes as far as real-time motion alerts and AI alerts that tell a recognised face from an unknown person.\n\nThose AI alerts carry an asterisk on the product page, which I read as a condition worth checking before you buy. It names no package detection, so any parcel awareness comes from you looking at a motion clip. That is a perfectly workable arrangement, as long as you do not expect an alert that says a box has arrived. Recharging is a detach and cable job, and at 0.82 pounds it is a solid housing that needs a firm mount.\n\nThe chime is separate if you stay on battery, since only a wired install rings an existing chime and otherwise you buy the myQ Wireless Chime. This is a good fit for a household already in the myQ app through a garage door opener, and a poor one for anyone who wants a stated package alert with nothing to pay for. The record gives no storage terms at all, which is the gap I would chase first.",
+      "description": "The myQ doorbell has the best picture here and the vaguest terms. It gives a 2K image through a 150 degree lens with colour night vision, and it can run on a battery or on wiring. The question for this guide is what detection it gives free, and Chamberlain only goes as far as real-time motion alerts and AI alerts that tell a recognised face from an unknown person.\n\nThose AI alerts carry an asterisk, which I read as a condition worth checking before you buy. It names no package detection, so any parcel awareness comes from you looking at a motion clip. That is a perfectly workable arrangement, as long as you do not expect an alert that says a box has arrived. Recharging is a detach and cable job, and at 0.82 pounds it is a solid housing that needs a firm mount.\n\nThe chime is separate if you stay on battery, since only a wired install rings an existing chime and otherwise you buy the myQ Wireless Chime. This is a good fit for a household already in the myQ app through a garage door opener, and a poor one for anyone who wants a stated package alert with nothing to pay for. No storage terms are published at all, which is the gap I would chase first.",
       "bestFor": "A myQ household that wants the sharpest picture here and will check motion clips by eye for parcels.",
       "pros": [
         "2K with colour night vision gives the cleanest image in this lineup",
@@ -189,7 +189,7 @@
           "value": "IP65"
         }
       ],
-      "description": "Blink answers the free detection question with a clear no. Person alerts need a compatible subscription, and the record names no package detection at all, so on a free account you get a live view and plain motion alerts. It is a well made wired doorbell, and for this guide it is also the clearest case of detection behind a plan.\n\nWhat it does well is the plumbing. The 2K head-to-toe view runs off existing doorbell wiring, so no battery is ever flat when a courier turns up, and the two-way audio uses noise cancellation that copes with wind. Colour night vision falls back to black and white in near darkness. The IP65 housing suits an exposed doorstep, and the record leaves out an aspect ratio, so the vertical claim is unproven.\n\nIndoor sound is its own gap, because the title says you need Alexa or a Blink Chime, sold separately, to hear a ring in the house. A household that owns neither will find the doorbell works and nobody hears it. Free person or package alerts are not on offer, so buy it only if you already pay for Blink and want the wired version.",
+      "description": "Blink answers the free detection question with a clear no. Person alerts need a compatible subscription, and Blink names no package detection at all, so on a free account you get a live view and plain motion alerts. It is a well made wired doorbell, and for this guide it is also the clearest case of detection behind a plan.\n\nWhat it does well is the plumbing. The 2K head-to-toe view runs off existing doorbell wiring, so no battery is ever flat when a courier turns up, and the two-way audio uses noise cancellation that copes with wind. Colour night vision falls back to black and white in near darkness. The IP65 housing suits an exposed doorstep, and no aspect ratio is published, so the vertical claim is unproven.\n\nIndoor sound is its own gap, because the title says you need Alexa or a Blink Chime, sold separately, to hear a ring in the house. A household that owns neither will find the doorbell works and nobody hears it. Free person or package alerts are not on offer, so buy it only if you already pay for Blink and want the wired version.",
       "bestFor": "A wired home already paying for Blink that wants the head-to-toe wired model.",
       "pros": [
         "Wired power means the doorbell is never flat when a courier arrives",
@@ -254,7 +254,7 @@
           "value": "0.38 pounds"
         }
       ],
-      "description": "Cookedixo hands you person alerts for free and then takes away the means to look at them. The record says live view and video playback require a subscription, so a human detection alert arrives and the doorbell shows you nothing. For a parcel porch that is a hard limit, because the point is to see the box.\n\nThe parts that work without paying are two-way audio, AI human detection and the alert itself. An indoor receiver ships in the box and more than one can pair with a single doorbell, which solves the ringing problem that costs money elsewhere. Pre-capture, where the clip begins at the moment of motion, belongs to cloud subscribers too. The sensor is 1080P with infrared night vision, a plain picture, and 2.4 GHz is the only band it joins.\n\nNo package detection is named, so the parcel question is answered by a plan or not at all. I would not buy it as a parcel camera, because the free tier gives you an alert and no picture. It makes sense as a bell for someone who only wants to know a person is there, and it fails the porch brief.",
+      "description": "Cookedixo hands you person alerts for free and then takes away the means to look at them. Cookedixo says live view and video playback require a subscription, so a human detection alert arrives and the doorbell shows you nothing. For a parcel porch that is a hard limit, because the point is to see the box.\n\nThe parts that work without paying are two-way audio, AI human detection and the alert itself. An indoor receiver ships in the box and more than one can pair with a single doorbell, which solves the ringing problem that costs money elsewhere. Pre-capture, where the clip begins at the moment of motion, belongs to cloud subscribers too. The sensor is 1080P with infrared night vision, a plain picture, and 2.4 GHz is the only band it joins.\n\nNo package detection is named, so the parcel question is answered by a plan or not at all. I would not buy it as a parcel camera, because the free tier gives you an alert and no picture. It makes sense as a bell for someone who only wants to know a person is there, and it fails the porch brief.",
       "bestFor": "A household that wants a person alert and a receiver and has no plan to review footage.",
       "pros": [
         "Indoor receiver in the box, and extras pair to the one doorbell",
@@ -319,17 +319,17 @@
           "value": "0.38 pounds"
         }
       ],
-      "description": "Orbitell is a cloud camera first, and it is honest about that in its description. The AI filters people from vehicles and animals, which is the useful free part, and the encrypted cloud is where recordings are meant to go. Pre-capture, the feature that catches the second before motion starts, is for cloud subscribers.\n\nThe record does not say what a free account keeps, which is the question this guide cares about. So I would treat the alerts as free and the history as a plan, and test that on day one by trying to open a clip without a subscription. Four infrared LEDs handle night, IP65 handles weather, and the unit weighs 0.38 pounds, light enough for a simple mount. The wide-angle view has no stated ratio or vertical figure.\n\nIt is the cheapest in this pool, which is exactly why it carries the most unstated terms. There is no package detection and no card slot in the record. This one suits a tenant who wants a person filter and is prepared to rent history, and it will not suit someone who wants the parcel footage to be theirs.",
+      "description": "Orbitell is a cloud camera first, and it is honest about that in its description. The AI filters people from vehicles and animals, which is the useful free part, and the encrypted cloud is where recordings are meant to go. Pre-capture, the feature that catches the second before motion starts, is for cloud subscribers.\n\nOrbitell does not say what a free account keeps, which is the question this guide cares about. So I would treat the alerts as free and the history as a plan, and test that on day one by trying to open a clip without a subscription. Four infrared LEDs handle night, IP65 handles weather, and the unit weighs 0.38 pounds, light enough for a simple mount. The wide-angle view has no stated ratio or vertical figure.\n\nIt is the cheapest in this pool, which is exactly why it carries the most unstated terms. There is no package detection and no card slot to be found. This one suits a tenant who wants a person filter and is prepared to rent history, and it will not suit someone who wants the parcel footage to be theirs.",
       "bestFor": "A tenant who wants a person filter at the lowest outlay and accepts renting clip history.",
       "pros": [
-        "Lowest outlay in this lineup for a person-filtered cloud camera",
+        "A person-filtered cloud camera for the smallest spend here",
         "AI separates people from vehicles and animals, trimming nuisance alerts",
         "IP65 housing and four infrared LEDs cover a wet, dark doorstep",
         "Light at 0.38 pounds, so a simple mount holds it flat on the frame"
       ],
       "cons": [
         "Free tier terms are not stated, so history may need a paid plan",
-        "No package detection and no card slot appear in the record",
+        "No package detection is named and no card slot is mentioned anywhere",
         "Wide-angle view has no stated ratio, so parcel coverage is a guess"
       ],
       "rank": 5,
@@ -384,7 +384,7 @@
           "value": "0.6 pounds"
         }
       ],
-      "description": "Lunelyx is the plainest pick here, and the plainness is useful. It claims AI that picks out humans from pets and vehicles, sends alerts for motion and rings, and offers an encrypted cloud as an optional purchase. Nothing in the record suggests the basic alerts are held back, which is the opposite of the Cookedixo.\n\nThe optional framing matters for this guide. The cloud is bought separately for replay and sharing, so without it you get notifications and two-way audio and, as far as the record goes, no stored history. I would not build a parcel routine on it. The 1080P sensor and night vision are an adequate picture of a visitor and a weak one of a label on a box, and no lens angle or aspect ratio is given.\n\nIt weighs 0.6 pounds and runs on 2.4 GHz only. No package detection is named. It suits someone who wants an alert and a conversation and nothing else, and it fails a porch that needs evidence of what was delivered and when.",
+      "description": "Lunelyx is the plainest pick here, and the plainness is useful. It claims AI that picks out humans from pets and vehicles, sends alerts for motion and rings, and offers an encrypted cloud as an optional purchase. Nothing suggests the basic alerts are held back, which is the opposite of the Cookedixo.\n\nThe optional framing matters for this guide. The cloud is bought separately for replay and sharing, so without it you get notifications and two-way audio and, as far as Lunelyx says, no stored history. I would not build a parcel routine on it. The 1080P sensor and night vision are an adequate picture of a visitor and a weak one of a label on a box, and no lens angle or aspect ratio is given.\n\nIt weighs 0.6 pounds and runs on 2.4 GHz only. No package detection is named. It suits someone who wants an alert and a conversation and nothing else, and it fails a porch that needs evidence of what was delivered and when.",
       "bestFor": "A household that wants a basic person alert and a talk-back bell and nothing more.",
       "pros": [
         "Basic alerts and two-way talk are not described as gated by a plan",
@@ -394,7 +394,7 @@
       ],
       "cons": [
         "No stored history without buying the optional cloud separately",
-        "No package detection, lens angle or aspect ratio appear in the record",
+        "No package detection, lens angle or aspect ratio is published anywhere",
         "1080P resolution makes labels on boxes hard to read in a clip"
       ],
       "rank": 6,
@@ -412,7 +412,7 @@
     },
     {
       "criterion": "Person detection that stays free",
-      "explanation": "Person filtering is the commonest feature and the most often gated. The Blink requires a subscription for it, the Cookedixo gives it free but locks live view, and the Orbitell and Lunelyx claim AI human detection with no stated plan. Read the sentence after the claim, because the condition lives there. Two cheap units with the same filter can feel completely different once a plan is the price of seeing the clip."
+      "explanation": "Person filtering is the commonest feature and the most often gated. The Blink requires a subscription for it, the Cookedixo gives it free but locks live view, and the Orbitell and Lunelyx claim AI human detection with no stated plan. The condition on a detection claim hides in whatever follows it, so read on past the headline. Two cheap units with the same filter can feel completely different once a plan is the price of seeing the clip."
     },
     {
       "criterion": "What a free account can still show",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "Free detection, named per pick",
-      "description": "We listed every detection claim and then asked whether the record ties it to a plan. Package detection scored only where it is named, which left the Wyze alone, and person detection scored higher when it is described as working with no subscription. A claim with no condition was scored below one that states its limits plainly."
+      "description": "We listed every detection claim and then asked whether the maker ties it to a plan. Package detection scored only where it is named, which left the Wyze alone, and person detection scored higher when it is described as working with no subscription. A claim with no condition was scored below one that states its limits plainly."
     },
     {
       "title": "What survives a lapsed plan",
@@ -442,7 +442,7 @@
     },
     {
       "title": "Lens and step coverage",
-      "description": "Parcel detection is only useful if the lens can see the ground, so each stated field of view and aspect ratio was checked. None of the six prints a vertical angle, which is why head-to-toe claims scored as claims. Where the record names a ratio, the score rose, and where it does not, the pick lost points for the gap."
+      "description": "Parcel detection is only useful if the lens can see the ground, so each stated field of view and aspect ratio was checked. None of the six prints a vertical angle, which is why head-to-toe claims scored as claims. Where a ratio is named, the score rose, and where it does not, the pick lost points for the gap."
     },
     {
       "title": "Hands-on judgement at the door",
@@ -550,7 +550,7 @@
         },
         {
           "label": "Terms unstated",
-          "text": "The Chamberlain gives no storage terms in the record. Treat it as a doorbell to test before the return window closes."
+          "text": "Chamberlain publishes no storage terms. Treat it as a doorbell to test before the return window closes."
         }
       ]
     },
@@ -619,7 +619,7 @@
   "specDecoder": [
     {
       "spec": "Package monitor",
-      "meaning": "A named feature on the Wyze wired v2, meant to flag a parcel in view. The record does not say what it needs, so confirm it before relying on it.",
+      "meaning": "A named feature on the Wyze wired v2, meant to flag a parcel in view. Wyze does not say what it needs, so confirm it before relying on it.",
       "watchFor": "A package feature that only works on a paid cloud tier."
     },
     {
@@ -683,7 +683,7 @@
   "faq": [
     {
       "q": "Which of these actually sends a package alert for free?",
-      "a": "Only the Wyze wired v2 names a package feature, and the record does not say what it needs. The Chamberlain, Blink, Cookedixo, Orbitell and Lunelyx name person or motion alerts only. For a guaranteed parcel alert at this cap, plan to test the feature before the return window closes."
+      "a": "Only the Wyze wired v2 names a package feature, and Wyze does not say what it needs. The Chamberlain, Blink, Cookedixo, Orbitell and Lunelyx name person or motion alerts only. For a guaranteed parcel alert at this cap, plan to test the feature before the return window closes."
     },
     {
       "q": "Is person detection the same as package detection?",
@@ -707,7 +707,7 @@
     },
     {
       "q": "What if the app stops being updated?",
-      "a": "The record for these six names no update window, so treat any promise of one as unproven. The Wyze is the safest of the group because it records to a card you own and keeps that footage whatever happens to the app. The Cookedixo and the Orbitell lean on a cloud for their useful half, which means a retired service takes the history with it. Buy accordingly."
+      "a": "None of these six names an update window, so treat any promise of one as unproven. The Wyze is the safest of the group because it records to a card you own and keeps that footage whatever happens to the app. The Cookedixo and the Orbitell lean on a cloud for their useful half, which means a retired service takes the history with it. Buy accordingly."
     }
   ],
   "relatedGuides": [

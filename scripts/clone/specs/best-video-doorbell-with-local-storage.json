@@ -59,7 +59,7 @@
           "value": "2.4 and 5 GHz"
         }
       ],
-      "description": "Reolink is the only doorbell here that offers four ways to keep a clip: an SD card up to 512GB, a Home Hub, a network recorder or an FTP server. That range is the whole point of the pick, because it lets you start with a card in the doorbell and move the footage off the door the day you worry about theft. The record says the local storage is encrypted, which matters for a card that anyone can pull out.\n\nThe 512GB ceiling is the largest in the lineup, and a card that size holds far more than the doorbell will ever record. The 1:1 sensor at 150 by 150 degrees puts the mat in frame, and free detection covers people, vehicles, animals and packages with up to 25 rich notifications a day. A battery claim of up to 10 months is a best case for a quiet door.\n\nWhat the record does not say is whether a card is included, and I would assume it is not. The hub is also a separate purchase, so the safer arrangement costs extra. Footage that can move to a safe place when it needs to is the draw, and Alexa is the thing it cannot do, since the record names only Google Assistant and IFTTT.",
+      "description": "Reolink is the only doorbell here that offers four ways to keep a clip: an SD card up to 512GB, a Home Hub, a network recorder or an FTP server. That range is the whole point of the pick, because it lets you start with a card in the doorbell and move the footage off the door the day you worry about theft. Reolink says the local storage is encrypted, which matters for a card that anyone can pull out.\n\nThe 512GB ceiling is the largest in the lineup, and a card that size holds far more than the doorbell will ever record. The 1:1 sensor at 150 by 150 degrees puts the mat in frame, and free detection covers people, vehicles, animals and packages with up to 25 rich notifications a day. A battery claim of up to 10 months is a best case for a quiet door.\n\nReolink never says whether a card is included, and I would assume it is not. The hub is also a separate purchase, so the safer arrangement costs extra. Footage that can move to a safe place when it needs to is the draw, and Alexa is the thing it cannot do, since Reolink names only Google Assistant and IFTTT.",
       "bestFor": "A household that wants a card now and the option to move footage onto a hub or NVR later.",
       "pros": [
         "Four storage routes, from an SD card to a hub, a recorder or FTP",
@@ -124,7 +124,7 @@
           "value": "2.05 pounds for the kit"
         }
       ],
-      "description": "The aosu solves the theft problem with architecture. The memory slot lives in the aosuBase Mini, a small indoor unit that also extends 2.4 GHz Wi-Fi and sounds a chime, so a stolen doorbell leaves the recordings on the shelf in your hall. Of all the arrangements here, a base station is the cleanest answer to the question this guide asks.\n\nThe card is sold separately and goes up to 256GB, so the doorbell stores nothing until you add one. The camera is 2K at 166 degrees with a 4:3 ratio, a frame with real vertical height that shows visitors head to toe and packages. AI human detection trims alerts, and the base does the job of a chime and a range extender in one box.\n\nThe cost is a second device to place near an outlet, and a kit that weighs 2.05 pounds in total. The record gives no retention figure and no battery runtime, so I would not promise a number of days. A theft that takes the doorbell but spares the footage is what it is built for, and a tenant who cannot spare a socket for the base should look elsewhere.",
+      "description": "The aosu solves the theft problem with architecture. The memory slot lives in the aosuBase Mini, a small indoor unit that also extends 2.4 GHz Wi-Fi and sounds a chime, so a stolen doorbell leaves the recordings on the shelf in your hall. Of all the arrangements here, a base station is the cleanest answer to the question this guide asks.\n\nThe card is sold separately and goes up to 256GB, so the doorbell stores nothing until you add one. The camera is 2K at 166 degrees with a 4:3 ratio, a frame with real vertical height that shows visitors head to toe and packages. AI human detection trims alerts, and the base does the job of a chime and a range extender in one box.\n\nThe cost is a second device to place near an outlet, and a kit that weighs 2.05 pounds in total. aosu publishes no retention figure and no battery runtime, so I would not promise a number of days. A theft that takes the doorbell but spares the footage is what it is built for, and a tenant who cannot spare a socket for the base should look elsewhere.",
       "bestFor": "A household that wants footage to survive the theft of the doorbell and an indoor chime as well.",
       "pros": [
         "Card sits in an indoor base, so a stolen doorbell takes no footage",
@@ -135,7 +135,7 @@
       "cons": [
         "Card is sold separately, so nothing records until you buy one",
         "The base needs a socket near the door, which a renter may lack",
-        "No retention figure or battery runtime is stated in the record"
+        "No retention figure or battery runtime is stated anywhere"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B09SFQ5V16?tag=electroguides-20",
@@ -189,7 +189,7 @@
           "value": "12 months, plus 6 more via the app"
         }
       ],
-      "description": "BOTSLAB pairs a solar doorbell with a local base station, which puts the recordings indoors like the aosu does, with a solar panel on top so the outdoor unit rarely needs attention. The record says recorded files can be stored locally on an SD card, which is not included. For a home with a sunny porch it is the lowest chore way to get footage into a box you own.\n\nThe cloud side is a one month trial of 7 day storage, after which a paid plan unlocks premium features and longer cloud history. That is a clear boundary: the local route is yours, and the cloud is a rental that you can ignore. Package, human and motion detection are named, and the 2K picture spans 180 degrees diagonal.\n\nThe record gives no card ceiling and no retention figure, which are the two numbers this guide cares about, so I would test the loop on your own card. A shaded porch starves the solar panel, and a diagonal angle is no promise of height. A sunny, exposed door is the setting that makes sense, while a covered porch or a buyer after a stated card limit gets little from it.",
+      "description": "BOTSLAB pairs a solar doorbell with a local base station, which puts the recordings indoors like the aosu does, with a solar panel on top so the outdoor unit rarely needs attention. BOTSLAB says recorded files can be stored locally on an SD card, which is not included. For a home with a sunny porch it is the lowest chore way to get footage into a box you own.\n\nThe cloud side is a one month trial of 7 day storage, after which a paid plan unlocks premium features and longer cloud history. That is a clear boundary: the local route is yours, and the cloud is a rental that you can ignore. Package, human and motion detection are named, and the 2K picture spans 180 degrees diagonal.\n\nBOTSLAB gives no card ceiling and no retention figure, which are the two numbers this guide cares about, so I would test the loop on your own card. A shaded porch starves the solar panel, and a diagonal angle is no promise of height. A sunny, exposed door is the setting that makes sense, while a covered porch or a buyer after a stated card limit gets little from it.",
       "bestFor": "A sunny porch where a solar doorbell and an indoor base station should cut the chores.",
       "pros": [
         "Base station keeps recordings indoors, so theft of the doorbell loses none",
@@ -254,7 +254,7 @@
           "value": "1.06 pounds"
         }
       ],
-      "description": "The eufy E340 is the plainest answer to the storage question: 8GB of eMMC flash built into the doorbell. There is no card to buy, no base to place and no account to renew, so footage starts accumulating the moment the unit is mounted. It is also the smallest ceiling in this guide, at eight gigabytes with no expansion described, and it is the one that leaves with the doorbell if the doorbell is stolen.\n\nThat trade is the point to weigh. The memory is guaranteed and it is bounded, and a dual camera unit writing 2K video from two lenses will fill 8GB faster than a single lens one. The record gives no retention period and no loop length, so I would not promise a number of days. The downward lens gives packages their own camera, and the quick-release battery swaps in seconds.\n\nIt can also run wired from a 16 to 24V supply, and it pairs with an existing mechanical chime. The sensible way to use it is as a no-fuss recorder for a house where theft of the doorbell is unlikely. A doorstep where it might be taken is the wrong place for it, and weeks of video on a card of your own is not on offer.",
+      "description": "The eufy E340 is the plainest answer to the storage question: 8GB of eMMC flash built into the doorbell. There is no card to buy, no base to place and no account to renew, so footage starts accumulating the moment the unit is mounted. It is also the smallest ceiling in this guide, at eight gigabytes with no expansion described, and it is the one that leaves with the doorbell if the doorbell is stolen.\n\nThat trade is the point to weigh. The memory is guaranteed and it is bounded, and a dual camera unit writing 2K video from two lenses will fill 8GB faster than a single lens one. No retention period or loop length is published, so I would not promise a number of days. The downward lens gives packages their own camera, and the quick-release battery swaps in seconds.\n\nIt can also run wired from a 16 to 24V supply, and it pairs with an existing mechanical chime. The sensible way to use it is as a no-fuss recorder for a house where theft of the doorbell is unlikely. A doorstep where it might be taken is the wrong place for it, and weeks of video on a card of your own is not on offer.",
       "bestFor": "A household that wants storage with no purchase and no setup and is not worried about theft.",
       "pros": [
         "8GB of built-in memory records from the first day with no card at all",
@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Encryption and who can pull the card",
-      "explanation": "A card that can be pulled can be read unless it is protected. The Reolink says its local storage is encrypted, while the records for the Andyssey, the aosu and the Bvavo say nothing about encryption on the card. Cloud features, such as BOTSLAB's trial, are separately encrypted by their makers. Only 1 of the 6 says so, which makes the Reolink the one to choose if the card holds footage of your family and sits in an exposed housing."
+      "explanation": "A card that can be pulled can be read unless it is protected. The Reolink says its local storage is encrypted, while Andyssey, aosu and Bvavo say nothing about encryption on the card. Cloud features, such as BOTSLAB's trial, are separately encrypted by their makers. Only 1 of the 6 says so, which makes the Reolink the one to choose if the card holds footage of your family and sits in an exposed housing."
     },
     {
       "criterion": "What the cloud adds and costs",
@@ -703,7 +703,7 @@
     },
     {
       "q": "Is local storage encrypted?",
-      "a": "Only the Reolink says so. Its record states encrypted local storage, which matters because a card can be pulled by anyone with access. The Andyssey, the aosu and the Bvavo give no word on card encryption in their records. If privacy matters, favour the one that says it."
+      "a": "Only the Reolink says so. Reolink states encrypted local storage, which matters because a card can be pulled by anyone with access. The Andyssey, the aosu and the Bvavo give no word on card encryption in their records. If privacy matters, favour the one that says it."
     },
     {
       "q": "Does local storage protect me if the company disappears?",

@@ -10,9 +10,9 @@
   "introParagraphs": [
     "The number on the shelf at this level is the start of the bill, not the end. A doorbell that costs very little to buy can need a memory card, a chime, a charger, a plan and sometimes a transformer before it does the job a house expects of a doorbell. Every one of those is a separate purchase, and none of them appears in the headline figure that brought you to the page.",
     "That makes the useful question at this cap an unusual one. Not which doorbell is best, but what is genuinely in the box, and what you will have to add. A card is almost never included. A chime usually is not. The charging cable is sometimes missing. A plan is optional until you want the feature that made you buy. Add those up and a cheap doorbell can finish well above a dearer one that includes them.",
-    "So this guide is organised around the real total. For each pick we say what the record lists as included, what it says nothing about and what you should assume you are buying separately. It is a plainer kind of ranking than a feature list, and it is the one that stops a cheap purchase turning into an expensive disappointment."
+    "So this guide is organised around the real total. For each pick we say what is listed as included, what goes unmentioned and what you should assume you are buying separately. It is a plainer kind of ranking than a feature list, and it is the one that stops a cheap purchase turning into an expensive disappointment."
   ],
-  "expertTake": "List the parts a working doorbell needs: the doorbell, a way to ring indoors, somewhere to store clips and power. Then mark which of them each pick supplies. At this cap a card is never in the box and a chime rarely is, so the cheapest doorbell is seldom the cheapest outcome. Where the record is silent about contents, assume the part is missing. The Blink and the BOIFUN sit highest in this pool, so they are the two most likely to drift above the cap.",
+  "expertTake": "List the parts a working doorbell needs: the doorbell, a way to ring indoors, somewhere to store clips and power. Then mark which of them each pick supplies. At this cap a card is never in the box and a chime rarely is, so the cheapest doorbell is seldom the cheapest outcome. Where contents go unmentioned, assume the part is missing. The Blink and the BOIFUN sit highest in this pool, so they are the two most likely to drift above the cap.",
   "products": [
     {
       "asin": "B0CZLFJKYB",
@@ -59,7 +59,7 @@
           "value": "0.5 pounds"
         }
       ],
-      "description": "BOIFUN is the pick whose terms are stated most fully, and that is what a guide about the real total needs. The record says a microSD card up to 128GB is not included, names a 2 year warranty with 30 day free returns, and says essential features such as alerts, two-way audio and human detection need no subscription. A stated gap is easier to price than a silent one.\n\nWhat the box does not list is a chime, so the first ring is on your phone unless you add an indoor ringer. The record also notes you should save the app account details before reinstalling, which is a small reminder that this is an app-first doorbell. The battery is claimed at up to 60 days at 30 ten second activations, a figure you can divide, and the no-drill setup spares the fixings.\n\nThe real total is the doorbell plus a card, with a chime on top if the house needs one. It joins 2.4 GHz only, and optional cloud storage is a paid plan. A buyer who wants the clearest terms at the cap is served well, and a chime in the box or a 5 GHz connection is where it falls short.",
+      "description": "BOIFUN is the pick whose terms are stated most fully, and that is what a guide about the real total needs. BOIFUN says a microSD card up to 128GB is not included, names a 2 year warranty with 30 day free returns, and says essential features such as alerts, two-way audio and human detection need no subscription. A stated gap is easier to price than a silent one.\n\nWhat the box does not list is a chime, so the first ring is on your phone unless you add an indoor ringer. BOIFUN also notes you should save the app account details before reinstalling, which is a small reminder that this is an app-first doorbell. The battery is claimed at up to 60 days at 30 ten second activations, a figure you can divide, and the no-drill setup spares the fixings.\n\nThe real total is the doorbell plus a card, with a chime on top if the house needs one. It joins 2.4 GHz only, and optional cloud storage is a paid plan. A buyer who wants the clearest terms at the cap is served well, and a chime in the box or a 5 GHz connection is where it falls short.",
       "bestFor": "A buyer who wants the clearest terms at the cap and will add a card and a chime themselves.",
       "pros": [
         "States the card is not included, the warranty and the 30 day returns",
@@ -69,7 +69,7 @@
       ],
       "cons": [
         "No chime is listed, so the first ring arrives only on a phone",
-        "No microSD card in the box, so recording costs extra on day one",
+        "No microSD card in the box, so you buy one before anything records",
         "Runs on 2.4 GHz Wi-Fi only, with optional paid cloud on top"
       ],
       "rank": 1,
@@ -124,7 +124,7 @@
           "value": "2.4 GHz only"
         }
       ],
-      "description": "VanaOrbi says what the free tier is: without a cloud subscription, two-way audio, human detection and real-time notifications remain available. It also says what you give up, since live view, saving and replaying clips sit behind the cloud plan. That is as honest a sentence as this cap produces, and it makes the real total easy to work out.\n\nThe real total here is the doorbell plus a plan if you ever want to see a clip, because no local storage is stated and no chime is listed. Four infrared LEDs handle night and the AI filters people from other motion. The record gives no battery runtime and no weight, so those two numbers are for you to find out.\n\nIt is a doorbell for someone who wants to be told that a person is at the door and has no interest in reviewing footage. Stored clips are beyond it because no card slot is named, and so is a chime in the box. The 2.4 GHz band is the only one it joins.",
+      "description": "VanaOrbi says what the free tier is: without a cloud subscription, two-way audio, human detection and real-time notifications remain available. It also says what you give up, since live view, saving and replaying clips sit behind the cloud plan. That is as honest a sentence as this cap produces, and it makes the real total easy to work out.\n\nThe real total here is the doorbell plus a plan if you ever want to see a clip, because no local storage is stated and no chime is listed. Four infrared LEDs handle night and the AI filters people from other motion. No battery runtime or weight is published, so those two numbers are for you to find out.\n\nIt is a doorbell for someone who wants to be told that a person is at the door and has no interest in reviewing footage. Stored clips are beyond it because no card slot is named, and so is a chime in the box. The 2.4 GHz band is the only one it joins.",
       "bestFor": "A buyer who wants to be told that a person is at the door and will never replay footage.",
       "pros": [
         "Says plainly that alerts, talk and human detection work with no plan",
@@ -134,7 +134,7 @@
       ],
       "cons": [
         "Live view, saving and replay all need a cloud subscription",
-        "No local storage, chime, runtime or weight is stated in the record",
+        "No local storage, chime, runtime or weight is stated anywhere",
         "2.4 GHz only, so a 5 GHz only network will not pair at all"
       ],
       "rank": 2,
@@ -192,14 +192,14 @@
       "description": "SearByte offers the plainest bundle here and names a 3 day free trial of encrypted cloud storage as its only extra. After day three, saving clips needs a plan, and no local option is stated. That makes the real total the doorbell plus a monthly fee if you want any history, which is the kind of arithmetic that this cap invites people to skip.\n\nThere is no chime listed, no card slot named and no battery runtime, so the box is the doorbell and little else. The lens is 120 degrees, narrow for a wide porch, and the picture is 1080P. AI human detection and real-time notifications arrive on both a motion event and a button press, and the unit weighs 0.6 pounds.\n\nIt is a fair choice for a short lease where you want an alert and nothing else, and a poor one for anyone planning to keep clips. If you add a chime, the total climbs past the headline with no extra capability to show for it. The BOIFUN costs a little more in effort and states more of what you get.",
       "bestFor": "A short lease where a person alert is all that is needed and nothing will be kept.",
       "pros": [
-        "Lowest outlay in this lineup for a camera with two-way talk",
+        "Cheapest way into this lineup to get a camera with two-way talk",
         "AI human detection and real-time alerts arrive on motion and on a press",
         "Encrypted cloud trial lets you test clip history before paying",
         "Light at 0.6 pounds, so a simple fixing holds it on the frame"
       ],
       "cons": [
         "Free trial lasts 3 days, after which clip storage needs a plan",
-        "No chime, card slot or battery runtime is named in the record",
+        "No chime, card slot or battery runtime is named anywhere",
         "120 degrees is the narrowest lens here, so porch edges are cropped"
       ],
       "rank": 3,
@@ -254,7 +254,7 @@
           "value": "0.38 pounds"
         }
       ],
-      "description": "Orbitell sits on the lower rung of this pool, and its record is a good example of a cheap doorbell whose real total is unclear. The AI filters people from vehicles and animals, pre-capture is for cloud subscribers only, and the cloud is encrypted. What the record leaves out is any word on a card, a chime or what a free account keeps.\n\nIf I had to guess, the free tier is alerts and live moments, and the history is the plan. That is a guess, and I would confirm it on day one by trying to open yesterday's clip on a free account, with the return window still open behind you. Four infrared LEDs handle night, IP65 handles weather, and the 0.38 pound body is the lightest here. The wide-angle view comes with no stated angle.\n\nThe real total is the doorbell plus whatever the cloud costs and whatever chime you choose to buy. It suits a tenant who will test the free tier and return it if the history is locked. A card slot or a chime cannot be assumed, since neither is named.",
+      "description": "Orbitell sits on the lower rung of this pool, and it is a good example of a cheap doorbell whose real total is unclear. The AI filters people from vehicles and animals, pre-capture is for cloud subscribers only, and the cloud is encrypted. Orbitell leaves out any word on a card, a chime or what a free account keeps.\n\nIf I had to guess, the free tier is alerts and live moments, and the history is the plan. That is a guess, and I would confirm it on day one by trying to open yesterday's clip on a free account, with the return window still open behind you. Four infrared LEDs handle night, IP65 handles weather, and the 0.38 pound body is the lightest here. The wide-angle view comes with no stated angle.\n\nThe real total is the doorbell plus whatever the cloud costs and whatever chime you choose to buy. It suits a tenant who will test the free tier and return it if the history is locked. A card slot or a chime cannot be assumed, since neither is named.",
       "bestFor": "A tenant who will test the free tier on day one and return it if the history is locked.",
       "pros": [
         "Lightest unit here at 0.38 pounds, so a simple mount holds it",
@@ -384,7 +384,7 @@
           "value": "Two-way with noise cancellation"
         }
       ],
-      "description": "The Blink Wired 2K+ is the pick whose title announces its own gaps: in-home alerts need Alexa or a Blink Chime, sold separately. That makes the real total the doorbell, a chime and probably a plan, and it sits highest in the pool, so it is the one most likely to drift above the cap. Of the six it is the only one that needs existing doorbell wiring.\n\nWhat you get for that outlay is the best picture here, with a head-to-toe 2K view, noise cancelling audio and continuous power, so the battery question vanishes. Without a Blink plan the person filter is off, which leaves live view and plain motion pings on a free account. No card slot or local storage is named.\n\nA house with no wiring cannot use it at all, and a house with wiring still needs the chime. It suits someone who already owns Blink speakers or a Blink Chime and has the wiring to hand, and it does not suit a renter or anyone wanting the cheapest working total. For them, the Lunelyx and the BOIFUN give more of the box for less.",
+      "description": "The Blink Wired 2K+ is the pick whose title announces its own gaps: in-home alerts need Alexa or a Blink Chime, sold separately. That makes the real total the doorbell, a chime and probably a plan, and as the top rung of the pool it is the likeliest to drift above the cap. Of the six it is the only one that needs existing doorbell wiring.\n\nWhat you get for that outlay is the best picture here, with a head-to-toe 2K view, noise cancelling audio and continuous power, so the battery question vanishes. Without a Blink plan the person filter is off, which leaves live view and plain motion pings on a free account. No card slot or local storage is named.\n\nA house with no wiring cannot use it at all, and a house with wiring still needs the chime. It suits someone who already owns Blink speakers or a Blink Chime and has the wiring to hand, and it does not suit a renter or anyone wanting the cheapest working total. For them, the Lunelyx and the BOIFUN give more of the box for less.",
       "bestFor": "A wired house already holding Blink devices and a chime that wants the sharpest picture at the cap.",
       "pros": [
         "2K head-to-toe view is the sharpest picture in this lineup",
@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Power and the charger",
-      "explanation": "A battery doorbell needs charging, and the record rarely says how. The BOIFUN quotes up to 60 days at 30 activations a day, the Blink needs no battery at all because it is wired, and the other four state no runtime. A charging cable is not mentioned for any of them. Assume the cable is yours to find, and assume a busy door will charge sooner than a quiet one. The Blink escapes the whole question by being wired, which is the one cost it saves."
+      "explanation": "A battery doorbell needs charging, and makers rarely say how. The BOIFUN quotes up to 60 days at 30 activations a day, the Blink needs no battery at all because it is wired, and the other four state no runtime. A charging cable is not mentioned for any of them. Assume the cable is yours to find, and assume a busy door will charge sooner than a quiet one. The Blink escapes the whole question by being wired, which is the one cost it saves."
     },
     {
       "criterion": "Wi-Fi band and the router",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Warranty and returns",
-      "explanation": "At this cap the safety net is the return window. The BOIFUN states a 2 year warranty and 30 day free returns, which is the only stated safety net among the six. The others state none in the record. A warranty covers hardware and not software, and a return window is what lets you test a free tier. Prefer the pick that states both, since a cheap doorbell with no stated terms is a gamble. A 30 day window is also long enough to test a free tier, a chime and a card, and that testing is the main reason to read the terms."
+      "explanation": "At this cap the safety net is the return window. The BOIFUN states a 2 year warranty and 30 day free returns, which is the only stated safety net among the six. The others state none. A warranty covers hardware and not software, and a return window is what lets you test a free tier. Prefer the pick that states both, since a cheap doorbell with no stated terms is a gamble. A 30 day window is also long enough to test a free tier, a chime and a card, and that testing is the main reason to read the terms."
     }
   ],
   "howWeEvaluated": [
@@ -438,7 +438,7 @@
     },
     {
       "title": "The real total",
-      "description": "For every pick we added a card, a chime and a plan where the record implies them, and noted how far the total drifts above the headline. We evaluated each model on that total, not on the price on the shelf, which is why the cheapest unit does not always rank first."
+      "description": "For every pick we added a card, a chime and a plan where the box implies them, and noted how far the total drifts above the headline. We evaluated each model on that total, not on the price on the shelf, which is why the cheapest unit does not always rank first."
     },
     {
       "title": "Terms stated against terms hidden",
@@ -491,7 +491,7 @@
           ]
         ]
       },
-      "note": "The Orbitell fits none of these rows, because its record states the least about what a free account keeps."
+      "note": "The Orbitell fits none of these rows, because Orbitell states the least about what a free account keeps."
     },
     {
       "subheading": "Match the gap to its cause",
@@ -530,7 +530,7 @@
           ]
         ]
       },
-      "note": "The Orbitell fits the third row too, since its free tier is the one the record leaves unstated."
+      "note": "The Orbitell fits the third row too, since its free tier is the one Orbitell leaves unstated."
     },
     {
       "subheading": "Card, cloud or neither",

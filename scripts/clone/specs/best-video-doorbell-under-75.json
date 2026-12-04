@@ -12,7 +12,7 @@
     "There are three ways a doorbell can decide. A passive infrared sensor reads heat, so it ignores rain and shadows and reacts to warm bodies, but it can miss a person behind glass. A pixel based system watches the picture for change, so it catches anything but also fires on headlights, swaying branches and a spider on the lens. Radar reads motion directly and is the rarest of the three at this level.",
     "The awkward fact is that almost no product page at this level tells you which method it uses. What you can read is the filter that sits on top: whether an AI step separates people from cars, and whether that step is free. This guide ranks six doorbells on exactly that, because the detection is what decides whether you keep the notifications switched on."
   ],
-  "expertTake": "Assume a budget doorbell uses simple motion detection unless the page names a sensor, and judge it on the filter that sits on top. A person filter that is free is worth more than a sharper picture, because a doorbell you mute is a doorbell that does nothing. The Wyze is the only pick here that names person, vehicle and package monitoring, and the Winnes is the only one with no detection at all. The Winnes and the Ring Like-New sit highest in this pool, so they are the two most likely to drift above the cap.",
+  "expertTake": "Assume a budget doorbell uses simple motion detection unless the page names a sensor, and judge it on the filter that sits on top. A person filter that is free is worth more than a sharper picture, because a doorbell you mute is a doorbell that does nothing. The Wyze is the only pick here that names person, vehicle and package monitoring, and the Winnes is the only one with no detection at all. The Winnes and the Ring Like-New occupy the top rung of the pool, which makes them the likeliest to drift above the cap.",
   "products": [
     {
       "asin": "B0FNMBRJ54",
@@ -59,7 +59,7 @@
           "value": "0.8 pounds"
         }
       ],
-      "description": "Wyze is the only doorbell here that names what it detects: person, vehicle and package. A list with three named categories means the filter has more than one job, so a passing car is a vehicle event and not a person, and that separation is what cuts the three in the morning ping. The record does not say whether the sensor is PIR or pixel based, so the method stays unknown.\n\nThe notifications are phrased as visitor and package delivery alerts, and a voice deterrent can tell a visitor they are being recorded. Storage is a microSD card up to 256GB you buy, with Cam Plus giving 14 days of cloud history. The 1:1 frame at 150 by 150 degrees shows the mat, and the battery is claimed at up to 6 months.\n\nThe record does not say which of these detection types need Cam Plus, which is the question I would answer before relying on package alerts. I would test the sensitivity for a week and tune it, since a named list does not guarantee a quiet night. A stated sensor type is not on offer, and the card is not in the box.",
+      "description": "Wyze is the only doorbell here that names what it detects: person, vehicle and package. A list with three named categories means the filter has more than one job, so a passing car is a vehicle event and not a person, and that separation is what cuts the three in the morning ping. Wyze does not say whether the sensor is PIR or pixel based, so the method stays unknown.\n\nThe notifications are phrased as visitor and package delivery alerts, and a voice deterrent can tell a visitor they are being recorded. Storage is a microSD card up to 256GB you buy, with Cam Plus giving 14 days of cloud history. The 1:1 frame at 150 by 150 degrees shows the mat, and the battery is claimed at up to 6 months.\n\nWyze does not say which of these detection types need Cam Plus, which is the question I would answer before relying on package alerts. I would test the sensitivity for a week and tune it, since a named list does not guarantee a quiet night. A stated sensor type is not on offer, and the card is not in the box.",
       "bestFor": "A household that wants named person, vehicle and package filters on a battery doorbell.",
       "pros": [
         "Names person, vehicle and package, so a passing car is a separate event",
@@ -69,7 +69,7 @@
       ],
       "cons": [
         "Sensor method is not stated, so false alerts depend on how it fires",
-        "The record does not say which detection types need a Cam Plus plan",
+        "Which detection types need a Cam Plus plan is never stated",
         "No card in the box, so nothing records locally until you buy one"
       ],
       "rank": 1,
@@ -124,7 +124,7 @@
           "value": "0.39 pounds"
         }
       ],
-      "description": "Ring gives you motion alerts for free and keeps the intelligent filter behind a subscription. The record says notifications that tell you if a person or package is at the door need a plan, so a free account hears every trigger. That is the least favourable arrangement for the three in the morning problem: the doorbell fires on anything, and the cure is rented.\n\nThe unit is refurbished, tested and certified, with the same limited warranty as new, and it brings 66 percent more vertical coverage than the earlier version, so the frame is taller. The sealed battery charges by USB-C with the cable in the box, and the unit weighs 0.39 pounds. The record does not say how motion is sensed.\n\nWith a Ring Protect plan the filter is the best in the app, and without one it is basic. Paying for the plan and wanting the Ring app at a lower outlay is the case for it, and person filtering for free is not. The false alert risk is real until the plan is switched on.",
+      "description": "Ring gives you motion alerts for free and keeps the intelligent filter behind a subscription. Ring says notifications that tell you if a person or package is at the door need a plan, so a free account hears every trigger. That is the least favourable arrangement for the three in the morning problem: the doorbell fires on anything, and the cure is rented.\n\nThe unit is refurbished, tested and certified, with the same limited warranty as new, and it brings 66 percent more vertical coverage than the earlier version, so the frame is taller. The sealed battery charges by USB-C with the cable in the box, and the unit weighs 0.39 pounds. How motion is sensed goes unstated.\n\nWith a Ring Protect plan the filter is the best in the app, and without one it is basic. Paying for the plan and wanting the Ring app at a lower outlay is the case for it, and person filtering for free is not. The false alert risk is real until the plan is switched on.",
       "bestFor": "A household that will pay for Ring Protect and wants a taller frame at a lower outlay.",
       "pros": [
         "With a plan, person and package alerts replace blind motion pings",
@@ -189,7 +189,7 @@
           "value": "0.38 pounds"
         }
       ],
-      "description": "Orbitell describes its filter plainly: AI that separates people from vehicles and animals. That is the layer that removes the moth and the passing car, and it is the reason this cheap unit is credible on the three in the morning question. The record does not say whether the AI is free, so I would check on a free account before trusting it.\n\nUnder the filter the trigger method is not stated, so a pixel based trigger would still wake the radio and spend battery on every shadow before the AI throws the clip away. Pre-capture, the second before motion starts, is for cloud subscribers only. The camera is 1080p with four infrared LEDs, IP65 and 0.38 pounds.\n\nStorage is an encrypted cloud and there is no card slot named, so false alerts are not the only thing a free account lacks. It suits a tenant who wants the filter at the lowest outlay and will test it for a week. The sensor type and a history that is yours are both left unstated.",
+      "description": "Orbitell describes its filter plainly: AI that separates people from vehicles and animals. That is the layer that removes the moth and the passing car, and it is the reason this cheap unit is credible on the three in the morning question. Orbitell does not say whether the AI is free, so I would check on a free account before trusting it.\n\nUnder the filter the trigger method is not stated, so a pixel based trigger would still wake the radio and spend battery on every shadow before the AI throws the clip away. Pre-capture, the second before motion starts, is for cloud subscribers only. The camera is 1080p with four infrared LEDs, IP65 and 0.38 pounds.\n\nStorage is an encrypted cloud and there is no card slot named, so false alerts are not the only thing a free account lacks. It suits a tenant who wants the filter at the lowest outlay and will test it for a week. The sensor type and a history that is yours are both left unstated.",
       "bestFor": "A tenant who wants an AI person filter at the lowest outlay and will test it for a week.",
       "pros": [
         "AI separates people from vehicles and animals, trimming nuisance alerts",
@@ -198,7 +198,7 @@
         "Encrypted cloud protects clips that you choose to store"
       ],
       "cons": [
-        "Whether the AI filter is free is not stated in the record",
+        "Whether the AI filter is free is not stated anywhere in the pitch",
         "Sensor method is unnamed, so battery use per false trigger is unknown",
         "No card slot is named, so history depends on the cloud alone"
       ],
@@ -254,7 +254,7 @@
           "value": "0.6 pounds"
         }
       ],
-      "description": "Lunelyx is the clearest case of a free filter in this guide. The record describes AI that distinguishes humans from pets and vehicles, sends alerts for motion and rings, and treats the cloud as an optional purchase, so the detection is not described as gated. A filter that is simply there is what a tired household wants at three in the morning.\n\nThe record gives no sensor type, no sensitivity setting and no activity zones, which are the controls that tune a noisy doorbell. Without them, a doorbell that fires on a branch has no remedy other than muting it. Two-way audio is real time, the picture is 1080P, and the weight is 0.6 pounds.\n\nThere is no local storage stated, so alerts are the whole product unless you buy the optional cloud. A person alert and a talk-back with nothing else is the offer, and zone tuning or proof of what happened is beyond it. For a quiet cul de sac it is enough.",
+      "description": "Lunelyx is the clearest case of a free filter in this guide. Lunelyx describes AI that distinguishes humans from pets and vehicles, sends alerts for motion and rings, and treats the cloud as an optional purchase, so the detection is not described as gated. A filter that is simply there is what a tired household wants at three in the morning.\n\nNo sensor type, no sensitivity setting and no activity zones are published, which are the controls that tune a noisy doorbell. Without them, a doorbell that fires on a branch has no remedy other than muting it. Two-way audio is real time, the picture is 1080P, and the weight is 0.6 pounds.\n\nThere is no local storage stated, so alerts are the whole product unless you buy the optional cloud. A person alert and a talk-back with nothing else is the offer, and zone tuning or proof of what happened is beyond it. For a quiet cul de sac it is enough.",
       "bestFor": "A household that wants a free person filter and no frills on a quiet street.",
       "pros": [
         "AI human detection is described as working with no plan behind it",
@@ -319,7 +319,7 @@
           "value": "0.6 pounds"
         }
       ],
-      "description": "SearByte makes the same promise as the Lunelyx, AI human detection, and attaches a 3 day free trial of encrypted cloud to it. The notification arrives as real time alerts on motion or a press, and the filter is the part meant to keep the moth out. As with the others, the record names no sensor type and no zone controls.\n\nThe 120 degree view is the narrowest in the group, so a visitor at the edge of a wide porch may never wake the doorbell at all. That is a quieter kind of false negative, and it matters as much as the three in the morning ping. The picture is 1080P and the unit weighs 0.6 pounds.\n\nAfter the trial, clip storage needs a plan, and no local option is stated, so the alerts are all that remains. A short lease and a low outlay suit it, while tuning a noisy doorbell and keeping the footage do not. The Wyze costs more and adds a card slot and named categories.",
+      "description": "SearByte makes the same promise as the Lunelyx, AI human detection, and attaches a 3 day free trial of encrypted cloud to it. The notification arrives as real time alerts on motion or a press, and the filter is the part meant to keep the moth out. As with the others, SearByte names no sensor type and no zone controls.\n\nThe 120 degree view is the narrowest in the group, so a visitor at the edge of a wide porch may never wake the doorbell at all. That is a quieter kind of false negative, and it matters as much as the three in the morning ping. The picture is 1080P and the unit weighs 0.6 pounds.\n\nAfter the trial, clip storage needs a plan, and no local option is stated, so the alerts are all that remains. A short lease and a low outlay suit it, while tuning a noisy doorbell and keeping the footage do not. The Wyze costs more and adds a card slot and named categories.",
       "bestFor": "A short lease where a low outlay and a basic person alert are all that is needed.",
       "pros": [
         "Lowest outlay in this lineup for an AI person filter and two-way talk",
@@ -330,7 +330,7 @@
       "cons": [
         "120 degrees is the narrowest here, so the edge of a porch may be missed",
         "Free trial lasts 3 days, after which clips need a paid plan",
-        "No local storage or zone controls are named in the record"
+        "No local storage or zone controls are named anywhere for tuning"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0FX4FVMB5?tag=electroguides-20",
@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Controls for tuning a noisy door",
-      "explanation": "A good filter can still be too sensitive for a busy street. Activity zones and a sensitivity dial are the cure, and the records here name none for the Lunelyx, the Orbitell or the SearByte. The Wyze and the Ring offer more in their apps, though the records do not list the controls, and 3 of the 6 name none at all. Without them, the only remedy for a branch that keeps firing is to mute the doorbell. A muted doorbell is the worst outcome, since it keeps the cost and drops the protection, so test the sensitivity before you commit to a keeper."
+      "explanation": "A good filter can still be too sensitive for a busy street. Activity zones and a sensitivity dial are the cure, and Lunelyx, Orbitell and SearByte name none. The Wyze and the Ring offer more in their apps, though neither lists the controls, and 3 of the 6 name none at all. Without them, the only remedy for a branch that keeps firing is to mute the doorbell. A muted doorbell is the worst outcome, since it keeps the cost and drops the protection, so test the sensitivity before you commit to a keeper."
     },
     {
       "criterion": "What a wake costs the battery",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "Detection method, as far as stated",
-      "description": "We looked for the sensor behind each motion alert and found none stated for the six, so the guide ranks on the filter above it instead. A named list of categories scored above a bare AI claim, and a claim with no stated plan scored above one behind a subscription. We never filled in a sensor type that the record omits."
+      "description": "We looked for the sensor behind each motion alert and found none stated for the six, so the guide ranks on the filter above it instead. A named list of categories scored above a bare AI claim, and a claim with no stated plan scored above one behind a subscription. We never filled in a sensor type that a maker omits."
     },
     {
       "title": "Free against rented filtering",
@@ -538,7 +538,7 @@
       "cards": [
         {
           "label": "Named and local",
-          "text": "The Wyze names person, vehicle and package. The record does not say which need Cam Plus, so test the free tier before trusting it."
+          "text": "The Wyze names person, vehicle and package. Wyze does not say which need Cam Plus, so test the free tier before trusting it."
         },
         {
           "label": "Described as free",
@@ -699,7 +699,7 @@
     },
     {
       "q": "Will a wider lens cause more false alerts?",
-      "a": "It can. A wider field of view takes in more of the street and more of the passing traffic. The Wyze's 150 by 150 degrees and the Winnes's 170 degrees see more than the SearByte's 120. Activity zones are the usual cure, and the records here name none for the cheaper units."
+      "a": "It can. A wider field of view takes in more of the street and more of the passing traffic. The Wyze's 150 by 150 degrees and the Winnes's 170 degrees see more than the SearByte's 120. Activity zones are the usual cure, and none of the cheaper units names any."
     },
     {
       "q": "Do I need a subscription for detection?",
@@ -707,7 +707,7 @@
     },
     {
       "q": "Will cheaper doorbells lose their features over time?",
-      "a": "The risk is real and the record states no window to measure it. A doorbell that records to a card, like the Wyze, holds its value if the app fades, while a cloud-first unit such as the Orbitell loses its history first. The refurbished Ring has the same limited warranty as new, which covers hardware and not software."
+      "a": "The risk is real and no maker states a window to measure it, which is why I weight local storage so heavily in this guide. A doorbell that records to a card, like the Wyze, holds its value if the app fades, while a cloud-first unit such as the Orbitell loses its history first. The refurbished Ring has the same limited warranty as new, which covers hardware and not software."
     }
   ],
   "relatedGuides": [

@@ -124,7 +124,7 @@
           "value": "0.6 pounds"
         }
       ],
-      "description": "Ring's 4K Elite is the only pick here that takes power over a network cable, and that changes what continuous power means. Native power over Ethernet runs power and data down one line, so the doorbell is not exposed to a weak transformer and the video is not exposed to a weak Wi-Fi signal. The record states consistent 4K quality without drops or buffering as the aim.\n\nRetinal 4K and up to 10x enhanced zoom give the most detail in this lineup, and 3D Motion Detection tailors alerts. Colour night vision holds true colour until darkness forces black and white. It can also act as an intercom for a gated entry, with remote gate access from the Ring app, which is a use no other pick here covers.\n\nVideo Descriptions need a compatible Ring subscription and are not available in Illinois, and scrolling back in time needs a plan too. The weight is 0.6 pounds, and a network cable has to reach the door. It is the pick for a new build or a house where a cable can be run, and a poor one for anyone relying on existing two wire doorbell wiring, since this model is built around Ethernet.",
+      "description": "Ring's 4K Elite is the only pick here that takes power over a network cable, and that changes what continuous power means. Native power over Ethernet runs power and data down one line, so the doorbell is not exposed to a weak transformer and the video is not exposed to a weak Wi-Fi signal. Consistent 4K quality without drops or buffering is what Ring states as the aim.\n\nRetinal 4K and up to 10x enhanced zoom give the most detail in this lineup, and 3D Motion Detection tailors alerts. Colour night vision holds true colour until darkness forces black and white. It can also act as an intercom for a gated entry, with remote gate access from the Ring app, which is a use no other pick here covers.\n\nVideo Descriptions need a compatible Ring subscription and are not available in Illinois, and scrolling back in time needs a plan too. The weight is 0.6 pounds, and a network cable has to reach the door. It is the pick for a new build or a house where a cable can be run, and a poor one for anyone relying on existing two wire doorbell wiring, since this model is built around Ethernet.",
       "bestFor": "A house or new build where a network cable can reach the door, and detail matters most.",
       "pros": [
         "Native PoE puts power and data on one cable, with no transformer to fail",
@@ -189,7 +189,7 @@
           "value": "0.77 pounds"
         }
       ],
-      "description": "Reolink's wired doorbell puts a lot of the continuous-power benefit into hardware you own. The 4:3 frame at 180 degrees gives the vertical field real height, and the maker says distortion correction and HDR are applied, which matters because a 180 degree lens bends at the edges. A 15 degree wedge kit helps aim it at the step.\n\nPower accepts 12 to 24 VAC at 50 or 60 Hz, or 24V DC, a wide window that suits an ageing supply. Dual band Wi-Fi covers a crowded home, and the Chime V2 in the box plugs into any socket with 10 tunes. Local storage with no subscription and AI detection with event-triggered spotlights add to the always-on case.\n\nThe record recommends pairing it with Reolink's own chime, NVR and accessories for full compatibility, which tells you it is happiest inside that ecosystem. A rich notification service is free to subscribe to, though its terms are not stated. At 0.77 pounds it is a hefty unit that wants a firm mount. A home that wants local recording and an NVR is the target, and Alexa or HomeKit routines are not on offer.",
+      "description": "Reolink's wired doorbell puts a lot of the continuous-power benefit into hardware you own. The 4:3 frame at 180 degrees gives the vertical field real height, and the maker says distortion correction and HDR are applied, which matters because a 180 degree lens bends at the edges. A 15 degree wedge kit helps aim it at the step.\n\nPower accepts 12 to 24 VAC at 50 or 60 Hz, or 24V DC, a wide window that suits an ageing supply. Dual band Wi-Fi covers a crowded home, and the Chime V2 in the box plugs into any socket with 10 tunes. Local storage with no subscription and AI detection with event-triggered spotlights add to the always-on case.\n\nReolink recommends pairing it with its own chime, NVR and accessories for full compatibility, which tells you it is happiest inside that ecosystem. A rich notification service is free to subscribe to, though its terms are not stated. At 0.77 pounds it is a hefty unit that wants a firm mount. A home that wants local recording and an NVR is the target, and Alexa or HomeKit routines are not on offer.",
       "bestFor": "A home that wants local recording, a tall frame and a wide supply window without a plan.",
       "pros": [
         "4:3 frame at 180 degrees gives real vertical height with correction applied",
@@ -254,7 +254,7 @@
           "value": "Alexa and Google Assistant"
         }
       ],
-      "description": "The Kasa KD110 is the wired pick that states its requirement plainly: a 16 to 24V AC transformer with 10 VA minimum for continuous power, with no batteries and no recharging. It records continuously to a microSD card up to 256GB, noting that version 1 only supports 128GB, which turns always-on power into a full rolling record you own. The box includes a chime, a 15 degree wedge, jumpers for an existing chime and wire extensions.\n\nThe picture is 2K at 3MP with a 160 degree diagonal view, and infrared night vision reaches 30 feet. IP64 is a modest weather rating, which resists splashes better than a hose, so an exposed doorstep needs a sheltered position. Alexa and Google Assistant both work, and the doorbell can play video on a compatible display.\n\nA paid Kasa Care plan adds cloud history, though the free tier is a live view and the card. Continuous recording with the least setup is what it does well, and a diagonal angle proved tall is not something the record can offer. The card is not included, and the older version of the unit tops out at a smaller capacity.",
+      "description": "The Kasa KD110 is the wired pick that states its requirement plainly: a 16 to 24V AC transformer with 10 VA minimum for continuous power, with no batteries and no recharging. It records continuously to a microSD card up to 256GB, noting that version 1 only supports 128GB, which turns always-on power into a full rolling record you own. The box includes a chime, a 15 degree wedge, jumpers for an existing chime and wire extensions.\n\nThe picture is 2K at 3MP with a 160 degree diagonal view, and infrared night vision reaches 30 feet. IP64 is a modest weather rating, which resists splashes better than a hose, so an exposed doorstep needs a sheltered position. Alexa and Google Assistant both work, and the doorbell can play video on a compatible display.\n\nA paid Kasa Care plan adds cloud history, though the free tier is a live view and the card. Continuous recording with the least setup is what it does well, and a diagonal angle proved tall is not something Kasa can offer. The card is not included, and the older version of the unit tops out at a smaller capacity.",
       "bestFor": "A wired house that wants continuous recording to its own card and a chime in the box.",
       "pros": [
         "Records continuously to a card up to 256GB, so a full day is kept",
@@ -328,8 +328,8 @@
         "Package monitor is named in the title alongside Alexa and Google"
       ],
       "cons": [
-        "Card is sold separately, so continuous recording costs extra on day one",
-        "Head-to-toe is claimed with no aspect ratio or vertical angle given",
+        "Card is sold separately, so a rolling day of footage means buying one first",
+        "Neither aspect ratio nor vertical angle backs the head-to-toe claim",
         "No battery fallback, so a weak supply reboots it with no warning"
       ],
       "rank": 5,
@@ -384,7 +384,7 @@
           "value": "Alexa"
         }
       ],
-      "description": "The Ring Wired Doorbell 2K Plus is the most house-proud pick, with four finishes to match a front door and Retinal 2K video. Hardwiring taps your existing doorbell system for power and convenience, so the doorbell is never flat and Low-Light Sight can hold true colour with only a little ambient light. In total darkness it falls back to black and white.\n\nThe zoom figure is inconsistent in the record, with up to 6x in the title and 4x in the feature text, so I would trust the lower number. Instant mobile alerts come from Motion Detection, and Alexa lets an Echo announce a visitor. The record gives no input voltage or aspect ratio, so the supply and the vertical field are both items to check.\n\nVideo Descriptions, which put a plain sentence in your notification, need a compatible Ring subscription and are not offered in Illinois. Scrolling back through history and the smarter alerts also sit behind a plan. A Ring household wanting a wired unit to match the door will be pleased, though continuous local recording is nowhere in the record.",
+      "description": "The Ring Wired Doorbell 2K Plus is the most house-proud pick, with four finishes to match a front door and Retinal 2K video. Hardwiring taps your existing doorbell system for power and convenience, so the doorbell is never flat and Low-Light Sight can hold true colour with only a little ambient light. In total darkness it falls back to black and white.\n\nThe zoom figure is inconsistent, with up to 6x in the title and 4x in the feature text, so I would trust the lower number. Instant mobile alerts come from Motion Detection, and Alexa lets an Echo announce a visitor. No input voltage or aspect ratio is published, so the supply and the vertical field are both items to check.\n\nVideo Descriptions, which put a plain sentence in your notification, need a compatible Ring subscription and are not offered in Illinois. Scrolling back through history and the smarter alerts also sit behind a plan. A Ring household wanting a wired unit to match the door will be pleased, though continuous local recording is nowhere mentioned.",
       "bestFor": "A Ring household that wants a wired unit with a finish to match the door and good colour at night.",
       "pros": [
         "Four premium finishes let it match a painted or metal front door",
@@ -395,7 +395,7 @@
       "cons": [
         "Zoom is 6x in the title and 4x in the text, so trust the lower figure",
         "Video Descriptions and history need a Ring subscription, and not in Illinois",
-        "No local recording and no input voltage are named in the record"
+        "No local recording and no input voltage are named anywhere"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0GF68F2H6?tag=electroguides-20",
@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Frame shape and field of view",
-      "explanation": "An always-on camera that crops the step is a constant record of the wrong thing. The Nest's 4:3 and the Reolink's 4:3 at 180 degrees give vertical height, the Wyze and the Ring 2K Plus claim head-to-toe without a ratio, and the Kasa quotes 160 degrees diagonal. Choose the stated ratios over the unstated ones, because the record of a parcel is worthless if the box was out of frame. A 4:3 frame at 180 degrees, as on the Reolink, also benefits from the distortion correction its maker names, which keeps the edges straight."
+      "explanation": "An always-on camera that crops the step is a constant record of the wrong thing. The Nest's 4:3 and the Reolink's 4:3 at 180 degrees give vertical height, the Wyze and the Ring 2K Plus claim head-to-toe without a ratio, and the Kasa quotes 160 degrees diagonal. Choose the stated ratios over the unstated ones, because footage of a parcel is worthless if the box was out of frame. A 4:3 frame at 180 degrees, as on the Reolink, also benefits from the distortion correction its maker names, which keeps the edges straight."
     },
     {
       "criterion": "Subscriptions behind the always-on",
@@ -437,7 +437,7 @@
       "description": "We ranked each wired doorbell on what continuous power lets it do, not on the fact that it is wired. Continuous recording, a rolling stream and PoE scored as uses of the power, and a plain event camera on a wire scored lower. The Wyze, Kasa and Nest lead the first group, and the Ring Elite leads on the cable."
     },
     {
-      "title": "Where the record goes",
+      "title": "Where the footage goes",
       "description": "Because continuous footage is only useful if it is kept, we separated cards and local storage from rented history. A card you own scored above a plan, and a free history of 3 hours scored as a taster. We evaluated each pick on what you can retrieve a month later without paying."
     },
     {
@@ -491,7 +491,7 @@
           ]
         ]
       },
-      "note": "The Ring 2K Plus fits none of these rows, which is the honest finding about its record."
+      "note": "The Ring 2K Plus fits none of these rows, which is the honest finding about what Ring publishes for it."
     },
     {
       "subheading": "Match the annoyance to its cause",
@@ -595,7 +595,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The less expensive wired picks keep the power and give up other things, and the trade is visible in the record.",
+      "intro": "The less expensive wired picks keep the power and give up other things, and the trade is visible in what each maker leaves out.",
       "cards": [
         {
           "label": "A weather rating",
@@ -707,7 +707,7 @@
     },
     {
       "q": "Will a wired doorbell outlast its app?",
-      "a": "The wire will, the app may not, and the record states no support window for any of the six. The Wyze and the Kasa write to a card and keep recording through a service change. The Nest and both Rings lean on a subscription for their longer history, so they are the ones whose usefulness is tied to the maker's plans. A hardware warranty is a separate promise and is not given."
+      "a": "The wire will, the app may not, and none of the six states a support window. The Wyze and the Kasa write to a card and keep recording through a service change. The Nest and both Rings lean on a subscription for their longer history, so they are the ones whose usefulness is tied to the maker's plans. A hardware warranty is a separate promise and is not given."
     }
   ],
   "relatedGuides": [
