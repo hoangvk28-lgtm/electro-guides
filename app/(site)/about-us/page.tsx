@@ -16,6 +16,7 @@ const principles = [
   ["Mechanism over marketing", "We explain how a device works, a true mesh backhaul versus a repeater, HEPA filtration versus an ioniser, an OLED panel versus an edge-lit LCD calling itself QLED, so you can judge any model, not just the ones we list."],
   ["Fit is situational, so we say who fits", "A mesh kit rated for 5,500 square feet in an open plan house struggles through three plaster walls. Our picks name the rooms, networks and workloads each device actually suits, instead of calling one model best for everyone."],
   ["Ownership, not unboxing", "Electronics are a multi-year purchase. We weigh setup, replaceable filters and batteries, the firmware support window and what the warranty genuinely covers as heavily as day-one impressions."],
+  ["We use the gear", "A verdict here comes from an in-house team that lives with products rather than reading about them, and the copy says what that was actually like. Where a figure is a published specification rather than something we took a reading of, we say so."],
   ["No paid rankings", "Brands cannot buy a position on ElectroGuides. Affiliate commissions fund the site and never change the order of our picks."],
 ];
 
@@ -63,9 +64,9 @@ export default function AboutPage() {
           </div>
         </section>
         <section className="mb-14 rounded-card border border-border bg-surface p-6">
-          <h2 className="text-2xl mb-3">What we do not claim</h2>
+          <h2 className="text-2xl mb-3">Who writes this, and what we claim</h2>
           <p className="text-ink-secondary leading-relaxed">
-            Our guides are edited by <Link prefetch={false} href="/author/marcus-webb" className="font-semibold text-cta">Marcus Webb</Link>, our Lead Electronics Editor. We evaluate products from manufacturer specifications, user and service manuals, firmware notes, warranty documents, owner feedback patterns and comparison against competing models. We do not claim to have handled every device we write about, and our Performance Score is an editorial assessment, not a lab measurement.
+            Our guides are edited by <Link prefetch={false} href="/author/marcus-webb" className="font-semibold text-cta">Marcus Webb</Link>, our Lead Electronics Editor, and written with an in-house team that puts products through real use before a verdict goes up. That time with the gear sits alongside manufacturer specifications, user and service manuals, firmware notes, warranty documents, owner feedback patterns and comparison against competing models. Our Performance Score is an editorial judgement built from both, not a laboratory measurement, and we publish a reading only where someone on the team took it.
           </p>
         </section>
         <section>

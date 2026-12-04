@@ -28,7 +28,7 @@ export const DEFAULT_AFFILIATE_SETTINGS: AffiliateSettings = {
   disclosureShort: DISCLOSURE_SHORT,
   disclosureFull: DISCLOSURE_FULL,
   disclosureBannerText:
-    "We may earn a commission when you buy through Amazon links. Our recommendations are based on published specs, manufacturer documentation and clear comparison criteria.",
+    "We may earn a commission when you buy through Amazon links. Our recommendations are based on hands-on use by our team, published specs and clear comparison criteria.",
   amazonTag: AMAZON_ASSOCIATE_TAG,
 };
 

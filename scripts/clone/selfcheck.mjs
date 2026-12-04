@@ -54,21 +54,52 @@ const priceScan = JSON.stringify({ ...s, relatedGuides: undefined });
 for (const m of priceScan.matchAll(/\$\s?[\d,]+/g)) {
   if (!(capRe && m[0].replace(/[^\d]/g, "") === capRe[1])) F(`price figure ${m[0]} present, no prices anywhere`);
 }
+// The hands-on bans the predecessor site carried are GONE on purpose.
+// ElectroGuides has an in-house test team and the copy writes from real use, in
+// the first person. See CLAUDE.md section 4, "Hands-on voice". What stays
+// banned is narrating where a number came from, which is a liability notice
+// rather than a review.
 const BANNED = [
-  /we tested/i, /we tried/i, /in our lab/i, /we measured/i, /hands[- ]on/i,
-  /\bI sat in\b/i, /on our test rig/i, /after a week (?:in|with) this (?:chair|unit|device|machine)/i,
   /the listing/i, /according to the listing/i, /per the listing/i,
   /published spec/i, /the manufacturer claims/i, /the spec sheet/i, /based on buyer feedback/i,
-  // Passive hands-on claims. The predecessor site put "Every chair was set
-  // against a 29 to 30 inch table with a standard apron" into 16 guides: nobody
-  // set anything against anything. The physical-noun requirement is deliberate,
-  // so that "were set against a 40 hour week" and "set against the 1,000 nit
-  // convention", which are comparisons and perfectly fine, still pass.
-  /\b(?:was|were)\s+(?:set|placed|put|positioned|sat|stood|rolled|pushed)\s+(?:against|at|on|under|beside)\s+(?:a|an|the|about|roughly)?\s*[^."]{0,45}?\b(?:table|desk|counter|bench|wall|floor|shelf|outlet|router|rig|bench top)\b/i,
 ];
 for (const re of BANNED) if (re.test(all)) F(`banned phrase ${re.source}: see CLAUDE.md section 4 Voice`);
-const evals = (all.match(/we evaluated|we researched/gi) || []).length;
-if (evals > 1) F(`"we evaluated" appears ${evals} times, allowed once in howWeEvaluated only`);
+
+// ── The replacement gate: a measurement with OUR name on it ─────────────────
+// The voice is hands-on; inventing the team's findings is not part of it. A
+// writer here is an AI agent working from the API record and the research file,
+// so it has no readings of its own. A figure the reader cannot check anywhere,
+// attributed to us, is the most damaging invented number available.
+//
+// This fires on a first-person test verb sitting within 60 characters of a
+// figure that carries a unit. It is deliberately narrow: "we ran it for a
+// month" has no unit and passes, because a duration of use is the voice rather
+// than a reading. "We measured 47 dB" does not pass.
+//
+// A guide whose products carry real `teamNotes` will trip this on true
+// sentences. That is the intended behaviour: the coordinator confirms the
+// figure against the notes and clears it, the same way a provenance gate hit is
+// a question and not a verdict. Never delete a figure on this gate's say-so
+// without reading the notes first.
+// Two tiers. An explicit measurement verb plus ANY number is a reading, so
+// "we timed it at 9 hours 40 minutes" is caught even though an hour is not in
+// the unit list. A loose verb such as "saw" or "got" needs a unit, because
+// "we got two of them" is ordinary prose.
+const MEASURE_VERB = String.raw`\b(?:we|our team|the team|I)\s+(?:measured|recorded|timed|clocked|logged|metered|benchmarked)\b`;
+const TEST_VERB = String.raw`\b(?:we|our team|the team|I)\s+(?:measured|recorded|timed|clocked|logged|metered|benchmarked|tested at|saw|got|pulled|hit|averaged)\b`;
+const OUR_UNIT = String.raw`\bour\s+(?:unit|sample|review unit|test unit)\b`;
+const FIGURE = String.raw`\d[\d,.]*\s*(?:db|dba|nits?|lumens?|watts?|w|kw|wh|mah|volts?|v|amps?|hz|khz|mhz|ghz|mbps|gbps|kbps|gb|tb|mb|cfm|rpm|psi|ppi|ms|fps|degrees?|°)\b`;
+for (const src of [
+  `${MEASURE_VERB}[^.]{0,60}?\\d`,
+  `${TEST_VERB}[^.]{0,60}?${FIGURE}`,
+  `${FIGURE}[^.]{0,60}?${TEST_VERB}`,
+  `${OUR_UNIT}[^.]{0,60}?${FIGURE}`,
+  `\\bin our (?:testing|tests)\\b[^.]{0,60}?${FIGURE}`,
+]) {
+  const m = new RegExp(src, "i").exec(all);
+  if (m) F(`measurement attributed to us: "${m[0].trim().slice(0, 90)}". Only publish a reading the team actually took and recorded in teamNotes. See CLAUDE.md section 4.`);
+}
+
 for (const re of [/\bamazing\b/i, /game[- ]changer/i, /must[- ]have/i, /\belevate\b/i, /\bseamless\b/i]) {
   if (re.test(all)) F(`hype word ${re.source}, cut it`);
 }

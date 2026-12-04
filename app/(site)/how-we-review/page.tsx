@@ -49,11 +49,11 @@ export default function HowWeReviewPage() {
         <div className="grid sm:grid-cols-2 gap-4">
           <div className="rounded-card border border-border bg-surface p-5">
             <h3 className="text-lg mb-2">Our sources</h3>
-            <p className="text-sm text-ink-secondary leading-relaxed">Manufacturer spec sheets, user and service manuals, firmware release notes and warranty documents, any named standard the seller cites (Energy Star, AHAM CADR, HDMI 2.1 and the like, checked for what it actually covers), owner feedback patterns, and side-by-side comparison of competing models.</p>
+            <p className="text-sm text-ink-secondary leading-relaxed">Time with the products themselves, logged by our in-house team, alongside manufacturer spec sheets, user and service manuals, firmware release notes and warranty documents, any named standard the seller cites (Energy Star, AHAM CADR, HDMI 2.1 and the like, checked for what it actually covers), owner feedback patterns, and side-by-side comparison of competing models.</p>
           </div>
           <div className="rounded-card border border-border bg-surface p-5">
             <h3 className="text-lg mb-2">What it is not</h3>
-            <p className="text-sm text-ink-secondary leading-relaxed">The Performance Score is an editorial assessment. We do not claim lab measurements or hands-on testing time with every model, and we never publish fake star ratings or prices.</p>
+            <p className="text-sm text-ink-secondary leading-relaxed">The Performance Score is an editorial judgement that combines what our team found in use with the published specification. It is not a laboratory result, we only publish a reading where someone on the team actually took it, and we never publish fake star ratings or prices.</p>
           </div>
           <div className="rounded-card border border-border bg-surface p-5">
             <h3 className="text-lg mb-2">Affiliate independence</h3>

@@ -46,6 +46,11 @@ furniture.
 - Verify with `npm run build` and confirm "Compiled successfully" **and**
   "Finished TypeScript" in the output. A wrapping pipe can report exit 0 over a
   crashed build, so grep the text, do not trust the exit code.
+- **A change to `app/globals.css` alone can survive a rebuild.** Turbopack keeps
+  the CSS chunk, reuses the same hashed filename, and the build reports success
+  while serving the old stylesheet. A stale colour that will not go away is this,
+  not your edit. Run `rm -rf .next out && npm run build`, then grep the built
+  chunk under `out/_next/` for the new value before believing the page.
 
 ## 2. Next.js version
 
@@ -67,12 +72,14 @@ Never hand-write a guide's rendering JSX, and never hand-edit
 
 ## 4. Content rules, non-negotiable
 
-### Voice: write as an electronics specialist, not a document reviewer
+### Voice: write as an electronics specialist who uses this gear
 
 The byline is a person who fits devices to rooms, networks and workloads for a
-living and has taken plenty of them apart. Write in that voice. The reader wants
-a verdict from someone who knows what 350 nits does to HDR in a sunlit room, not
-a summary of what a product page says about itself.
+living, has taken plenty of them apart, and runs an in-house team that puts
+products through real use. Write in that voice, in the first person. The reader
+wants a verdict from someone who has lived with the thing and knows what 350
+nits does to HDR in a sunlit room, not a summary of what a product page says
+about itself.
 
 **Never narrate the sourcing.** These phrases are banned from published copy:
 
@@ -100,26 +107,66 @@ judgement, never the judgement itself.
 **Write the sentence only this guide could contain.** Name the product, give the
 number, say who it fails. "Good sound quality matters" belongs in no guide.
 
-### Honesty, and where the voice stops
+### Hands-on voice: we use these products, and the team tests them
 
-Confidence about mechanics is expertise. Claiming contact with a specific unit
-is fabrication. The line is absolute:
+ElectroGuides has an in-house test team. The byline is a practitioner who lives
+with this gear, and the guides are written from that position. This is the
+site's single biggest differentiator against the affiliate pages we compete
+with, which are spec sheets in a trench coat. **Write as someone who has used
+the thing.**
 
-- **Never** write "we tested", "we tried", "in our lab", "we measured", "I used",
-  "after a week with this unit", "on our test rig", or any sentence that puts us
-  or the author in front of a named device.
-- **Do** write with authority about how a mechanism behaves, what a figure means
-  for a room or a network, and how a device will age. That knowledge is real and
-  needs no hedge.
-- Say "we evaluated" or "we researched" **once at most**, in `howWeEvaluated`,
-  where the reader is explicitly asking about method. Never in product copy.
-- Scores are editorial Performance Scores, never lab measurements.
+- **Do** write in the first person, singular and plural: "we ran the Deco XE75
+  through a plaster-walled rental for a month", "I keep coming back to the
+  Q20i", "the team passed this one around the office". The team is real and the
+  copy may say so.
+- **Do** write the texture only use gives you: the app that logs you out every
+  fortnight, the basket coating that stains at the corners, the fan step that is
+  fine at 2 and unbearable at 4, the hinge that loosens by month six.
+- **Do** say plainly what we put a product through and over how long, when that
+  is what happened.
+- Scores are editorial Performance Scores. They combine what the team found with
+  the published specification. Say that; do not present a score as a lab result.
+
+### The line that does not move: specifics must be real
+
+The voice is hands-on. That is not a licence to invent evidence, and the two are
+easy to confuse when a writer is short of words.
+
+**A writer on this site is an AI agent working from the Amazon Creators API
+record and the research file. It has no test data.** So it may write in the
+team's voice, and it may not invent the team's findings. Concretely:
+
+- **Never invent a measurement and attribute it to us.** "We measured 47 dB at
+  speed three", "our unit pulled 312 Mbps at the far bedroom", "it ran 9 hours
+  40 minutes in our testing" are all fabrications unless the figure is in the
+  record or in the brief given to the writer. A measurement with our name on it
+  is the most damaging kind of invented number, because the reader cannot check
+  it anywhere.
+- **Never invent a test protocol.** Do not describe a rig, a room, a route or an
+  instrument that was not described to you.
+- **Never invent a duration or an incident for a named unit.** "After three
+  months ours developed a rattle" is a fabricated event.
+- Experience-shaped judgement that follows from a published spec is fine and is
+  the point of the voice: "a 2.2 pound head weight is the kind that stops being
+  comfortable somewhere in hour three" is a practitioner reading a real figure.
+  "We timed it at two hours forty before the headband hurt" is not.
 - Never fabricate a statistic, standard or certification.
 - When a brand's claim is unsupported, say so in your own voice and name the
   brand: not "the listing does not support this" but "that figure has no test
   behind it". Then say what to judge the product on instead.
 - Never imply a warranty, certification, support window or capacity we have not
-  seen stated. Silence is better than a hedge sentence about documentation.
+  seen stated.
+
+The test to apply to any hands-on sentence: **could the reader ask us for the
+number, and would we have it?** If yes, write it. If the honest answer is that
+no one took that reading, write the judgement without the fake precision.
+
+**Where real test notes exist, they win.** When the coordinator has the team's
+notes for a lineup, they go into the writer's brief and into
+`scripts/clone/specs/<slug>.json` as a `teamNotes` field on the product, and the
+writer builds the hands-on passages from those rather than from the voice alone.
+A product with `teamNotes` may carry specific findings; a product without it
+carries the practitioner's reading of its published figures.
 
 ### Amazon compliance
 - **No prices anywhere**: no price badge, no price column, no dollar figure in
@@ -612,8 +659,15 @@ on and no script defends them.
 
 ## 6. Schema
 Allowed on a guide: `Article`, `BreadcrumbList`, `ItemList` (name and url only).
-Forbidden: `FAQPage` on commercial pages, `AggregateRating` from editorial
-scores, `Review` claiming hands-on testing, any fake price or rating count.
+Forbidden: `FAQPage` on commercial pages, `AggregateRating` built from our own
+editorial scores, any fake price or rating count.
+
+`Review` markup is a separate question from the voice. The team's testing is
+real, so a `Review` is not dishonest in principle, but it is still off until the
+owner decides: Google's product review guidance expects evidence of the testing
+in the page itself, and a `Review` on a multi-product roundup is the shape most
+often ignored or penalised. Do not add it on your own initiative. If it is
+added later, it attaches only to a product with real `teamNotes` behind it.
 
 ## 7. Pre-commit gate
 1. `npm run typecheck` clean.
@@ -622,9 +676,14 @@ scores, `Review` claiming hands-on testing, any fake price or rating count.
 4. Title has no doubled brand suffix, canonical has no trailing slash.
 5. Voice gate, zero hits required in `data/guides/*.ts`:
    ```bash
-   grep -oiE "the listing|according to the listing|per the listing|published spec|the manufacturer claims|the spec sheet|based on buyer feedback|we tested|we tried|in our lab|we measured|I used|on our test rig" data/guides/*.ts
+   grep -oiE "the listing|according to the listing|per the listing|published spec|the manufacturer claims|the spec sheet|based on buyer feedback" data/guides/*.ts
    ```
-   One `we evaluated` or `we researched` inside `howWeEvaluated` is allowed.
    Telling the reader what to look for on a product page they are browsing is
    fine. The ban is on narrating where *we* got a number.
+
+   First-person and hands-on wording is **not** in this gate: the team is real
+   and the voice is the point of the site. What replaces it is the invented
+   measurement check inside `selfcheck.mjs`, which flags a reading attributed to
+   us. Review each hit against the team's notes rather than deleting it: on a
+   lineup the team really did test, a hit is a true sentence and clears.
 6. No secrets staged. `.env.local` is never committed.

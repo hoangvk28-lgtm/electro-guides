@@ -44,7 +44,7 @@ export default async function HomePage() {
               Buy the right device <span className="text-cta">the first time.</span>
             </h1>
             <p className="text-lg text-white/70 max-w-xl mb-8">
-              We read the spec sheets, decode the measurement conditions and compare performance, features and build, so you know exactly what you are paying for before you buy.
+              Our team uses this gear, then reads the spec sheets against it, so you know what a device is actually like to live with before you pay for it.
             </p>
             <div className="flex flex-wrap gap-3">
               <Link prefetch={false} href="/guide/all" className="inline-flex items-center gap-2 px-5 py-3 rounded-btn bg-cta hover:bg-cta-dark text-white font-semibold transition-colors">
@@ -144,7 +144,7 @@ export default async function HomePage() {
         <Container className="py-16 grid md:grid-cols-3 gap-8">
           {[
             ["01", "We decode the spec sheet", "Sustained throughput rather than a peak burst, real panel brightness rather than the dynamic figure, a coverage area quoted with its air changes per hour. We explain which numbers matter and which are marketing."],
-            ["02", "We compare like with like", "Every pick is measured against the others in the same roundup, so you see the real tradeoffs between models, not isolated praise."],
+            ["02", "We live with the picks", "An in-house team puts products through real use, so the guides carry the things a spec sheet never tells you: the app that logs you out, the fan speed you can sleep through, the part that loosens by month six."],
             ["03", "We say who each pick suits", "A device is only the right one for the room, network and workload it lands in. Our picks name the spaces, setups and use patterns each one suits, and who should skip it."],
           ].map(([n, t, d]) => (
             <div key={n}>

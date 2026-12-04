@@ -258,7 +258,7 @@
   background-size: 32px 32px;
 }
 .mf-hazard {
-  background: repeating-linear-gradient(-45deg, #2f6f5e 0 10px, #1f2a33 10px 20px);
+  background: repeating-linear-gradient(-45deg, #1e6fd9 0 10px, #16202e 10px 20px);
 }
 .mf-spec {
   font-family: var(--font-mono);
