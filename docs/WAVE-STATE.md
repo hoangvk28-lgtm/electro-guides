@@ -475,3 +475,68 @@ writer does not own:
   guides.
 - Writer F's five surge guides own the mechanism for a cluster whose other 11
   topics land in wave 4, so they are written to be cited rather than repeated.
+
+## Waves 1 and 2 closed (2026-12-04)
+
+**94 guides registered, 310 pages built.** Five written in the main session as
+the pilot, 89 by four Sonnet writers across two waves, 6 topics skipped with
+recorded reasons.
+
+Full gate sweep over every published slug, re-run after the last gate change:
+
+```
+selfcheck            0 failures of 94
+cross-dupe 45/2      0 sentences on 2 or more of 94 guides
+lineup-overlap       0 pairs sharing 4+ picks, 296 distinct ASINs
+asin-provenance      0 of 559 products attribute a figure wrongly
+numeric-provenance   0 fabricated product figures
+price compliance     0 problems: every dollar figure is its own guide's cap,
+                     or a relatedGuides link title naming a capped sibling
+voice gate           0 files
+dashes, 【 brackets   0 files
+typecheck, lint      clean
+build                Compiled successfully + Finished TypeScript
+```
+
+`template-frame` is the one bar not met and it is recorded as a known
+shortfall: writer B reached 0 at threshold 4 on 17 guides, writer C 41 on 20,
+writer A 50 on 27, writer D 89 on 25, with nothing above 5 anywhere. The
+residue is shared product facts about units that several guides legitimately
+rank, plus the structural openers of `howWeEvaluated`.
+
+### Cost, honestly
+
+```
+writer A   875k tokens   27 guides   3 repair rounds
+writer B   596k           17          4
+writer C   684k           20          2
+writer D   798k           25          2
+                          89 guides, about 2.95M writer tokens
+```
+
+That is roughly 33k tokens a guide against a first-draft cost of about 23k. The
+difference is repair, and the largest single cause was the coordinator's own
+prompt error offering "the record" as the replacement for "the listing", which
+cost 234 hand fixes in writer A, 150 in writer B, 145 in writer D and 89 in
+writer C, plus a second round when the gate was widened to the plural forms
+after some guides were already registered.
+
+### Skips, all accepted
+
+| Slug | Reason |
+|---|---|
+| best-video-doorbell-for-apartments-without-existing-wiring | 4 real wireless doorbells; rest wired kits and mounts |
+| best-portable-projector-with-built-in-battery | 3 real battery units; the Optoma sits only in the short-throw pool |
+| best-kvm-switch-for-dual-monitors-under-30 | 3 real dual monitor switches under the cap |
+| best-kvm-switch-for-dual-monitors-under-50 | 3 to 4 under-cap dual switches, one search added none |
+| best-motion-sensor-for-garage-under-20 | 3 real hub sensors; rest spare parts, a bulb, a socket |
+| best-motion-sensor-for-hallway-lights-under-20 | 5 real sensors, all 5 also in the under-30 lineup, so any valid lineup shares 5 of 5 |
+
+The last is the best-argued skip on the project: a topic that cannot coexist
+with its own sibling. Its base topic and the apartments base topic return to the
+pool for a later wave with fresh keywords.
+
+### Wave 3 is prepared and not spawned
+
+Four lists of 10, 12, 14 and 14 with four axes briefs, every cluster and family
+whole, 50 of 50 topics READY with no thin pools.

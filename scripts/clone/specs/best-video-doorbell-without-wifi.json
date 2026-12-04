@@ -699,7 +699,7 @@
     },
     {
       "q": "Is a no Wi-Fi doorbell secure?",
-      "a": "In one sense very. There is no cloud account to compromise and no server holding footage of your door. The private link is still radio, and none of these makers says anything about encryption on it. Keep the card out of reach, since the footage on it is unprotected by anything in these records."
+      "a": "In one sense very. There is no cloud account to compromise and no server holding footage of your door. The private link is still radio, and none of these makers says anything about encryption on it. Keep the card out of reach, since the footage on it is unprotected the moment somebody walks off with the doorbell."
     },
     {
       "q": "Will it work through a power cut?",

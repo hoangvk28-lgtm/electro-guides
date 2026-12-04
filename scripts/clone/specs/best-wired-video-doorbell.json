@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Supply window for the rest",
-      "explanation": "For the transformer powered picks, the published window decides compatibility. The Kasa and the Wyze both state 16 to 24V AC with 10 VA minimum, the Reolink accepts 12 to 24 VAC or 24V DC, and the Ring and Nest records state none. A wider window is more tolerant of an old supply, and the full argument sits in our existing wiring guide. Quote the range, never one end of it."
+      "explanation": "For the transformer powered picks, the published window decides compatibility. The Kasa and the Wyze both state 16 to 24V AC with 10 VA minimum, the Reolink accepts 12 to 24 VAC or 24V DC, and neither Ring nor Nest publishes a range. A wider window is more tolerant of an old supply, and the full argument sits in our existing wiring guide. Quote the range, never one end of it."
     },
     {
       "criterion": "Frame shape and field of view",
@@ -699,11 +699,11 @@
     },
     {
       "q": "Will my existing transformer run any of these?",
-      "a": "Check the plate. The Kasa and the Wyze both need 16 to 24V AC and at least 10 VA, and the Reolink accepts 12 to 24 VAC or 24V DC. The Ring and Nest records here state no range. Our existing wiring guide covers the transformer problem and the reboot symptom in full."
+      "a": "Check the plate. The Kasa and the Wyze both need 16 to 24V AC and at least 10 VA, and the Reolink accepts 12 to 24 VAC or 24V DC. Neither Ring nor Nest publishes a range. Our existing wiring guide covers the transformer problem and the reboot symptom in full."
     },
     {
       "q": "Is IP64 enough for a front door?",
-      "a": "On a sheltered porch, yes. The Kasa's IP64 resists splashes and not jets of water, so a fully exposed door in a storm country is better served by the Wyze's IP65. The Ring and Nest records here give no rating, so confirm the figure on the box before relying on them outside."
+      "a": "On a sheltered porch, yes. The Kasa's IP64 resists splashes and not jets of water, so a fully exposed door in a storm country is better served by the Wyze's IP65. Ring and Nest publish no IP rating at all, so confirm the figure on the box before relying on them outside."
     },
     {
       "q": "Will a wired doorbell outlast its app?",

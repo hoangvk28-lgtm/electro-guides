@@ -438,7 +438,7 @@
     },
     {
       "title": "Ceiling and what ships",
-      "description": "We read each record for a card ceiling and for whether a card is included. A stated ceiling scored above silence, and an included card scored above a bare slot. Only the Bvavo ships a card, and the BOTSLAB gives no ceiling at all, which is why it ranks third despite its architecture."
+      "description": "We looked at each doorbell for a card ceiling and for whether a card is included. A stated ceiling scored above silence, and an included card scored above a bare slot. Only the Bvavo ships a card, and the BOTSLAB gives no ceiling at all, which is why it ranks third despite its architecture."
     },
     {
       "title": "Retention and the loop",
@@ -703,7 +703,7 @@
     },
     {
       "q": "Is local storage encrypted?",
-      "a": "Only the Reolink says so. Reolink states encrypted local storage, which matters because a card can be pulled by anyone with access. The Andyssey, the aosu and the Bvavo give no word on card encryption in their records. If privacy matters, favour the one that says it."
+      "a": "Only the Reolink says so. Reolink states encrypted local storage, which matters because a card can be pulled by anyone with access. The Andyssey, the aosu and the Bvavo give no word on card encryption in what they publish. If privacy matters, favour the one that says it."
     },
     {
       "q": "Does local storage protect me if the company disappears?",

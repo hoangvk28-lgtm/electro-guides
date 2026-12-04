@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Wired backup as a safety net",
-      "explanation": "A battery that doubles as a backup is a better design than a battery alone. The Wyze can run from AC hardwiring with the cell as a safety net, and that mode unlocks 24/7 local recording once a card is fitted. The Ring and Tapo records here describe battery power only. If you have doorbell wiring at all, a unit that can use it removes most of the battery question. The Wyze is the only one of the six that can, so it is also the safest buy if you are unsure the battery will suit your door."
+      "explanation": "A battery that doubles as a backup is a better design than a battery alone. The Wyze can run from AC hardwiring with the cell as a safety net, and that mode unlocks 24/7 local recording once a card is fitted. Ring and Tapo describe battery power only. If you have doorbell wiring at all, a unit that can use it removes most of the battery question. The Wyze is the only one of the six that can, so it is also the safest buy if you are unsure the battery will suit your door."
     },
     {
       "criterion": "Weight and mount strength",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "Sealed against removable",
-      "description": "The first thing we checked was whether the cell can be swapped. A Quick Release pack scored above a sealed cell because the doorbell stays on the wall, and a record that does not say scored lowest. That is why the two Ring Plus models lead a guide in which the Wyze is the only one with a stated runtime."
+      "description": "The first thing we checked was whether the cell can be swapped. A Quick Release pack scored above a sealed cell because the doorbell stays on the wall, and a maker that does not say scored lowest. That is why the two Ring Plus models lead a guide in which the Wyze is the only one with a stated runtime."
     },
     {
       "title": "Stated runtime and its count",
@@ -691,7 +691,7 @@
     },
     {
       "q": "Can a battery doorbell also run on doorbell wiring?",
-      "a": "Some can. The Wyze supports AC hardwiring, which makes the battery a backup and enables 24/7 local recording with a card. The Ring and Tapo records here describe battery power only. If you have doorbell wiring, a unit that uses it removes most of the charging chore."
+      "a": "Some can. The Wyze supports AC hardwiring, which makes the battery a backup and enables 24/7 local recording with a card. Ring and Tapo describe battery power only. If you have doorbell wiring, a unit that uses it removes most of the charging chore."
     },
     {
       "q": "Does a spotlight drain the battery?",

@@ -416,7 +416,7 @@
     },
     {
       "criterion": "Mount that needs no tools",
-      "explanation": "Wire-free does not mean hole-free, and a renter needs both. The SoraNari ships with a screw-in wall mount, which a no-drill lease rules out, while the BOIFUN is described as no-drill and the Qawtor ships with mounting screws. The TKMARS record says nothing about its fixings, so ask before assuming adhesive. Check the box contents rather than the title, because screws in the picture mean a drill in the hallway. Pick a unit with at least one fixing method that leaves the doorframe untouched."
+      "explanation": "Wire-free does not mean hole-free, and a renter needs both. The SoraNari ships with a screw-in wall mount, which a no-drill lease rules out, while the BOIFUN is described as no-drill and the Qawtor ships with mounting screws. TKMARS says nothing about its fixings, so ask before assuming adhesive. Check the box contents rather than the title, because screws in the picture mean a drill in the hallway. Pick a unit with at least one fixing method that leaves the doorframe untouched."
     },
     {
       "criterion": "Recording cost after day one",
@@ -657,7 +657,7 @@
     {
       "task": "Recharge the outdoor unit",
       "interval": "Every one to two months",
-      "why": "The XTU shows charge status in its app, but the TKMARS record names no low battery alert at all, so put the date in a diary."
+      "why": "The XTU shows charge status in its app, but TKMARS names no low battery alert at all, so put the date in a diary."
     },
     {
       "task": "Check the card still records",
