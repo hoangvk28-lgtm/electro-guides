@@ -57,6 +57,23 @@ const slugs = (!arg || arg === "--all")
 // is the same class of fix, and both provenance gates must gain it together.
 // Bare single-letter units (w, v, l) are included because listings print "65W"
 // and "1.8L"; if one of them ever matches a stray word, narrow it in BOTH gates.
+// Numbers spelled out in words. Wave 3 found a record printing "a seamlessly
+// integrated two point two millimeter heating wire", so neither gate could see
+// 2.2 and both reported a true figure as unsourced. The writer then deleted the
+// spec to satisfy the gate, which CLAUDE.md section 4b calls worse than the
+// original flag, because it turns a gap into a false statement. Same class as
+// the fraction and spaced-decimal bugs, and both gates gain it together.
+const WORDNUM = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6,
+  seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, fifteen: 15,
+  twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70,
+  eighty: 80, ninety: 90 };
+const WORDNUM_RE = Object.keys(WORDNUM).join("|");
+const spellOutNumbers = (s) => String(s || "")
+  .replace(new RegExp(`\\b(${WORDNUM_RE})\\s+point\\s+(${WORDNUM_RE})\\b`, "gi"),
+    (_, a, b) => `${WORDNUM[a.toLowerCase()]}.${WORDNUM[b.toLowerCase()]}`)
+  .replace(new RegExp(`\\b(${WORDNUM_RE})\\s+(?=(?:millimet|centimet|inch|pound|watt|volt|amp|hour|minute|quart|litre|liter|foot|feet)\\w*\\b)`, "gi"),
+    (_, a) => `${WORDNUM[a.toLowerCase()]} `);
+
 const stripThousands = (s) => String(s || "").replace(/(\d),(\d{3})(?!\d)/g, "$1$2");
 
 const splitRunOnSentences = (s) => String(s || "").replace(/([A-Za-z])\.(\d)/g, "$1. $2");
@@ -65,7 +82,7 @@ const joinSpacedDecimals = (s) => String(s || "")
   .replace(/(\d+)\.\s+(\d+)(\s*)(?=(?:in|inch|inches|lb|lbs|pound|pounds|cm|mm|degree|degrees|w|watt|watts|kw|wh|mah|v|volt|volts|amp|amps|hz|khz|mhz|ghz|mbps|gbps|kbps|gb|tb|mb|nit|nits|lumen|lumens|db|dba|cfm|rpm|psi|ppi|ms|oz|ounce|ounces|ml|l|liter|liters|litre|litres|quart|quarts|qt|cup|cups|sqft)\b)/gi,
     (_, a, b, sp) => `${a}.${b}${sp}`);
 
-const expandFractions = (s) => joinSpacedDecimals(splitRunOnSentences(stripThousands(s)))
+const expandFractions = (s) => joinSpacedDecimals(splitRunOnSentences(stripThousands(spellOutNumbers(s))))
   .replace(/https?:\/\/\S+/g, " ")
   .replace(/(\d+)[-\s](\d)\/(\d)\b/g, (_, w, n, d) => `${w} ${Number(w) + Number(n) / Number(d)}`)
   .replace(/(?<![\d.\/])(\d)\/(\d)\b/g, (m, n, d) => `${m} ${Number(n) / Number(d)}`);

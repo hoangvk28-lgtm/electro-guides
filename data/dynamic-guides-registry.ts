@@ -148,6 +148,20 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-docking-station-under-250": () => import("./guides/best-docking-station-under-250"),
   "best-docking-station-under-50": () => import("./guides/best-docking-station-under-50"),
   "best-usb-c-docking-station": () => import("./guides/best-usb-c-docking-station"),
+  "best-electric-blanket-for-couples-with-dual-controls": () => import("./guides/best-electric-blanket-for-couples-with-dual-controls"),
+  "best-electric-blanket-for-couples-with-dual-controls-under-40": () => import("./guides/best-electric-blanket-for-couples-with-dual-controls-under-40"),
+  "best-electric-blanket-for-couples-with-dual-controls-under-60": () => import("./guides/best-electric-blanket-for-couples-with-dual-controls-under-60"),
+  "best-electric-blanket-for-queen-beds": () => import("./guides/best-electric-blanket-for-queen-beds"),
+  "best-electric-blanket-for-queen-beds-under-40": () => import("./guides/best-electric-blanket-for-queen-beds-under-40"),
+  "best-electric-blanket-for-queen-beds-under-60": () => import("./guides/best-electric-blanket-for-queen-beds-under-60"),
+  "best-electric-blanket-for-recliners": () => import("./guides/best-electric-blanket-for-recliners"),
+  "best-electric-blanket-for-recliners-under-40": () => import("./guides/best-electric-blanket-for-recliners-under-40"),
+  "best-electric-blanket-for-recliners-under-60": () => import("./guides/best-electric-blanket-for-recliners-under-60"),
+  "best-electric-blanket-that-is-machine-washable": () => import("./guides/best-electric-blanket-that-is-machine-washable"),
+  "best-electric-blanket-under-100": () => import("./guides/best-electric-blanket-under-100"),
+  "best-electric-blanket-under-40": () => import("./guides/best-electric-blanket-under-40"),
+  "best-electric-blanket-under-60": () => import("./guides/best-electric-blanket-under-60"),
+  "best-electric-blanket-with-low-emf": () => import("./guides/best-electric-blanket-with-low-emf"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);

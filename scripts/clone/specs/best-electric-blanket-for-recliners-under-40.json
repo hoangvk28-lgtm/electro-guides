@@ -197,7 +197,7 @@
       ],
       "cons": [
         "Among the dearest here, so it may drift past the $40 line",
-        "No cord length, heat range in degrees or dryer rule is stated"
+        "Gives no cord length, temperatures or dryer rule anywhere"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0H2YTYLYH?tag=electroguides-20",
@@ -618,7 +618,7 @@
     },
     {
       "spec": "ETL and FCC",
-      "meaning": "BEARKISS names both, a product safety listing and a radio emission rule. ETL is a product listing and FCC a rule for radio emissions.",
+      "meaning": "BEARKISS names both: ETL tests the product and FCC governs radio emissions. ETL is a product listing and FCC a rule for radio emissions.",
       "watchFor": "FCC is not a health claim."
     },
     {

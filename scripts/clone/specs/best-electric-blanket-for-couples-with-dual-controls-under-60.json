@@ -65,7 +65,7 @@
         "Keeps a 1 to 12 hour timer and 10 heat levels despite the low cap",
         "Remembers your last setting and restores it after a restart",
         "A dimming LED display does not wake the lighter sleeper",
-        "ETL and FCC are both named, with an NTC temperature sensor"
+        "Names ETL and FCC plus an NTC temperature sensor on the blanket"
       ],
       "cons": [
         "A 108 F ceiling is restrained next to the CAROMIO 115 F ceiling",
@@ -193,7 +193,7 @@
         "A 16 foot cord reaches a distant outlet without a floor-level controller",
         "Left and right zones each get their own controller and wire layout",
         "Ten hour auto shut-off covers a normal night's sleep with margin",
-        "ETL and FCC are both named, with overheat protection described"
+        "ETL and FCC both appear, and overheat protection is spelled out"
       ],
       "cons": [
         "Five heat levels step coarsely, with less fine-tuning than the KOOWEIBED",
@@ -422,7 +422,7 @@
     },
     {
       "criterion": "Named safety listings",
-      "explanation": "KOOWEIBED, CAROMIO, ESTINGO, Zorvixia, LaffyLo and Molatink all name ETL, which means every one gives you a mark to look for on the label. That is a baseline and not a distinction at this cap. What differs is the detail around it: CAROMIO names NTC and PTC wires, ESTINGO says its overheat protection can trip early, and Molatink names an NTC sensor. None of these listings covers washing or longevity. The pairing of the KOOWEIBED and the CAROMIO on ETL with sensor detail gives them an edge for anyone who reads labels carefully."
+      "explanation": "KOOWEIBED, CAROMIO, ESTINGO, Zorvixia, LaffyLo and Molatink all name ETL, which means every one gives you a mark to look for on the label. Treat the shared mark as a floor rather than a point of difference. What differs is the detail around it: CAROMIO names NTC and PTC wires, ESTINGO says its overheat protection can trip early, and Molatink names an NTC sensor. None of these listings covers washing or longevity. The pairing of the KOOWEIBED and the CAROMIO on ETL with sensor detail gives them an edge for anyone who reads labels carefully."
     }
   ],
   "howWeEvaluated": [
