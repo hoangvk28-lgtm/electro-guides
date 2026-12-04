@@ -124,12 +124,12 @@
           "value": "0.71 pounds"
         }
       ],
-      "description": "Ring's 2K Plus pairs the removable pack with a sharper sensor, which makes it the better pick when picture matters as much as charging. Remove the Quick Release Battery Pack, recharge it, and snap it back, or hold a spare charged and swap. That is the same mechanism as the Plus above, with Retinal 2K and up to 6x enhanced zoom on top.\n\nRing gives no capacity, no runtime and no activation count, so there is no way to say how often the swap comes due. What it does say is that the pack lets you mount the doorbell anywhere for total flexibility. Night vision keeps colour for longer, switching to black and white only in total darkness, and Live View and Two-Way Talk work in real time. The unit weighs 0.71 pounds, a little heavier than the Plus.\n\nHistory and the AI alerts need a Ring Protect plan, so the free tier is a live view and motion alerts. It is the better camera and the slightly heavier unit, and a better fit for a household that wants to zoom into a face than for one that only wants a ring. It is the wrong pick if you want a battery runtime to plan around, since none is given.",
+      "description": "Ring's 2K Plus pairs the removable pack with a sharper sensor, which makes it the better pick when picture matters as much as charging. Remove the Quick Release Battery Pack, recharge it, and snap it back, or hold a spare charged and swap. That is the same mechanism as the Plus above, with Retinal 2K and up to 6x enhanced zoom on top.\n\nRing gives no capacity, no runtime and no activation count, so there is no way to say how often the swap comes due. What it does say is that the pack lets you mount the doorbell anywhere for total flexibility. Night vision holds colour for longer and goes monochrome only in total darkness, and Live View and Two-Way Talk work in real time. The unit weighs 0.71 pounds, a little heavier than the Plus.\n\nHistory and the AI alerts need a Ring Protect plan, so the free tier is a live view and motion alerts. It is the better camera and the slightly heavier unit, and a better fit for a household that wants to zoom into a face than for one that only wants a ring. It is the wrong pick if you want a battery runtime to plan around, since none is given.",
       "bestFor": "A household that wants the sharpest picture and a swappable pack, and will pay for Ring Protect.",
       "pros": [
         "Retinal 2K with up to 6x zoom is the sharpest sensor in this lineup",
         "Quick Release pack swaps in seconds, so the unit stays on the wall",
-        "Colour holds until total darkness, then falls back to black and white",
+        "Colour holds until total darkness, then drops to monochrome",
         "Mount anywhere, since the pack carries the power and not a cable"
       ],
       "cons": [
@@ -265,7 +265,7 @@
       "cons": [
         "Sealed battery means the doorbell is off the wall while it charges",
         "Refurbished, so the cell's age is unknown and no runtime is stated",
-        "Person and package alerts need a Ring subscription, sold separately"
+        "Person and package alerts require a Ring subscription to work"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0CJ5Y38C7?tag=electroguides-20",
@@ -319,7 +319,7 @@
           "value": "0.8 pounds"
         }
       ],
-      "description": "Wyze is the only doorbell here that tells you how long the battery lasts: up to 6 months. It gives no activation count for it, so I read it as the quiet-door figure and expect fewer months on a busy one. Even so, a number you can plan around is more than the five Ring-style pages offer.\n\nThe cell is built in and charges by USB-C once you detach the doorbell with the supplied pin, so it is a sealed design with a long claim rather than a swappable one. The better trick is the second power mode: hardwire it to AC and the battery becomes a backup, with 24/7 local recording possible once you add a microSD card. The frame is 1:1 at 150 by 150 degrees, so the battery is spent on a square view rather than a wide one.\n\nThe microSD card up to 256GB is sold separately, and cloud history through Cam Plus runs 14 days. It suits anyone who wants a runtime figure and the option to wire it later. It is not for someone who wants a swappable pack, because the cell is built in, and at 0.8 pounds it is heavier than the Ring Plus.",
+      "description": "Wyze alone tells you how long the battery lasts: up to 6 months. It gives no activation count for it, so I read it as the quiet-door figure and expect fewer months on a busy one. Even so, a number you can plan around is more than the five Ring-style pages offer.\n\nThe cell is built in and charges by USB-C once you detach the doorbell with the supplied pin, so it is a sealed design with a long claim rather than a swappable one. The better trick is the second power mode: hardwire it to AC and the battery becomes a backup, with 24/7 local recording possible once you add a microSD card. The frame is 1:1 at 150 by 150 degrees, so the battery is spent on a square view rather than a wide one.\n\nThe microSD card up to 256GB is sold separately, and cloud history through Cam Plus runs 14 days. It suits anyone who wants a runtime figure and the option to wire it later. It is not for someone who wants a swappable pack, because the cell is built in, and at 0.8 pounds it is heavier than the Ring Plus.",
       "bestFor": "A buyer who wants a stated runtime and the option to hardwire the doorbell later.",
       "pros": [
         "Only pick here to state a runtime, up to 6 months, to plan around",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Battery handling is what the score rewards. A swappable pack, a stated runtime, a wired backup and a sensible weight add to it, silence on capacity and hours spent off the wall subtract, and both the team's handling and the published figures go in. It is a view and not a lab reading."
+      "description": "Battery handling decides the score. A swappable pack, a stated runtime, a wired backup and a sensible weight add to it; silence on capacity and hours off the wall subtract. It is one judgement mixing what we noticed in the hand with what is published, not a lab reading."
     }
   ],
   "howToChoose": [

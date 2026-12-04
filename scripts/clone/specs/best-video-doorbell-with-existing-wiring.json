@@ -178,7 +178,7 @@
         },
         {
           "label": "Free features",
-          "value": "Alerts, two-way audio, human detection, playback"
+          "value": "Alerts, talk-back, person filter, playback"
         },
         {
           "label": "Weight",
@@ -189,12 +189,12 @@
           "value": "2 years, with 30 day returns"
         }
       ],
-      "description": "BOIFUN is the pick when you are not sure the wiring is worth trusting, because it runs wired or wireless and the doorbell works either way. Two lenses cover the visitor and the ground, and colour night vision comes from built-in spotlights. That flexibility is the practical value here: you can try the wiring first and fall back to the battery if the supply misbehaves.\n\nBOIFUN publishes no input voltage and no VA figure, which is the gap that matters for this guide. Without a published range, I cannot tell you whether your transformer will run it, so the sensible route is to treat the wired mode as untested and keep the wireless mode as a safety net. A separate chime provides audible alerts indoors, and nothing says how it connects to a mechanical one.\n\nAlerts, two-way audio, human detection and playback are all described as working with no subscription, which is a clean list. Two lenses draw more than one, so a marginal transformer is a bigger risk than usual. Testing wiring without committing is what it is good at, and a buyer who needs a published electrical rating before drilling will not get one.",
+      "description": "BOIFUN is the pick when you are not sure the wiring is worth trusting, because it runs wired or wireless and the doorbell works either way. Two lenses cover the visitor and the ground, and colour night vision comes from built-in spotlights. That flexibility is the practical value here: you can try the wiring first and fall back to the battery if the supply misbehaves.\n\nBOIFUN publishes no input voltage and no VA figure, which is the gap that matters for this guide. Without a published range, I cannot tell you whether your transformer will run it, so the sensible route is to treat the wired mode as untested and keep the wireless mode as a safety net. A separate chime provides audible alerts indoors, and nothing says how it connects to a mechanical one.\n\nThe free list is clean: alerts, talk-back, person filtering and playback all work without a subscription. Two lenses draw more than one, so a marginal transformer is a bigger risk than usual. Testing wiring without committing is what it is good at, and a buyer who needs a published electrical rating before drilling will not get one.",
       "bestFor": "A buyer unsure the old wiring will cope, who wants a wireless fallback and two lenses.",
       "pros": [
         "Runs wired or wireless, so a weak supply is not a dead end",
         "Dual lens watches the visitor and the ground at once, not either",
-        "Alerts, human detection and playback work with no plan at all",
+        "Playback and person alerts are free, so the wiring test costs no plan",
         "Bracket tilts minus 45 to 45 degrees to aim the camera downward"
       ],
       "cons": [
@@ -282,7 +282,7 @@
         "1536p Head-to-Toe HD+ video",
         "3D Motion Detection",
         "Uses existing wiring and chime",
-        "Refurbished, same limited warranty",
+        "Refurbished, new-unit warranty",
         "Alexa Greetings needs a plan"
       ],
       "specList": [
@@ -304,11 +304,11 @@
         },
         {
           "label": "Condition",
-          "value": "Like-New, tested and certified"
+          "value": "Like-New, inspected and graded"
         },
         {
           "label": "Warranty",
-          "value": "Same limited warranty as new"
+          "value": "Covered like a new unit"
         },
         {
           "label": "Alexa Greetings",
@@ -319,11 +319,11 @@
           "value": "Not stated by Ring"
         }
       ],
-      "description": "The Like-New Ring Wired Doorbell Pro is the established option, with a 1536p head-to-toe image, 3D motion detection and an install that reuses your existing doorbell wiring and chime with an included tool kit. It is refurbished, tested and certified, and it carries the same limited warranty as a new device, which is an unusual comfort on a refurbished camera. It is the one that most households will already know how to use.\n\nWhat Ring leaves out is the input range, which for a wired Ring is the central question. Ring sells a separate transformer, rated 16V and 30VA, for its wired doorbells, and that product's own description speaks of replacing an underpowered supply. I read that as a clear hint that an old transformer is the commonest bottleneck on a Ring, so check yours before you cut the old button off.\n\nAlexa Greetings, scrolling back in time and the AI alerts all need a Ring Protect subscription, so a free account gets a live view and plain motion. It suits a Ring household happy to pay for the plan and the refurbished price. Cloud history costs a monthly fee, and an unverified transformer makes this a doubtful buy until you have checked.",
+      "description": "The Like-New Ring Wired Doorbell Pro is the established option, with a 1536p head-to-toe image, 3D motion detection and an install that reuses your existing doorbell wiring and chime with an included tool kit. Refurbishment here comes with the warranty Ring gives a new doorbell, which is an unusual comfort on a used camera. It is the one that most households will already know how to use.\n\nWhat Ring leaves out is the input range, which for a wired Ring is the central question. Ring sells a separate transformer, rated 16V and 30VA, for its wired doorbells, and that product's own description speaks of replacing an underpowered supply. I read that as a clear hint that an old transformer is the commonest bottleneck on a Ring, so check yours before you cut the old button off.\n\nAlexa Greetings, scrolling back in time and the AI alerts all need a Ring Protect subscription, so a free account gets a live view and plain motion. It suits a Ring household happy to pay for the plan and the refurbished price. Cloud history costs a monthly fee, and an unverified transformer makes this a doubtful buy until you have checked.",
       "bestFor": "A Ring household that wants a wired Pro at a lower outlay and will pay for the plan.",
       "pros": [
         "Tool kit in the box handles the existing wiring and chime install",
-        "Refurbished with the same limited warranty as a new device",
+        "Refurbished, yet covered as though it were a new doorbell",
         "3D Motion Detection plots visitors for tighter, fewer alerts",
         "1536p head-to-toe image is sharp for a wired unit at this level"
       ],
@@ -649,7 +649,7 @@
     },
     {
       "spec": "Like-New refurbished",
-      "meaning": "The Ring Pro is tested and certified, with the same limited warranty as new. It may arrive in generic Amazon packaging.",
+      "meaning": "Ring covers this refurbished Pro as it would a new one, though the box may be plain Amazon cardboard.",
       "watchFor": "A refurbished unit with a shorter warranty than a new one."
     }
   ],
@@ -667,7 +667,7 @@
     {
       "task": "Check the card or plan",
       "interval": "Every two months",
-      "why": "The Wyze records around the clock to a card sold separately, and a worn card fails silently until you search for a clip."
+      "why": "A card that records around the clock, as in the Wyze, is the first part to wear out, so swap it on a schedule."
     },
     {
       "task": "Clean the lens and button",

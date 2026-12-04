@@ -59,7 +59,7 @@
           "value": "0.5 pounds"
         }
       ],
-      "description": "BOIFUN is the pick whose terms are stated most fully, and that is what a guide about the real total needs. BOIFUN says a microSD card up to 128GB is not included, names a 2 year warranty with 30 day free returns, and says essential features such as alerts, two-way audio and human detection need no subscription. A stated gap is easier to price than a silent one.\n\nWhat the box does not list is a chime, so the first ring is on your phone unless you add an indoor ringer. BOIFUN also notes you should save the app account details before reinstalling, which is a small reminder that this is an app-first doorbell. The battery is claimed at up to 60 days at 30 ten second activations, a figure you can divide, and the no-drill setup spares the fixings.\n\nThe real total is the doorbell plus a card, with a chime on top if the house needs one. It joins 2.4 GHz only, and optional cloud storage is a paid plan. A buyer who wants the clearest terms at the cap is served well, and a chime in the box or a 5 GHz connection is where it falls short.",
+      "description": "BOIFUN is the pick whose terms are stated most fully, and that is what a guide about the real total needs. BOIFUN says a microSD card up to 128GB is not included, names a 2 year warranty with 30 day free returns, and says essential features such as alerts, two-way audio and human detection need no subscription. A stated gap is easier to price than a silent one.\n\nWhat the box does not list is a chime, so the first ring is on your phone unless you add an indoor ringer. BOIFUN also notes you should save the app account details before reinstalling, which is a small reminder that this is an app-first doorbell. The battery is claimed at up to 60 days at 30 ten second activations, a figure you can divide, and the no-drill setup spares the fixings.\n\nThe real total is the doorbell plus a card, with a chime on top if the house needs one. It joins 2.4 GHz only, and optional cloud storage is a paid plan. A buyer who wants the clearest terms at the cap is served well, and a bundled ringer or a 5 GHz connection are where it falls short, and the same goes for a ringer.",
       "bestFor": "A buyer who wants the clearest terms at the cap and will add a card and a chime themselves.",
       "pros": [
         "States the card is not included, the warranty and the 30 day returns",
@@ -124,7 +124,7 @@
           "value": "2.4 GHz only"
         }
       ],
-      "description": "VanaOrbi says what the free tier is: without a cloud subscription, two-way audio, human detection and real-time notifications remain available. It also says what you give up, since live view, saving and replaying clips sit behind the cloud plan. That is as honest a sentence as this cap produces, and it makes the real total easy to work out.\n\nThe real total here is the doorbell plus a plan if you ever want to see a clip, because no local storage is stated and no chime is listed. Four infrared LEDs handle night and the AI filters people from other motion. No battery runtime or weight is published, so those two numbers are for you to find out.\n\nIt is a doorbell for someone who wants to be told that a person is at the door and has no interest in reviewing footage. Stored clips are beyond it because no card slot is named, and so is a chime in the box. The 2.4 GHz band is the only one it joins.",
+      "description": "VanaOrbi says what the free tier is: without a cloud subscription, two-way audio, human detection and real-time notifications remain available. It also says what you give up, since live view, saving and replaying clips sit behind the cloud plan. That is as honest a sentence as this cap produces, and it makes the real total easy to work out.\n\nThe real total here is the doorbell plus a plan if you ever want to see a clip, because no local storage is stated and no chime is listed. Four infrared LEDs handle night and the AI filters people from other motion. No battery runtime or weight is published, so those two numbers are for you to find out.\n\nIt is a doorbell for someone who wants to be told that a person is at the door and has no interest in reviewing footage. Stored clips are beyond it because no card slot is named, and so is any bundled ringer. The 2.4 GHz band is the only one it joins.",
       "bestFor": "A buyer who wants to be told that a person is at the door and will never replay footage.",
       "pros": [
         "Says plainly that alerts, talk and human detection work with no plan",
@@ -639,7 +639,7 @@
     },
     {
       "spec": "Alexa or Blink Chime, sold separately",
-      "meaning": "The Blink's own title wording. The doorbell works and the house hears nothing until you add a speaker or a chime.",
+      "meaning": "The Blink's own title wording. Nothing sounds indoors until a speaker or a Blink Chime is added, however well the camera itself works.",
       "watchFor": "A title that mentions the chime only as a compatible extra."
     },
     {
@@ -657,7 +657,7 @@
     {
       "task": "Buy and test a card",
       "interval": "On day one, then every two months",
-      "why": "The BOIFUN takes a card up to 128GB and ships without one, and a failed card looks the same as a working one until you need a clip."
+      "why": "BOIFUN ships without a card, so buy one and check a clip from it within a week."
     },
     {
       "task": "Open a clip on a free account",

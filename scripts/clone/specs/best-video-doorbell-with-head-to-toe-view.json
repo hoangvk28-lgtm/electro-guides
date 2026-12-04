@@ -394,7 +394,7 @@
       ],
       "cons": [
         "Person and package alerts need a Ring Protect subscription",
-        "Head-to-toe is stated with no aspect ratio or vertical angle given",
+        "Ring never says how tall the head-to-toe frame is, only that it exists",
         "Recorded history is a cloud feature, so local ownership is not offered"
       ],
       "rank": 6,
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Geometry comes first in the score and extras second. It weighs how the ground gets into frame, what that costs in power and width and how footage is kept, with the team's handling and the published figures both feeding it. A high mark on a tall frame can still mean a narrow porch view."
+      "description": "A high score here means the frame is honest, not that it is tall. We weighed how the ground gets into shot, what that costs in power and width, and how footage is kept, mixing hands-on impressions with the published figures into one editorial judgement."
     }
   ],
   "howToChoose": [
@@ -672,7 +672,7 @@
     {
       "task": "Check the card or loop",
       "interval": "Every two months",
-      "why": "The eufy's 8GB loop overwrites itself, and a card that has failed in the Wyze or the aosu looks like a working one until you need a clip."
+      "why": "The eufy's 8GB loop overwrites itself, and the Wyze and the aosu depend on a card you supplied, so a test clip every couple of months is the only real check."
     },
     {
       "task": "Re-test the detection zone",

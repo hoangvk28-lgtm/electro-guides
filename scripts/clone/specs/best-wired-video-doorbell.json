@@ -254,7 +254,7 @@
           "value": "Alexa and Google Assistant"
         }
       ],
-      "description": "The Kasa KD110 is the wired pick that states its requirement plainly: a 16 to 24V AC transformer with 10 VA minimum for continuous power, with no batteries and no recharging. It records continuously to a microSD card up to 256GB, noting that version 1 only supports 128GB, which turns always-on power into a full rolling record you own. The box includes a chime, a 15 degree wedge, jumpers for an existing chime and wire extensions.\n\nThe picture is 2K at 3MP with a 160 degree diagonal view, and infrared night vision reaches 30 feet. IP64 is a modest weather rating, which resists splashes better than a hose, so an exposed doorstep needs a sheltered position. Alexa and Google Assistant both work, and the doorbell can play video on a compatible display.\n\nA paid Kasa Care plan adds cloud history, though the free tier is a live view and the card. Continuous recording with the least setup is what it does well, and a diagonal angle proved tall is not something Kasa can offer. The card is not included, and the older version of the unit tops out at a smaller capacity.",
+      "description": "The Kasa KD110 is the wired pick that states its requirement plainly: a 16 to 24V AC transformer with 10 VA minimum for continuous power, with no batteries and no recharging. It records continuously to microSD, with a 256GB ceiling, noting that version 1 only supports 128GB, which turns always-on power into a full rolling record you own. The box includes a chime, a 15 degree wedge, jumpers for an existing chime and wire extensions.\n\nThe picture is 2K at 3MP with a 160 degree diagonal view, and infrared night vision reaches 30 feet. IP64 is a modest weather rating, which resists splashes better than a hose, so an exposed doorstep needs a sheltered position. Alexa and Google Assistant both work, and the doorbell can play video on a compatible display.\n\nA paid Kasa Care plan adds cloud history, though the free tier is a live view and the card. Continuous recording with the least setup is what it does well, and a diagonal angle proved tall is not something Kasa can offer. The card is not included, and the older version of the unit tops out at a smaller capacity.",
       "bestFor": "A wired house that wants continuous recording to its own card and a chime in the box.",
       "pros": [
         "Records continuously to a card up to 256GB, so a full day is kept",
@@ -319,12 +319,12 @@
           "value": "Existing doorbell wiring and chime"
         }
       ],
-      "description": "Wyze offers the same always-on recording as the Kasa, with a better weather rating and a package monitor named in the title. The doorbell takes 16 to 24 VAC with a 10 VA minimum and records 24/7 to a microSD card sold separately, so the continuous-power benefit is a rolling day of footage on a card you control. For a front door that is the core reason to go wired.\n\nIP65 is a step above the Kasa's IP64, so a wet doorstep is better served here, and colour night vision with a starlight sensor holds the step readable at night. The 2K picture is described as head-to-toe, with no aspect ratio given, so the vertical coverage is a claim to test. Alexa and Google Assistant both work for voice checks.\n\nThe chime handling is the install detail to watch, since a mechanical chime may want a supplied kit fitted inside. There is no battery to ride out a dip, so a weak supply will reboot it, a point covered in our existing wiring guide. A house with no doorbell wiring cannot use it, and cloud history without a plan is not part of the deal.",
+      "description": "Wyze offers the same always-on recording as the Kasa, with a better weather rating and a package monitor named in the title. The doorbell takes 16 to 24 VAC with a 10 VA minimum and records 24/7 to a microSD card sold separately, so the continuous-power benefit is a rolling day of footage on a card you control. For a front door that is the core reason to go wired.\n\nIP65 is a step above the Kasa's IP64, so a wet doorstep is better served here, and a starlight sensor in colour night vision keeps the step legible after dark. The 2K picture is described as head-to-toe, with no aspect ratio given, so the vertical coverage is a claim to test. Alexa and Google Assistant both work for voice checks.\n\nThe chime handling is the install detail to watch, since a mechanical chime may want a supplied kit fitted inside. There is no battery to ride out a dip, so a weak supply will reboot it, a point covered in our existing wiring guide. A house with no doorbell wiring cannot use it, and cloud history without a plan is not part of the deal.",
       "bestFor": "A wired house that wants 24/7 card recording and a better weather rating at a modest outlay.",
       "pros": [
         "24/7 recording to a card keeps a rolling day of footage you own",
         "IP65 housing handles a wet doorstep better than the Kasa's IP64",
-        "Colour night vision with a starlight sensor keeps the step readable",
+        "A starlight sensor keeps colour night vision legible on the step",
         "Package monitor is named in the title alongside Alexa and Google"
       ],
       "cons": [
@@ -384,7 +384,7 @@
           "value": "Alexa"
         }
       ],
-      "description": "The Ring Wired Doorbell 2K Plus is the most house-proud pick, with four finishes to match a front door and Retinal 2K video. Hardwiring taps your existing doorbell system for power and convenience, so the doorbell is never flat and Low-Light Sight can hold true colour with only a little ambient light. In total darkness it falls back to black and white.\n\nThe zoom figure is inconsistent, with up to 6x in the title and 4x in the feature text, so I would trust the lower number. Instant mobile alerts come from Motion Detection, and Alexa lets an Echo announce a visitor. No input voltage or aspect ratio is published, so the supply and the vertical field are both items to check.\n\nVideo Descriptions, which put a plain sentence in your notification, need a compatible Ring subscription and are not offered in Illinois. Scrolling back through history and the smarter alerts also sit behind a plan. A Ring household wanting a wired unit to match the door will be pleased, though continuous local recording is nowhere mentioned.",
+      "description": "The Ring Wired Doorbell 2K Plus is the most house-proud pick, with four finishes to match a front door and Retinal 2K video. Hardwiring taps your existing doorbell system for power and convenience, so the doorbell is never flat and Low-Light Sight can hold true colour with only a little ambient light. Only total darkness drains the colour out.\n\nThe zoom figure is inconsistent, with up to 6x in the title and 4x in the feature text, so I would trust the lower number. Instant mobile alerts come from Motion Detection, and Alexa lets an Echo announce a visitor. No input voltage or aspect ratio is published, so the supply and the vertical field are both items to check.\n\nVideo Descriptions, which put a plain sentence in your notification, need a compatible Ring subscription and are not offered in Illinois. Scrolling back through history and the smarter alerts also sit behind a plan. A Ring household wanting a wired unit to match the door will be pleased, though continuous local recording is nowhere mentioned.",
       "bestFor": "A Ring household that wants a wired unit with a finish to match the door and good colour at night.",
       "pros": [
         "Four premium finishes let it match a painted or metal front door",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "This score is an opinion about always-on usefulness. Continuous recording, local storage, PoE and a stated frame shape raise it, plan walls and unstated electrical limits lower it, and both the team's handling and the published figures feed it. Nothing on a bench produced it."
+      "description": "Always-on usefulness earns this score. Continuous recording, local storage, PoE and a stated frame shape raise it, while plan walls and unstated electrical limits lower it. Hands-on impressions and published figures both feed that judgement, which no bench produced."
     }
   ],
   "howToChoose": [
@@ -657,7 +657,7 @@
     {
       "task": "Confirm the card is recording",
       "interval": "Every two months",
-      "why": "The Wyze and the Kasa write constantly, so a card wears faster than an event camera's, and a failed one hides until you search for a clip."
+      "why": "Constant writing is hard on a card, and both the Wyze and the Kasa do it, so replace one before it fails rather than after."
     },
     {
       "task": "Check the PoE connection",

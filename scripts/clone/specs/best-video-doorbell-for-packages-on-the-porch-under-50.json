@@ -64,7 +64,7 @@
       "pros": [
         "160 degree lens takes in the porch sides, and 2K leaves room to crop",
         "Person alerts and custom zones come with no monthly fee at all",
-        "5,200 mAh cell is quoted at up to 180 days on a quiet door",
+        "Up to 180 days from a 5,200 mAh cell, on a door that rarely rings",
         "Ring Call turns a doorbell press into a phone call you can answer"
       ],
       "cons": [
@@ -133,7 +133,7 @@
         "Colour night vision drops to black and white only in near darkness"
       ],
       "cons": [
-        "No aspect ratio or vertical angle follows the head-to-toe wording",
+        "The head-to-toe wording is never followed by a ratio or a tall angle",
         "Indoor ringing needs Alexa or a Blink Chime bought separately",
         "Person detection needs a Blink subscription, so free alerts are plain motion"
       ],
@@ -254,13 +254,13 @@
           "value": "Semi-duplex two-way"
         }
       ],
-      "description": "Taishixing has the widest stated lens, 170 degrees, and it earns that on a monitor system. The outdoor unit talks to a 4.3 inch indoor screen over a private 2.4 GHz link, so no router, app or account is involved. For a parcel porch that is an odd fit, because a parcel left at the door is invisible until someone presses the bell.\n\nTaishixing states plainly that motion detection is not supported. That is the deciding fact for this guide: the camera wakes on a press, and nothing records or alerts on a courier who leaves a box and walks away. The 1800 mAh cell is quoted at up to 2 months of typical use, and the monitor stays plugged in. Even the weather rating is inconsistent, with IP68 in the title and IP65 in the description, so I would trust the lower one.\n\nGeometry is its saving grace. A 170 degree lens sees the full width of a porch from the door, and a monitor lets you check the step by eye. A box left without a ring is invisible to it, since nothing triggers without a press, so an alert-hungry porch should look elsewhere.",
+      "description": "Taishixing has the widest stated lens, 170 degrees, and it earns that on a monitor system. The outdoor unit talks to a 4.3 inch indoor screen over a private 2.4 GHz link, so no router, app or account is involved. For a parcel porch that is an odd fit, because a parcel left at the door is invisible until someone presses the bell.\n\nTaishixing states plainly that motion detection is not supported. That is the deciding fact for this guide: the camera wakes on a press, and nothing records or alerts on a courier who leaves a box and walks away. Taishixing says its 1800 mAh cell lasts up to 2 months of typical use, and the monitor stays plugged in. Even the weather rating is inconsistent, with IP68 in the title and IP65 in the description, so I would trust the lower one.\n\nGeometry is its saving grace. A 170 degree lens sees the full width of a porch from the door, and a monitor lets you check the step by eye. A box left without a ring is invisible to it, since nothing triggers without a press, so an alert-hungry porch should look elsewhere.",
       "bestFor": "A household with no phone or router tie-in that wants the widest lens and checks the step by eye.",
       "pros": [
         "170 degree lens is the widest stated here and sees the porch sides",
         "Indoor 4.3 inch screen shows the step without opening any app",
         "Private 2.4 GHz link means no router, account or plan to maintain",
-        "1800 mAh cell is quoted at up to 2 months of typical use"
+        "Typical use is said to stretch the 1800 mAh cell to up to 2 months"
       ],
       "cons": [
         "No motion detection, so a left parcel triggers nothing at all",

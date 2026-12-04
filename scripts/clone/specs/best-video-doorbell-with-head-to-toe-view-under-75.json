@@ -60,7 +60,7 @@
         }
       ],
       "description": "In a single lens group, the Wyze is the one that tells you its frame shape and its angle in both directions. A 1:1 sensor at 150 by 150 degrees gives the vertical field exactly as much room as the horizontal, so the mat is in the picture without a second lens. That makes it the cheapest honest answer to the head-to-toe question on this page.\n\nThe single lens is also why the battery claim is believable. One sensor waking per event is the reason for up to six months of battery, and AC hardwiring is there if you want continuous power. Storage is a microSD card up to 256GB that you buy, and Cam Plus offers 14 days of cloud history on top. Person, vehicle and package monitoring is named in the title.\n\nWhat you give up for the square frame is width, so a wide porch loses its edges, and the 1536 pixel face is good, not the sharpest at this cap. Built-in memory is absent here, since no card is in the box, and only the dearer dual camera models in our main head-to-toe guide ship memory inside. Compared with a dual camera model, the Wyze trades a dedicated ground lens for a longer battery and a lower price.",
-      "bestFor": "A standard doorstep where one honest square frame covers the visitor and the parcel.",
+      "bestFor": "A plain doorstep where a single square frame has to hold visitor and parcel together.",
       "pros": [
         "1:1 frame at 150 by 150 degrees puts the mat in shot with one lens",
         "One sensor explains a claim of up to six months of battery",
@@ -68,7 +68,7 @@
         "Person, vehicle and package monitoring is named in the title"
       ],
       "cons": [
-        "No card in the box, so nothing records locally until you buy one",
+        "Nothing records locally until you buy a card, since none ships with it",
         "Square frame gives up side to side width on a very wide porch",
         "Face detail is good but not the sharpest, at 1536 pixels square"
       ],
@@ -243,7 +243,7 @@
         },
         {
           "label": "Local storage",
-          "value": "TF card up to 128GB, not included"
+          "value": "TF card of 128GB or less, not included"
         },
         {
           "label": "Free cloud",
@@ -254,7 +254,7 @@
           "value": "Adhesive, or screws into the frame"
         }
       ],
-      "description": "KAMEP makes the boldest head-to-toe claim here and gives the least to check it with. A 180 degree head-to-toe view is promised on a 2K lens, and no aspect ratio or vertical angle follows. A wide 16:9 frame can carry that exact wording and still crop the ground, so I would call it wide and not yet proven tall.\n\nThe package around it is friendly. An indoor chime is in the box, the battery is quoted at 2 to 3 months, and the adhesive mount means a renter can fit it without drilling, with screws available for a firmer fix. Basic free cloud keeps six second clips on a seven day loop, or you can add a TF card up to 128GB. Night vision reaches 33 feet.\n\nThe false alert claim, a 90 percent cut, has nothing behind it that I would repeat, so judge the filter on your own door. It joins 2.4 GHz only. This is the pick for a first time buyer who wants a chime and an easy mount, and not for someone who needs the vertical coverage proved before they pay.",
+      "description": "KAMEP makes the boldest head-to-toe claim here and gives the least to check it with. A 180 degree head-to-toe view is promised on a 2K lens, and no aspect ratio or vertical angle follows. A wide 16:9 frame can carry that exact wording and still crop the ground, so I would call it wide and not yet proven tall.\n\nThe package around it is friendly. An indoor chime is in the box, the battery is quoted at 2 to 3 months, and the adhesive mount means a renter can fit it without drilling, with screws available for a firmer fix. Basic free cloud keeps six second clips on a seven day loop, or you can add a TF card of 128GB or less. Night vision reaches 33 feet.\n\nThe false alert claim, a 90 percent cut, has nothing behind it that I would repeat, so judge the filter on your own door. It joins 2.4 GHz only. This is the pick for a first time buyer who wants a chime and an easy mount, and not for someone who needs the vertical coverage proved before they pay.",
       "bestFor": "A renter who wants an easy adhesive mount and a chime and will test the frame with a real parcel.",
       "pros": [
         "Adhesive mount fits without drilling, with screws for a firmer fix",
@@ -281,7 +281,7 @@
       "specs": [
         "Head-to-toe video, 66% more vertical",
         "Built-in battery, USB-C charging",
-        "Refurbished, same limited warranty as new",
+        "Refurbished, covered like a new unit",
         "Person and package alerts need a plan",
         "Live View and Two-Way Talk"
       ],
@@ -300,7 +300,7 @@
         },
         {
           "label": "Warranty",
-          "value": "Same limited warranty as a new device"
+          "value": "Covered as a new unit is"
         },
         {
           "label": "Smart alerts",
@@ -319,11 +319,11 @@
           "value": "0.39 pounds"
         }
       ],
-      "description": "The Like-New Ring Battery Doorbell is the one pick here that quotes a vertical improvement as a number: 66 percent more vertical coverage over the earlier version, with head-to-toe video. That is a relative figure, so it tells you the frame got taller without telling you how tall it is. It is still more than the wide angle claims elsewhere in this lineup give you.\n\nIt is refurbished, tested and certified, with the same limited warranty as a new device, and it may arrive in a generic Amazon box. The built-in battery charges by USB-C, which means detaching the doorbell from the wall and plugging in the included cable. Live View, Two-Way Talk and motion alerts are standard, and the unit is light at 0.39 pounds.\n\nThe smart alerts that tell you a person or a package is at the door need a Ring subscription, sold separately, so on a free account you get plain motion. The sealed battery means the doorbell is off the wall for the length of a charge. A household already in the Ring app gets a taller frame for less, though package alerts at no charge are not part of the offer.",
+      "description": "The Like-New Ring Battery Doorbell is the one pick here that quotes a vertical improvement as a number: 66 percent more vertical coverage over the earlier version, with head-to-toe video. That is a relative figure, so it tells you the frame got taller without telling you how tall it is. It is still more than the wide angle claims elsewhere in this lineup give you.\n\nRefurbishment is covered by the warranty Ring gives a new doorbell, and the box may be a generic Amazon one. The built-in battery charges by USB-C, which means detaching the doorbell from the wall and plugging in the included cable. Live View, Two-Way Talk and motion alerts are standard, and the unit is light at 0.39 pounds.\n\nThe smart alerts that tell you a person or a package is at the door need a Ring subscription, sold separately, so on a free account you get plain motion. The sealed battery means the doorbell is off the wall for the length of a charge. A household already in the Ring app gets a taller frame for less, though package alerts at no charge are not part of the offer.",
       "bestFor": "A Ring household that wants a taller frame at a lower outlay and accepts a refurbished unit.",
       "pros": [
         "66% more vertical coverage is a number, unlike most claims here",
-        "Refurbished with the same limited warranty as a new device",
+        "Refurbished, but covered the way a new doorbell is covered",
         "Light at 0.39 pounds, so a modest mount is enough for the door",
         "Live View, Two-Way Talk and motion alerts work with the app"
       ],
@@ -649,7 +649,7 @@
     },
     {
       "spec": "Refurbished, like-new",
-      "meaning": "The Ring unit is tested and certified, with the same limited warranty as new. It may arrive in a generic box.",
+      "meaning": "Ring's refurbishment covers the unit like a new one, though the box may be plain.",
       "watchFor": "A refurbished unit with a shorter warranty than the new one."
     }
   ],
@@ -667,7 +667,7 @@
     {
       "task": "Check the card is recording",
       "interval": "Every two months",
-      "why": "The Wyze and the aosu both ship with no card, and a worn one fails without any sign until you search for a clip."
+      "why": "Neither the Wyze nor the aosu ships with a card, so put one in on day one and open a clip to prove it works."
     },
     {
       "task": "Recharge by USB-C",
@@ -691,7 +691,7 @@
     },
     {
       "q": "Is a refurbished Ring doorbell worth buying?",
-      "a": "It can be. The Like-New unit is tested and certified, with the same limited warranty as a new device, and it may arrive in generic packaging. The 66 percent vertical gain is real but relative. Its person and package alerts still need a subscription, which is the larger running cost."
+      "a": "It can be. Ring inspects the Like-New unit and covers it as it would a new one, though the packaging may be generic. The 66 percent vertical gain is real but relative. Its person and package alerts still need a subscription, which is the larger running cost."
     },
     {
       "q": "How long will the battery last in practice?",
@@ -707,7 +707,7 @@
     },
     {
       "q": "Will an app update ever break a doorbell like this?",
-      "a": "It can, and nobody promises otherwise. The Ring carries the same limited hardware warranty as a new device, which is a separate matter from software support. The Wyze and the aosu are the better hedge, since both record to a card you own, while the Blink's person alerts depend on a plan that could change its terms."
+      "a": "It can, and nobody promises otherwise. The refurbished Ring has hardware cover equal to a new one's, which is a separate matter from software support. The Wyze and the aosu are the better hedge, since both record to a card you own, while the Blink's person alerts depend on a plan that could change its terms."
     }
   ],
   "relatedGuides": [

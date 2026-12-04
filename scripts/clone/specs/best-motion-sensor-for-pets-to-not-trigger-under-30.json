@@ -1,0 +1,693 @@
+{
+  "guideSlug": "best-motion-sensor-for-pets-to-not-trigger-under-30",
+  "categorySlug": "smart-home",
+  "mainKeyword": "motion sensor for pets to not trigger under $30",
+  "guideTitle": "Best Motion Sensors for Pets Under $30 (2026)",
+  "metaTitle": "Best Pet Friendly Motion Sensors $30",
+  "metaDescription": "Six motion sensors under $30 for homes with pets, comparing PIR against radar at the cap and which of them a cat will still defeat.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "At this budget, a motion sensor for a house with pets comes in two technologies, and the choice between them is the real decision. Passive infrared, or PIR, reads heat moving across a set of zones. It is cheap, runs for years on a small battery and is the technology inside almost every sensor under the cap. Radar is the newer option, and it detects movement through a different physics that does not care about heat at all.",
+    "That difference matters most around animals. A PIR sensor cannot tell a cat from a person by heat alone, so makers lean on lens masks, weight thresholds or simply on you mounting it high. A radar sensor sees micro movement, including breathing, which makes it better at noticing a person who is sitting still and worse at ignoring a cat, because a cat is a moving object like any other.",
+    "This page ranks six sensors under the cap on that split. Most are PIR, one is a radar presence sensor, and one is a wired alarm class detector that belongs to a different world. For each one we say what mechanism, if any, backs its pet claim, which kind of animal still defeats it, and what a hub or a panel will cost you on top."
+  ],
+  "expertTake": "Decide whether you want presence or motion, because at this cap the answer picks the technology. A PIR sensor is the right tool for a hallway light and a poor one for a sofa. A radar sensor reports someone sitting still and reports a cat too, unless you can mask a zone. Then look for a stated mechanism behind any pet claim, mount the sensor high, and ignore a pet friendly label that explains nothing.",
+  "products": [
+    {
+      "asin": "B0H4GD6GGK",
+      "badge": "Best Bluetooth and Zigbee",
+      "name": "Shelly BLU Motion ZB Zigbee and Bluetooth PIR Light Sensor",
+      "specs": [
+        "PIR motion plus light",
+        "Zigbee and Bluetooth",
+        "Beacon mode, AES encryption",
+        "3-year warranty stated",
+        "Works with Alexa, Home Assistant"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR motion with a light sensor"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Zigbee and Bluetooth"
+        },
+        {
+          "label": "Security",
+          "value": "AES encryption, beacon mode"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Alexa, Home Assistant, Google, SmartThings"
+        },
+        {
+          "label": "Warranty",
+          "value": "3-year warranty and professional support stated"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Not stated"
+        },
+        {
+          "label": "Class",
+          "value": "Hub or Bluetooth gateway sensor"
+        },
+        {
+          "label": "Weight",
+          "value": "0.06 pounds"
+        }
+      ],
+      "description": "Shelly is the most flexible sensor in this guide, because it talks both Bluetooth and Zigbee and states a three year warranty. That means it can join a Zigbee hub or a Shelly app over Bluetooth, which suits a house that has not committed to a protocol. It also carries a light sensor, so a lamp can turn on only in the dark.\n\nNo pet immunity is stated anywhere, and that is the honest reading. It is a plain PIR sensor, and a cat or a dog crossing its field will register unless you place it high and angle it away from the floor. The maker pitches it for hallways, entryways and garage reminders, which suggests its detection logic is aimed at people.\n\nIt is tiny at 0.06 pounds and AES encrypted, with a beacon mode for presence tracking. It needs a Bluetooth or Zigbee gateway to do anything useful, so count the hub in the price. For a house with a large dog it is the wrong choice, and for a cat that stays on the floor and a sensor aimed above it, it does a clean job.",
+      "bestFor": "A house with a small cat where the sensor can sit high and join either Bluetooth or Zigbee.",
+      "pros": [
+        "Speaks both Zigbee and Bluetooth, so it fits an unsettled smart home",
+        "A built in light sensor lets lamps come on only when the room is dark",
+        "A three year warranty and AES encryption are stated by the maker",
+        "Tiny and light, so it hides easily on a shelf or a door frame"
+      ],
+      "cons": [
+        "No pet immunity is stated, so mounting height is the only defence",
+        "It needs a Bluetooth or Zigbee gateway before it does anything",
+        "A large dog will register unless the sensor is aimed above its back"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0H4GD6GGK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/3179OcwxmmL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CNGKFG9Y",
+      "badge": "Best radar presence",
+      "name": "SONOFF SNZB-06P Zigbee Presence Sensor, 5.8GHz Radar",
+      "specs": [
+        "5.8GHz radar presence",
+        "Detects stationary person",
+        "Built in light detector",
+        "Zigbee 3.0, hub required",
+        "Local scenes without internet"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "5.8GHz microwave radar, detects movement or a stationary person"
+        },
+        {
+          "label": "Light sensing",
+          "value": "Built in light detector"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee 3.0, hub required"
+        },
+        {
+          "label": "Hubs named",
+          "value": "SONOFF NSPanel Pro, iHost, ZB Bridge Pro, ZBDongle-E, Echo Plus 2nd gen"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Alexa, Google Home, SmartThings, IFTTT, Home Assistant"
+        },
+        {
+          "label": "Local operation",
+          "value": "Scenes run with no internet connection"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "0.07 pounds"
+        }
+      ],
+      "description": "SONOFF's presence sensor is the radar option under the cap, and it changes the pet question rather than answering it. A 5.8GHz radar detects movement or a stationary person, which means a person reading on a sofa stays detected where a PIR sensor would give up. The cost is that a cat moving through the field is also a moving object, and the sensor states no mechanism for ignoring one.\n\nNo zones are described, so you cannot exclude the cat's favourite cushion in software, which is the standard radar answer to pets. It carries a light detector so lights come on only in the dark, and it supports Zigbee 3.0 with hubs such as the NSPanel Pro, iHost, ZB Bridge Pro and ZBDongle-E. Scenes run locally even with no internet.\n\nIt is wired into the same pet limits as any radar sensor: a person who sits still is seen, and an animal that moves is seen too. For a living room where lights keep switching off on a still reader, this is the fix, and for a house where the cat patrols at night it may light the room. Mount it so the cat's path is outside the field.",
+      "bestFor": "A living room where PIR sensors keep turning the lights off on someone sitting still, and pets stay off the area.",
+      "pros": [
+        "Radar detects a stationary person, which PIR sensors lose after a pause",
+        "A built in light detector keeps lamps off in daylight",
+        "Zigbee scenes run with no internet connection, so automations survive an outage",
+        "Many hubs and ecosystems are named, including Home Assistant and SmartThings"
+      ],
+      "cons": [
+        "No pet immunity or zone exclusion is stated, so a cat will register",
+        "Needs a Zigbee hub, which is a purchase on top of the sensor",
+        "A radar sensor can see through light walls, which can trigger from the next room"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0CNGKFG9Y?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31jV584oU9L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H2HXRNB7",
+      "badge": "Best adjustable timeout",
+      "name": "SONOFF SenseGuard SNZB-03PR2 Zigbee Motion and Light Sensor",
+      "specs": [
+        "PIR motion plus lux",
+        "5 to 60 second interval",
+        "360 degree adjustable head",
+        "Magnetic, adhesive or standalone",
+        "Zigbee hub required"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR motion with a light sensor and lux history"
+        },
+        {
+          "label": "Detection interval",
+          "value": "5 to 60 seconds, adjustable"
+        },
+        {
+          "label": "Mounting",
+          "value": "Magnetic, adhesive or standalone; head rotates 360 degrees"
+        },
+        {
+          "label": "Ceiling option",
+          "value": "Optional downlight accessory"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee, hub required"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Home Assistant (Z2M or ZHA), Alexa, SmartThings"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Not stated"
+        },
+        {
+          "label": "Dimensions",
+          "value": "2.3 x 1.7 x 1.7 inches"
+        }
+      ],
+      "description": "SONOFF's PR2 gives you the one pet tool a PIR sensor can really use: an adjustable head that rotates 360 degrees. Aim it up and away from the floor and the animal drops out of the field, which is the mounting trick that does more than any badge. The detection interval is adjustable from 5 to 60 seconds, so short settings suit a hallway and long ones suit a bedroom.\n\nIt carries a light sensor with calibration and exportable history, so a lamp can come on only when a room is occupied and dark. Mounting is magnetic, adhesive or standalone, and an optional downlight accessory allows a ceiling position, which is the best place to keep a cat below the field. It needs a Zigbee hub and works with Home Assistant, Alexa and SmartThings.\n\nNo pet claim is made, so the protection is geometry and nothing else. That is the fair reading at this cap, and the adjustable head makes it the better of the two SONOFF PIR picks for a pet owner. Choose it for a small cat and a ceiling mount, and skip it if a large dog roams at head height.",
+      "bestFor": "A bedroom or hallway where the sensor can be aimed above a cat and a lamp should respond to lux.",
+      "pros": [
+        "A 360 degree adjustable head lets you aim above the floor, where pets are",
+        "Detection interval from 5 to 60 seconds suits hallways and bedrooms",
+        "Lux history and calibration make lighting scenes more accurate",
+        "Magnetic, adhesive or standalone mounting adapts to most rooms"
+      ],
+      "cons": [
+        "No pet immunity is stated, so a large dog at head height will register",
+        "A ceiling mount needs an optional accessory that is sold separately",
+        "Needs a Zigbee hub, which adds to the cost at this cap"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H2HXRNB7?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31GZ5xmv07L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GYJML9L4",
+      "badge": "Best low cost Zigbee",
+      "name": "Besisglas Zigbee Motion Sensor, Pet Friendly",
+      "specs": [
+        "Zigbee, hub required",
+        "Pet friendly label",
+        "Home Assistant, SmartThings",
+        "Echo with Zigbee hub",
+        "0.08 pounds"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, details not published"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Labelled pet friendly; no weight limit or mechanism published"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee, hub required"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Home Assistant, SmartThings, Aeotec, Homey, Hubitat, Echo with Zigbee"
+        },
+        {
+          "label": "Detection range and angle",
+          "value": "Not published"
+        },
+        {
+          "label": "Battery",
+          "value": "Not published"
+        },
+        {
+          "label": "Weight",
+          "value": "0.08 pounds"
+        },
+        {
+          "label": "Dimensions",
+          "value": "2.8 x 0.8 x 1 inch"
+        }
+      ],
+      "description": "Besisglas is the cheapest Zigbee sensor here that calls itself pet friendly, and it is the clearest case of a label with nothing behind it. The claim is that it is designed to minimise false alerts from pets, with no weight limit, no mask and no zone behind the sentence. A buyer can only treat it as a plain PIR sensor and mount it accordingly.\n\nThe things that decide a hallway or a bedroom, the detection range, the angle and the battery life, are not published at all. That is a real handicap, because a sensor without a stated field of view cannot be placed with confidence. It does list the right hubs, Home Assistant, SmartThings, Aeotec, Homey, Hubitat and Echo devices with a Zigbee radio.\n\nAt 0.08 pounds and a slim body it is easy to hide. It is the sensor I would buy as a cheap extra for a spare room and not for a pet critical doorway. The price tier is low, the missing figures are the cost, and a pet owner should prefer a sensor that tells them how far it sees.",
+      "bestFor": "A spare room or a closet where a cheap Zigbee sensor is enough and a pet seldom walks.",
+      "pros": [
+        "One of the lowest cost Zigbee sensors under the cap, with a long hub list",
+        "Lists Home Assistant, SmartThings, Aeotec, Homey and Hubitat compatibility",
+        "Slim at 0.08 pounds, so it hides easily on a shelf or a frame",
+        "Plain PIR behaviour is predictable once you aim it above the floor"
+      ],
+      "cons": [
+        "No range, angle or battery figure is published, so placement is guesswork",
+        "Pet friendly is a label with no weight limit or mechanism behind it",
+        "Needs a Zigbee hub, which adds to the cost at this cap"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GYJML9L4?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Ttb62I92L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HSSNP738",
+      "badge": "Best wired alarm class",
+      "name": "Girftong Pet Immune Wireless PIR Sensor, 110 Degree, DC 9-16V",
+      "specs": [
+        "PIR, 110 degrees",
+        "Pet immune",
+        "3 level pulse setting",
+        "N.O. or N.C. output",
+        "DC 9 to 16V"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, 110 degree wide angle probe"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Described as accommodating pets; no weight limit published"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Adjustable, three pulse levels"
+        },
+        {
+          "label": "Output",
+          "value": "Normally open or normally closed, configurable"
+        },
+        {
+          "label": "Supply",
+          "value": "DC 9 to 16V"
+        },
+        {
+          "label": "Class",
+          "value": "Alarm panel sensor, not a smart home hub sensor"
+        },
+        {
+          "label": "Mounting",
+          "value": "Wall mount"
+        },
+        {
+          "label": "Weight",
+          "value": "0.36 pounds"
+        }
+      ],
+      "description": "Girftong is a different animal: an alarm class detector that wires to a panel with a normally open or normally closed output and runs on 9 to 16 volts. It is not a Zigbee or Bluetooth sensor and it will not join a smart home hub without a gateway. If you already have an alarm panel, it is a cheap way to add a pet tolerant zone.\n\nIt offers a 110 degree wide angle probe and three levels of pulse sensitivity, and the notes say it is designed to accommodate pets without false alarms. No weight limit is printed, so the claim is a statement of intent, not a figure. The pulse count is the tool you actually have: a higher count requires more triggers before it reports, which cuts false alarms and raises the chance of missing a person.\n\nIt weighs 0.36 pounds and is wall mounted, and the power supply is not described beyond its voltage range. For a smart home buyer it is the wrong product, and for someone adding a pet aware zone to a wired panel it is a fair low cost choice. Compare it with the Generic wired unit before ordering, since both are cheap panel sensors.",
+      "bestFor": "An existing wired alarm panel that needs a cheap, adjustable pet tolerant zone.",
+      "pros": [
+        "A 110 degree wide angle probe gives broad coverage for a panel zone",
+        "Three pulse levels let you trade false alarms against missed events",
+        "Normally open or closed outputs fit most alarm panels",
+        "Runs on 9 to 16V DC, so it suits a standard panel supply"
+      ],
+      "cons": [
+        "An alarm panel sensor with no Zigbee or Bluetooth smart home support",
+        "No pet weight limit is printed, so the pet claim is a statement of intent",
+        "A higher pulse count can miss a quick person at the doorway"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0HSSNP738?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21Dmg-XNcaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DQ478ZP4",
+      "badge": "Best stated weight limit",
+      "name": "Generic Anti-Pet PIR Wired Motion Sensor, 15 kg, 2 Pack",
+      "specs": [
+        "Wired PIR, 15 kg pet limit",
+        "8 m x 8 m coverage",
+        "Anti tamper alarm",
+        "Adjustable pulse count",
+        "2 sensors in the pack"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR with anti pet recognition and MCU processing"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Pets under 15 kg"
+        },
+        {
+          "label": "Coverage",
+          "value": "8 m by 8 m, wide angle"
+        },
+        {
+          "label": "Tamper",
+          "value": "Anti tamper alarm"
+        },
+        {
+          "label": "Compensation",
+          "value": "Automatic temperature compensation, adjustable pulse count"
+        },
+        {
+          "label": "Indicator",
+          "value": "LED can be switched on or off"
+        },
+        {
+          "label": "Class",
+          "value": "Wired alarm panel sensor"
+        },
+        {
+          "label": "Quantity",
+          "value": "2 sensors in the pack"
+        }
+      ],
+      "description": "This wired sensor gives the clearest pet figure in the guide: pets under 15 kilograms. It uses a PIR element with MCU processing, and it adds automatic temperature compensation, an anti tamper alarm and an adjustable pulse count. An 8 metre by 8 metre coverage is stated, which is a real figure for sizing a room.\n\nAt 15 kilograms the limit covers a cat and a small dog and excludes a medium dog, so a spaniel at that weight is borderline and a labrador is out. A pack of two sensors gives you a second zone for the same cost. The LED can be switched off for better concealment, which matters on a hallway wall.\n\nIt is a wired alarm panel sensor, not a smart home one, and the brand is generic, so documentation is thin. It will not talk to a hub without a gateway. For a panel owner with a small pet, it is the best stated limit under the cap, and for a Zigbee home it is the wrong tool.",
+      "bestFor": "A wired alarm panel in a house with a cat or a small dog under 15 kilograms.",
+      "pros": [
+        "States a pet limit of 15 kg, a real figure at this cap",
+        "8 m by 8 m coverage gives a usable figure for sizing a room",
+        "A pack of two sensors covers a second zone at the same cost",
+        "An LED that can be switched off helps conceal the sensor"
+      ],
+      "cons": [
+        "A wired alarm panel sensor with no smart home hub support",
+        "A medium dog above 15 kg will register as a person",
+        "A generic brand means thin documentation and no stated warranty"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0DQ478ZP4?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31EULAa9JIL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "PIR against radar at this cap",
+      "explanation": "PIR reads heat moving across zones and radar reads motion through a different physics, and each fails around animals in its own way. Shelly, SONOFF's PR2, Besisglas, Girftong and the Generic unit are PIR, while SONOFF's SNZB-06P is a 5.8GHz radar. PIR loses a person who sits still, which is why hallway lights go out on a reader. Radar keeps the reader and also keeps the cat, so neither technology solves the pet problem alone."
+    },
+    {
+      "criterion": "Which animal defeats it",
+      "explanation": "A cat on the floor is below most PIR fields and a cat on a shelf is not. Generic states a 15 kg limit, which excludes a medium dog, and the others state none. SONOFF's radar sensor sees any moving animal, because radar does not read heat. Weigh your animal and picture its route before you trust any label, since the same cat can be invisible at 2 metres and a trigger at 1."
+    },
+    {
+      "criterion": "Mounting and aim",
+      "explanation": "Mounting height does more than any badge, and SONOFF's PR2 has the tool for it: a head that rotates 360 degrees and an optional ceiling accessory. Shelly and Besisglas have no adjustable head and rely on where you stick them. Aim above the animal's back and away from furniture a pet climbs. A sensor angled across a room sees a longer path than one pointing at a wall."
+    },
+    {
+      "criterion": "Hub, panel or nothing",
+      "explanation": "Shelly needs a Bluetooth or Zigbee gateway, SONOFF's two sensors and Besisglas need a Zigbee hub, and Girftong and Generic wire to an alarm panel. None works alone. The hub is a purchase decision, and often costs more than the sensor, so count it in before you compare. A panel buyer should skip the Zigbee units and a hub buyer should skip the panel units."
+    },
+    {
+      "criterion": "Published detection figures",
+      "explanation": "Generic prints 8 m by 8 m, Girftong prints 110 degrees, and Besisglas prints neither range nor angle nor battery. A sensor without a stated field of view cannot be placed with confidence. Quote a detection range and a detection angle together, because one without the other does not tell you whether a hallway is covered."
+    },
+    {
+      "criterion": "Warranty and support",
+      "explanation": "Shelly states a three year warranty and professional support, and the other five state none. That is a hardware matter and says nothing about firmware. For a sensor that lives on a Zigbee hub, the hub's update window matters more than any sensor warranty."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Technology first",
+      "description": "We sorted the six by detection technology, one radar and five PIR, because the pet question changes with it. Radar was read for presence value and for the absence of any stated zone exclusion. PIR sensors were read for any mechanism, mask or limit."
+    },
+    {
+      "title": "Pet claims read for substance",
+      "description": "We separated claims with a figure from claims with a label. Generic's 15 kg is a figure, and Besisglas's pet friendly is a label. A figure outranked a label even when the label came from a cheaper box with a better hub list."
+    },
+    {
+      "title": "The cap treated as a ceiling",
+      "description": "Every pick sits at or under $30 in the data we used, and the cap is a ceiling and not a quote. Shelly and Besisglas sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra."
+    },
+    {
+      "title": "Class stated plainly",
+      "description": "We labelled each pick as a smart home sensor or an alarm panel sensor, because Girftong and Generic cannot join a hub. A Zigbee buyer should not land on a panel sensor by mistake."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is editorial, combining what the team found with what each brand states about technology, pet claim, range and hub. It is not a lab result, and nobody tested a cat against these units. A pick that printed its limits ranked above one that did not."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what you need to detect",
+      "intro": "Motion and presence are different jobs, so decide which one your room wants before you look at the pet claim.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Lights that go out on someone reading",
+            "Radar presence with a light sensor",
+            "SONOFF SNZB-06P Presence Sensor"
+          ],
+          [
+            "A hallway and a cat that stays low",
+            "A rotating head to aim above the floor",
+            "SONOFF SNZB-03PR2"
+          ],
+          [
+            "No smart home protocol chosen yet",
+            "Zigbee and Bluetooth in one",
+            "Shelly BLU Motion ZB"
+          ],
+          [
+            "A cheap Zigbee extra in a spare room",
+            "A low cost Zigbee PIR",
+            "Besisglas Zigbee Motion Sensor"
+          ],
+          [
+            "A wired alarm panel with a small dog",
+            "A stated weight limit and tamper",
+            "Generic Anti-Pet PIR Wired Sensor"
+          ]
+        ]
+      },
+      "note": "Girftong is the pick when the panel wants a normally open or normally closed output and three pulse levels."
+    },
+    {
+      "subheading": "Match the false alert to the cause",
+      "intro": "Pet false alerts trace to height, weight or technology, and each has a pick that sidesteps it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The cat lights the room at night",
+            "Radar sees any moving animal",
+            "SONOFF SNZB-03PR2"
+          ],
+          [
+            "The dog trips a wired zone",
+            "The animal exceeds the weight limit",
+            "Generic Anti-Pet PIR Wired Sensor"
+          ],
+          [
+            "The sensor misses a quick visitor",
+            "The pulse count is set too high",
+            "Girftong Pet Immune PIR Sensor"
+          ],
+          [
+            "The reader's lights go out",
+            "PIR loses a still person",
+            "SONOFF SNZB-06P Presence Sensor"
+          ]
+        ]
+      },
+      "note": "SONOFF's radar fixes the still reader and may light the room for a patrolling cat, so aim it carefully."
+    },
+    {
+      "subheading": "PIR versus radar for pets",
+      "intro": "Each technology is a trade, and the lineup holds one radar sensor and five PIR sensors.",
+      "cards": [
+        {
+          "label": "PIR, heat based",
+          "text": "Shelly, SONOFF's PR2, Besisglas, Girftong and Generic read heat, so height and weight limits can ignore a small pet."
+        },
+        {
+          "label": "Radar, motion based",
+          "text": "SONOFF's SNZB-06P reads movement, which keeps a still person detected and does not ignore a cat."
+        },
+        {
+          "label": "Zone exclusion",
+          "text": "Radar normally solves pets by masking a zone, and no such feature is described for the SNZB-06P."
+        },
+        {
+          "label": "The cheap default",
+          "text": "At this cap PIR is the sensible default for a pet owner who can mount high and aim down the room."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper sensor saves money in specific places, and each shows up around an animal.",
+      "cards": [
+        {
+          "label": "Published figures",
+          "text": "Besisglas prints no range, angle or battery life, where Generic prints 8 m by 8 m and a 15 kg limit."
+        },
+        {
+          "label": "Warranty",
+          "text": "Shelly states three years, where the other five state nothing."
+        },
+        {
+          "label": "Adjustability",
+          "text": "SONOFF's PR2 rotates 360 degrees, where Besisglas and Shelly stay where they are stuck."
+        },
+        {
+          "label": "Hub",
+          "text": "Generic and Girftong need an alarm panel, and a hub sensor such as SONOFF needs a Zigbee hub, so no choice is free."
+        }
+      ]
+    },
+    {
+      "subheading": "Hub or panel, the extra cost",
+      "intro": "None of these works alone, so the system you add decides the real cost.",
+      "cards": [
+        {
+          "label": "Zigbee hub",
+          "text": "SONOFF's two sensors and Besisglas need one, such as SONOFF's own ZB Bridge Pro or a Home Assistant dongle."
+        },
+        {
+          "label": "Bluetooth or Zigbee gateway",
+          "text": "Shelly works over either, which makes the gateway easier to find."
+        },
+        {
+          "label": "Alarm panel",
+          "text": "Girftong and Generic wire to a panel, which most smart homes do not own."
+        },
+        {
+          "label": "Existing system",
+          "text": "If you already run Home Assistant or SmartThings, the Zigbee picks cost only the sensor."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "5.8GHz radar",
+      "meaning": "On SONOFF's SNZB-06P it detects movement or a stationary person, so a reader stays detected.",
+      "watchFor": "A radar sensor with no zone exclusion, which reports every moving animal."
+    },
+    {
+      "spec": "Pets under 15 kg",
+      "meaning": "Generic states it, so a cat and a small dog are ignored and a medium dog is not.",
+      "watchFor": "A limit given in a unit you did not expect."
+    },
+    {
+      "spec": "Detection interval 5 to 60 seconds",
+      "meaning": "SONOFF's PR2 lets you set how long it waits, so a hallway can use 5 and a bedroom 60.",
+      "watchFor": "An interval that is not stated at all."
+    },
+    {
+      "spec": "Pulse count, 3 levels",
+      "meaning": "Girftong requires more triggers before reporting as the level rises, cutting false alarms and risking misses.",
+      "watchFor": "A high pulse count on a doorway where people move quickly."
+    },
+    {
+      "spec": "N.O. or N.C. output",
+      "meaning": "Girftong can close or open a circuit on alarm, which suits most alarm panels.",
+      "watchFor": "A panel zone wired for the opposite state."
+    },
+    {
+      "spec": "AES encryption",
+      "meaning": "Shelly states it for its wireless link, which matters if the sensor reports to a security automation.",
+      "watchFor": "Encryption claims with no protocol named."
+    },
+    {
+      "spec": "Pet friendly",
+      "meaning": "On Besisglas it is a label with no weight limit or mechanism behind it.",
+      "watchFor": "The same label on any sensor that prints no range or angle."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test with the animal",
+      "interval": "At setup",
+      "why": "SONOFF's PR2 offers an adjustable head, and walking the cat through the field is the only way to know where to aim it."
+    },
+    {
+      "task": "Retune the pulse count",
+      "interval": "If false alarms persist",
+      "why": "Girftong's three levels trade false alarms against missed events, so raise it one step at a time."
+    },
+    {
+      "task": "Check the hub's firmware",
+      "interval": "Every few months",
+      "why": "SONOFF's and Besisglas's behaviour depends on the hub, and updates arrive through it, not through the sensor."
+    },
+    {
+      "task": "Replace batteries on schedule",
+      "interval": "Per the stated life",
+      "why": "A dead battery on Shelly reports nothing, which looks identical to a quiet house."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is radar better than PIR for pets?",
+      "a": "Not for ignoring them. Radar, as on SONOFF's SNZB-06P, detects micro movement and keeps a still person detected, but a moving cat is also moving. PIR can ignore a small animal through a lens mask or a weight limit, and Generic states 15 kg."
+    },
+    {
+      "q": "Will a cat trigger these sensors?",
+      "a": "A cat on the floor usually will not trigger a PIR sensor mounted high, and a cat on a shelf might. A radar sensor will see the cat wherever it moves. Test with your cat before you rely on any of them."
+    },
+    {
+      "q": "Do I need a hub?",
+      "a": "Yes for five of the six. SONOFF's two sensors and Besisglas need a Zigbee hub, Shelly needs a gateway over Bluetooth or Zigbee, and Girftong and Generic need an alarm panel. A sensor without its hub does nothing."
+    },
+    {
+      "q": "What does a pet friendly label guarantee?",
+      "a": "Nothing. Besisglas says pet friendly and prints no weight limit, mask or zone. Only Generic states a figure, at 15 kg. A label is not a specification."
+    },
+    {
+      "q": "Which would I buy first under $30?",
+      "a": "For a Zigbee home with a cat, SONOFF's PR2 and a ceiling mount. For a living room where lights keep turning off, SONOFF's SNZB-06P. For a panel, Generic. None of them is a certified pet immune product."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Motion Sensors That Pets Will Not Trigger",
+      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+    },
+    {
+      "title": "Best KVM Switches Under $30",
+      "href": "/guide/best-kvm-switch-under-30"
+    },
+    {
+      "title": "Best Video Doorbell Without Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/3179OcwxmmL._SL500_.jpg"
+}

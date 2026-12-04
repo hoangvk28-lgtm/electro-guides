@@ -48,7 +48,7 @@
         },
         {
           "label": "Free features",
-          "value": "Alerts, two-way audio, human detection, playback"
+          "value": "Alerts, talk-back, person filter, playback"
         },
         {
           "label": "Weight",
@@ -59,11 +59,11 @@
           "value": "2 years, with 30 day returns"
         }
       ],
-      "description": "BOIFUN solves the parcel problem with hardware: an upper lens for the visitor and a lower lens that watches the ground. That is the mechanism that matters, because it does not rely on a clever crop of one wide frame. It is the closest thing to a parcel camera in this lineup.\n\nReal-time notifications, two-way audio, human detection and video playback are all described as working with no subscription, and the colour night vision uses built-in spotlights so the step is lit after dark. The bracket rotates from minus 45 to 45 degrees, which lets you aim the lower lens at the exact patch where couriers drop things. A separate chime provides audible alerts indoors.\n\nTwo lenses cost power and BOIFUN publishes no runtime figure, so the wired option is the sensible one if you can reach wiring. Signal is rated strong through 1 to 2 walls and reliable through 3 to 4, fading beyond 5, which is useful honesty for a back porch. It will not suit a tenant who cannot hardwire and wants months between charges, because a dual sensor drains a battery faster than a single one.",
+      "description": "BOIFUN solves the parcel problem with hardware: an upper lens for the visitor and a lower lens that watches the ground. That is the mechanism that matters, because it does not rely on a clever crop of one wide frame. It is the closest thing to a parcel camera in this lineup.\n\nBOIFUN describes real-time notifications, talk-back, person filtering and playback as working without any subscription, and the colour night vision uses built-in spotlights so the step is lit after dark. The bracket rotates from minus 45 to 45 degrees, which lets you aim the lower lens at the exact patch where couriers drop things. A separate chime provides audible alerts indoors.\n\nTwo lenses cost power and BOIFUN publishes no runtime figure, so the wired option is the sensible one if you can reach wiring. Signal is rated strong through 1 to 2 walls and reliable through 3 to 4, fading beyond 5, which is useful honesty for a back porch. It will not suit a tenant who cannot hardwire and wants months between charges, because a dual sensor drains a battery faster than a single one.",
       "bestFor": "A house with a deep porch where couriers leave parcels low against the door and the bell can be wired.",
       "pros": [
         "Dedicated lower lens watches the ground, so parcels stay in frame",
-        "Alerts, human detection and playback work with no plan at all",
+        "Person filtering and playback need no plan, which is rare for a dual lens",
         "Bracket tilts minus 45 to 45 degrees to aim at the drop spot",
         "Colour night vision with spotlights keeps the step lit after dark"
       ],
@@ -662,7 +662,7 @@
     {
       "task": "Check the card is recording",
       "interval": "Every two months",
-      "why": "The Wyze records 24/7 so a card wears faster than an event-only unit, and a failed one looks like a working one until you need a clip."
+      "why": "The Wyze writes all day, which wears a card sooner than event-only recording does, so open a clip from last week as proof."
     },
     {
       "task": "Clean the solar panel",

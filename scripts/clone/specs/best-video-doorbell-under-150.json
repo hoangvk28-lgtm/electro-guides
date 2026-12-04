@@ -48,7 +48,7 @@
         },
         {
           "label": "Free features",
-          "value": "Alerts, two-way audio, human detection, playback"
+          "value": "Alerts, talk-back, person filter, playback"
         },
         {
           "label": "Wireless signal",
@@ -59,12 +59,12 @@
           "value": "2 years, with 30 day returns"
         }
       ],
-      "description": "The extra budget buys a second lens here, and BOIFUN is the cleanest example in the pool. An upper camera frames the visitor while a lower one watches the ground, so a parcel against the door has its own picture. A cheaper single lens can only crop; this one adds hardware, and that is a genuine upgrade over a single wide lens.\n\nIt also buys colour night vision from built-in spotlights, which shows a face in colour where an infrared unit shows grey. Alerts, two-way audio, human detection and playback are all described as free, so the upgrade does not come with a plan attached. The bracket rotates from minus 45 to 45 degrees to aim the lower lens at the drop spot, and the wireless signal is rated strong through 1 to 2 walls.\n\nThe cost is power, since two sensors drain a cell faster and BOIFUN publishes no runtime, so it is best wired. A separate chime handles indoor sound. A doorstep with no parcels wastes the second lens, and the Lunelyx does a ring and a face for less.",
+      "description": "The extra budget buys a second lens here, and BOIFUN is the cleanest example in the pool. An upper camera frames the visitor while a lower one watches the ground, so a parcel against the door has its own picture. A cheaper single lens can only crop; this one adds hardware, and that is a genuine upgrade over a single wide lens.\n\nIt also buys colour night vision from built-in spotlights, which shows a face in colour where an infrared unit shows grey. Alerts, talk-back, person filtering and playback are all listed as free, so the upgrade does not come with a plan attached. The bracket rotates from minus 45 to 45 degrees to aim the lower lens at the drop spot, and the wireless signal is rated strong through 1 to 2 walls.\n\nThe cost is power, since two sensors drain a cell faster and BOIFUN publishes no runtime, so it is best wired. A separate chime handles indoor sound. A doorstep with no parcels wastes the second lens, and the Lunelyx does a ring and a face for less.",
       "bestFor": "A porch with regular parcels where a lens on the ground is worth the extra outlay.",
       "pros": [
         "Lower lens gives a parcel its own picture, which a single lens cannot",
         "Colour night vision from spotlights shows a face in colour after dark",
-        "Alerts, human detection and playback work with no plan at all",
+        "Alerts and playback cost nothing monthly, so the upgrade stays one-off",
         "Two-year warranty and 30 day returns are both stated outright"
       ],
       "cons": [
@@ -319,7 +319,7 @@
           "value": "12 month replacement, with support"
         }
       ],
-      "description": "The extra budget buys a screen indoors in this one, and the screen replaces the phone altogether. The 4.3 inch IPS monitor shows the visitor when the button is pressed, and holding the call button for 2 to 3 seconds wakes the camera so you can check the step on demand. For an older household that does not want an app, that is an upgrade worth having.\n\nThe system needs no Wi-Fi, no app and no subscription, and the 1800 mAh cell is quoted at up to 2 months per charge. The adhesive tape is in the box, so there is no drilling, and the outdoor unit is IP65. Each press saves a snapshot with no card in the slot, and video needs an 8 to 32GB microSD card that you supply.\n\nIn return you give up remote viewing entirely, and the monitor must stay plugged in. There is no motion trigger, so a silent drop goes unseen. A screen and a no-drill mount suit a household with no use for a phone alert, and seeing the door from work is out of reach. The replacement warranty is 12 months.",
+      "description": "The extra budget buys a screen indoors in this one, and the screen replaces the phone altogether. The 4.3 inch IPS monitor shows the visitor when the button is pressed, and holding the call button for 2 to 3 seconds wakes the camera so you can check the step on demand. For an older household that does not want an app, that is an upgrade worth having.\n\nThe system needs no Wi-Fi, no app and no subscription, and the 1800 mAh cell goes up to 2 months between charges. The adhesive tape is in the box, so there is no drilling, and the outdoor unit is IP65. Each press saves a snapshot with no card in the slot, and video needs an 8 to 32GB microSD card that you supply.\n\nIn return you give up remote viewing entirely, and the monitor must stay plugged in. There is no motion trigger, so a silent drop goes unseen. A screen and a no-drill mount suit a household with no use for a phone alert, and seeing the door from work is out of reach. The replacement warranty is 12 months.",
       "bestFor": "A household that wants an indoor screen and a no-drill mount and has no use for a phone alert.",
       "pros": [
         "Indoor 4.3 inch screen replaces the phone for checking the door",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Think of the score as a judgement on what the extra money buys. A real upgrade, free features behind it and a stated cost in power raise a pick, plan walls and duplicated cheaper upgrades lower it, and the team's handling and the maker's figures both feed it. A plain pick can outscore a fancy one."
+      "description": "Read the score as a judgement on what the extra money buys. A real upgrade, free features behind it and a stated cost in power raise a pick, while plan walls and duplicated cheaper upgrades lower it. Hands-on impressions and maker figures both feed it, and a plain pick can outscore a fancy one."
     }
   ],
   "howToChoose": [
@@ -672,7 +672,7 @@
     {
       "task": "Check the card",
       "interval": "Every two months",
-      "why": "The Winnes takes an 8 to 32GB card for video, and a failed one looks like a working one until you search for a clip."
+      "why": "Video on the Winnes depends on an 8 to 32GB card of your choosing, so replace it when clips stop opening rather than waiting."
     },
     {
       "task": "Review the plan terms",

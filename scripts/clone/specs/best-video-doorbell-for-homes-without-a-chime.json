@@ -243,7 +243,7 @@
         },
         {
           "label": "Free features",
-          "value": "Alerts, two-way audio, human detection, playback"
+          "value": "Alerts, talk-back, person filter, playback"
         },
         {
           "label": "Wireless signal",
@@ -254,11 +254,11 @@
           "value": "0.88 pounds"
         }
       ],
-      "description": "BOIFUN describes a separate chime for audible indoor alerts, which is the right idea for a house with none. BOIFUN does not list it among the box contents, so I would confirm it ships with the doorbell before counting on it, because the answer decides whether this pick belongs in a no chime house at all. If it does ship, the arrangement is the same as the Anona's.\n\nThe camera side is strong: two lenses, one for the visitor and one for the ground, colour night vision with built-in spotlights and a rotatable bracket. Alerts, two-way audio, human detection and playback are all described as free. The wireless signal is rated strong through 1 to 2 walls and reliable through 3 to 4, which is the more useful guide to where the chime can sit.\n\nIt runs wired or wireless, which suits a house with no chime and uncertain wiring. The risk is the unstated chime detail, since a doorbell whose ringer you cannot confirm is a gamble in a house that has nothing else. A screen is not part of the offer, and the maker's two-year warranty is the only support figure stated.",
+      "description": "BOIFUN describes a separate chime for audible indoor alerts, which is the right idea for a house with none. BOIFUN does not list it among the box contents, so I would confirm it ships with the doorbell before counting on it, because the answer decides whether this pick belongs in a no chime house at all. If it does ship, the arrangement is the same as the Anona's.\n\nThe camera side is strong: two lenses, one for the visitor and one for the ground, colour night vision with built-in spotlights and a rotatable bracket. Alerts, playback and a person filter are free on the BOIFUN, with talk-back as well. The wireless signal is rated strong through 1 to 2 walls and reliable through 3 to 4, which is the more useful guide to where the chime can sit.\n\nIt runs wired or wireless, which suits a house with no chime and uncertain wiring. The risk is the unstated chime detail, since a doorbell whose ringer you cannot confirm is a gamble in a house that has nothing else. A screen is not part of the offer, and the maker's two-year warranty is the only support figure stated.",
       "bestFor": "A house with no chime that wants two lenses and a free feature list and will confirm the chime first.",
       "pros": [
         "Dual lens watches the visitor and the ground in a single unit",
-        "Alerts, human detection and playback work with no plan at all",
+        "Free alerts and playback mean the chime is the only extra to buy",
         "Wired or wireless install suits a house with uncertain wiring",
         "Two-year warranty and 30 day returns are both stated outright"
       ],
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Audibility leads the score and the image follows it. The sound route that ships, how far it reaches, what it needs indoors and what survives a dropped connection all count, based on the team's handling and the stated features. A high mark may still mean buying a second receiver."
+      "description": "Audibility leads this score, with the image second. The sound route that ships, its reach, what it needs indoors and what survives a dropped connection all count, combined from hands-on impressions and stated features. A high mark may still mean buying a second receiver."
     }
   ],
   "howToChoose": [
@@ -635,7 +635,7 @@
     {
       "spec": "Private 2.4 GHz link",
       "meaning": "A direct radio pair between the TKMARS door unit and its screen. It removes the router and the remote alert together.",
-      "watchFor": "A no Wi-Fi claim sold with a phone alert."
+      "watchFor": "No Wi-Fi promised next to a phone alert."
     },
     {
       "spec": "16 to 262 ft style range",

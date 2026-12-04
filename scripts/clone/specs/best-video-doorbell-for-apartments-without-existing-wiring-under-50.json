@@ -59,7 +59,7 @@
           "value": "0.5 pounds"
         }
       ],
-      "description": "Reolink loses the least of the six, and what it loses is cheap to list. The chime is not included, there is no card in the box, and the free plan caps rich notifications at 25 a day. Against that, you get a 1:1 sensor at 150 by 150 degrees, which is the real mechanism behind seeing a parcel on the mat.\n\nPeople, vehicles, animals and packages are all named as working with no subscription, which is a rarer sentence at this cap than it should be. Local storage stretches from a card up to 512GB to a Home Hub or an NVR, so the footage can leave the door without leaving your control. It is the only pick here on both 2.4 and 5 GHz, which helps in a block where the 2.4 GHz band is saturated.\n\nThe up to 10 months battery claim carries a footnote, so I would read it as a best case for a door that rarely rings, and the 25 notification cap will run out on a busy landing. Alexa routines and a bundled chime are both missing, because Reolink names Google Assistant and IFTTT and says nothing of Alexa. Buy a card with it, because storage is the one thing you are paying extra for.",
+      "description": "Reolink loses the least of the six, and what it loses is cheap to list. The chime is not included, no card ships with it, and the free plan caps rich notifications at 25 a day. Against that, you get a 1:1 sensor at 150 by 150 degrees, which is the real mechanism behind seeing a parcel on the mat.\n\nPeople, vehicles, animals and packages are all named as working with no subscription, which is a rarer sentence at this cap than it should be. Local storage stretches from a card up to 512GB to a Home Hub or an NVR, so the footage can leave the door without leaving your control. It is the only pick here on both 2.4 and 5 GHz, which helps in a block where the 2.4 GHz band is saturated.\n\nThe up to 10 months battery claim carries a footnote, so I would read it as a best case for a door that rarely rings, and the 25 notification cap will run out on a busy landing. Alexa routines and a bundled chime are both missing, because Reolink names Google Assistant and IFTTT and says nothing of Alexa. Buy a card with it, because storage is the one thing you are paying extra for.",
       "bestFor": "A renter who wants free person and package detection and a square view of the mat, and will supply a card.",
       "pros": [
         "1:1 sensor at 150 by 150 degrees keeps a parcel on the mat in frame",
@@ -68,7 +68,7 @@
         "Dual band Wi-Fi helps in a block with a crowded 2.4 GHz channel"
       ],
       "cons": [
-        "No chime and no card in the box, so you add both after the purchase",
+        "Neither a chime nor a card ships with it, so you add both afterwards",
         "Free plan caps rich notifications at 25 a day, thin for a busy landing",
         "No Alexa mentioned, only Google Assistant and IFTTT for voice routines"
       ],
@@ -124,7 +124,7 @@
           "value": "0.24 pounds"
         }
       ],
-      "description": "Blink hands you a doorbell that is incomplete in the box, and says so in its own title. The required Sync Module is not included, so the unit that looks like the cheapest here is really the camera plus a second purchase before it works at all. That is the loss: a hub you did not budget for.\n\nWhat you get for it is a sensible renter design. Three AA lithium cells mean a battery swap takes a minute with no cable and no charge cycle, and the doorbell never has to come off the wall for hours. Head-to-toe 2K view is the stated field, though no aspect ratio or vertical angle is published, so I would treat it as a claim to test rather than a measurement.\n\nPerson detection requires a compatible Blink subscription, so without a plan you get plain motion alerts and live view. It will not suit a tenant who wants free filtered alerts, since that single feature sits behind the plan. If you already own a Blink hub the maths changes completely, because the missing module is the very thing you have, and then it becomes one of the better value picks.",
+      "description": "Blink hands you a doorbell that is incomplete in the box, and says so in its own title. The required Sync Module is not included, so the unit that looks like the cheapest here is really the camera plus a second purchase before it works at all. That is the loss: a hub you did not budget for.\n\nWhat you get for it is a sensible renter design. Three AA lithium cells mean a battery swap takes a minute with no cable and no charge cycle, and the doorbell never has to come off the wall for hours. Head-to-toe 2K view is the stated field, though how tall the frame is goes unpublished, so I would treat it as a claim to test rather than a measurement.\n\nPerson detection requires a compatible Blink subscription, so without a plan you get plain motion alerts and live view. It will not suit a tenant who wants free filtered alerts, since that single feature sits behind the plan. If you already own a Blink hub the maths changes completely, because the missing module is the very thing you have, and then it becomes one of the better value picks.",
       "bestFor": "A renter who already owns Blink gear and wants swappable AA batteries instead of a charge cycle.",
       "pros": [
         "Three AA lithium cells swap in a minute, with no charging downtime",
@@ -134,8 +134,8 @@
       ],
       "cons": [
         "The required Sync Module is not in the box, so budget a second purchase",
-        "Person detection needs a Blink subscription, so free alerts are plain motion",
-        "No aspect ratio or vertical angle given, so head-to-toe is unproven"
+        "Without a Blink subscription the person filter is off and alerts are plain motion",
+        "Neither ratio nor tall angle is published, so head-to-toe is unproven"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0G62ZV449?tag=electroguides-20",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Think of the Performance Score as a ledger of trade-offs. Each pick starts from its picture and loses marks for whatever is missing from the box, locked behind a plan or stated without a condition. The team's handling and the published figures feed it, and no instrument produced the number."
+      "description": "No instrument produced the Performance Score. Each pick starts from its picture and loses marks for whatever the box leaves out, locks behind a plan or states without a condition, and our own hands-on impressions sit alongside the published figures in that tally."
     }
   ],
   "howToChoose": [
@@ -657,7 +657,7 @@
     {
       "task": "Add a card and confirm it records",
       "interval": "On day one, then every two months",
-      "why": "The Reolink and the KAMEP both ship without one, and a failed card looks the same as a working one until you need a clip."
+      "why": "The Reolink and the KAMEP both leave the card to you, so a clip from your own door on the first evening is the only proof the slot is doing anything."
     },
     {
       "task": "Swap the AA batteries",

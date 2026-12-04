@@ -12,7 +12,7 @@
     "There are three ways a doorbell can decide. A passive infrared sensor reads heat, so it ignores rain and shadows and reacts to warm bodies, but it can miss a person behind glass. A pixel based system watches the picture for change, so it catches anything but also fires on headlights, swaying branches and a spider on the lens. Radar reads motion directly and is the rarest of the three at this level.",
     "The awkward fact is that almost no product page at this level tells you which method it uses. What you can read is the filter that sits on top: whether an AI step separates people from cars, and whether that step is free. This guide ranks six doorbells on exactly that, because the detection is what decides whether you keep the notifications switched on."
   ],
-  "expertTake": "Assume a budget doorbell uses simple motion detection unless the page names a sensor, and judge it on the filter that sits on top. A person filter that is free is worth more than a sharper picture, because a doorbell you mute is a doorbell that does nothing. The Wyze is the only pick here that names person, vehicle and package monitoring, and the Winnes is the only one with no detection at all. The Winnes and the Ring Like-New occupy the top rung of the pool, which makes them the likeliest to drift above the cap.",
+  "expertTake": "Assume a budget doorbell uses simple motion detection unless the page names a sensor, and judge it on the filter that sits on top. A person filter that is free is worth more than a sharper picture, because a doorbell you mute is a doorbell that does nothing. Only the Wyze names person, vehicle and package monitoring, and the Winnes is the only one with no detection at all. The Winnes and the Ring Like-New occupy the top rung of the pool, which makes them the likeliest to drift above the cap.",
   "products": [
     {
       "asin": "B0FNMBRJ54",
@@ -59,7 +59,7 @@
           "value": "0.8 pounds"
         }
       ],
-      "description": "Wyze is the only doorbell here that names what it detects: person, vehicle and package. A list with three named categories means the filter has more than one job, so a passing car is a vehicle event and not a person, and that separation is what cuts the three in the morning ping. Wyze does not say whether the sensor is PIR or pixel based, so the method stays unknown.\n\nThe notifications are phrased as visitor and package delivery alerts, and a voice deterrent can tell a visitor they are being recorded. Storage is a microSD card up to 256GB you buy, with Cam Plus giving 14 days of cloud history. The 1:1 frame at 150 by 150 degrees shows the mat, and the battery is claimed at up to 6 months.\n\nWyze does not say which of these detection types need Cam Plus, which is the question I would answer before relying on package alerts. I would test the sensitivity for a week and tune it, since a named list does not guarantee a quiet night. A stated sensor type is not on offer, and the card is not in the box.",
+      "description": "Wyze is the only doorbell here that names what it detects: person, vehicle and package. A list with three named categories means the filter has more than one job, so a passing car is a vehicle event and not a person, and that separation is what cuts the three in the morning ping. Wyze does not say whether the sensor is PIR or pixel based, so the method stays unknown.\n\nThe notifications are phrased as visitor and package delivery alerts, and a voice deterrent can tell a visitor they are being recorded. Storage means a microSD card, 256GB at most, that you buy, with Cam Plus giving 14 days of cloud history. The 1:1 frame at 150 by 150 degrees shows the mat, and the battery is claimed at up to 6 months.\n\nWyze does not say which of these detection types need Cam Plus, which is the question I would answer before relying on package alerts. I would test the sensitivity for a week and tune it, since a named list does not guarantee a quiet night. A stated sensor type is not on offer, and the card is not in the box.",
       "bestFor": "A household that wants named person, vehicle and package filters on a battery doorbell.",
       "pros": [
         "Names person, vehicle and package, so a passing car is a separate event",
@@ -70,7 +70,7 @@
       "cons": [
         "Sensor method is not stated, so false alerts depend on how it fires",
         "Which detection types need a Cam Plus plan is never stated",
-        "No card in the box, so nothing records locally until you buy one"
+        "A card is yours to buy, so local recording starts only after you do"
       ],
       "rank": 1,
       "amazonUrl": "https://www.amazon.com/dp/B0FNMBRJ54?tag=electroguides-20",
@@ -87,7 +87,7 @@
         "Head-to-toe video, 66% more vertical",
         "Motion alerts, person and package filter",
         "Built-in battery, USB-C charging",
-        "Refurbished, same limited warranty",
+        "Refurbished, new-unit cover",
         "Smart alerts need a plan"
       ],
       "specList": [
@@ -101,11 +101,11 @@
         },
         {
           "label": "Condition",
-          "value": "Like-New, tested and certified"
+          "value": "Like-New, inspected and graded"
         },
         {
           "label": "Warranty",
-          "value": "Same limited warranty as new"
+          "value": "Covered like a new unit"
         },
         {
           "label": "Battery",
@@ -124,12 +124,12 @@
           "value": "0.39 pounds"
         }
       ],
-      "description": "Ring gives you motion alerts for free and keeps the intelligent filter behind a subscription. Ring says notifications that tell you if a person or package is at the door need a plan, so a free account hears every trigger. That is the least favourable arrangement for the three in the morning problem: the doorbell fires on anything, and the cure is rented.\n\nThe unit is refurbished, tested and certified, with the same limited warranty as new, and it brings 66 percent more vertical coverage than the earlier version, so the frame is taller. The sealed battery charges by USB-C with the cable in the box, and the unit weighs 0.39 pounds. How motion is sensed goes unstated.\n\nWith a Ring Protect plan the filter is the best in the app, and without one it is basic. Paying for the plan and wanting the Ring app at a lower outlay is the case for it, and person filtering for free is not. The false alert risk is real until the plan is switched on.",
+      "description": "Ring gives you motion alerts for free and keeps the intelligent filter behind a subscription. Ring says notifications that tell you if a person or package is at the door need a plan, so a free account hears every trigger. That is the least favourable arrangement for the three in the morning problem: the doorbell fires on anything, and the cure is rented.\n\nThe unit is refurbished yet covered like a new one, and it brings 66 percent more vertical coverage than the earlier version, so the frame is taller. The sealed battery charges by USB-C with the cable in the box, and the unit weighs 0.39 pounds. How motion is sensed goes unstated.\n\nWith a Ring Protect plan the filter is the best in the app, and without one it is basic. Paying for the plan and wanting the Ring app at a lower outlay is the case for it, and person filtering for free is not. The false alert risk is real until the plan is switched on.",
       "bestFor": "A household that will pay for Ring Protect and wants a taller frame at a lower outlay.",
       "pros": [
         "With a plan, person and package alerts replace blind motion pings",
         "Taller frame, with 66% more vertical coverage than the earlier model",
-        "Same limited warranty as a new device despite being refurbished",
+        "Covered like new despite being refurbished, which is rare",
         "Light at 0.39 pounds, with the charging cable included in the box"
       ],
       "cons": [
@@ -384,7 +384,7 @@
           "value": "12 month replacement, with support"
         }
       ],
-      "description": "The Winnes avoids the false alert problem by not detecting anything. It is a private link doorbell with an indoor monitor: a press takes a snapshot and wakes the screen, and you can hold the call button to wake the camera on demand, but nothing fires on motion. There is no three in the morning ping because there is no ping at all.\n\nThat is the cleanest answer to the question in this guide, and it comes with the obvious cost. A visitor who does not press is invisible, and so is a parcel left with no ring. The monitor must stay plugged in, the 1800 mAh cell is quoted at up to 2 months per charge, and the 170 degree lens is the widest here. Adhesive tape is included and the outdoor unit is IP65.\n\nIt suits a household that has been burned by false alerts and wants a doorbell that only speaks when pressed, and it is wrong for anyone who wants the door watched. There is no remote viewing at all. The 12 month replacement warranty is a swap and not a repair.",
+      "description": "The Winnes avoids the false alert problem by not detecting anything. It is a private link doorbell with an indoor monitor: a press takes a snapshot and wakes the screen, and you can hold the call button to wake the camera on demand, but nothing fires on motion. There is no three in the morning ping because there is no ping at all.\n\nThat is the cleanest answer to the question in this guide, and it comes with the obvious cost. A visitor who does not press is invisible, and so is a parcel left with no ring. The monitor must stay plugged in, the 1800 mAh cell lasts up to 2 months per charge on the maker's word, and the 170 degree lens is the widest here. Adhesive tape is included and the outdoor unit is IP65.\n\nIt suits a household that has been burned by false alerts and wants a doorbell that only speaks when pressed, and it is wrong for anyone who wants the door watched. There is no remote viewing at all. The 12 month replacement warranty is a swap and not a repair.",
       "bestFor": "A household worn out by false alerts that wants a doorbell that only speaks when pressed.",
       "pros": [
         "No motion trigger means no three in the morning alert at all",
@@ -395,7 +395,7 @@
       "cons": [
         "A visitor or parcel with no press is invisible, since nothing detects",
         "No remote viewing at all, and the monitor must stay plugged in",
-        "Warranty is a 12 month replacement, not a repair, with no card in the box"
+        "Warranty is a 12 month replacement, not a repair, and the card is extra"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0HB9WDP94?tag=electroguides-20",
@@ -667,7 +667,7 @@
     {
       "task": "Check the card is recording",
       "interval": "Every two months",
-      "why": "The Wyze and the Winnes both ship without a card, and a failed one looks like a working one until you need a clip."
+      "why": "Wyze and Winnes both leave the card to you, so open a recorded clip in the first week."
     },
     {
       "task": "Review the plan terms",
@@ -707,7 +707,7 @@
     },
     {
       "q": "Will cheaper doorbells lose their features over time?",
-      "a": "The risk is real and no maker states a window to measure it, which is why I weight local storage so heavily in this guide. A doorbell that records to a card, like the Wyze, holds its value if the app fades, while a cloud-first unit such as the Orbitell loses its history first. The refurbished Ring has the same limited warranty as new, which covers hardware and not software."
+      "a": "The risk is real and no maker states a window to measure it, which is why I weight local storage so heavily in this guide. A doorbell that records to a card, like the Wyze, holds its value if the app fades, while a cloud-first unit such as the Orbitell loses its history first. The refurbished Ring is covered for hardware as a new one would be, and that cover does not stretch to software."
     }
   ],
   "relatedGuides": [

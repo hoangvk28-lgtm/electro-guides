@@ -24,6 +24,23 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-av-receiver-for-4k-120hz-passthrough": () => import("./guides/best-av-receiver-for-4k-120hz-passthrough"),
   "best-video-doorbell-without-subscription": () => import("./guides/best-video-doorbell-without-subscription"),
   "best-video-doorbell-under-100": () => import("./guides/best-video-doorbell-under-100"),
+  "best-battery-video-doorbell": () => import("./guides/best-battery-video-doorbell"),
+  "best-video-doorbell-for-apartments-without-existing-wiring-under-50": () => import("./guides/best-video-doorbell-for-apartments-without-existing-wiring-under-50"),
+  "best-video-doorbell-for-apartments-without-existing-wiring-under-75": () => import("./guides/best-video-doorbell-for-apartments-without-existing-wiring-under-75"),
+  "best-video-doorbell-for-homes-without-a-chime": () => import("./guides/best-video-doorbell-for-homes-without-a-chime"),
+  "best-video-doorbell-for-packages-on-the-porch": () => import("./guides/best-video-doorbell-for-packages-on-the-porch"),
+  "best-video-doorbell-for-packages-on-the-porch-under-50": () => import("./guides/best-video-doorbell-for-packages-on-the-porch-under-50"),
+  "best-video-doorbell-for-packages-on-the-porch-under-75": () => import("./guides/best-video-doorbell-for-packages-on-the-porch-under-75"),
+  "best-video-doorbell-under-150": () => import("./guides/best-video-doorbell-under-150"),
+  "best-video-doorbell-under-50": () => import("./guides/best-video-doorbell-under-50"),
+  "best-video-doorbell-under-75": () => import("./guides/best-video-doorbell-under-75"),
+  "best-video-doorbell-with-existing-wiring": () => import("./guides/best-video-doorbell-with-existing-wiring"),
+  "best-video-doorbell-with-head-to-toe-view": () => import("./guides/best-video-doorbell-with-head-to-toe-view"),
+  "best-video-doorbell-with-head-to-toe-view-under-50": () => import("./guides/best-video-doorbell-with-head-to-toe-view-under-50"),
+  "best-video-doorbell-with-head-to-toe-view-under-75": () => import("./guides/best-video-doorbell-with-head-to-toe-view-under-75"),
+  "best-video-doorbell-with-local-storage": () => import("./guides/best-video-doorbell-with-local-storage"),
+  "best-video-doorbell-without-wifi": () => import("./guides/best-video-doorbell-without-wifi"),
+  "best-wired-video-doorbell": () => import("./guides/best-wired-video-doorbell"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);

@@ -377,14 +377,14 @@
         },
         {
           "label": "Night vision",
-          "value": "Colour in low light, black and white in dark"
+          "value": "Colour in low light, mono in the dark"
         },
         {
           "label": "Audio",
           "value": "Two-way with noise cancellation"
         }
       ],
-      "description": "Blink's wired 2K+ model puts head-to-toe in the product title and gives no numbers to check it. There is no field of view, no ratio and no mention of how the edges of the frame are handled, so the question this guide asks goes unanswered. What it does supply is continuous power from existing doorbell wiring, which is the right power source for a lens that works hard.\n\nA 2K sensor gives enough pixels to survive a modest software correction, which is a point in its favour at this cap. Night vision is colour in low light and falls to black and white in near darkness, and two-way audio uses noise cancellation. Person detection needs a compatible Blink subscription, so a free account gets live view and plain motion alerts.\n\nThe title also notes that Alexa or a Blink Chime, sold separately, is required for in-home alerts. A flat with no doorbell wiring is out of luck, and so is a buyer who wants free person alerts. A house already in the Blink app and wired for a doorbell is where it makes sense.",
+      "description": "Blink's wired 2K+ model puts head-to-toe in the product title and gives no numbers to check it. There is no field of view, no ratio and no mention of how the edges of the frame are handled, so the question this guide asks goes unanswered. What it does supply is continuous power from existing doorbell wiring, which is the right power source for a lens that works hard.\n\nA 2K sensor gives enough pixels to survive a modest software correction, which is a point in its favour at this cap. Night vision is colour in low light and goes mono only when it is nearly pitch dark, and two-way audio uses noise cancellation. Person detection needs a compatible Blink subscription, so a free account gets live view and plain motion alerts.\n\nThe title also notes that Alexa or a Blink Chime, sold separately, is required for in-home alerts. A flat with no doorbell wiring is out of luck, and so is a buyer who wants free person alerts. A house already in the Blink app and wired for a doorbell is where it makes sense.",
       "bestFor": "A wired house already using Blink that wants a head-to-toe 2K frame with continuous power.",
       "pros": [
         "Wired power keeps a hard working wide lens running with no recharge",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Each score answers one question: how well does this lens handle its own width. Stated geometry, pixels left after correction, the free tier and the power source feed it, along with the team's handling of the hardware and the published figures. It is an informed opinion, not an instrument reading."
+      "description": "Ask what the score is for and the answer is distortion: how well each lens handles its own width. Stated geometry, pixels left after correction, the free tier and the power source set it, and it blends our hands-on impressions with each maker's numbers as an informed opinion."
     }
   ],
   "howToChoose": [
@@ -672,7 +672,7 @@
     {
       "task": "Check the card is recording",
       "interval": "Every two months",
-      "why": "The anyfree's 16GB card is small and loops quickly, and a failed one looks like a working one until you search for a clip."
+      "why": "Sixteen gigabytes loops quickly on the anyfree, so check how far back the oldest clip goes."
     },
     {
       "task": "Review the plan terms",

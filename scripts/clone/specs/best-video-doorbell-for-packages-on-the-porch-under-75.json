@@ -200,7 +200,7 @@
       "cons": [
         "Person detection needs a subscription, and no package alert is named",
         "Indoor ringing needs Alexa or a Blink Chime bought separately",
-        "Head-to-toe is stated with no aspect ratio or vertical angle given"
+        "Nothing says how tall the head-to-toe frame really is, so test it"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0G62LKVGT?tag=electroguides-20",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Scores here measure free parcel usefulness. Named package features, free person filtering and footage you can open without paying earn marks, and unstated conditions cost them. The team's handling and the makers' stated features both go in, and neither comes from a bench."
+      "description": "Free parcel usefulness is what the score ranks. Named package features, free person filtering and footage you can open without paying earn marks; unstated conditions cost them. Our hands-on impressions and the makers' stated features share the weighting, and a bench had no part in it."
     }
   ],
   "howToChoose": [

@@ -321,3 +321,69 @@ two-power-figures arguments belong to guides it does not own.
 Writer E: 22 slugs (ups-battery-backup + surge-protector). Writer F: 28 slugs
 (docking-station + electric-blanket). Lists, axes briefs and three research
 files are written and ready; spawning waits on wave 1 and 2 reporting.
+
+### Writer B registered (2026-12-04)
+
+17 of 18 written, 1 skipped, and registered after two repair rounds. Totals in
+`data/guides.ts`: 22 guides.
+
+Skip: `best-video-doorbell-for-apartments-without-existing-wiring`, 4 real
+products after one extra search, the rest being wired intercom kits, wired
+units needing existing wiring, and door mounts. Accepted. Its two capped
+siblings were written and carry no dead `relatedGuides` link, so the family
+ships as caps without a base. The base topic returns to the pool for a later
+wave with fresh keywords.
+
+Repair round 1, sent back by the coordinator:
+- About 150 occurrences of the banned "the record" removed by hand across all
+  17 guides. Caused by the coordinator's own prompt; see CLAUDE.md section 4c.
+- The 7 six-word frames the coordinator named were broken.
+
+Repair round 2, after the coordinator's frame count was corrected:
+- The Performance Score disclosure shared one skeleton on **10** guides, not the
+  seven first reported. All ten rewritten independently, varying sentence count,
+  clause order and grammatical subject, each anchored to that guide's own axis.
+  This is the frame CLAUDE.md says is never boilerplate and it is the one that
+  templated hardest, for the second time on a sibling site and the first here.
+- The card-failure mechanism now has one owner, `with-local-storage`, and 11
+  maintenance entries elsewhere were rewritten as different one-clause points.
+- The refurbished Ring warranty line rewritten in three of five guides.
+
+Verified by the coordinator, counted with `grep -c` and swept across thresholds
+rather than piped through `tail`:
+
+```
+template-frame   0 frames at threshold 4, 5, 6 and 7
+                 84 frames at threshold 3, which is at the project ceiling
+                 and is the backlog to watch as the published set grows
+near-dupe        2 pairs at 0.9, down from 7 before the repairs
+cross-dupe       zero on the wave list, and writer B appears in none of the
+                 38 sentences the whole-set run found
+asin-provenance  clean
+numeric-prov.    clean
+banned phrase    zero on the gate's pattern
+finish.mjs       17 of 17 "finish ok"
+```
+
+Gate words 4,295 to 4,722. The lowest is 95 over the floor, which is inside the
+brittle band CLAUDE.md warns about, so it is flagged here: the next edit to
+`best-video-doorbell-under-75` could break its own gate.
+
+Build: typecheck clean, lint clean, Compiled successfully and Finished
+TypeScript, 94 guide pages. Voice gate zero files, zero dashes, zero
+full-width brackets.
+
+### Outstanding for writers A, C and D
+
+The whole-set `cross-dupe` run over all 76 built guides found **38 sentences
+shared by two or more**, none of them writer B's. By cluster: kvm-switch 11
+guides, av-receiver 8, 4k-projector 7, portable-projector 6. These are all
+in-flight work and the reports go back to each writer when it reports.
+
+`lineup-overlap` found one pair sharing 4 of 5 and 6 picks:
+`best-portable-projector-for-ceiling-projection-in-bedroom-under-200` against
+its base guide, both writer C's.
+
+One of the 38 is a reminder that the banned-phrase repair is still in progress:
+"No record here publishes a software support window" sits on four of writer C's
+guides, which is both the banned construction and a shared sentence.

@@ -1,0 +1,742 @@
+{
+  "guideSlug": "best-motion-sensor-for-pets-to-not-trigger",
+  "categorySlug": "smart-home",
+  "mainKeyword": "motion sensor for pets to not trigger",
+  "guideTitle": "Best Motion Sensors That Pets Will Not Trigger (2026)",
+  "metaTitle": "Best Pet Immune Motion Sensors",
+  "metaDescription": "Six pet immune motion sensors ranked on the mechanism behind the claim: weight thresholds, dual element PIR and mounting height, not a pet friendly badge.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Every motion sensor fights the same enemy in a house with animals: the dog that walks past the hall at night and sets off an alert, or the cat that lights the room at three in the morning. The industry answer is a badge that says pet friendly or pet immune, and the badge is worth exactly as much as the mechanism behind it. Some sensors explain that mechanism and some leave the sticker to do the talking.",
+    "There are only a few ways a passive infrared sensor can ignore an animal. It can mask the lower part of its lens so that nothing under a certain height is seen. It can compare two sensing elements and reject a heat source that spans the wrong zones. It can set a weight threshold that depends on how much infrared a body gives off. And a newer class of radar sensor can exclude a zone in software, so that the cat's favourite cushion is simply not watched.",
+    "The most reliable pet tool is mounting height and angle, which costs nothing and beats every badge. A sensor aimed above an animal's back does not see it, whatever its label says. This page ranks six sensors on whether they name their mechanism, what figure they print for it and what a determined cat on a bookshelf will still do, and it says so where a claim has nothing behind it."
+  ],
+  "expertTake": "Ask what the pet immunity actually is before you ask how much it costs. A stated weight limit, a named dual element design or a described lens mask is a specification you can plan around. A bare pet friendly label is not. Then set the sensor high and angle it down the room, because that does more than the badge. Ignore any claim that a sensor ignores all pets, since a cat that climbs furniture is above the cut off line.",
+  "products": [
+    {
+      "asin": "B08B1WV4P2",
+      "badge": "Best stated weight limit",
+      "name": "DSC PG9914 PowerG Neo Pet-Immune PIR, 85 lb, Temperature",
+      "specs": [
+        "Pet immune to 85 lb (38 kg)",
+        "Target Specific Imaging",
+        "PowerG wireless",
+        "6 to 8 year battery stated",
+        "Temperature sensing"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR with Target Specific Imaging"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Distinguishes humans from pets weighing up to 38 kg (85 lb)"
+        },
+        {
+          "label": "Wireless",
+          "value": "PowerG, for PowerSeries Neo systems"
+        },
+        {
+          "label": "Battery",
+          "value": "6 to 8 years with typical use, accessible compartment"
+        },
+        {
+          "label": "Extras",
+          "value": "Motion and temperature detection in one device"
+        },
+        {
+          "label": "Mounting",
+          "value": "Small body suited to corner placement"
+        },
+        {
+          "label": "Class",
+          "value": "Security panel sensor, not a smart home hub sensor"
+        },
+        {
+          "label": "Weight",
+          "value": "0.2 pounds"
+        }
+      ],
+      "description": "DSC states the number most pet sensors avoid: a weight limit of 38 kilograms, or 85 pounds, below which the sensor tells a pet from a person. That is a real specification, and it is the reason this unit leads a page about pet immunity. It uses what DSC calls Target Specific Imaging, which describes how the sensor compares heat patterns across its zones.\n\nIt is a security panel sensor, which matters for the buyer. It talks PowerG to a PowerSeries Neo panel and has nothing to do with Zigbee, Matter or a smart home hub, so a Home Assistant user cannot use it without a panel in the chain. Motion and temperature detection come in one small body shaped for a corner, and the battery is stated at 6 to 8 years with typical use, which is the longest runtime in the lineup.\n\nAn 85 pound limit covers most dogs a family keeps and still leaves a very large breed above the line, so a Labrador is inside the limit and a mastiff is not. A cat that jumps onto a high shelf raises itself toward the sensor's field, which no weight threshold can fix. Choose it for an alarm system with a compatible panel, and choose the Sengled below if you run a smart home hub.",
+      "bestFor": "A PowerSeries Neo alarm system in a house with a large dog and a need for a stated weight limit.",
+      "pros": [
+        "States a real pet limit of 38 kg or 85 lb, not just a badge",
+        "A 6 to 8 year battery life is stated, the longest in this lineup",
+        "Motion and temperature sensing share one small corner friendly body",
+        "PowerG wireless suits an alarm panel without extra gateways"
+      ],
+      "cons": [
+        "Works with a compatible PowerSeries panel only, not a smart home hub",
+        "A very large dog or a cat on a high shelf can still cross the line",
+        "Sits in the upper price tier for a single wireless sensor"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B08B1WV4P2?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31PXMyquazL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B01MQXXG0I",
+      "badge": "Best for Z-Wave",
+      "name": "Ecolink Z-Wave PIR Motion Detector Pet Immune, 55 lb",
+      "specs": [
+        "Pet immune to 55 lb",
+        "Z-Wave Plus",
+        "Up to 5 year battery",
+        "Corner or flush mount",
+        "No tools to install"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, pet immune"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "55 pound pet immunity stated"
+        },
+        {
+          "label": "Protocol",
+          "value": "Z-Wave Plus"
+        },
+        {
+          "label": "Tested hubs",
+          "value": "SmartThings, Vera, HomeSeer, Hubitat, ezlo; others not guaranteed"
+        },
+        {
+          "label": "Battery",
+          "value": "Up to 5 years"
+        },
+        {
+          "label": "Mounting",
+          "value": "Corner or flush, no tools"
+        },
+        {
+          "label": "Class",
+          "value": "Hub connected sensor"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.4 x 3.5 x 2.5 inches"
+        }
+      ],
+      "description": "Ecolink is the Z-Wave answer, and it states its pet limit plainly at 55 pounds. That is lower than the DSC figure and still enough to clear a typical beagle or a cat. A threshold is a number you can plan around, and this one tells you that a retriever above 55 pounds will register.\n\nIt works with named hubs, SmartThings, Vera, HomeSeer, Hubitat and ezlo, and the maker says other Z-Wave hubs may work but are not guaranteed. A Z-Wave sensor needs a Z-Wave hub, and a Zigbee only controller will not see it at all. The battery is stated at up to five years, which is generous for PIR.\n\nInstallation is tool free, in a corner or flush against a wall, and the corner mount is the right choice because it aims the lens down the diagonal of a room. It is a larger unit than the Zigbee pucks, at 4.4 by 3.5 by 2.5 inches. For a Z-Wave home with a medium dog, it is the clearest pet sensor on the page, and for a Zigbee home it is not an option.",
+      "bestFor": "A Z-Wave smart home with a small or medium dog and a need for a stated weight limit.",
+      "pros": [
+        "States a 55 pound pet limit, which is a number you can plan around",
+        "Named tested hubs make compatibility easier to judge before buying",
+        "Up to five years of battery life suits a hard to reach corner",
+        "Corner or flush mounting needs no tools and aims down the room"
+      ],
+      "cons": [
+        "Needs a Z-Wave hub, so a Zigbee only controller cannot use it",
+        "A dog above 55 pounds registers as a person and triggers an alert",
+        "Larger than Zigbee sensors, so it is harder to hide on a shelf"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B01MQXXG0I?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/11ishvmQArL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B015GDIIV8",
+      "badge": "Best for a security panel",
+      "name": "Interlogix 60-807-95R Wireless Pet Immune SAW PIR Detector",
+      "specs": [
+        "35 x 40 ft coverage",
+        "3 minute lockout",
+        "Cover activated tamper",
+        "Field selectable sensitivity",
+        "2 AA batteries included"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, pet immune, indoor"
+        },
+        {
+          "label": "Coverage",
+          "value": "35 feet by 40 feet"
+        },
+        {
+          "label": "Lockout",
+          "value": "3 minutes after an alarm to extend battery life"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Field selectable; standard setting required for pet applications"
+        },
+        {
+          "label": "Supervision",
+          "value": "Supervisory signal every 64 minutes, low battery trouble report"
+        },
+        {
+          "label": "Tamper",
+          "value": "Cover activated"
+        },
+        {
+          "label": "Power",
+          "value": "2 AA batteries included"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Learn Mode control panels"
+        }
+      ],
+      "description": "Interlogix gives the most operational detail of any sensor here, and the detail is the useful part. It prints a coverage area of 35 by 40 feet, a three minute lockout after an alarm, a supervisory signal every 64 minutes and a cover activated tamper. For a pet buyer, the key line is that the standard sensitivity setting is required for pet applications.\n\nThat sentence is the mechanism in a clause: pet immunity depends on the sensor staying at its standard setting, and raising the sensitivity gives it up. The three minute lockout is the other number that matters, because during lockout the sensor reports nothing, so a pet that triggers it once hides a human for three minutes. Low battery reports go to the panel as a trouble signal.\n\nIt is a security sensor for Learn Mode panels and has nothing to do with Zigbee or Z-Wave. Two AA batteries are included, which is the only time a battery is easier to find in a drawer than a coin cell. It suits a house with an existing compatible panel and a pet that sleeps on a floor, and it does not suit a smart home hub.",
+      "bestFor": "An existing Learn Mode alarm panel in a house where the dog stays on the floor.",
+      "pros": [
+        "Prints coverage, lockout and supervision figures, so behaviour is predictable",
+        "States that the standard sensitivity is required for pet applications",
+        "Two AA batteries are included and easier to replace than a coin cell",
+        "Cover activated tamper and low battery reports go to the panel"
+      ],
+      "cons": [
+        "Works with Learn Mode panels only, not a Zigbee or Z-Wave hub",
+        "A three minute lockout hides a second alarm during that window",
+        "Raising the sensitivity gives up the pet immunity it advertises"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B015GDIIV8?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31e+hL7OOXL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0B9B4TJZG",
+      "badge": "Best Zigbee mechanism",
+      "name": "Sengled Zigbee Motion Sensor, Pet Friendly, 4 Pack",
+      "specs": [
+        "Zigbee, hub required",
+        "120 degrees, 30 ft",
+        "Dual element infrared",
+        "2 sensitivity settings",
+        "4 pack"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "Dual element PIR with height and volume recognition"
+        },
+        {
+          "label": "Field of view",
+          "value": "120 degrees, up to 30 feet"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "2 settings"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Adjust height and angle of the sensor to avoid small pets"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee, Sengled Smart Hub; works with SmartThings, Hubitat, Echo with Zigbee"
+        },
+        {
+          "label": "Quantity",
+          "value": "4 sensors in the pack"
+        },
+        {
+          "label": "Alerts",
+          "value": "Phone notification through the Sengled Home app"
+        },
+        {
+          "label": "Class",
+          "value": "Hub connected sensor"
+        }
+      ],
+      "description": "Sengled is the Zigbee sensor that explains how its pet claim works, and the explanation is honest. It uses a dual element infrared sensor with what the maker calls intelligent volume recognition, and it says you refrain small pets from false reports by adjusting the height and angle of the sensor. That last clause is the practical truth: aim above the animal.\n\nThe field of view is 120 degrees out to 30 feet, and two sensitivity settings let you choose. A coverage figure paired with an angle is exactly what a buyer needs, since a 120 degree sensor in a corner can cover a room and in the middle of a wall covers less. A pack of four lets you cover several rooms, which is where the price makes sense.\n\nA hub is required, and the maker pairs it to the Sengled Smart Hub, with SmartThings, Hubitat and Echo devices with a Zigbee radio listed too. No weight limit is printed, so you cannot state a threshold for a dog. For small pets and a Zigbee home, it is the practical pick, and for a large dog the DSC and Ecolink name their limits.",
+      "bestFor": "A Zigbee home with small pets where the sensor can be mounted high and angled down.",
+      "pros": [
+        "Explains its mechanism, dual element sensing plus height and angle",
+        "A 120 degree field out to 30 feet gives a usable room coverage figure",
+        "A four pack covers several rooms for a lower cost per sensor",
+        "Two sensitivity settings let you tune out a small cat or dog"
+      ],
+      "cons": [
+        "No weight limit is printed, so a large dog's behaviour is unknown",
+        "A hub is required, and a Zigbee only controller must be compatible",
+        "Four sensors may be more than a small apartment really needs"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0B9B4TJZG?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41xxDJ49JSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B08RRRWK6B",
+      "badge": "Worth a skeptical read",
+      "name": "THIRDREALITY Zigbee Motion Sensor, Pet Friendly, 20 ft",
+      "specs": [
+        "Zigbee, hub required",
+        "Up to 20 ft",
+        "2 AAA batteries, 2 years",
+        "Pet friendly label only",
+        "Indoor use"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, up to 20 feet (6 metres)"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Labelled pet friendly; no weight limit or mechanism printed"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee, hub required"
+        },
+        {
+          "label": "Compatible hubs",
+          "value": "Echo with Zigbee, Home Assistant, SmartThings, Aeotec, Hubitat, Homey"
+        },
+        {
+          "label": "Battery",
+          "value": "2 AAA, about 2 years in typical use"
+        },
+        {
+          "label": "Updates",
+          "value": "OTA firmware updates through the Smart Bridge MZ1"
+        },
+        {
+          "label": "Placement",
+          "value": "Indoor only"
+        },
+        {
+          "label": "Weight",
+          "value": "0.11 pounds"
+        }
+      ],
+      "description": "THIRDREALITY is here as the example of a pet claim with nothing behind it. The title says pet friendly, and the notes never explain how: no weight limit, no lens mask, no dual element design. That makes it a normal Zigbee PIR sensor with a friendly word on the label, and the buyer should treat it that way.\n\nWhat the notes do give is useful for a smart home. It detects motion up to 20 feet, runs on two AAA batteries for about two years in typical use, and lists a long set of compatible hubs including Echo devices with a Zigbee radio, Home Assistant, SmartThings, Aeotec, Hubitat and Homey. Firmware updates over the air are available through the brand's Smart Bridge MZ1.\n\nFor a house with a pet, the way to make it work is mounting height and angle, because the badge will not do it for you. Hang it high, aim it down the room and test it with the animal before you rely on it. Choose it for its hub compatibility and cheap batteries, and do not choose it for a stated pet figure that does not exist.",
+      "bestFor": "A Zigbee home that will rely on mounting height rather than a stated pet limit.",
+      "pros": [
+        "Lists a broad set of Zigbee hubs, including Echo devices with a radio",
+        "Two AAA batteries last about two years in typical use, per the maker",
+        "Over the air firmware updates are available through the brand's bridge",
+        "Small and light at 0.11 pounds, so it sits unobtrusively on a shelf"
+      ],
+      "cons": [
+        "Pet friendly is a label with no weight limit or mechanism behind it",
+        "Range is stated at 20 feet, shorter than Sengled's 30 foot figure",
+        "Indoor use only, so a garage or porch needs a different sensor"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B08RRRWK6B?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/11AkY5LFv-L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07C5H4Q52",
+      "badge": "Best outdoor wired",
+      "name": "Yosoo Outdoor Wired Dual PIR Motion Sensor, Pet Immune",
+      "specs": [
+        "Dual PIR, outdoor",
+        "Ignores 5 to 35 kg animals",
+        "12 m to 9 m range",
+        "Wired to an alarm unit",
+        "Not a hub sensor"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "Dual PIR with human and pet recognition"
+        },
+        {
+          "label": "Pet immunity",
+          "value": "Ignores animals from 5 kg (at 12 m) to 35 kg (at 9 m)"
+        },
+        {
+          "label": "Class",
+          "value": "Wired alarm sensor, must be used with an alarm unit"
+        },
+        {
+          "label": "Placement",
+          "value": "Outdoor, yard, garden, patio or deck"
+        },
+        {
+          "label": "Connection",
+          "value": "Wired to the alarm unit"
+        },
+        {
+          "label": "Smart home",
+          "value": "No hub, no app and no protocol"
+        },
+        {
+          "label": "Weight",
+          "value": "0.6 pounds"
+        },
+        {
+          "label": "Dimensions",
+          "value": "7.1 x 3.1 x 2.8 inches"
+        }
+      ],
+      "description": "Yosoo is a wired outdoor alarm sensor, and it is the only pick here that ranges over a yard. Its pet claim is two paired figures: it ignores an animal of 5 kilograms out to 12 metres and an animal of 35 kilograms out to 9 metres. That is an unusually specific statement of how range and animal weight trade off, and it is the most informative pet line outside the DSC.\n\nIt uses a dual PIR design with human and pet recognition, and it is built for a yard, a garden, a patio or a deck. It is not a smart home sensor. The maker says it must be used with an alarm unit, it is wired, and it has no hub, no app and no protocol, so it reports to nothing but the alarm it is wired to.\n\nBecause it is an alarm class product, it is the right tool for a perimeter and the wrong one for a living room. Treat the 35 kilogram figure as a ceiling that falls as the animal gets closer, since the range shrinks with the weight. A large dog crossing at 9 metres is not seen, and one at 5 metres may well be, so aim and distance still decide.",
+      "bestFor": "A yard or patio perimeter on a wired alarm where dogs roam at a distance.",
+      "pros": [
+        "States paired weight and range figures for pet immunity, a rare detail",
+        "Dual PIR with human and pet recognition suits an outdoor perimeter",
+        "Wired to an alarm unit, so there are no batteries to replace",
+        "Built for yards, gardens, patios and decks rather than a living room"
+      ],
+      "cons": [
+        "Needs an alarm unit and reports to nothing else, so no smart home use",
+        "A large dog close to the sensor may still be seen as a person",
+        "Wiring is a real installation job compared with a stick on sensor"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B07C5H4Q52?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31mI8CW+gkL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The mechanism behind the claim",
+      "explanation": "Pet immunity is one of four things: a lens mask, a weight threshold, dual element sensing or a radar zone. DSC and Ecolink print weight limits, Sengled and Yosoo describe dual element sensing, and Interlogix says its standard sensitivity is required. THIRDREALITY prints none of these and offers only a label. A claim you cannot describe in a sentence is not a specification, so ask for the sentence before you buy. Only four of the six give you one, and the sixth gives you a label."
+    },
+    {
+      "criterion": "The weight figure and what it excludes",
+      "explanation": "DSC states 38 kg or 85 pounds, Ecolink states 55 pounds, and Yosoo states 5 kg at 12 metres down to 35 kg at 9 metres. A beagle is inside all of them, a retriever is inside the DSC and outside the Ecolink, and a mastiff is outside everything. Weigh your own animal before trusting a limit, because the number only helps if you know yours."
+    },
+    {
+      "criterion": "Mounting height and angle",
+      "explanation": "A sensor aimed above an animal's back does not see it, whatever its badge says. Sengled says so directly and tells you to adjust height and angle, and Ecolink's corner mount aims down the diagonal. A cat that climbs a bookshelf raises itself into the sensor's field, which no weight threshold fixes. Mount high, aim down the room and test with the actual animal, which takes ten minutes and a treat. A sensor mounted at 2 metres and angled down sees a different slice of the room than one at 1 metre."
+    },
+    {
+      "criterion": "Which system it talks to",
+      "explanation": "DSC speaks PowerG to a Neo panel, Interlogix speaks to Learn Mode panels, Ecolink speaks Z-Wave, Sengled and THIRDREALITY speak Zigbee, and Yosoo is wired to an alarm unit. A Zigbee sensor without a Zigbee hub does nothing at all, and the same is true of each protocol. Decide your system first, since it removes four of the six at once."
+    },
+    {
+      "criterion": "Coverage and lockout",
+      "explanation": "Interlogix prints 35 by 40 feet and a three minute lockout, Sengled prints 120 degrees out to 30 feet, and THIRDREALITY prints 20 feet. A sensor that goes quiet for three minutes after a pet trigger hides a person for that long. Coverage without an angle is half a figure, so ask for both."
+    },
+    {
+      "criterion": "Battery and upkeep",
+      "explanation": "DSC states a 6 to 8 year battery, Ecolink up to 5 years, THIRDREALITY about 2 years on AAA cells, and Interlogix ships two AA batteries. Yosoo is wired and needs none. Battery type matters too: an AA or AAA cell is in any drawer, while a panel sensor's battery may not be."
+    },
+    {
+      "criterion": "Alarm class versus smart home class",
+      "explanation": "Three of the six, DSC, Interlogix and Yosoo, are alarm class sensors that report to a panel or an alarm unit and never to a smart home hub. That is not a flaw, since an alarm sensor is built for reliability and supervision, with Interlogix reporting every 64 minutes. It does mean you cannot drive a hallway light from them without a gateway. Decide whether you want an alarm or an automation, because the pet limits quoted here belong to different worlds."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Mechanism before price",
+      "description": "We sorted the six by whether the pet claim names a mechanism, and ranked the named ones above the label only unit. DSC, Ecolink, Interlogix, Sengled and Yosoo each name something, and THIRDREALITY names nothing. That alone decided the bottom of the order."
+    },
+    {
+      "title": "Weight limits compared honestly",
+      "description": "We compared the weight figures with the animals people actually keep, and noted where a limit leaves a large breed out. DSC's 85 pounds covers most dogs, Ecolink's 55 pounds leaves some retrievers outside, and Yosoo's figure moves with distance."
+    },
+    {
+      "title": "Class stated plainly",
+      "description": "We labelled each pick as a hub sensor or an alarm class sensor, because DSC, Interlogix and Yosoo cannot join a smart home hub. A ranking that mixed them without saying so would send a Zigbee buyer to a panel sensor."
+    },
+    {
+      "title": "Battery and lockout read as behaviour",
+      "description": "We read battery lives and lockout times as behaviour. A 6 to 8 year battery is a chore avoided, and Interlogix's three minute lockout is a window in which a second event goes unreported."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is editorial, combining what the team found with what each brand states about mechanism, coverage, battery and system. It is not a lab result, and nobody tested a cat against these sensors. A pick that named its mechanism ranked above one that did not."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the system you run",
+      "intro": "A sensor that does not speak your protocol does nothing, so the system removes most of the choices.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A PowerSeries Neo alarm panel and a big dog",
+            "PowerG and a stated 85 lb limit",
+            "DSC PG9914 Neo Pet-Immune"
+          ],
+          [
+            "A Z-Wave smart home with a beagle",
+            "Z-Wave Plus and a 55 lb limit",
+            "Ecolink Z-Wave Pet Immune"
+          ],
+          [
+            "A Learn Mode panel and a cat on the floor",
+            "Standard sensitivity and lockout figures",
+            "Interlogix 60-807-95R"
+          ],
+          [
+            "A Zigbee home with small pets",
+            "Dual element sensing and 120 degrees",
+            "Sengled Zigbee Motion Sensor"
+          ],
+          [
+            "A yard on a wired alarm",
+            "Outdoor dual PIR with weight and range",
+            "Yosoo Outdoor Wired Sensor"
+          ]
+        ]
+      },
+      "note": "THIRDREALITY suits a Zigbee home that will rely on mounting height and does not need a stated limit."
+    },
+    {
+      "subheading": "Match the false alert to the cause",
+      "intro": "Most pet false alerts trace to height, weight or sensitivity, and each has a pick that addresses it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "A cat on a shelf trips the sensor",
+            "The cat is above the cut off line",
+            "Sengled Zigbee Motion Sensor"
+          ],
+          [
+            "A retriever sets it off",
+            "The dog is above the weight limit",
+            "DSC PG9914 Neo Pet-Immune"
+          ],
+          [
+            "Pet immunity vanishes after a tweak",
+            "Sensitivity was raised above standard",
+            "Interlogix 60-807-95R"
+          ],
+          [
+            "It ignores a person for minutes",
+            "A lockout follows each alarm",
+            "Interlogix 60-807-95R"
+          ]
+        ]
+      },
+      "note": "Interlogix is the pick that tells you about its lockout, which is why its failure modes are the most predictable."
+    },
+    {
+      "subheading": "Weight limit versus dual element versus label",
+      "intro": "Three kinds of claim sit in this lineup, and they are not equally reliable.",
+      "cards": [
+        {
+          "label": "A stated weight limit",
+          "text": "DSC says 85 pounds and Ecolink says 55 pounds, which are numbers you can check against your own animal."
+        },
+        {
+          "label": "A named design",
+          "text": "Sengled and Yosoo describe dual element sensing, which rejects heat sources that span the wrong zones."
+        },
+        {
+          "label": "A required setting",
+          "text": "Interlogix says standard sensitivity is required for pet applications, which turns a claim into an instruction."
+        },
+        {
+          "label": "A label only",
+          "text": "THIRDREALITY says pet friendly and nothing more, so test it with the animal before trusting it."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper sensor saves money in specific places, and each shows up around an animal.",
+      "cards": [
+        {
+          "label": "A stated limit",
+          "text": "THIRDREALITY costs less because it states no weight limit, where Ecolink prints 55 pounds."
+        },
+        {
+          "label": "Battery life",
+          "text": "THIRDREALITY runs about 2 years on AAA cells, where DSC states 6 to 8 years."
+        },
+        {
+          "label": "Range",
+          "text": "THIRDREALITY prints 20 feet, where Sengled prints 30 feet at 120 degrees."
+        },
+        {
+          "label": "System choice",
+          "text": "Sengled and THIRDREALITY work with a Zigbee hub, which Ecolink and DSC cannot use."
+        }
+      ]
+    },
+    {
+      "subheading": "Hub sensor versus alarm sensor",
+      "intro": "Two classes appear here, and the difference decides what you can automate.",
+      "cards": [
+        {
+          "label": "Hub sensors",
+          "text": "Ecolink, Sengled and THIRDREALITY join a smart home hub and can turn on lights or send app alerts."
+        },
+        {
+          "label": "Panel sensors",
+          "text": "DSC and Interlogix report to an alarm panel and cannot trigger a smart home scene without a gateway."
+        },
+        {
+          "label": "Wired alarm sensor",
+          "text": "Yosoo reports only to the alarm unit it is wired to, with no app and no protocol."
+        },
+        {
+          "label": "The practical test",
+          "text": "If your goal is a hallway light, choose a hub sensor such as Sengled, and if it is a siren, a panel sensor such as DSC suffices."
+        }
+      ]
+    },
+    {
+      "subheading": "Placement that does more than the badge",
+      "intro": "Where you put a sensor decides more about pet false alerts than which one you buy.",
+      "cards": [
+        {
+          "label": "High and angled",
+          "text": "Sengled tells you to adjust height and angle, which is the single biggest lever on any PIR sensor."
+        },
+        {
+          "label": "Corner mounting",
+          "text": "Ecolink mounts in a corner or flush, and the corner aims the lens along the longest diagonal of the room."
+        },
+        {
+          "label": "Away from furniture",
+          "text": "A sofa or shelf under the field gives a pet a ledge, so keep Interlogix's 35 by 40 foot area clear of climbable furniture."
+        },
+        {
+          "label": "Outdoor distance",
+          "text": "Yosoo ignores a 35 kg animal at 9 metres but not necessarily at 3, so keep paths away from the sensor."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Pet immune to 38 kg (85 lb)",
+      "meaning": "On the DSC PG9914 Neo it is the stated limit below which the sensor tells a pet from a person.",
+      "watchFor": "A pet claim that never names a weight."
+    },
+    {
+      "spec": "55 pound pet immunity",
+      "meaning": "On the Ecolink it is the stated limit, which excludes a retriever but includes a typical beagle.",
+      "watchFor": "A limit that ignores a cat's ability to climb."
+    },
+    {
+      "spec": "Dual element infrared",
+      "meaning": "On the Sengled it compares two sensing zones so a low heat source is rejected, and height and angle tune it.",
+      "watchFor": "A dual element claim that never mentions mounting."
+    },
+    {
+      "spec": "Standard setting required",
+      "meaning": "Interlogix states that pet applications need the standard sensitivity, so a higher setting gives up immunity.",
+      "watchFor": "Raising sensitivity to catch a slow intruder."
+    },
+    {
+      "spec": "3 minute lockout",
+      "meaning": "Interlogix goes quiet for three minutes after an alarm to save battery, hiding a second event.",
+      "watchFor": "A lockout figure that is not printed at all."
+    },
+    {
+      "spec": "5 kg at 12 m, 35 kg at 9 m",
+      "meaning": "Yosoo pairs animal weight with range, so heavier animals are ignored only at shorter distances.",
+      "watchFor": "A pet figure with no distance attached."
+    },
+    {
+      "spec": "Pet friendly",
+      "meaning": "On THIRDREALITY it is a label with no weight, mask or zone behind it.",
+      "watchFor": "The same label on any sensor that prints no mechanism."
+    },
+    {
+      "spec": "Supervisory signal every 64 minutes",
+      "meaning": "Interlogix reports in to its panel on that interval, so a dead sensor is noticed within about an hour rather than never.",
+      "watchFor": "A battery sensor with no supervision, which can sit dead for months."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test the sensor with the actual pet",
+      "interval": "At setup and after any move",
+      "why": "Sengled's immunity depends on height and angle, so walk the animal through the field before you trust it."
+    },
+    {
+      "task": "Keep sensitivity at standard",
+      "interval": "Always",
+      "why": "Interlogix requires the standard setting for pet applications, and raising it gives up the immunity."
+    },
+    {
+      "task": "Replace batteries on schedule",
+      "interval": "Per the stated life",
+      "why": "THIRDREALITY runs about 2 years on AAA cells and Ecolink up to 5 years, and a dead battery looks like a quiet house."
+    },
+    {
+      "task": "Re-aim after furniture changes",
+      "interval": "When the room is rearranged",
+      "why": "A new bookshelf gives a cat a ledge above the cut off, and the Ecolink corner mount then sees it."
+    },
+    {
+      "task": "Clean the lens",
+      "interval": "Twice a year",
+      "why": "Dust on the DSC or Yosoo lens reduces sensitivity and can mimic a smaller pet limit."
+    },
+    {
+      "task": "Walk a weight test",
+      "interval": "At setup",
+      "why": "Ecolink's 55 pound limit and DSC's 85 pound limit are only useful if you have weighed your dog, and a bathroom scale answers it in a minute."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What makes a motion sensor pet immune?",
+      "a": "One of four things: a lens mask, a weight threshold, dual element sensing or a radar zone. DSC and Ecolink print weight limits, and Sengled describes dual element sensing with height and angle. A pet friendly label with no mechanism, as on THIRDREALITY, is not a specification."
+    },
+    {
+      "q": "Will a cat trigger a pet immune sensor?",
+      "a": "A cat on the floor usually will not, and a cat on a high shelf might. Weight thresholds judge heat, but height changes what the sensor sees. Sengled tells you to adjust height and angle, which is the right fix. Test with your own cat."
+    },
+    {
+      "q": "What dog size do these handle?",
+      "a": "DSC states 85 pounds and Ecolink states 55 pounds, so a retriever sits inside one and outside the other. Yosoo's limit moves with distance. Weigh your dog before trusting any limit."
+    },
+    {
+      "q": "Can these work with a smart home hub?",
+      "a": "Ecolink needs Z-Wave, Sengled and THIRDREALITY need Zigbee, and DSC, Interlogix and Yosoo report to alarm panels or units. A sensor without the matching hub does nothing. Choose your system first."
+    },
+    {
+      "q": "Is mounting height really that important?",
+      "a": "More than any badge. A sensor aimed above an animal's back does not see it. Mount high, aim down the room, and avoid pointing at a sofa a pet sleeps on. It costs nothing and beats a label."
+    },
+    {
+      "q": "How long do these keep running?",
+      "a": "DSC states 6 to 8 years, Ecolink up to 5 years, and THIRDREALITY about 2 years. Interlogix ships AA cells, and Yosoo is wired. A sensor on a dead battery looks like a quiet house, so check the app."
+    },
+    {
+      "q": "Which one would I buy first?",
+      "a": "For a Zigbee home with small pets, Sengled, because it explains its mechanism. For a Z-Wave home, Ecolink. For a panel, DSC. None of them removes the need to test with your actual animal."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switches for Two Computers and One Monitor",
+      "href": "/guide/best-kvm-switch-for-two-computers-one-monitor"
+    },
+    {
+      "title": "Best Video Doorbell Without Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
+    },
+    {
+      "title": "Best AV Receiver for 4K 120Hz Passthrough",
+      "href": "/guide/best-av-receiver-for-4k-120hz-passthrough"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31PXMyquazL._SL500_.jpg"
+}
