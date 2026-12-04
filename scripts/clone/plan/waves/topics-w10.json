@@ -2,6 +2,8 @@
  {
   "slug": "best-turntable-for-beginners",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "turntable for beginners",
    "turntable for beginners 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-turntable-with-built-in-preamp",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "turntable with built in preamp",
    "turntable with built in preamp 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-turntable-with-usb-recording",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "turntable with usb recording",
    "turntable with usb recording 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-turntable-for-78-rpm-records",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "turntable for 78 rpm records",
    "turntable for 78 rpm records 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-turntable-with-bluetooth-output",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "turntable with bluetooth output",
    "turntable with bluetooth output 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-turntable-for-upgrading-the-cartridge-later",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "turntable for upgrading the cartridge later",
    "turntable for upgrading the cartridge later 2026"
@@ -50,6 +62,8 @@
  {
   "slug": "best-belt-drive-turntable",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "belt drive turntable",
    "belt drive turntable 2026"
@@ -58,6 +72,8 @@
  {
   "slug": "best-direct-drive-turntable",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": null,
   "keywords": [
    "direct drive turntable",
    "direct drive turntable 2026"
@@ -66,6 +82,8 @@
  {
   "slug": "best-smart-thermostat-for-rentals",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for rentals",
    "smart thermostat for rentals 2026"
@@ -74,6 +92,8 @@
  {
   "slug": "best-smart-thermostat-for-multiple-zones",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for multiple zones",
    "smart thermostat for multiple zones 2026"
@@ -82,6 +102,8 @@
  {
   "slug": "best-smart-thermostat-for-oil-furnaces",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for oil furnaces",
    "smart thermostat for oil furnaces 2026"
@@ -90,6 +112,8 @@
  {
   "slug": "best-smart-thermostat-for-alexa",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for alexa",
    "smart thermostat for alexa 2026"
@@ -98,6 +122,8 @@
  {
   "slug": "best-smart-thermostat-for-google-home",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for google home",
    "smart thermostat for google home 2026"
@@ -106,6 +132,8 @@
  {
   "slug": "best-smart-thermostat-for-apple-homekit",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for apple homekit",
    "smart thermostat for apple homekit 2026"
@@ -114,6 +142,8 @@
  {
   "slug": "best-smart-thermostat-for-matter",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for matter",
    "smart thermostat for matter 2026"
@@ -122,6 +152,8 @@
  {
   "slug": "best-smart-thermostat-for-smartthings",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for smartthings",
    "smart thermostat for smartthings 2026"
@@ -130,6 +162,8 @@
  {
   "slug": "best-smart-thermostat-for-home-assistant",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": null,
   "keywords": [
    "smart thermostat for home assistant",
    "smart thermostat for home assistant 2026"
@@ -138,6 +172,8 @@
  {
   "slug": "best-portable-air-conditioner-for-bedroom",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "portable air conditioner for bedroom",
    "air conditioner for bedroom",
@@ -147,6 +183,8 @@
  {
   "slug": "best-portable-air-conditioner-for-apartments-without-window-access",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "portable air conditioner for apartments without window access",
    "air conditioner for apartments without window access",
@@ -156,6 +194,8 @@
  {
   "slug": "best-portable-air-conditioner-for-garage",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "portable air conditioner for garage",
    "air conditioner for garage",
@@ -165,6 +205,8 @@
  {
   "slug": "best-portable-air-conditioner-for-small-rooms",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "portable air conditioner for small rooms",
    "air conditioner for small rooms",
@@ -174,6 +216,8 @@
  {
   "slug": "best-portable-air-conditioner-with-heat-pump-mode",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "portable air conditioner with heat pump mode",
    "air conditioner with heat pump mode",
@@ -183,6 +227,8 @@
  {
   "slug": "best-portable-air-conditioner-that-vents-through-a-sliding-window",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "portable air conditioner that vents through a sliding window",
    "air conditioner that vents through a sliding window",
@@ -192,6 +238,8 @@
  {
   "slug": "best-quiet-portable-air-conditioner",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "quiet portable air conditioner",
    "portable air conditioner",
@@ -201,6 +249,8 @@
  {
   "slug": "best-dual-hose-portable-air-conditioner",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
    "dual hose portable air conditioner",
    "dual hose portable air conditioner 2026"
@@ -209,6 +259,8 @@
  {
   "slug": "best-turntable-under-100",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 100,
   "keywords": [
    "turntable under $100",
    "turntable under $100 2026"
@@ -217,6 +269,8 @@
  {
   "slug": "best-turntable-under-200",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 200,
   "keywords": [
    "turntable under $200",
    "turntable under $200 2026"
@@ -225,6 +279,8 @@
  {
   "slug": "best-turntable-under-300",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 300,
   "keywords": [
    "turntable under $300",
    "turntable under $300 2026"
@@ -233,6 +289,8 @@
  {
   "slug": "best-turntable-under-500",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 500,
   "keywords": [
    "turntable under $500",
    "turntable under $500 2026"
@@ -241,6 +299,8 @@
  {
   "slug": "best-smart-thermostat-under-75",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 75,
   "keywords": [
    "smart thermostat under $75",
    "smart thermostat under $75 2026"
@@ -249,6 +309,8 @@
  {
   "slug": "best-smart-thermostat-under-100",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 100,
   "keywords": [
    "smart thermostat under $100",
    "smart thermostat under $100 2026"
@@ -257,6 +319,8 @@
  {
   "slug": "best-smart-thermostat-under-150",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 150,
   "keywords": [
    "smart thermostat under $150",
    "smart thermostat under $150 2026"
@@ -265,6 +329,8 @@
  {
   "slug": "best-smart-thermostat-under-200",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 200,
   "keywords": [
    "smart thermostat under $200",
    "smart thermostat under $200 2026"
@@ -273,6 +339,8 @@
  {
   "slug": "best-portable-air-conditioner-under-200",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
   "keywords": [
    "portable air conditioner under $200",
    "air conditioner under $200",
@@ -282,6 +350,8 @@
  {
   "slug": "best-turntable-for-beginners-under-100",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 100,
   "keywords": [
    "turntable for beginners under $100",
    "turntable for beginners under $100 2026"
@@ -290,6 +360,8 @@
  {
   "slug": "best-turntable-for-beginners-under-200",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 200,
   "keywords": [
    "turntable for beginners under $200",
    "turntable for beginners under $200 2026"
@@ -298,6 +370,8 @@
  {
   "slug": "best-portable-air-conditioner-for-bedroom-under-200",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
   "keywords": [
    "portable air conditioner for bedroom under $200",
    "air conditioner for bedroom under $200",
@@ -307,6 +381,8 @@
  {
   "slug": "best-portable-air-conditioner-for-bedroom-under-300",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
   "keywords": [
    "portable air conditioner for bedroom under $300",
    "air conditioner for bedroom under $300",
@@ -316,6 +392,8 @@
  {
   "slug": "best-turntable-with-built-in-preamp-under-100",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 100,
   "keywords": [
    "turntable with built in preamp under $100",
    "turntable with built in preamp under $100 2026"
@@ -324,6 +402,8 @@
  {
   "slug": "best-turntable-with-built-in-preamp-under-200",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 200,
   "keywords": [
    "turntable with built in preamp under $200",
    "turntable with built in preamp under $200 2026"
@@ -332,6 +412,8 @@
  {
   "slug": "best-smart-thermostat-for-heat-pumps-under-75",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 75,
   "keywords": [
    "smart thermostat for heat pumps under $75",
    "smart thermostat for heat pumps under $75 2026"
@@ -340,6 +422,8 @@
  {
   "slug": "best-smart-thermostat-for-heat-pumps-under-100",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 100,
   "keywords": [
    "smart thermostat for heat pumps under $100",
    "smart thermostat for heat pumps under $100 2026"
@@ -348,6 +432,8 @@
  {
   "slug": "best-portable-air-conditioner-for-apartments-without-window-access-under-200",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
   "keywords": [
    "portable air conditioner for apartments without window access under $200",
    "air conditioner for apartments without window access under $200",
@@ -357,6 +443,8 @@
  {
   "slug": "best-portable-air-conditioner-for-apartments-without-window-access-under-300",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
   "keywords": [
    "portable air conditioner for apartments without window access under $300",
    "air conditioner for apartments without window access under $300",
@@ -366,6 +454,8 @@
  {
   "slug": "best-turntable-with-usb-recording-under-100",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 100,
   "keywords": [
    "turntable with usb recording under $100",
    "turntable with usb recording under $100 2026"
@@ -374,6 +464,8 @@
  {
   "slug": "best-turntable-with-usb-recording-under-200",
   "categorySlug": "audio-video",
+  "cluster": "turntable",
+  "priceCap": 200,
   "keywords": [
    "turntable with usb recording under $200",
    "turntable with usb recording under $200 2026"
@@ -382,6 +474,8 @@
  {
   "slug": "best-smart-thermostat-for-baseboard-heating-under-75",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 75,
   "keywords": [
    "smart thermostat for baseboard heating under $75",
    "smart thermostat for baseboard heating under $75 2026"
@@ -390,6 +484,8 @@
  {
   "slug": "best-smart-thermostat-for-baseboard-heating-under-100",
   "categorySlug": "smart-home",
+  "cluster": "smart-thermostat",
+  "priceCap": 100,
   "keywords": [
    "smart thermostat for baseboard heating under $100",
    "smart thermostat for baseboard heating under $100 2026"
@@ -398,6 +494,8 @@
  {
   "slug": "best-portable-air-conditioner-for-garage-under-200",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
   "keywords": [
    "portable air conditioner for garage under $200",
    "air conditioner for garage under $200",
@@ -407,6 +505,8 @@
  {
   "slug": "best-portable-air-conditioner-for-garage-under-300",
   "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
   "keywords": [
    "portable air conditioner for garage under $300",
    "air conditioner for garage under $300",

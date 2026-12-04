@@ -2,6 +2,8 @@
  {
   "slug": "best-wireless-earbuds-for-running",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds for running",
    "earbuds for running",
@@ -11,6 +13,8 @@
  {
   "slug": "best-wireless-earbuds-for-swimming",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds for swimming",
    "earbuds for swimming",
@@ -20,6 +24,8 @@
  {
   "slug": "best-wireless-earbuds-for-sleeping",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds for sleeping",
    "earbuds for sleeping",
@@ -29,6 +35,8 @@
  {
   "slug": "best-wireless-earbuds-for-motorcycle-helmets",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds for motorcycle helmets",
    "earbuds for motorcycle helmets",
@@ -38,6 +46,8 @@
  {
   "slug": "best-wireless-earbuds-for-toddlers",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds for toddlers",
    "earbuds for toddlers",
@@ -47,6 +57,8 @@
  {
   "slug": "best-wireless-earbuds-with-multipoint-pairing",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds with multipoint pairing",
    "earbuds with multipoint pairing",
@@ -56,6 +68,8 @@
  {
   "slug": "best-wireless-earbuds-for-android",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "wireless earbuds for android",
    "earbuds for android",
@@ -65,6 +79,8 @@
  {
   "slug": "best-waterproof-wireless-earbuds",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "waterproof wireless earbuds",
    "waterproof wireless earbuds 2026"
@@ -73,6 +89,8 @@
  {
   "slug": "best-budget-wireless-earbuds",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": null,
   "keywords": [
    "budget wireless earbuds",
    "wireless earbuds",
@@ -82,6 +100,8 @@
  {
   "slug": "best-space-heater-for-large-rooms",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater for large rooms",
    "space heater for large rooms 2026"
@@ -90,6 +110,8 @@
  {
   "slug": "best-space-heater-for-bedroom-overnight",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater for bedroom overnight",
    "space heater for bedroom overnight 2026"
@@ -98,6 +120,8 @@
  {
   "slug": "best-space-heater-for-garage",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater for garage",
    "space heater for garage 2026"
@@ -106,6 +130,8 @@
  {
   "slug": "best-space-heater-for-basement",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater for basement",
    "space heater for basement 2026"
@@ -114,6 +140,8 @@
  {
   "slug": "best-space-heater-for-under-a-desk",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater for under a desk",
    "space heater for under a desk 2026"
@@ -122,6 +150,8 @@
  {
   "slug": "best-space-heater-with-thermostat",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater with thermostat",
    "space heater with thermostat 2026"
@@ -130,6 +160,8 @@
  {
   "slug": "best-space-heater-that-does-not-trip-the-breaker",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "space heater that does not trip the breaker",
    "space heater that does not trip the breaker 2026"
@@ -138,6 +170,8 @@
  {
   "slug": "best-quiet-space-heater",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "quiet space heater",
    "space heater",
@@ -147,6 +181,8 @@
  {
   "slug": "best-energy-efficient-space-heater",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "energy efficient space heater",
    "energy efficient space heater 2026"
@@ -155,6 +191,8 @@
  {
   "slug": "best-oil-filled-space-heater",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": null,
   "keywords": [
    "oil filled space heater",
    "oil filled space heater 2026"
@@ -163,6 +201,8 @@
  {
   "slug": "best-cordless-vacuum-for-pet-hair",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": null,
   "keywords": [
    "cordless vacuum for pet hair",
    "cordless vacuum for pet hair 2026"
@@ -171,6 +211,8 @@
  {
   "slug": "best-cordless-vacuum-for-hardwood-floors",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": null,
   "keywords": [
    "cordless vacuum for hardwood floors",
    "cordless vacuum for hardwood floors 2026"
@@ -179,6 +221,8 @@
  {
   "slug": "best-cordless-vacuum-for-thick-carpet",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": null,
   "keywords": [
    "cordless vacuum for thick carpet",
    "cordless vacuum for thick carpet 2026"
@@ -187,6 +231,8 @@
  {
   "slug": "best-cordless-vacuum-for-seniors-with-weak-wrists",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": null,
   "keywords": [
    "cordless vacuum for seniors with weak wrists",
    "cordless vacuum for seniors with weak wrists 2026"
@@ -195,6 +241,8 @@
  {
   "slug": "best-cordless-vacuum-with-replaceable-battery",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": null,
   "keywords": [
    "cordless vacuum with replaceable battery",
    "cordless vacuum with replaceable battery 2026"
@@ -203,6 +251,8 @@
  {
   "slug": "best-cordless-vacuum-with-washable-filter",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": null,
   "keywords": [
    "cordless vacuum with washable filter",
    "cordless vacuum with washable filter 2026"
@@ -211,6 +261,8 @@
  {
   "slug": "best-wireless-earbuds-under-30",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 30,
   "keywords": [
    "wireless earbuds under $30",
    "earbuds under $30",
@@ -220,6 +272,8 @@
  {
   "slug": "best-wireless-earbuds-under-50",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 50,
   "keywords": [
    "wireless earbuds under $50",
    "earbuds under $50",
@@ -229,6 +283,8 @@
  {
   "slug": "best-wireless-earbuds-under-75",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 75,
   "keywords": [
    "wireless earbuds under $75",
    "earbuds under $75",
@@ -238,6 +294,8 @@
  {
   "slug": "best-wireless-earbuds-under-100",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 100,
   "keywords": [
    "wireless earbuds under $100",
    "earbuds under $100",
@@ -247,6 +305,8 @@
  {
   "slug": "best-wireless-earbuds-under-150",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 150,
   "keywords": [
    "wireless earbuds under $150",
    "earbuds under $150",
@@ -256,6 +316,8 @@
  {
   "slug": "best-space-heater-under-40",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 40,
   "keywords": [
    "space heater under $40",
    "space heater under $40 2026"
@@ -264,6 +326,8 @@
  {
   "slug": "best-space-heater-under-60",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 60,
   "keywords": [
    "space heater under $60",
    "space heater under $60 2026"
@@ -272,6 +336,8 @@
  {
   "slug": "best-space-heater-under-100",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 100,
   "keywords": [
    "space heater under $100",
    "space heater under $100 2026"
@@ -280,6 +346,8 @@
  {
   "slug": "best-space-heater-under-150",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 150,
   "keywords": [
    "space heater under $150",
    "space heater under $150 2026"
@@ -288,6 +356,8 @@
  {
   "slug": "best-wireless-earbuds-for-running-under-50",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 50,
   "keywords": [
    "wireless earbuds for running under $50",
    "earbuds for running under $50",
@@ -297,6 +367,8 @@
  {
   "slug": "best-cordless-vacuum-for-pet-hair-under-200",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": 200,
   "keywords": [
    "cordless vacuum for pet hair under $200",
    "cordless vacuum for pet hair under $200 2026"
@@ -305,6 +377,8 @@
  {
   "slug": "best-wireless-earbuds-for-small-ear-canals-under-50",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 50,
   "keywords": [
    "wireless earbuds for small ear canals under $50",
    "earbuds for small ear canals under $50",
@@ -314,6 +388,8 @@
  {
   "slug": "best-space-heater-for-large-rooms-under-40",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 40,
   "keywords": [
    "space heater for large rooms under $40",
    "space heater for large rooms under $40 2026"
@@ -322,6 +398,8 @@
  {
   "slug": "best-space-heater-for-large-rooms-under-60",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 60,
   "keywords": [
    "space heater for large rooms under $60",
    "space heater for large rooms under $60 2026"
@@ -330,6 +408,8 @@
  {
   "slug": "best-cordless-vacuum-for-pet-hair-under-100",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": 100,
   "keywords": [
    "cordless vacuum for pet hair under $100",
    "cordless vacuum for pet hair under $100 2026"
@@ -338,6 +418,8 @@
  {
   "slug": "best-cordless-vacuum-for-pet-hair-under-150",
   "categorySlug": "home-appliances",
+  "cluster": "cordless-vacuum",
+  "priceCap": 150,
   "keywords": [
    "cordless vacuum for pet hair under $150",
    "cordless vacuum for pet hair under $150 2026"
@@ -346,6 +428,8 @@
  {
   "slug": "best-wireless-earbuds-for-running-under-30",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 30,
   "keywords": [
    "wireless earbuds for running under $30",
    "earbuds for running under $30",
@@ -355,6 +439,8 @@
  {
   "slug": "best-space-heater-for-bedroom-overnight-under-40",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 40,
   "keywords": [
    "space heater for bedroom overnight under $40",
    "space heater for bedroom overnight under $40 2026"
@@ -363,6 +449,8 @@
  {
   "slug": "best-space-heater-for-bedroom-overnight-under-60",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 60,
   "keywords": [
    "space heater for bedroom overnight under $60",
    "space heater for bedroom overnight under $60 2026"
@@ -371,6 +459,8 @@
  {
   "slug": "best-wireless-earbuds-for-swimming-under-30",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 30,
   "keywords": [
    "wireless earbuds for swimming under $30",
    "earbuds for swimming under $30",
@@ -380,6 +470,8 @@
  {
   "slug": "best-wireless-earbuds-for-swimming-under-50",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 50,
   "keywords": [
    "wireless earbuds for swimming under $50",
    "earbuds for swimming under $50",
@@ -389,6 +481,8 @@
  {
   "slug": "best-space-heater-for-garage-under-40",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 40,
   "keywords": [
    "space heater for garage under $40",
    "space heater for garage under $40 2026"
@@ -397,6 +491,8 @@
  {
   "slug": "best-space-heater-for-garage-under-60",
   "categorySlug": "home-appliances",
+  "cluster": "space-heater",
+  "priceCap": 60,
   "keywords": [
    "space heater for garage under $60",
    "space heater for garage under $60 2026"
@@ -405,6 +501,8 @@
  {
   "slug": "best-wireless-earbuds-for-sleeping-under-30",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 30,
   "keywords": [
    "wireless earbuds for sleeping under $30",
    "earbuds for sleeping under $30",
@@ -414,6 +512,8 @@
  {
   "slug": "best-wireless-earbuds-for-sleeping-under-50",
   "categorySlug": "audio-video",
+  "cluster": "wireless-earbuds",
+  "priceCap": 50,
   "keywords": [
    "wireless earbuds for sleeping under $50",
    "earbuds for sleeping under $50",

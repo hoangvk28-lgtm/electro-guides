@@ -162,7 +162,12 @@ rmSync(`${OUT}/waves`, { recursive: true, force: true });
 mkdirSync(`${OUT}/waves`, { recursive: true });
 for (let w = 1; w <= wave; w++) {
   const batch = topics.filter((t) => t.wave === w)
-    .map(({ slug, categorySlug, keywords }) => ({ slug, categorySlug, keywords }));
+    // cluster and priceCap travel with the topic: compact.mjs copies them into
+    // the compact file, the writer picks docs/research/<cluster>.md off the
+    // first and the cap rule off the second. Omitting cluster here is what made
+    // every wave 1 compact file read "cluster": null.
+    .map(({ slug, categorySlug, keywords, cluster, priceCap }) =>
+      ({ slug, categorySlug, cluster, priceCap: priceCap ?? null, keywords }));
   writeFileSync(`${OUT}/waves/topics-w${String(w).padStart(2, "0")}.json`, JSON.stringify(batch, null, 1) + "\n");
 }
 console.log(`\nwrote plan.json, plan.csv and ${wave} wave files to scripts/clone/plan/`);

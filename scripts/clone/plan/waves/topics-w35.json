@@ -2,6 +2,8 @@
  {
   "slug": "best-noise-cancelling-headphones-for-small-ears",
   "categorySlug": "audio-video",
+  "cluster": "noise-cancelling-headphones",
+  "priceCap": null,
   "keywords": [
    "noise cancelling headphones for small ears",
    "noise cancelling headphones for small ears 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-noise-cancelling-headphones-for-glasses-wearers",
   "categorySlug": "audio-video",
+  "cluster": "noise-cancelling-headphones",
+  "priceCap": null,
   "keywords": [
    "noise cancelling headphones for glasses wearers",
    "noise cancelling headphones for glasses wearers 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-soundbar-for-dialogue-clarity",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for dialogue clarity",
    "soundbar for dialogue clarity 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-soundbar-for-apartments",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for apartments",
    "soundbar for apartments 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-soundbar-for-small-rooms",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for small rooms",
    "soundbar for small rooms 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-soundbar-for-large-rooms",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for large rooms",
    "soundbar for large rooms 2026"
@@ -50,6 +62,8 @@
  {
   "slug": "best-soundbar-for-wall-mounting-under-a-tv",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for wall mounting under a tv",
    "soundbar for wall mounting under a tv 2026"
@@ -58,6 +72,8 @@
  {
   "slug": "best-soundbar-for-older-tvs-without-hdmi-arc",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for older tvs without hdmi arc",
    "soundbar for older tvs without hdmi arc 2026"
@@ -66,6 +82,8 @@
  {
   "slug": "best-soundbar-for-turntables",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for turntables",
    "soundbar for turntables 2026"
@@ -74,6 +92,8 @@
  {
   "slug": "best-soundbar-with-separate-subwoofer",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar with separate subwoofer",
    "soundbar with separate subwoofer 2026"
@@ -82,6 +102,8 @@
  {
   "slug": "best-soundbar-with-dolby-atmos",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar with dolby atmos",
    "soundbar with dolby atmos 2026"
@@ -90,6 +112,8 @@
  {
   "slug": "best-soundbar-for-hard-of-hearing",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "soundbar for hard of hearing",
    "soundbar for hard of hearing 2026"
@@ -98,6 +122,8 @@
  {
   "slug": "best-compact-soundbar",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "compact soundbar",
    "soundbar",
@@ -107,6 +133,8 @@
  {
   "slug": "best-slim-soundbar",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": null,
   "keywords": [
    "slim soundbar",
    "soundbar",
@@ -116,6 +144,8 @@
  {
   "slug": "best-gaming-monitor-for-ps5",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "gaming monitor for ps5",
    "gaming monitor for ps5 2026"
@@ -124,6 +154,8 @@
  {
   "slug": "best-gaming-monitor-for-xbox-series-x",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "gaming monitor for xbox series x",
    "gaming monitor for xbox series x 2026"
@@ -132,6 +164,8 @@
  {
   "slug": "best-gaming-monitor-for-competitive-shooters",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "gaming monitor for competitive shooters",
    "gaming monitor for competitive shooters 2026"
@@ -140,6 +174,8 @@
  {
   "slug": "best-gaming-monitor-for-console-and-pc-together",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "gaming monitor for console and pc together",
    "gaming monitor for console and pc together 2026"
@@ -148,6 +184,8 @@
  {
   "slug": "best-gaming-monitor-with-1ms-response-time",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "gaming monitor with 1ms response time",
    "gaming monitor with 1ms response time 2026"
@@ -156,6 +194,8 @@
  {
   "slug": "best-gaming-monitor-for-dark-rooms",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "gaming monitor for dark rooms",
    "gaming monitor for dark rooms 2026"
@@ -164,6 +204,8 @@
  {
   "slug": "best-1440p-gaming-monitor",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "1440p gaming monitor",
    "1440p gaming monitor 2026"
@@ -172,6 +214,8 @@
  {
   "slug": "best-240hz-gaming-monitor",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": null,
   "keywords": [
    "240hz gaming monitor",
    "240hz gaming monitor 2026"
@@ -180,6 +224,8 @@
  {
   "slug": "best-programmable-coffee-maker",
   "categorySlug": "kitchen-electronics",
+  "cluster": "coffee-maker",
+  "priceCap": null,
   "keywords": [
    "programmable coffee maker",
    "programmable coffee maker 2026"
@@ -188,6 +234,8 @@
  {
   "slug": "best-soundbar-under-100",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 100,
   "keywords": [
    "soundbar under $100",
    "soundbar under $100 2026"
@@ -196,6 +244,8 @@
  {
   "slug": "best-soundbar-under-150",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 150,
   "keywords": [
    "soundbar under $150",
    "soundbar under $150 2026"
@@ -204,6 +254,8 @@
  {
   "slug": "best-soundbar-under-200",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 200,
   "keywords": [
    "soundbar under $200",
    "soundbar under $200 2026"
@@ -212,6 +264,8 @@
  {
   "slug": "best-soundbar-under-300",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 300,
   "keywords": [
    "soundbar under $300",
    "soundbar under $300 2026"
@@ -220,6 +274,8 @@
  {
   "slug": "best-soundbar-under-500",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 500,
   "keywords": [
    "soundbar under $500",
    "soundbar under $500 2026"
@@ -228,6 +284,8 @@
  {
   "slug": "best-gaming-monitor-under-150",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 150,
   "keywords": [
    "gaming monitor under $150",
    "gaming monitor under $150 2026"
@@ -236,6 +294,8 @@
  {
   "slug": "best-gaming-monitor-under-200",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 200,
   "keywords": [
    "gaming monitor under $200",
    "gaming monitor under $200 2026"
@@ -244,6 +304,8 @@
  {
   "slug": "best-gaming-monitor-under-300",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 300,
   "keywords": [
    "gaming monitor under $300",
    "gaming monitor under $300 2026"
@@ -252,6 +314,8 @@
  {
   "slug": "best-gaming-monitor-under-500",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 500,
   "keywords": [
    "gaming monitor under $500",
    "gaming monitor under $500 2026"
@@ -260,6 +324,8 @@
  {
   "slug": "best-coffee-maker-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "coffee-maker",
+  "priceCap": 50,
   "keywords": [
    "coffee maker under $50",
    "coffee maker under $50 2026"
@@ -268,6 +334,8 @@
  {
   "slug": "best-coffee-maker-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "coffee-maker",
+  "priceCap": 75,
   "keywords": [
    "coffee maker under $75",
    "coffee maker under $75 2026"
@@ -276,6 +344,8 @@
  {
   "slug": "best-coffee-maker-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "coffee-maker",
+  "priceCap": 100,
   "keywords": [
    "coffee maker under $100",
    "coffee maker under $100 2026"
@@ -284,6 +354,8 @@
  {
   "slug": "best-coffee-maker-under-150",
   "categorySlug": "kitchen-electronics",
+  "cluster": "coffee-maker",
+  "priceCap": 150,
   "keywords": [
    "coffee maker under $150",
    "coffee maker under $150 2026"
@@ -292,6 +364,8 @@
  {
   "slug": "best-coffee-maker-under-250",
   "categorySlug": "kitchen-electronics",
+  "cluster": "coffee-maker",
+  "priceCap": 250,
   "keywords": [
    "coffee maker under $250",
    "coffee maker under $250 2026"
@@ -300,6 +374,8 @@
  {
   "slug": "best-soundbar-for-dialogue-clarity-under-200",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 200,
   "keywords": [
    "soundbar for dialogue clarity under $200",
    "soundbar for dialogue clarity under $200 2026"
@@ -308,6 +384,8 @@
  {
   "slug": "best-soundbar-for-apartments-under-150",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 150,
   "keywords": [
    "soundbar for apartments under $150",
    "soundbar for apartments under $150 2026"
@@ -316,6 +394,8 @@
  {
   "slug": "best-soundbar-for-dialogue-clarity-under-100",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 100,
   "keywords": [
    "soundbar for dialogue clarity under $100",
    "soundbar for dialogue clarity under $100 2026"
@@ -324,6 +404,8 @@
  {
   "slug": "best-soundbar-for-dialogue-clarity-under-150",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 150,
   "keywords": [
    "soundbar for dialogue clarity under $150",
    "soundbar for dialogue clarity under $150 2026"
@@ -332,6 +414,8 @@
  {
   "slug": "best-gaming-monitor-for-ps5-under-150",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 150,
   "keywords": [
    "gaming monitor for ps5 under $150",
    "gaming monitor for ps5 under $150 2026"
@@ -340,6 +424,8 @@
  {
   "slug": "best-gaming-monitor-for-ps5-under-200",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 200,
   "keywords": [
    "gaming monitor for ps5 under $200",
    "gaming monitor for ps5 under $200 2026"
@@ -348,6 +434,8 @@
  {
   "slug": "best-soundbar-for-apartments-under-100",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 100,
   "keywords": [
    "soundbar for apartments under $100",
    "soundbar for apartments under $100 2026"
@@ -356,6 +444,8 @@
  {
   "slug": "best-gaming-monitor-for-xbox-series-x-under-150",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 150,
   "keywords": [
    "gaming monitor for xbox series x under $150",
    "gaming monitor for xbox series x under $150 2026"
@@ -364,6 +454,8 @@
  {
   "slug": "best-gaming-monitor-for-xbox-series-x-under-200",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 200,
   "keywords": [
    "gaming monitor for xbox series x under $200",
    "gaming monitor for xbox series x under $200 2026"
@@ -372,6 +464,8 @@
  {
   "slug": "best-soundbar-for-small-rooms-under-100",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 100,
   "keywords": [
    "soundbar for small rooms under $100",
    "soundbar for small rooms under $100 2026"
@@ -380,6 +474,8 @@
  {
   "slug": "best-soundbar-for-small-rooms-under-150",
   "categorySlug": "audio-video",
+  "cluster": "soundbar",
+  "priceCap": 150,
   "keywords": [
    "soundbar for small rooms under $150",
    "soundbar for small rooms under $150 2026"
@@ -388,6 +484,8 @@
  {
   "slug": "best-gaming-monitor-for-competitive-shooters-under-150",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 150,
   "keywords": [
    "gaming monitor for competitive shooters under $150",
    "gaming monitor for competitive shooters under $150 2026"
@@ -396,6 +494,8 @@
  {
   "slug": "best-gaming-monitor-for-competitive-shooters-under-200",
   "categorySlug": "computers-laptops",
+  "cluster": "gaming-monitor",
+  "priceCap": 200,
   "keywords": [
    "gaming monitor for competitive shooters under $200",
    "gaming monitor for competitive shooters under $200 2026"

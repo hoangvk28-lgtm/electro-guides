@@ -2,6 +2,8 @@
  {
   "slug": "best-baby-monitor-for-twins",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": null,
   "keywords": [
    "baby monitor for twins",
    "baby monitor for twins 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-baby-monitor-for-breathing-tracking",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": null,
   "keywords": [
    "baby monitor for breathing tracking",
    "baby monitor for breathing tracking 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-baby-monitor-without-wifi",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": null,
   "keywords": [
    "baby monitor without wifi",
    "baby monitor without wifi 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-baby-monitor-with-long-battery-life",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": null,
   "keywords": [
    "baby monitor with long battery life",
    "baby monitor with long battery life 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-baby-monitor-for-travel",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": null,
   "keywords": [
    "baby monitor for travel",
    "baby monitor for travel 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-baby-monitor-with-split-screen",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": null,
   "keywords": [
    "baby monitor with split screen",
    "baby monitor with split screen 2026"
@@ -50,6 +62,8 @@
  {
   "slug": "best-pressure-cooker-for-canning",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": null,
   "keywords": [
    "pressure cooker for canning",
    "pressure cooker for canning 2026"
@@ -58,6 +72,8 @@
  {
   "slug": "best-pressure-cooker-for-families",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": null,
   "keywords": [
    "pressure cooker for families",
    "pressure cooker for families 2026"
@@ -66,6 +82,8 @@
  {
   "slug": "best-pressure-cooker-for-beginners",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": null,
   "keywords": [
    "pressure cooker for beginners",
    "pressure cooker for beginners 2026"
@@ -74,6 +92,8 @@
  {
   "slug": "best-sous-vide-for-beginners",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": null,
   "keywords": [
    "sous vide for beginners",
    "sous vide for beginners 2026"
@@ -82,6 +102,8 @@
  {
   "slug": "best-sous-vide-for-large-containers",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": null,
   "keywords": [
    "sous vide for large containers",
    "sous vide for large containers 2026"
@@ -90,6 +112,8 @@
  {
   "slug": "best-sous-vide-for-steak",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": null,
   "keywords": [
    "sous vide for steak",
    "sous vide for steak 2026"
@@ -98,6 +122,8 @@
  {
   "slug": "best-sous-vide-that-runs-quietly-overnight",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": null,
   "keywords": [
    "sous vide that runs quietly overnight",
    "sous vide that runs quietly overnight 2026"
@@ -106,6 +132,8 @@
  {
   "slug": "best-sous-vide-with-wifi",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": null,
   "keywords": [
    "sous vide with wifi",
    "sous vide with wifi 2026"
@@ -114,6 +142,8 @@
  {
   "slug": "best-food-dehydrator-for-jerky",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": null,
   "keywords": [
    "food dehydrator for jerky",
    "food dehydrator for jerky 2026"
@@ -122,6 +152,8 @@
  {
   "slug": "best-food-dehydrator-for-fruit-leather",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": null,
   "keywords": [
    "food dehydrator for fruit leather",
    "food dehydrator for fruit leather 2026"
@@ -130,6 +162,8 @@
  {
   "slug": "best-food-dehydrator-for-herbs",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": null,
   "keywords": [
    "food dehydrator for herbs",
    "food dehydrator for herbs 2026"
@@ -138,6 +172,8 @@
  {
   "slug": "best-food-dehydrator-for-small-kitchens",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": null,
   "keywords": [
    "food dehydrator for small kitchens",
    "food dehydrator for small kitchens 2026"
@@ -146,6 +182,8 @@
  {
   "slug": "best-food-dehydrator-with-stainless-steel-trays",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": null,
   "keywords": [
    "food dehydrator with stainless steel trays",
    "food dehydrator with stainless steel trays 2026"
@@ -154,6 +192,8 @@
  {
   "slug": "best-quiet-food-dehydrator",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": null,
   "keywords": [
    "quiet food dehydrator",
    "food dehydrator",
@@ -163,6 +203,8 @@
  {
   "slug": "best-pressure-cooker-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 50,
   "keywords": [
    "pressure cooker under $50",
    "pressure cooker under $50 2026"
@@ -171,6 +213,8 @@
  {
   "slug": "best-pressure-cooker-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 100,
   "keywords": [
    "pressure cooker under $100",
    "pressure cooker under $100 2026"
@@ -179,6 +223,8 @@
  {
   "slug": "best-pressure-cooker-under-150",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 150,
   "keywords": [
    "pressure cooker under $150",
    "pressure cooker under $150 2026"
@@ -187,6 +233,8 @@
  {
   "slug": "best-pressure-cooker-under-200",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 200,
   "keywords": [
    "pressure cooker under $200",
    "pressure cooker under $200 2026"
@@ -195,6 +243,8 @@
  {
   "slug": "best-sous-vide-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 75,
   "keywords": [
    "sous vide under $75",
    "sous vide under $75 2026"
@@ -203,6 +253,8 @@
  {
   "slug": "best-sous-vide-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 100,
   "keywords": [
    "sous vide under $100",
    "sous vide under $100 2026"
@@ -211,6 +263,8 @@
  {
   "slug": "best-sous-vide-under-150",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 150,
   "keywords": [
    "sous vide under $150",
    "sous vide under $150 2026"
@@ -219,6 +273,8 @@
  {
   "slug": "best-food-dehydrator-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 50,
   "keywords": [
    "food dehydrator under $50",
    "food dehydrator under $50 2026"
@@ -227,6 +283,8 @@
  {
   "slug": "best-food-dehydrator-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 100,
   "keywords": [
    "food dehydrator under $100",
    "food dehydrator under $100 2026"
@@ -235,6 +293,8 @@
  {
   "slug": "best-food-dehydrator-under-200",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 200,
   "keywords": [
    "food dehydrator under $200",
    "food dehydrator under $200 2026"
@@ -243,6 +303,8 @@
  {
   "slug": "best-baby-monitor-for-twins-under-50",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": 50,
   "keywords": [
    "baby monitor for twins under $50",
    "baby monitor for twins under $50 2026"
@@ -251,6 +313,8 @@
  {
   "slug": "best-baby-monitor-for-twins-under-100",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": 100,
   "keywords": [
    "baby monitor for twins under $100",
    "baby monitor for twins under $100 2026"
@@ -259,6 +323,8 @@
  {
   "slug": "best-pressure-cooker-for-canning-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 50,
   "keywords": [
    "pressure cooker for canning under $50",
    "pressure cooker for canning under $50 2026"
@@ -267,6 +333,8 @@
  {
   "slug": "best-pressure-cooker-for-canning-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 100,
   "keywords": [
    "pressure cooker for canning under $100",
    "pressure cooker for canning under $100 2026"
@@ -275,6 +343,8 @@
  {
   "slug": "best-sous-vide-for-beginners-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 75,
   "keywords": [
    "sous vide for beginners under $75",
    "sous vide for beginners under $75 2026"
@@ -283,6 +353,8 @@
  {
   "slug": "best-sous-vide-for-beginners-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 100,
   "keywords": [
    "sous vide for beginners under $100",
    "sous vide for beginners under $100 2026"
@@ -291,6 +363,8 @@
  {
   "slug": "best-food-dehydrator-for-jerky-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 50,
   "keywords": [
    "food dehydrator for jerky under $50",
    "food dehydrator for jerky under $50 2026"
@@ -299,6 +373,8 @@
  {
   "slug": "best-food-dehydrator-for-jerky-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 100,
   "keywords": [
    "food dehydrator for jerky under $100",
    "food dehydrator for jerky under $100 2026"
@@ -307,6 +383,8 @@
  {
   "slug": "best-baby-monitor-for-breathing-tracking-under-50",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": 50,
   "keywords": [
    "baby monitor for breathing tracking under $50",
    "baby monitor for breathing tracking under $50 2026"
@@ -315,6 +393,8 @@
  {
   "slug": "best-baby-monitor-for-breathing-tracking-under-100",
   "categorySlug": "smart-home",
+  "cluster": "baby-monitor",
+  "priceCap": 100,
   "keywords": [
    "baby monitor for breathing tracking under $100",
    "baby monitor for breathing tracking under $100 2026"
@@ -323,6 +403,8 @@
  {
   "slug": "best-sous-vide-for-large-containers-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 75,
   "keywords": [
    "sous vide for large containers under $75",
    "sous vide for large containers under $75 2026"
@@ -331,6 +413,8 @@
  {
   "slug": "best-sous-vide-for-large-containers-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 100,
   "keywords": [
    "sous vide for large containers under $100",
    "sous vide for large containers under $100 2026"
@@ -339,6 +423,8 @@
  {
   "slug": "best-food-dehydrator-for-fruit-leather-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 50,
   "keywords": [
    "food dehydrator for fruit leather under $50",
    "food dehydrator for fruit leather under $50 2026"
@@ -347,6 +433,8 @@
  {
   "slug": "best-food-dehydrator-for-fruit-leather-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 100,
   "keywords": [
    "food dehydrator for fruit leather under $100",
    "food dehydrator for fruit leather under $100 2026"
@@ -355,6 +443,8 @@
  {
   "slug": "best-pressure-cooker-for-families-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 50,
   "keywords": [
    "pressure cooker for families under $50",
    "pressure cooker for families under $50 2026"
@@ -363,6 +453,8 @@
  {
   "slug": "best-pressure-cooker-for-families-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "pressure-cooker",
+  "priceCap": 100,
   "keywords": [
    "pressure cooker for families under $100",
    "pressure cooker for families under $100 2026"
@@ -371,6 +463,8 @@
  {
   "slug": "best-sous-vide-for-steak-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 75,
   "keywords": [
    "sous vide for steak under $75",
    "sous vide for steak under $75 2026"
@@ -379,6 +473,8 @@
  {
   "slug": "best-sous-vide-for-steak-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "sous-vide",
+  "priceCap": 100,
   "keywords": [
    "sous vide for steak under $100",
    "sous vide for steak under $100 2026"
@@ -387,6 +483,8 @@
  {
   "slug": "best-food-dehydrator-for-herbs-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 50,
   "keywords": [
    "food dehydrator for herbs under $50",
    "food dehydrator for herbs under $50 2026"
@@ -395,6 +493,8 @@
  {
   "slug": "best-food-dehydrator-for-herbs-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-dehydrator",
+  "priceCap": 100,
   "keywords": [
    "food dehydrator for herbs under $100",
    "food dehydrator for herbs under $100 2026"

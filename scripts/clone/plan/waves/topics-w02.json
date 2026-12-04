@@ -2,6 +2,8 @@
  {
   "slug": "best-portable-projector-for-camping",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector for camping",
    "projector for camping",
@@ -11,6 +13,8 @@
  {
   "slug": "best-portable-projector-for-bright-rooms",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector for bright rooms",
    "projector for bright rooms",
@@ -20,6 +24,8 @@
  {
   "slug": "best-portable-projector-for-ceiling-projection-in-bedroom",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector for ceiling projection in bedroom",
    "projector for ceiling projection in bedroom",
@@ -29,6 +35,8 @@
  {
   "slug": "best-portable-projector-for-backyard-movie-nights",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector for backyard movie nights",
    "projector for backyard movie nights",
@@ -38,6 +46,8 @@
  {
   "slug": "best-portable-projector-for-short-throw-distances",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector for short throw distances",
    "projector for short throw distances",
@@ -47,6 +57,8 @@
  {
   "slug": "best-portable-projector-with-built-in-battery",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector with built in battery",
    "projector with built in battery",
@@ -56,6 +68,8 @@
  {
   "slug": "best-portable-projector-with-netflix-built-in",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector with netflix built in",
    "projector with netflix built in",
@@ -65,6 +79,8 @@
  {
   "slug": "best-portable-projector-for-iphone-mirroring",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": null,
   "keywords": [
    "portable projector for iphone mirroring",
    "projector for iphone mirroring",
@@ -74,6 +90,8 @@
  {
   "slug": "best-docking-station-for-dual-4k-monitors",
   "categorySlug": "computers-laptops",
+  "cluster": "docking-station",
+  "priceCap": null,
   "keywords": [
    "docking station for dual 4k monitors",
    "docking station for dual 4k monitors 2026"
@@ -82,6 +100,8 @@
  {
   "slug": "best-docking-station-for-ethernet-and-power-in-one-cable",
   "categorySlug": "computers-laptops",
+  "cluster": "docking-station",
+  "priceCap": null,
   "keywords": [
    "docking station for ethernet and power in one cable",
    "docking station for ethernet and power in one cable 2026"
@@ -90,6 +110,8 @@
  {
   "slug": "best-docking-station-that-does-not-overheat",
   "categorySlug": "computers-laptops",
+  "cluster": "docking-station",
+  "priceCap": null,
   "keywords": [
    "docking station that does not overheat",
    "docking station that does not overheat 2026"
@@ -98,6 +120,8 @@
  {
   "slug": "best-kvm-switch-for-two-computers-one-monitor",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": null,
   "keywords": [
    "kvm switch for two computers one monitor",
    "kvm switch for two computers one monitor 2026"
@@ -106,6 +130,8 @@
  {
   "slug": "best-kvm-switch-for-dual-monitors",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": null,
   "keywords": [
    "kvm switch for dual monitors",
    "kvm switch for dual monitors 2026"
@@ -114,6 +140,8 @@
  {
   "slug": "best-kvm-switch-for-4k-60hz",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": null,
   "keywords": [
    "kvm switch for 4k 60hz",
    "kvm switch for 4k 60hz 2026"
@@ -122,6 +150,8 @@
  {
   "slug": "best-kvm-switch-for-mac-and-pc-together",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": null,
   "keywords": [
    "kvm switch for mac and pc together",
    "kvm switch for mac and pc together 2026"
@@ -130,6 +160,8 @@
  {
   "slug": "best-kvm-switch-with-usb-peripheral-sharing",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": null,
   "keywords": [
    "kvm switch with usb peripheral sharing",
    "kvm switch with usb peripheral sharing 2026"
@@ -138,6 +170,8 @@
  {
   "slug": "best-motion-sensor-for-hallway-lights",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": null,
   "keywords": [
    "motion sensor for hallway lights",
    "motion sensor for hallway lights 2026"
@@ -146,6 +180,8 @@
  {
   "slug": "best-motion-sensor-for-garage",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": null,
   "keywords": [
    "motion sensor for garage",
    "motion sensor for garage 2026"
@@ -154,6 +190,8 @@
  {
   "slug": "best-motion-sensor-for-pets-to-not-trigger",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": null,
   "keywords": [
    "motion sensor for pets to not trigger",
    "motion sensor for pets to not trigger 2026"
@@ -162,6 +200,8 @@
  {
   "slug": "best-motion-sensor-for-zigbee-networks",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": null,
   "keywords": [
    "motion sensor for zigbee networks",
    "motion sensor for zigbee networks 2026"
@@ -170,6 +210,8 @@
  {
   "slug": "best-motion-sensor-that-runs-on-batteries-for-a-year",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": null,
   "keywords": [
    "motion sensor that runs on batteries for a year",
    "motion sensor that runs on batteries for a year 2026"
@@ -178,6 +220,8 @@
  {
   "slug": "best-portable-projector-under-100",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 100,
   "keywords": [
    "portable projector under $100",
    "projector under $100",
@@ -187,6 +231,8 @@
  {
   "slug": "best-portable-projector-under-200",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 200,
   "keywords": [
    "portable projector under $200",
    "projector under $200",
@@ -196,6 +242,8 @@
  {
   "slug": "best-portable-projector-under-300",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 300,
   "keywords": [
    "portable projector under $300",
    "projector under $300",
@@ -205,6 +253,8 @@
  {
   "slug": "best-portable-projector-under-500",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 500,
   "keywords": [
    "portable projector under $500",
    "projector under $500",
@@ -214,6 +264,8 @@
  {
   "slug": "best-kvm-switch-under-30",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 30,
   "keywords": [
    "kvm switch under $30",
    "kvm switch under $30 2026"
@@ -222,6 +274,8 @@
  {
   "slug": "best-kvm-switch-under-50",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 50,
   "keywords": [
    "kvm switch under $50",
    "kvm switch under $50 2026"
@@ -230,6 +284,8 @@
  {
   "slug": "best-kvm-switch-under-100",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 100,
   "keywords": [
    "kvm switch under $100",
    "kvm switch under $100 2026"
@@ -238,6 +294,8 @@
  {
   "slug": "best-kvm-switch-under-200",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 200,
   "keywords": [
    "kvm switch under $200",
    "kvm switch under $200 2026"
@@ -246,6 +304,8 @@
  {
   "slug": "best-motion-sensor-under-20",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 20,
   "keywords": [
    "motion sensor under $20",
    "motion sensor under $20 2026"
@@ -254,6 +314,8 @@
  {
   "slug": "best-motion-sensor-under-30",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 30,
   "keywords": [
    "motion sensor under $30",
    "motion sensor under $30 2026"
@@ -262,6 +324,8 @@
  {
   "slug": "best-motion-sensor-under-50",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 50,
   "keywords": [
    "motion sensor under $50",
    "motion sensor under $50 2026"
@@ -270,6 +334,8 @@
  {
   "slug": "best-portable-projector-for-camping-under-100",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 100,
   "keywords": [
    "portable projector for camping under $100",
    "projector for camping under $100",
@@ -279,6 +345,8 @@
  {
   "slug": "best-portable-projector-for-camping-under-200",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 200,
   "keywords": [
    "portable projector for camping under $200",
    "projector for camping under $200",
@@ -288,6 +356,8 @@
  {
   "slug": "best-kvm-switch-for-two-computers-one-monitor-under-30",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 30,
   "keywords": [
    "kvm switch for two computers one monitor under $30",
    "kvm switch for two computers one monitor under $30 2026"
@@ -296,6 +366,8 @@
  {
   "slug": "best-kvm-switch-for-two-computers-one-monitor-under-50",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 50,
   "keywords": [
    "kvm switch for two computers one monitor under $50",
    "kvm switch for two computers one monitor under $50 2026"
@@ -304,6 +376,8 @@
  {
   "slug": "best-motion-sensor-for-hallway-lights-under-20",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 20,
   "keywords": [
    "motion sensor for hallway lights under $20",
    "motion sensor for hallway lights under $20 2026"
@@ -312,6 +386,8 @@
  {
   "slug": "best-motion-sensor-for-hallway-lights-under-30",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 30,
   "keywords": [
    "motion sensor for hallway lights under $30",
    "motion sensor for hallway lights under $30 2026"
@@ -320,6 +396,8 @@
  {
   "slug": "best-portable-projector-for-bright-rooms-under-100",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 100,
   "keywords": [
    "portable projector for bright rooms under $100",
    "projector for bright rooms under $100",
@@ -329,6 +407,8 @@
  {
   "slug": "best-portable-projector-for-bright-rooms-under-200",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 200,
   "keywords": [
    "portable projector for bright rooms under $200",
    "projector for bright rooms under $200",
@@ -338,6 +418,8 @@
  {
   "slug": "best-kvm-switch-for-dual-monitors-under-30",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 30,
   "keywords": [
    "kvm switch for dual monitors under $30",
    "kvm switch for dual monitors under $30 2026"
@@ -346,6 +428,8 @@
  {
   "slug": "best-kvm-switch-for-dual-monitors-under-50",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 50,
   "keywords": [
    "kvm switch for dual monitors under $50",
    "kvm switch for dual monitors under $50 2026"
@@ -354,6 +438,8 @@
  {
   "slug": "best-motion-sensor-for-garage-under-20",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 20,
   "keywords": [
    "motion sensor for garage under $20",
    "motion sensor for garage under $20 2026"
@@ -362,6 +448,8 @@
  {
   "slug": "best-motion-sensor-for-garage-under-30",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 30,
   "keywords": [
    "motion sensor for garage under $30",
    "motion sensor for garage under $30 2026"
@@ -370,6 +458,8 @@
  {
   "slug": "best-portable-projector-for-ceiling-projection-in-bedroom-under-100",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 100,
   "keywords": [
    "portable projector for ceiling projection in bedroom under $100",
    "projector for ceiling projection in bedroom under $100",
@@ -379,6 +469,8 @@
  {
   "slug": "best-portable-projector-for-ceiling-projection-in-bedroom-under-200",
   "categorySlug": "audio-video",
+  "cluster": "portable-projector",
+  "priceCap": 200,
   "keywords": [
    "portable projector for ceiling projection in bedroom under $200",
    "projector for ceiling projection in bedroom under $200",
@@ -388,6 +480,8 @@
  {
   "slug": "best-kvm-switch-for-4k-60hz-under-30",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 30,
   "keywords": [
    "kvm switch for 4k 60hz under $30",
    "kvm switch for 4k 60hz under $30 2026"
@@ -396,6 +490,8 @@
  {
   "slug": "best-kvm-switch-for-4k-60hz-under-50",
   "categorySlug": "networking-storage",
+  "cluster": "kvm-switch",
+  "priceCap": 50,
   "keywords": [
    "kvm switch for 4k 60hz under $50",
    "kvm switch for 4k 60hz under $50 2026"
@@ -404,6 +500,8 @@
  {
   "slug": "best-motion-sensor-for-pets-to-not-trigger-under-20",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 20,
   "keywords": [
    "motion sensor for pets to not trigger under $20",
    "motion sensor for pets to not trigger under $20 2026"
@@ -412,6 +510,8 @@
  {
   "slug": "best-motion-sensor-for-pets-to-not-trigger-under-30",
   "categorySlug": "smart-home",
+  "cluster": "motion-sensor",
+  "priceCap": 30,
   "keywords": [
    "motion sensor for pets to not trigger under $30",
    "motion sensor for pets to not trigger under $30 2026"

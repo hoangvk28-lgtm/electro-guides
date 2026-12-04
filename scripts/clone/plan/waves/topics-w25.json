@@ -2,6 +2,8 @@
  {
   "slug": "best-clothes-iron-for-quilting",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": null,
   "keywords": [
    "clothes iron for quilting",
    "clothes iron for quilting 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-clothes-iron-for-dress-shirts",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": null,
   "keywords": [
    "clothes iron for dress shirts",
    "clothes iron for dress shirts 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-clothes-iron-for-hard-water",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": null,
   "keywords": [
    "clothes iron for hard water",
    "clothes iron for hard water 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-clothes-iron-with-auto-shutoff",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": null,
   "keywords": [
    "clothes iron with auto shutoff",
    "clothes iron with auto shutoff 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-cordless-clothes-iron",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": null,
   "keywords": [
    "cordless clothes iron",
    "cordless clothes iron 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-steam-generator-clothes-iron",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": null,
   "keywords": [
    "steam generator clothes iron",
    "steam generator clothes iron 2026"
@@ -50,6 +62,8 @@
  {
   "slug": "best-personal-blender-for-protein-shakes",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": null,
   "keywords": [
    "personal blender for protein shakes",
    "personal blender for protein shakes 2026"
@@ -58,6 +72,8 @@
  {
   "slug": "best-personal-blender-for-travel",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": null,
   "keywords": [
    "personal blender for travel",
    "personal blender for travel 2026"
@@ -66,6 +82,8 @@
  {
   "slug": "best-personal-blender-for-frozen-fruit",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": null,
   "keywords": [
    "personal blender for frozen fruit",
    "personal blender for frozen fruit 2026"
@@ -74,6 +92,8 @@
  {
   "slug": "best-personal-blender-for-dorm-rooms",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": null,
   "keywords": [
    "personal blender for dorm rooms",
    "personal blender for dorm rooms 2026"
@@ -82,6 +102,8 @@
  {
   "slug": "best-personal-blender-with-to-go-cups",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": null,
   "keywords": [
    "personal blender with to go cups",
    "personal blender with to go cups 2026"
@@ -90,6 +112,8 @@
  {
   "slug": "best-cordless-personal-blender",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": null,
   "keywords": [
    "cordless personal blender",
    "cordless personal blender 2026"
@@ -98,6 +122,8 @@
  {
   "slug": "best-food-processor-for-dough",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
   "keywords": [
    "food processor for dough",
    "food processor for dough 2026"
@@ -106,6 +132,8 @@
  {
   "slug": "best-food-processor-for-shredding-cheese",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
   "keywords": [
    "food processor for shredding cheese",
    "food processor for shredding cheese 2026"
@@ -114,6 +142,8 @@
  {
   "slug": "best-food-processor-for-small-kitchens",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
   "keywords": [
    "food processor for small kitchens",
    "food processor for small kitchens 2026"
@@ -122,6 +152,8 @@
  {
   "slug": "best-food-processor-for-meal-prep",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
   "keywords": [
    "food processor for meal prep",
    "food processor for meal prep 2026"
@@ -130,6 +162,8 @@
  {
   "slug": "best-food-processor-with-multiple-bowl-sizes",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
   "keywords": [
    "food processor with multiple bowl sizes",
    "food processor with multiple bowl sizes 2026"
@@ -138,6 +172,8 @@
  {
   "slug": "best-mini-food-processor",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
   "keywords": [
    "mini food processor",
    "mini food processor 2026"
@@ -146,6 +182,8 @@
  {
   "slug": "best-induction-cooktop-for-small-kitchens",
   "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
   "keywords": [
    "induction cooktop for small kitchens",
    "induction cooktop for small kitchens 2026"
@@ -154,6 +192,8 @@
  {
   "slug": "best-induction-cooktop-for-wok-cooking",
   "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
   "keywords": [
    "induction cooktop for wok cooking",
    "induction cooktop for wok cooking 2026"
@@ -162,6 +202,8 @@
  {
   "slug": "best-induction-cooktop-for-precise-low-simmer",
   "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
   "keywords": [
    "induction cooktop for precise low simmer",
    "induction cooktop for precise low simmer 2026"
@@ -170,6 +212,8 @@
  {
   "slug": "best-clothes-iron-under-30",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 30,
   "keywords": [
    "clothes iron under $30",
    "clothes iron under $30 2026"
@@ -178,6 +222,8 @@
  {
   "slug": "best-clothes-iron-under-50",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 50,
   "keywords": [
    "clothes iron under $50",
    "clothes iron under $50 2026"
@@ -186,6 +232,8 @@
  {
   "slug": "best-clothes-iron-under-100",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 100,
   "keywords": [
    "clothes iron under $100",
    "clothes iron under $100 2026"
@@ -194,6 +242,8 @@
  {
   "slug": "best-personal-blender-under-25",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 25,
   "keywords": [
    "personal blender under $25",
    "personal blender under $25 2026"
@@ -202,6 +252,8 @@
  {
   "slug": "best-personal-blender-under-40",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 40,
   "keywords": [
    "personal blender under $40",
    "personal blender under $40 2026"
@@ -210,6 +262,8 @@
  {
   "slug": "best-personal-blender-under-60",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 60,
   "keywords": [
    "personal blender under $60",
    "personal blender under $60 2026"
@@ -218,6 +272,8 @@
  {
   "slug": "best-personal-blender-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 100,
   "keywords": [
    "personal blender under $100",
    "personal blender under $100 2026"
@@ -226,6 +282,8 @@
  {
   "slug": "best-food-processor-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 50,
   "keywords": [
    "food processor under $50",
    "food processor under $50 2026"
@@ -234,6 +292,8 @@
  {
   "slug": "best-food-processor-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 100,
   "keywords": [
    "food processor under $100",
    "food processor under $100 2026"
@@ -242,6 +302,8 @@
  {
   "slug": "best-food-processor-under-150",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 150,
   "keywords": [
    "food processor under $150",
    "food processor under $150 2026"
@@ -250,6 +312,8 @@
  {
   "slug": "best-food-processor-under-250",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 250,
   "keywords": [
    "food processor under $250",
    "food processor under $250 2026"
@@ -258,6 +322,8 @@
  {
   "slug": "best-clothes-iron-for-quilting-under-30",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 30,
   "keywords": [
    "clothes iron for quilting under $30",
    "clothes iron for quilting under $30 2026"
@@ -266,6 +332,8 @@
  {
   "slug": "best-clothes-iron-for-quilting-under-50",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 50,
   "keywords": [
    "clothes iron for quilting under $50",
    "clothes iron for quilting under $50 2026"
@@ -274,6 +342,8 @@
  {
   "slug": "best-personal-blender-for-protein-shakes-under-25",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 25,
   "keywords": [
    "personal blender for protein shakes under $25",
    "personal blender for protein shakes under $25 2026"
@@ -282,6 +352,8 @@
  {
   "slug": "best-personal-blender-for-protein-shakes-under-40",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 40,
   "keywords": [
    "personal blender for protein shakes under $40",
    "personal blender for protein shakes under $40 2026"
@@ -290,6 +362,8 @@
  {
   "slug": "best-food-processor-for-dough-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 50,
   "keywords": [
    "food processor for dough under $50",
    "food processor for dough under $50 2026"
@@ -298,6 +372,8 @@
  {
   "slug": "best-food-processor-for-dough-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 100,
   "keywords": [
    "food processor for dough under $100",
    "food processor for dough under $100 2026"
@@ -306,6 +382,8 @@
  {
   "slug": "best-clothes-iron-for-dress-shirts-under-30",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 30,
   "keywords": [
    "clothes iron for dress shirts under $30",
    "clothes iron for dress shirts under $30 2026"
@@ -314,6 +392,8 @@
  {
   "slug": "best-clothes-iron-for-dress-shirts-under-50",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 50,
   "keywords": [
    "clothes iron for dress shirts under $50",
    "clothes iron for dress shirts under $50 2026"
@@ -322,6 +402,8 @@
  {
   "slug": "best-personal-blender-for-travel-under-25",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 25,
   "keywords": [
    "personal blender for travel under $25",
    "personal blender for travel under $25 2026"
@@ -330,6 +412,8 @@
  {
   "slug": "best-personal-blender-for-travel-under-40",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 40,
   "keywords": [
    "personal blender for travel under $40",
    "personal blender for travel under $40 2026"
@@ -338,6 +422,8 @@
  {
   "slug": "best-food-processor-for-shredding-cheese-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 50,
   "keywords": [
    "food processor for shredding cheese under $50",
    "food processor for shredding cheese under $50 2026"
@@ -346,6 +432,8 @@
  {
   "slug": "best-food-processor-for-shredding-cheese-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 100,
   "keywords": [
    "food processor for shredding cheese under $100",
    "food processor for shredding cheese under $100 2026"
@@ -354,6 +442,8 @@
  {
   "slug": "best-clothes-iron-for-hard-water-under-30",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 30,
   "keywords": [
    "clothes iron for hard water under $30",
    "clothes iron for hard water under $30 2026"
@@ -362,6 +452,8 @@
  {
   "slug": "best-clothes-iron-for-hard-water-under-50",
   "categorySlug": "home-appliances",
+  "cluster": "clothes-iron",
+  "priceCap": 50,
   "keywords": [
    "clothes iron for hard water under $50",
    "clothes iron for hard water under $50 2026"
@@ -370,6 +462,8 @@
  {
   "slug": "best-personal-blender-for-frozen-fruit-under-25",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 25,
   "keywords": [
    "personal blender for frozen fruit under $25",
    "personal blender for frozen fruit under $25 2026"
@@ -378,6 +472,8 @@
  {
   "slug": "best-personal-blender-for-frozen-fruit-under-40",
   "categorySlug": "kitchen-electronics",
+  "cluster": "personal-blender",
+  "priceCap": 40,
   "keywords": [
    "personal blender for frozen fruit under $40",
    "personal blender for frozen fruit under $40 2026"
@@ -386,6 +482,8 @@
  {
   "slug": "best-food-processor-for-small-kitchens-under-50",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 50,
   "keywords": [
    "food processor for small kitchens under $50",
    "food processor for small kitchens under $50 2026"
@@ -394,6 +492,8 @@
  {
   "slug": "best-food-processor-for-small-kitchens-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 100,
   "keywords": [
    "food processor for small kitchens under $100",
    "food processor for small kitchens under $100 2026"

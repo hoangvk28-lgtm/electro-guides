@@ -2,6 +2,8 @@
  {
   "slug": "best-led-strip-lights-for-behind-a-tv",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "led strip lights for behind a tv",
    "led strip lights for behind a tv 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-led-strip-lights-for-under-cabinets",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "led strip lights for under cabinets",
    "led strip lights for under cabinets 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-led-strip-lights-for-gaming-rooms",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "led strip lights for gaming rooms",
    "led strip lights for gaming rooms 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-led-strip-lights-for-outdoor-eaves",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "led strip lights for outdoor eaves",
    "led strip lights for outdoor eaves 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-led-strip-lights-for-stairs-with-motion",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "led strip lights for stairs with motion",
    "led strip lights for stairs with motion 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-led-strip-lights-that-stick-and-stay-stuck",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "led strip lights that stick and stay stuck",
    "led strip lights that stick and stay stuck 2026"
@@ -50,6 +62,8 @@
  {
   "slug": "best-rgbic-led-strip-lights",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "rgbic led strip lights",
    "rgbic led strip lights 2026"
@@ -58,6 +72,8 @@
  {
   "slug": "best-waterproof-led-strip-lights",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": null,
   "keywords": [
    "waterproof led strip lights",
    "waterproof led strip lights 2026"
@@ -66,6 +82,8 @@
  {
   "slug": "best-smart-smoke-detector-for-rentals",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": null,
   "keywords": [
    "smart smoke detector for rentals",
    "smart smoke detector for rentals 2026"
@@ -74,6 +92,8 @@
  {
   "slug": "best-smart-smoke-detector-for-interconnected-wiring",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": null,
   "keywords": [
    "smart smoke detector for interconnected wiring",
    "smart smoke detector for interconnected wiring 2026"
@@ -82,6 +102,8 @@
  {
   "slug": "best-smart-smoke-detector-without-subscription",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": null,
   "keywords": [
    "smart smoke detector without subscription",
    "smart smoke detector without subscription 2026"
@@ -90,6 +112,8 @@
  {
   "slug": "best-handheld-vacuum-for-cars",
   "categorySlug": "home-appliances",
+  "cluster": "handheld-vacuum",
+  "priceCap": null,
   "keywords": [
    "handheld vacuum for cars",
    "handheld vacuum for cars 2026"
@@ -98,6 +122,8 @@
  {
   "slug": "best-handheld-vacuum-for-pet-hair-on-furniture",
   "categorySlug": "home-appliances",
+  "cluster": "handheld-vacuum",
+  "priceCap": null,
   "keywords": [
    "handheld vacuum for pet hair on furniture",
    "handheld vacuum for pet hair on furniture 2026"
@@ -106,6 +132,8 @@
  {
   "slug": "best-handheld-vacuum-for-crumbs-under-a-high-chair",
   "categorySlug": "home-appliances",
+  "cluster": "handheld-vacuum",
+  "priceCap": null,
   "keywords": [
    "handheld vacuum for crumbs under a high chair",
    "handheld vacuum for crumbs under a high chair 2026"
@@ -114,6 +142,8 @@
  {
   "slug": "best-handheld-vacuum-with-wet-and-dry-pickup",
   "categorySlug": "home-appliances",
+  "cluster": "handheld-vacuum",
+  "priceCap": null,
   "keywords": [
    "handheld vacuum with wet and dry pickup",
    "handheld vacuum with wet and dry pickup 2026"
@@ -122,6 +152,8 @@
  {
   "slug": "best-microwave-for-dorm-rooms",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "microwave for dorm rooms",
    "microwave for dorm rooms 2026"
@@ -130,6 +162,8 @@
  {
   "slug": "best-microwave-for-small-counters",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "microwave for small counters",
    "microwave for small counters 2026"
@@ -138,6 +172,8 @@
  {
   "slug": "best-microwave-for-seniors-with-large-buttons",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "microwave for seniors with large buttons",
    "microwave for seniors with large buttons 2026"
@@ -146,6 +182,8 @@
  {
   "slug": "best-microwave-with-convection",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "microwave with convection",
    "microwave with convection 2026"
@@ -154,6 +192,8 @@
  {
   "slug": "best-microwave-with-inverter-technology",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "microwave with inverter technology",
    "microwave with inverter technology 2026"
@@ -162,6 +202,8 @@
  {
   "slug": "best-over-the-range-microwave",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "over the range microwave",
    "over the range microwave 2026"
@@ -170,6 +212,8 @@
  {
   "slug": "best-quiet-microwave",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": null,
   "keywords": [
    "quiet microwave",
    "microwave",
@@ -179,6 +223,8 @@
  {
   "slug": "best-led-strip-lights-under-20",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 20,
   "keywords": [
    "led strip lights under $20",
    "led strip lights under $20 2026"
@@ -187,6 +233,8 @@
  {
   "slug": "best-led-strip-lights-under-30",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 30,
   "keywords": [
    "led strip lights under $30",
    "led strip lights under $30 2026"
@@ -195,6 +243,8 @@
  {
   "slug": "best-led-strip-lights-under-50",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 50,
   "keywords": [
    "led strip lights under $50",
    "led strip lights under $50 2026"
@@ -203,6 +253,8 @@
  {
   "slug": "best-led-strip-lights-under-80",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 80,
   "keywords": [
    "led strip lights under $80",
    "led strip lights under $80 2026"
@@ -211,6 +263,8 @@
  {
   "slug": "best-smart-smoke-detector-under-50",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 50,
   "keywords": [
    "smart smoke detector under $50",
    "smart smoke detector under $50 2026"
@@ -219,6 +273,8 @@
  {
   "slug": "best-smart-smoke-detector-under-100",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 100,
   "keywords": [
    "smart smoke detector under $100",
    "smart smoke detector under $100 2026"
@@ -227,6 +283,8 @@
  {
   "slug": "best-smart-smoke-detector-under-150",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 150,
   "keywords": [
    "smart smoke detector under $150",
    "smart smoke detector under $150 2026"
@@ -235,6 +293,8 @@
  {
   "slug": "best-microwave-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 75,
   "keywords": [
    "microwave under $75",
    "microwave under $75 2026"
@@ -243,6 +303,8 @@
  {
   "slug": "best-microwave-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 100,
   "keywords": [
    "microwave under $100",
    "microwave under $100 2026"
@@ -251,6 +313,8 @@
  {
   "slug": "best-microwave-under-150",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 150,
   "keywords": [
    "microwave under $150",
    "microwave under $150 2026"
@@ -259,6 +323,8 @@
  {
   "slug": "best-microwave-under-250",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 250,
   "keywords": [
    "microwave under $250",
    "microwave under $250 2026"
@@ -267,6 +333,8 @@
  {
   "slug": "best-led-strip-lights-for-behind-a-tv-under-20",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 20,
   "keywords": [
    "led strip lights for behind a tv under $20",
    "led strip lights for behind a tv under $20 2026"
@@ -275,6 +343,8 @@
  {
   "slug": "best-led-strip-lights-for-behind-a-tv-under-30",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 30,
   "keywords": [
    "led strip lights for behind a tv under $30",
    "led strip lights for behind a tv under $30 2026"
@@ -283,6 +353,8 @@
  {
   "slug": "best-smart-smoke-detector-for-rentals-under-50",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 50,
   "keywords": [
    "smart smoke detector for rentals under $50",
    "smart smoke detector for rentals under $50 2026"
@@ -291,6 +363,8 @@
  {
   "slug": "best-smart-smoke-detector-for-rentals-under-100",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 100,
   "keywords": [
    "smart smoke detector for rentals under $100",
    "smart smoke detector for rentals under $100 2026"
@@ -299,6 +373,8 @@
  {
   "slug": "best-microwave-for-dorm-rooms-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 75,
   "keywords": [
    "microwave for dorm rooms under $75",
    "microwave for dorm rooms under $75 2026"
@@ -307,6 +383,8 @@
  {
   "slug": "best-microwave-for-dorm-rooms-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 100,
   "keywords": [
    "microwave for dorm rooms under $100",
    "microwave for dorm rooms under $100 2026"
@@ -315,6 +393,8 @@
  {
   "slug": "best-led-strip-lights-for-under-cabinets-under-20",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 20,
   "keywords": [
    "led strip lights for under cabinets under $20",
    "led strip lights for under cabinets under $20 2026"
@@ -323,6 +403,8 @@
  {
   "slug": "best-led-strip-lights-for-under-cabinets-under-30",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 30,
   "keywords": [
    "led strip lights for under cabinets under $30",
    "led strip lights for under cabinets under $30 2026"
@@ -331,6 +413,8 @@
  {
   "slug": "best-handheld-vacuum-for-pet-hair-on-furniture-under-30",
   "categorySlug": "home-appliances",
+  "cluster": "handheld-vacuum",
+  "priceCap": 30,
   "keywords": [
    "handheld vacuum for pet hair on furniture under $30",
    "handheld vacuum for pet hair on furniture under $30 2026"
@@ -339,6 +423,8 @@
  {
   "slug": "best-handheld-vacuum-for-pet-hair-on-furniture-under-50",
   "categorySlug": "home-appliances",
+  "cluster": "handheld-vacuum",
+  "priceCap": 50,
   "keywords": [
    "handheld vacuum for pet hair on furniture under $50",
    "handheld vacuum for pet hair on furniture under $50 2026"
@@ -347,6 +433,8 @@
  {
   "slug": "best-microwave-for-small-counters-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 75,
   "keywords": [
    "microwave for small counters under $75",
    "microwave for small counters under $75 2026"
@@ -355,6 +443,8 @@
  {
   "slug": "best-microwave-for-small-counters-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 100,
   "keywords": [
    "microwave for small counters under $100",
    "microwave for small counters under $100 2026"
@@ -363,6 +453,8 @@
  {
   "slug": "best-led-strip-lights-for-gaming-rooms-under-20",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 20,
   "keywords": [
    "led strip lights for gaming rooms under $20",
    "led strip lights for gaming rooms under $20 2026"
@@ -371,6 +463,8 @@
  {
   "slug": "best-led-strip-lights-for-gaming-rooms-under-30",
   "categorySlug": "smart-home",
+  "cluster": "led-strip-lights",
+  "priceCap": 30,
   "keywords": [
    "led strip lights for gaming rooms under $30",
    "led strip lights for gaming rooms under $30 2026"
@@ -379,6 +473,8 @@
  {
   "slug": "best-smart-smoke-detector-that-stops-false-alarms-under-100",
   "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 100,
   "keywords": [
    "smart smoke detector that stops false alarms under $100",
    "smart smoke detector that stops false alarms under $100 2026"
@@ -387,6 +483,8 @@
  {
   "slug": "best-microwave-for-seniors-with-large-buttons-under-75",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 75,
   "keywords": [
    "microwave for seniors with large buttons under $75",
    "microwave for seniors with large buttons under $75 2026"
@@ -395,6 +493,8 @@
  {
   "slug": "best-microwave-for-seniors-with-large-buttons-under-100",
   "categorySlug": "kitchen-electronics",
+  "cluster": "microwave",
+  "priceCap": 100,
   "keywords": [
    "microwave for seniors with large buttons under $100",
    "microwave for seniors with large buttons under $100 2026"

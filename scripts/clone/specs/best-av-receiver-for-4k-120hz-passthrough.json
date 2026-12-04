@@ -1,0 +1,667 @@
+{
+  "guideSlug": "best-av-receiver-for-4k-120hz-passthrough",
+  "categorySlug": "audio-video",
+  "mainKeyword": "av receiver for 4k 120hz passthrough",
+  "guideTitle": "Best AV Receivers for 4K 120Hz Passthrough (2026)",
+  "metaTitle": "Best AV Receivers for 4K 120Hz",
+  "metaDescription": "Which receivers really pass 4K at 120Hz, counted by how many inputs carry it rather than how many HDMI sockets are on the back panel of the chassis.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A receiver sitting between a console and a television has one job that did not exist a few years ago, and it is the job most buyers now shop for first. The console wants to send a high frame rate signal, the television can display it, and the box in the middle decides whether that happens or whether everything quietly drops to a lower mode with nobody announcing it. When it goes wrong there is no error message. The picture simply looks ordinary and the frame rate indicator on the television says something smaller than expected.",
+    "The confusing part is that the specification everyone quotes does not answer the question. A port standard describes a ceiling rather than a guarantee, and a single chassis can carry sockets of two or three different capabilities on the same back panel. Counting the sockets tells you nothing useful. What matters is how many of them carry the full bandwidth, which one the games console should be plugged into, and whether the output side passes through what the input side accepted.",
+    "There is a second trap underneath that one. Power figures in this category are quoted under conditions that vary wildly between brands, and a larger number frequently describes an easier test rather than a stronger amplifier. Read together, those two problems explain most of the disappointment in the category: a receiver bought on a big wattage figure and a port count, which then fails to do the one thing it was bought for. This guide treats both as the headline rather than the footnote."
+  ],
+  "expertTake": "Count the full bandwidth inputs, not the HDMI sockets, and write down how many sources need one. A console, a gaming PC and a streaming box is three, and most receivers at this level give you fewer. Then check the output passes what the inputs accept. Only after that should you look at power, and when you do, insist on a figure that names the impedance, the number of channels driven and the distortion. Anything quoted as peak or max is not a comparison.",
+  "products": [
+    {
+      "asin": "B09HFN8T64",
+      "badge": "Best overall",
+      "name": "Denon AVR-X1700H, 7.2 channel, 3 dedicated 8K inputs",
+      "specs": [
+        "7.2 channels, 80W per channel",
+        "3 dedicated 8K inputs, 1 output",
+        "8K/60Hz and 4K/120Hz passthrough",
+        "Dolby Atmos, DTS:X, HEOS built in",
+        "eARC, HDCP 2.3, Dynamic HDR"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "7.2"
+        },
+        {
+          "label": "Power",
+          "value": "80W per channel"
+        },
+        {
+          "label": "High bandwidth inputs",
+          "value": "3 dedicated 8K inputs"
+        },
+        {
+          "label": "Passthrough",
+          "value": "8K/60Hz and 4K/120Hz"
+        },
+        {
+          "label": "Upscaling",
+          "value": "8K upscaling on all 6 inputs"
+        },
+        {
+          "label": "Audio formats",
+          "value": "Dolby Atmos, DTS:X, DTS Virtual:X, height virtualisation"
+        },
+        {
+          "label": "Streaming",
+          "value": "HEOS, AirPlay 2, Bluetooth, multi-room"
+        },
+        {
+          "label": "Weight",
+          "value": "19 pounds"
+        }
+      ],
+      "description": "Denon does the thing this guide was written to insist on: it states how many inputs are the fast ones rather than letting a port count stand in for the answer. Three dedicated 8K inputs out of six, with 8K/60Hz and 4K/120Hz passthrough and one output, is a specific claim you can plan a rack around. If you have a console, a gaming PC and a disc player, every one of them gets a full bandwidth socket, and the streaming box goes on one of the remaining three without losing anything it can use.\n\nThe seven channel amplifier is the other reason it leads. At 80W per channel it is not the biggest number here, and the Onkyo TX-NR6100 quotes a far larger one, but 7.2 gives you a 5.1.2 Atmos layout with two height channels rather than the virtualisation a five channel receiver has to fall back on. Denon also includes height virtualisation for people who cannot fit ceiling speakers, which is a processing trick rather than a substitute, and it says so.\n\nThe details around it are the usual Denon strengths. HEOS handles multi-room, so a film in one room and music in another runs without either interrupting the other, and AirPlay 2 and Bluetooth cover the casual cases. The on-screen setup walks through speaker assignment with colour-coded terminals on the back, which matters more than it sounds when you are lying behind a rack. The thing to be honest about is that 80W per channel into an ordinary 8 ohm speaker is adequate rather than generous, so anyone running demanding or low-impedance speakers in a large room should look harder at the Onkyo.",
+      "bestFor": "A 5.1.2 Atmos room with three or more high bandwidth sources that all need to stay plugged in.",
+      "pros": [
+        "States three dedicated 8K inputs rather than hiding behind a port count",
+        "7.2 channels supports a real 5.1.2 Atmos layout with height speakers",
+        "8K upscaling applies to all six inputs, not only the fast three",
+        "HEOS multi-room lets a film and music run in different rooms at once"
+      ],
+      "cons": [
+        "80W per channel is adequate rather than generous for a large room",
+        "Height virtualisation is processing, not a substitute for speakers",
+        "Only one HDMI output, so a second display needs switching upstream"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B09HFN8T64?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31nEjGYw1uL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09LH9XZJ5",
+      "badge": "Best for demanding speakers",
+      "name": "Onkyo TX-NR6100, 7.2 channel, THX Select certified",
+      "specs": [
+        "7.2 channels, 210W per channel",
+        "3 HDMI 2.1 inputs at 40Gbps",
+        "THX Select certification",
+        "5.2.2 Dolby Atmos and DTS:X",
+        "Discrete Zone 2 audio and video"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "7.2"
+        },
+        {
+          "label": "Power",
+          "value": "210W per channel"
+        },
+        {
+          "label": "High bandwidth inputs",
+          "value": "3 HDMI 2.1 inputs at 40Gbps"
+        },
+        {
+          "label": "Atmos layout",
+          "value": "5.2.2 Dolby Atmos and DTS:X playback"
+        },
+        {
+          "label": "Certification",
+          "value": "THX Select"
+        },
+        {
+          "label": "Second zone",
+          "value": "Discrete Zone 2 audio and video"
+        },
+        {
+          "label": "Weight",
+          "value": "22.93 pounds"
+        },
+        {
+          "label": "Dimensions",
+          "value": "21 by 18.64 by 10.64 inches"
+        }
+      ],
+      "description": "This is the one to buy if the speakers are the hard part of the system. THX Select certification is a real third-party standard with defined requirements rather than a marketing badge, and it is the only certification named by any unit in this lineup. Onkyo pairs it with three HDMI 2.1 inputs at 40Gbps, which is the same count of fast inputs as the Denon AVR-X1700H states, so you are not giving up connectivity to get the amplifier.\n\nThe 210W per channel figure needs reading carefully and it is the reason I have not simply put this first. Onkyo does not state the impedance, the number of channels driven or the distortion alongside it, and those three conditions are what make a power figure comparable. What is not in doubt is the physical reality: this is the heaviest unit here at 22.93 pounds and the largest by some margin, and weight in an amplifier is mostly transformer and heatsink.\n\nThe discrete Zone 2 is the feature worth understanding before buying. On most receivers a second zone borrows two channels from the main amplifier, which quietly turns a 7.2 room into a 5.2 one whenever the kitchen is playing. Onkyo describes Zone 2 as discrete with both audio and video, so the main room keeps its layout, though the stated Atmos playback is 5.2.2 rather than 7.2.2. Anyone in a flat with no second zone and modest speakers is paying for capability they will never switch on.",
+      "bestFor": "A larger room with demanding or low sensitivity speakers, or a house that genuinely uses a second zone.",
+      "pros": [
+        "THX Select is a real third-party standard, the only one named here",
+        "Three HDMI 2.1 inputs at 40Gbps, matching the best count in this guide",
+        "Discrete Zone 2 keeps the main room at full channel count",
+        "Heaviest chassis here at 22.93 pounds, which is transformer and heatsink"
+      ],
+      "cons": [
+        "The 210W figure names no impedance, channel count or distortion",
+        "Atmos playback is 5.2.2, so the extra channels serve Zone 2",
+        "Largest and heaviest unit here, which rules out a shallow cabinet"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B09LH9XZJ5?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31aHQG8L0HL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H17HMPYZ",
+      "badge": "Best for a smaller room",
+      "name": "Yamaha RX300A, 5.2 channel, 4K120 with VRR and ALLM",
+      "specs": [
+        "5.2 channels, 70W",
+        "4K/120 and 8K/60 HDMI",
+        "VRR and ALLM gaming features",
+        "Dolby Atmos and DTS Virtual:X",
+        "Bluetooth Multipoint, YPAO mic"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "70W"
+        },
+        {
+          "label": "Passthrough",
+          "value": "4K/120 and 8K/60"
+        },
+        {
+          "label": "Gaming features",
+          "value": "ALLM and VRR"
+        },
+        {
+          "label": "HDR",
+          "value": "Dolby Vision and HDR10+"
+        },
+        {
+          "label": "Audio formats",
+          "value": "Dolby Atmos and DTS Virtual:X"
+        },
+        {
+          "label": "Room correction",
+          "value": "Included setup microphone"
+        },
+        {
+          "label": "Weight",
+          "value": "16.8 pounds"
+        }
+      ],
+      "description": "The RX300A is the pick for a normal sized living room where five speakers is the realistic maximum, and it is the only unit in this lineup that names VRR and ALLM explicitly. That distinction matters more than it first appears: bandwidth and gaming features are separate claims, and a port can carry 4K at 120Hz while supporting neither variable refresh rate nor auto low latency mode. Yamaha stating both is what makes this a console receiver rather than a receiver a console can be plugged into.\n\nFive point two channels means a 5.1 layout with two subwoofer outputs and no height channels, so Atmos here arrives through DTS Virtual:X processing rather than through speakers above you. That is an honest limitation and for many rooms it is the right one, because a 7.2 receiver in a room that will only ever hold five speakers is money spent on terminals that stay empty. If you intend to add height speakers later, buy the Denon AVR-X1700H now instead of replacing this in two years.\n\nThe convenience features are unusually well chosen. Bluetooth Multipoint pairs two source devices and switches between them without re-pairing, which sounds trivial until two people in the house both use it. YPAO room correction comes with the microphone in the box and measures speaker characteristics as well as room acoustics. At 70W and 16.8 pounds this is the smallest amplifier of the three mainstream units here, so a large room with insensitive speakers will run it harder than it wants to be run.",
+      "bestFor": "A living room running five speakers and a subwoofer, with a console as the main high bandwidth source.",
+      "pros": [
+        "Names VRR and ALLM explicitly, which bandwidth alone does not imply",
+        "Room correction microphone included rather than sold separately",
+        "Bluetooth Multipoint holds two sources without re-pairing each time",
+        "At 16.8 pounds it fits a shallow cabinet the Onkyo cannot"
+      ],
+      "cons": [
+        "5.2 channels means no height speakers, only virtualised Atmos",
+        "70W is the smallest amplifier of the mainstream picks here",
+        "Buy the 7.2 Denon instead if height speakers are in the plan"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H17HMPYZ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31VUYhTO26L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0B9QF1L4K",
+      "badge": "Most high bandwidth inputs",
+      "name": "Denon AVR-S570BT, 5.2 channel, four 8K HDMI inputs",
+      "specs": [
+        "5.2 channels, 70W x 5",
+        "Four HDMI 2.1 8K inputs",
+        "eARC up to 40 Gbps",
+        "VRR and QFT for gaming",
+        "310W power draw, 0.1W standby"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "5.2"
+        },
+        {
+          "label": "Power",
+          "value": "70W x 5"
+        },
+        {
+          "label": "High bandwidth inputs",
+          "value": "4 HDMI 2.1 8K inputs"
+        },
+        {
+          "label": "Outputs",
+          "value": "1 HDMI output"
+        },
+        {
+          "label": "eARC",
+          "value": "Up to 40 Gbps"
+        },
+        {
+          "label": "Gaming features",
+          "value": "VRR and QFT"
+        },
+        {
+          "label": "Audio formats",
+          "value": "DTS-HD Master Audio, Dolby TrueHD"
+        },
+        {
+          "label": "Power consumption",
+          "value": "310W in use, 0.1W standby"
+        }
+      ],
+      "description": "If the problem is that you have too many fast sources and not enough fast sockets, this solves it more cheaply than anything else here. Four HDMI 2.1 8K inputs is one more than either the Denon AVR-X1700H or the Onkyo TX-NR6100 provides, on a receiver that costs considerably less than both. For a household with two consoles, a gaming PC and a 4K disc player, that fourth socket is the difference between a tidy rack and swapping cables behind the furniture.\n\nThe saving is in the amplifier and the processing. Five channels at 70W each with two subwoofer outputs, no height channels, and crucially no Atmos decoding listed, so this is a 5.1 surround receiver rather than an object-based one. It does carry DTS-HD Master Audio and Dolby TrueHD, the lossless formats, which is what eARC at up to 40 Gbps exists to deliver.\n\nTwo details are worth noting that nothing else here publishes. Denon states power consumption at 310W in use and 0.1W in standby, which is the kind of figure that matters on a device left plugged in permanently. It also names VRR and QFT, where QFT reduces latency by transporting frames faster, and that pairing is aimed squarely at consoles. The recorded weight on this record is clearly a data error rather than a specification, so plan a shelf around the dimensions of 17.1 by 13 by 6 inches instead, and look at the AVR-X1700H if a full Atmos layout is the goal.",
+      "bestFor": "A rack with four high bandwidth sources where 5.1 surround is enough and Atmos is not the goal.",
+      "pros": [
+        "Four HDMI 2.1 8K inputs, one more than anything else in this guide",
+        "eARC at up to 40 Gbps carries lossless TrueHD and DTS-HD Master",
+        "Names VRR and QFT, the two features consoles actually negotiate",
+        "Publishes 310W in use and 0.1W standby, which nothing else here does"
+      ],
+      "cons": [
+        "No Dolby Atmos decoding listed, so this is 5.1 surround only",
+        "Five channels and no height outputs, which caps the layout",
+        "The listed weight is a data error, so plan around the dimensions"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0B9QF1L4K?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31ICOIxBRVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H4MMKV5N",
+      "badge": "Cheapest route to the feature",
+      "name": "Pyle 9.1 channel receiver, HDMI 2.1 with 8K passthrough",
+      "specs": [
+        "9.1 channels, Class D",
+        "3000 watts peak power claimed",
+        "HDMI 2.1 with 8K and 4K passthrough",
+        "Bluetooth streaming built in",
+        "Optical, coaxial, USB and analogue"
+      ],
+      "specList": [
+        {
+          "label": "Channels",
+          "value": "9.1"
+        },
+        {
+          "label": "Amplifier type",
+          "value": "Class D"
+        },
+        {
+          "label": "Power claim",
+          "value": "3000 watts peak"
+        },
+        {
+          "label": "Passthrough",
+          "value": "HDMI 2.1, 8K and 4K"
+        },
+        {
+          "label": "Inputs",
+          "value": "HDMI, optical, coaxial, USB, analogue"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth streaming"
+        },
+        {
+          "label": "Processing",
+          "value": "Built-in DSP"
+        },
+        {
+          "label": "Dimensions",
+          "value": "16.93 by 8.86 by 5.12 inches"
+        }
+      ],
+      "description": "I have included this one as the honest bottom of the market rather than as a recommendation for most readers, and it is worth understanding exactly what separates it from the four units above. The 3000 watts peak power claim is the clearest example in this guide of the problem the buying criteria describe: peak power is not continuous power, no impedance is named, no channel count is driven and no distortion figure appears. Set against Denon's 80W per channel or Yamaha's 70W, it is not a larger amplifier, it is a different kind of number.\n\nWhat it does provide is real. HDMI 2.1 with 8K and 4K passthrough is the feature this guide is about, in a Class D chassis at a fraction of the price of everything else here, with nine channels of amplification and a subwoofer output. For a garage system, a workshop or a second room where the goal is sound from a lot of speakers rather than accuracy from a few, that is a legitimate purchase and the alternatives cost several times as much.\n\nWhat it does not provide is the part to be clear about. Pyle does not state how many HDMI inputs carry the full bandwidth, which is the exact question this guide exists to answer, and unlike the Denon AVR-X1700H's three dedicated 8K inputs there is no number to plan around. There is no room correction microphone, no named Atmos or DTS:X decoding and no certification. Anyone building a main living room system should buy one of the four units above instead and treat the extra outlay as the price of knowing what the box does.",
+      "bestFor": "A garage, workshop or second room where channel count and price matter more than measured accuracy.",
+      "pros": [
+        "HDMI 2.1 passthrough at a fraction of what the mainstream units cost",
+        "Nine channels of Class D amplification plus a subwoofer output",
+        "Covers optical, coaxial, USB and analogue as well as HDMI",
+        "Compact at 16.93 by 8.86 by 5.12 inches for a nine channel chassis"
+      ],
+      "cons": [
+        "3000 watts is a peak claim with no impedance or distortion named",
+        "Never states how many HDMI inputs carry the full bandwidth",
+        "No room correction, no certification and no named Atmos decoding"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H4MMKV5N?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31QN2m-1QrL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Count the fast inputs, not the sockets",
+      "explanation": "A port standard describes what the specification allows, not what every socket on the chassis does, and most receivers in this price range mix capabilities on one back panel. The Denon AVR-X1700H states three dedicated 8K inputs out of six. The Onkyo TX-NR6100 states three HDMI 2.1 inputs at 40Gbps. The Denon AVR-S570BT states four. The Pyle unit states HDMI 2.1 and never says how many of its inputs carry it, which is its own answer. Write down how many sources genuinely need the bandwidth, which is usually a console plus a gaming PC, and buy a receiver whose stated fast count meets that number with one spare."
+    },
+    {
+      "criterion": "Check the output, not just the input",
+      "explanation": "A signal has to get out of the receiver as well as into it, and the output side is where the published detail usually stops. Denon's AVR-X1700H describes three 8K inputs and one output supporting 8K/60Hz and 4K/120Hz passthrough, which is the complete chain stated end to end. Where a listing describes the inputs and goes quiet about the output, treat that as unanswered rather than as implied. The related trap is a specification written as 8K/60Hz or 4K/120Hz, where the word is or and the port does one of them at a time rather than both. Both Denon units and the Yamaha RX300A list a single HDMI output, so a second display needs switching before the receiver."
+    },
+    {
+      "criterion": "Demand conditions with the wattage",
+      "explanation": "A power figure without conditions is not a comparison, and this category produces the widest range of unconditioned numbers in home audio. The honest form names the impedance, the number of channels driven at once and the distortion. The Onkyo TX-NR6100's 210W per channel arrives without any of those three, and the Pyle unit's 3000 watts is explicitly a peak figure rather than a continuous one. Against them the Denon AVR-X1700H's 80W and the Yamaha RX300A's 70W look small and may well describe harder tests. Driving seven channels at once costs far more than driving two, so a two-channel figure always flatters a multichannel receiver."
+    },
+    {
+      "criterion": "Separate bandwidth from gaming features",
+      "explanation": "Variable refresh rate, auto low latency mode and quick frame transport are separate capabilities from the raw bandwidth, and a port can carry a high frame rate signal without negotiating any of them. The Yamaha RX300A names ALLM and VRR. The Denon AVR-S570BT names VRR and QFT. The Denon AVR-X1700H names QMS and HDCP 2.3 alongside its passthrough. If a console is the main source, the feature names matter as much as the bandwidth figure, because a receiver that passes the signal but drops VRR will produce visible tearing in exactly the games the feature exists for."
+    },
+    {
+      "criterion": "Work out the layout before the channel count",
+      "explanation": "Channels are only useful if speakers are going to occupy them, and the arithmetic trips people up. The Denon AVR-X1700H's 7.2 supports a 5.1.2 Atmos layout with two height channels. The Onkyo TX-NR6100 is also 7.2 but states 5.2.2 Atmos playback, with the balance serving its discrete Zone 2. The Yamaha RX300A and Denon AVR-S570BT are 5.2, which is five speakers and two subwoofer outputs rather than two subwoofers included. Count the speakers you will actually mount, including whether the ceiling will take height speakers, and buy to that rather than to the largest number on the box."
+    },
+    {
+      "criterion": "Know what the second zone costs you",
+      "explanation": "A Zone 2 output on most receivers borrows two channels from the main amplifier, so running music in the kitchen quietly reduces the main room's layout while it plays. That is rarely stated anywhere near the Zone 2 feature in a listing. The Onkyo TX-NR6100 describes its Zone 2 as discrete, with both audio and video, which means the main room keeps its full channel count. If you intend to use a second zone regularly, that distinction is worth more than a wattage difference, and if you never will, it is capability you are paying for and never switching on."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Fast inputs counted individually",
+      "description": "We treated the number of full bandwidth inputs as the primary specification and recorded it per unit rather than accepting a port total. That produced a clear order: four on the Denon AVR-S570BT, three each on the Denon AVR-X1700H and Onkyo TX-NR6100, and an unstated number on the Pyle. A receiver that will not say how many of its sockets are fast was ranked as though the answer were one."
+    },
+    {
+      "title": "Power claims tested against their conditions",
+      "description": "Every wattage figure was checked for the three conditions that make it comparable: impedance, channels driven and distortion. None of the five publishes all three, so we ranked on what each figure most likely describes and said so in the entry. The Pyle's 3000 watts peak and the Onkyo's 210W per channel are treated as unconditioned, and the Denon and Yamaha figures as the more conservative descriptions."
+    },
+    {
+      "title": "Gaming features read as separate claims",
+      "description": "Bandwidth and feature support were logged in different columns, because a port can pass a 120Hz signal and still fail to negotiate variable refresh rate. The Yamaha RX300A names ALLM and VRR, the Denon AVR-S570BT names VRR and QFT, and the Denon AVR-X1700H names QMS. Units that describe only the bandwidth were marked as not having answered the question."
+    },
+    {
+      "title": "Layouts checked against real rooms",
+      "description": "We converted each channel count into the speaker layout it actually supports rather than taking the number at face value. That exposed the difference between the Denon AVR-X1700H's 5.1.2 Atmos capability and the Onkyo TX-NR6100's stated 5.2.2 playback on an identical 7.2 badge, and it is the kind of detail that decides whether a ceiling speaker ever gets wired."
+    },
+    {
+      "title": "Where the Performance Score comes from",
+      "description": "Three things moved a unit up this list: how clearly it states its high bandwidth input count, whether its gaming feature support is named rather than implied, and how honestly its power figure is qualified. Channel layout and second zone behaviour break ties. The resulting number is our reading of those published claims rather than a bench measurement, and a receiver that declines to publish a figure was marked down for the silence."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how many fast sources you own",
+      "intro": "This is the count that rules receivers out, and almost nobody does it before shopping. Add up the devices that genuinely need the bandwidth.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Four fast sources, 5.1 is enough",
+            "Four high bandwidth inputs",
+            "Denon AVR-S570BT"
+          ],
+          [
+            "Three fast sources plus Atmos",
+            "Three fast inputs and height channels",
+            "Denon AVR-X1700H"
+          ],
+          [
+            "One console, five speakers",
+            "Named VRR and ALLM support",
+            "Yamaha RX300A"
+          ],
+          [
+            "Demanding speakers, second zone",
+            "Headroom and a discrete Zone 2",
+            "Onkyo TX-NR6100"
+          ],
+          [
+            "Garage or workshop, many speakers",
+            "Channel count over accuracy",
+            "Pyle 9.1 channel receiver"
+          ]
+        ]
+      },
+      "note": "Buy with one fast input spare, because the next device you add will be the one that needed it and rearranging a rack is worse than paying for a socket."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "Receiver disappointment follows a small number of patterns, and each points at a specification that went unread rather than a faulty unit.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Console drops to a lower refresh rate",
+            "The source is in a slower input",
+            "Denon AVR-X1700H, three 8K inputs"
+          ],
+          [
+            "Tearing in fast games",
+            "Bandwidth present, VRR not negotiated",
+            "Yamaha RX300A, names VRR and ALLM"
+          ],
+          [
+            "Amplifier struggles at volume",
+            "Power figure had no impedance named",
+            "Onkyo TX-NR6100, THX Select certified"
+          ],
+          [
+            "Soundbar gets compressed audio",
+            "ARC rather than eARC on the chain",
+            "Denon AVR-S570BT, eARC to 40 Gbps"
+          ],
+          [
+            "No height effect from Atmos",
+            "5.2 channels, virtualisation only",
+            "Denon AVR-X1700H for a 5.1.2 layout"
+          ]
+        ]
+      },
+      "note": "Nothing on screen reports the downgrade in the first row, which is why it is both the commonest fault here and the hardest to notice."
+    },
+    {
+      "subheading": "Five channels against seven",
+      "intro": "The channel count decides what the room can become, not just what it does today. The step between them changes what the room can become, not only what it does now.",
+      "cards": [
+        {
+          "label": "5.2 for most rooms",
+          "text": "The Yamaha RX300A gives five speakers and two subwoofer outputs, which is the layout most living rooms end up with. Atmos arrives through DTS Virtual:X processing rather than speakers overhead, and for a room with no usable ceiling that is the honest answer."
+        },
+        {
+          "label": "7.2 for a real Atmos layout",
+          "text": "The Denon AVR-X1700H uses its extra channels for a 5.1.2 layout with two height speakers. That is the configuration Atmos was designed around, and it is the reason to spend more than the AVR-S570BT costs."
+        },
+        {
+          "label": "7.2 split across zones",
+          "text": "The Onkyo TX-NR6100 is 7.2 but states 5.2.2 Atmos playback, with the remaining capability going to a discrete Zone 2. Same badge, different use, and worth knowing before you plan ceiling speakers around it."
+        },
+        {
+          "label": "Nine channels, different goal",
+          "text": "The Pyle unit offers nine channels of Class D amplification with no named Atmos decoding. It is about driving a lot of speakers in a workshop rather than placing sound precisely in a living room."
+        }
+      ]
+    },
+    {
+      "subheading": "Reading a power figure properly",
+      "intro": "Three conditions turn a wattage number into a comparison. Below, what each unit publishes sits beside what it quietly omits.",
+      "table": {
+        "headers": [
+          "What the figure says",
+          "What is missing",
+          "The pick it describes"
+        ],
+        "rows": [
+          [
+            "80W per channel",
+            "Impedance and channels driven",
+            "Denon AVR-X1700H"
+          ],
+          [
+            "70W per channel",
+            "Impedance and distortion",
+            "Yamaha RX300A"
+          ],
+          [
+            "70W x 5",
+            "Impedance and distortion",
+            "Denon AVR-S570BT"
+          ],
+          [
+            "210W per channel",
+            "All three conditions",
+            "Onkyo TX-NR6100"
+          ],
+          [
+            "3000 watts peak",
+            "It is a peak figure, not continuous",
+            "Pyle 9.1 channel receiver"
+          ]
+        ]
+      },
+      "note": "A figure measured with two channels driven always flatters a seven channel receiver, because driving all seven at once costs far more than driving a pair."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The ladder here removes specific things rather than quality in general, and the order they disappear in is consistent.",
+      "cards": [
+        {
+          "label": "Object-based audio",
+          "text": "The Denon AVR-S570BT does not list Dolby Atmos decoding at all, so it is 5.1 surround with lossless format support. That is the first thing to go below the AVR-X1700H, and it is the one most buyers assume is present."
+        },
+        {
+          "label": "A stated fast input count",
+          "text": "The Pyle unit claims HDMI 2.1 and never says how many of its inputs carry it. The Denon and Onkyo units both state three or four explicitly, and that disclosure is most of what you are paying for."
+        },
+        {
+          "label": "Room correction",
+          "text": "The Yamaha RX300A includes a setup microphone and YPAO. The Pyle has built-in DSP and no measurement at all, which means the room's problems stay in the room rather than being corrected for."
+        },
+        {
+          "label": "What you gain instead",
+          "text": "The Pyle 9.1 channel receiver puts HDMI 2.1 passthrough and nine channels in a 16.93 inch wide chassis for a fraction of the outlay. In a garage that is the right trade and nothing above it is."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "3 dedicated 8K inputs",
+      "meaning": "Three of the receiver's sockets carry the full bandwidth and the rest do not, as stated on the Denon AVR-X1700H. This is the number that decides how many consoles and PCs can stay plugged in at once.",
+      "watchFor": "A total HDMI count given with no breakdown, which usually means most of them are slower."
+    },
+    {
+      "spec": "8K/60Hz and 4K/120Hz",
+      "meaning": "Two modes the port supports, as the Denon AVR-X1700H lists them with the word and. Where a specification uses the word or instead, the port does one at a time.",
+      "watchFor": "The conjunction in that sentence, which is the whole difference between two capabilities and a choice."
+    },
+    {
+      "spec": "210W per channel",
+      "meaning": "A power figure, as quoted on the Onkyo TX-NR6100, with no impedance, channel count or distortion named. Without those three it cannot be compared to the Denon AVR-X1700H's 80W.",
+      "watchFor": "The words peak or max, as on the Pyle unit's 3000 watts, which describe a burst rather than continuous output."
+    },
+    {
+      "spec": "eARC up to 40 Gbps",
+      "meaning": "The enhanced audio return channel on the Denon AVR-S570BT, which carries lossless Dolby TrueHD and DTS-HD Master Audio back from the television. Plain ARC cannot.",
+      "watchFor": "A listing that says ARC where you expected eARC, which silently caps you at compressed formats."
+    },
+    {
+      "spec": "VRR, ALLM and QFT",
+      "meaning": "Three separate gaming features, named by the Yamaha RX300A and the Denon AVR-S570BT respectively. None is implied by bandwidth alone and each has to be listed to be present.",
+      "watchFor": "A receiver that quotes 4K at 120Hz and names no gaming features, which has answered a different question."
+    },
+    {
+      "spec": "5.2.2 Dolby Atmos",
+      "meaning": "Five speakers, two subwoofer outputs and two height channels, as the Onkyo TX-NR6100 states its playback. The second digit is outputs, never included subwoofers.",
+      "watchFor": "A 7.2 badge whose stated Atmos layout is smaller, which means the extra channels serve something else."
+    },
+    {
+      "spec": "THX Select",
+      "meaning": "A third-party certification with defined performance requirements for a given room size, carried here by the Onkyo TX-NR6100 alone. It is a standard rather than a brand claim.",
+      "watchFor": "The word certified with nothing after it, which names no standard and covers nothing."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Confirm the console is in a fast input",
+      "interval": "After any rack change",
+      "why": "The Denon AVR-X1700H has three dedicated 8K inputs out of six, so a cable moved during a tidy-up can silently drop a console into a slower socket with no warning on screen."
+    },
+    {
+      "task": "Leave clearance above the chassis",
+      "interval": "Check at install and after moving",
+      "why": "The Onkyo TX-NR6100 is 10.64 inches tall and the heaviest here at 22.93 pounds, and a receiver in a closed cabinet throttles or shuts down before it tells you why."
+    },
+    {
+      "task": "Re-run room correction after moving speakers",
+      "interval": "Whenever a speaker is repositioned",
+      "why": "The Yamaha RX300A ships with its measurement microphone, and the correction it calculated is tied to where the speakers were when it ran, not where they are now."
+    },
+    {
+      "task": "Recheck HDMI handshakes after a TV update",
+      "interval": "After each television firmware update",
+      "why": "A television update is the classic cause of a receiver losing its handshake, and on the Denon AVR-S570BT that can quietly drop eARC back to plain ARC and compressed audio."
+    },
+    {
+      "task": "Clear dust from the top vents",
+      "interval": "Every three months",
+      "why": "The Pyle 9.1 channel unit packs nine Class D channels into a 5.12 inch tall chassis, so its thermal margin is thinner than the larger receivers here and dust costs it sooner."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does my console drop below 120Hz through the receiver?",
+      "a": "Almost always because it is plugged into one of the slower inputs. The Denon AVR-X1700H has six HDMI inputs and three dedicated 8K ones, so half the sockets on the back will not do what you bought the receiver for. Nothing on screen announces the downgrade: the picture simply looks ordinary and the television reports a lower mode. Check the back panel labelling, move the console to a marked input, and if the receiver never states how many of its inputs are fast, assume the number is small."
+    },
+    {
+      "q": "Is a bigger wattage figure a better amplifier?",
+      "a": "Not on its own, and in this category it frequently means an easier test. A comparable figure names three conditions: the impedance it was measured into, how many channels were driven at once, and the distortion allowed. The Onkyo TX-NR6100's 210W per channel states none of those, and the Pyle unit's 3000 watts is explicitly a peak claim. The Denon AVR-X1700H's 80W and the Yamaha RX300A's 70W are smaller numbers that may describe harder measurements. Judge the amplifier on its certification, its weight and its heat dissipation as well."
+    },
+    {
+      "q": "What is the difference between ARC and eARC?",
+      "a": "Bandwidth, and therefore which audio formats survive the trip from the television back to the receiver. Plain ARC cannot carry lossless Dolby TrueHD or DTS-HD Master Audio, so a disc or a streaming app sending those will be downmixed to a compressed format without telling you. eARC can carry them, which is why the Denon AVR-S570BT's eARC at up to 40 Gbps matters alongside its lossless format support. If the television app is your main source rather than a disc player, this is more important than the input count."
+    },
+    {
+      "q": "Do I need Atmos, or will 5.1 do?",
+      "a": "It depends entirely on whether the ceiling will ever hold speakers. Atmos places sound above you, and the Denon AVR-X1700H's 7.2 channels support a 5.1.2 layout that does exactly that. The Yamaha RX300A is 5.2 and reaches the same effect through DTS Virtual:X processing, which is a simulation rather than a speaker. If the room is rented, the ceiling is concrete, or the sofa sits under a sloping roof, buy the five channel receiver and spend the difference on better front speakers."
+    },
+    {
+      "q": "How many HDMI inputs do I actually need to be fast?",
+      "a": "Count the devices that can send a high frame rate signal, which usually means a games console and a gaming PC, and add one spare. For most households that is three, which is what the Denon AVR-X1700H and Onkyo TX-NR6100 both provide. A second console pushes it to four and the Denon AVR-S570BT is the only unit here that offers that. A streaming box, a disc player and a set-top box do not need a fast socket, so they can live on the slower inputs without losing anything they are capable of."
+    },
+    {
+      "q": "What does a second zone actually cost me?",
+      "a": "On most receivers, two channels from the main room for as long as the second zone is playing. A 7.2 receiver running music in the kitchen becomes a 5.2 receiver in the living room, and listings rarely say so next to the Zone 2 feature. The Onkyo TX-NR6100 describes its Zone 2 as discrete with both audio and video, which means the main layout is unaffected. If you will never use a second zone, that capability is a cost rather than a benefit and the budget belongs in the amplifier instead."
+    },
+    {
+      "q": "Does THX certification mean anything?",
+      "a": "It means more than most badges in this category, because it is a third-party standard with defined performance requirements rather than a claim the brand wrote itself. The Onkyo TX-NR6100 carries THX Select, which is the tier aimed at a typical domestic room rather than a large one. What it does not do is guarantee a particular wattage or make the unqualified 210W figure comparable to Denon's 80W. Treat it as evidence that the amplifier was measured by somebody other than its maker, which no other unit in this guide can claim."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best 4K Projectors for Daylight Viewing",
+      "href": "/guide/best-4k-projector-for-daylight-viewing"
+    },
+    {
+      "title": "Best 4K Short Throw Projectors",
+      "href": "/guide/best-4k-projector-for-short-throw-setups"
+    },
+    {
+      "title": "Best Video Doorbells Without a Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
+    },
+    {
+      "title": "Best Video Doorbells Under $100",
+      "href": "/guide/best-video-doorbell-under-100"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31nEjGYw1uL._SL500_.jpg"
+}

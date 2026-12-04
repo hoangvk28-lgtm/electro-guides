@@ -2,6 +2,8 @@
  {
   "slug": "best-studio-monitors-for-small-rooms",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
   "keywords": [
    "studio monitors for small rooms",
    "studio monitors for small rooms 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-studio-monitors-for-podcasting",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
   "keywords": [
    "studio monitors for podcasting",
    "studio monitors for podcasting 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-studio-monitors-for-untreated-rooms",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
   "keywords": [
    "studio monitors for untreated rooms",
    "studio monitors for untreated rooms 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-studio-monitors-for-desktop-placement",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
   "keywords": [
    "studio monitors for desktop placement",
    "studio monitors for desktop placement 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-studio-monitors-with-front-port",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
   "keywords": [
    "studio monitors with front port",
    "studio monitors with front port 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-wireless-mouse-for-wrist-pain",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for wrist pain",
    "mouse for wrist pain",
@@ -51,6 +63,8 @@
  {
   "slug": "best-wireless-mouse-for-large-hands",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for large hands",
    "mouse for large hands",
@@ -60,6 +74,8 @@
  {
   "slug": "best-wireless-mouse-for-small-hands",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for small hands",
    "mouse for small hands",
@@ -69,6 +85,8 @@
  {
   "slug": "best-wireless-mouse-for-left-handed-users",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for left handed users",
    "mouse for left handed users",
@@ -78,6 +96,8 @@
  {
   "slug": "best-wireless-mouse-for-travel",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for travel",
    "mouse for travel",
@@ -87,6 +107,8 @@
  {
   "slug": "best-wireless-mouse-for-cad-work",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for cad work",
    "mouse for cad work",
@@ -96,6 +118,8 @@
  {
   "slug": "best-wireless-mouse-for-quiet-offices",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse for quiet offices",
    "mouse for quiet offices",
@@ -105,6 +129,8 @@
  {
   "slug": "best-wireless-mouse-with-long-battery-life",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "wireless mouse with long battery life",
    "mouse with long battery life",
@@ -114,6 +140,8 @@
  {
   "slug": "best-ergonomic-wireless-mouse",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "ergonomic wireless mouse",
    "ergonomic wireless mouse 2026"
@@ -122,6 +150,8 @@
  {
   "slug": "best-vertical-wireless-mouse",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "vertical wireless mouse",
    "vertical wireless mouse 2026"
@@ -130,6 +160,8 @@
  {
   "slug": "best-trackball-wireless-mouse",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": null,
   "keywords": [
    "trackball wireless mouse",
    "trackball wireless mouse 2026"
@@ -138,6 +170,8 @@
  {
   "slug": "best-usb-flash-drive-for-bootable-installers",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "usb flash drive for bootable installers",
    "usb flash drive for bootable installers 2026"
@@ -146,6 +180,8 @@
  {
   "slug": "best-usb-flash-drive-for-car-stereos",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "usb flash drive for car stereos",
    "usb flash drive for car stereos 2026"
@@ -154,6 +190,8 @@
  {
   "slug": "best-usb-flash-drive-for-photos",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "usb flash drive for photos",
    "usb flash drive for photos 2026"
@@ -162,6 +200,8 @@
  {
   "slug": "best-usb-flash-drive-with-usb-c-and-usb-a",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "usb flash drive with usb c and usb a",
    "usb flash drive with usb c and usb a 2026"
@@ -170,6 +210,8 @@
  {
   "slug": "best-usb-flash-drive-with-hardware-encryption",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "usb flash drive with hardware encryption",
    "usb flash drive with hardware encryption 2026"
@@ -178,6 +220,8 @@
  {
   "slug": "best-metal-usb-flash-drive",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "metal usb flash drive",
    "metal usb flash drive 2026"
@@ -186,6 +230,8 @@
  {
   "slug": "best-fast-usb-flash-drive",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
    "fast usb flash drive",
    "fast usb flash drive 2026"
@@ -194,6 +240,8 @@
  {
   "slug": "best-wireless-mouse-under-20",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 20,
   "keywords": [
    "wireless mouse under $20",
    "mouse under $20",
@@ -203,6 +251,8 @@
  {
   "slug": "best-wireless-mouse-under-30",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 30,
   "keywords": [
    "wireless mouse under $30",
    "mouse under $30",
@@ -212,6 +262,8 @@
  {
   "slug": "best-wireless-mouse-under-50",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 50,
   "keywords": [
    "wireless mouse under $50",
    "mouse under $50",
@@ -221,6 +273,8 @@
  {
   "slug": "best-wireless-mouse-under-100",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 100,
   "keywords": [
    "wireless mouse under $100",
    "mouse under $100",
@@ -230,6 +284,8 @@
  {
   "slug": "best-usb-flash-drive-under-15",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
    "usb flash drive under $15",
    "usb flash drive under $15 2026"
@@ -238,6 +294,8 @@
  {
   "slug": "best-usb-flash-drive-under-25",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
    "usb flash drive under $25",
    "usb flash drive under $25 2026"
@@ -246,6 +304,8 @@
  {
   "slug": "best-usb-flash-drive-under-50",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 50,
   "keywords": [
    "usb flash drive under $50",
    "usb flash drive under $50 2026"
@@ -254,6 +314,8 @@
  {
   "slug": "best-stand-mixer-under-200",
   "categorySlug": "kitchen-electronics",
+  "cluster": "stand-mixer",
+  "priceCap": 200,
   "keywords": [
    "stand mixer under $200",
    "stand mixer under $200 2026"
@@ -262,6 +324,8 @@
  {
   "slug": "best-stand-mixer-under-300",
   "categorySlug": "kitchen-electronics",
+  "cluster": "stand-mixer",
+  "priceCap": 300,
   "keywords": [
    "stand mixer under $300",
    "stand mixer under $300 2026"
@@ -270,6 +334,8 @@
  {
   "slug": "best-stand-mixer-under-500",
   "categorySlug": "kitchen-electronics",
+  "cluster": "stand-mixer",
+  "priceCap": 500,
   "keywords": [
    "stand mixer under $500",
    "stand mixer under $500 2026"
@@ -278,6 +344,8 @@
  {
   "slug": "best-studio-monitors-for-small-rooms-under-150",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 150,
   "keywords": [
    "studio monitors for small rooms under $150",
    "studio monitors for small rooms under $150 2026"
@@ -286,6 +354,8 @@
  {
   "slug": "best-studio-monitors-for-small-rooms-under-300",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 300,
   "keywords": [
    "studio monitors for small rooms under $300",
    "studio monitors for small rooms under $300 2026"
@@ -294,6 +364,8 @@
  {
   "slug": "best-wireless-mouse-for-wrist-pain-under-20",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 20,
   "keywords": [
    "wireless mouse for wrist pain under $20",
    "mouse for wrist pain under $20",
@@ -303,6 +375,8 @@
  {
   "slug": "best-wireless-mouse-for-wrist-pain-under-30",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 30,
   "keywords": [
    "wireless mouse for wrist pain under $30",
    "mouse for wrist pain under $30",
@@ -312,6 +386,8 @@
  {
   "slug": "best-usb-flash-drive-for-bootable-installers-under-15",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
    "usb flash drive for bootable installers under $15",
    "usb flash drive for bootable installers under $15 2026"
@@ -320,6 +396,8 @@
  {
   "slug": "best-usb-flash-drive-for-bootable-installers-under-25",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
    "usb flash drive for bootable installers under $25",
    "usb flash drive for bootable installers under $25 2026"
@@ -328,6 +406,8 @@
  {
   "slug": "best-studio-monitors-for-podcasting-under-150",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 150,
   "keywords": [
    "studio monitors for podcasting under $150",
    "studio monitors for podcasting under $150 2026"
@@ -336,6 +416,8 @@
  {
   "slug": "best-wireless-mouse-for-large-hands-under-20",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 20,
   "keywords": [
    "wireless mouse for large hands under $20",
    "mouse for large hands under $20",
@@ -345,6 +427,8 @@
  {
   "slug": "best-wireless-mouse-for-large-hands-under-30",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 30,
   "keywords": [
    "wireless mouse for large hands under $30",
    "mouse for large hands under $30",
@@ -354,6 +438,8 @@
  {
   "slug": "best-usb-flash-drive-for-car-stereos-under-15",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
    "usb flash drive for car stereos under $15",
    "usb flash drive for car stereos under $15 2026"
@@ -362,6 +448,8 @@
  {
   "slug": "best-usb-flash-drive-for-car-stereos-under-25",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
    "usb flash drive for car stereos under $25",
    "usb flash drive for car stereos under $25 2026"
@@ -370,6 +458,8 @@
  {
   "slug": "best-studio-monitors-for-untreated-rooms-under-150",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 150,
   "keywords": [
    "studio monitors for untreated rooms under $150",
    "studio monitors for untreated rooms under $150 2026"
@@ -378,6 +468,8 @@
  {
   "slug": "best-studio-monitors-for-untreated-rooms-under-300",
   "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 300,
   "keywords": [
    "studio monitors for untreated rooms under $300",
    "studio monitors for untreated rooms under $300 2026"
@@ -386,6 +478,8 @@
  {
   "slug": "best-wireless-mouse-for-small-hands-under-20",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 20,
   "keywords": [
    "wireless mouse for small hands under $20",
    "mouse for small hands under $20",
@@ -395,6 +489,8 @@
  {
   "slug": "best-wireless-mouse-for-small-hands-under-30",
   "categorySlug": "computers-laptops",
+  "cluster": "wireless-mouse",
+  "priceCap": 30,
   "keywords": [
    "wireless mouse for small hands under $30",
    "mouse for small hands under $30",
@@ -404,6 +500,8 @@
  {
   "slug": "best-usb-flash-drive-for-photos-under-15",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
    "usb flash drive for photos under $15",
    "usb flash drive for photos under $15 2026"
@@ -412,6 +510,8 @@
  {
   "slug": "best-usb-flash-drive-for-photos-under-25",
   "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
    "usb flash drive for photos under $25",
    "usb flash drive for photos under $25 2026"

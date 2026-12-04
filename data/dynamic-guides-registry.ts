@@ -19,6 +19,11 @@
 // Appended to by scripts/register-dynamic-guide.mjs — do not hand-edit,
 // other than the comment above if the mechanism changes.
 export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, unknown>>> = {
+  "best-4k-projector-for-daylight-viewing": () => import("./guides/best-4k-projector-for-daylight-viewing"),
+  "best-4k-projector-for-short-throw-setups": () => import("./guides/best-4k-projector-for-short-throw-setups"),
+  "best-av-receiver-for-4k-120hz-passthrough": () => import("./guides/best-av-receiver-for-4k-120hz-passthrough"),
+  "best-video-doorbell-without-subscription": () => import("./guides/best-video-doorbell-without-subscription"),
+  "best-video-doorbell-under-100": () => import("./guides/best-video-doorbell-under-100"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);

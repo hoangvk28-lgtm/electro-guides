@@ -2,6 +2,8 @@
  {
   "slug": "best-laptop-for-architects",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for architects",
    "laptop for architects 2026"
@@ -10,6 +12,8 @@
  {
   "slug": "best-laptop-for-programming",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for programming",
    "laptop for programming 2026"
@@ -18,6 +22,8 @@
  {
   "slug": "best-laptop-for-writers",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for writers",
    "laptop for writers 2026"
@@ -26,6 +32,8 @@
  {
   "slug": "best-laptop-for-teachers",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for teachers",
    "laptop for teachers 2026"
@@ -34,6 +42,8 @@
  {
   "slug": "best-laptop-for-realtors",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for realtors",
    "laptop for realtors 2026"
@@ -42,6 +52,8 @@
  {
   "slug": "best-laptop-for-seniors",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for seniors",
    "laptop for seniors 2026"
@@ -50,6 +62,8 @@
  {
   "slug": "best-laptop-for-quickbooks",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for quickbooks",
    "laptop for quickbooks 2026"
@@ -58,6 +72,8 @@
  {
   "slug": "best-laptop-for-autocad",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "laptop for autocad",
    "laptop for autocad 2026"
@@ -66,6 +82,8 @@
  {
   "slug": "best-lightweight-laptop",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "lightweight laptop",
    "lightweight laptop 2026"
@@ -74,6 +92,8 @@
  {
   "slug": "best-rugged-laptop",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": null,
   "keywords": [
    "rugged laptop",
    "rugged laptop 2026"
@@ -82,6 +102,8 @@
  {
   "slug": "best-desktop-pc-for-home-office",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "desktop pc for home office",
    "desktop pc for home office 2026"
@@ -90,6 +112,8 @@
  {
   "slug": "best-desktop-pc-for-photo-editing",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "desktop pc for photo editing",
    "desktop pc for photo editing 2026"
@@ -98,6 +122,8 @@
  {
   "slug": "best-desktop-pc-for-seniors",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "desktop pc for seniors",
    "desktop pc for seniors 2026"
@@ -106,6 +132,8 @@
  {
   "slug": "best-desktop-pc-for-small-desks",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "desktop pc for small desks",
    "desktop pc for small desks 2026"
@@ -114,6 +142,8 @@
  {
   "slug": "best-desktop-pc-with-upgrade-headroom",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "desktop pc with upgrade headroom",
    "desktop pc with upgrade headroom 2026"
@@ -122,6 +152,8 @@
  {
   "slug": "best-desktop-pc-for-dual-monitors",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "desktop pc for dual monitors",
    "desktop pc for dual monitors 2026"
@@ -130,6 +162,8 @@
  {
   "slug": "best-prebuilt-gaming-desktop-pc",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": null,
   "keywords": [
    "prebuilt gaming desktop pc",
    "prebuilt gaming desktop pc 2026"
@@ -138,6 +172,8 @@
  {
   "slug": "best-printer-for-home-office",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": null,
   "keywords": [
    "printer for home office",
    "printer for home office 2026"
@@ -146,6 +182,8 @@
  {
   "slug": "best-printer-for-infrequent-use",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": null,
   "keywords": [
    "printer for infrequent use",
    "printer for infrequent use 2026"
@@ -154,6 +192,8 @@
  {
   "slug": "best-printer-with-cheap-ink",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": null,
   "keywords": [
    "printer with cheap ink",
    "printer with cheap ink 2026"
@@ -162,6 +202,8 @@
  {
   "slug": "best-printer-with-refillable-tanks",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": null,
   "keywords": [
    "printer with refillable tanks",
    "printer with refillable tanks 2026"
@@ -170,6 +212,8 @@
  {
   "slug": "best-all-in-one-printer",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": null,
   "keywords": [
    "all in one printer",
    "all in one printer 2026"
@@ -178,6 +222,8 @@
  {
   "slug": "best-laptop-under-300",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 300,
   "keywords": [
    "laptop under $300",
    "laptop under $300 2026"
@@ -186,6 +232,8 @@
  {
   "slug": "best-laptop-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 400,
   "keywords": [
    "laptop under $400",
    "laptop under $400 2026"
@@ -194,6 +242,8 @@
  {
   "slug": "best-laptop-under-500",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 500,
   "keywords": [
    "laptop under $500",
    "laptop under $500 2026"
@@ -202,6 +252,8 @@
  {
   "slug": "best-laptop-under-600",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 600,
   "keywords": [
    "laptop under $600",
    "laptop under $600 2026"
@@ -210,6 +262,8 @@
  {
   "slug": "best-laptop-under-800",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 800,
   "keywords": [
    "laptop under $800",
    "laptop under $800 2026"
@@ -218,6 +272,8 @@
  {
   "slug": "best-laptop-under-1000",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 1000,
   "keywords": [
    "laptop under $1000",
    "laptop under $1000 2026"
@@ -226,6 +282,8 @@
  {
   "slug": "best-desktop-pc-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 400,
   "keywords": [
    "desktop pc under $400",
    "desktop pc under $400 2026"
@@ -234,6 +292,8 @@
  {
   "slug": "best-desktop-pc-under-600",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 600,
   "keywords": [
    "desktop pc under $600",
    "desktop pc under $600 2026"
@@ -242,6 +302,8 @@
  {
   "slug": "best-desktop-pc-under-800",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 800,
   "keywords": [
    "desktop pc under $800",
    "desktop pc under $800 2026"
@@ -250,6 +312,8 @@
  {
   "slug": "best-desktop-pc-under-1000",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 1000,
   "keywords": [
    "desktop pc under $1000",
    "desktop pc under $1000 2026"
@@ -258,6 +322,8 @@
  {
   "slug": "best-laptop-for-programming-under-800",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 800,
   "keywords": [
    "laptop for programming under $800",
    "laptop for programming under $800 2026"
@@ -266,6 +332,8 @@
  {
   "slug": "best-laptop-for-seniors-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 400,
   "keywords": [
    "laptop for seniors under $400",
    "laptop for seniors under $400 2026"
@@ -274,6 +342,8 @@
  {
   "slug": "best-laptop-for-college-students-under-300",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 300,
   "keywords": [
    "laptop for college students under $300",
    "laptop for college students under $300 2026"
@@ -282,6 +352,8 @@
  {
   "slug": "best-laptop-for-college-students-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 400,
   "keywords": [
    "laptop for college students under $400",
    "laptop for college students under $400 2026"
@@ -290,6 +362,8 @@
  {
   "slug": "best-desktop-pc-for-home-office-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 400,
   "keywords": [
    "desktop pc for home office under $400",
    "desktop pc for home office under $400 2026"
@@ -298,6 +372,8 @@
  {
   "slug": "best-desktop-pc-for-home-office-under-600",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 600,
   "keywords": [
    "desktop pc for home office under $600",
    "desktop pc for home office under $600 2026"
@@ -306,6 +382,8 @@
  {
   "slug": "best-printer-for-home-office-under-100",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": 100,
   "keywords": [
    "printer for home office under $100",
    "printer for home office under $100 2026"
@@ -314,6 +392,8 @@
  {
   "slug": "best-printer-for-home-office-under-150",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": 150,
   "keywords": [
    "printer for home office under $150",
    "printer for home office under $150 2026"
@@ -322,6 +402,8 @@
  {
   "slug": "best-laptop-for-nursing-students-under-300",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 300,
   "keywords": [
    "laptop for nursing students under $300",
    "laptop for nursing students under $300 2026"
@@ -330,6 +412,8 @@
  {
   "slug": "best-laptop-for-nursing-students-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 400,
   "keywords": [
    "laptop for nursing students under $400",
    "laptop for nursing students under $400 2026"
@@ -338,6 +422,8 @@
  {
   "slug": "best-desktop-pc-for-photo-editing-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 400,
   "keywords": [
    "desktop pc for photo editing under $400",
    "desktop pc for photo editing under $400 2026"
@@ -346,6 +432,8 @@
  {
   "slug": "best-desktop-pc-for-photo-editing-under-600",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 600,
   "keywords": [
    "desktop pc for photo editing under $600",
    "desktop pc for photo editing under $600 2026"
@@ -354,6 +442,8 @@
  {
   "slug": "best-printer-for-infrequent-use-under-100",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": 100,
   "keywords": [
    "printer for infrequent use under $100",
    "printer for infrequent use under $100 2026"
@@ -362,6 +452,8 @@
  {
   "slug": "best-printer-for-infrequent-use-under-150",
   "categorySlug": "computers-laptops",
+  "cluster": "printer",
+  "priceCap": 150,
   "keywords": [
    "printer for infrequent use under $150",
    "printer for infrequent use under $150 2026"
@@ -370,6 +462,8 @@
  {
   "slug": "best-laptop-for-engineering-students-under-300",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 300,
   "keywords": [
    "laptop for engineering students under $300",
    "laptop for engineering students under $300 2026"
@@ -378,6 +472,8 @@
  {
   "slug": "best-laptop-for-engineering-students-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "laptop",
+  "priceCap": 400,
   "keywords": [
    "laptop for engineering students under $400",
    "laptop for engineering students under $400 2026"
@@ -386,6 +482,8 @@
  {
   "slug": "best-desktop-pc-for-seniors-under-400",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 400,
   "keywords": [
    "desktop pc for seniors under $400",
    "desktop pc for seniors under $400 2026"
@@ -394,6 +492,8 @@
  {
   "slug": "best-desktop-pc-for-seniors-under-600",
   "categorySlug": "computers-laptops",
+  "cluster": "desktop-pc",
+  "priceCap": 600,
   "keywords": [
    "desktop pc for seniors under $600",
    "desktop pc for seniors under $600 2026"

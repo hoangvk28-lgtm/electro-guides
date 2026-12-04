@@ -86,6 +86,12 @@ const NOT_A_PRODUCT = [
   // amplifier in it, and an AV receiver never titles itself a switch or an
   // emulator.
   "edid emulator", "hdmi switch", "hdmi extender", "hdmi transmitter",
+  // Second pass, same day: the AV receiver pool still held two AV Access boxes
+  // after the first pass, because neither says "HDMI extender". They are a KVM
+  // extender and an eARC audio extender. "extender over cat" names the Cat5e
+  // run that no receiver, speaker or projector has; "kvm extender" names a
+  // product class we do not rank.
+  "kvm extender", "extender over cat",
   // Bluetooth dongles returned by receiver searches. A real receiver says
   // "with Bluetooth"; these say they are the Bluetooth part.
   "bluetooth receiver for", "bluetooth adapter for", "rca to bluetooth",
