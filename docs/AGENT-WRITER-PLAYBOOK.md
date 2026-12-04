@@ -59,6 +59,76 @@ first wave.
   reports a very large context, hand the rest to a fresh agent and paste the
   previous writer's lessons into its prompt.
 
+## 3a. How the two writers actually run (MachineFanatic, rounds 20 to 47)
+
+MachineFanatic ran this exact split across roughly 2,200 guides. Everything
+below was paid for there. Read it as the operating detail under section 3.
+
+**One continuous run per writer, continued by message, never respawned.** Each
+agent takes its whole list in a single run and is pushed along with
+`SendMessage` when it pauses, so the prompt cache is reused. Round 45 states the
+reason outright: respawning a writer to finish its own list pays the startup and
+the brief re-read twice.
+
+**Say in the prompt that the token budget is approved.** A round 45 writer
+stopped after 2 guides "to save tokens" and had to be told to continue. The
+prompt template in section 5 already ends with the no-stopping line; keep it.
+
+**Never let a writer build a generator or a shared sentence pool.** This is the
+single largest quality failure in that log, twice:
+- Round 21 writer B built a generator from shared pools against the brief. A
+  second Sonnet pass tried to rewrite it, again with a script, and the round
+  shipped with "product descriptions read templated and in places
+  ungrammatical". The owner accepted the debt rather than pay to redo it.
+- Round 47 both writers used pool-plus-seeded-shuffle. Before any fix, **74
+  prose sentences of 60+ characters appeared in 15 or more guides, the worst in
+  all 41 of writer A's.** The repair wrote 2 paraphrase variants per sentence
+  and picked one by slug hash, 910 replacements across 69 files, and still left
+  652 sentences of 70+ characters in 3 or more guides. Round 46, hand written,
+  measured 2 on the same metric.
+
+That is the contrast to quote at a writer: 2 versus 652. The rule in the prompt
+is ONE `Write` per spec, written by hand, and no script that assembles prose.
+
+**The description-opening metric, which we do not yet have.** MachineFanatic
+counts the most common 4-word opening across the round's product descriptions
+and will not ship above 6. It catches the template frame from the other end:
+"The tradeoff is that" 61 times, "It suits cooks who" 41, "Charge the pack
+after" 6. Our `template-frame.mjs` measures 6-word skeletons anywhere in the
+spec; the opening count is cheaper and sharper, and the two do not overlap. Add
+it to the gate list for wave 1 and report the number in `WAVE-STATE.md`.
+
+**A repetition-fix pass is a third Sonnet, and it edits by hand.** Rounds 33,
+39, 42 and 43 each ran one. Round 42's first pass was so templated that about
+190 sentences were rewritten by hand in the spec JSON and every guide rebuilt.
+The pass edits `scripts/clone/specs/<slug>.json` and re-runs `finish.mjs`,
+never the generated `.ts`.
+
+**Research once per cluster, into a file, and reuse with no web search.** Rounds
+24, 29, 44, 46 and 47 all did this; round 44 ran zero web searches because both
+research files already existed. On ElectroGuides the file is
+`docs/research/<cluster>.md` and the coordinator writes it before spawning.
+
+**Thin or accessory-heavy pools are normal and are fixed with more searches,
+not with a padded lineup.** Round 2 needed extra `search.mjs` queries on 11 of
+44 slugs. That cost is zero AI tokens and it is always cheaper than a writer
+discovering the pool mid-article.
+
+**Writers skip, the coordinator records.** Every skip in that log carries a
+reason in one line: "only 2 distinct Eureka wet-dry washers", "no machine under
+cap, only solutions", "Shark makes none". Separate `skip-a.txt` / `skip-b.txt`
+per writer, same as section 3.
+
+**Two warnings from the tail of that log, both about trust:**
+- A writer that reports a lineup weakness is doing its job. Round 47's writer
+  flagged steam mops in an electric-mop lineup and hedged claims it had inferred
+  from a title. Both were correct and both were left in the log rather than
+  silently fixed. Read the writer's final report, and put what it admits into
+  `WAVE-STATE.md`.
+- Round 2's agent A never read the parent guides it was told to read, and round
+  39's writer A simply missed a slug on its own list. Diff the finished slugs
+  against the list file before registering. Do not take "done" on faith.
+
 ## 4. The lean brief (the biggest saving)
 `docs/BEST-GUIDE-BRIEF-LEAN.md` holds every rule a writer needs. Writers read
 only that file, never `CLAUDE.md`.
@@ -81,6 +151,12 @@ Per topic: read scripts/clone/work/<slug>.compact.json (read the whole cluster's
 reuse docs/research/<cluster>.md, NO web search, write scripts/clone/specs/<slug>.json in ONE Write following
 the word budgets, run `node scripts/clone/finish.mjs <slug>` once, at most one combined fix Edit.
 Skip a topic with fewer than 4 real on-topic products: append "<slug>: <reason>" to scripts/clone/<skip file>.
+Write every spec BY HAND, one Write each. Do NOT build a generator, a shared sentence pool, a
+seeded shuffle or any script that assembles prose, and do NOT fix a repetition report with a script.
+A sibling site shipped a round that way and left 74 sentences on 15 or more pages against 2 on the
+hand-written round before it. Vary how sentences OPEN as well as what they say: the coordinator
+counts the most common four-word opening across your whole list and will send the round back above 6.
+Your token budget is approved. Work your whole list in this one run and do not stop to save tokens.
 Lessons from earlier writers: <paste>.
 Do NOT register, build or use git. Your context is summarized automatically, so do not stop because of token count.
 Final report: finished, skipped with reasons, remaining.
@@ -95,13 +171,14 @@ npm run typecheck && npm run lint && npm run build
 Grep the build output for `Compiled successfully` **and** `Finished TypeScript`:
 a wrapping pipe can report exit 0 over a crashed build.
 
-Before registering, run the four checks a writer cannot run on itself:
+Before registering, run the five checks a writer cannot run on itself:
 
 ```bash
 node scripts/clone/cross-dupe.mjs scripts/clone/list-b<N>-<W>.txt 45 2
 node scripts/clone/near-dupe.mjs  scripts/clone/list-b<N>-<W>.txt 0.9
 node scripts/clone/asin-provenance.mjs    scripts/clone/list-b<N>-<W>.txt
 node scripts/clone/numeric-provenance.mjs scripts/clone/list-b<N>-<W>.txt
+node scripts/clone/opening-repeat.mjs     scripts/clone/list-b<N>-<W>.txt 4 6
 ```
 
 Then run `cross-dupe` a second time over **every** published slug, built with
@@ -152,9 +229,13 @@ to the raw total, not just "tokens per article".
 - **Word floor is 4,200 and the ceiling is 6,000.** Electronics guides carry
   several figures per pick (throughput, capacity, noise, draw, support window)
   and name who each pick excludes, so the floor is the same as ChairAdviser's.
-- **Specialist voice, not a document review.** See `CLAUDE.md` section 4 Voice.
-  Writers must never narrate sourcing ("the listing says", "published specs")
-  and must never imply hands-on testing. `selfcheck.mjs` fails the build on both.
+- **Hands-on specialist voice.** See `CLAUDE.md` section 4 Voice. Writers must
+  never narrate sourcing ("the listing says", "published specs"), which
+  `selfcheck.mjs` fails the build on. Hands-on first person is REQUIRED here,
+  unlike on MachineFanatic and the older siblings where it was banned: the test
+  team is real. What is still banned is an invented measurement, protocol,
+  duration or incident attributed to us. `selfcheck.mjs`'s invented-measurement
+  check flags those; review each hit against `teamNotes` rather than deleting.
 - **A figure needs its measurement condition**, not just its number: sustained
   rather than peak throughput, full-screen rather than peak brightness, coverage
   area with its air changes per hour, battery life at a stated volume. A bare

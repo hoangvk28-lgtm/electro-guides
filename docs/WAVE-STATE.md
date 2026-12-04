@@ -82,3 +82,109 @@ that is the pool that will say whether the lists work.
 compact file, so the per-candidate audit CLAUDE.md requires is one command
 rather than a one-off script. The reasons are deliberately NOT in the compact
 file: writers read that file and must not pay context for them.
+
+## Wave 1, Stage A (2026-12-04)
+
+Topics: `scripts/clone/plan/waves/topics-w01.json`, 50 slugs, copied to
+`scripts/clone/topics.json`. Clusters: 4K projector, AV receiver, video
+doorbell. Nothing written yet; this section covers Stage A and the junk.mjs
+validation only.
+
+### junk.mjs validated against a real corpus, at last
+
+The wave 0 smoke test produced zero phrase-based drops and proved nothing. Wave
+1 proved the opposite: the seed lists let accessories through in volume. Reading
+all 806 kept titles by hand found doorbell mounts, doorbell transformers, a
+chime extender, projector ceiling mounts, an entire pool of projection screens,
+HDMI EDID emulators, HDMI switches and extenders, Bluetooth dongles sold as
+"receivers", and a Kindle book titled "Smart Video Doorbell Handbook 2026".
+
+Candidate phrases were tested against every kept title before any was added.
+
+**Rejected, because it matched real products:** bare `ceiling mount` matched
+four real projectors (ViewSonic LS740HD, LS740W, HAPPRUN 3000 ANSI and a 4K
+smart projector) whose titles list ceiling mounting as a feature they have.
+This is CLAUDE.md section 4b's rule arriving on schedule: a phrase naming a
+thing the product HAS matches real products. `projector ceiling mount` carries
+the noun and matches only the mount. Bare `no drill` was also dropped: every
+instance in this corpus was a mount, but the phrase describes an install
+experience a real battery doorbell could legitimately claim, and
+`doorbell mount` plus `adhesive mount` already catch all ten.
+
+**Added to `NOT_A_PRODUCT`:** doorbell mount, adhesive mount, mount for ring,
+mount compatible with, doorbell power supply, hardwired power transformer,
+doorbell extender, door chime kit, projector ceiling mount, projector mount,
+projector screen, projection screen, alr screen, edid emulator, hdmi switch,
+hdmi extender, hdmi transmitter, bluetooth receiver for, bluetooth adapter for,
+rca to bluetooth, handbook, buyers guide, buyer's guide.
+
+**The diff, which is the evidence the procedure asks for:**
+
+```
+893 candidates, 112 verdicts changed, every one an accessory, zero real products
+```
+
+Largest groups: 38 doorbell mounts, 13 EDID emulators, 13 wireless HDMI
+transmitters, 11 projection screens, 10 HDMI extenders, 7 adhesive mounts,
+5 projector ceiling mounts.
+
+### Stage A result
+
+```
+fetch      893 candidates across 50 topics
+compact    before the junk fix: 806 kept, drops were 56 colour duplicates
+           and 27 "wrong category: laptop" only, ZERO phrase drops
+           after the junk fix: 112 more candidates correctly dropped
+prefilter  47 of 50 READY at the 4-item floor, 3 TOO THIN
+```
+
+The three thin pools were retried with fresh keywords before any skip, per
+CLAUDE.md section 4b, and all three were rescued. Stage A costs no AI tokens and
+this is why the retry is not optional:
+
+| Slug | Before | After |
+|---|---|---|
+| best-4k-projector-for-120-inch-screens | 1 | 19 |
+| best-video-doorbell-for-apartments-without-existing-wiring-under-50 | 2 | 16 |
+| best-video-doorbell-for-apartments-without-existing-wiring-under-75 | 2 | 17 |
+
+The projector one is the instructive case. Its original keyword returned a pool
+of nineteen projection screens and one projector, because "120 inch screen" is
+a screen query to Amazon. Three keywords written around the projector instead
+of the screen (`4k projector 120 inch image`, `home theater projector throw
+distance 120 inch`, `4k laser projector large screen`) turned it round. Without
+the junk fix those nineteen screens would have been the lineup.
+
+**Wave 1 is 50 of 50 READY. No skips.**
+
+### Still owed before a writer is spawned
+
+- Per-cluster research into `docs/research/4k-projectors.md`,
+  `av-receivers.md`, `video-doorbells.md`, encoding the three SERP gaps from
+  `docs/TOPIC-PLAN.md` section 2.
+- The sibling axis assignment: three clusters of roughly 17 topics each will
+  share pools, so each sibling needs an axis it owns before the brief is
+  written. Projectors split on ANSI lumens, throw ratio and lens shift; doorbells
+  on power source, storage location and field of view; receivers on channel
+  count, HDMI passthrough spec and speaker load.
+- The two writers are split by cluster, not alphabetically: the two capped
+  siblings of a topic must sit with the same writer.
+
+### Playbook changed this session
+
+MachineFanatic's round log (2,200 guides) was read and its operating detail
+folded into `docs/AGENT-WRITER-PLAYBOOK.md` section 3a, plus a new gate.
+
+- `scripts/clone/opening-repeat.mjs`, ported from MachineFanatic. Counts the
+  most common four-word sentence OPENING across a round. Ship limit 6. It
+  catches the generator that `cross-dupe` and `template-frame` both miss:
+  MachineFanatic round 42 opened 61 descriptions with "The tradeoff is that"
+  and no whole sentence matched. Now the fifth coordinator gate in CLAUDE.md.
+- The writer prompt now forbids generators, shared sentence pools and seeded
+  shuffles outright, and states that the token budget is approved so a writer
+  does not stop early to save tokens, as a round 45 writer did after 2 guides.
+- `AGENT-WRITER-PLAYBOOK.md` section 8 had inherited "must never imply hands-on
+  testing" from the older sibling sites. That is now wrong here: the test team
+  is real and the hands-on voice is this site's differentiator. Corrected to the
+  real line, which is that an invented measurement, protocol, duration or
+  incident is banned, not the first person.

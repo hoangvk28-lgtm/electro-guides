@@ -63,6 +63,34 @@ const NOT_A_PRODUCT = [
   // Furniture and fixtures that a device search returns.
   "tv stand", "monitor arm", "monitor stand", "laptop stand", "desk pad",
   "cleaning kit", "cleaning cloth",
+
+  // ── Added 2026-12-04, wave 1, tested against the 806 kept titles of the
+  // wave 1 corpus. Every phrase below matched accessories only and zero real
+  // products. See docs/WAVE-STATE.md for the verdicts-changed count.
+
+  // Doorbell mounting hardware. The video doorbell pools are half mounts: the
+  // keyword "doorbell" is in every one of their titles, so only the mount word
+  // separates them. "wall mount" is a real doorbell feature, hence the noun.
+  "doorbell mount", "adhesive mount", "mount for ring", "mount compatible with",
+  // Doorbell power and chime parts, sold without a camera.
+  "doorbell power supply", "hardwired power transformer", "doorbell extender",
+  "door chime kit",
+  // Projector hardware. NOT the bare "ceiling mount": that matched four real
+  // projectors (ViewSonic LS740HD, HAPPRUN 3000 ANSI and others) whose titles
+  // list ceiling mounting as a feature they have. The noun must be present.
+  "projector ceiling mount", "projector mount",
+  // Projection screens. A screen is the single largest false pool here: every
+  // item returned for a 120 inch screen topic was a screen, not a projector.
+  "projector screen", "projection screen", "alr screen",
+  // HDMI plumbing returned by AV receiver searches. None of these has an
+  // amplifier in it, and an AV receiver never titles itself a switch or an
+  // emulator.
+  "edid emulator", "hdmi switch", "hdmi extender", "hdmi transmitter",
+  // Bluetooth dongles returned by receiver searches. A real receiver says
+  // "with Bluetooth"; these say they are the Bluetooth part.
+  "bluetooth receiver for", "bluetooth adapter for", "rca to bluetooth",
+  // Books. They match the device keyword exactly and are never the device.
+  "handbook", "buyers guide", "buyer's guide",
 ];
 
 // The real product, but from a different category than the guide. One list per

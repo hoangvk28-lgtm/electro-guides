@@ -520,16 +520,25 @@ Two lessons, both costly to relearn:
   own list.** Nothing should exceed 3. Then run it over the whole set to watch
   the backlog, which `cross-dupe` at any threshold will never show you.
 
-### Four gates no writer can run on itself
+### Five gates no writer can run on itself
 
-Run all four before registering, and send the reports back to the writer:
+Run all five before registering, and send the reports back to the writer:
 
 ```bash
 node scripts/clone/cross-dupe.mjs <wave list> 45 2     # must reach zero
 node scripts/clone/near-dupe.mjs  <wave list> 0.9      # will not reach zero
 node scripts/clone/asin-provenance.mjs <wave list>     # must reach zero
 node scripts/clone/numeric-provenance.mjs <wave list>  # 0 fabricated PRODUCT figures
+node scripts/clone/opening-repeat.mjs <wave list> 4 6  # top opening at or below 6
 ```
+
+`opening-repeat.mjs` is MachineFanatic's, ported on 2026-12-04 after reading
+that site's round log. It counts the most common four-word sentence OPENING
+across the round, which is where a writer running a generator gives itself away
+first. Its round 42 opened 61 descriptions with "The tradeoff is that" and 41
+with "It suits cooks who", and `cross-dupe` was silent on both because no whole
+sentence matched. Its round 47 is the cost of ignoring it: 74 sentences in 15 or
+more guides, against 2 for the hand-written round before it.
 
 Then run `cross-dupe` again over **every published slug**, not just the wave.
 Writers cannot see the published set, and that run has twice found a new guide
