@@ -343,7 +343,7 @@
   "buyingCriteria": [
     {
       "criterion": "A stated USB-C PD route",
-      "explanation": "Only the LYNCAST MC400 states a USB-C PD input, with a 65 watt bank minimum and a 40 watt operating draw. The other five say nothing about power at this cap, which I read as mains only until a bank test says otherwise. The mistake is buying on a camping label and discovering at the pitch that the unit wants a socket. Test any unit with your own bank on the kitchen table before the trip, and keep the receipt in case it fails, because a field is the worst place to learn that a 45 watt bank is not a 65 watt one."
+      "explanation": "Only the LYNCAST MC400 states a USB-C PD input, with a 65 watt bank minimum and a 40 watt operating draw. The other five say nothing about power at this cap, which I read as mains only until a bank test says otherwise. The mistake is buying on a camping label and discovering at the pitch that the unit wants a socket. Test any unit with your own bank on the kitchen table before the trip, and keep the receipt in case it fails, because a field is the worst place to learn that a 45 watt bank is not a 65 watt one. Of the five, only the MC400 turns this into a shopping list, with a 65 watt bank and a 40 watt draw to plan around."
     },
     {
       "criterion": "Runtime against weight",
@@ -351,19 +351,19 @@
     },
     {
       "criterion": "Stated brightness at dusk",
-      "explanation": "A camp sheet is dark, so a stated figure matters. The Magcubic prints 200 ANSI, the XENPONAD claims 260 ANSI with no certificate, and the MC400 prints 150 ISO, while the BIGASUO and Lumina Go state nothing. A figure of 150 to 260 holds a 50 to 60 inch picture at dusk and fails once a lantern sits near the screen. Choose the smaller picture before chasing lumens, and remember that a bed sheet reflects far less than a painted wall."
+      "explanation": "A camp sheet is dark, so a stated figure matters. The Magcubic prints 200 ANSI, the XENPONAD claims 260 ANSI with no certificate, and the MC400 prints 150 ISO, while the BIGASUO and Lumina Go state nothing. A figure of 150 to 260 holds a 50 to 60 inch picture at dusk and fails once a lantern sits near the screen. Choose the smaller picture before chasing lumens, and remember that a bed sheet reflects far less than a painted wall. The Magcubic's 200 ANSI at 0.88 pounds is the best stated light per pound, and the MC400's 150 ISO at 1.79 pounds shows what a bank route costs in light."
     },
     {
       "criterion": "Stand reach on uneven ground",
-      "explanation": "No campsite has a perfect table, so the stand is the camp feature that gets used most. The WiMiUS Lumina Go turns 270 degrees, the Magcubic and BIGASUO 180, and the MC400 only 90, with the XENPONAD relying on four point correction of plus or minus 50 degrees. A tall stand or tripod mount means the picture lands on the tent wall without a pile of books under the unit, which is the difference between a ten second setup and a ten minute one in fading light."
+      "explanation": "No campsite has a perfect table, so the stand is the camp feature that gets used most. The WiMiUS Lumina Go turns 270 degrees, the Magcubic and BIGASUO 180, and the MC400 only 90, with the XENPONAD relying on four point correction of plus or minus 50 degrees. A tall stand or tripod mount means the picture lands on the tent wall without a pile of books under the unit, which is the difference between a ten second setup and a ten minute one in fading light. The Lumina Go's 270 degree stand is the standout here, since it reaches a tent roof from the floor without a mount."
     },
     {
       "criterion": "Resolution and what a sheet hides",
-      "explanation": "The MC400 and the Magcubic are native 720p, and the others state no native figure at all. On a tent wall or a bed sheet the weave blurs fine detail anyway, so the resolution gap is smaller outdoors than in a lounge. What it does change is subtitles and menus, which soften first, so a film with clear dialogue suits the Magcubic and the MC400 better than a menu heavy streaming interface. A 4K or 1080p support label describes decoding, not output, on every unit here."
+      "explanation": "The MC400 and the Magcubic are native 720p, and the others state no native figure at all. On a tent wall or a bed sheet the weave blurs fine detail anyway, so the resolution gap is smaller outdoors than in a lounge. What it does change is subtitles and menus, which soften first, so a film with clear dialogue suits the Magcubic and the MC400 better than a menu heavy streaming interface. A 4K or 1080p support label describes decoding, not output, on every unit here. If subtitles matter, none of the five states native 1080p, so choose films with clear dialogue whichever unit you pick."
     },
     {
       "criterion": "Platform at a campsite",
-      "explanation": "The BIGASUO runs Roku TV, which needs an account and a connection, while the Lumina Go and XENPONAD run app stores and the MC400 supports casting and USB. At a remote site the connection is the limit, so a licensed platform is a bonus at home and a risk in the field. Carry a phone hotspot or load files on a drive, and activate every account before you leave the house, because the BIGASUO and every other app based unit becomes a plain screen the moment the signal drops."
+      "explanation": "The BIGASUO runs Roku TV, which needs an account and a connection, while the Lumina Go and XENPONAD run app stores and the MC400 supports casting and USB. At a remote site the connection is the limit, so a licensed platform is a bonus at home and a risk in the field. Carry a phone hotspot or load files on a drive, and activate every account before you leave the house, because the BIGASUO and every other app based unit becomes a plain screen the moment the signal drops. The BIGASUO's Roku is the only licensed platform of the five, and its value depends entirely on whether the pitch has signal."
     }
   ],
   "howWeEvaluated": [
@@ -574,7 +574,7 @@
     },
     {
       "spec": "4 point keystone",
-      "meaning": "The XENPONAD lets you pull each corner into line, which helps on a tilted camp surface. It is a manual route to a straight picture.",
+      "meaning": "Pull each XENPONAD corner into line by hand and a sloping pitch stops mattering. It is a manual route to a straight picture.",
       "watchFor": "Digital correction costs pixels, and more so on a small panel."
     },
     {
@@ -607,7 +607,7 @@
     {
       "task": "Check the power lead",
       "interval": "Every few trips",
-      "why": "The BIGASUO's cable is coiled and pulled in a bag, and a worn plug is the commonest way a mains unit strands you."
+      "why": "The BIGASUO's cable is coiled and pulled in a bag, and a frayed plug is how a mains unit strands you."
     },
     {
       "task": "Update accounts at home",
@@ -622,7 +622,7 @@
     },
     {
       "q": "How long will a power bank run the MC400?",
-      "a": "Divide the bank's rated watt hours by the 40 watts the MC400 draws, then allow for conversion losses, so a bank twice the size runs it roughly twice as long. The projector also requires a bank that supplies 65 watts or more, and one under that cannot run it at all. LYNCAST publishes no battery runtime, so this arithmetic is the honest route, and I would treat the result as a ceiling rather than a promise on a cold night."
+      "a": "Divide the bank's rated watt hours by the 40 watts the MC400 draws, then allow for conversion losses, so a bank twice the size runs it roughly twice as long. The projector also requires a bank that supplies 65 watts or more, and one under that cannot run it at all. LYNCAST publishes no battery runtime, so this arithmetic is the honest route, and I would treat the result as a ceiling rather than a promise on a cold night. A bank of 65 watts or more is the entry ticket, and a larger one buys a longer film in proportion."
     },
     {
       "q": "Is 720p acceptable for a tent screen?",
@@ -630,11 +630,11 @@
     },
     {
       "q": "Which unit is lightest?",
-      "a": "The XENPONAD at 0.62 pounds, then the Magcubic at 0.88, the Lumina Go at 0.96, the BIGASUO at 1 pound and the MC400 at 1.79. The lightest are mains units with no stated bank input, so the MC400 is heavier but the only one that is plain about a field route. Add your bank's weight to the MC400 before comparing carry loads, since a bank of that size can weigh as much as the projector itself."
+      "a": "The XENPONAD at 0.62 pounds, then the Magcubic at 0.88, the Lumina Go at 0.96, the BIGASUO at 1 pound and the MC400 at 1.79. The lightest are mains units with no stated bank input, so the MC400 is heavier but the only one that is plain about a field route. Add your bank's weight to the MC400 before comparing carry loads, since a bank of that size can weigh as much as the projector itself. Pick the XENPONAD for weight and the MC400 for a field, since nothing else here gives both."
     },
     {
       "q": "Can I use Netflix without a signal?",
-      "a": "No. The BIGASUO's Roku platform and the Lumina Go's app store need an internet connection to stream, and Roku needs an account first. A phone hotspot is the usual fix, and a USB drive of films is the backup the MC400 supports. Do the activation at home, because a field is the worst place to learn the sign in fails, and a drive of films costs less than a wasted evening."
+      "a": "No. The BIGASUO's Roku platform and the Lumina Go's app store need an internet connection to stream, and Roku needs an account first. A phone hotspot is the usual fix, and a USB drive of films is the backup the MC400 supports. Do the activation at home, because a field is the worst place to learn the sign in fails, and a drive of films costs less than a wasted evening. If your pitch has a hookup, the BIGASUO's Roku and one pound weight make it the easy choice."
     },
     {
       "q": "Will the brightness hold at dusk?",

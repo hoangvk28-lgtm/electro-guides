@@ -65,7 +65,7 @@
         "States 55W operating draw and a 65W minimum bank, so power planning is concrete",
         "Native 1080p at a stated 200 ISO lumens gives a respectable dusk picture",
         "0.8:1 throw puts a 100 inch image only 1.4 metres away in a cramped camp",
-        "Auto focus and auto keystone settle the image after every move"
+        "Auto focus and auto keystone correct the image after every move"
       ],
       "cons": [
         "Banks under 65W cannot run it at all, so a phone bank is not enough",

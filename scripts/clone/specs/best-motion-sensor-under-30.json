@@ -1,0 +1,769 @@
+{
+  "guideSlug": "best-motion-sensor-under-30",
+  "categorySlug": "smart-home",
+  "mainKeyword": "motion sensor under $30",
+  "guideTitle": "Best Motion Sensors Under $30 (2026)",
+  "metaTitle": "Best Motion Sensors Under $30",
+  "metaDescription": "Six motion sensors under $30 compared by protocol and total cost, counting the hub that a Zigbee sensor needs and a WiFi or driveway sensor does not.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "The sticker price of a motion sensor under thirty dollars is the smallest part of what it costs. A sensor that speaks Zigbee needs a hub, a sensor that speaks Bluetooth needs a gateway, a WiFi sensor needs a cloud account and a driveway alarm needs a receiver, and in each case something else must exist before the sensor does anything useful. Count that something, and the cheapest sensor on the shelf is often the dearest on the desk.",
+    "That makes the protocol the real decision at this cap. Zigbee gives the longest battery life and local operation, and it is only cheap if you already own a hub. WiFi needs no hub and runs for months where Zigbee runs for years. Bluetooth sits between the two, and a driveway alarm sits outside the whole argument with its own chime. The right choice depends on what you already own and what the sensor must do.",
+    "This page ranks six sensors under the cap on total cost of ownership. For each one we say what must be bought alongside it, what the protocol buys and costs, and what happens when the internet or the account goes away. Radar appears at this cap for the first time, in one pick, and we say what it adds and what it demands."
+  ],
+  "expertTake": "Add up the whole system, not the sensor. A cheap Zigbee sensor is only cheap if a hub is already on the shelf, and a WiFi sensor is only convenient if you accept battery changes and a cloud account. Decide the protocol from what you own, then the detection method from the problem. Ignore any battery claim that names no condition, and treat a pet friendly label as decoration.",
+  "products": [
+    {
+      "asin": "B08RRRWK6B",
+      "badge": "Best if you own an Echo",
+      "name": "THIRDREALITY Zigbee Motion Sensor, Pet Friendly, 20 ft",
+      "specs": [
+        "Zigbee, hub required",
+        "Up to 20 ft",
+        "2 AAA, about 2 years",
+        "Echo with Zigbee works as hub",
+        "Many hubs listed"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, up to 20 feet (6 metres)"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee, hub required"
+        },
+        {
+          "label": "Hubs",
+          "value": "Echo with built in Zigbee, Home Assistant, SmartThings, Aeotec, Hubitat, Homey"
+        },
+        {
+          "label": "Battery",
+          "value": "2 AAA cells, about 2 years in typical use"
+        },
+        {
+          "label": "Updates",
+          "value": "OTA firmware through the Smart Bridge MZ1"
+        },
+        {
+          "label": "Pet handling",
+          "value": "Labelled pet friendly; no weight limit printed"
+        },
+        {
+          "label": "Placement",
+          "value": "Indoor only"
+        },
+        {
+          "label": "Weight",
+          "value": "0.11 pounds"
+        }
+      ],
+      "description": "THIRDREALITY is the cheapest route into Zigbee if you already own an Echo with a Zigbee radio, because the Echo is the hub and nothing else needs buying. The hub list is the longest in the lineup, with Echo devices, Home Assistant, SmartThings, Aeotec, Hubitat and Homey all named. That single fact decides the total cost for a household that owns an Echo.\n\nIt detects up to 20 feet and runs on two AAA cells for about two years in typical use, and AAA cells are the easiest batteries to replace here. Firmware can be updated over the air through the brand's own bridge, and the pet friendly label has nothing behind it, so aim above the animal.\n\nIt is indoor only and prints no angle. For a household with an Echo and a mild budget, it is the lowest cost of ownership at the cap, and for a household with no Zigbee hub the picture changes. If you must buy a hub, the total rises and a WiFi sensor looks better. Count the Echo before you count the sensor. A household with no hub should price the system, not the puck.",
+      "bestFor": "A household with an Echo that has a Zigbee radio and wants the lowest total cost.",
+      "pros": [
+        "An Echo with a Zigbee radio can act as the hub, so nothing else is bought",
+        "The longest hub list here, including Home Assistant and SmartThings",
+        "Two AAA cells are easy to replace and last about two years",
+        "Over the air updates arrive through the brand's own bridge"
+      ],
+      "cons": [
+        "Needs a Zigbee hub, which is the real cost if you have no Echo",
+        "Pet friendly is a label with no weight limit or mechanism behind it",
+        "No detection angle is printed, and it is indoor use only"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B08RRRWK6B?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/11AkY5LFv-L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DPFYYMKB",
+      "badge": "Best low cost with lux",
+      "name": "Haozee Zigbee PIR Motion Sensor with Illumination",
+      "specs": [
+        "PIR plus lux",
+        "Zigbee, hub required",
+        "Home Assistant, Zigbee2MQTT",
+        "Detection history in app",
+        "Battery powered"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR motion plus illuminance"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee, hub required"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Home Assistant, Zigbee2MQTT, SmartThings, Hubitat"
+        },
+        {
+          "label": "Pet handling",
+          "value": "Detects people and animals; no pet immunity"
+        },
+        {
+          "label": "Features",
+          "value": "Detection history on the phone, scenes with other devices"
+        },
+        {
+          "label": "Detection range and angle",
+          "value": "Not published"
+        },
+        {
+          "label": "Battery",
+          "value": "Battery powered; life not published"
+        },
+        {
+          "label": "Weight",
+          "value": "0.07 pounds"
+        }
+      ],
+      "description": "Haozee is among the cheapest sensors under the cap that adds a light level to motion, and it is open about detecting animals as well as people. For a Home Assistant or Hubitat household with a hub on the shelf, that makes it a very low cost way to automate a lamp. It lists Zigbee2MQTT, which tells you who it is aimed at.\n\nThe omissions are the cost. No detection range, no angle and no battery life are published, so you cannot plan the field and you cannot plan the upkeep. A sensor whose field you cannot read must be placed by trial, and detection history on the phone helps you trace an odd trigger.\n\nThe hub is the cost that matters. A Zigbee hub or gateway is required, and if you do not own one, the total jumps. At 0.07 pounds it hides easily. For someone already running Zigbee who wants a spare lux and motion sensor, it is a fair buy, and for a first purchase the Centralite below documents itself better.",
+      "bestFor": "A Home Assistant household with a hub that wants a cheap lux and motion sensor.",
+      "pros": [
+        "Combines motion and illuminance at one of the lowest prices here",
+        "Names Home Assistant and Zigbee2MQTT, which suits a tinkering household",
+        "Shows detection history on the phone for tracing odd triggers",
+        "Small and light at 0.07 pounds, so it hides neatly on a frame"
+      ],
+      "cons": [
+        "No range, angle or battery life is published, so placement is guesswork",
+        "Detects animals as well as people, so a pet will trigger it",
+        "Needs a Zigbee hub, which raises the total if you do not own one"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0DPFYYMKB?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31-CFdUpGeL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GT4YVDV3",
+      "badge": "Best documented Zigbee",
+      "name": "Centralite Zigbee 3.0 Motion Sensor, USB-C Rechargeable",
+      "specs": [
+        "Zigbee 3.0 certified",
+        "USB-C rechargeable 500 mAh",
+        "110 degrees, 19 to 26 ft",
+        "Ezlo, Home Assistant, Hubitat, SmartThings",
+        "Detects people and animals"
+      ],
+      "specList": [
+        {
+          "label": "Protocol",
+          "value": "Zigbee 3.0, stated as certified"
+        },
+        {
+          "label": "Hubs tested",
+          "value": "Home Assistant, SmartThings, Hubitat, Ezlo Plus (recommended)"
+        },
+        {
+          "label": "Battery",
+          "value": "Built in 3.7V 500 mAh rechargeable, charged by USB-C"
+        },
+        {
+          "label": "Detection",
+          "value": "PIR, 110 degree angle, 19 to 26 feet"
+        },
+        {
+          "label": "Pet handling",
+          "value": "Detects people and animals; no pet immunity"
+        },
+        {
+          "label": "Mounting",
+          "value": "2 screws and anchors, or a foam tape disk"
+        },
+        {
+          "label": "Hub",
+          "value": "Zigbee hub or gateway required, sold separately"
+        },
+        {
+          "label": "Weight",
+          "value": "0.11 pounds"
+        }
+      ],
+      "description": "Centralite is the Zigbee sensor that documents itself best at this cap, with a 110 degree angle and a 19 to 26 foot range printed together, a Zigbee 3.0 certification and four tested platforms. For a buyer who wants to know before buying, it is the most informative page in the lineup. It also adds a rechargeable cell, so no disposable batteries are needed.\n\nThe rechargeable battery is a trade: you never buy a cell, and you do charge the sensor over USB-C on a schedule the maker does not print. The cost in total ownership is the hub, which is required and sold separately, with the Ezlo Plus recommended for easy setup. It detects people and animals, with no pet immunity.\n\nIf you already own a hub, it is a sensible and well specified purchase, and if you do not, the hub is the line that decides your budget. Home Assistant, SmartThings and Hubitat users are covered, which means you are not locked in. Compared with the cheaper Zigbee picks, you pay for the documentation.",
+      "bestFor": "A Zigbee household that wants a documented, rechargeable sensor and owns a supported hub.",
+      "pros": [
+        "Prints a 110 degree angle and a 19 to 26 foot range together",
+        "Names four tested hub platforms, so the hub question is answered",
+        "A USB-C rechargeable cell avoids buying disposable batteries",
+        "States Zigbee 3.0 certification, which signals standard behaviour"
+      ],
+      "cons": [
+        "A built in battery must be recharged on a schedule the maker does not print",
+        "Detects people and animals alike, so pets will trigger it",
+        "Needs a Zigbee hub or gateway, which is sold separately"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0GT4YVDV3?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21Un0ogdQ5L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CLY75LMK",
+      "badge": "Best no hub WiFi",
+      "name": "Zecamin WiFi Motion Sensor, Smart Life and Tuya, 128 Degrees",
+      "specs": [
+        "WiFi, no hub",
+        "128 degrees, 6 m",
+        "Smart Life and Tuya apps",
+        "Works with Alexa",
+        "Push alerts"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, 128 degree range, 6 metre distance"
+        },
+        {
+          "label": "Connection",
+          "value": "WiFi, no hub"
+        },
+        {
+          "label": "Apps",
+          "value": "Smart Life and Tuya Smart"
+        },
+        {
+          "label": "Voice",
+          "value": "Alexa routines through the Alexa app"
+        },
+        {
+          "label": "Automation",
+          "value": "Turns smart lights and plugs on and off through the app"
+        },
+        {
+          "label": "Cloud",
+          "value": "Requires an app account"
+        },
+        {
+          "label": "Battery",
+          "value": "Not published"
+        },
+        {
+          "label": "Weight",
+          "value": "0.09 pounds"
+        }
+      ],
+      "description": "Zecamin is the sensor for a buyer who wants the total to stay at the sticker price, because it joins your WiFi and needs no hub at all. It prints a 128 degree angle and a 6 metre distance together, pushes alerts through the Smart Life or Tuya app and links to Alexa for routines. For a renter, the absence of a hub is the whole attraction.\n\nWhat it asks in return is less obvious. A WiFi sensor keeps more of its radio awake, so battery life is months where Zigbee's is years, and Zecamin prints no figure. It also depends on a cloud account, so an outage silences it, and a change to the account's terms could change what it does.\n\nNo pet claim is made. It is slim at 0.09 pounds and easy to hide. For a bedroom or an entry on a small budget with nothing else to buy, it has the lowest total here, and for a hall that fires dozens of times a day, the batteries will be a recurring chore.",
+      "bestFor": "A renter with no hub who wants the total cost to stay at the price of the sensor.",
+      "pros": [
+        "Needs no hub at all, so the whole system is a single purchase",
+        "Prints a 128 degree angle and a 6 metre distance together",
+        "Alexa routines can turn on lights when motion is detected",
+        "Slim at 0.09 pounds, so it hides easily on a shelf or a frame"
+      ],
+      "cons": [
+        "No battery life is printed, and WiFi sensors usually quote months",
+        "Depends on a cloud account, so an internet outage silences it",
+        "No pet claim is made, so aim above the animal is the only defence"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0CLY75LMK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/415nPA3sJaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FSRJT4KW",
+      "badge": "Best first radar",
+      "name": "SwitchBot Smart mmWave Radar Motion Sensor, Bluetooth Presence",
+      "specs": [
+        "mmWave plus PIR plus light",
+        "Up to 2 years on a charge",
+        "120 degrees, 8 m moving, 5 m still",
+        "Bluetooth",
+        "Magnetic base"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "mmWave radar with PIR and light sensing, detects chest movement of a still person"
+        },
+        {
+          "label": "Field",
+          "value": "120 degrees, 8 m for moving humans, 5 m for stationary humans"
+        },
+        {
+          "label": "Battery",
+          "value": "Up to 2 years on a single charge"
+        },
+        {
+          "label": "Protocol",
+          "value": "Bluetooth; Apple Home via a SwitchBot Matter Hub"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Home Assistant, Alexa, Google Home"
+        },
+        {
+          "label": "AI",
+          "value": "One click self learning filters fans and air conditioners"
+        },
+        {
+          "label": "Mounting",
+          "value": "Magnetic base, flat, wall mounted, adjustable angle"
+        },
+        {
+          "label": "Hub",
+          "value": "A SwitchBot hub or nearby brand device relays the link"
+        }
+      ],
+      "description": "SwitchBot is where radar first appears at this cap, and it is the pick that holds a light on for a person who has stopped moving. It combines mmWave radar, PIR and a light sensor, and it prints separate ranges for moving people, 8 metres, and still ones, 5 metres. That is the correct way to state a radar's reach.\n\nThe cost of radar shows up in two places. The battery is rated up to two years on a single charge, a figure with no printed condition, and the sensor is Bluetooth, so it needs a SwitchBot hub or another of the brand's devices nearby to relay. Apple Home reaches it through a SwitchBot Matter Hub, which is a further purchase.\n\nOne click AI learning filters fans and air conditioners, and a rotating magnetic base aims the field away from a pet's route. For a bathroom or a study where PIR sensors keep turning the light off, it is the solution, with a hub attached. For a hallway that people just walk through, a plain PIR sensor is cheaper to own.",
+      "bestFor": "A bathroom or study where lights go out on someone sitting still, near a SwitchBot hub.",
+      "pros": [
+        "Radar holds a still person, which a PIR sensor loses after a pause",
+        "Prints 8 m for moving and 5 m for still targets, the correct way to quote",
+        "Combines mmWave, PIR and light, so lamps respond only in the dark",
+        "A rotating magnetic base aims the field away from a pet's route"
+      ],
+      "cons": [
+        "Bluetooth needs a nearby SwitchBot hub or device, which adds to the total",
+        "The condition behind the two year battery claim is not printed",
+        "Apple Home needs the SwitchBot Matter Hub, an extra purchase"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FSRJT4KW?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41S9ogbb31L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07Q2Y1BTQ",
+      "badge": "Best self contained alarm",
+      "name": "1byone Driveway Alarm, 1 Receiver and 2 Sensors, 1000 ft",
+      "specs": [
+        "Driveway alarm, own receiver",
+        "24 ft detection",
+        "1000 ft link",
+        "Weatherproof",
+        "Expands to 5 sensors"
+      ],
+      "specList": [
+        {
+          "label": "Class",
+          "value": "Driveway alarm with receiver, not a hub sensor"
+        },
+        {
+          "label": "Detection",
+          "value": "People, vehicles and large animals within 24 feet of the sensor"
+        },
+        {
+          "label": "Wireless link",
+          "value": "Up to 1000 feet from sensor to receiver"
+        },
+        {
+          "label": "Alerts",
+          "value": "Sound, LED flash, or both; doorbell or alarm mode"
+        },
+        {
+          "label": "Power",
+          "value": "Sensor 3 x AAA, receiver 3 x C or an adapter, not included"
+        },
+        {
+          "label": "Expansion",
+          "value": "Up to 5 sensors per receiver"
+        },
+        {
+          "label": "Weather",
+          "value": "Described as weatherproof, no IP rating printed"
+        },
+        {
+          "label": "Hub",
+          "value": "None, no app, no account"
+        }
+      ],
+      "description": "1byone sits outside the protocol argument entirely, which is why it has the clearest total cost on the page. A receiver and two sensors work together with no hub, no app and no account, and the only extras are batteries, which are not included. For someone who wants a bell in the kitchen when a car comes up the drive, that is the whole system.\n\nIt detects people, vehicles and large animals within 24 feet of each sensor and links up to 1000 feet to the receiver. You can choose sound, an LED flash or both, and it works as a doorbell or an alarm. Each receiver pairs with up to five sensors. The sensor takes three AAA cells and the receiver three C cells or an adapter.\n\nIt cannot switch a light or message a phone, so it is not a replacement for a smart sensor. It is described as weatherproof with no rating printed. For a driveway, a gate or a shed, it is the cheapest total at the cap, and for a hallway automation it is the wrong tool.",
+      "bestFor": "A driveway or gate where a chime in the house is all that is wanted, with no hub or account.",
+      "pros": [
+        "A receiver and two sensors work with no hub, app or account",
+        "A stated 1000 foot link reaches from a shed to a far bedroom",
+        "Sound, LED flash or both can be chosen for each alert you need",
+        "Pairs with up to five sensors per receiver for a larger property"
+      ],
+      "cons": [
+        "A standalone alarm that cannot switch lights or message a phone",
+        "Batteries for both the sensor and the receiver are left out of the box",
+        "Weatherproof is a description, with no IP rating or temperature range printed"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B07Q2Y1BTQ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31iRhbiPg8L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The hub, counted as part of the price",
+      "explanation": "THIRDREALITY, Haozee and Centralite all need a Zigbee hub, and SwitchBot needs a hub or a nearby brand device to relay Bluetooth. Zecamin and 1byone need none. A hub often costs more than the sensor, so a buyer with no hub should compare the total, not the sticker. A second sensor on the same hub then costs far less than the first. An Echo with a Zigbee radio can serve as the hub for THIRDREALITY, which changes the arithmetic for any household that already owns one."
+    },
+    {
+      "criterion": "Zigbee years against WiFi months",
+      "explanation": "Zigbee sensors sleep between reports and quote years, as THIRDREALITY does with about two on AAA cells. WiFi sensors such as Zecamin keep more of the radio awake, print no figure and should be assumed to run for months. Bluetooth sits between, and SwitchBot states up to two years for a radar on a charge. A year is realistic for Zigbee and a stretch for WiFi, and a busy hallway shortens both."
+    },
+    {
+      "criterion": "PIR, radar or hybrid at the cap",
+      "explanation": "Five of the six are PIR, which reads heat crossing zones and loses a person who sits still. SwitchBot's mmWave adds a radar, which holds that person and draws more power. Radar first appears at this cap in one pick, and a hybrid is usually above it. A hybrid wakes its radar with a cheap infrared element, which saves power, and none is sold under the cap here. If lights going out on a reader is your complaint, SwitchBot is the answer, and otherwise PIR is cheaper to own, with a smaller power draw and fewer false triggers."
+    },
+    {
+      "criterion": "Cloud and local operation",
+      "explanation": "Zecamin needs an app account, and an outage or a change in terms can silence it. THIRDREALITY, Haozee and Centralite run locally on their hub, and 1byone needs nothing at all. Local operation is the quiet advantage of Zigbee, and a sensor that works when the internet drops is worth a little more than one that does not. For a night light, that difference is the whole reliability story."
+    },
+    {
+      "criterion": "Published detection figures",
+      "explanation": "Centralite prints 110 degrees and 19 to 26 feet, Zecamin prints 128 degrees and 6 metres, SwitchBot prints 120 degrees with 8 and 5 metres, 1byone prints 24 feet, THIRDREALITY prints 20 feet, and Haozee prints none. A sensor with a printed field is easier to place and cheaper to be wrong about. A wrong placement costs an evening, and a missing figure guarantees one."
+    },
+    {
+      "criterion": "Pet handling",
+      "explanation": "Centralite and Haozee say they detect people and animals, THIRDREALITY labels itself pet friendly with nothing behind it, and the other three say nothing. None prints a weight limit. A pet owner should treat every label as decoration and rely on height and aim. Mount the sensor above the animal's back, and test with the animal before you rely on it."
+    },
+    {
+      "criterion": "What breaks in year three",
+      "explanation": "A cheap sensor rarely dies outright. A coin or AAA cell runs out, a rechargeable one stops holding charge, a cloud account such as Zecamin's changes its terms, or a hub update drops a feature. Centralite's built in 500 mAh cell will wear before an AAA pair would, and a driveway alarm such as 1byone has little to update at all. Plan for year three, and favour a local hub if you intend to keep the sensor 3 years or more."
+    },
+    {
+      "criterion": "Mounting and reach",
+      "explanation": "Centralite mounts with screws or foam tape, SwitchBot sits on a magnetic base that rotates, THIRDREALITY and Haozee stand on a shelf or a frame, Zecamin sticks flat, and 1byone fixes to posts or walls. A sensor you can aim is a sensor you can tune around a pet or a window. Put a PIR sensor at one end of a hall and not on the side wall, and never in direct sun."
+    },
+    {
+      "criterion": "Presence, motion and what the room needs",
+      "explanation": "A hallway wants motion, a bathroom wants presence, and a driveway wants a chime. THIRDREALITY, Haozee, Centralite and Zecamin report motion through PIR, SwitchBot reports presence through radar, and 1byone chimes for vehicles and large animals within 24 feet. Matching the technology to the room is cheaper than buying the dearest sensor and fighting its limits. A bathroom with a PIR sensor is the commonest regret on this page."
+    },
+    {
+      "criterion": "Alerts and who sees them",
+      "explanation": "Zecamin pushes alerts through the Smart Life or Tuya app, SwitchBot reports through its app and hub, Centralite and Haozee alert through whichever hub app you run, and 1byone chimes only in the house. A phone alert is useful when you are away, and a chime is useful when you are home. If you want both, you need a sensor on a hub, and the driveway alarm cannot provide the first at all."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Total cost before sticker price",
+      "description": "We sorted the six by what each needs to work at all: a Zigbee hub, a nearby relay, a cloud account or nothing. Zecamin and 1byone need no hub, and the other four do. That sort mattered more than the order of the shelf prices, and it moved Zecamin up and Centralite down relative to the sticker."
+    },
+    {
+      "title": "Protocol against promise",
+      "description": "We read each runtime claim against what its protocol can deliver. Zigbee claims of years are plausible, Bluetooth and WiFi claims of months are honest, and a radar claim of two years is notable. A claim out of line with the protocol was discounted, though none of the six was wildly off."
+    },
+    {
+      "title": "The cap treated as a ceiling",
+      "description": "Every pick sits at or under $30 in the data we used, and that is a ceiling and not a quote. SwitchBot and THIRDREALITY sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra."
+    },
+    {
+      "title": "Local operation read as value",
+      "description": "We counted local operation as a feature. A sensor that works through an internet outage ranked above one that depends on an account. Zecamin sat lower for that reason alone, despite needing no hub."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is editorial, combining what the team found with what each maker states about protocol, field, battery and what the sensor needs. It is not a lab result and nobody metered these sensors. A pick that printed its limits ranked above one that hid them, and a standalone alarm was judged as an alarm and not as a smart sensor."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what you already own",
+      "intro": "A shelf survey beats any comparison table, because the hub you own removes most of the lineup.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "An Echo with a Zigbee radio",
+            "A sensor that uses it as the hub",
+            "THIRDREALITY Zigbee Motion Sensor"
+          ],
+          [
+            "A Home Assistant or Hubitat hub",
+            "A documented field and lux",
+            "Centralite Zigbee 3.0 Motion Sensor"
+          ],
+          [
+            "No hub and a renter's lease",
+            "WiFi with a printed field",
+            "Zecamin WiFi Motion Sensor"
+          ],
+          [
+            "Lights going out on someone sitting still",
+            "Radar presence",
+            "SwitchBot mmWave Radar Sensor"
+          ],
+          [
+            "A driveway or gate",
+            "A chime with no hub or account",
+            "1byone Driveway Alarm"
+          ]
+        ]
+      },
+      "note": "Haozee is the pick for a Zigbee household that wants a cheap spare with a lux reading."
+    },
+    {
+      "subheading": "Match the extra purchase to the sensor",
+      "intro": "Every sensor here has something you must also own, and naming it avoids a returned box.",
+      "table": {
+        "headers": [
+          "What you must also have",
+          "Why it is needed",
+          "The pick it applies to"
+        ],
+        "rows": [
+          [
+            "A Zigbee hub or an Echo",
+            "The sensor talks Zigbee only",
+            "THIRDREALITY Zigbee Motion Sensor"
+          ],
+          [
+            "A supported Zigbee hub",
+            "Home Assistant, SmartThings or Hubitat",
+            "Centralite Zigbee 3.0 Motion Sensor"
+          ],
+          [
+            "A SwitchBot hub or device",
+            "Bluetooth needs a relay",
+            "SwitchBot mmWave Radar Sensor"
+          ],
+          [
+            "Nothing but batteries",
+            "The receiver is in the box",
+            "1byone Driveway Alarm"
+          ]
+        ]
+      },
+      "note": "Zecamin needs your WiFi and a Smart Life account, and nothing else, which is why it has the lowest add on cost."
+    },
+    {
+      "subheading": "When radar earns its extra",
+      "intro": "Radar appears once in this lineup, and it is worth it only in specific rooms.",
+      "cards": [
+        {
+          "label": "Bathroom or study",
+          "text": "SwitchBot holds a still person, so the lights stay on while you read or soak."
+        },
+        {
+          "label": "Hallway",
+          "text": "A PIR sensor such as THIRDREALITY is cheaper to own where nobody lingers."
+        },
+        {
+          "label": "Pets",
+          "text": "Radar reports a moving cat, so SwitchBot's rotating base is the tool for aiming away."
+        },
+        {
+          "label": "Power",
+          "text": "SwitchBot's two year claim is for a charge, and the condition is not printed."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper sensor saves money in specific places, and each shows up in use.",
+      "cards": [
+        {
+          "label": "Published figures",
+          "text": "Haozee prints no field or battery, where Centralite prints both field figures."
+        },
+        {
+          "label": "Presence",
+          "text": "Five of the six lose a still person, which SwitchBot holds."
+        },
+        {
+          "label": "Local running",
+          "text": "Zecamin depends on a cloud account, where the Zigbee picks run at home."
+        },
+        {
+          "label": "Smart features",
+          "text": "1byone cannot switch a light, which THIRDREALITY can through an Echo."
+        }
+      ]
+    },
+    {
+      "subheading": "Power and upkeep, side by side",
+      "intro": "How each sensor is powered decides the chores you take on, and the lineup splits four ways.",
+      "cards": [
+        {
+          "label": "AAA cells",
+          "text": "THIRDREALITY uses two AAA cells, which are easy to replace and last about two years."
+        },
+        {
+          "label": "Rechargeable",
+          "text": "Centralite and SwitchBot charge, which removes disposable cells and adds a recharge habit."
+        },
+        {
+          "label": "Unstated",
+          "text": "Haozee and Zecamin print no battery life, so a spare cell and a dated note are the plan."
+        },
+        {
+          "label": "Receiver and cells",
+          "text": "1byone needs three AAA in the sensor and three C in the receiver, which adds up over years."
+        }
+      ]
+    },
+    {
+      "subheading": "Which room, which sensor",
+      "intro": "The room decides the technology more than the price does, and the lineup maps onto four of them.",
+      "cards": [
+        {
+          "label": "Hallway",
+          "text": "THIRDREALITY or Centralite, because people cross a corridor and PIR reads crossing well."
+        },
+        {
+          "label": "Bathroom or study",
+          "text": "SwitchBot, because a still person is the case PIR loses."
+        },
+        {
+          "label": "Entry and gate",
+          "text": "1byone, because a chime in the house is all the job needs."
+        },
+        {
+          "label": "Bedroom",
+          "text": "Zecamin or Haozee, where a short field and a slow report rate suit a sleeping household."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Zigbee, hub required",
+      "meaning": "THIRDREALITY and Centralite need a coordinator, which an Echo with a Zigbee radio or a supported hub can be.",
+      "watchFor": "A Zigbee label on a sensor with no hub list."
+    },
+    {
+      "spec": "8 m moving, 5 m still",
+      "meaning": "SwitchBot prints a shorter range for stationary targets, which is the correct way to quote radar.",
+      "watchFor": "A single range quoted for radar."
+    },
+    {
+      "spec": "Zigbee 3.0 certified",
+      "meaning": "Centralite states certification, which means standard radio behaviour and not full support on every hub.",
+      "watchFor": "A certification claim with no tested hubs named."
+    },
+    {
+      "spec": "Smart Life and Tuya",
+      "meaning": "Zecamin runs on the Tuya cloud app, so alerts and routines depend on that account.",
+      "watchFor": "An app that is not available in your region."
+    },
+    {
+      "spec": "1000 foot link",
+      "meaning": "1byone states the sensor to receiver distance, which depends on terrain and walls.",
+      "watchFor": "A range quoted in open air only."
+    },
+    {
+      "spec": "USB-C rechargeable",
+      "meaning": "Centralite's built in cell charges by cable, with no stated charge interval.",
+      "watchFor": "A rechargeable sensor that gives no runtime."
+    },
+    {
+      "spec": "Ezlo Plus recommended",
+      "meaning": "Centralite names it as the hub for easy setup, alongside Home Assistant, SmartThings and Hubitat as tested platforms.",
+      "watchFor": "A recommended hub that costs more than the sensor."
+    },
+    {
+      "spec": "Echo with built in Zigbee",
+      "meaning": "THIRDREALITY lists several Echo models as hubs, so an owner may need no separate hub.",
+      "watchFor": "An Echo model without a Zigbee radio."
+    },
+    {
+      "spec": "Ezlo, Home Assistant, Hubitat, SmartThings",
+      "meaning": "Centralite names these four as tested platforms, so a buyer can match the sensor to a hub before ordering.",
+      "watchFor": "A tested platform list that omits your hub."
+    },
+    {
+      "spec": "Detection history",
+      "meaning": "Haozee shows past detections in its app, which helps trace an odd trigger to a time of day.",
+      "watchFor": "A history window too short to catch a nightly trigger."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Confirm the hub sees the sensor",
+      "interval": "Monthly",
+      "why": "THIRDREALITY and Haozee report through a Zigbee hub, and a sensor that dropped off looks like a quiet room."
+    },
+    {
+      "task": "Recharge on a schedule",
+      "interval": "Every few months",
+      "why": "Centralite's built in cell has no printed runtime, so a calendar reminder avoids a dead sensor."
+    },
+    {
+      "task": "Replace AAA cells",
+      "interval": "Around two years",
+      "why": "THIRDREALITY states about two years in typical use, and a busy hall may drain it sooner."
+    },
+    {
+      "task": "Test the chime",
+      "interval": "Every few months",
+      "why": "1byone gives no warning of a weak cell, and a walk past the sensor shows whether the receiver still rings."
+    },
+    {
+      "task": "Date every battery change",
+      "interval": "Whenever a cell is replaced",
+      "why": "THIRDREALITY states about two years and Centralite prints no runtime, so a dated note shows which room drains fastest."
+    },
+    {
+      "task": "Re-aim after furniture moves",
+      "interval": "After rearranging a room",
+      "why": "Centralite and THIRDREALITY are PIR, and a new wardrobe or curtain changes which zones they cross."
+    },
+    {
+      "task": "Walk the sensor field",
+      "interval": "At setup",
+      "why": "Centralite prints 110 degrees and 19 to 26 feet, and only a walk at normal pace and a walk at a crawl shows where a PIR sensor drops a person."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which is cheapest once the hub is counted?",
+      "a": "For a household with no hub, Zecamin or 1byone, which need none. For a household with an Echo that has a Zigbee radio, THIRDREALITY. For a Home Assistant home, Haozee or Centralite. The sticker price tells you little until the hub is added."
+    },
+    {
+      "q": "Is Zigbee better than WiFi for a motion sensor?",
+      "a": "For battery life and local running, yes. Zigbee sleeps between reports and quotes years, where WiFi sensors such as Zecamin quote months and need a cloud account. WiFi wins on needing no hub."
+    },
+    {
+      "q": "Do I need radar?",
+      "a": "Only if lights going out on a still person is your problem. SwitchBot's mmWave holds a still person and also reports a moving cat. Every other pick here is PIR."
+    },
+    {
+      "q": "What does a driveway alarm do differently?",
+      "a": "It chimes from its own receiver and reports to nothing else. 1byone needs no hub, app or account, and it cannot switch a light or message a phone."
+    },
+    {
+      "q": "Which would I buy first?",
+      "a": "With an Echo, THIRDREALITY. With a Home Assistant hub, Centralite. With no hub, Zecamin. For a driveway, 1byone. None states a firmware window."
+    },
+    {
+      "q": "Can I use two sensors on one hub cheaply?",
+      "a": "Yes, and that is where Zigbee pays back. The hub is bought once, and each extra THIRDREALITY or Haozee sensor adds only the cost of the puck. For WiFi, each extra Zecamin adds an account entry and a battery habit."
+    },
+    {
+      "q": "What would I check before ordering?",
+      "a": "I would check the hub list, the printed field and the battery condition. Centralite prints 110 degrees and 19 to 26 feet and names four tested platforms, and Haozee prints neither. For WiFi, check that the app is available where you live, and for a driveway, check the receiver is in range of the kitchen."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Motion Sensors Under $50",
+      "href": "/guide/best-motion-sensor-under-50"
+    },
+    {
+      "title": "Best Motion Sensors for Zigbee Networks",
+      "href": "/guide/best-motion-sensor-for-zigbee-networks"
+    },
+    {
+      "title": "Best Motion Sensors That Run on Batteries for a Year",
+      "href": "/guide/best-motion-sensor-that-runs-on-batteries-for-a-year"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/11AkY5LFv-L._SL500_.jpg"
+}

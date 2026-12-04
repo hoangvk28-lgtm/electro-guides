@@ -133,7 +133,7 @@
         "80 to 100 percent zoom shrinks the picture without moving the unit"
       ],
       "cons": [
-        "Manual focus means a hand at the lens after every single reposition",
+        "Manual focus needs the lens barrel turned after every single reposition",
         "Native 720p blurs subtitles on a ceiling image faster than 1080p units",
         "Bundled apps carry no stated licence, so a stick is the likely extra"
       ],
@@ -650,7 +650,7 @@
     {
       "spec": "Licensed streaming",
       "meaning": "The VoltSync states licensed Netflix, YouTube and Prime Video, so it works without sideloading. That is the clearest platform claim here.",
-      "watchFor": "Compatible with Netflix is not the same as licensed."
+      "watchFor": "The VoltSync says licensed, and compatible wording elsewhere does not mean the same."
     }
   ],
   "maintenance": [

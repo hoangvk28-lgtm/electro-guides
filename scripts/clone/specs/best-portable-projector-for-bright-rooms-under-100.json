@@ -264,7 +264,7 @@
       ],
       "cons": [
         "No brightness figure of any kind appears, leaving a lit room to chance",
-        "Manual focus means a hand at the lens after every reposition",
+        "Manual focus needs a turn of the lens barrel after every reposition",
         "A free Roku account and internet are needed before it works at all"
       ],
       "rank": 4,
@@ -384,11 +384,11 @@
           "value": "Not stated"
         }
       ],
-      "description": "The Pignynt is here because it is the clearest example of the claim this guide exists to warn about. It prints 3000 ANSI lumens, which is more than five times the ZDK's stated 550 and in a body no heavier than a small mirrorless camera, and no weight or throw is published to check it against. A number like that at this cap is a lamp count with ANSI written next to it, and I discount it.\n\nWhat holds up is the platform: Google TV with voice control, a claim of ten thousand apps, AI auto focus and auto keystone that settle the image on power up, and a built in stand. Bluetooth 5.0 is older than the 5.4 on the Magcubic units. No noise figure, native resolution or image size range is published.\n\nTreat it as a dark room Google TV projector and you will not be disappointed. Treat it as a bright room unit and you will be. It is the wrong buy for a lit lounge and a fine one for a reader who wants a recognised smart platform at the floor of the market and plans to draw the curtains. If you must test the claim, do it with a lamp on in the room and a small image, and keep the return window open for the first fortnight.",
+      "description": "The Pignynt is here because it is the clearest example of the claim this guide exists to warn about. It prints 3000 ANSI lumens, which is more than five times the ZDK's stated 550 and in a body no heavier than a small mirrorless camera, and no weight or throw is published to check it against. A number like that at this cap is a lamp count with ANSI written next to it, and I discount it.\n\nWhat holds up is the platform: Google TV with voice control, a claim of ten thousand apps, AI auto focus and auto keystone that settle the image on power up, and a built in stand. Bluetooth 5.0 is older than the 5.4 on the Magcubic units. No noise figure, native resolution or image size range is published.\n\nTreat it as a dark room Google TV projector and you will not be disappointed. Treat it as a bright room unit and you will be. It is the wrong buy for a lit lounge and a fine one for someone who wants a recognised smart platform at the floor of the market and plans to draw the curtains. If you must test the claim, do it with a lamp on in the room and a small image, and keep the return window open for the first fortnight.",
       "bestFor": "A dark room reader who wants a Google TV platform and auto setup and ignores the lumen figure.",
       "pros": [
         "Google TV with voice control is a recognised platform at the price floor",
-        "AI auto focus and auto keystone settle the picture on every power up",
+        "AI focus plus keystone give a square, sharp picture at each power up",
         "Built in rotating stand points it at a wall or a ceiling without a mount",
         "HDMI, USB and an audio port cover a console, a stick and wired sound"
       ],

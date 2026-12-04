@@ -1,0 +1,742 @@
+{
+  "guideSlug": "best-motion-sensor-under-50",
+  "categorySlug": "smart-home",
+  "mainKeyword": "motion sensor under $50",
+  "guideTitle": "Best Motion Sensors Under $50 (2026)",
+  "metaTitle": "Best Motion Sensors Under $50",
+  "metaDescription": "Six motion sensors under $50 ranked by how they detect, PIR against radar against hybrids, and what each one needs: power, a hub or a standalone alarm.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "At this budget you can buy any of the three detection technologies, and the choice between them matters more than the brand on the box. Passive infrared reads heat moving across zones, and it is cheap and runs for years on a small cell. Radar reads micro movement, including breathing, so it holds a person who sits still, and it costs more and draws more power. A hybrid uses infrared to wake a radar, and it is the arrangement that solves both problems.",
+    "The practical difference shows up in a living room. A PIR sensor turns the lights off on someone reading on a sofa, because they stopped crossing zones. A radar sensor keeps the light on and also reports a ceiling fan or a blowing curtain unless you configure zones. A hybrid keeps the light on and the battery alive, and it is the one that the cap is just beginning to reach. Radar generally needs constant power, so a battery radar deserves scrutiny.",
+    "This page ranks six sensors under the cap and says honestly which technology each one uses and what each one needs: a hub, a base station, a power point or nothing at all. Several are PIR sensors on different wireless links, one is a standalone alarm with its own receiver, and where a radar or hybrid option sits in the cheaper guides we point to it. Name the problem first, and the technology follows."
+  ],
+  "expertTake": "Start from the failure you are trying to avoid. If lights going out on a still person is the complaint, you need radar or a hybrid, and you should budget for power. If a hallway or a stair is the job, PIR is cheaper and lasts longer. Then check what each sensor needs to work at all, because a hub or a base station is a purchase decision and not a footnote. Ignore a pet friendly badge that names no weight or mechanism.",
+  "products": [
+    {
+      "asin": "B0FP6RVYDM",
+      "badge": "Best no hub PIR",
+      "name": "Ring Motion Detector, Pet Friendly Mode, 30 ft, Sidewalk",
+      "specs": [
+        "PIR, 90 degrees, 30 ft",
+        "Pets under 50 lbs setting",
+        "Amazon Sidewalk, no base station",
+        "Works when WiFi drops",
+        "Optional Pro Monitoring"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, 90 degree field of view, 30 foot range"
+        },
+        {
+          "label": "Pet handling",
+          "value": "Pet friendly mode to reduce alerts from pets under 50 lbs"
+        },
+        {
+          "label": "Connection",
+          "value": "Amazon Sidewalk, no base station; coverage may vary"
+        },
+        {
+          "label": "WiFi outage",
+          "value": "Stays connected through Sidewalk when WiFi drops"
+        },
+        {
+          "label": "Subscription",
+          "value": "24/7 Pro Monitoring needs a compatible Ring subscription, sold separately"
+        },
+        {
+          "label": "App",
+          "value": "Arm and disarm from the Ring app"
+        },
+        {
+          "label": "Battery",
+          "value": "Not published"
+        },
+        {
+          "label": "Weight",
+          "value": "0.25 pounds"
+        }
+      ],
+      "description": "Ring is the only PIR sensor here that states a pet weight, under 50 pounds, and the only one that needs neither a hub nor a base station. It connects over Amazon Sidewalk, which is a shared low power network, and it says it stays connected when your home WiFi drops. That is a different dependence from a Zigbee hub, and the maker is clear that coverage may vary by location.\n\nIt prints a 30 foot range and a 90 degree field of view together, which is how a room is planned. A pet friendly mode lets you tune it for animals under 50 pounds, though the mechanism is not described, so aim and height still matter. You arm and disarm it from the Ring app, and 24/7 professional monitoring is available with a compatible subscription sold separately.\n\nNo battery life is published, so the upkeep is a guess. A sensor that depends on a shared network is a bet on that network's coverage near your home, and a Zigbee sensor is a bet on your own hub. For a household already in the Ring app and wanting no new hub, it is the simplest purchase here.",
+      "bestFor": "A Ring household that wants a PIR sensor with a stated pet weight and no hub to buy.",
+      "pros": [
+        "States a pet setting for animals under 50 lbs, a real weight figure",
+        "Needs no base station or hub, so the sensor is the whole purchase",
+        "Prints a 30 foot range and a 90 degree angle together, a full pair",
+        "Stays connected over Sidewalk when home WiFi drops, per the maker"
+      ],
+      "cons": [
+        "Depends on Amazon Sidewalk coverage, which the maker says may vary",
+        "No battery life is published, so the upkeep schedule is a guess",
+        "Pro Monitoring needs a separate Ring subscription, sold on top"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0FP6RVYDM?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/11d9p7Vxw3L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BYH66C3S",
+      "badge": "Best stated battery condition",
+      "name": "TP-Link Tapo T100 Motion Sensor, Tapo Hub H100 Required",
+      "specs": [
+        "PIR, 120 degrees, 23 ft",
+        "3, 5 or 7 m settings",
+        "CR2450, up to 2 years",
+        "Sub-1G link",
+        "Hub sold separately"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, 120 degree angle, up to 23 feet (7 metres)"
+        },
+        {
+          "label": "Range settings",
+          "value": "3 m, 5 m or 7 m"
+        },
+        {
+          "label": "Protocol",
+          "value": "Sub-1G low power wireless to a Tapo Hub H100"
+        },
+        {
+          "label": "Hub",
+          "value": "H100 sold separately; up to 64 sensors; 90dB ringer"
+        },
+        {
+          "label": "Battery",
+          "value": "1 x CR2450, up to 2 years at fewer than 100 detections a day"
+        },
+        {
+          "label": "Mounting",
+          "value": "3M adhesive or magnetic base"
+        },
+        {
+          "label": "WiFi",
+          "value": "Hub needs secured 2.4GHz WiFi"
+        },
+        {
+          "label": "Weight",
+          "value": "0.07 pounds"
+        }
+      ],
+      "description": "TP-Link's Tapo T100 is the most completely specified PIR sensor on this page, and the only one that prints the condition behind its battery claim. It prints a 120 degree angle, a 23 foot range with 3, 5 and 7 metre settings, and a two year battery assuming fewer than 100 detections a day. Those figures let you plan a room and a battery change.\n\nThe hub is the cost. The Tapo Hub H100 is sold separately, connects up to 64 sensors, rings at 90dB and needs secured 2.4GHz WiFi, and the sensor talks to it over a sub-gigahertz link the maker says extends battery life. Inside the Tapo ecosystem the Smart Actions are neat, and outside it options narrow.\n\nIt is PIR, so a person sitting still stops registering and the hub's timeout decides what happens. For a hallway, a stair or a bedroom door, it is the sensor I would trust to behave as stated. For a living room where lights keep going out, a radar sensor would suit better, and SwitchBot's appears in the cheaper guides.",
+      "bestFor": "A hallway or bedroom door where a printed field and a checkable battery claim matter.",
+      "pros": [
+        "Prints angle, range and range settings, so a room can be planned",
+        "States the 100 detections a day condition behind its two year battery",
+        "A sub-1G link is said to extend battery life and coverage",
+        "Magnetic and adhesive mounting needs no tools or screws"
+      ],
+      "cons": [
+        "Needs the separate Tapo Hub H100 and secured 2.4GHz WiFi",
+        "PIR only, so a person standing still is reported as gone",
+        "Works best inside the Tapo ecosystem with fewer options outside"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0BYH66C3S?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21aWN+L3SCL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CLY75LMK",
+      "badge": "Best WiFi, no hub",
+      "name": "Zecamin WiFi Motion Sensor, Smart Life and Tuya, 128 Degrees",
+      "specs": [
+        "WiFi, no hub",
+        "128 degrees, 6 m",
+        "Smart Life and Tuya apps",
+        "Works with Alexa",
+        "Push alerts"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, 128 degree range, 6 metre distance"
+        },
+        {
+          "label": "Connection",
+          "value": "WiFi, no hub"
+        },
+        {
+          "label": "Apps",
+          "value": "Smart Life and Tuya Smart"
+        },
+        {
+          "label": "Voice",
+          "value": "Alexa routines through the Alexa app"
+        },
+        {
+          "label": "Automation",
+          "value": "Turns on smart lights and plugs through the app"
+        },
+        {
+          "label": "Battery",
+          "value": "Not published"
+        },
+        {
+          "label": "Pet handling",
+          "value": "Not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "0.09 pounds"
+        }
+      ],
+      "description": "Zecamin is the plainest way to a connected PIR sensor with no hub, and it prints both a 128 degree angle and a 6 metre distance. It joins your WiFi, pushes alerts through the Smart Life or Tuya app and links to Alexa for routines, so a light can come on when you come home. For a renter, the absence of a hub is the whole point.\n\nThe cost of WiFi is battery life, and Zecamin prints no figure at all. A WiFi sensor keeps more of its radio alive than a Zigbee one, which is why WiFi sensors quote months and Zigbee quotes years, and an unstated runtime should be read as the short end. It also depends on a cloud account, so an outage silences it.\n\nNo pet claim is made, so aim above the animal. It is slim at 0.09 pounds and easy to hide. For a bedroom or an entrance on a small budget with no hub, it does the job, and for a hallway you will rather have a Zigbee sensor that sleeps for years.",
+      "bestFor": "A renter with no hub who wants a printed field and Alexa routines on a small budget.",
+      "pros": [
+        "Needs no hub at all, so the sensor is the whole purchase",
+        "Prints a 128 degree angle and a 6 metre distance together",
+        "Alexa routines can turn on lights when motion is detected",
+        "Slim at 0.09 pounds, so it hides easily on a shelf or a frame"
+      ],
+      "cons": [
+        "No battery life is printed, and WiFi sensors usually quote months",
+        "Depends on a cloud account, so an internet outage silences it",
+        "No pet claim is made, so aim above the animal is the only defence"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0CLY75LMK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/415nPA3sJaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DWXV41FS",
+      "badge": "Best with a built in light sensor",
+      "name": "SwitchBot Smart Motion Door Sensor, PIR, 30 ft, Hub for Alexa",
+      "specs": [
+        "PIR, 110 by 55 degrees",
+        "About 30 ft",
+        "Built in light sensor",
+        "Adjustable sensitivity",
+        "SwitchBot Hub for Alexa"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, up to almost 30 feet, 110 degrees horizontal, 55 degrees vertical"
+        },
+        {
+          "label": "Sensitivity",
+          "value": "Adjustable"
+        },
+        {
+          "label": "Light sensing",
+          "value": "Built in; can trigger a SwitchBot Bot to turn on a light in the dark"
+        },
+        {
+          "label": "Hub",
+          "value": "SwitchBot Hub needed for Alexa, notifications and some scenes"
+        },
+        {
+          "label": "Scenes",
+          "value": "Pairs with SwitchBot Bot and Indoor Camera"
+        },
+        {
+          "label": "Vacancy",
+          "value": "Can turn off lights when the room is empty"
+        },
+        {
+          "label": "Battery",
+          "value": "Not published"
+        },
+        {
+          "label": "Weight",
+          "value": "Light, no figure stated"
+        }
+      ],
+      "description": "SwitchBot's motion sensor prints the most complete field of any PIR box here: nearly 30 feet, 110 degrees horizontally and 55 degrees vertically. The vertical angle is the rare number, because it tells you what happens to a sensor mounted high and pointed down. A built in light sensor lets it trigger a SwitchBot Bot to switch a light on only in the dark.\n\nSensitivity is adjustable, so you can tune out movements that do not matter. The maker is straight about the hub: the SwitchBot Hub is required for Alexa, notifications and several scenes. A sensor that does half its job without a hub is a sensor with a hidden cost, and here the hub is the real price.\n\nIt can turn lights off when a room is empty, and it pairs with the brand's Bot and indoor camera for a scene. No battery life is printed. For a SwitchBot household it is a coherent part of the system, and for anyone else the hub requirement makes it a poor first sensor.",
+      "bestFor": "A SwitchBot household that already owns a hub and a Bot and wants a vertical angle to plan a high mount.",
+      "pros": [
+        "Prints a 110 degree horizontal and a 55 degree vertical angle",
+        "A built in light sensor triggers lights only when the room is dark",
+        "Adjustable sensitivity helps tune out movements that do not matter",
+        "Pairs with SwitchBot Bot and camera scenes for a tidy system"
+      ],
+      "cons": [
+        "The SwitchBot Hub is needed for Alexa, notifications and some scenes",
+        "No battery life is printed, so the upkeep schedule is a guess",
+        "Makes sense mainly inside the SwitchBot ecosystem and hub"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0DWXV41FS?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41pkg28ZTJL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H4GD6GGK",
+      "badge": "Best two protocols",
+      "name": "Shelly BLU Motion ZB Zigbee and Bluetooth PIR Light Sensor",
+      "specs": [
+        "PIR plus light sensor",
+        "Zigbee and Bluetooth",
+        "Alexa, Home Assistant, SmartThings",
+        "3-year warranty stated",
+        "AES encryption"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR motion with a light sensor"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Zigbee and Bluetooth, beacon mode"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Alexa, Home Assistant, Google, SmartThings"
+        },
+        {
+          "label": "Pairs with",
+          "value": "Shelly switches and bulbs in the Smart Control app"
+        },
+        {
+          "label": "Warranty",
+          "value": "3-year warranty and professional support stated"
+        },
+        {
+          "label": "Detection range and angle",
+          "value": "Not published"
+        },
+        {
+          "label": "Battery",
+          "value": "Not published"
+        },
+        {
+          "label": "Weight",
+          "value": "0.06 pounds"
+        }
+      ],
+      "description": "Shelly is the PIR sensor that does not make you choose a protocol, because it speaks both Zigbee and Bluetooth. That means a household can start with a Bluetooth gateway and move to a Zigbee hub later without replacing the sensor. A three year warranty and professional support are stated, a hardware promise only.\n\nIt carries a light sensor and AES encryption, and it pairs with Shelly switches and bulbs in the app, with scenes for hallways, entryways and garage reminders. What it leaves out is the detection range, the angle and the battery life, so you cannot plan a room or a maintenance schedule.\n\nIt is a plain PIR sensor, so a still person is reported as gone, and the timeout lives in the app. At 0.06 pounds it hides on a frame. Its flexibility is real, and its silence on the figures that matter keeps it in the middle of the table. A Shelly household should buy it, and anyone else should prefer the Tapo.",
+      "bestFor": "A Shelly household that wants hallway and entry scenes without committing to one protocol.",
+      "pros": [
+        "Speaks Zigbee and Bluetooth, so the protocol decision can wait",
+        "A three year warranty and AES encryption are stated by the maker",
+        "A built in light sensor keeps lamps off in bright daylight",
+        "Pairs with Shelly switches and bulbs for tidy hallway scenes"
+      ],
+      "cons": [
+        "No detection range, angle or battery life is published at all",
+        "PIR only, so a person standing still is reported as gone",
+        "Best inside the Shelly ecosystem and less compelling outside it"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H4GD6GGK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/3179OcwxmmL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B08NYH9JL4",
+      "badge": "Best standalone alarm",
+      "name": "HTZSAFE Driveway Alarm, 1/2 Mile, 1 Receiver and 2 Sensors",
+      "specs": [
+        "Driveway alarm, own receiver",
+        "-30 to 150 degrees F",
+        "35 to 50 ft detection",
+        "Up to 1/2 mile link",
+        "Expands to 32 sensors"
+      ],
+      "specList": [
+        {
+          "label": "Class",
+          "value": "Driveway alarm with plug in receiver, not a hub sensor"
+        },
+        {
+          "label": "Operating temperature",
+          "value": "-30 to 150 degrees Fahrenheit"
+        },
+        {
+          "label": "Detection range",
+          "value": "35 feet on low, 50 feet on high sensitivity"
+        },
+        {
+          "label": "Wireless link",
+          "value": "Up to 1/2 mile, depending on terrain"
+        },
+        {
+          "label": "Power",
+          "value": "3 x AA per sensor (not included); receiver plugs in"
+        },
+        {
+          "label": "Expansion",
+          "value": "Up to 32 sensors, 35 melodies, 4 volume levels"
+        },
+        {
+          "label": "In the box",
+          "value": "1 receiver and 2 sensors"
+        },
+        {
+          "label": "Weather",
+          "value": "Weather resistant, no IP rating printed"
+        }
+      ],
+      "description": "HTZSAFE is the odd one out, and it is here to remind you that a motion sensor can be a self contained alarm rather than a smart home device. It is a driveway alarm, a plug in receiver and two sensors that chime in the house when a person or a vehicle comes within 35 to 50 feet. There is no hub, no app and no account.\n\nIt prints a temperature range of minus 30 to 150 degrees Fahrenheit, a half mile link and a detection range with two sensitivities. It expands to 32 sensors and unlimited receivers, with 35 melodies so each location rings differently. The sensors take three AA cells each, not included.\n\nIt cannot turn on a light or message a phone, so it is not a substitute for the smart sensors above. For a long driveway, a gate or a shed where a bell in the kitchen is enough, it is the cheapest sensible answer under the cap. For a hallway light, it is the wrong tool.",
+      "bestFor": "A long driveway, gate or shed where a chime in the house is all you need.",
+      "pros": [
+        "Prints a real operating range of minus 30 to 150 degrees Fahrenheit",
+        "A plug in receiver means no hub, app or cloud account is needed",
+        "Stated 35 to 50 foot detection suits a driveway and a garage door",
+        "Expands to 32 sensors with a distinct melody for each location"
+      ],
+      "cons": [
+        "A standalone alarm that cannot trigger lights or send phone alerts",
+        "Batteries are not included, and three AA cells go in every sensor",
+        "No IP rating is printed, so the weather claim is a description"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B08NYH9JL4?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41xUfjov1PL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "PIR, radar or hybrid",
+      "explanation": "PIR reads heat crossing zones, radar reads micro movement, and a hybrid uses PIR to wake a radar. All six of the picks here are PIR, and the radar and hybrid options sit in the sibling guides, such as SwitchBot's mmWave sensor in the cheaper guides. PIR is cheap and long lived and loses a person who sits still. Radar holds that person and draws more power. Decide whether lights going out on a reader is your problem before you pay for radar. If it is not, PIR is the cheaper and longer lived answer, and the money is better spent on a second sensor."
+    },
+    {
+      "criterion": "What the sensor needs to work",
+      "explanation": "Tapo needs its H100 hub, SwitchBot needs a SwitchBot Hub for Alexa and alerts, Shelly needs a Zigbee hub or a Bluetooth gateway, Ring needs Amazon Sidewalk coverage and the Ring app, Zecamin needs WiFi and a cloud account, and HTZSAFE needs only its own receiver. A hub is a purchase decision and not a footnote. Count it before you count the sensor. A hub that costs as much as the sensor doubles the real price, and a sensor that works without one, such as Ring, is the better first purchase."
+    },
+    {
+      "criterion": "Pet claims and their substance",
+      "explanation": "Ring states a pet setting for animals under 50 lbs, which is a weight figure. Tapo, Zecamin, SwitchBot, Shelly and HTZSAFE state nothing for pets, though HTZSAFE says its chip rejects small animals. A pet claim with no weight or mechanism is not a specification. Mounting height does more than any badge. A sensor above the animal's back sees only what is above it, and that costs nothing to try."
+    },
+    {
+      "criterion": "Detection field figures",
+      "explanation": "Tapo prints 120 degrees and 23 feet, Ring prints 90 degrees and 30 feet, Zecamin prints 128 degrees and 6 metres, SwitchBot prints 110 degrees horizontally, 55 vertically and nearly 30 feet, and HTZSAFE prints 35 to 50 feet. Shelly prints none. A range with no angle does not tell you whether a corner is covered. A sensor in a corner with a 90 degree fan covers a quarter of a circle, and one with 128 degrees covers more than a third."
+    },
+    {
+      "criterion": "Battery claims and their conditions",
+      "explanation": "TP-Link Tapo prints up to two years at fewer than 100 detections a day, and the rest print nothing. WiFi and Bluetooth sensors usually run for months, and Zigbee and sub-gigahertz sensors run for years. A figure with a condition is worth more than a bigger one without. A busy hallway is the case where a stated trigger count matters most."
+    },
+    {
+      "criterion": "Subscriptions and clouds",
+      "explanation": "Ring's professional monitoring needs a compatible subscription sold separately, Zecamin depends on a cloud account, and SwitchBot needs a hub for remote features. Tapo's hub needs WiFi, and HTZSAFE needs nothing at all. A sensor that stops reporting when an account lapses is a different purchase from one that runs locally. Local operation is the quiet advantage of a driveway alarm."
+    },
+    {
+      "criterion": "Mounting and reach",
+      "explanation": "TP-Link Tapo mounts with a 3M pad or a magnet, SwitchBot's printed vertical angle suits a high mount, HTZSAFE attaches to posts and walls outdoors, and Ring and Zecamin sit on a shelf or a wall. A sensor that can be aimed gives you a tool that a badge never will, and Tapo's adjustable body is the best example. Put a PIR sensor at one end of a hallway and not on the side wall, because PIR reads crossing better than approach."
+    },
+    {
+      "criterion": "What breaks first in year three",
+      "explanation": "A motion sensor rarely fails by dying outright. The adhesive on a TP-Link Tapo pad lets go, a coin cell reaches its end, a Sidewalk coverage gap opens near a Ring sensor, or a cloud account that Zecamin relies on changes its terms. A hub update that Shelly or SwitchBot depends on can also remove a feature. Plan the third year as well as the first, and favour sensors on a local hub if you intend to keep them for 3 years or more."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Technology and need, named first",
+      "description": "We named the detection technology of each pick before ranking, and all six turned out to be PIR. We then asked what each one needs to work at all, since a hub, a base station or a cloud account changes the real cost. That ordering put the no hub options near the top for a first purchase, and it left the SwitchBot in the middle because its hub sits behind half its features."
+    },
+    {
+      "title": "Field figures read as a pair",
+      "description": "We read angle and range together. SwitchBot printed a vertical angle as well, and Shelly printed nothing. A sensor with a printed field ranked above one without, because a room cannot be planned from silence, and a vertical angle earned extra credit for a high mount."
+    },
+    {
+      "title": "The cap treated as a ceiling",
+      "description": "Every pick sits at or under $50 in the data we used, and the cap is a ceiling and not a quote. Ring and SwitchBot sit nearest the line in feature terms, so they are the likeliest to drift above it. Prices move, and a hub is extra, which can double the true cost of a Tapo or SwitchBot sensor."
+    },
+    {
+      "title": "Pet and battery claims checked for substance",
+      "description": "We separated claims with a figure from claims with a label. Ring's 50 lb setting and Tapo's 100 detections a day are figures, and the rest of the pet and battery lines are silence. A figure beat a label, and a missing battery number counted against a sensor."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is editorial, combining what the team found with what each maker states about field, battery, pet claim and what the sensor needs. It is not a lab result and nobody ran these sensors side by side. A pick that printed its limits ranked above one that hid them, and a standalone alarm was judged as an alarm and not as a smart sensor."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the sensor needs",
+      "intro": "Before comparing detection, decide whether you will own a hub, a base station or neither.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "No hub and a Ring app already",
+            "A Sidewalk sensor with a pet setting",
+            "Ring Motion Detector"
+          ],
+          [
+            "No hub and a tight budget",
+            "WiFi with a printed field",
+            "Zecamin WiFi Motion Sensor"
+          ],
+          [
+            "A hallway where the figures must be checkable",
+            "A stated trigger condition",
+            "TP-Link Tapo T100"
+          ],
+          [
+            "A SwitchBot hub and a Bot",
+            "A vertical angle and a light sensor",
+            "SwitchBot Smart Motion Door Sensor"
+          ],
+          [
+            "A long driveway or a shed",
+            "A chime with its own receiver",
+            "HTZSAFE Driveway Alarm"
+          ]
+        ]
+      },
+      "note": "Shelly is the pick for a household that has not chosen between Zigbee and Bluetooth."
+    },
+    {
+      "subheading": "Match the annoyance to the cause",
+      "intro": "Most complaints at this cap trace to detection method, a hub or a pet, and each has a fix.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Lights go out on a person sitting still",
+            "PIR cannot see a still person",
+            "SwitchBot Smart Motion Door Sensor"
+          ],
+          [
+            "The dog sets it off",
+            "No pet setting is set",
+            "Ring Motion Detector"
+          ],
+          [
+            "The battery dies in months",
+            "A WiFi radio works harder",
+            "TP-Link Tapo T100"
+          ],
+          [
+            "The alert never reaches the phone",
+            "A hub or cloud link is down",
+            "HTZSAFE Driveway Alarm"
+          ]
+        ]
+      },
+      "note": "SwitchBot's radar sensor in the cheaper guides is the fix for the still person, since every pick here is PIR."
+    },
+    {
+      "subheading": "Hub, base station or nothing",
+      "intro": "Four dependence styles appear in the lineup, and each has a hidden cost.",
+      "cards": [
+        {
+          "label": "Dedicated hub",
+          "text": "Tapo needs its H100 and SwitchBot needs its Hub, which are extra purchases for most buyers."
+        },
+        {
+          "label": "Shared network",
+          "text": "Ring uses Amazon Sidewalk, which needs no base station and depends on local coverage."
+        },
+        {
+          "label": "Cloud and WiFi",
+          "text": "Zecamin needs your WiFi and a Smart Life account, so an outage silences it."
+        },
+        {
+          "label": "Self contained",
+          "text": "HTZSAFE chimes from its own receiver and needs nothing else."
+        }
+      ]
+    },
+    {
+      "subheading": "Hallway, living room, driveway",
+      "intro": "The room decides which sensor works, and the lineup maps neatly onto three of them.",
+      "cards": [
+        {
+          "label": "Hallway",
+          "text": "TP-Link Tapo prints a field and a range setting, which makes a narrow corridor easy to plan."
+        },
+        {
+          "label": "Living room",
+          "text": "A PIR sensor such as Zecamin loses a person reading, so budget for radar if that is the problem."
+        },
+        {
+          "label": "Driveway",
+          "text": "HTZSAFE detects at 35 to 50 feet and prints a cold rating, which suits an exposed spot."
+        },
+        {
+          "label": "Entry or bedroom",
+          "text": "Ring and SwitchBot offer pet and light settings that suit a doorway."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper sensor saves money in specific places, and each shows up in use.",
+      "cards": [
+        {
+          "label": "Printed figures",
+          "text": "Shelly prints no field or battery, where Tapo prints both."
+        },
+        {
+          "label": "Presence",
+          "text": "Every pick here, from Ring to HTZSAFE, loses a still person, which a radar sensor holds."
+        },
+        {
+          "label": "A hub",
+          "text": "Zecamin and Ring avoid one, where Tapo and SwitchBot need theirs."
+        },
+        {
+          "label": "Smart features",
+          "text": "HTZSAFE cannot turn on a light, which Tapo can through its hub."
+        }
+      ]
+    },
+    {
+      "subheading": "Year three, the cost nobody lists",
+      "intro": "A cheap sensor is judged in its third year as much as its first, and the lineup differs on what can quietly stop.",
+      "cards": [
+        {
+          "label": "Cloud account",
+          "text": "Zecamin and Ring rely on an app account, so a policy change can alter what they do."
+        },
+        {
+          "label": "Local hub",
+          "text": "TP-Link Tapo and Shelly run their automations on a hub at home, which keeps working through an internet outage."
+        },
+        {
+          "label": "No dependency",
+          "text": "HTZSAFE chimes from its own receiver, which has nothing to update and little to break."
+        },
+        {
+          "label": "Battery upkeep",
+          "text": "SwitchBot prints no battery figure, so a spare cell and a note of the date are the only plan."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "PIR, 90 degrees, 30 feet",
+      "meaning": "Ring prints both halves of the field, so a room can be planned from a corner.",
+      "watchFor": "A range with no angle."
+    },
+    {
+      "spec": "Pets under 50 lbs",
+      "meaning": "Ring offers a setting to reduce alerts from animals below that weight, with no mechanism described.",
+      "watchFor": "A pet claim with no weight."
+    },
+    {
+      "spec": "110 degrees by 55 degrees",
+      "meaning": "SwitchBot prints a horizontal and a vertical angle, which shows how a high mount sees the room.",
+      "watchFor": "A single angle on a sensor meant for a high mount."
+    },
+    {
+      "spec": "Amazon Sidewalk",
+      "meaning": "Ring uses a shared low power network instead of a base station, and the maker says coverage may vary.",
+      "watchFor": "A claim of no hub that depends on a neighbourhood network."
+    },
+    {
+      "spec": "Sub-1G low power link",
+      "meaning": "Tapo's sensor talks to its hub on a sub-gigahertz link that the maker says extends battery life.",
+      "watchFor": "A range claim with no hub model named."
+    },
+    {
+      "spec": "Fewer than 100 detections a day",
+      "meaning": "Tapo states it as the condition behind its two year battery.",
+      "watchFor": "A battery figure with no usage condition."
+    },
+    {
+      "spec": "Adjustable sensitivity",
+      "meaning": "SwitchBot lets you tune what counts as motion, so a small pet or a draught can be tuned out at the cost of missing slow movement.",
+      "watchFor": "Raising sensitivity to catch a slow person, which also catches the cat."
+    },
+    {
+      "spec": "90dB ringer",
+      "meaning": "The Tapo hub rings at 90dB with 19 tones, which doubles as a local chime for the sensor.",
+      "watchFor": "A hub with a siren that needs a subscription to sound."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test the pet setting with the pet",
+      "interval": "At setup",
+      "why": "Ring's under 50 lb setting is a tuning aid and not a guarantee, so walk the animal through before you rely on it."
+    },
+    {
+      "task": "Check Sidewalk coverage",
+      "interval": "At setup",
+      "why": "Ring says coverage may vary, and a sensor that falls out of range looks identical to a quiet room."
+    },
+    {
+      "task": "Replace the cell on schedule",
+      "interval": "Per the stated life",
+      "why": "Tapo states two years under 100 detections a day, and a busy hall may drain it sooner."
+    },
+    {
+      "task": "Keep the hub on its update schedule",
+      "interval": "When updates appear",
+      "why": "Tapo's H100 and SwitchBot's Hub carry the features, and an old hub drops them."
+    },
+    {
+      "task": "Walk the room at normal pace and slowly",
+      "interval": "At setup",
+      "why": "TP-Link Tapo and SwitchBot both print fields, and a slow walk shows where a PIR sensor drops a person who barely crosses its zones."
+    },
+    {
+      "task": "Log the install date",
+      "interval": "At setup",
+      "why": "Only TP-Link Tapo prints a battery condition, so a dated note is the only way to know how Ring, Zecamin or SwitchBot compares in your house."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is radar worth it under $50?",
+      "a": "Only if lights going out on a still person is your problem. Every pick here is PIR, which loses a person sitting still. Radar sensors such as SwitchBot's mmWave sit in the cheaper guides and hold a still person at the cost of power and false triggers. A fan in the field is the usual false trigger."
+    },
+    {
+      "q": "Do I need a hub?",
+      "a": "For Tapo, SwitchBot and Shelly, yes. Ring needs no hub and uses Amazon Sidewalk, Zecamin needs only WiFi, and HTZSAFE needs only its receiver. A hub is often the dearest part of a cheap sensor, so check what you already own."
+    },
+    {
+      "q": "Which handles pets best?",
+      "a": "Ring states a setting for animals under 50 lbs, and HTZSAFE says its chip rejects small animals. The others state nothing. Mount high and test with the animal regardless of the badge, since a label is not a guarantee."
+    },
+    {
+      "q": "Why do WiFi sensors run out of battery quickly?",
+      "a": "Their radios do more work. Zecamin prints no figure, and WiFi sensors usually quote months, where Tapo's sub-gigahertz link states up to two years at a stated trigger count."
+    },
+    {
+      "q": "Which would I buy first?",
+      "a": "For a plain corridor, Tapo's T100. For no hub, Ring. For a SwitchBot home, the SwitchBot sensor. For a driveway, HTZSAFE. None states a firmware window."
+    },
+    {
+      "q": "Can a standalone alarm replace a smart sensor?",
+      "a": "For a chime, yes. HTZSAFE rings a receiver in the house with no hub or account, and it prints a minus 30 to 150 degree range. It cannot switch a light or message a phone, so it is a different job. Choose the class before the product."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Motion Sensors for Hallway Lights",
+      "href": "/guide/best-motion-sensor-for-hallway-lights"
+    },
+    {
+      "title": "Best Motion Sensors for a Garage",
+      "href": "/guide/best-motion-sensor-for-garage"
+    },
+    {
+      "title": "Best Motion Sensors for Zigbee Networks",
+      "href": "/guide/best-motion-sensor-for-zigbee-networks"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/11d9p7Vxw3L._SL500_.jpg"
+}
