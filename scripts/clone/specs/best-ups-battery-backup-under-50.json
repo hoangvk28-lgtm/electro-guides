@@ -364,11 +364,11 @@
     },
     {
       "title": "The cap and the closest pick",
-      "description": "Each pick sits at or under $50 in our data. The Amazon Basics sits nearest the line, so it is the pick most likely to drift above it, and the fosa sits furthest below. If you need a mains unit above $50, our guides at higher caps cover that ground."
+      "description": "Each pick sits at or under $50 in our data. The Amazon Basics sits nearest the ceiling and the fosa furthest beneath it. If you need a mains unit above $50, our guides at higher caps cover that ground."
     },
     {
       "title": "Performance Score at a glance",
-      "description": "The Performance Score is short here. It rewards a stated capacity, a runtime with a load and ports that match real devices, and it deducts for silence. The score is our reading of what each unit prints."
+      "description": "The Performance Score is short here. It rewards a stated capacity, a runtime given with its load, and ports that match real devices, and it deducts for silence. The score is our reading of what each unit prints."
     }
   ],
   "howToChoose": [
@@ -523,7 +523,7 @@
     {
       "spec": "400VA / 255W",
       "meaning": "The Amazon Basics rating pair, a ratio near 0.64. The 255 watts is the real limit and the 400VA is apparent power.",
-      "watchFor": "A unit that prints only the volt-amp figure."
+      "watchFor": "A rating that gives volt-amps and never says what the real watt limit is."
     },
     {
       "spec": "38.48Wh",

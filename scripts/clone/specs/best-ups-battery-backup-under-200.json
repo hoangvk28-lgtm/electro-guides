@@ -402,7 +402,7 @@
     },
     {
       "criterion": "Counting the backed outlets",
-      "explanation": "The APC BX1500M and the CyberPower CP1000PFCLCD back 5 of 10, the ST900U and the EC850LCD back 6 of 12, the ST625U 4 of 8 and the APC BE425M 4 of 6. A computer in a surge only outlet gets no backup, and the labels on the chassis are small. Put the computer and router on the backed side, and the printer on the other. A laser printer pulls a large current when its fuser warms and will flatten a small unit, so it belongs on the surge only side."
+      "explanation": "The APC BX1500M and the CyberPower CP1000PFCLCD back 5 of 10, the ST900U and the EC850LCD back 6 of 12, the ST625U 4 of 8 and the APC BE425M 4 of 6. A computer in a surge only outlet gets no backup, and the labels on the chassis are small. The router and computer go on the backed outlets, and the printer takes a surge only socket. A laser printer pulls a large current when its fuser warms and will flatten a small unit, so it belongs on the surge only side."
     },
     {
       "criterion": "Who holds the battery warranty",
@@ -424,7 +424,7 @@
     },
     {
       "title": "Where we kept the mechanism short",
-      "description": "The waveform, the battery as a replaceable part and USB monitoring belong to our pure sine wave, replaceable battery and NAS guides. We cite each in a clause and keep this page on watts and the ratio behind them. Each is a single clause here because the full argument lives on its own page, where the reader will look for it."
+      "description": "Waveform, battery serviceability and USB monitoring each have a home elsewhere, in the pure sine wave, replaceable battery and NAS guides. This page names them where a pick forces the issue and spends its words on watts and the ratio behind them. Each is a single clause here because the full argument lives on its own page, where the reader will look for it."
     },
     {
       "title": "What the Performance Score anchors on",
@@ -654,7 +654,7 @@
     },
     {
       "q": "Is a sine wave unit worth it for a desktop?",
-      "a": "If your power supply is active PFC, yes. The CP1000PFCLCD's PFC sine wave output is built for it, while the simulated sine on the CyberPower standby units is the kind that can make a PC refuse to transfer. Check the label on your power supply, and read our pure sine wave guide for the mechanism."
+      "a": "If your power supply is active PFC, yes. The CP1000PFCLCD's PFC sine wave output is built for it, while the simulated sine on the CyberPower standby units is the kind that can make a PC refuse to transfer. Read the rating label on your power supply first, and our pure sine wave guide explains the mechanism."
     },
     {
       "q": "How long will 68 minutes really be?",

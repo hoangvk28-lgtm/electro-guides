@@ -119,7 +119,7 @@
           "value": "18 months"
         }
       ],
-      "description": "The Anker 351 is the strip I would hand to someone who wants proper protection and a single fast phone port, because it pairs 2100 joules with a USB-C port labelled 20W. That is the highest joule figure in this guide that also has a Power Delivery port, and twelve outlets mean a desk, a printer and a monitor arm of adapters all fit. It is also the clearest example of why a port label is not a guarantee: the port says 20W while the strip caps the total USB output at 15W across all three ports.\n\nThose two numbers cannot both hold at once. When the USB-C port is working alone it can run toward its 20W label for a phone, but a laptop that wants more than the 15W pooled figure will never get it, and plugging a tablet into a USB-A port drags the shared figure down further. Against the HANYCONY the Anker has nearly twice the joules and four more outlets, and gives away ten watts of PD capability and the published voltage ladder to get there.\n\nThe 5 ft cord suits a desk four to five feet wide and a bedside table, but it is the shortest lead among the twelve outlet strips here, so measure to the wall first. The footprint is 9.65 by 4.13 by 1.02 inches and it weighs 1.31 pounds, light enough that two screws hold it on a wall. The Anker is the wrong choice for anyone charging a laptop through the strip, and a laptop owner should go straight to the HANYCONY.",
+      "description": "The Anker 351 is the strip I would hand to someone who wants proper protection and a single fast phone port, because it pairs 2100 joules with a USB-C port labelled 20W. That is the highest joule figure in this guide that also has a Power Delivery port, and twelve outlets mean a desk, a printer and a monitor arm of adapters all fit. It is also the clearest example of why a port label is not a guarantee: the port says 20W while the strip caps the total USB output at 15W across all three ports.\n\nThose two numbers cannot both hold at once. When the USB-C port is working alone it can run toward its 20W label for a phone, but a laptop that wants more than the 15W pooled figure will never get it, and plugging a tablet into a USB-A port drags the shared figure down further. Against the HANYCONY the Anker has nearly twice the joules and four more outlets, and gives away ten watts of PD capability and the published voltage ladder to get there.\n\nThe 5 ft cord suits a desk four to five feet wide and a bedside table, but it is the shortest lead among the twelve outlet strips here, so measure to the wall first. The footprint is 9.65 by 4.13 by 1.02 inches and it weighs 1.31 pounds, light enough that two screws hold it on a wall. Charging a laptop through this strip will not work, so a laptop owner should go straight to the HANYCONY.",
       "bestFor": "A desk that wants 2100 joules and twelve outlets and charges a phone, not a laptop, from the strip.",
       "pros": [
         "2100 joules is the best budget here from a strip that also has a PD port",
@@ -632,7 +632,7 @@
     {
       "task": "Check the protection light",
       "interval": "Every month",
-      "why": "The QKP shows Protected and Grounded, and a dark Protected lamp means the joules are gone and the strip is only a cord."
+      "why": "The QKP lights Protected and Grounded; when the Protected lamp goes dark its joules are spent and what is left is a cord with sockets on it."
     },
     {
       "task": "Retire the strip on a calendar",

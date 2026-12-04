@@ -398,7 +398,7 @@
     },
     {
       "criterion": "A battery you can replace",
-      "explanation": "A sealed lead acid cell lasts roughly three to five years regardless of use, so the unit's real life depends on whether it can be swapped. The BE600M1 takes an APCRBC154 and the BE650G1 an APCRBC110, both sold separately. The CyberPower and Amazon Basics units print no swap, so a worn cell may end the box. Our replaceable battery guide covers the mechanism, and here it is simply a tie breaker. A replaceable cell also makes the purchase a different kind of decision: the APC units cost a little more at the till and a good deal less in year five. A sealed unit that fails in year four is a unit you buy again, and the Amazon Basics and CyberPower units are in that group on what they print."
+      "explanation": "Lead acid cells give out after roughly three to five years however you treat them, so a unit's real life depends on whether the cell can be swapped. The BE600M1 takes an APCRBC154 and the BE650G1 an APCRBC110, both sold separately. The CyberPower and Amazon Basics units print no swap, so a worn cell may end the box. Our replaceable battery guide covers the mechanism, and here it is simply a tie breaker. A replaceable cell also makes the purchase a different kind of decision: the APC units cost a little more at the till and a good deal less in year five. A sealed unit that fails in year four is a unit you buy again, and the Amazon Basics and CyberPower units are in that group on what they print."
     },
     {
       "criterion": "Outlets that actually have a battery",
@@ -424,7 +424,7 @@
     },
     {
       "title": "Where the mechanisms live",
-      "description": "The waveform, the battery as a serviceable part and USB monitoring are argued in our pure sine wave, replaceable battery and NAS guides. This page cites each in a clause and keeps to topology and honesty about runtime."
+      "description": "Three mechanisms live elsewhere: the waveform in the pure sine wave guide, the serviceable battery in the replaceable battery guide and USB shutdown in the NAS guide. Here each gets a clause, and the page stays on topology and runtime honesty."
     },
     {
       "title": "Scoring in this band",
@@ -646,7 +646,7 @@
   "faq": [
     {
       "q": "Is a standby UPS good enough?",
-      "a": "On a steady supply, yes. A standby unit passes the wall power through and only switches on a failure, which is all most routers and televisions need. On a supply that sags, it drops to battery on every dip and ages quickly. None of these six prints AVR, so decide from your own house. A steady house is the case where the cheapest unit is also the right one."
+      "a": "On a steady supply, yes. A standby unit passes the wall power through and only switches on a failure, which is all most routers and televisions need. On a supply that sags, it keeps stepping onto the battery and ages quickly. None of these six prints AVR, so decide from your own house. A steady house is the case where the cheapest unit is also the right one."
     },
     {
       "q": "How long will a $100 UPS run my gear?",

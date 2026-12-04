@@ -1,9 +1,19 @@
 // Amazon Creators API client. Loads ./.env.local (repo root). Never commit .env.local.
 // Ported from the sweetlivingroom Stage A pipeline.
 import { readFileSync, existsSync } from "fs";
-import { resolve } from "path";
+import { resolve, dirname } from "path";
+import { fileURLToPath } from "url";
 
-const p = resolve(process.cwd(), ".env.local");
+// Resolve .env.local from THIS FILE's location, not from process.cwd().
+// Wave 3 found the bug the hard way: two writers reported "no Amazon API
+// credentials in this environment" and skipped a thin topic without the retry
+// the rules require, because they had run node from a directory other than the
+// repo root. The credentials were there the whole time. A path that depends on
+// where the caller happens to stand silently disables the one retry a thin
+// pool is owed.
+const here = dirname(fileURLToPath(import.meta.url));          // scripts/clone
+const p = [resolve(here, "../../.env.local"), resolve(process.cwd(), ".env.local")]
+  .find((c) => existsSync(c)) || resolve(here, "../../.env.local");
 if (existsSync(p)) {
   for (const l of readFileSync(p, "utf-8").split(/\r?\n/)) {
     const e = l.indexOf("=");

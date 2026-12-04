@@ -59,7 +59,7 @@
           "value": "3 years, including the battery"
         }
       ],
-      "description": "The CP1500PFCLCD is the unit I would put under a gaming desk first, because it delivers the most real power, 1000 watts, and states the one waveform an active PFC supply wants. That 1000 watts from 1500VA is a power factor of about 0.67, the best ratio of the three big CyberPower and APC units here, and it means a 600 watt rig sits at 60 percent of the rating with room left for a graphics spike. It also names AVR, so a sagging supply is corrected without burning the battery.\n\nThe PFC sine wave is the point of the model name, and it is built to feed both active PFC and conventional power supplies. Six of twelve outlets are backed by the battery, and six are surge only, so the tower, the primary monitor and the router go on the first group and the printer and speakers on the second. A color LCD shows load and battery state, which matters when you are deciding whether a new graphics card will fit.\n\nIt weighs 24.9 pounds and measures 14 by 3.9 by 11 inches, so it stands on the floor beside the desk, not on it. The three year warranty includes the battery, though a sealed lead acid cell is still a three to five year part. A small form factor build with a modest card does not need this much, and the GOLDENMATE is the lighter answer for that reader.",
+      "description": "The CP1500PFCLCD is the unit I would put under a gaming desk first, because it delivers the most real power, 1000 watts, and states the one waveform an active PFC supply wants. That 1000 watts from 1500VA is a power factor of about 0.67, the best ratio of the three big CyberPower and APC units here, and it means a 600 watt rig sits at 60 percent of the rating with room left for a graphics spike. It also names AVR, so a sagging supply is corrected without burning the battery.\n\nThe PFC sine wave is the point of the model name, and it is built to feed both active PFC and conventional power supplies. Six of twelve outlets are backed by the battery, and six are surge only, so the tower, the primary monitor and the router go on the first group and the printer and speakers on the second. A color LCD shows load and battery state, which matters when you are deciding whether a new graphics card will fit.\n\nIt weighs 24.9 pounds and measures 14 by 3.9 by 11 inches, so it stands on the floor beside the desk, not on it. The three year warranty includes the battery, though the sealed cell will still want replacing somewhere in years three to five. A small form factor build with a modest card does not need this much, and the GOLDENMATE is the lighter answer for that reader.",
       "bestFor": "A full tower with a high end graphics card and two monitors that needs real watts and a clean waveform.",
       "pros": [
         "1000 real watts is the most in this guide, so a spike has headroom",
@@ -518,7 +518,7 @@
     },
     {
       "subheading": "Lead acid against lithium",
-      "intro": "The battery is the part that ages, and the two chemistries age differently.",
+      "intro": "Of everything in the box the battery wears out first, and lithium and lead acid keep different clocks.",
       "cards": [
         {
           "label": "Lithium",
@@ -624,7 +624,7 @@
     {
       "spec": "230Wh LiFePO4",
       "meaning": "The GOLDENMATE's lithium iron phosphate pack, rated for over 5000 cycles. Wh sets how long it can hold a given load.",
-      "watchFor": "A cycle count quoted with no depth of discharge."
+      "watchFor": "A lifetime in cycles with no word on how deep each discharge ran."
     },
     {
       "spec": "1080 joules",
@@ -666,7 +666,7 @@
     },
     {
       "q": "Does my gaming PC need a pure sine wave UPS?",
-      "a": "If its power supply is active PFC, which most modern ones are, a sine wave is the safe choice. A simulated wave like the CP1500AVRLCD3's can make a PC refuse to transfer. Check your power supply's label, and read our pure sine wave guide for the mechanism."
+      "a": "If its power supply is active PFC, which most modern ones are, a sine wave is the safe choice. A simulated wave like the CP1500AVRLCD3's can make a PC refuse to transfer. Look at the power supply's rating label before buying, since the pure sine wave guide explains why it matters."
     },
     {
       "q": "How long will a UPS run my rig?",
@@ -678,7 +678,7 @@
     },
     {
       "q": "Do I need AVR?",
-      "a": "If your lights dim or flicker, yes. A standby unit such as the GX150C2-E drops to battery on every dip and wears its cell early, where the CP1500PFCLCD corrects the supply first. On a steady supply the correction hardly matters, and the extra outlets of the GX150C2-E may be worth more."
+      "a": "If your lights dim or flicker, yes. A standby unit such as the GX150C2-E swaps to battery at each sag and wears its cell early, where the CP1500PFCLCD corrects the supply first. On a steady supply the correction hardly matters, and the extra outlets of the GX150C2-E may be worth more."
     },
     {
       "q": "Can I plug a laser printer into the battery side?",

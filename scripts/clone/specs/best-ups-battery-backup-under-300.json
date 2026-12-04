@@ -123,7 +123,7 @@
           "value": "Color LCD with mutable buzzer"
         }
       ],
-      "description": "The GOLDENMATE answers the question of what an expensive battery buys: it carries a 230Wh lithium iron phosphate pack, which the maker rates for more than 5000 charge cycles and a life beyond ten years. That is a different bargain from a sealed lead acid cell that dies in three to five years whatever you do. It also outputs a pure sine wave and all eight outlets are battery backed, so none of the sockets is a decoy.\n\nAt 1000VA and 800W the power factor is 0.8, much higher than the 0.6 of the CyberPower, so the watt figure is closer to the volt-amp one and 800 real watts comes from a smaller box. It weighs 12.3 pounds against 23.8 pounds for the CP1500, and fits on a shelf. The input window is 90 to 140V AC, which suits a standard 110V household, so check your outlet voltage before use.\n\nThe maker does not name AVR or a line-interactive design, only that it corrects high and low voltage, so I would not call this a direct rival to the CyberPower on mains correction. A lithium pack costs more at the till and little afterwards. It is the wrong choice for anyone who wants a user-replaceable lead acid cell from a common format, and a buyer on a tight budget should read the BE600M1 entry.",
+      "description": "The GOLDENMATE answers the question of what an expensive battery buys: it carries a 230Wh lithium iron phosphate pack, which the maker rates for more than 5000 charge cycles and a life beyond ten years. That is a different bargain from a sealed lead acid cell that dies in three to five years whatever you do. It also outputs a pure sine wave and all eight outlets are battery backed, so none of the sockets is a decoy.\n\nAt 1000VA and 800W the power factor is 0.8, much higher than the 0.6 of the CyberPower, so the watt figure is closer to the volt-amp one and 800 real watts comes from a smaller box. It weighs 12.3 pounds against 23.8 pounds for the CP1500, and fits on a shelf. The input window is 90 to 140V AC, which suits a standard 110V household, so check your outlet voltage before use.\n\nThe maker does not name AVR or a line-interactive design, only that it corrects high and low voltage, so I would not call this a direct rival to the CyberPower on mains correction. A lithium pack costs more at the till and little afterwards. Anyone who wants a user-replaceable lead acid cell from a common format will be disappointed, and a buyer on a tight budget should read the BE600M1 entry.",
       "bestFor": "A desk or shelf where a pure sine output and a battery you will not replace for a decade matter most.",
       "pros": [
         "Lithium iron phosphate pack is rated for 5000 cycles and over ten years",
@@ -394,7 +394,7 @@
   "buyingCriteria": [
     {
       "criterion": "Line-interactive against standby",
-      "explanation": "The money at this cap buys voltage correction. The CP1500AVRLCD3 names AVR and corrects minor fluctuations without going to battery, while the ST625U is a standby unit that passes the mains through and drops to battery on every dip. In a house where lights dim, a standby unit cycles its battery constantly and wears it out early. Of the six, only the CyberPower AVR unit states correction in plain terms. The CyberPower ST625U sits at the other end, so a household that sees its lights dim should treat it as a router unit and nothing larger. The GOLDENMATE corrects high and low voltage by its own description but never names a topology, which makes it harder to compare than a unit that says AVR outright."
+      "explanation": "The money at this cap buys voltage correction. The CP1500AVRLCD3 names AVR and corrects minor fluctuations without going to battery, while the ST625U is a standby unit that passes the mains through and falls back on the battery whenever the voltage sags. In a house where lights dim, a standby unit cycles its battery constantly and wears it out early. Of the six, only the CyberPower AVR unit states correction in plain terms. The CyberPower ST625U sits at the other end, so a household that sees its lights dim should treat it as a router unit and nothing larger. The GOLDENMATE corrects high and low voltage by its own description but never names a topology, which makes it harder to compare than a unit that says AVR outright."
     },
     {
       "criterion": "Watts, not volt-amps",
@@ -406,7 +406,7 @@
     },
     {
       "criterion": "Battery type and who replaces it",
-      "explanation": "The GOLDENMATE carries a lithium iron phosphate pack rated over 5000 cycles, so the battery is a ten year part, while the BE600M1 uses a user replaceable lead acid cell, the APCRBC154. The CyberPower units cover the battery for three years in the warranty. A sealed lead acid cell lasts roughly three to five years, so the replacement cost belongs in the price you compare. The GOLDENMATE's 230Wh also sets its runtime, since watt-hours divided by the load is the first estimate of how long it holds, and at a 100 watt load that is a matter of hours on paper before conversion losses."
+      "explanation": "The GOLDENMATE carries a lithium iron phosphate pack rated over 5000 cycles, so the battery is a ten year part, while the BE600M1 uses a user replaceable lead acid cell, the APCRBC154. The CyberPower units cover the battery for three years in the warranty. Expect a lead acid cell to want replacing somewhere between year three and year five, which puts a replacement cost into the price you compare. The GOLDENMATE's 230Wh also sets its runtime, since watt-hours divided by the load is the first estimate of how long it holds, and at a 100 watt load that is a matter of hours on paper before conversion losses."
     },
     {
       "criterion": "Battery backed outlets, counted",
@@ -436,7 +436,7 @@
     },
     {
       "title": "What this guide leaves to others",
-      "description": "The waveform, the battery as a serviceable part and USB monitoring are argued in our pure sine wave, replaceable battery and NAS guides. Here they appear in a clause each, and the page keeps to correction, watts and what the cap leaves you. Cross references are one clause each, so the argument lives where the reader can find it."
+      "description": "Correction, watts and what the cap leaves you are this page's business. The waveform has its own pure sine wave guide, the serviceable battery has one too, and USB shutdown monitoring sits in the NAS guide, so each gets a clause here and no more. Cross references are one clause each, so the argument lives where the reader can find it."
     }
   ],
   "howToChoose": [
@@ -591,7 +591,7 @@
     {
       "spec": "1500VA / 900W",
       "meaning": "The CP1500AVRLCD3's two ratings. The 900W is the real limit and the 1500VA is the apparent power, a ratio of 0.6.",
-      "watchFor": "A box that prints only the volt-amp figure."
+      "watchFor": "The volt-amp figure shown large with the watts left in small print."
     },
     {
       "spec": "AVR",
@@ -674,7 +674,7 @@
     },
     {
       "q": "Which pick is closest to the $300 cap?",
-      "a": "The CP1500AVRLCD3 and the GOLDENMATE sit highest in this pool, so they are the two most likely to drift above the line. If one does, the EC850LCD is the sensible substitute for the CyberPower, and the BE600M1 for a lighter load."
+      "a": "A price rise would land on the CP1500AVRLCD3 and the GOLDENMATE first, as the dearest two here. Should the CyberPower cross $300, the EC850LCD steps in, and the BE600M1 covers a lighter load."
     },
     {
       "q": "Can a UPS under $300 run a gaming PC?",

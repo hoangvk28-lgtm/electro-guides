@@ -123,6 +123,17 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-ups-battery-backup-for-wifi-router-and-modem-under-50": () => import("./guides/best-ups-battery-backup-for-wifi-router-and-modem-under-50"),
   "best-ups-battery-backup-with-pure-sine-wave-output": () => import("./guides/best-ups-battery-backup-with-pure-sine-wave-output"),
   "best-ups-battery-backup-with-replaceable-batteries": () => import("./guides/best-ups-battery-backup-with-replaceable-batteries"),
+  "best-surge-protector-for-behind-a-desk": () => import("./guides/best-surge-protector-for-behind-a-desk"),
+  "best-surge-protector-for-behind-a-desk-under-20": () => import("./guides/best-surge-protector-for-behind-a-desk-under-20"),
+  "best-surge-protector-for-behind-a-desk-under-30": () => import("./guides/best-surge-protector-for-behind-a-desk-under-30"),
+  "best-surge-protector-for-home-theatre": () => import("./guides/best-surge-protector-for-home-theatre"),
+  "best-surge-protector-with-usb-c-ports": () => import("./guides/best-surge-protector-with-usb-c-ports"),
+  "best-ups-battery-backup-for-gaming-pc": () => import("./guides/best-ups-battery-backup-for-gaming-pc"),
+  "best-ups-battery-backup-for-gaming-pc-under-100": () => import("./guides/best-ups-battery-backup-for-gaming-pc-under-100"),
+  "best-ups-battery-backup-under-100": () => import("./guides/best-ups-battery-backup-under-100"),
+  "best-ups-battery-backup-under-200": () => import("./guides/best-ups-battery-backup-under-200"),
+  "best-ups-battery-backup-under-300": () => import("./guides/best-ups-battery-backup-under-300"),
+  "best-ups-battery-backup-under-50": () => import("./guides/best-ups-battery-backup-under-50"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);

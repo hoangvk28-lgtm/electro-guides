@@ -55,7 +55,7 @@
           "value": "Lifetime, with connected equipment cover"
         }
       ],
-      "description": "The Belkin is the strip that makes a cap this low look generous, because 2500 joules is nearly three times the 900 joules on the Mifaso and four times the 620 on the GE. It also carries the longest cord at 8 ft, with an angled flat plug, so a desk in the far corner of a room can still reach a socket. Eight widely spaced outlets, each with a slide lock, give a neat tool for a family desk with children about.\n\nThis is where the cap shows its edge. The Belkin is the strip most likely to drift above the line, so if one of the six does cross it, it will be this one. Its safety claim is a UL certification with no number after it, which tells you a lab tested the strip and not which standard it met. It prints no protection light, so a worn Belkin will keep passing power.\n\nAgainst the VINTAR it has 700 more joules and a cord more than twice as long, and gives away the light and the tiny size. The slender 12 by 4 inch body with a 1.5 pound weight sits comfortably behind most desks. There is no version of this strip that suits a wall tap job behind a bed, and a student with a laptop only could do with something half the size.",
+      "description": "The Belkin is the strip that makes a cap this low look generous, because 2500 joules is nearly three times the 900 joules on the Mifaso and four times the 620 on the GE. It also carries the longest cord at 8 ft, with an angled flat plug, so a desk in the far corner of a room can still reach a socket. Eight widely spaced outlets, each with a slide lock, give a neat tool for a family desk with children about.\n\nThis is where the cap shows its edge. If any of the six crosses the cap it will be the Belkin, which sits right under the ceiling. Its safety claim is a UL certification with no number after it, which tells you a lab tested the strip and not which standard it met. It prints no protection light, so a worn Belkin will keep passing power.\n\nAgainst the VINTAR it has 700 more joules and a cord more than twice as long, and gives away the light and the tiny size. The slender 12 by 4 inch body with a 1.5 pound weight sits comfortably behind most desks. There is no version of this strip that suits a wall tap job behind a bed, and a student with a laptop only could do with something half the size.",
       "bestFor": "A home office desk with a PC, a monitor and a printer where reach and the biggest joule budget matter most.",
       "pros": [
         "2500 joules is nearly three times the Mifaso's budget and four times the GE's",
@@ -119,7 +119,7 @@
           "value": "Adhesive pad or wall screws with bracket"
         }
       ],
-      "description": "The VINTAR is the strip I would hand to someone who has to reach a socket behind a couch, a nightstand or a desk without moving the furniture. The plug is 0.28 inches thick, the thinnest in the guide, and the 36 inch cord is just long enough to bring the tap to the front. It carries 1800 joules and an illuminated PROTECTED light, which together make it the best answer to the question this guide asks.\n\nIt names five AC outlets spaced 1.46 inches apart and four USB ports, two of them USB-C, sharing 3.4A in total. That USB total is shared, so a phone and a tablet will not both charge at full speed, and it is a bonus at this cap. A strong adhesive pad means it can be stuck to a flat surface with no tools, or screwed to a wall with the bracket.\n\nThe cord is short: three feet cannot reach a desk against the far wall, and an extension lead added to fix that strips the protection. It carries 700 fewer joules than the Belkin and gains a light in exchange. The VINTAR is the wrong choice for a PC desk with three monitors, and anyone who needs more than five sockets should go to the Mifaso.",
+      "description": "The VINTAR is the strip I would hand to someone who has to reach a socket behind a couch, a nightstand or a desk without moving the furniture. The plug is 0.28 inches thick, the thinnest in the guide, and the 36 inch cord is just long enough to bring the tap to the front. It carries 1800 joules and an illuminated PROTECTED light, which together make it the best answer to the question this guide asks.\n\nIt names five AC outlets spaced 1.46 inches apart and four USB ports, two of them USB-C, sharing 3.4A in total. That USB total is shared, so a phone and a tablet will not both charge at full speed, and it is a bonus at this cap. A strong adhesive pad means it can be stuck to a flat surface with no tools, or screwed to a wall with the bracket.\n\nThe cord is short: three feet cannot reach a desk against the far wall, and an extension lead added to fix that strips the protection. It carries 700 fewer joules than the Belkin and gains a light in exchange. A PC desk with three monitors will outgrow the VINTAR, and anyone who needs more than five sockets should go to the Mifaso.",
       "bestFor": "A bedside or sofa side where a short cord reaches the socket and a visible protection light is the priority.",
       "pros": [
         "An illuminated PROTECTED light confirms the varistors are still working",
@@ -432,7 +432,7 @@
     },
     {
       "title": "The cap as a check",
-      "description": "Every pick sits at or under $20 in the data we hold. The Belkin sits nearest the line, and a strip with 2500 joules and an 8 ft cord is the one that will drift above it first."
+      "description": "Every pick sits at or under $20 in the data we hold. The Belkin sits nearest the line, and a strip with 2500 joules and an 8 ft cord is the first to be priced out."
     },
     {
       "title": "How the score falls out",
@@ -570,7 +570,7 @@
       "cards": [
         {
           "label": "Nearest the line",
-          "text": "The Belkin is the one most likely to drift above $20, so if one pick leaves the cap it will be this one."
+          "text": "The Belkin is the pick to recheck on the day you buy, since a price rise would push it out of the cap before any other."
         },
         {
           "label": "Near the top",
@@ -674,7 +674,7 @@
     },
     {
       "q": "Is the Belkin really under the cap?",
-      "a": "It was at or under $20 in the data we hold, and it is the pick nearest the line, so it is the one most likely to move above it. If it does, the VINTAR is the nearest sensible substitute, with 700 fewer joules and a protection light."
+      "a": "It was at or under $20 in the data we hold, and it is the pick nearest the line, so it would be the first to cross it. If it does, the VINTAR is the nearest sensible substitute, with 700 fewer joules and a protection light."
     },
     {
       "q": "Which of these should I buy if I only want one?",

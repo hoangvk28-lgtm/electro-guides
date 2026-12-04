@@ -59,7 +59,7 @@
           "value": "9.61 x 3.94 x 1.18 inches"
         }
       ],
-      "description": "This is the strip that makes the whole cap worthwhile, because 4000 joules is five times the budget of the GE and nearly four times the budgets of the 1050 joule strips. A rating that high at a price at or under $30 means the strip will absorb far more surges before the protection is spent. It is the pick I would put a gaming PC and two monitors on at this cap, and the one I expect to drift above the line first.\n\nTen widely spaced outlets run in both horizontal and vertical rows, so bulky bricks sit side by side without blocking, and two USB-C and two USB-A ports cover the small chargers. The cord is 5 ft of 14 AWG pure copper, which carries the full 15A load, and the plug is a 45 degree flat one, though its thickness is not stated. Four mounting holes on each side let it hang from a wall or the underside of a desk.\n\nAgainst the other TROND, the 1300 joule five outlet strip, it gives up nothing but price and gains five outlets and about three times the budget. It prints no protection light, and ETL listed names a laboratory and not a surge standard, so it does not tell you when the joules are gone. There is no version of this strip that suits a desk where the socket sits more than five feet away, and it is wider than most flat strips.",
+      "description": "This is the strip that makes the whole cap worthwhile, because 4000 joules is five times the budget of the GE and nearly four times the budgets of the 1050 joule strips. A rating that high at a price at or under $30 means the strip will absorb far more surges before the protection is spent. It is the pick I would put a gaming PC and two monitors on at this cap, and the one whose price I expect to creep past $30 first.\n\nTen widely spaced outlets run in both horizontal and vertical rows, so bulky bricks sit side by side without blocking, and two USB-C and two USB-A ports cover the small chargers. The cord is 5 ft of 14 AWG pure copper, which carries the full 15A load, and the plug is a 45 degree flat one, though its thickness is not stated. Four mounting holes on each side let it hang from a wall or the underside of a desk.\n\nAgainst the other TROND, the 1300 joule five outlet strip, it gives up nothing but price and gains five outlets and about three times the budget. It prints no protection light, and ETL listed names a laboratory and not a surge standard, so it does not tell you when the joules are gone. There is no version of this strip that suits a desk where the socket sits more than five feet away, and it is wider than most flat strips.",
       "bestFor": "A PC desk where the largest joule budget at the cap matters more than the cord reach or the USB speed.",
       "pros": [
         "4000 joules is five times the GE's budget and the best figure at this cap",
@@ -187,7 +187,7 @@
           "value": "6.77 x 3.54 x 1.1 inches"
         }
       ],
-      "description": "The smaller TROND is the strip for a desk that needs five sockets and no more, and it holds 1300 joules, a quarter more than the 1050 joule group. The spacing is 1.5 inches, which fits a slightly large adapter but not two laptop bricks side by side, so five outlets can mean four in practice. A flat plug and a 14 AWG, 5 ft cord match the bigger TROND on build, and four mounting tabs let it hang behind a TV or under a desk.\n\nIts USB side is two USB-C and two USB-A ports, and the maker gives no wattage for the USB-C pair, so treat them as phone chargers. Against the TESSAN it holds 800 fewer joules and prints no Power Delivery figure, and its one advantage is a slightly larger spacing between outlets and a thicker cord. Against the Addtam it gives up seven outlets for 250 more joules, and I would rather have the budget.\n\nThe ETL listing is a laboratory mark, and nothing about the strip says how it fails. It stays within the cap by trimming outlets and joules, so it is a compromise strip. It is the wrong choice for a PC and three monitors, which will fill five sockets and spend 1300 joules quickly, and the TROND at 4000 is the correct step up.",
+      "description": "The smaller TROND is the strip for a desk that needs five sockets and no more, and it holds 1300 joules, a quarter more than the 1050 joule group. The spacing is 1.5 inches, which fits a slightly large adapter but not two laptop bricks side by side, so five outlets can mean four in practice. A flat plug and a 14 AWG, 5 ft cord match the bigger TROND on build, and four mounting tabs let it hang behind a TV or under a desk.\n\nIts USB side is two USB-C and two USB-A ports, and the maker gives no wattage for the USB-C pair, so treat them as phone chargers. Against the TESSAN it holds 800 fewer joules and prints no Power Delivery figure, and its one advantage is a slightly larger spacing between outlets and a thicker cord. Against the Addtam it gives up seven outlets for 250 more joules, and I would rather have the budget.\n\nThe ETL listing is a laboratory mark, and nothing about the strip says how it fails. It stays within the cap by trimming outlets and joules, so it is a compromise strip. A PC and three monitors will fill five sockets and spend 1300 joules quickly, and the TROND at 4000 is the correct step up.",
       "bestFor": "A small desk with a laptop, one monitor and a couple of chargers where five sockets are enough.",
       "pros": [
         "1300 joules is 250 more than the 1050 joule strips from the same cap",
@@ -436,7 +436,7 @@
     },
     {
       "title": "The cap as a test of every pick",
-      "description": "Every strip had to sit at or under $30 in the data we hold. The TROND at 4000 joules sits nearest the line and is the pick most likely to drift above it, and the GE sits furthest from it. The TROND's place under the line is the one to recheck before buying, since it is the pick that will drift first."
+      "description": "Every strip had to sit at or under $30 in the data we hold. The TROND at 4000 joules sits closest to $30 and the GE furthest beneath it, so the TROND's place is the one to recheck on the day you buy."
     },
     {
       "title": "What the Performance Score counts",
@@ -605,7 +605,7 @@
     {
       "spec": "14 AWG cord",
       "meaning": "Both TROND strips carry a thick gauge cord rated for a full 15A load. A lower gauge number means a thicker wire.",
-      "watchFor": "A long cord on a thin gauge, which warms at full load."
+      "watchFor": "A cord gauge left unprinted on a strip sold as heavy duty."
     },
     {
       "spec": "1250W overload, 10A over-current",
@@ -632,7 +632,7 @@
     {
       "task": "Read the GE's light",
       "interval": "Each month",
-      "why": "The GE's protected light is the only warning among these six, so a dark lamp means 800 joules are gone and the strip is only a cord."
+      "why": "The GE's protected light is the only warning among these six, so when it goes dark the 800 joules are used up and you are holding a plain cord."
     },
     {
       "task": "Date the TROND",
@@ -666,7 +666,7 @@
     },
     {
       "q": "Why does the cap matter if the strips all cost about the same?",
-      "a": "Because the joule ratings do not follow price. At or under $30 you can buy 800 joules or 4000, and the cap does not tell you which. Read the figure before the price, and treat the TROND at 4000 as the pick most likely to drift above the line."
+      "a": "Because the joule ratings do not follow price. At or under $30 you can buy 800 joules or 4000, and the cap does not tell you which. Read the figure before the price, and watch the TROND at 4000, because it is the one whose price will creep up first."
     },
     {
       "q": "Should I worry that none of these has a UL 1449 number?",

@@ -359,7 +359,7 @@
           "value": "14.6 x 5.6 x 2.3 inches"
         }
       ],
-      "description": "The Furman SS-6 is the odd one out, and I include it to show what a small joule budget looks like. At 540 joules it holds roughly an eighth of the energy of the CyberPower, which means a heavy surge year could spend it faster than the others and leave a rack running on a worn protector. What you buy instead is a heavy steel case, a breaker and an EMI and RFI filter, a Furman habit that audio people trust.\n\nBecause the filter prints no decibel figure, the claim cannot be compared with the Tripp Lite's or anyone else's. The strip has six outlets, no cable protection and no stated safety standard, so it leans entirely on the reputation of its maker and the quality of its case. I would trust it on an amplifier or a turntable where hum matters more than surge life, and on nothing else.\n\nIt stands vertically, which means it works as a power block bolted to a rack rail or screwed behind a shelf. The steel case does not melt in a fault and takes a knock without cracking. It is the wrong choice for a television with a cable box and a console, and a buyer who wants a long surge life should step up to the ECHOGEAR or the Monster instead. Its 15A breaker and heavy steel suit a workshop rack as much as a living room, and that is where its small joule figure is easiest to forgive.",
+      "description": "The Furman SS-6 is the odd one out, and I include it to show what a small joule budget looks like. At 540 joules it holds roughly an eighth of the energy of the CyberPower, which means a heavy surge year could spend it faster than the others and leave a rack running on a worn protector. What you buy instead is a heavy steel case, a breaker and an EMI and RFI filter, a Furman habit that audio people trust.\n\nBecause the filter prints no decibel figure, the claim cannot be compared with the Tripp Lite's or anyone else's. The strip has six outlets, no cable protection and no stated safety standard, so it leans entirely on the reputation of its maker and the quality of its case. I would trust it on an amplifier or a turntable where hum matters more than surge life, and on nothing else.\n\nIt stands vertically, which means it works as a power block bolted to a rack rail or screwed behind a shelf. The steel case does not melt in a fault and takes a knock without cracking. Put a television, a cable box and a console on it and its 540 joules go quickly, so a buyer who wants a long surge life should step up to the ECHOGEAR or the Monster. Its 15A breaker and heavy steel suit a workshop rack as much as a living room, and that is where its small joule figure is easiest to forgive.",
       "bestFor": "An amplifier, turntable or small audio rack where hum matters more than the size of the joule budget.",
       "pros": [
         "Heavy steel case survives a knock and does not melt in a fault",
@@ -616,7 +616,7 @@
     {
       "task": "Read the protection lights",
       "interval": "Every month",
-      "why": "The Tripp Lite shows ground and protection lamps, and a dark protection lamp means 4200 joules are gone and the strip is only an extension lead."
+      "why": "The Tripp Lite shows ground and protection lamps, and once the protection lamp goes out all 4200 joules have been used and you are holding an extension lead."
     },
     {
       "task": "Replace the strip on a schedule",

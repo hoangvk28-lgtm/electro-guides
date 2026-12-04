@@ -1,0 +1,779 @@
+{
+  "guideSlug": "best-docking-station-under-100",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "docking station under $100",
+  "guideTitle": "Best Docking Stations Under $100 (2026)",
+  "metaTitle": "Best Docking Station Under $100",
+  "metaDescription": "Six docks under $100, judged on what the cap leaves once power is paid for: the charge reaching the laptop, the ports that survive and the charger you buy.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A hundred dollars buys a dock with most of the dock idea intact and a few of its parts taken out. The case is metal, the cable is short, the video chip is a modest one, and the list of ports has been trimmed to the ones that cost least. What the cap really decides is which corner gets cut, and the interesting question is not what a dock has but what it gave up to fit under the line.",
+    "Power is the first place the cut shows. Every dock in the band prints a round number on its charging port, and the number is what the port will accept, not what reaches the laptop. The gap between the two is the dock's own consumption, and the cap squeezes it from both sides: a maker that wants a low price also wants a small, cool, cheap power stage, so the share returned to the laptop is a modest one.",
+    "That gap is the subject of a fuller argument elsewhere on this site, and here it is a starting point only. This guide asks what is left over once you have paid for the power: how many ports run at a modern speed, how many screens the dock lights, whether a charger is in the box, and how much of the budget a charger would take back. The answers sort six docks into an honest order."
+  ],
+  "expertTake": "Read the output figure beside the input figure, then price the charger you would still need to buy. A dock that returns 90W from a 100W input and ships no charger costs more than its tag, and one that prints nothing about its output is asking for trust. After power, ask what ports survive: the fast ones are rarely labelled. Ignore the in-one count and judge on two figures, watts to the laptop and screens at their refresh rate. The WD19S is the pick whose price already includes the part the others make you buy.",
+  "products": [
+    {
+      "asin": "B0DW85W3FV",
+      "badge": "Best printed power in and out",
+      "name": "Acer 9-in-1 USB-C dock, dual 4K 60Hz HDMI, 100W in, 90W out",
+      "specs": [
+        "100W in, 90W out",
+        "Dual 4K 60Hz HDMI",
+        "Four 5Gbps ports",
+        "SD and microSD",
+        "Built-in 0.65 ft cable"
+      ],
+      "specList": [
+        {
+          "label": "Power",
+          "value": "Up to 100W in, up to 90W to the laptop, 100W or larger adapter not included"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI at 4K 60Hz, HDMI 2.0 or higher needed"
+        },
+        {
+          "label": "USB",
+          "value": "3 USB-A and 1 USB-C at 5Gbps"
+        },
+        {
+          "label": "Cards",
+          "value": "SD and microSD, up to 104Mbps"
+        },
+        {
+          "label": "Host cable",
+          "value": "Built in, 0.65 ft"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium alloy"
+        },
+        {
+          "label": "Security",
+          "value": "Lock button, one click on Windows"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "Mirror only on external screens"
+        }
+      ],
+      "description": "The Acer prints both of the power figures the cap tends to hide, and that alone puts it first. It accepts up to 100W and passes up to 90W to the laptop, so the dock keeps about a tenth for its own electronics, and the maker says outright that a 100W or larger adapter is required and not included. That is the whole power story in one sentence, and the full argument sits in our one-cable guide.\n\nWhat the cap leaves around it is a tidy and slightly narrow dock. Both HDMI ports run 4K at 60Hz, every USB port runs at 5Gbps, and an SD and microSD pair reads at up to 104Mbps. The host cable is fixed at 0.65 feet, and a lock button handles a Windows laptop with one click.\n\nThe things the cap took are Ethernet and any 10Gbps port, and the Mac behaviour is the usual cheap-dock limit of mirroring. I would buy it for a Windows laptop on Wi-Fi with two sharp screens. A wired desk should look at the Anker Nano or the WD19S, and a fast SSD owner should choose the UGREEN.",
+      "bestFor": "A Windows laptop on Wi-Fi with two 4K 60Hz screens and a 90W charge to feed it.",
+      "pros": [
+        "Prints both power figures, 100W in and 90W out, so the budget is clear",
+        "Two HDMI outputs hold 4K at 60Hz with the cable requirement spelled out",
+        "Every USB port runs at 5Gbps, so no drive lands on a slow lane",
+        "A lock button and an aluminium body suit a shared hot desk"
+      ],
+      "cons": [
+        "No Ethernet is stated, so a wired desk needs a second device",
+        "The 0.65 ft cable is fixed, so a worn plug retires the whole dock",
+        "The 100W charger is not in the box, which adds to the cap"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0DW85W3FV?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D1XSKZRJ",
+      "badge": "Best fast USB for the money",
+      "name": "UGREEN Revodok Pro 7-in-1 dock, dual 4K 60Hz, four 10Gbps ports",
+      "specs": [
+        "Four 10Gbps ports",
+        "Dual 4K 60Hz HDMI",
+        "100W PD port",
+        "Aluminium body",
+        "0.2 lb"
+      ],
+      "specList": [
+        {
+          "label": "USB",
+          "value": "2 USB-A and 2 USB-C at 10Gbps, data only"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI at 4K 60Hz, needs a DisplayPort 1.4 laptop"
+        },
+        {
+          "label": "Charging",
+          "value": "100W PD port, charger and cable not included, no output figure"
+        },
+        {
+          "label": "Ethernet",
+          "value": "None stated"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium"
+        },
+        {
+          "label": "Weight",
+          "value": "0.2 pounds"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "Extended monitors show the same content"
+        },
+        {
+          "label": "Laptop port",
+          "value": "Full function USB-C or Thunderbolt 3 or 4"
+        }
+      ],
+      "description": "The UGREEN is the dock that spends its budget on speed rather than breadth, and it is the pick that tells you most about what the cap leaves. Four USB ports run at 10Gbps, two USB-A and two USB-C, which is a rare result at this level and the best case for a fast external drive. The ports carry data only, with no charging, video or audio, and the cable between the dock and a drive must also be rated for 10Gbps.\n\nIt pays for that with the power story. The charging port is labelled 100W, with the charger and cable not included, and no output figure is printed, so the share returned to the laptop is unknown. The two HDMI ports hold 4K at 60Hz, and the maker states that a DisplayPort 1.4 laptop is needed and that a Mac shows identical content on every extended monitor.\n\nThere is no Ethernet port, and the aluminium body and 0.2 pound weight suit a bag. I would pick it for a Windows laptop with a fast SSD and two screens, and I would skip it for any wired desk. The Acer prints its power better, and the WD19S is the business alternative.",
+      "bestFor": "A Windows laptop with a fast external SSD, two 4K screens and a charger already on the desk.",
+      "pros": [
+        "Four 10Gbps USB ports are the fastest list of ports in this lineup",
+        "Both HDMI outputs hold 4K at 60Hz from a DisplayPort 1.4 laptop",
+        "A 100W power port keeps the same single cable feeding the laptop",
+        "Aluminium body and 0.2 pounds make it easy to carry between desks"
+      ],
+      "cons": [
+        "No output figure is printed for the 100W port, so the real charge is unknown",
+        "No Ethernet port, and no charger or cable ships in the box",
+        "A Mac shows the same content on every extended monitor, never two windows"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0D1XSKZRJ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41mu6428AkL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H1VSCNRF",
+      "badge": "Most ports for a Windows desk",
+      "name": "TobenONE 19-in-1 dock, ten USB ports, dual 4K HDMI, Gigabit, 100W",
+      "specs": [
+        "Ten USB ports",
+        "Dual 4K HDMI",
+        "Gigabit Ethernet",
+        "100W pass-through",
+        "No power adapter"
+      ],
+      "specList": [
+        {
+          "label": "USB",
+          "value": "Ten ports at 5Gbps file transfer"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI at 4K, plug and play with no driver"
+        },
+        {
+          "label": "Charging",
+          "value": "100W pass-through, needs a 65W or larger adapter, not included"
+        },
+        {
+          "label": "Ethernet",
+          "value": "Gigabit"
+        },
+        {
+          "label": "Cards",
+          "value": "SD and microSD"
+        },
+        {
+          "label": "Audio",
+          "value": "3.5mm jack"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Windows and Chrome OS, not recommended for Mac"
+        },
+        {
+          "label": "Weight",
+          "value": "0.68 pounds"
+        }
+      ],
+      "description": "The TobenONE is the dock that puts the cap's savings in the box rather than the chip, and it shows in the count. Ten USB ports, two 4K HDMI outputs, Gigabit Ethernet, SD and microSD slots and an audio jack make a desk from one cable, with 5Gbps file transfer on the data ports. It is the most connected dock in this lineup by some margin, and the maker says the setup needs no drivers.\n\nThe cap shows in what is missing. No power adapter is included, the maker says the 100W pass-through needs a 65W or larger adapter, and no output figure is printed, so the share returned to the laptop is not known. No refresh rate is printed for the two 4K screens, which is the number I would want before buying for a desk that scrolls.\n\nIt is built for Windows and Chrome OS laptops with full-featured USB-C ports and is not recommended for Mac users, which the maker says outright. At 0.68 pounds it is a desk dock and not a bag dock. A crowded Windows desk is its home, and a MacBook or a travel bag is the wrong place for it.",
+      "bestFor": "A Windows desk with many peripherals, a wired network and two monitors on a charger you already own.",
+      "pros": [
+        "Ten USB ports mean a crowded desk never needs a second hub",
+        "Gigabit Ethernet and two 4K HDMI outputs make a whole desk from one cable",
+        "States plainly that it needs a 65W or larger adapter that is not included",
+        "Plug and play with no driver, which keeps a work laptop's software untouched"
+      ],
+      "cons": [
+        "No refresh rate is printed for the two 4K screens on the box",
+        "No output figure and no charger, so the charge to the laptop is open",
+        "Not recommended for a Mac, and at 0.68 pounds it is a desk dock"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H1VSCNRF?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41bmnyjzrhL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GX4MGD9X",
+      "badge": "Best at stating its 15W reserve",
+      "name": "UANTIN 10-in-1 USB-C dock, dual HDMI 4K 30Hz, 100W in, 85W out",
+      "specs": [
+        "100W in, 85W out",
+        "Dual HDMI 4K 30Hz",
+        "Two 5Gbps USB-C",
+        "Aluminium body",
+        "0.98 ft cable"
+      ],
+      "specList": [
+        {
+          "label": "Power",
+          "value": "Up to 100W in, about 15W reserved, up to 85W out"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI at up to 4K 30Hz, MST on Windows"
+        },
+        {
+          "label": "USB-C",
+          "value": "Two ports at 5Gbps, data only"
+        },
+        {
+          "label": "USB-A",
+          "value": "One 3.0 at 5Gbps and two 2.0"
+        },
+        {
+          "label": "Cards",
+          "value": "SD and microSD"
+        },
+        {
+          "label": "Host cable",
+          "value": "Built-in nylon braided, 0.98 ft"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium alloy"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "Mirror only"
+        }
+      ],
+      "description": "The UANTIN is the most candid dock on the page about its power tax, and it states the reserve as a number: about 15W is kept for the dock and up to 85W reaches the laptop. That makes it the easiest of the six to price, because the arithmetic is on the box. A 90W laptop will lose a little charge under load, and a 65W laptop will not notice.\n\nThe cap shows in the screens. Both HDMI ports run to 4K at 30Hz, extended on Windows through MST and mirrored on a Mac, which suits documents and not motion. Two USB-C ports carry 5Gbps data only, and one USB-A is 3.0 while two are 2.0. The aluminium body and the braided 0.98 foot cable are built into the unit.\n\nThere is no Ethernet port. For a Windows laptop on Wi-Fi with two document screens it is a fair and honest dock, and a dock that scrolls video all day should look at the Acer. The 85W figure matters more than the 30Hz, and I would read it first.",
+      "bestFor": "A Windows laptop on Wi-Fi with two document screens and a 65W to 85W charge budget.",
+      "pros": [
+        "States the 15W reserve and the 85W output, so the arithmetic is on the box",
+        "Windows extends the two HDMI screens through MST with no driver",
+        "Aluminium body and a braided cable are built for daily commuting",
+        "Two data-only USB-C ports at 5Gbps leave the power port for charging"
+      ],
+      "cons": [
+        "Both screens run at 4K 30Hz, visibly choppy for scrolling and video",
+        "No Ethernet port, and two of its five USB ports are USB 2.0",
+        "A Mac mirrors both screens and the 0.98 ft cable is fixed"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GX4MGD9X?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41NDxCWyQNL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B08XNJDRFB",
+      "badge": "Best business dock with an adapter",
+      "name": "Dell WD19S 180W dock, 130W power delivery, HDMI and dual DisplayPort",
+      "specs": [
+        "180W adapter",
+        "130W power delivery",
+        "HDMI and dual DisplayPort",
+        "USB-C connection",
+        "Business design"
+      ],
+      "specList": [
+        {
+          "label": "Power adapter",
+          "value": "180W"
+        },
+        {
+          "label": "Charging",
+          "value": "130W power delivery to the laptop"
+        },
+        {
+          "label": "Video outputs",
+          "value": "HDMI and dual DisplayPort"
+        },
+        {
+          "label": "Connection",
+          "value": "USB-C"
+        },
+        {
+          "label": "Other ports",
+          "value": "Not itemised in Dell's title"
+        },
+        {
+          "label": "Colour",
+          "value": "Black"
+        },
+        {
+          "label": "Weight",
+          "value": "1.28 pounds"
+        },
+        {
+          "label": "Warranty",
+          "value": "Not stated"
+        }
+      ],
+      "description": "The WD19S is the only dock here that ships a large adapter, and it prints both numbers: 180W in and 130W to the laptop. That is the most generous pair in the lineup, and a charger you do not have to buy is worth real money against a hundred dollar cap. It returns 130W, which covers a business laptop whose own adapter is 90W or 130W.\n\nThe cap shows in what Dell leaves off the box. The title names HDMI and two DisplayPort outputs and nothing else, so the port list, the Ethernet speed and the refresh rates are all unprinted. It connects over USB-C and does not claim Thunderbolt. At 1.28 pounds it is a desk dock and not a travel dock.\n\nFor a Windows business laptop that needs three screens and a charger in the box, it is the strongest answer at the cap. For a buyer who wants a printed port list or a MacBook-friendly design, it is not. I would check Dell's own page for the model before buying, since the title leaves most of the questions open.",
+      "bestFor": "A Windows business laptop with a 130W adapter that needs three screens and a dock that ships its power.",
+      "pros": [
+        "A 180W adapter and 130W to the laptop are both printed and both generous",
+        "HDMI plus two DisplayPort outputs cover a three-screen desk without adapters",
+        "The adapter ships in the box, which saves the charger purchase the cap hides",
+        "A proven business design that fleets can repeat across a desk range"
+      ],
+      "cons": [
+        "The title prints almost nothing else, so ports and refresh rates are unconfirmed",
+        "No Thunderbolt, and a MacBook gains no workaround for its display limit",
+        "At 1.28 pounds it is a desk dock and does not travel well"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B08XNJDRFB?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/316FBdvsaBL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CRDJRZP6",
+      "badge": "Most video outputs, slowest USB",
+      "name": "HoDo 8-in-1 dock, two HDMI plus DP plus VGA, 100W in, 87W out",
+      "specs": [
+        "100W in, 87W out",
+        "Two HDMI, DP and VGA",
+        "Three USB 2.0 ports",
+        "65W adapter minimum",
+        "Mac mirrors"
+      ],
+      "specList": [
+        {
+          "label": "Power",
+          "value": "Up to 100W in, 87W out, 65W adapter at least, not included"
+        },
+        {
+          "label": "HDMI",
+          "value": "Two ports, one at 4K 60Hz and one at 4K 30Hz"
+        },
+        {
+          "label": "DisplayPort",
+          "value": "One port at 4K 60Hz, needs DP 1.4"
+        },
+        {
+          "label": "VGA",
+          "value": "1080p, and plugging it in caps every display at 1080p"
+        },
+        {
+          "label": "USB",
+          "value": "Three USB 2.0 ports at up to 480Mbps"
+        },
+        {
+          "label": "Ethernet",
+          "value": "None stated"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "External screens show the same picture"
+        },
+        {
+          "label": "Weight",
+          "value": "0.29 pounds"
+        }
+      ],
+      "description": "The HoDo is the dock where the cap has cut the USB and kept the video, and it prints enough to show both sides. The power pair is 100W in and 87W out, with a 65W adapter named as the minimum and a warning that a weaker one may raise a system warning, and no adapter is in the box. That is a clear statement and a small one.\n\nThe video list is the longest here: two HDMI ports at 4K, one at 60Hz and one at 30Hz, a DisplayPort at 4K 60Hz and a VGA port at 1080p. Plugging in the VGA port caps every display at 1080p, which is a rule worth knowing before you pull a cable out of a drawer. Every USB port is USB 2.0, three in all, so a drive or a card reader will crawl.\n\nThere is no Ethernet port, and a Mac shows the same picture on every screen. It is a dock for a Windows laptop with a mixed pile of monitors and a keyboard and a mouse, and nothing faster. A desk with a drive on it should skip it for the UGREEN, and a wired desk should skip it for the TobenONE.",
+      "bestFor": "A Windows laptop that connects to a pile of mixed monitors and needs only a keyboard and a mouse on USB.",
+      "pros": [
+        "Four video outputs let a Windows laptop run a crowded mixed-monitor desk",
+        "States 100W in, 87W out and a 65W minimum adapter, so the power is clear",
+        "Prints its display limits plainly, including the VGA rule",
+        "Light at 0.29 pounds, so it moves between desks without a thought"
+      ],
+      "cons": [
+        "Every USB port is USB 2.0, which crawls with a drive or a card reader",
+        "No Ethernet port is stated, so a wired desk needs another device",
+        "Plugging in VGA caps every display at 1080p, which surprises buyers"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0CRDJRZP6?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41oeLbIgAwL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The output figure beside the input",
+      "explanation": "The input is the label and the output is the answer. The Acer prints 90W from 100W, the HoDo 87W, the UANTIN 85W and the WD19S 130W from a 180W adapter, while the UGREEN and the TobenONE print only a 100W port. A dock that prints no output is asking for trust, and a laptop that draws more than the output will lose charge under load. Our one-cable guide covers the arithmetic in full. The gap between the Acer's 90W and the UANTIN's 85W looks small and decides which of two laptops keeps its battery through a long export. A dock this cheap earns its place by being honest about the one number it can print, and the Acer is the clearest example."
+    },
+    {
+      "criterion": "The charger the cap hides",
+      "explanation": "Only the WD19S ships a power adapter, a 180W unit. The Acer needs a 100W or larger adapter, the TobenONE needs a 65W or larger one and the HoDo names 65W as a minimum, and none of the three ships one. A dock sold under the cap that needs a charger on top may no longer fit under it, so count the adapter before you compare tags. That is why the WD19S ranks above docks with better screens: its price already contains the part the others make you buy."
+    },
+    {
+      "criterion": "The ports that survive",
+      "explanation": "The cap decides the port mix. The UGREEN keeps four 10Gbps ports, the TobenONE keeps ten at 5Gbps and a Gigabit port, the Acer keeps four at 5Gbps, the UANTIN keeps two at 5Gbps and two at 480Mbps, and the HoDo keeps three at 480Mbps. A fast drive wants the UGREEN and a crowded desk wants the TobenONE. The Acer's flat 5Gbps list and the UGREEN's four 10Gbps ports are the two answers that need no sorting, because every data port is as fast as the next."
+    },
+    {
+      "criterion": "Screens and refresh",
+      "explanation": "The Acer prints two 4K screens at 60Hz and the UGREEN does the same from a DisplayPort 1.4 laptop. The UANTIN prints two at 4K 30Hz, the HoDo pairs one at 60Hz with one at 30Hz, the TobenONE prints no refresh rate at all, and the WD19S prints outputs without a rate. A screen count with no refresh rate is half an answer. The TobenONE prints two 4K outputs and no rate, and the WD19S prints three outputs and no resolution, so both ask the buyer to find the number on the maker's own page. The TobenONE and the HoDo are the two where a quiet bargain turns into a loud annoyance within a month, so read their notes first."
+    },
+    {
+      "criterion": "Ethernet, present or missing",
+      "explanation": "The TobenONE carries Gigabit and the WD19S is a business dock that normally does, while the Acer, the UGREEN, the UANTIN and the HoDo print no Ethernet port at all. A wired desk should decide this first, because a USB adapter takes one of the few good ports and adds a failure point. The TobenONE is the only pick that pairs Gigabit with ten USB ports, and that pairing is the reason it exists in this lineup."
+    },
+    {
+      "criterion": "Mac behaviour and support",
+      "explanation": "Every dock here limits a Mac to mirroring, and the TobenONE says it is not recommended for one. None of the six prints a warranty term worth relying on, so the order record is the only claim you hold on the Acer, the UGREEN or the WD19S. Treat the dock as replaceable in two or three years, and keep the receipt."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Power, both figures",
+      "description": "Each dock was read for a printed output beside its input. The Acer, the UANTIN, the HoDo and the WD19S printed both and led, while the UGREEN and the TobenONE printed only a rating. A dock that printed one number was ranked as unconfirmed. The Acer's candid pair earned the first place before a single port was counted."
+    },
+    {
+      "title": "The charger question",
+      "description": "Whether a charger ships was read as part of the price. The WD19S ships a 180W adapter and the other five do not, which moved the cap's real cost. We evaluated each pick against the cost of a charger it would still need. The WD19S's shipped adapter was worth more than any single port on the others."
+    },
+    {
+      "title": "What the ports kept",
+      "description": "The port mix was read for which speeds survived the cap. The UGREEN kept 10Gbps, the TobenONE kept count and Ethernet, and the HoDo kept only USB 2.0. A dock was credited for printing the speeds, since the fast port is rarely labelled. The TobenONE's ten ports were ranked on usefulness, not count. The HoDo's all-USB-2.0 list was marked as a trade, not as a fault."
+    },
+    {
+      "title": "Screens at their refresh",
+      "description": "Every screen figure was read with its refresh rate. The Acer's 60Hz pair led, the UANTIN's 30Hz pair and the HoDo's mixed pair followed, and the TobenONE and WD19S, which print no rate, were marked down for silence. The two 4K pairs at 60Hz led, and silence on the figure cost every dock that kept it."
+    },
+    {
+      "title": "How the Performance Scores are assembled",
+      "description": "A word on the Performance Scores. They are assembled from three pieces: whether the maker prints both power figures, how much of the cap is left for a charger, and what the ports cost to keep. Each piece is a judgement by the team from the printed figures, so two readers with different laptops can fairly rank these differently. None of the six earns a score for a figure it does not print."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the charger you own",
+      "intro": "Whether you already own a 100W charger changes which dock is cheap.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "No charger, and a business laptop",
+            "A dock that ships its adapter",
+            "Dell WD19S"
+          ],
+          [
+            "A 100W charger already on the desk",
+            "A dock that prints its output",
+            "Acer 9-in-1"
+          ],
+          [
+            "A 65W charger and two document screens",
+            "85W is plenty",
+            "UANTIN 10-in-1"
+          ],
+          [
+            "A 100W charger and a fast SSD",
+            "Four 10Gbps ports",
+            "UGREEN Revodok Pro"
+          ],
+          [
+            "A 65W charger and many peripherals",
+            "Ten USB ports",
+            "TobenONE 19-in-1"
+          ]
+        ]
+      },
+      "note": "The WD19S is the only pick here that makes the charger part of the price."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Cheap-dock complaints trace to the power or the ports, and each has a pick that avoids it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The laptop loses charge under load",
+            "The dock returns less than the laptop draws",
+            "Dell WD19S"
+          ],
+          [
+            "A drive copies at a crawl",
+            "It sits on a USB 2.0 port",
+            "UGREEN Revodok Pro"
+          ],
+          [
+            "The second screen is choppy",
+            "It is running at 4K 30Hz",
+            "Acer 9-in-1"
+          ],
+          [
+            "No wired network",
+            "The dock has no Ethernet port",
+            "TobenONE 19-in-1"
+          ],
+          [
+            "Every screen drops to 1080p",
+            "A VGA cable shares the bandwidth",
+            "Acer 9-in-1"
+          ]
+        ]
+      },
+      "note": "The VGA drop is a HoDo rule, and the Acer has no VGA port to cause it."
+    },
+    {
+      "subheading": "Acer versus UGREEN",
+      "intro": "These two both hold dual 4K at 60Hz and split on power against port speed.",
+      "cards": [
+        {
+          "label": "Power",
+          "text": "The Acer prints 100W in and 90W out, where the UGREEN prints only a 100W port with no output figure."
+        },
+        {
+          "label": "Ports",
+          "text": "The UGREEN runs four ports at 10Gbps against the Acer's four at 5Gbps, which favours a fast drive."
+        },
+        {
+          "label": "Cable",
+          "text": "The Acer's 0.65 ft cable is fixed, and the UGREEN takes a cable you choose and can replace."
+        },
+        {
+          "label": "Extras",
+          "text": "The Acer adds a lock button and card slots, and the UGREEN adds a lighter body."
+        }
+      ]
+    },
+    {
+      "subheading": "What the cap leaves of the ports",
+      "intro": "The $100 line chooses the ports a dock keeps, and the choices differ.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A fast external SSD",
+            "A 10Gbps data port",
+            "UGREEN Revodok Pro"
+          ],
+          [
+            "A wired Gigabit desk",
+            "Ethernet and many ports",
+            "TobenONE 19-in-1"
+          ],
+          [
+            "A card reader for photos",
+            "SD and microSD slots",
+            "Acer 9-in-1"
+          ],
+          [
+            "A keyboard and a mouse only",
+            "USB 2.0 is plenty",
+            "HoDo 8-in-1"
+          ],
+          [
+            "Three screens on Windows",
+            "HDMI and two DisplayPort",
+            "Dell WD19S"
+          ]
+        ]
+      },
+      "note": "The TobenONE and the WD19S are the two that carry Ethernet."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Each saving under $100 shows in the maker's own text.",
+      "cards": [
+        {
+          "label": "HoDo 8-in-1",
+          "text": "The HoDo buys four video outputs and pays with three USB 2.0 ports and no Ethernet."
+        },
+        {
+          "label": "UANTIN 10-in-1",
+          "text": "The UANTIN is the plainest way to two document screens and pays with 30Hz on both."
+        },
+        {
+          "label": "UGREEN Revodok Pro",
+          "text": "The UGREEN sits at the lowest tier here and gives up an output figure, Ethernet and the charger."
+        },
+        {
+          "label": "TobenONE 19-in-1",
+          "text": "The TobenONE gives you ten ports and gives up a printed refresh rate and a Mac."
+        }
+      ]
+    },
+    {
+      "subheading": "Which screens you own",
+      "intro": "The monitors on your desk narrow the six faster than the ports do.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Two HDMI monitors at 4K 60Hz",
+            "Two HDMI outputs and HDMI 2.0 cables",
+            "Acer 9-in-1"
+          ],
+          [
+            "One HDMI and one DisplayPort monitor",
+            "Both output types",
+            "Dell WD19S"
+          ],
+          [
+            "Three older monitors with VGA",
+            "HDMI, DisplayPort and VGA",
+            "HoDo 8-in-1"
+          ],
+          [
+            "Two document monitors",
+            "Any HDMI lead at 4K 30Hz",
+            "UANTIN 10-in-1"
+          ],
+          [
+            "Two monitors and a wired network",
+            "HDMI and Gigabit Ethernet",
+            "TobenONE 19-in-1"
+          ]
+        ]
+      },
+      "note": "The Acer is the one pick that names the HDMI version the cables must carry."
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "100W in, 90W out",
+      "meaning": "The Acer's pair. The dock keeps a tenth for its own use, and a 90W laptop will just about hold charge.",
+      "watchFor": "The output is the figure that charges."
+    },
+    {
+      "spec": "85W output",
+      "meaning": "The UANTIN's figure after a 15W reserve. A 65W laptop is comfortable and a 90W one is not.",
+      "watchFor": "Compare it with the laptop's adapter label."
+    },
+    {
+      "spec": "130W from a 180W adapter",
+      "meaning": "The WD19S ships its own supply. The remainder runs the dock and its ports.",
+      "watchFor": "The adapter is the part of the price you do not buy twice."
+    },
+    {
+      "spec": "65W adapter minimum",
+      "meaning": "The HoDo and the TobenONE name it. A weaker charger can trigger a system warning.",
+      "watchFor": "Neither dock ships a charger."
+    },
+    {
+      "spec": "10Gbps USB",
+      "meaning": "The UGREEN prints four ports at this speed. The cable must also be rated for it.",
+      "watchFor": "The cap rarely leaves more than one."
+    },
+    {
+      "spec": "USB 2.0, 480Mbps",
+      "meaning": "The HoDo has three and the UANTIN two. Fine for a mouse, a crawl for a drive.",
+      "watchFor": "Unmarked on the chassis."
+    },
+    {
+      "spec": "Not recommended for Mac",
+      "meaning": "The TobenONE says so outright. A Mac may mirror or fail to extend through it.",
+      "watchFor": "Most docks here limit a Mac."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Match the charger to the minimum",
+      "interval": "At setup",
+      "why": "The HoDo and the TobenONE both name a 65W minimum, and a weaker charger can raise a warning or throttle the dock. A label on the charger saves the next person the guess."
+    },
+    {
+      "task": "Test the fast port with a big file",
+      "interval": "At setup",
+      "why": "On the UGREEN, copying one large file shows whether the drive landed on a 10Gbps lane."
+    },
+    {
+      "task": "Reseat the fixed cable",
+      "interval": "If a screen drops",
+      "why": "The Acer's 0.65 ft cable puts all strain on one plug, and a loose seat looks like a failing monitor. A bent plug is the commonest end for a fixed-cable dock."
+    },
+    {
+      "task": "Wipe the vents",
+      "interval": "Every three months",
+      "why": "The WD19S runs a 180W adapter and a display controller in one case, and dust raises the temperature of both."
+    },
+    {
+      "task": "Keep the receipt",
+      "interval": "At purchase",
+      "why": "None of the six prints a warranty term worth relying on, so the order record is your only claim."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a $100 dock enough?",
+      "a": "For two screens, a charger and a handful of peripherals, yes. The Acer and the UGREEN hold two 4K screens at 60Hz and the WD19S ships a charger. For a wired desk with a fast drive and a third screen, the cap starts to bite, and the TobenONE and the WD19S carry the most. The WD19S is the pick that changes the arithmetic because it ships power. Where a dock prints its output, the figure is a promise you can hold it to."
+    },
+    {
+      "q": "How much power reaches my laptop?",
+      "a": "It depends on the dock. The Acer returns up to 90W, the HoDo 87W, the UANTIN 85W and the WD19S 130W. The UGREEN and the TobenONE print no output figure. A laptop whose adapter is larger than the output will charge slowly under load, and our one-cable guide covers the arithmetic. Check the adapter label on your laptop before comparing any of the figures. A dock that quietly returns 85W is still a good dock for a 65W laptop."
+    },
+    {
+      "q": "Do I need to buy a charger separately?",
+      "a": "For five of the six, yes. Only the WD19S ships a power adapter. The Acer needs a 100W or larger one, and the HoDo and TobenONE name a 65W minimum. Count the charger into the price before you decide the dock fits the cap. The Acer's own text names a 100W or larger adapter as a requirement. The adapter is the single biggest hidden line in the budget."
+    },
+    {
+      "q": "Which dock suits a MacBook?",
+      "a": "None of these is a good Mac dock. The TobenONE is not recommended for Mac, and the Acer, the UGREEN, the UANTIN and the HoDo mirror screens on macOS. A MacBook that needs two screens should read our MacBook Pro guides, which cover the chip limits. That is a limit of macOS and of these chips, and no setting changes it."
+    },
+    {
+      "q": "Does the dock need a driver?",
+      "a": "None of the six does. The TobenONE says plug and play with no driver, and the others rely on the laptop's own DisplayPort. That keeps a work laptop's software untouched and ties the screen count to the laptop's graphics. A dock that relies on the laptop's graphics also fails when those graphics cannot carry the count."
+    },
+    {
+      "q": "What does a USB 2.0 port do to a drive?",
+      "a": "It limits it to 480Mbps, which is a tenth of a 5Gbps port. The HoDo has three and the UANTIN two. The UGREEN's four 10Gbps ports and the Acer's four at 5Gbps avoid the problem entirely. A mouse and a keyboard never notice."
+    },
+    {
+      "q": "How long will a dock like this last?",
+      "a": "Plan for two to three years and treat it as replaceable. None of the six prints a warranty term worth relying on. The first parts to wear are the fixed cable on the Acer and the UANTIN and the USB connectors. Plan the replacement when the laptop is replaced, since the port mix tends to date together."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Station for Ethernet and Power in One Cable",
+      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+    },
+    {
+      "title": "Best Docking Stations for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    },
+    {
+      "title": "Best Docking Stations That Do Not Overheat",
+      "href": "/guide/best-docking-station-that-does-not-overheat"
+    },
+    {
+      "title": "Best KVM Switch Under $100",
+      "href": "/guide/best-kvm-switch-under-100"
+    },
+    {
+      "title": "Best KVM Switch Under $50",
+      "href": "/guide/best-kvm-switch-under-50"
+    },
+    {
+      "title": "Best KVM Switch for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41Zt6JO09EL._SL500_.jpg"
+}
