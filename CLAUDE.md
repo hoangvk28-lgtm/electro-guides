@@ -870,6 +870,29 @@ Two corollaries worth having:
   earlier swap had already removed another shared pick. Do the sum: a fear of
   one gate produced a worse answer on another.
 
+### Widening a gate re-opens work you have already registered
+
+The banned-phrase ban was widened twice in one round: once to "the record",
+once to its plural and loose forms. Each widening was correct and each one
+invalidated guides that had already passed, been verified and been registered.
+Writer B's 17 were clean under the singular ban and six of them failed the
+moment the plural patterns landed, ten occurrences in total.
+
+That is not an argument against widening a gate mid-round. It is an argument
+for sequencing:
+
+- **Widen the gate before you register, not after.** When a writer's report
+  reveals a gap, as writer A's "57 plural forms remain" did, fix the gate and
+  re-run it across every spec on disk, including the ones already registered,
+  before registering anything else.
+- **Re-run the full gate sweep over all published slugs after any gate
+  change.** `for s in $(ls data/guides/*.ts | ...); do selfcheck $s; done` takes
+  a minute and is the only thing that tells you how far back the change reaches.
+- **Keep the writer resumable until the wave is closed.** Writer B was resumed
+  three times, and the third time was only possible because nothing had been
+  done to make it unreachable. A coordinator who closes a writer out as soon as
+  its list is registered pays for the next gate change in its own prose.
+
 ### Silence from `lineup-overlap.mjs` is the pass
 
 A writer reported that it could not confirm its own overlap count because the
