@@ -71,103 +71,33 @@
   ]
  },
  {
-  "slug": "best-smart-lock-for-airbnb",
+  "slug": "best-smart-home-hub-for-zigbee-and-zwave",
   "categorySlug": "smart-home",
-  "cluster": "smart-lock",
+  "cluster": "smart-home-hub",
   "priceCap": null,
   "keywords": [
-   "smart lock for airbnb",
-   "smart lock for airbnb 2026"
+   "smart home hub for zigbee and zwave",
+   "smart home hub for zigbee and zwave 2026"
   ]
  },
  {
-  "slug": "best-smart-lock-for-renters",
+  "slug": "best-smart-home-hub-for-matter-devices",
   "categorySlug": "smart-home",
-  "cluster": "smart-lock",
+  "cluster": "smart-home-hub",
   "priceCap": null,
   "keywords": [
-   "smart lock for renters",
-   "smart lock for renters 2026"
+   "smart home hub for matter devices",
+   "smart home hub for matter devices 2026"
   ]
  },
  {
-  "slug": "best-smart-lock-for-front-door-with-deadbolt",
+  "slug": "best-smart-home-hub-for-local-control",
   "categorySlug": "smart-home",
-  "cluster": "smart-lock",
+  "cluster": "smart-home-hub",
   "priceCap": null,
   "keywords": [
-   "smart lock for front door with deadbolt",
-   "smart lock for front door with deadbolt 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-for-sliding-doors",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock for sliding doors",
-   "smart lock for sliding doors 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-with-keypad-and-key-backup",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock with keypad and key backup",
-   "smart lock with keypad and key backup 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-with-fingerprint-reader",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock with fingerprint reader",
-   "smart lock with fingerprint reader 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-that-works-in-cold-weather",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock that works in cold weather",
-   "smart lock that works in cold weather 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-for-google-home",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock for google home",
-   "smart lock for google home 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-for-apple-homekit",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock for apple homekit",
-   "smart lock for apple homekit 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-for-home-assistant",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": null,
-  "keywords": [
-   "smart lock for home assistant",
-   "smart lock for home assistant 2026"
+   "smart home hub for local control",
+   "smart home hub for local control 2026"
   ]
  },
  {
@@ -178,6 +108,16 @@
   "keywords": [
    "smart home hub for beginners",
    "smart home hub for beginners 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-home-hub-without-a-monthly-fee",
+  "categorySlug": "smart-home",
+  "cluster": "smart-home-hub",
+  "priceCap": null,
+  "keywords": [
+   "smart home hub without a monthly fee",
+   "smart home hub without a monthly fee 2026"
   ]
  },
  {
@@ -351,6 +291,26 @@
   ]
  },
  {
+  "slug": "best-smart-home-hub-for-zigbee-and-zwave-under-50",
+  "categorySlug": "smart-home",
+  "cluster": "smart-home-hub",
+  "priceCap": 50,
+  "keywords": [
+   "smart home hub for zigbee and zwave under $50",
+   "smart home hub for zigbee and zwave under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-home-hub-for-zigbee-and-zwave-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "smart-home-hub",
+  "priceCap": 100,
+  "keywords": [
+   "smart home hub for zigbee and zwave under $100",
+   "smart home hub for zigbee and zwave under $100 2026"
+  ]
+ },
+ {
   "slug": "best-pet-camera-with-treat-dispenser-under-50",
   "categorySlug": "smart-home",
   "cluster": "pet-camera",
@@ -388,6 +348,16 @@
   "keywords": [
    "laptop stand for desk and lap use under $30",
    "laptop stand for desk and lap use under $30 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-home-hub-for-matter-devices-under-50",
+  "categorySlug": "smart-home",
+  "cluster": "smart-home-hub",
+  "priceCap": 50,
+  "keywords": [
+   "smart home hub for matter devices under $50",
+   "smart home hub for matter devices under $50 2026"
   ]
  },
  {
@@ -438,26 +408,6 @@
   "keywords": [
    "laptop stand for 17 inch laptops under $30",
    "laptop stand for 17 inch laptops under $30 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-for-front-door-with-deadbolt-under-75",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": 75,
-  "keywords": [
-   "smart lock for front door with deadbolt under $75",
-   "smart lock for front door with deadbolt under $75 2026"
-  ]
- },
- {
-  "slug": "best-smart-lock-for-front-door-with-deadbolt-under-100",
-  "categorySlug": "smart-home",
-  "cluster": "smart-lock",
-  "priceCap": 100,
-  "keywords": [
-   "smart lock for front door with deadbolt under $100",
-   "smart lock for front door with deadbolt under $100 2026"
   ]
  },
  {

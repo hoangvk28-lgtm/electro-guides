@@ -9,7 +9,7 @@
 //   waves/topics-w<NN>.json   Stage A input, 50 topics a wave, clusters intact
 // and docs/TOPIC-PLAN.md is written by hand, not here.
 
-import { writeFileSync, mkdirSync, rmSync, existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, writeFileSync, mkdirSync, rmSync } from "node:fs";
 import { PRODUCTS, BANKS } from "./catalog.mjs";
 
 const ROOT = new URL("../../../", import.meta.url).pathname;
@@ -129,14 +129,49 @@ const order = [...byCluster.values()].sort(
     Number(a[0].hard) - Number(b[0].hard) ||
     mean(b.map(words)) - mean(a.map(words)),
 );
-let wave = 1, room = PER_WAVE;
+// Inside a cluster: the most specific constraint first, the bare cap last.
+for (const cluster of order) cluster.sort((a, b) => words(b) - words(a) || a.tier - b.tier);
+
+// Waves 1 to 3 are FROZEN. They were fetched, written and in two cases shipped
+// under the original packing, so renumbering them would orphan the work in
+// flight. Their membership is read back from the emitted wave files.
+const FROZEN_THROUGH = 3;
+const frozen = new Map();
+for (let w = 1; w <= FROZEN_THROUGH; w++) {
+  const f = `${OUT}/waves/topics-w${String(w).padStart(2, "0")}.json`;
+  if (!existsSync(f)) continue;
+  for (const t of JSON.parse(readFileSync(f, "utf-8"))) frozen.set(t.slug, w);
+}
+
+// The original loop filled each wave to exactly PER_WAVE and spilled the
+// remainder into the next one, which split 37 of the 111 clusters across two
+// consecutive waves despite the heading above claiming otherwise. A split
+// cluster is the failure CLAUDE.md section 4b calls out: two writers in two
+// different rounds produce lineups arguing the same thing in the same words,
+// and neither can see the other. So a wave now ends early rather than cut a
+// cluster, and PER_WAVE is a target instead of a quota.
+let wave = FROZEN_THROUGH + 1, room = PER_WAVE;
+const splitClusters = [];
 for (const cluster of order) {
-  // Inside a cluster: the most specific constraint first, the bare cap last.
-  for (const t of cluster.sort((a, b) => words(b) - words(a) || a.tier - b.tier)) {
-    if (room === 0) { wave++; room = PER_WAVE; }
-    t.wave = wave;
-    room--;
+  const loose = cluster.filter((t) => !frozen.has(t.slug));
+  for (const t of cluster) if (frozen.has(t.slug)) t.wave = frozen.get(t.slug);
+  if (!loose.length) continue;
+  // A cluster already part-assigned to a frozen wave is split whatever we do
+  // now; record it so the coordinator briefs the second writer on the first.
+  if (loose.length !== cluster.length) splitClusters.push(cluster[0].cluster);
+  // A cluster larger than a whole wave cannot fit in one, so it takes
+  // consecutive waves of its own and is the only legitimate split.
+  if (loose.length > PER_WAVE) {
+    if (room < PER_WAVE) { wave++; room = PER_WAVE; }
+    for (const t of loose) {
+      if (room === 0) { wave++; room = PER_WAVE; }
+      t.wave = wave; room--;
+    }
+    if (!splitClusters.includes(cluster[0].cluster)) splitClusters.push(cluster[0].cluster);
+    continue;
   }
+  if (loose.length > room) { wave++; room = PER_WAVE; }
+  for (const t of loose) { t.wave = wave; room--; }
 }
 
 // ─── Report ──────────────────────────────────────────────────────────────────
@@ -148,6 +183,18 @@ console.log(`with a price cap: ${topics.filter((t) => t.priceCap).length}`);
 console.log(`contested product types: ${topics.filter((t) => t.hard).length} topics, waves ${
   Math.min(...topics.filter((t) => t.hard).map((t) => t.wave))} to ${wave}`);
 console.log(collisions.length ? `COLLISIONS (${collisions.length}):\n  ${collisions.join("\n  ")}` : "collisions: 0");
+
+// A cluster in two waves is the thing this packing exists to prevent, so the
+// report names every remaining one rather than leaving it to be discovered.
+const perWave = tally("wave");
+const sizes = Object.values(perWave);
+console.log(`wave sizes: min ${Math.min(...sizes)}, max ${Math.max(...sizes)}, target ${PER_WAVE}`);
+const spread = {};
+for (const t of topics) (spread[t.cluster] = spread[t.cluster] || new Set()).add(t.wave);
+const stillSplit = Object.entries(spread).filter(([, v]) => v.size > 1);
+console.log(stillSplit.length
+  ? `clusters split across waves: ${stillSplit.length}\n  ${stillSplit.map(([c, v]) => `${c}: waves ${[...v].sort((a, b) => a - b).join(", ")}`).join("\n  ")}`
+  : "clusters split across waves: 0");
 
 if (!WRITE) { console.log("\ndry run, pass --write to emit the plan"); process.exit(0); }
 

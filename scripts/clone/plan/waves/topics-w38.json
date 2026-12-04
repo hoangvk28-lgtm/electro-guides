@@ -1,503 +1,474 @@
 [
  {
-  "slug": "best-laptop-for-college-students",
+  "slug": "best-monitor-for-eye-strain",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop for college students",
-   "laptop for college students 2026"
+   "monitor for eye strain",
+   "monitor for eye strain 2026"
   ]
  },
  {
-  "slug": "best-laptop-for-nursing-students",
+  "slug": "best-monitor-for-reading-documents",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop for nursing students",
-   "laptop for nursing students 2026"
+   "monitor for reading documents",
+   "monitor for reading documents 2026"
   ]
  },
  {
-  "slug": "best-laptop-for-engineering-students",
+  "slug": "best-monitor-for-macbook-air",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop for engineering students",
-   "laptop for engineering students 2026"
+   "monitor for macbook air",
+   "monitor for macbook air 2026"
   ]
  },
  {
-  "slug": "best-laptop-for-photo-editing",
+  "slug": "best-monitor-for-dual-monitor-setups",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop for photo editing",
-   "laptop for photo editing 2026"
+   "monitor for dual monitor setups",
+   "monitor for dual monitor setups 2026"
   ]
  },
  {
-  "slug": "best-laptop-for-video-editing",
+  "slug": "best-monitor-for-small-desks",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop for video editing",
-   "laptop for video editing 2026"
+   "monitor for small desks",
+   "monitor for small desks 2026"
   ]
  },
  {
-  "slug": "best-laptop-for-travel-nurses",
+  "slug": "best-monitor-for-colour-accurate-work",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop for travel nurses",
-   "laptop for travel nurses 2026"
+   "monitor for colour accurate work",
+   "monitor for colour accurate work 2026"
   ]
  },
  {
-  "slug": "best-laptop-with-numeric-keypad",
+  "slug": "best-monitor-for-spreadsheets",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop with numeric keypad",
-   "laptop with numeric keypad 2026"
+   "monitor for spreadsheets",
+   "monitor for spreadsheets 2026"
   ]
  },
  {
-  "slug": "best-laptop-with-upgradeable-ram",
+  "slug": "best-monitor-with-usb-c-single-cable",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop with upgradeable ram",
-   "laptop with upgradeable ram 2026"
+   "monitor with usb c single cable",
+   "monitor with usb c single cable 2026"
   ]
  },
  {
-  "slug": "best-laptop-with-long-battery-life",
+  "slug": "best-monitor-with-built-in-kvm",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": null,
   "keywords": [
-   "laptop with long battery life",
-   "laptop with long battery life 2026"
+   "monitor with built in kvm",
+   "monitor with built in kvm 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-apartments",
+  "slug": "best-monitor-with-vesa-mount",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": null,
+  "keywords": [
+   "monitor with vesa mount",
+   "monitor with vesa mount 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-monitor",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": null,
+  "keywords": [
+   "portable monitor",
+   "monitor",
+   "portable monitor 2026"
+  ]
+ },
+ {
+  "slug": "best-vertical-monitor",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": null,
+  "keywords": [
+   "vertical monitor",
+   "vertical monitor 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-pet-hair",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera for apartments",
-   "security camera for apartments 2026"
+   "robot vacuum for pet hair",
+   "robot vacuum for pet hair 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-driveways",
+  "slug": "best-robot-vacuum-for-thick-carpet",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera for driveways",
-   "security camera for driveways 2026"
+   "robot vacuum for thick carpet",
+   "robot vacuum for thick carpet 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-night-vision-detail",
+  "slug": "best-robot-vacuum-for-dark-floors",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera for night vision detail",
-   "security camera for night vision detail 2026"
+   "robot vacuum for dark floors",
+   "robot vacuum for dark floors 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-renters-without-drilling",
+  "slug": "best-robot-vacuum-for-small-apartments",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera for renters without drilling",
-   "security camera for renters without drilling 2026"
+   "robot vacuum for small apartments",
+   "robot vacuum for small apartments 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-elderly-parents",
+  "slug": "best-robot-vacuum-for-multiple-floors",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera for elderly parents",
-   "security camera for elderly parents 2026"
+   "robot vacuum for multiple floors",
+   "robot vacuum for multiple floors 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-barns-without-wifi",
+  "slug": "best-robot-vacuum-for-homes-with-cords-everywhere",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera for barns without wifi",
-   "security camera for barns without wifi 2026"
+   "robot vacuum for homes with cords everywhere",
+   "robot vacuum for homes with cords everywhere 2026"
   ]
  },
  {
-  "slug": "best-security-camera-with-solar-panel",
+  "slug": "best-robot-vacuum-for-black-pet-hair-on-hardwood",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera with solar panel",
-   "security camera with solar panel 2026"
+   "robot vacuum for black pet hair on hardwood",
+   "robot vacuum for black pet hair on hardwood 2026"
   ]
  },
  {
-  "slug": "best-security-camera-with-two-way-audio",
+  "slug": "best-robot-vacuum-with-self-emptying-base",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "security camera with two way audio",
-   "security camera with two way audio 2026"
+   "robot vacuum with self emptying base",
+   "robot vacuum with self emptying base 2026"
   ]
  },
  {
-  "slug": "best-indoor-security-camera",
+  "slug": "best-robot-vacuum-without-wifi-or-an-app",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "indoor security camera",
-   "indoor security camera 2026"
+   "robot vacuum without wifi or an app",
+   "robot vacuum without wifi or an app 2026"
   ]
  },
  {
-  "slug": "best-outdoor-security-camera",
+  "slug": "best-quiet-robot-vacuum",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": null,
   "keywords": [
-   "outdoor security camera",
-   "outdoor security camera 2026"
+   "quiet robot vacuum",
+   "robot vacuum",
+   "quiet robot vacuum 2026"
   ]
  },
  {
-  "slug": "best-battery-powered-security-camera",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": null,
-  "keywords": [
-   "battery powered security camera",
-   "battery powered security camera 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-without-subscription",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": null,
-  "keywords": [
-   "security camera without subscription",
-   "security camera without subscription 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-without-wifi",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": null,
-  "keywords": [
-   "security camera without wifi",
-   "security camera without wifi 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-with-local-storage",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": null,
-  "keywords": [
-   "security camera with local storage",
-   "security camera with local storage 2026"
-  ]
- },
- {
-  "slug": "best-cordless-vacuum-for-stairs",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "cordless vacuum for stairs",
-   "cordless vacuum for stairs 2026"
-  ]
- },
- {
-  "slug": "best-cordless-vacuum-for-cars",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "cordless vacuum for cars",
-   "cordless vacuum for cars 2026"
-  ]
- },
- {
-  "slug": "best-lightweight-cordless-vacuum",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "lightweight cordless vacuum",
-   "lightweight cordless vacuum 2026"
-  ]
- },
- {
-  "slug": "best-quiet-cordless-vacuum",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "quiet cordless vacuum",
-   "cordless vacuum",
-   "quiet cordless vacuum 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 30,
-  "keywords": [
-   "security camera under $30",
-   "security camera under $30 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 50,
-  "keywords": [
-   "security camera under $50",
-   "security camera under $50 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-under-75",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 75,
-  "keywords": [
-   "security camera under $75",
-   "security camera under $75 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-under-100",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "slug": "best-monitor-under-100",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
   "priceCap": 100,
   "keywords": [
-   "security camera under $100",
-   "security camera under $100 2026"
+   "monitor under $100",
+   "monitor under $100 2026"
   ]
  },
  {
-  "slug": "best-security-camera-under-200",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 200,
-  "keywords": [
-   "security camera under $200",
-   "security camera under $200 2026"
-  ]
- },
- {
-  "slug": "best-cordless-vacuum-under-100",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": 100,
-  "keywords": [
-   "cordless vacuum under $100",
-   "cordless vacuum under $100 2026"
-  ]
- },
- {
-  "slug": "best-cordless-vacuum-under-150",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
+  "slug": "best-monitor-under-150",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
   "priceCap": 150,
   "keywords": [
-   "cordless vacuum under $150",
-   "cordless vacuum under $150 2026"
+   "monitor under $150",
+   "monitor under $150 2026"
   ]
  },
  {
-  "slug": "best-cordless-vacuum-under-200",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
+  "slug": "best-monitor-under-200",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
   "priceCap": 200,
   "keywords": [
-   "cordless vacuum under $200",
-   "cordless vacuum under $200 2026"
+   "monitor under $200",
+   "monitor under $200 2026"
   ]
  },
  {
-  "slug": "best-cordless-vacuum-under-300",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
+  "slug": "best-monitor-under-300",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
   "priceCap": 300,
   "keywords": [
-   "cordless vacuum under $300",
-   "cordless vacuum under $300 2026"
+   "monitor under $300",
+   "monitor under $300 2026"
   ]
  },
  {
-  "slug": "best-cordless-vacuum-under-400",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": 400,
-  "keywords": [
-   "cordless vacuum under $400",
-   "cordless vacuum under $400 2026"
-  ]
- },
- {
-  "slug": "best-laptop-for-college-students-under-500",
+  "slug": "best-monitor-under-500",
   "categorySlug": "computers-laptops",
-  "cluster": "laptop",
+  "cluster": "monitor",
   "priceCap": 500,
   "keywords": [
-   "laptop for college students under $500",
-   "laptop for college students under $500 2026"
+   "monitor under $500",
+   "monitor under $500 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-driveways-under-100",
+  "slug": "best-robot-vacuum-under-100",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
+  "cluster": "robot-vacuum",
   "priceCap": 100,
   "keywords": [
-   "security camera for driveways under $100",
-   "security camera for driveways under $100 2026"
+   "robot vacuum under $100",
+   "robot vacuum under $100 2026"
   ]
  },
  {
-  "slug": "best-security-camera-without-subscription-under-75",
+  "slug": "best-robot-vacuum-under-150",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 75,
-  "keywords": [
-   "security camera without subscription under $75",
-   "security camera without subscription under $75 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-for-apartments-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 30,
-  "keywords": [
-   "security camera for apartments under $30",
-   "security camera for apartments under $30 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-for-apartments-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 50,
-  "keywords": [
-   "security camera for apartments under $50",
-   "security camera for apartments under $50 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-for-driveways-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 30,
-  "keywords": [
-   "security camera for driveways under $30",
-   "security camera for driveways under $30 2026"
-  ]
- },
- {
-  "slug": "best-security-camera-for-driveways-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 50,
-  "keywords": [
-   "security camera for driveways under $50",
-   "security camera for driveways under $50 2026"
-  ]
- },
- {
-  "slug": "best-cordless-vacuum-for-hardwood-floors-under-100",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
-  "priceCap": 100,
-  "keywords": [
-   "cordless vacuum for hardwood floors under $100",
-   "cordless vacuum for hardwood floors under $100 2026"
-  ]
- },
- {
-  "slug": "best-cordless-vacuum-for-hardwood-floors-under-150",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
+  "cluster": "robot-vacuum",
   "priceCap": 150,
   "keywords": [
-   "cordless vacuum for hardwood floors under $150",
-   "cordless vacuum for hardwood floors under $150 2026"
+   "robot vacuum under $150",
+   "robot vacuum under $150 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-night-vision-detail-under-30",
+  "slug": "best-robot-vacuum-under-200",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 30,
+  "cluster": "robot-vacuum",
+  "priceCap": 200,
   "keywords": [
-   "security camera for night vision detail under $30",
-   "security camera for night vision detail under $30 2026"
+   "robot vacuum under $200",
+   "robot vacuum under $200 2026"
   ]
  },
  {
-  "slug": "best-security-camera-for-night-vision-detail-under-50",
+  "slug": "best-robot-vacuum-under-300",
   "categorySlug": "smart-home",
-  "cluster": "security-camera",
-  "priceCap": 50,
+  "cluster": "robot-vacuum",
+  "priceCap": 300,
   "keywords": [
-   "security camera for night vision detail under $50",
-   "security camera for night vision detail under $50 2026"
+   "robot vacuum under $300",
+   "robot vacuum under $300 2026"
   ]
  },
  {
-  "slug": "best-cordless-vacuum-for-thick-carpet-under-100",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
+  "slug": "best-robot-vacuum-under-500",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 500,
+  "keywords": [
+   "robot vacuum under $500",
+   "robot vacuum under $500 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-eye-strain-under-200",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": 200,
+  "keywords": [
+   "monitor for eye strain under $200",
+   "monitor for eye strain under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-macbook-air-under-300",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": 300,
+  "keywords": [
+   "monitor for macbook air under $300",
+   "monitor for macbook air under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-pet-hair-under-200",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 200,
+  "keywords": [
+   "robot vacuum for pet hair under $200",
+   "robot vacuum for pet hair under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-eye-strain-under-100",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
   "priceCap": 100,
   "keywords": [
-   "cordless vacuum for thick carpet under $100",
-   "cordless vacuum for thick carpet under $100 2026"
+   "monitor for eye strain under $100",
+   "monitor for eye strain under $100 2026"
   ]
  },
  {
-  "slug": "best-cordless-vacuum-for-thick-carpet-under-150",
-  "categorySlug": "home-appliances",
-  "cluster": "cordless-vacuum",
+  "slug": "best-monitor-for-eye-strain-under-150",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
   "priceCap": 150,
   "keywords": [
-   "cordless vacuum for thick carpet under $150",
-   "cordless vacuum for thick carpet under $150 2026"
+   "monitor for eye strain under $150",
+   "monitor for eye strain under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-pet-hair-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 100,
+  "keywords": [
+   "robot vacuum for pet hair under $100",
+   "robot vacuum for pet hair under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-pet-hair-under-150",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 150,
+  "keywords": [
+   "robot vacuum for pet hair under $150",
+   "robot vacuum for pet hair under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-reading-documents-under-100",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": 100,
+  "keywords": [
+   "monitor for reading documents under $100",
+   "monitor for reading documents under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-reading-documents-under-150",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": 150,
+  "keywords": [
+   "monitor for reading documents under $150",
+   "monitor for reading documents under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-thick-carpet-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 100,
+  "keywords": [
+   "robot vacuum for thick carpet under $100",
+   "robot vacuum for thick carpet under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-thick-carpet-under-150",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 150,
+  "keywords": [
+   "robot vacuum for thick carpet under $150",
+   "robot vacuum for thick carpet under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-macbook-air-under-100",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": 100,
+  "keywords": [
+   "monitor for macbook air under $100",
+   "monitor for macbook air under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-monitor-for-macbook-air-under-150",
+  "categorySlug": "computers-laptops",
+  "cluster": "monitor",
+  "priceCap": 150,
+  "keywords": [
+   "monitor for macbook air under $150",
+   "monitor for macbook air under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-dark-floors-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 100,
+  "keywords": [
+   "robot vacuum for dark floors under $100",
+   "robot vacuum for dark floors under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-robot-vacuum-for-dark-floors-under-150",
+  "categorySlug": "smart-home",
+  "cluster": "robot-vacuum",
+  "priceCap": 150,
+  "keywords": [
+   "robot vacuum for dark floors under $150",
+   "robot vacuum for dark floors under $150 2026"
   ]
  }
 ]

@@ -1,506 +1,443 @@
 [
  {
-  "slug": "best-travel-router-for-hotels",
+  "slug": "best-studio-monitors-for-small-rooms",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
+  "keywords": [
+   "studio monitors for small rooms",
+   "studio monitors for small rooms 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-for-podcasting",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
+  "keywords": [
+   "studio monitors for podcasting",
+   "studio monitors for podcasting 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-for-untreated-rooms",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
+  "keywords": [
+   "studio monitors for untreated rooms",
+   "studio monitors for untreated rooms 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-for-desktop-placement",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
+  "keywords": [
+   "studio monitors for desktop placement",
+   "studio monitors for desktop placement 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-with-front-port",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": null,
+  "keywords": [
+   "studio monitors with front port",
+   "studio monitors with front port 2026"
+  ]
+ },
+ {
+  "slug": "best-usb-flash-drive-for-bootable-installers",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": null,
   "keywords": [
-   "travel router for hotels",
-   "travel router for hotels 2026"
+   "usb flash drive for bootable installers",
+   "usb flash drive for bootable installers 2026"
   ]
  },
  {
-  "slug": "best-travel-router-for-rv",
+  "slug": "best-usb-flash-drive-for-car-stereos",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": null,
   "keywords": [
-   "travel router for rv",
-   "travel router for rv 2026"
+   "usb flash drive for car stereos",
+   "usb flash drive for car stereos 2026"
   ]
  },
  {
-  "slug": "best-travel-router-for-cruise-ships",
+  "slug": "best-usb-flash-drive-for-photos",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": null,
   "keywords": [
-   "travel router for cruise ships",
-   "travel router for cruise ships 2026"
+   "usb flash drive for photos",
+   "usb flash drive for photos 2026"
   ]
  },
  {
-  "slug": "best-travel-router-for-vpn-on-the-road",
+  "slug": "best-usb-flash-drive-with-usb-c-and-usb-a",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": null,
   "keywords": [
-   "travel router for vpn on the road",
-   "travel router for vpn on the road 2026"
+   "usb flash drive with usb c and usb a",
+   "usb flash drive with usb c and usb a 2026"
   ]
  },
  {
-  "slug": "best-travel-router-with-usb-tethering",
+  "slug": "best-usb-flash-drive-with-hardware-encryption",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": null,
   "keywords": [
-   "travel router with usb tethering",
-   "travel router with usb tethering 2026"
+   "usb flash drive with hardware encryption",
+   "usb flash drive with hardware encryption 2026"
   ]
  },
  {
-  "slug": "best-travel-router-with-battery",
+  "slug": "best-metal-usb-flash-drive",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": null,
   "keywords": [
-   "travel router with battery",
-   "travel router with battery 2026"
+   "metal usb flash drive",
+   "metal usb flash drive 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-nugget-ice",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": null,
-  "keywords": [
-   "ice maker for nugget ice",
-   "ice maker for nugget ice 2026"
-  ]
- },
- {
-  "slug": "best-ice-maker-for-rv",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": null,
-  "keywords": [
-   "ice maker for rv",
-   "ice maker for rv 2026"
-  ]
- },
- {
-  "slug": "best-ice-maker-for-home-bars",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": null,
-  "keywords": [
-   "ice maker for home bars",
-   "ice maker for home bars 2026"
-  ]
- },
- {
-  "slug": "best-ice-maker-for-small-kitchens",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": null,
-  "keywords": [
-   "ice maker for small kitchens",
-   "ice maker for small kitchens 2026"
-  ]
- },
- {
-  "slug": "best-ice-maker-with-self-cleaning",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": null,
-  "keywords": [
-   "ice maker with self cleaning",
-   "ice maker with self cleaning 2026"
-  ]
- },
- {
-  "slug": "best-countertop-ice-maker",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": null,
-  "keywords": [
-   "countertop ice maker",
-   "countertop ice maker 2026"
-  ]
- },
- {
-  "slug": "best-portable-washing-machine-for-cloth-diapers",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-washing-machine",
-  "priceCap": null,
-  "keywords": [
-   "portable washing machine for cloth diapers",
-   "washing machine for cloth diapers",
-   "portable washing machine for cloth diapers 2026"
-  ]
- },
- {
-  "slug": "best-portable-washing-machine-for-dorm-rooms",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-washing-machine",
-  "priceCap": null,
-  "keywords": [
-   "portable washing machine for dorm rooms",
-   "washing machine for dorm rooms",
-   "portable washing machine for dorm rooms 2026"
-  ]
- },
- {
-  "slug": "best-portable-washing-machine-with-spin-dryer",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-washing-machine",
-  "priceCap": null,
-  "keywords": [
-   "portable washing machine with spin dryer",
-   "washing machine with spin dryer",
-   "portable washing machine with spin dryer 2026"
-  ]
- },
- {
-  "slug": "best-portable-washing-machine-that-needs-no-hookup",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-washing-machine",
-  "priceCap": null,
-  "keywords": [
-   "portable washing machine that needs no hookup",
-   "washing machine that needs no hookup",
-   "portable washing machine that needs no hookup 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-for-families",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": null,
-  "keywords": [
-   "air fryer toaster oven for families",
-   "air fryer toaster oven for families 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-for-small-counters",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": null,
-  "keywords": [
-   "air fryer toaster oven for small counters",
-   "air fryer toaster oven for small counters 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-for-whole-chicken",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": null,
-  "keywords": [
-   "air fryer toaster oven for whole chicken",
-   "air fryer toaster oven for whole chicken 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-with-rotisserie",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": null,
-  "keywords": [
-   "air fryer toaster oven with rotisserie",
-   "air fryer toaster oven with rotisserie 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-with-steam-function",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": null,
-  "keywords": [
-   "air fryer toaster oven with steam function",
-   "air fryer toaster oven with steam function 2026"
-  ]
- },
- {
-  "slug": "best-travel-router-under-30",
+  "slug": "best-fast-usb-flash-drive",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 30,
+  "cluster": "usb-flash-drive",
+  "priceCap": null,
   "keywords": [
-   "travel router under $30",
-   "travel router under $30 2026"
+   "fast usb flash drive",
+   "fast usb flash drive 2026"
   ]
  },
  {
-  "slug": "best-travel-router-under-50",
-  "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 50,
+  "slug": "best-canister-vacuum-for-hardwood-floors",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": null,
   "keywords": [
-   "travel router under $50",
-   "travel router under $50 2026"
+   "canister vacuum for hardwood floors",
+   "canister vacuum for hardwood floors 2026"
   ]
  },
  {
-  "slug": "best-travel-router-under-100",
-  "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 100,
+  "slug": "best-canister-vacuum-for-pet-hair",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": null,
   "keywords": [
-   "travel router under $100",
-   "travel router under $100 2026"
+   "canister vacuum for pet hair",
+   "canister vacuum for pet hair 2026"
   ]
  },
  {
-  "slug": "best-nas-under-500",
-  "categorySlug": "networking-storage",
-  "cluster": "nas",
+  "slug": "best-canister-vacuum-for-stairs",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": null,
+  "keywords": [
+   "canister vacuum for stairs",
+   "canister vacuum for stairs 2026"
+  ]
+ },
+ {
+  "slug": "best-canister-vacuum-with-bags-rather-than-bins",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": null,
+  "keywords": [
+   "canister vacuum with bags rather than bins",
+   "canister vacuum with bags rather than bins 2026"
+  ]
+ },
+ {
+  "slug": "best-quiet-canister-vacuum",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": null,
+  "keywords": [
+   "quiet canister vacuum",
+   "canister vacuum",
+   "quiet canister vacuum 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-under-150",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 150,
+  "keywords": [
+   "studio monitors under $150",
+   "studio monitors under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-under-300",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 300,
+  "keywords": [
+   "studio monitors under $300",
+   "studio monitors under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-under-500",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
   "priceCap": 500,
   "keywords": [
-   "nas under $500",
-   "nas under $500 2026"
+   "studio monitors under $500",
+   "studio monitors under $500 2026"
   ]
  },
  {
-  "slug": "best-nas-under-800",
+  "slug": "best-usb-flash-drive-under-15",
   "categorySlug": "networking-storage",
-  "cluster": "nas",
-  "priceCap": 800,
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
-   "nas under $800",
-   "nas under $800 2026"
+   "usb flash drive under $15",
+   "usb flash drive under $15 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-under-100",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": 100,
-  "keywords": [
-   "ice maker under $100",
-   "ice maker under $100 2026"
-  ]
- },
- {
-  "slug": "best-ice-maker-under-150",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": 150,
-  "keywords": [
-   "ice maker under $150",
-   "ice maker under $150 2026"
-  ]
- },
- {
-  "slug": "best-ice-maker-under-250",
-  "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
-  "priceCap": 250,
-  "keywords": [
-   "ice maker under $250",
-   "ice maker under $250 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-under-100",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 100,
-  "keywords": [
-   "air fryer toaster oven under $100",
-   "air fryer toaster oven under $100 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-under-150",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 150,
-  "keywords": [
-   "air fryer toaster oven under $150",
-   "air fryer toaster oven under $150 2026"
-  ]
- },
- {
-  "slug": "best-air-fryer-toaster-oven-under-250",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 250,
-  "keywords": [
-   "air fryer toaster oven under $250",
-   "air fryer toaster oven under $250 2026"
-  ]
- },
- {
-  "slug": "best-travel-router-for-hotels-under-30",
+  "slug": "best-usb-flash-drive-under-25",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 30,
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
-   "travel router for hotels under $30",
-   "travel router for hotels under $30 2026"
+   "usb flash drive under $25",
+   "usb flash drive under $25 2026"
   ]
  },
  {
-  "slug": "best-travel-router-for-hotels-under-50",
+  "slug": "best-usb-flash-drive-under-50",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
+  "cluster": "usb-flash-drive",
   "priceCap": 50,
   "keywords": [
-   "travel router for hotels under $50",
-   "travel router for hotels under $50 2026"
+   "usb flash drive under $50",
+   "usb flash drive under $50 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-nugget-ice-under-100",
+  "slug": "best-canister-vacuum-under-100",
   "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
+  "cluster": "canister-vacuum",
   "priceCap": 100,
   "keywords": [
-   "ice maker for nugget ice under $100",
-   "ice maker for nugget ice under $100 2026"
+   "canister vacuum under $100",
+   "canister vacuum under $100 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-nugget-ice-under-150",
+  "slug": "best-canister-vacuum-under-200",
   "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
+  "cluster": "canister-vacuum",
+  "priceCap": 200,
+  "keywords": [
+   "canister vacuum under $200",
+   "canister vacuum under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-canister-vacuum-under-300",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": 300,
+  "keywords": [
+   "canister vacuum under $300",
+   "canister vacuum under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-for-small-rooms-under-150",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
   "priceCap": 150,
   "keywords": [
-   "ice maker for nugget ice under $150",
-   "ice maker for nugget ice under $150 2026"
+   "studio monitors for small rooms under $150",
+   "studio monitors for small rooms under $150 2026"
   ]
  },
  {
-  "slug": "best-air-fryer-toaster-oven-for-families-under-100",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 100,
+  "slug": "best-studio-monitors-for-small-rooms-under-300",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 300,
   "keywords": [
-   "air fryer toaster oven for families under $100",
-   "air fryer toaster oven for families under $100 2026"
+   "studio monitors for small rooms under $300",
+   "studio monitors for small rooms under $300 2026"
   ]
  },
  {
-  "slug": "best-air-fryer-toaster-oven-for-families-under-150",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 150,
-  "keywords": [
-   "air fryer toaster oven for families under $150",
-   "air fryer toaster oven for families under $150 2026"
-  ]
- },
- {
-  "slug": "best-travel-router-for-rv-under-30",
+  "slug": "best-usb-flash-drive-for-bootable-installers-under-15",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 30,
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
-   "travel router for rv under $30",
-   "travel router for rv under $30 2026"
+   "usb flash drive for bootable installers under $15",
+   "usb flash drive for bootable installers under $15 2026"
   ]
  },
  {
-  "slug": "best-travel-router-for-rv-under-50",
+  "slug": "best-usb-flash-drive-for-bootable-installers-under-25",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 50,
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
-   "travel router for rv under $50",
-   "travel router for rv under $50 2026"
+   "usb flash drive for bootable installers under $25",
+   "usb flash drive for bootable installers under $25 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-rv-under-100",
+  "slug": "best-canister-vacuum-for-hardwood-floors-under-100",
   "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
+  "cluster": "canister-vacuum",
   "priceCap": 100,
   "keywords": [
-   "ice maker for rv under $100",
-   "ice maker for rv under $100 2026"
+   "canister vacuum for hardwood floors under $100",
+   "canister vacuum for hardwood floors under $100 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-rv-under-150",
+  "slug": "best-canister-vacuum-for-hardwood-floors-under-200",
   "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
+  "cluster": "canister-vacuum",
+  "priceCap": 200,
+  "keywords": [
+   "canister vacuum for hardwood floors under $200",
+   "canister vacuum for hardwood floors under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-for-podcasting-under-150",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
   "priceCap": 150,
   "keywords": [
-   "ice maker for rv under $150",
-   "ice maker for rv under $150 2026"
+   "studio monitors for podcasting under $150",
+   "studio monitors for podcasting under $150 2026"
   ]
  },
  {
-  "slug": "best-air-fryer-toaster-oven-for-small-counters-under-100",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 100,
+  "slug": "best-studio-monitors-for-podcasting-under-300",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 300,
   "keywords": [
-   "air fryer toaster oven for small counters under $100",
-   "air fryer toaster oven for small counters under $100 2026"
+   "studio monitors for podcasting under $300",
+   "studio monitors for podcasting under $300 2026"
   ]
  },
  {
-  "slug": "best-air-fryer-toaster-oven-for-small-counters-under-150",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 150,
-  "keywords": [
-   "air fryer toaster oven for small counters under $150",
-   "air fryer toaster oven for small counters under $150 2026"
-  ]
- },
- {
-  "slug": "best-travel-router-for-cruise-ships-under-30",
+  "slug": "best-usb-flash-drive-for-car-stereos-under-15",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 30,
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
   "keywords": [
-   "travel router for cruise ships under $30",
-   "travel router for cruise ships under $30 2026"
+   "usb flash drive for car stereos under $15",
+   "usb flash drive for car stereos under $15 2026"
   ]
  },
  {
-  "slug": "best-travel-router-for-cruise-ships-under-50",
+  "slug": "best-usb-flash-drive-for-car-stereos-under-25",
   "categorySlug": "networking-storage",
-  "cluster": "travel-router",
-  "priceCap": 50,
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
   "keywords": [
-   "travel router for cruise ships under $50",
-   "travel router for cruise ships under $50 2026"
+   "usb flash drive for car stereos under $25",
+   "usb flash drive for car stereos under $25 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-home-bars-under-100",
+  "slug": "best-canister-vacuum-for-pet-hair-under-100",
   "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
+  "cluster": "canister-vacuum",
   "priceCap": 100,
   "keywords": [
-   "ice maker for home bars under $100",
-   "ice maker for home bars under $100 2026"
+   "canister vacuum for pet hair under $100",
+   "canister vacuum for pet hair under $100 2026"
   ]
  },
  {
-  "slug": "best-ice-maker-for-home-bars-under-150",
+  "slug": "best-canister-vacuum-for-pet-hair-under-200",
   "categorySlug": "home-appliances",
-  "cluster": "ice-maker",
+  "cluster": "canister-vacuum",
+  "priceCap": 200,
+  "keywords": [
+   "canister vacuum for pet hair under $200",
+   "canister vacuum for pet hair under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-studio-monitors-for-untreated-rooms-under-150",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
   "priceCap": 150,
   "keywords": [
-   "ice maker for home bars under $150",
-   "ice maker for home bars under $150 2026"
+   "studio monitors for untreated rooms under $150",
+   "studio monitors for untreated rooms under $150 2026"
   ]
  },
  {
-  "slug": "best-air-fryer-toaster-oven-for-whole-chicken-under-100",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
+  "slug": "best-studio-monitors-for-untreated-rooms-under-300",
+  "categorySlug": "audio-video",
+  "cluster": "studio-monitors",
+  "priceCap": 300,
+  "keywords": [
+   "studio monitors for untreated rooms under $300",
+   "studio monitors for untreated rooms under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-usb-flash-drive-for-photos-under-15",
+  "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 15,
+  "keywords": [
+   "usb flash drive for photos under $15",
+   "usb flash drive for photos under $15 2026"
+  ]
+ },
+ {
+  "slug": "best-usb-flash-drive-for-photos-under-25",
+  "categorySlug": "networking-storage",
+  "cluster": "usb-flash-drive",
+  "priceCap": 25,
+  "keywords": [
+   "usb flash drive for photos under $25",
+   "usb flash drive for photos under $25 2026"
+  ]
+ },
+ {
+  "slug": "best-canister-vacuum-for-stairs-under-100",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
   "priceCap": 100,
   "keywords": [
-   "air fryer toaster oven for whole chicken under $100",
-   "air fryer toaster oven for whole chicken under $100 2026"
+   "canister vacuum for stairs under $100",
+   "canister vacuum for stairs under $100 2026"
   ]
  },
  {
-  "slug": "best-air-fryer-toaster-oven-for-whole-chicken-under-150",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "air-fryer-toaster-oven",
-  "priceCap": 150,
+  "slug": "best-canister-vacuum-for-stairs-under-200",
+  "categorySlug": "home-appliances",
+  "cluster": "canister-vacuum",
+  "priceCap": 200,
   "keywords": [
-   "air fryer toaster oven for whole chicken under $150",
-   "air fryer toaster oven for whole chicken under $150 2026"
+   "canister vacuum for stairs under $200",
+   "canister vacuum for stairs under $200 2026"
   ]
  }
 ]

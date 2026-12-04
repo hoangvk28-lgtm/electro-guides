@@ -1,82 +1,82 @@
 [
  {
-  "slug": "best-led-strip-lights-for-behind-a-tv",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-for-home-server-use",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "led strip lights for behind a tv",
-   "led strip lights for behind a tv 2026"
+   "mini pc for home server use",
+   "mini pc for home server use 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-under-cabinets",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-for-plex-transcoding",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "led strip lights for under cabinets",
-   "led strip lights for under cabinets 2026"
+   "mini pc for plex transcoding",
+   "mini pc for plex transcoding 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-gaming-rooms",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-for-office-work",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "led strip lights for gaming rooms",
-   "led strip lights for gaming rooms 2026"
+   "mini pc for office work",
+   "mini pc for office work 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-outdoor-eaves",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-for-digital-signage",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "led strip lights for outdoor eaves",
-   "led strip lights for outdoor eaves 2026"
+   "mini pc for digital signage",
+   "mini pc for digital signage 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-stairs-with-motion",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-for-vesa-mounting-behind-a-monitor",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "led strip lights for stairs with motion",
-   "led strip lights for stairs with motion 2026"
+   "mini pc for vesa mounting behind a monitor",
+   "mini pc for vesa mounting behind a monitor 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-that-stick-and-stay-stuck",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-with-dual-ethernet",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "led strip lights that stick and stay stuck",
-   "led strip lights that stick and stay stuck 2026"
+   "mini pc with dual ethernet",
+   "mini pc with dual ethernet 2026"
   ]
  },
  {
-  "slug": "best-rgbic-led-strip-lights",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-mini-pc-for-proxmox",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "rgbic led strip lights",
-   "rgbic led strip lights 2026"
+   "mini pc for proxmox",
+   "mini pc for proxmox 2026"
   ]
  },
  {
-  "slug": "best-waterproof-led-strip-lights",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
+  "slug": "best-fanless-mini-pc",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
   "priceCap": null,
   "keywords": [
-   "waterproof led strip lights",
-   "waterproof led strip lights 2026"
+   "fanless mini pc",
+   "fanless mini pc 2026"
   ]
  },
  {
@@ -87,6 +87,26 @@
   "keywords": [
    "smart smoke detector for rentals",
    "smart smoke detector for rentals 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-smoke-detector-with-carbon-monoxide-detection",
+  "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": null,
+  "keywords": [
+   "smart smoke detector with carbon monoxide detection",
+   "smart smoke detector with carbon monoxide detection 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-smoke-detector-that-stops-false-alarms",
+  "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": null,
+  "keywords": [
+   "smart smoke detector that stops false alarms",
+   "smart smoke detector that stops false alarms 2026"
   ]
  },
  {
@@ -107,46 +127,6 @@
   "keywords": [
    "smart smoke detector without subscription",
    "smart smoke detector without subscription 2026"
-  ]
- },
- {
-  "slug": "best-handheld-vacuum-for-cars",
-  "categorySlug": "home-appliances",
-  "cluster": "handheld-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "handheld vacuum for cars",
-   "handheld vacuum for cars 2026"
-  ]
- },
- {
-  "slug": "best-handheld-vacuum-for-pet-hair-on-furniture",
-  "categorySlug": "home-appliances",
-  "cluster": "handheld-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "handheld vacuum for pet hair on furniture",
-   "handheld vacuum for pet hair on furniture 2026"
-  ]
- },
- {
-  "slug": "best-handheld-vacuum-for-crumbs-under-a-high-chair",
-  "categorySlug": "home-appliances",
-  "cluster": "handheld-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "handheld vacuum for crumbs under a high chair",
-   "handheld vacuum for crumbs under a high chair 2026"
-  ]
- },
- {
-  "slug": "best-handheld-vacuum-with-wet-and-dry-pickup",
-  "categorySlug": "home-appliances",
-  "cluster": "handheld-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "handheld vacuum with wet and dry pickup",
-   "handheld vacuum with wet and dry pickup 2026"
   ]
  },
  {
@@ -221,43 +201,43 @@
   ]
  },
  {
-  "slug": "best-led-strip-lights-under-20",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 20,
+  "slug": "best-mini-pc-under-200",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 200,
   "keywords": [
-   "led strip lights under $20",
-   "led strip lights under $20 2026"
+   "mini pc under $200",
+   "mini pc under $200 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 30,
+  "slug": "best-mini-pc-under-300",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 300,
   "keywords": [
-   "led strip lights under $30",
-   "led strip lights under $30 2026"
+   "mini pc under $300",
+   "mini pc under $300 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 50,
+  "slug": "best-mini-pc-under-500",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 500,
   "keywords": [
-   "led strip lights under $50",
-   "led strip lights under $50 2026"
+   "mini pc under $500",
+   "mini pc under $500 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-under-80",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 80,
+  "slug": "best-mini-pc-under-700",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 700,
   "keywords": [
-   "led strip lights under $80",
-   "led strip lights under $80 2026"
+   "mini pc under $700",
+   "mini pc under $700 2026"
   ]
  },
  {
@@ -331,23 +311,23 @@
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-behind-a-tv-under-20",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 20,
+  "slug": "best-mini-pc-for-home-server-use-under-200",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 200,
   "keywords": [
-   "led strip lights for behind a tv under $20",
-   "led strip lights for behind a tv under $20 2026"
+   "mini pc for home server use under $200",
+   "mini pc for home server use under $200 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-behind-a-tv-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 30,
+  "slug": "best-mini-pc-for-home-server-use-under-300",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 300,
   "keywords": [
-   "led strip lights for behind a tv under $30",
-   "led strip lights for behind a tv under $30 2026"
+   "mini pc for home server use under $300",
+   "mini pc for home server use under $300 2026"
   ]
  },
  {
@@ -391,43 +371,43 @@
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-under-cabinets-under-20",
+  "slug": "best-mini-pc-for-plex-transcoding-under-200",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 200,
+  "keywords": [
+   "mini pc for plex transcoding under $200",
+   "mini pc for plex transcoding under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-mini-pc-for-plex-transcoding-under-300",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 300,
+  "keywords": [
+   "mini pc for plex transcoding under $300",
+   "mini pc for plex transcoding under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-smoke-detector-with-carbon-monoxide-detection-under-50",
   "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 20,
-  "keywords": [
-   "led strip lights for under cabinets under $20",
-   "led strip lights for under cabinets under $20 2026"
-  ]
- },
- {
-  "slug": "best-led-strip-lights-for-under-cabinets-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 30,
-  "keywords": [
-   "led strip lights for under cabinets under $30",
-   "led strip lights for under cabinets under $30 2026"
-  ]
- },
- {
-  "slug": "best-handheld-vacuum-for-pet-hair-on-furniture-under-30",
-  "categorySlug": "home-appliances",
-  "cluster": "handheld-vacuum",
-  "priceCap": 30,
-  "keywords": [
-   "handheld vacuum for pet hair on furniture under $30",
-   "handheld vacuum for pet hair on furniture under $30 2026"
-  ]
- },
- {
-  "slug": "best-handheld-vacuum-for-pet-hair-on-furniture-under-50",
-  "categorySlug": "home-appliances",
-  "cluster": "handheld-vacuum",
+  "cluster": "smart-smoke-detector",
   "priceCap": 50,
   "keywords": [
-   "handheld vacuum for pet hair on furniture under $50",
-   "handheld vacuum for pet hair on furniture under $50 2026"
+   "smart smoke detector with carbon monoxide detection under $50",
+   "smart smoke detector with carbon monoxide detection under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-smoke-detector-with-carbon-monoxide-detection-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 100,
+  "keywords": [
+   "smart smoke detector with carbon monoxide detection under $100",
+   "smart smoke detector with carbon monoxide detection under $100 2026"
   ]
  },
  {
@@ -451,23 +431,33 @@
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-gaming-rooms-under-20",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 20,
+  "slug": "best-mini-pc-for-office-work-under-200",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 200,
   "keywords": [
-   "led strip lights for gaming rooms under $20",
-   "led strip lights for gaming rooms under $20 2026"
+   "mini pc for office work under $200",
+   "mini pc for office work under $200 2026"
   ]
  },
  {
-  "slug": "best-led-strip-lights-for-gaming-rooms-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "led-strip-lights",
-  "priceCap": 30,
+  "slug": "best-mini-pc-for-office-work-under-300",
+  "categorySlug": "computers-laptops",
+  "cluster": "mini-pc",
+  "priceCap": 300,
   "keywords": [
-   "led strip lights for gaming rooms under $30",
-   "led strip lights for gaming rooms under $30 2026"
+   "mini pc for office work under $300",
+   "mini pc for office work under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-smoke-detector-that-stops-false-alarms-under-50",
+  "categorySlug": "smart-home",
+  "cluster": "smart-smoke-detector",
+  "priceCap": 50,
+  "keywords": [
+   "smart smoke detector that stops false alarms under $50",
+   "smart smoke detector that stops false alarms under $50 2026"
   ]
  },
  {

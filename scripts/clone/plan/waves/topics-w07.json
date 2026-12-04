@@ -70,83 +70,73 @@
   ]
  },
  {
-  "slug": "best-mini-pc-for-home-server-use",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-for-airbnb",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc for home server use",
-   "mini pc for home server use 2026"
+   "smart lock for airbnb",
+   "smart lock for airbnb 2026"
   ]
  },
  {
-  "slug": "best-mini-pc-for-plex-transcoding",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-for-renters",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc for plex transcoding",
-   "mini pc for plex transcoding 2026"
+   "smart lock for renters",
+   "smart lock for renters 2026"
   ]
  },
  {
-  "slug": "best-mini-pc-for-office-work",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-for-front-door-with-deadbolt",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc for office work",
-   "mini pc for office work 2026"
+   "smart lock for front door with deadbolt",
+   "smart lock for front door with deadbolt 2026"
   ]
  },
  {
-  "slug": "best-mini-pc-for-digital-signage",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-for-sliding-doors",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc for digital signage",
-   "mini pc for digital signage 2026"
+   "smart lock for sliding doors",
+   "smart lock for sliding doors 2026"
   ]
  },
  {
-  "slug": "best-mini-pc-for-vesa-mounting-behind-a-monitor",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-with-keypad-and-key-backup",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc for vesa mounting behind a monitor",
-   "mini pc for vesa mounting behind a monitor 2026"
+   "smart lock with keypad and key backup",
+   "smart lock with keypad and key backup 2026"
   ]
  },
  {
-  "slug": "best-mini-pc-with-dual-ethernet",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-with-fingerprint-reader",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc with dual ethernet",
-   "mini pc with dual ethernet 2026"
+   "smart lock with fingerprint reader",
+   "smart lock with fingerprint reader 2026"
   ]
  },
  {
-  "slug": "best-mini-pc-for-proxmox",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
+  "slug": "best-smart-lock-that-works-in-cold-weather",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "mini pc for proxmox",
-   "mini pc for proxmox 2026"
-  ]
- },
- {
-  "slug": "best-fanless-mini-pc",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": null,
-  "keywords": [
-   "fanless mini pc",
-   "fanless mini pc 2026"
+   "smart lock that works in cold weather",
+   "smart lock that works in cold weather 2026"
   ]
  },
  {
@@ -157,6 +147,26 @@
   "keywords": [
    "smart lock for alexa",
    "smart lock for alexa 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-lock-for-google-home",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
+  "priceCap": null,
+  "keywords": [
+   "smart lock for google home",
+   "smart lock for google home 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-lock-for-apple-homekit",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
+  "priceCap": null,
+  "keywords": [
+   "smart lock for apple homekit",
+   "smart lock for apple homekit 2026"
   ]
  },
  {
@@ -180,23 +190,13 @@
   ]
  },
  {
-  "slug": "best-smart-smoke-detector-with-carbon-monoxide-detection",
+  "slug": "best-smart-lock-for-home-assistant",
   "categorySlug": "smart-home",
-  "cluster": "smart-smoke-detector",
+  "cluster": "smart-lock",
   "priceCap": null,
   "keywords": [
-   "smart smoke detector with carbon monoxide detection",
-   "smart smoke detector with carbon monoxide detection 2026"
-  ]
- },
- {
-  "slug": "best-smart-smoke-detector-that-stops-false-alarms",
-  "categorySlug": "smart-home",
-  "cluster": "smart-smoke-detector",
-  "priceCap": null,
-  "keywords": [
-   "smart smoke detector that stops false alarms",
-   "smart smoke detector that stops false alarms 2026"
+   "smart lock for home assistant",
+   "smart lock for home assistant 2026"
   ]
  },
  {
@@ -227,46 +227,6 @@
   "keywords": [
    "streaming device under $100",
    "streaming device under $100 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 200,
-  "keywords": [
-   "mini pc under $200",
-   "mini pc under $200 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-under-300",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 300,
-  "keywords": [
-   "mini pc under $300",
-   "mini pc under $300 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-under-500",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 500,
-  "keywords": [
-   "mini pc under $500",
-   "mini pc under $500 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-under-700",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 700,
-  "keywords": [
-   "mini pc under $700",
-   "mini pc under $700 2026"
   ]
  },
  {
@@ -330,26 +290,6 @@
   ]
  },
  {
-  "slug": "best-mini-pc-for-home-server-use-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 200,
-  "keywords": [
-   "mini pc for home server use under $200",
-   "mini pc for home server use under $200 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-for-home-server-use-under-300",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 300,
-  "keywords": [
-   "mini pc for home server use under $300",
-   "mini pc for home server use under $300 2026"
-  ]
- },
- {
   "slug": "best-smart-lock-for-airbnb-under-75",
   "categorySlug": "smart-home",
   "cluster": "smart-lock",
@@ -390,26 +330,6 @@
   ]
  },
  {
-  "slug": "best-mini-pc-for-plex-transcoding-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 200,
-  "keywords": [
-   "mini pc for plex transcoding under $200",
-   "mini pc for plex transcoding under $200 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-for-plex-transcoding-under-300",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 300,
-  "keywords": [
-   "mini pc for plex transcoding under $300",
-   "mini pc for plex transcoding under $300 2026"
-  ]
- },
- {
   "slug": "best-smart-lock-for-renters-under-75",
   "categorySlug": "smart-home",
   "cluster": "smart-lock",
@@ -427,26 +347,6 @@
   "keywords": [
    "smart lock for renters under $100",
    "smart lock for renters under $100 2026"
-  ]
- },
- {
-  "slug": "best-smart-smoke-detector-with-carbon-monoxide-detection-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "smart-smoke-detector",
-  "priceCap": 50,
-  "keywords": [
-   "smart smoke detector with carbon monoxide detection under $50",
-   "smart smoke detector with carbon monoxide detection under $50 2026"
-  ]
- },
- {
-  "slug": "best-smart-smoke-detector-with-carbon-monoxide-detection-under-100",
-  "categorySlug": "smart-home",
-  "cluster": "smart-smoke-detector",
-  "priceCap": 100,
-  "keywords": [
-   "smart smoke detector with carbon monoxide detection under $100",
-   "smart smoke detector with carbon monoxide detection under $100 2026"
   ]
  },
  {
@@ -470,33 +370,23 @@
   ]
  },
  {
-  "slug": "best-mini-pc-for-office-work-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 200,
-  "keywords": [
-   "mini pc for office work under $200",
-   "mini pc for office work under $200 2026"
-  ]
- },
- {
-  "slug": "best-mini-pc-for-office-work-under-300",
-  "categorySlug": "computers-laptops",
-  "cluster": "mini-pc",
-  "priceCap": 300,
-  "keywords": [
-   "mini pc for office work under $300",
-   "mini pc for office work under $300 2026"
-  ]
- },
- {
-  "slug": "best-smart-smoke-detector-that-stops-false-alarms-under-50",
+  "slug": "best-smart-lock-for-front-door-with-deadbolt-under-75",
   "categorySlug": "smart-home",
-  "cluster": "smart-smoke-detector",
-  "priceCap": 50,
+  "cluster": "smart-lock",
+  "priceCap": 75,
   "keywords": [
-   "smart smoke detector that stops false alarms under $50",
-   "smart smoke detector that stops false alarms under $50 2026"
+   "smart lock for front door with deadbolt under $75",
+   "smart lock for front door with deadbolt under $75 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-lock-for-front-door-with-deadbolt-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "smart-lock",
+  "priceCap": 100,
+  "keywords": [
+   "smart lock for front door with deadbolt under $100",
+   "smart lock for front door with deadbolt under $100 2026"
   ]
  }
 ]

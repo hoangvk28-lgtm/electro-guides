@@ -1,504 +1,483 @@
 [
  {
-  "slug": "best-monitor-for-eye-strain",
+  "slug": "best-gaming-laptop-for-fps-games",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for eye strain",
-   "monitor for eye strain 2026"
+   "gaming laptop for fps games",
+   "gaming laptop for fps games 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-reading-documents",
+  "slug": "best-gaming-laptop-for-streaming-while-playing",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for reading documents",
-   "monitor for reading documents 2026"
+   "gaming laptop for streaming while playing",
+   "gaming laptop for streaming while playing 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-macbook-air",
+  "slug": "best-gaming-laptop-for-cooling-in-warm-rooms",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for macbook air",
-   "monitor for macbook air 2026"
+   "gaming laptop for cooling in warm rooms",
+   "gaming laptop for cooling in warm rooms 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-dual-monitor-setups",
+  "slug": "best-gaming-laptop-for-travel",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for dual monitor setups",
-   "monitor for dual monitor setups 2026"
+   "gaming laptop for travel",
+   "gaming laptop for travel 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-small-desks",
+  "slug": "best-gaming-laptop-with-144hz-display",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for small desks",
-   "monitor for small desks 2026"
+   "gaming laptop with 144hz display",
+   "gaming laptop with 144hz display 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-colour-accurate-work",
+  "slug": "best-gaming-laptop-with-upgradeable-storage",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for colour accurate work",
-   "monitor for colour accurate work 2026"
+   "gaming laptop with upgradeable storage",
+   "gaming laptop with upgradeable storage 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-spreadsheets",
+  "slug": "best-gaming-laptop-for-esports-titles",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor for spreadsheets",
-   "monitor for spreadsheets 2026"
+   "gaming laptop for esports titles",
+   "gaming laptop for esports titles 2026"
   ]
  },
  {
-  "slug": "best-monitor-with-usb-c-single-cable",
+  "slug": "best-gaming-laptop-that-does-not-look-like-a-gaming-laptop",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
+  "cluster": "gaming-laptop",
   "priceCap": null,
   "keywords": [
-   "monitor with usb c single cable",
-   "monitor with usb c single cable 2026"
+   "gaming laptop that does not look like a gaming laptop",
+   "gaming laptop that does not look like a gaming laptop 2026"
   ]
  },
  {
-  "slug": "best-monitor-with-built-in-kvm",
+  "slug": "best-evaporative-cooler-for-dry-climates",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": null,
+  "keywords": [
+   "evaporative cooler for dry climates",
+   "evaporative cooler for dry climates 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-garage",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": null,
+  "keywords": [
+   "evaporative cooler for garage",
+   "evaporative cooler for garage 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-patio",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": null,
+  "keywords": [
+   "evaporative cooler for patio",
+   "evaporative cooler for patio 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-bedroom",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": null,
+  "keywords": [
+   "evaporative cooler for bedroom",
+   "evaporative cooler for bedroom 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-evaporative-cooler",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": null,
+  "keywords": [
+   "portable evaporative cooler",
+   "evaporative cooler",
+   "portable evaporative cooler 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-travel",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": null,
+  "keywords": [
+   "garment steamer for travel",
+   "garment steamer for travel 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-suits",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": null,
+  "keywords": [
+   "garment steamer for suits",
+   "garment steamer for suits 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-curtains",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": null,
+  "keywords": [
+   "garment steamer for curtains",
+   "garment steamer for curtains 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-delicate-fabrics",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": null,
+  "keywords": [
+   "garment steamer for delicate fabrics",
+   "garment steamer for delicate fabrics 2026"
+  ]
+ },
+ {
+  "slug": "best-handheld-garment-steamer",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": null,
+  "keywords": [
+   "handheld garment steamer",
+   "handheld garment steamer 2026"
+  ]
+ },
+ {
+  "slug": "best-gaming-laptop-under-700",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": null,
+  "cluster": "gaming-laptop",
+  "priceCap": 700,
   "keywords": [
-   "monitor with built in kvm",
-   "monitor with built in kvm 2026"
+   "gaming laptop under $700",
+   "gaming laptop under $700 2026"
   ]
  },
  {
-  "slug": "best-monitor-with-vesa-mount",
+  "slug": "best-gaming-laptop-under-800",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": null,
+  "cluster": "gaming-laptop",
+  "priceCap": 800,
   "keywords": [
-   "monitor with vesa mount",
-   "monitor with vesa mount 2026"
+   "gaming laptop under $800",
+   "gaming laptop under $800 2026"
   ]
  },
  {
-  "slug": "best-portable-monitor",
+  "slug": "best-gaming-laptop-under-1000",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": null,
+  "cluster": "gaming-laptop",
+  "priceCap": 1000,
   "keywords": [
-   "portable monitor",
-   "monitor",
-   "portable monitor 2026"
+   "gaming laptop under $1000",
+   "gaming laptop under $1000 2026"
   ]
  },
  {
-  "slug": "best-vertical-monitor",
+  "slug": "best-gaming-laptop-under-1200",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": null,
+  "cluster": "gaming-laptop",
+  "priceCap": 1200,
   "keywords": [
-   "vertical monitor",
-   "vertical monitor 2026"
+   "gaming laptop under $1200",
+   "gaming laptop under $1200 2026"
   ]
  },
  {
-  "slug": "best-quiet-robot-vacuum",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": null,
-  "keywords": [
-   "quiet robot vacuum",
-   "robot vacuum",
-   "quiet robot vacuum 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-one-person",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker for one person",
-   "coffee maker for one person 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-strong-coffee",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker for strong coffee",
-   "coffee maker for strong coffee 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-small-kitchens",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker for small kitchens",
-   "coffee maker for small kitchens 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-rv",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker for rv",
-   "coffee maker for rv 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-offices",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker for offices",
-   "coffee maker for offices 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-with-thermal-carafe",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker with thermal carafe",
-   "coffee maker with thermal carafe 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-with-built-in-grinder",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker with built in grinder",
-   "coffee maker with built in grinder 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-that-brews-at-200-degrees",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker that brews at 200 degrees",
-   "coffee maker that brews at 200 degrees 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-without-plastic-in-the-water-path",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "coffee maker without plastic in the water path",
-   "coffee maker without plastic in the water path 2026"
-  ]
- },
- {
-  "slug": "best-pour-over-coffee-maker",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "pour over coffee maker",
-   "pour over coffee maker 2026"
-  ]
- },
- {
-  "slug": "best-single-serve-coffee-maker",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": null,
-  "keywords": [
-   "single serve coffee maker",
-   "single serve coffee maker 2026"
-  ]
- },
- {
-  "slug": "best-monitor-under-100",
+  "slug": "best-gaming-laptop-under-1500",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 100,
+  "cluster": "gaming-laptop",
+  "priceCap": 1500,
   "keywords": [
-   "monitor under $100",
-   "monitor under $100 2026"
+   "gaming laptop under $1500",
+   "gaming laptop under $1500 2026"
   ]
  },
  {
-  "slug": "best-monitor-under-150",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 150,
-  "keywords": [
-   "monitor under $150",
-   "monitor under $150 2026"
-  ]
- },
- {
-  "slug": "best-monitor-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 200,
-  "keywords": [
-   "monitor under $200",
-   "monitor under $200 2026"
-  ]
- },
- {
-  "slug": "best-monitor-under-300",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 300,
-  "keywords": [
-   "monitor under $300",
-   "monitor under $300 2026"
-  ]
- },
- {
-  "slug": "best-monitor-under-500",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 500,
-  "keywords": [
-   "monitor under $500",
-   "monitor under $500 2026"
-  ]
- },
- {
-  "slug": "best-robot-vacuum-under-100",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": 100,
-  "keywords": [
-   "robot vacuum under $100",
-   "robot vacuum under $100 2026"
-  ]
- },
- {
-  "slug": "best-robot-vacuum-under-150",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": 150,
-  "keywords": [
-   "robot vacuum under $150",
-   "robot vacuum under $150 2026"
-  ]
- },
- {
-  "slug": "best-robot-vacuum-under-200",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": 200,
-  "keywords": [
-   "robot vacuum under $200",
-   "robot vacuum under $200 2026"
-  ]
- },
- {
-  "slug": "best-robot-vacuum-under-300",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": 300,
-  "keywords": [
-   "robot vacuum under $300",
-   "robot vacuum under $300 2026"
-  ]
- },
- {
-  "slug": "best-robot-vacuum-under-500",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": 500,
-  "keywords": [
-   "robot vacuum under $500",
-   "robot vacuum under $500 2026"
-  ]
- },
- {
-  "slug": "best-monitor-for-eye-strain-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 200,
-  "keywords": [
-   "monitor for eye strain under $200",
-   "monitor for eye strain under $200 2026"
-  ]
- },
- {
-  "slug": "best-monitor-for-macbook-air-under-300",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 300,
-  "keywords": [
-   "monitor for macbook air under $300",
-   "monitor for macbook air under $300 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-one-person-under-75",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
+  "slug": "best-evaporative-cooler-under-75",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
   "priceCap": 75,
   "keywords": [
-   "coffee maker for one person under $75",
-   "coffee maker for one person under $75 2026"
+   "evaporative cooler under $75",
+   "evaporative cooler under $75 2026"
   ]
  },
  {
-  "slug": "best-coffee-maker-for-strong-coffee-under-150",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
+  "slug": "best-evaporative-cooler-under-150",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
   "priceCap": 150,
   "keywords": [
-   "coffee maker for strong coffee under $150",
-   "coffee maker for strong coffee under $150 2026"
+   "evaporative cooler under $150",
+   "evaporative cooler under $150 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-eye-strain-under-100",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 100,
+  "slug": "best-evaporative-cooler-under-250",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": 250,
   "keywords": [
-   "monitor for eye strain under $100",
-   "monitor for eye strain under $100 2026"
+   "evaporative cooler under $250",
+   "evaporative cooler under $250 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-eye-strain-under-150",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 150,
+  "slug": "best-garment-steamer-under-30",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 30,
   "keywords": [
-   "monitor for eye strain under $150",
-   "monitor for eye strain under $150 2026"
+   "garment steamer under $30",
+   "garment steamer under $30 2026"
   ]
  },
  {
-  "slug": "best-coffee-maker-for-one-person-under-50",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
+  "slug": "best-garment-steamer-under-50",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
   "priceCap": 50,
   "keywords": [
-   "coffee maker for one person under $50",
-   "coffee maker for one person under $50 2026"
+   "garment steamer under $50",
+   "garment steamer under $50 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-reading-documents-under-100",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 100,
-  "keywords": [
-   "monitor for reading documents under $100",
-   "monitor for reading documents under $100 2026"
-  ]
- },
- {
-  "slug": "best-monitor-for-reading-documents-under-150",
-  "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 150,
-  "keywords": [
-   "monitor for reading documents under $150",
-   "monitor for reading documents under $150 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-strong-coffee-under-50",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": 50,
-  "keywords": [
-   "coffee maker for strong coffee under $50",
-   "coffee maker for strong coffee under $50 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-strong-coffee-under-75",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
+  "slug": "best-garment-steamer-under-75",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
   "priceCap": 75,
   "keywords": [
-   "coffee maker for strong coffee under $75",
-   "coffee maker for strong coffee under $75 2026"
+   "garment steamer under $75",
+   "garment steamer under $75 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-macbook-air-under-100",
+  "slug": "best-gaming-laptop-for-fps-games-under-1000",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 100,
+  "cluster": "gaming-laptop",
+  "priceCap": 1000,
   "keywords": [
-   "monitor for macbook air under $100",
-   "monitor for macbook air under $100 2026"
+   "gaming laptop for fps games under $1000",
+   "gaming laptop for fps games under $1000 2026"
   ]
  },
  {
-  "slug": "best-monitor-for-macbook-air-under-150",
+  "slug": "best-gaming-laptop-for-fps-games-under-700",
   "categorySlug": "computers-laptops",
-  "cluster": "monitor",
-  "priceCap": 150,
+  "cluster": "gaming-laptop",
+  "priceCap": 700,
   "keywords": [
-   "monitor for macbook air under $150",
-   "monitor for macbook air under $150 2026"
+   "gaming laptop for fps games under $700",
+   "gaming laptop for fps games under $700 2026"
   ]
  },
  {
-  "slug": "best-robot-vacuum-for-dark-floors-under-150",
-  "categorySlug": "smart-home",
-  "cluster": "robot-vacuum",
-  "priceCap": 150,
+  "slug": "best-gaming-laptop-for-fps-games-under-800",
+  "categorySlug": "computers-laptops",
+  "cluster": "gaming-laptop",
+  "priceCap": 800,
   "keywords": [
-   "robot vacuum for dark floors under $150",
-   "robot vacuum for dark floors under $150 2026"
+   "gaming laptop for fps games under $800",
+   "gaming laptop for fps games under $800 2026"
   ]
  },
  {
-  "slug": "best-coffee-maker-for-small-kitchens-under-50",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
-  "priceCap": 50,
-  "keywords": [
-   "coffee maker for small kitchens under $50",
-   "coffee maker for small kitchens under $50 2026"
-  ]
- },
- {
-  "slug": "best-coffee-maker-for-small-kitchens-under-75",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "coffee-maker",
+  "slug": "best-evaporative-cooler-for-dry-climates-under-75",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
   "priceCap": 75,
   "keywords": [
-   "coffee maker for small kitchens under $75",
-   "coffee maker for small kitchens under $75 2026"
+   "evaporative cooler for dry climates under $75",
+   "evaporative cooler for dry climates under $75 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-dry-climates-under-150",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": 150,
+  "keywords": [
+   "evaporative cooler for dry climates under $150",
+   "evaporative cooler for dry climates under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-travel-under-30",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 30,
+  "keywords": [
+   "garment steamer for travel under $30",
+   "garment steamer for travel under $30 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-travel-under-50",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 50,
+  "keywords": [
+   "garment steamer for travel under $50",
+   "garment steamer for travel under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-gaming-laptop-for-streaming-while-playing-under-700",
+  "categorySlug": "computers-laptops",
+  "cluster": "gaming-laptop",
+  "priceCap": 700,
+  "keywords": [
+   "gaming laptop for streaming while playing under $700",
+   "gaming laptop for streaming while playing under $700 2026"
+  ]
+ },
+ {
+  "slug": "best-gaming-laptop-for-streaming-while-playing-under-800",
+  "categorySlug": "computers-laptops",
+  "cluster": "gaming-laptop",
+  "priceCap": 800,
+  "keywords": [
+   "gaming laptop for streaming while playing under $800",
+   "gaming laptop for streaming while playing under $800 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-garage-under-75",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": 75,
+  "keywords": [
+   "evaporative cooler for garage under $75",
+   "evaporative cooler for garage under $75 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-garage-under-150",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": 150,
+  "keywords": [
+   "evaporative cooler for garage under $150",
+   "evaporative cooler for garage under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-suits-under-30",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 30,
+  "keywords": [
+   "garment steamer for suits under $30",
+   "garment steamer for suits under $30 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-suits-under-50",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 50,
+  "keywords": [
+   "garment steamer for suits under $50",
+   "garment steamer for suits under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-gaming-laptop-for-cooling-in-warm-rooms-under-700",
+  "categorySlug": "computers-laptops",
+  "cluster": "gaming-laptop",
+  "priceCap": 700,
+  "keywords": [
+   "gaming laptop for cooling in warm rooms under $700",
+   "gaming laptop for cooling in warm rooms under $700 2026"
+  ]
+ },
+ {
+  "slug": "best-gaming-laptop-for-cooling-in-warm-rooms-under-800",
+  "categorySlug": "computers-laptops",
+  "cluster": "gaming-laptop",
+  "priceCap": 800,
+  "keywords": [
+   "gaming laptop for cooling in warm rooms under $800",
+   "gaming laptop for cooling in warm rooms under $800 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-patio-under-75",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": 75,
+  "keywords": [
+   "evaporative cooler for patio under $75",
+   "evaporative cooler for patio under $75 2026"
+  ]
+ },
+ {
+  "slug": "best-evaporative-cooler-for-patio-under-150",
+  "categorySlug": "home-appliances",
+  "cluster": "evaporative-cooler",
+  "priceCap": 150,
+  "keywords": [
+   "evaporative cooler for patio under $150",
+   "evaporative cooler for patio under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-curtains-under-30",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 30,
+  "keywords": [
+   "garment steamer for curtains under $30",
+   "garment steamer for curtains under $30 2026"
+  ]
+ },
+ {
+  "slug": "best-garment-steamer-for-curtains-under-50",
+  "categorySlug": "home-appliances",
+  "cluster": "garment-steamer",
+  "priceCap": 50,
+  "keywords": [
+   "garment steamer for curtains under $50",
+   "garment steamer for curtains under $50 2026"
   ]
  }
 ]

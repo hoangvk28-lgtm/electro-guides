@@ -1,516 +1,352 @@
 [
  {
-  "slug": "best-turntable-for-beginners",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "turntable for beginners",
-   "turntable for beginners 2026"
-  ]
- },
- {
-  "slug": "best-turntable-with-built-in-preamp",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "turntable with built in preamp",
-   "turntable with built in preamp 2026"
-  ]
- },
- {
-  "slug": "best-turntable-with-usb-recording",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "turntable with usb recording",
-   "turntable with usb recording 2026"
-  ]
- },
- {
-  "slug": "best-turntable-for-78-rpm-records",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "turntable for 78 rpm records",
-   "turntable for 78 rpm records 2026"
-  ]
- },
- {
-  "slug": "best-turntable-with-bluetooth-output",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "turntable with bluetooth output",
-   "turntable with bluetooth output 2026"
-  ]
- },
- {
-  "slug": "best-turntable-for-upgrading-the-cartridge-later",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "turntable for upgrading the cartridge later",
-   "turntable for upgrading the cartridge later 2026"
-  ]
- },
- {
-  "slug": "best-belt-drive-turntable",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "belt drive turntable",
-   "belt drive turntable 2026"
-  ]
- },
- {
-  "slug": "best-direct-drive-turntable",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": null,
-  "keywords": [
-   "direct drive turntable",
-   "direct drive turntable 2026"
-  ]
- },
- {
-  "slug": "best-smart-thermostat-for-rentals",
+  "slug": "best-smart-light-switch-without-neutral-wire",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for rentals",
-   "smart thermostat for rentals 2026"
+   "smart light switch without neutral wire",
+   "smart light switch without neutral wire 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-multiple-zones",
+  "slug": "best-smart-light-switch-for-3-way-circuits",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for multiple zones",
-   "smart thermostat for multiple zones 2026"
+   "smart light switch for 3 way circuits",
+   "smart light switch for 3 way circuits 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-oil-furnaces",
+  "slug": "best-smart-light-switch-for-ceiling-fans",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for oil furnaces",
-   "smart thermostat for oil furnaces 2026"
+   "smart light switch for ceiling fans",
+   "smart light switch for ceiling fans 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-alexa",
+  "slug": "best-smart-light-switch-for-dimming-led-bulbs",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for alexa",
-   "smart thermostat for alexa 2026"
+   "smart light switch for dimming led bulbs",
+   "smart light switch for dimming led bulbs 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-google-home",
+  "slug": "best-smart-light-switch-for-rentals",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for google home",
-   "smart thermostat for google home 2026"
+   "smart light switch for rentals",
+   "smart light switch for rentals 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-apple-homekit",
+  "slug": "best-smart-light-switch-for-alexa",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for apple homekit",
-   "smart thermostat for apple homekit 2026"
+   "smart light switch for alexa",
+   "smart light switch for alexa 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-matter",
+  "slug": "best-smart-light-switch-for-google-home",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for matter",
-   "smart thermostat for matter 2026"
+   "smart light switch for google home",
+   "smart light switch for google home 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-smartthings",
+  "slug": "best-smart-light-switch-for-apple-homekit",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for smartthings",
-   "smart thermostat for smartthings 2026"
+   "smart light switch for apple homekit",
+   "smart light switch for apple homekit 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-home-assistant",
+  "slug": "best-smart-light-switch-for-matter",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "smart thermostat for home assistant",
-   "smart thermostat for home assistant 2026"
+   "smart light switch for matter",
+   "smart light switch for matter 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-bedroom",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-smart-light-switch-for-smartthings",
+  "categorySlug": "smart-home",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "portable air conditioner for bedroom",
-   "air conditioner for bedroom",
-   "portable air conditioner for bedroom 2026"
+   "smart light switch for smartthings",
+   "smart light switch for smartthings 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-apartments-without-window-access",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-smart-light-switch-for-home-assistant",
+  "categorySlug": "smart-home",
+  "cluster": "smart-light-switch",
   "priceCap": null,
   "keywords": [
-   "portable air conditioner for apartments without window access",
-   "air conditioner for apartments without window access",
-   "portable air conditioner for apartments without window access 2026"
+   "smart light switch for home assistant",
+   "smart light switch for home assistant 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-garage",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-electric-griddle-for-pancakes",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
   "priceCap": null,
   "keywords": [
-   "portable air conditioner for garage",
-   "air conditioner for garage",
-   "portable air conditioner for garage 2026"
+   "electric griddle for pancakes",
+   "electric griddle for pancakes 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-small-rooms",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-electric-griddle-for-families",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
   "priceCap": null,
   "keywords": [
-   "portable air conditioner for small rooms",
-   "air conditioner for small rooms",
-   "portable air conditioner for small rooms 2026"
+   "electric griddle for families",
+   "electric griddle for families 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-with-heat-pump-mode",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-electric-griddle-for-even-heat-across-the-surface",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
   "priceCap": null,
   "keywords": [
-   "portable air conditioner with heat pump mode",
-   "air conditioner with heat pump mode",
-   "portable air conditioner with heat pump mode 2026"
+   "electric griddle for even heat across the surface",
+   "electric griddle for even heat across the surface 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-that-vents-through-a-sliding-window",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-electric-griddle-with-removable-plates",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
   "priceCap": null,
   "keywords": [
-   "portable air conditioner that vents through a sliding window",
-   "air conditioner that vents through a sliding window",
-   "portable air conditioner that vents through a sliding window 2026"
+   "electric griddle with removable plates",
+   "electric griddle with removable plates 2026"
   ]
  },
  {
-  "slug": "best-quiet-portable-air-conditioner",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
+  "slug": "best-ceramic-electric-griddle",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
   "priceCap": null,
   "keywords": [
-   "quiet portable air conditioner",
-   "portable air conditioner",
-   "quiet portable air conditioner 2026"
+   "ceramic electric griddle",
+   "ceramic electric griddle 2026"
   ]
  },
  {
-  "slug": "best-dual-hose-portable-air-conditioner",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": null,
+  "slug": "best-smart-light-switch-under-25",
+  "categorySlug": "smart-home",
+  "cluster": "smart-light-switch",
+  "priceCap": 25,
   "keywords": [
-   "dual hose portable air conditioner",
-   "dual hose portable air conditioner 2026"
+   "smart light switch under $25",
+   "smart light switch under $25 2026"
   ]
  },
  {
-  "slug": "best-turntable-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
+  "slug": "best-smart-light-switch-under-40",
+  "categorySlug": "smart-home",
+  "cluster": "smart-light-switch",
+  "priceCap": 40,
+  "keywords": [
+   "smart light switch under $40",
+   "smart light switch under $40 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-light-switch-under-60",
+  "categorySlug": "smart-home",
+  "cluster": "smart-light-switch",
+  "priceCap": 60,
+  "keywords": [
+   "smart light switch under $60",
+   "smart light switch under $60 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-light-switch-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "smart-light-switch",
   "priceCap": 100,
   "keywords": [
-   "turntable under $100",
-   "turntable under $100 2026"
+   "smart light switch under $100",
+   "smart light switch under $100 2026"
   ]
  },
  {
-  "slug": "best-turntable-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 200,
+  "slug": "best-electric-griddle-under-30",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 30,
   "keywords": [
-   "turntable under $200",
-   "turntable under $200 2026"
+   "electric griddle under $30",
+   "electric griddle under $30 2026"
   ]
  },
  {
-  "slug": "best-turntable-under-300",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 300,
+  "slug": "best-electric-griddle-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 50,
   "keywords": [
-   "turntable under $300",
-   "turntable under $300 2026"
+   "electric griddle under $50",
+   "electric griddle under $50 2026"
   ]
  },
  {
-  "slug": "best-turntable-under-500",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 500,
-  "keywords": [
-   "turntable under $500",
-   "turntable under $500 2026"
-  ]
- },
- {
-  "slug": "best-smart-thermostat-under-75",
-  "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 75,
-  "keywords": [
-   "smart thermostat under $75",
-   "smart thermostat under $75 2026"
-  ]
- },
- {
-  "slug": "best-smart-thermostat-under-100",
-  "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
+  "slug": "best-electric-griddle-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
   "priceCap": 100,
   "keywords": [
-   "smart thermostat under $100",
-   "smart thermostat under $100 2026"
+   "electric griddle under $100",
+   "electric griddle under $100 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-under-150",
+  "slug": "best-smart-light-switch-without-neutral-wire-under-25",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 150,
+  "cluster": "smart-light-switch",
+  "priceCap": 25,
   "keywords": [
-   "smart thermostat under $150",
-   "smart thermostat under $150 2026"
+   "smart light switch without neutral wire under $25",
+   "smart light switch without neutral wire under $25 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-under-200",
+  "slug": "best-smart-light-switch-without-neutral-wire-under-40",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 200,
+  "cluster": "smart-light-switch",
+  "priceCap": 40,
   "keywords": [
-   "smart thermostat under $200",
-   "smart thermostat under $200 2026"
+   "smart light switch without neutral wire under $40",
+   "smart light switch without neutral wire under $40 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-under-200",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 200,
+  "slug": "best-electric-griddle-for-pancakes-under-30",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 30,
   "keywords": [
-   "portable air conditioner under $200",
-   "air conditioner under $200",
-   "portable air conditioner under $200 2026"
+   "electric griddle for pancakes under $30",
+   "electric griddle for pancakes under $30 2026"
   ]
  },
  {
-  "slug": "best-turntable-for-beginners-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 100,
+  "slug": "best-electric-griddle-for-pancakes-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 50,
   "keywords": [
-   "turntable for beginners under $100",
-   "turntable for beginners under $100 2026"
+   "electric griddle for pancakes under $50",
+   "electric griddle for pancakes under $50 2026"
   ]
  },
  {
-  "slug": "best-turntable-for-beginners-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 200,
-  "keywords": [
-   "turntable for beginners under $200",
-   "turntable for beginners under $200 2026"
-  ]
- },
- {
-  "slug": "best-portable-air-conditioner-for-bedroom-under-200",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 200,
-  "keywords": [
-   "portable air conditioner for bedroom under $200",
-   "air conditioner for bedroom under $200",
-   "portable air conditioner for bedroom under $200 2026"
-  ]
- },
- {
-  "slug": "best-portable-air-conditioner-for-bedroom-under-300",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 300,
-  "keywords": [
-   "portable air conditioner for bedroom under $300",
-   "air conditioner for bedroom under $300",
-   "portable air conditioner for bedroom under $300 2026"
-  ]
- },
- {
-  "slug": "best-turntable-with-built-in-preamp-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 100,
-  "keywords": [
-   "turntable with built in preamp under $100",
-   "turntable with built in preamp under $100 2026"
-  ]
- },
- {
-  "slug": "best-turntable-with-built-in-preamp-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 200,
-  "keywords": [
-   "turntable with built in preamp under $200",
-   "turntable with built in preamp under $200 2026"
-  ]
- },
- {
-  "slug": "best-smart-thermostat-for-heat-pumps-under-75",
+  "slug": "best-smart-light-switch-for-3-way-circuits-under-25",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 75,
+  "cluster": "smart-light-switch",
+  "priceCap": 25,
   "keywords": [
-   "smart thermostat for heat pumps under $75",
-   "smart thermostat for heat pumps under $75 2026"
+   "smart light switch for 3 way circuits under $25",
+   "smart light switch for 3 way circuits under $25 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-heat-pumps-under-100",
+  "slug": "best-smart-light-switch-for-3-way-circuits-under-40",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 100,
+  "cluster": "smart-light-switch",
+  "priceCap": 40,
   "keywords": [
-   "smart thermostat for heat pumps under $100",
-   "smart thermostat for heat pumps under $100 2026"
+   "smart light switch for 3 way circuits under $40",
+   "smart light switch for 3 way circuits under $40 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-apartments-without-window-access-under-200",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 200,
+  "slug": "best-electric-griddle-for-families-under-30",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 30,
   "keywords": [
-   "portable air conditioner for apartments without window access under $200",
-   "air conditioner for apartments without window access under $200",
-   "portable air conditioner for apartments without window access under $200 2026"
+   "electric griddle for families under $30",
+   "electric griddle for families under $30 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-apartments-without-window-access-under-300",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 300,
+  "slug": "best-electric-griddle-for-families-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 50,
   "keywords": [
-   "portable air conditioner for apartments without window access under $300",
-   "air conditioner for apartments without window access under $300",
-   "portable air conditioner for apartments without window access under $300 2026"
+   "electric griddle for families under $50",
+   "electric griddle for families under $50 2026"
   ]
  },
  {
-  "slug": "best-turntable-with-usb-recording-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 100,
-  "keywords": [
-   "turntable with usb recording under $100",
-   "turntable with usb recording under $100 2026"
-  ]
- },
- {
-  "slug": "best-turntable-with-usb-recording-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "turntable",
-  "priceCap": 200,
-  "keywords": [
-   "turntable with usb recording under $200",
-   "turntable with usb recording under $200 2026"
-  ]
- },
- {
-  "slug": "best-smart-thermostat-for-baseboard-heating-under-75",
+  "slug": "best-smart-light-switch-for-ceiling-fans-under-25",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 75,
+  "cluster": "smart-light-switch",
+  "priceCap": 25,
   "keywords": [
-   "smart thermostat for baseboard heating under $75",
-   "smart thermostat for baseboard heating under $75 2026"
+   "smart light switch for ceiling fans under $25",
+   "smart light switch for ceiling fans under $25 2026"
   ]
  },
  {
-  "slug": "best-smart-thermostat-for-baseboard-heating-under-100",
+  "slug": "best-smart-light-switch-for-ceiling-fans-under-40",
   "categorySlug": "smart-home",
-  "cluster": "smart-thermostat",
-  "priceCap": 100,
+  "cluster": "smart-light-switch",
+  "priceCap": 40,
   "keywords": [
-   "smart thermostat for baseboard heating under $100",
-   "smart thermostat for baseboard heating under $100 2026"
+   "smart light switch for ceiling fans under $40",
+   "smart light switch for ceiling fans under $40 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-garage-under-200",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 200,
+  "slug": "best-electric-griddle-for-even-heat-across-the-surface-under-30",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 30,
   "keywords": [
-   "portable air conditioner for garage under $200",
-   "air conditioner for garage under $200",
-   "portable air conditioner for garage under $200 2026"
+   "electric griddle for even heat across the surface under $30",
+   "electric griddle for even heat across the surface under $30 2026"
   ]
  },
  {
-  "slug": "best-portable-air-conditioner-for-garage-under-300",
-  "categorySlug": "home-appliances",
-  "cluster": "portable-air-conditioner",
-  "priceCap": 300,
+  "slug": "best-electric-griddle-for-even-heat-across-the-surface-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "electric-griddle",
+  "priceCap": 50,
   "keywords": [
-   "portable air conditioner for garage under $300",
-   "air conditioner for garage under $300",
-   "portable air conditioner for garage under $300 2026"
+   "electric griddle for even heat across the surface under $50",
+   "electric griddle for even heat across the surface under $50 2026"
   ]
  }
 ]

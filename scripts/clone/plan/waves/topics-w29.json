@@ -1,504 +1,473 @@
 [
  {
-  "slug": "best-subwoofer-for-apartments",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "subwoofer for apartments",
-   "subwoofer for apartments 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-small-rooms",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "subwoofer for small rooms",
-   "subwoofer for small rooms 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-movies",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "subwoofer for movies",
-   "subwoofer for movies 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-music",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "subwoofer for music",
-   "subwoofer for music 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-corner-placement",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "subwoofer for corner placement",
-   "subwoofer for corner placement 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-with-wireless-connection",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "subwoofer with wireless connection",
-   "subwoofer with wireless connection 2026"
-  ]
- },
- {
-  "slug": "best-slim-subwoofer",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": null,
-  "keywords": [
-   "slim subwoofer",
-   "subwoofer",
-   "slim subwoofer 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-for-backups",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "external hard drive for backups",
-   "external hard drive for backups 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-for-mac",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "external hard drive for mac",
-   "external hard drive for mac 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-for-surveillance-footage",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "external hard drive for surveillance footage",
-   "external hard drive for surveillance footage 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-for-archiving-photos",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "external hard drive for archiving photos",
-   "external hard drive for archiving photos 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-with-no-power-adapter-needed",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "external hard drive with no power adapter needed",
-   "external hard drive with no power adapter needed 2026"
-  ]
- },
- {
-  "slug": "best-portable-external-hard-drive",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "portable external hard drive",
-   "external hard drive",
-   "portable external hard drive 2026"
-  ]
- },
- {
-  "slug": "best-desktop-external-hard-drive",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": null,
-  "keywords": [
-   "desktop external hard drive",
-   "desktop external hard drive 2026"
-  ]
- },
- {
-  "slug": "best-waffle-maker-for-belgian-waffles",
+  "slug": "best-food-processor-for-dough",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
+  "cluster": "food-processor",
   "priceCap": null,
   "keywords": [
-   "waffle maker for belgian waffles",
-   "waffle maker for belgian waffles 2026"
+   "food processor for dough",
+   "food processor for dough 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-for-families",
+  "slug": "best-food-processor-for-shredding-cheese",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
+  "cluster": "food-processor",
   "priceCap": null,
   "keywords": [
-   "waffle maker for families",
-   "waffle maker for families 2026"
+   "food processor for shredding cheese",
+   "food processor for shredding cheese 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-for-chaffles",
+  "slug": "best-food-processor-for-small-kitchens",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
+  "cluster": "food-processor",
   "priceCap": null,
   "keywords": [
-   "waffle maker for chaffles",
-   "waffle maker for chaffles 2026"
+   "food processor for small kitchens",
+   "food processor for small kitchens 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-with-removable-plates",
+  "slug": "best-food-processor-for-meal-prep",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
+  "cluster": "food-processor",
   "priceCap": null,
   "keywords": [
-   "waffle maker with removable plates",
-   "waffle maker with removable plates 2026"
+   "food processor for meal prep",
+   "food processor for meal prep 2026"
   ]
  },
  {
-  "slug": "best-flip-waffle-maker",
+  "slug": "best-food-processor-with-multiple-bowl-sizes",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
+  "cluster": "food-processor",
   "priceCap": null,
   "keywords": [
-   "flip waffle maker",
-   "flip waffle maker 2026"
+   "food processor with multiple bowl sizes",
+   "food processor with multiple bowl sizes 2026"
   ]
  },
  {
-  "slug": "best-graphics-tablet-under-50",
-  "categorySlug": "computers-laptops",
-  "cluster": "graphics-tablet",
+  "slug": "best-mini-food-processor",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": null,
+  "keywords": [
+   "mini food processor",
+   "mini food processor 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-rv",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
+  "keywords": [
+   "induction cooktop for rv",
+   "induction cooktop for rv 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-small-kitchens",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
+  "keywords": [
+   "induction cooktop for small kitchens",
+   "induction cooktop for small kitchens 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-wok-cooking",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
+  "keywords": [
+   "induction cooktop for wok cooking",
+   "induction cooktop for wok cooking 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-two-burners",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
+  "keywords": [
+   "induction cooktop for two burners",
+   "induction cooktop for two burners 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-precise-low-simmer",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
+  "keywords": [
+   "induction cooktop for precise low simmer",
+   "induction cooktop for precise low simmer 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-induction-cooktop",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": null,
+  "keywords": [
+   "portable induction cooktop",
+   "induction cooktop",
+   "portable induction cooktop 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-gluten-free",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": null,
+  "keywords": [
+   "bread maker for gluten free",
+   "bread maker for gluten free 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-sourdough",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": null,
+  "keywords": [
+   "bread maker for sourdough",
+   "bread maker for sourdough 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-small-loaves",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": null,
+  "keywords": [
+   "bread maker for small loaves",
+   "bread maker for small loaves 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-with-whole-wheat-setting",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": null,
+  "keywords": [
+   "bread maker with whole wheat setting",
+   "bread maker with whole wheat setting 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-beginners",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": null,
+  "keywords": [
+   "bread maker for beginners",
+   "bread maker for beginners 2026"
+  ]
+ },
+ {
+  "slug": "best-food-processor-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
   "priceCap": 50,
   "keywords": [
-   "graphics tablet under $50",
-   "graphics tablet under $50 2026"
+   "food processor under $50",
+   "food processor under $50 2026"
   ]
  },
  {
-  "slug": "best-graphics-tablet-under-100",
-  "categorySlug": "computers-laptops",
-  "cluster": "graphics-tablet",
+  "slug": "best-food-processor-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
   "priceCap": 100,
   "keywords": [
-   "graphics tablet under $100",
-   "graphics tablet under $100 2026"
+   "food processor under $100",
+   "food processor under $100 2026"
   ]
  },
  {
-  "slug": "best-graphics-tablet-under-200",
-  "categorySlug": "computers-laptops",
-  "cluster": "graphics-tablet",
-  "priceCap": 200,
-  "keywords": [
-   "graphics tablet under $200",
-   "graphics tablet under $200 2026"
-  ]
- },
- {
-  "slug": "best-graphics-tablet-under-400",
-  "categorySlug": "computers-laptops",
-  "cluster": "graphics-tablet",
-  "priceCap": 400,
-  "keywords": [
-   "graphics tablet under $400",
-   "graphics tablet under $400 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-under-50",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": 50,
-  "keywords": [
-   "external hard drive under $50",
-   "external hard drive under $50 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-under-75",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": 75,
-  "keywords": [
-   "external hard drive under $75",
-   "external hard drive under $75 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-under-100",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": 100,
-  "keywords": [
-   "external hard drive under $100",
-   "external hard drive under $100 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-under-150",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
+  "slug": "best-food-processor-under-150",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
   "priceCap": 150,
   "keywords": [
-   "external hard drive under $150",
-   "external hard drive under $150 2026"
+   "food processor under $150",
+   "food processor under $150 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-under-25",
+  "slug": "best-food-processor-under-250",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 25,
+  "cluster": "food-processor",
+  "priceCap": 250,
   "keywords": [
-   "waffle maker under $25",
-   "waffle maker under $25 2026"
+   "food processor under $250",
+   "food processor under $250 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-under-40",
+  "slug": "best-induction-cooktop-under-50",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 40,
+  "cluster": "induction-cooktop",
+  "priceCap": 50,
   "keywords": [
-   "waffle maker under $40",
-   "waffle maker under $40 2026"
+   "induction cooktop under $50",
+   "induction cooktop under $50 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-under-75",
+  "slug": "best-induction-cooktop-under-100",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 75,
-  "keywords": [
-   "waffle maker under $75",
-   "waffle maker under $75 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-apartments-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
+  "cluster": "induction-cooktop",
   "priceCap": 100,
   "keywords": [
-   "subwoofer for apartments under $100",
-   "subwoofer for apartments under $100 2026"
+   "induction cooktop under $100",
+   "induction cooktop under $100 2026"
   ]
  },
  {
-  "slug": "best-subwoofer-for-apartments-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
+  "slug": "best-induction-cooktop-under-200",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
   "priceCap": 200,
   "keywords": [
-   "subwoofer for apartments under $200",
-   "subwoofer for apartments under $200 2026"
+   "induction cooktop under $200",
+   "induction cooktop under $200 2026"
   ]
  },
  {
-  "slug": "best-external-hard-drive-for-backups-under-50",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
-  "priceCap": 50,
+  "slug": "best-induction-cooktop-under-400",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": 400,
   "keywords": [
-   "external hard drive for backups under $50",
-   "external hard drive for backups under $50 2026"
+   "induction cooktop under $400",
+   "induction cooktop under $400 2026"
   ]
  },
  {
-  "slug": "best-external-hard-drive-for-backups-under-75",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
+  "slug": "best-bread-maker-under-75",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
   "priceCap": 75,
   "keywords": [
-   "external hard drive for backups under $75",
-   "external hard drive for backups under $75 2026"
+   "bread maker under $75",
+   "bread maker under $75 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-for-belgian-waffles-under-25",
+  "slug": "best-bread-maker-under-100",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 25,
-  "keywords": [
-   "waffle maker for belgian waffles under $25",
-   "waffle maker for belgian waffles under $25 2026"
-  ]
- },
- {
-  "slug": "best-waffle-maker-for-belgian-waffles-under-40",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 40,
-  "keywords": [
-   "waffle maker for belgian waffles under $40",
-   "waffle maker for belgian waffles under $40 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-small-rooms-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
+  "cluster": "bread-maker",
   "priceCap": 100,
   "keywords": [
-   "subwoofer for small rooms under $100",
-   "subwoofer for small rooms under $100 2026"
+   "bread maker under $100",
+   "bread maker under $100 2026"
   ]
  },
  {
-  "slug": "best-subwoofer-for-small-rooms-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": 200,
+  "slug": "best-bread-maker-under-150",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": 150,
   "keywords": [
-   "subwoofer for small rooms under $200",
-   "subwoofer for small rooms under $200 2026"
+   "bread maker under $150",
+   "bread maker under $150 2026"
   ]
  },
  {
-  "slug": "best-graphics-tablet-for-animation-under-50",
-  "categorySlug": "computers-laptops",
-  "cluster": "graphics-tablet",
+  "slug": "best-bread-maker-under-250",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": 250,
+  "keywords": [
+   "bread maker under $250",
+   "bread maker under $250 2026"
+  ]
+ },
+ {
+  "slug": "best-food-processor-for-dough-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
   "priceCap": 50,
   "keywords": [
-   "graphics tablet for animation under $50",
-   "graphics tablet for animation under $50 2026"
+   "food processor for dough under $50",
+   "food processor for dough under $50 2026"
   ]
  },
  {
-  "slug": "best-graphics-tablet-for-animation-under-100",
-  "categorySlug": "computers-laptops",
-  "cluster": "graphics-tablet",
+  "slug": "best-food-processor-for-dough-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
   "priceCap": 100,
   "keywords": [
-   "graphics tablet for animation under $100",
-   "graphics tablet for animation under $100 2026"
+   "food processor for dough under $100",
+   "food processor for dough under $100 2026"
   ]
  },
  {
-  "slug": "best-external-hard-drive-for-mac-under-50",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
+  "slug": "best-induction-cooktop-for-rv-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
   "priceCap": 50,
   "keywords": [
-   "external hard drive for mac under $50",
-   "external hard drive for mac under $50 2026"
+   "induction cooktop for rv under $50",
+   "induction cooktop for rv under $50 2026"
   ]
  },
  {
-  "slug": "best-external-hard-drive-for-mac-under-75",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
+  "slug": "best-induction-cooktop-for-rv-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": 100,
+  "keywords": [
+   "induction cooktop for rv under $100",
+   "induction cooktop for rv under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-gluten-free-under-75",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
   "priceCap": 75,
   "keywords": [
-   "external hard drive for mac under $75",
-   "external hard drive for mac under $75 2026"
+   "bread maker for gluten free under $75",
+   "bread maker for gluten free under $75 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-for-families-under-25",
+  "slug": "best-bread-maker-for-gluten-free-under-100",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 25,
-  "keywords": [
-   "waffle maker for families under $25",
-   "waffle maker for families under $25 2026"
-  ]
- },
- {
-  "slug": "best-waffle-maker-for-families-under-40",
-  "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 40,
-  "keywords": [
-   "waffle maker for families under $40",
-   "waffle maker for families under $40 2026"
-  ]
- },
- {
-  "slug": "best-subwoofer-for-movies-under-100",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
+  "cluster": "bread-maker",
   "priceCap": 100,
   "keywords": [
-   "subwoofer for movies under $100",
-   "subwoofer for movies under $100 2026"
+   "bread maker for gluten free under $100",
+   "bread maker for gluten free under $100 2026"
   ]
  },
  {
-  "slug": "best-subwoofer-for-movies-under-200",
-  "categorySlug": "audio-video",
-  "cluster": "subwoofer",
-  "priceCap": 200,
-  "keywords": [
-   "subwoofer for movies under $200",
-   "subwoofer for movies under $200 2026"
-  ]
- },
- {
-  "slug": "best-external-hard-drive-for-surveillance-footage-under-50",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
+  "slug": "best-food-processor-for-shredding-cheese-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
   "priceCap": 50,
   "keywords": [
-   "external hard drive for surveillance footage under $50",
-   "external hard drive for surveillance footage under $50 2026"
+   "food processor for shredding cheese under $50",
+   "food processor for shredding cheese under $50 2026"
   ]
  },
  {
-  "slug": "best-external-hard-drive-for-surveillance-footage-under-75",
-  "categorySlug": "networking-storage",
-  "cluster": "external-hard-drive",
+  "slug": "best-food-processor-for-shredding-cheese-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 100,
+  "keywords": [
+   "food processor for shredding cheese under $100",
+   "food processor for shredding cheese under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-small-kitchens-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": 50,
+  "keywords": [
+   "induction cooktop for small kitchens under $50",
+   "induction cooktop for small kitchens under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-small-kitchens-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": 100,
+  "keywords": [
+   "induction cooktop for small kitchens under $100",
+   "induction cooktop for small kitchens under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-sourdough-under-75",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
   "priceCap": 75,
   "keywords": [
-   "external hard drive for surveillance footage under $75",
-   "external hard drive for surveillance footage under $75 2026"
+   "bread maker for sourdough under $75",
+   "bread maker for sourdough under $75 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-for-chaffles-under-25",
+  "slug": "best-bread-maker-for-sourdough-under-100",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 25,
+  "cluster": "bread-maker",
+  "priceCap": 100,
   "keywords": [
-   "waffle maker for chaffles under $25",
-   "waffle maker for chaffles under $25 2026"
+   "bread maker for sourdough under $100",
+   "bread maker for sourdough under $100 2026"
   ]
  },
  {
-  "slug": "best-waffle-maker-for-chaffles-under-40",
+  "slug": "best-food-processor-for-small-kitchens-under-50",
   "categorySlug": "kitchen-electronics",
-  "cluster": "waffle-maker",
-  "priceCap": 40,
+  "cluster": "food-processor",
+  "priceCap": 50,
   "keywords": [
-   "waffle maker for chaffles under $40",
-   "waffle maker for chaffles under $40 2026"
+   "food processor for small kitchens under $50",
+   "food processor for small kitchens under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-food-processor-for-small-kitchens-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "food-processor",
+  "priceCap": 100,
+  "keywords": [
+   "food processor for small kitchens under $100",
+   "food processor for small kitchens under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-wok-cooking-under-50",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": 50,
+  "keywords": [
+   "induction cooktop for wok cooking under $50",
+   "induction cooktop for wok cooking under $50 2026"
+  ]
+ },
+ {
+  "slug": "best-induction-cooktop-for-wok-cooking-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "induction-cooktop",
+  "priceCap": 100,
+  "keywords": [
+   "induction cooktop for wok cooking under $100",
+   "induction cooktop for wok cooking under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-small-loaves-under-75",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": 75,
+  "keywords": [
+   "bread maker for small loaves under $75",
+   "bread maker for small loaves under $75 2026"
+  ]
+ },
+ {
+  "slug": "best-bread-maker-for-small-loaves-under-100",
+  "categorySlug": "kitchen-electronics",
+  "cluster": "bread-maker",
+  "priceCap": 100,
+  "keywords": [
+   "bread maker for small loaves under $100",
+   "bread maker for small loaves under $100 2026"
   ]
  }
 ]

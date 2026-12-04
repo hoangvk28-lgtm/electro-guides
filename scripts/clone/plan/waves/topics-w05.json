@@ -80,6 +80,16 @@
   ]
  },
  {
+  "slug": "best-nvme-ssd-for-sustained-writes-without-a-dram-cache",
+  "categorySlug": "networking-storage",
+  "cluster": "nvme-ssd",
+  "priceCap": null,
+  "keywords": [
+   "nvme ssd for sustained writes without a dram cache",
+   "nvme ssd for sustained writes without a dram cache 2026"
+  ]
+ },
+ {
   "slug": "best-nvme-ssd-for-gen-5-boards",
   "categorySlug": "networking-storage",
   "cluster": "nvme-ssd",
@@ -87,6 +97,16 @@
   "keywords": [
    "nvme ssd for gen 5 boards",
    "nvme ssd for gen 5 boards 2026"
+  ]
+ },
+ {
+  "slug": "best-nvme-ssd-that-runs-cool-without-a-heatsink",
+  "categorySlug": "networking-storage",
+  "cluster": "nvme-ssd",
+  "priceCap": null,
+  "keywords": [
+   "nvme ssd that runs cool without a heatsink",
+   "nvme ssd that runs cool without a heatsink 2026"
   ]
  },
  {
@@ -137,46 +157,6 @@
   "keywords": [
    "robot mop that scrubs rather than drags",
    "robot mop that scrubs rather than drags 2026"
-  ]
- },
- {
-  "slug": "best-smart-home-hub-for-zigbee-and-zwave",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": null,
-  "keywords": [
-   "smart home hub for zigbee and zwave",
-   "smart home hub for zigbee and zwave 2026"
-  ]
- },
- {
-  "slug": "best-smart-home-hub-for-matter-devices",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": null,
-  "keywords": [
-   "smart home hub for matter devices",
-   "smart home hub for matter devices 2026"
-  ]
- },
- {
-  "slug": "best-smart-home-hub-for-local-control",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": null,
-  "keywords": [
-   "smart home hub for local control",
-   "smart home hub for local control 2026"
-  ]
- },
- {
-  "slug": "best-smart-home-hub-without-a-monthly-fee",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": null,
-  "keywords": [
-   "smart home hub without a monthly fee",
-   "smart home hub without a monthly fee 2026"
   ]
  },
  {
@@ -350,26 +330,6 @@
   ]
  },
  {
-  "slug": "best-smart-home-hub-for-zigbee-and-zwave-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": 50,
-  "keywords": [
-   "smart home hub for zigbee and zwave under $50",
-   "smart home hub for zigbee and zwave under $50 2026"
-  ]
- },
- {
-  "slug": "best-smart-home-hub-for-zigbee-and-zwave-under-100",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": 100,
-  "keywords": [
-   "smart home hub for zigbee and zwave under $100",
-   "smart home hub for zigbee and zwave under $100 2026"
-  ]
- },
- {
   "slug": "best-laptop-cooling-pad-for-17-inch-laptops-under-20",
   "categorySlug": "computers-laptops",
   "cluster": "laptop-cooling-pad",
@@ -427,16 +387,6 @@
   "keywords": [
    "robot mop for sticky kitchen floors under $250",
    "robot mop for sticky kitchen floors under $250 2026"
-  ]
- },
- {
-  "slug": "best-smart-home-hub-for-matter-devices-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "smart-home-hub",
-  "priceCap": 50,
-  "keywords": [
-   "smart home hub for matter devices under $50",
-   "smart home hub for matter devices under $50 2026"
   ]
  },
  {

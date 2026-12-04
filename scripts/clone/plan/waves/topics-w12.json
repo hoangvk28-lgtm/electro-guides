@@ -1,502 +1,509 @@
 [
  {
-  "slug": "best-gaming-headset-for-xbox-series-x",
-  "categorySlug": "audio-video",
-  "cluster": "gaming-headset",
+  "slug": "best-microsd-card-for-nintendo-switch",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": null,
   "keywords": [
-   "gaming headset for xbox series x",
-   "gaming headset for xbox series x 2026"
+   "microsd card for nintendo switch",
+   "microsd card for nintendo switch 2026"
   ]
  },
  {
-  "slug": "best-gaming-headset-for-teammates-who-hate-your-mic",
-  "categorySlug": "audio-video",
-  "cluster": "gaming-headset",
+  "slug": "best-microsd-card-for-dash-cams",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": null,
   "keywords": [
-   "gaming headset for teammates who hate your mic",
-   "gaming headset for teammates who hate your mic 2026"
+   "microsd card for dash cams",
+   "microsd card for dash cams 2026"
   ]
  },
  {
-  "slug": "best-gaming-headset-with-detachable-boom-mic",
-  "categorySlug": "audio-video",
-  "cluster": "gaming-headset",
+  "slug": "best-microsd-card-for-security-cameras",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": null,
   "keywords": [
-   "gaming headset with detachable boom mic",
-   "gaming headset with detachable boom mic 2026"
+   "microsd card for security cameras",
+   "microsd card for security cameras 2026"
   ]
  },
  {
-  "slug": "best-gaming-headset-with-low-latency-wireless",
-  "categorySlug": "audio-video",
-  "cluster": "gaming-headset",
+  "slug": "best-microsd-card-for-gopro-4k",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": null,
   "keywords": [
-   "gaming headset with low latency wireless",
-   "gaming headset with low latency wireless 2026"
+   "microsd card for gopro 4k",
+   "microsd card for gopro 4k 2026"
   ]
  },
  {
-  "slug": "best-mini-smart-plug",
+  "slug": "best-microsd-card-for-raspberry-pi",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
+  "priceCap": null,
+  "keywords": [
+   "microsd card for raspberry pi",
+   "microsd card for raspberry pi 2026"
+  ]
+ },
+ {
+  "slug": "best-microsd-card-for-steam-deck",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
+  "priceCap": null,
+  "keywords": [
+   "microsd card for steam deck",
+   "microsd card for steam deck 2026"
+  ]
+ },
+ {
+  "slug": "best-microsd-card-for-high-endurance-writing",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
+  "priceCap": null,
+  "keywords": [
+   "microsd card for high endurance writing",
+   "microsd card for high endurance writing 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-sprinkler-controller-for-8-zones",
   "categorySlug": "smart-home",
-  "cluster": "smart-plug",
+  "cluster": "smart-sprinkler-controller",
   "priceCap": null,
   "keywords": [
-   "mini smart plug",
-   "mini smart plug 2026"
+   "smart sprinkler controller for 8 zones",
+   "smart sprinkler controller for 8 zones 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-for-alexa",
+  "slug": "best-smart-sprinkler-controller-for-outdoor-installation",
   "categorySlug": "smart-home",
-  "cluster": "smart-plug",
+  "cluster": "smart-sprinkler-controller",
   "priceCap": null,
   "keywords": [
-   "smart plug for alexa",
-   "smart plug for alexa 2026"
+   "smart sprinkler controller for outdoor installation",
+   "smart sprinkler controller for outdoor installation 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-for-matter",
+  "slug": "best-smart-sprinkler-controller-for-drip-irrigation",
   "categorySlug": "smart-home",
-  "cluster": "smart-plug",
+  "cluster": "smart-sprinkler-controller",
   "priceCap": null,
   "keywords": [
-   "smart plug for matter",
-   "smart plug for matter 2026"
+   "smart sprinkler controller for drip irrigation",
+   "smart sprinkler controller for drip irrigation 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-for-smartthings",
+  "slug": "best-smart-sprinkler-controller-with-rain-sensor",
   "categorySlug": "smart-home",
-  "cluster": "smart-plug",
+  "cluster": "smart-sprinkler-controller",
   "priceCap": null,
   "keywords": [
-   "smart plug for smartthings",
-   "smart plug for smartthings 2026"
+   "smart sprinkler controller with rain sensor",
+   "smart sprinkler controller with rain sensor 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-for-bedrooms",
+  "slug": "best-smart-sprinkler-controller-without-a-subscription",
   "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "cluster": "smart-sprinkler-controller",
   "priceCap": null,
   "keywords": [
-   "smart light bulbs for bedrooms",
-   "smart light bulbs for bedrooms 2026"
+   "smart sprinkler controller without a subscription",
+   "smart sprinkler controller without a subscription 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-for-outdoor-fixtures",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for outdoor fixtures",
-   "smart light bulbs for outdoor fixtures 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-ceiling-fans",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for ceiling fans",
-   "smart light bulbs for ceiling fans 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-that-remember-state-after-a-power-cut",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs that remember state after a power cut",
-   "smart light bulbs that remember state after a power cut 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-recessed-cans",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for recessed cans",
-   "smart light bulbs for recessed cans 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-without-a-hub",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs without a hub",
-   "smart light bulbs without a hub 2026"
-  ]
- },
- {
-  "slug": "best-color-changing-smart-light-bulbs",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "color changing smart light bulbs",
-   "color changing smart light bulbs 2026"
-  ]
- },
- {
-  "slug": "best-dimmable-smart-light-bulbs",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "dimmable smart light bulbs",
-   "dimmable smart light bulbs 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-alexa",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for alexa",
-   "smart light bulbs for alexa 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-google-home",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for google home",
-   "smart light bulbs for google home 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-apple-homekit",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for apple homekit",
-   "smart light bulbs for apple homekit 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-matter",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for matter",
-   "smart light bulbs for matter 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-smartthings",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for smartthings",
-   "smart light bulbs for smartthings 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-home-assistant",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": null,
-  "keywords": [
-   "smart light bulbs for home assistant",
-   "smart light bulbs for home assistant 2026"
-  ]
- },
- {
-  "slug": "best-steam-mop-for-tile-grout",
+  "slug": "best-portable-air-conditioner-for-bedroom",
   "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
+  "cluster": "portable-air-conditioner",
   "priceCap": null,
   "keywords": [
-   "steam mop for tile grout",
-   "steam mop for tile grout 2026"
+   "portable air conditioner for bedroom",
+   "air conditioner for bedroom",
+   "portable air conditioner for bedroom 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-sealed-hardwood",
+  "slug": "best-portable-air-conditioner-for-apartments-without-window-access",
   "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
+  "cluster": "portable-air-conditioner",
   "priceCap": null,
   "keywords": [
-   "steam mop for sealed hardwood",
-   "steam mop for sealed hardwood 2026"
+   "portable air conditioner for apartments without window access",
+   "air conditioner for apartments without window access",
+   "portable air conditioner for apartments without window access 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-pet-messes",
+  "slug": "best-portable-air-conditioner-for-garage",
   "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
+  "cluster": "portable-air-conditioner",
   "priceCap": null,
   "keywords": [
-   "steam mop for pet messes",
-   "steam mop for pet messes 2026"
+   "portable air conditioner for garage",
+   "air conditioner for garage",
+   "portable air conditioner for garage 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-laminate",
+  "slug": "best-portable-air-conditioner-for-small-rooms",
   "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
+  "cluster": "portable-air-conditioner",
   "priceCap": null,
   "keywords": [
-   "steam mop for laminate",
-   "steam mop for laminate 2026"
+   "portable air conditioner for small rooms",
+   "air conditioner for small rooms",
+   "portable air conditioner for small rooms 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-with-detachable-handheld",
+  "slug": "best-portable-air-conditioner-with-heat-pump-mode",
   "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
+  "cluster": "portable-air-conditioner",
   "priceCap": null,
   "keywords": [
-   "steam mop with detachable handheld",
-   "steam mop with detachable handheld 2026"
+   "portable air conditioner with heat pump mode",
+   "air conditioner with heat pump mode",
+   "portable air conditioner with heat pump mode 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-under-15",
-  "categorySlug": "smart-home",
-  "cluster": "smart-plug",
-  "priceCap": 15,
+  "slug": "best-portable-air-conditioner-that-vents-through-a-sliding-window",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
-   "smart plug under $15",
-   "smart plug under $15 2026"
+   "portable air conditioner that vents through a sliding window",
+   "air conditioner that vents through a sliding window",
+   "portable air conditioner that vents through a sliding window 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-under-25",
-  "categorySlug": "smart-home",
-  "cluster": "smart-plug",
-  "priceCap": 25,
+  "slug": "best-quiet-portable-air-conditioner",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
-   "smart plug under $25",
-   "smart plug under $25 2026"
+   "quiet portable air conditioner",
+   "portable air conditioner",
+   "quiet portable air conditioner 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-under-40",
-  "categorySlug": "smart-home",
-  "cluster": "smart-plug",
-  "priceCap": 40,
+  "slug": "best-dual-hose-portable-air-conditioner",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": null,
   "keywords": [
-   "smart plug under $40",
-   "smart plug under $40 2026"
+   "dual hose portable air conditioner",
+   "dual hose portable air conditioner 2026"
   ]
  },
  {
-  "slug": "best-smart-plug-under-60",
-  "categorySlug": "smart-home",
-  "cluster": "smart-plug",
-  "priceCap": 60,
-  "keywords": [
-   "smart plug under $60",
-   "smart plug under $60 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-under-20",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "slug": "best-microsd-card-under-20",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 20,
   "keywords": [
-   "smart light bulbs under $20",
-   "smart light bulbs under $20 2026"
+   "microsd card under $20",
+   "microsd card under $20 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "slug": "best-microsd-card-under-30",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 30,
   "keywords": [
-   "smart light bulbs under $30",
-   "smart light bulbs under $30 2026"
+   "microsd card under $30",
+   "microsd card under $30 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-under-50",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "slug": "best-microsd-card-under-50",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 50,
   "keywords": [
-   "smart light bulbs under $50",
-   "smart light bulbs under $50 2026"
+   "microsd card under $50",
+   "microsd card under $50 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-under-80",
+  "slug": "best-microsd-card-under-100",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
+  "priceCap": 100,
+  "keywords": [
+   "microsd card under $100",
+   "microsd card under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-sprinkler-controller-under-100",
   "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
-  "priceCap": 80,
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 100,
   "keywords": [
-   "smart light bulbs under $80",
-   "smart light bulbs under $80 2026"
+   "smart sprinkler controller under $100",
+   "smart sprinkler controller under $100 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-under-50",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 50,
-  "keywords": [
-   "steam mop under $50",
-   "steam mop under $50 2026"
-  ]
- },
- {
-  "slug": "best-steam-mop-under-75",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 75,
-  "keywords": [
-   "steam mop under $75",
-   "steam mop under $75 2026"
-  ]
- },
- {
-  "slug": "best-steam-mop-under-125",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 125,
-  "keywords": [
-   "steam mop under $125",
-   "steam mop under $125 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-bedrooms-under-20",
+  "slug": "best-smart-sprinkler-controller-under-150",
   "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 150,
+  "keywords": [
+   "smart sprinkler controller under $150",
+   "smart sprinkler controller under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-sprinkler-controller-under-200",
+  "categorySlug": "smart-home",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 200,
+  "keywords": [
+   "smart sprinkler controller under $200",
+   "smart sprinkler controller under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-under-200",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
+  "keywords": [
+   "portable air conditioner under $200",
+   "air conditioner under $200",
+   "portable air conditioner under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-under-300",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
+  "keywords": [
+   "portable air conditioner under $300",
+   "air conditioner under $300",
+   "portable air conditioner under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-under-400",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 400,
+  "keywords": [
+   "portable air conditioner under $400",
+   "air conditioner under $400",
+   "portable air conditioner under $400 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-under-500",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 500,
+  "keywords": [
+   "portable air conditioner under $500",
+   "air conditioner under $500",
+   "portable air conditioner under $500 2026"
+  ]
+ },
+ {
+  "slug": "best-microsd-card-for-nintendo-switch-under-20",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 20,
   "keywords": [
-   "smart light bulbs for bedrooms under $20",
-   "smart light bulbs for bedrooms under $20 2026"
+   "microsd card for nintendo switch under $20",
+   "microsd card for nintendo switch under $20 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-for-bedrooms-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "slug": "best-microsd-card-for-nintendo-switch-under-30",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 30,
   "keywords": [
-   "smart light bulbs for bedrooms under $30",
-   "smart light bulbs for bedrooms under $30 2026"
+   "microsd card for nintendo switch under $30",
+   "microsd card for nintendo switch under $30 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-tile-grout-under-50",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 50,
-  "keywords": [
-   "steam mop for tile grout under $50",
-   "steam mop for tile grout under $50 2026"
-  ]
- },
- {
-  "slug": "best-steam-mop-for-tile-grout-under-75",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 75,
-  "keywords": [
-   "steam mop for tile grout under $75",
-   "steam mop for tile grout under $75 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-outdoor-fixtures-under-20",
+  "slug": "best-smart-sprinkler-controller-for-8-zones-under-100",
   "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 100,
+  "keywords": [
+   "smart sprinkler controller for 8 zones under $100",
+   "smart sprinkler controller for 8 zones under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-sprinkler-controller-for-8-zones-under-150",
+  "categorySlug": "smart-home",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 150,
+  "keywords": [
+   "smart sprinkler controller for 8 zones under $150",
+   "smart sprinkler controller for 8 zones under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-for-bedroom-under-200",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
+  "keywords": [
+   "portable air conditioner for bedroom under $200",
+   "air conditioner for bedroom under $200",
+   "portable air conditioner for bedroom under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-for-bedroom-under-300",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
+  "keywords": [
+   "portable air conditioner for bedroom under $300",
+   "air conditioner for bedroom under $300",
+   "portable air conditioner for bedroom under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-microsd-card-for-dash-cams-under-20",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 20,
   "keywords": [
-   "smart light bulbs for outdoor fixtures under $20",
-   "smart light bulbs for outdoor fixtures under $20 2026"
+   "microsd card for dash cams under $20",
+   "microsd card for dash cams under $20 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-for-outdoor-fixtures-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "slug": "best-microsd-card-for-dash-cams-under-30",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 30,
   "keywords": [
-   "smart light bulbs for outdoor fixtures under $30",
-   "smart light bulbs for outdoor fixtures under $30 2026"
+   "microsd card for dash cams under $30",
+   "microsd card for dash cams under $30 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-sealed-hardwood-under-50",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 50,
-  "keywords": [
-   "steam mop for sealed hardwood under $50",
-   "steam mop for sealed hardwood under $50 2026"
-  ]
- },
- {
-  "slug": "best-steam-mop-for-sealed-hardwood-under-75",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 75,
-  "keywords": [
-   "steam mop for sealed hardwood under $75",
-   "steam mop for sealed hardwood under $75 2026"
-  ]
- },
- {
-  "slug": "best-smart-light-bulbs-for-ceiling-fans-under-20",
+  "slug": "best-smart-sprinkler-controller-for-outdoor-installation-under-100",
   "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 100,
+  "keywords": [
+   "smart sprinkler controller for outdoor installation under $100",
+   "smart sprinkler controller for outdoor installation under $100 2026"
+  ]
+ },
+ {
+  "slug": "best-smart-sprinkler-controller-for-outdoor-installation-under-150",
+  "categorySlug": "smart-home",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 150,
+  "keywords": [
+   "smart sprinkler controller for outdoor installation under $150",
+   "smart sprinkler controller for outdoor installation under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-for-apartments-without-window-access-under-200",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
+  "keywords": [
+   "portable air conditioner for apartments without window access under $200",
+   "air conditioner for apartments without window access under $200",
+   "portable air conditioner for apartments without window access under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-for-apartments-without-window-access-under-300",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
+  "keywords": [
+   "portable air conditioner for apartments without window access under $300",
+   "air conditioner for apartments without window access under $300",
+   "portable air conditioner for apartments without window access under $300 2026"
+  ]
+ },
+ {
+  "slug": "best-microsd-card-for-security-cameras-under-20",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 20,
   "keywords": [
-   "smart light bulbs for ceiling fans under $20",
-   "smart light bulbs for ceiling fans under $20 2026"
+   "microsd card for security cameras under $20",
+   "microsd card for security cameras under $20 2026"
   ]
  },
  {
-  "slug": "best-smart-light-bulbs-for-ceiling-fans-under-30",
-  "categorySlug": "smart-home",
-  "cluster": "smart-light-bulbs",
+  "slug": "best-microsd-card-for-security-cameras-under-30",
+  "categorySlug": "networking-storage",
+  "cluster": "microsd-card",
   "priceCap": 30,
   "keywords": [
-   "smart light bulbs for ceiling fans under $30",
-   "smart light bulbs for ceiling fans under $30 2026"
+   "microsd card for security cameras under $30",
+   "microsd card for security cameras under $30 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-pet-messes-under-50",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 50,
+  "slug": "best-smart-sprinkler-controller-for-drip-irrigation-under-100",
+  "categorySlug": "smart-home",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 100,
   "keywords": [
-   "steam mop for pet messes under $50",
-   "steam mop for pet messes under $50 2026"
+   "smart sprinkler controller for drip irrigation under $100",
+   "smart sprinkler controller for drip irrigation under $100 2026"
   ]
  },
  {
-  "slug": "best-steam-mop-for-pet-messes-under-75",
-  "categorySlug": "home-appliances",
-  "cluster": "steam-mop",
-  "priceCap": 75,
+  "slug": "best-smart-sprinkler-controller-for-drip-irrigation-under-150",
+  "categorySlug": "smart-home",
+  "cluster": "smart-sprinkler-controller",
+  "priceCap": 150,
   "keywords": [
-   "steam mop for pet messes under $75",
-   "steam mop for pet messes under $75 2026"
+   "smart sprinkler controller for drip irrigation under $150",
+   "smart sprinkler controller for drip irrigation under $150 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-for-garage-under-200",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 200,
+  "keywords": [
+   "portable air conditioner for garage under $200",
+   "air conditioner for garage under $200",
+   "portable air conditioner for garage under $200 2026"
+  ]
+ },
+ {
+  "slug": "best-portable-air-conditioner-for-garage-under-300",
+  "categorySlug": "home-appliances",
+  "cluster": "portable-air-conditioner",
+  "priceCap": 300,
+  "keywords": [
+   "portable air conditioner for garage under $300",
+   "air conditioner for garage under $300",
+   "portable air conditioner for garage under $300 2026"
   ]
  }
 ]

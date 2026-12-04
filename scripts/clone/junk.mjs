@@ -106,6 +106,18 @@ const NOT_A_PRODUCT = [
   // The sensor head sold on its own to repair a security light. Narrow on
   // purpose: "motion sensor" alone is the product class.
   "replacement motion sensor", "replacement motion detector",
+
+  // ── Added wave 3, tested against the 2,123 kept titles then in the corpus.
+  // Spare UPS batteries. The inherited "replacement battery for" could not
+  // reach them because the titles put the product name in the middle:
+  // "Replacement UPS Battery for APC". These four match the three Mighty Max
+  // cells and the RBC4 pack and zero real units.
+  "ah replacement", "compatible battery replacement",
+  "replacement ups battery", "replacement for apc",
+  // A blanket that labels itself Non-Heated in its own title, which is the
+  // single cleanest junk phrase found on this site so far: the product states
+  // that it is not the product. One hit in 96 electric blanket items.
+  "non-heated", "non heated",
 ];
 
 // The real product, but from a different category than the guide. One list per
@@ -139,6 +151,12 @@ const WRONG_CATEGORY = {
     "shop light", "deck/stair", "wall sconce",
     "soundbar", "wireless earbuds", "smart tv", "projector", "laptop",
     "air fryer", "blender", "robot vacuum",
+  ],
+  // A surge protector sits on a desk among computers and a home theatre rack,
+  // so it names both. What it is never is the appliance plugged into it.
+  "surge-protector": [
+    "air purifier", "air fryer", "blender", "robot vacuum", "coffee maker",
+    "electric blanket", "video doorbell", "soundbar",
   ],
   // Same reasoning: a dock names laptops, monitors, keyboards and card readers
   // because that is what it connects. It is still not an audio product.
@@ -207,6 +225,13 @@ const ACCESSORY_EXEMPT = {
   // A motion sensor profile exists for its WRONG_CATEGORY list, not to exempt
   // anything, but the key must be present for the profile to be recognised.
   "motion-sensor": [],
+  // A surge protector IS a power strip. Wave 3 found 77 of them dropped under
+  // that global phrase, which emptied all five surge protector pools: two
+  // reached one item and one reached zero. Same shape as the kvm bug, which is
+  // why it was predicted from the phrase list before the fetch rather than
+  // found in the counts afterwards. "extension cord" is exempt here too,
+  // because a surge protected extension lead is the product.
+  "surge-protector": ["power strip", "extension cord", "wall plate"],
   // A docking station is sold to laptop owners and its title says so, and it
   // legitimately names the ports and peripherals it adds.
   "docking-station": [],
@@ -220,6 +245,7 @@ const PROFILE_CATEGORY = {
   "filters-consumables": "home-appliances",
   "kvm": "networking-storage",
   "motion-sensor": "smart-home",
+  "surge-protector": "networking-storage",
   "docking-station": "computers-laptops",
 };
 
