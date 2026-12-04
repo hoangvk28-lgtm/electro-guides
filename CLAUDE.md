@@ -835,6 +835,50 @@ indistinguishable from a positive one at the moment of writing. So:
   It takes seconds and it is the highest-yield grep available, because those are
   the exact strings a writer has been handed.
 
+### A pick that cannot do the thing the guide is about is padding
+
+Three times in two waves a writer filled a lineup slot with a real product from
+the wrong class and labelled it honestly, as though the label discharged the
+problem:
+
+- two USB switches in `best-kvm-switch-under-50`, which share peripherals and
+  no video
+- a 4K/60Hz HDMI 2.0 receiver in
+  `best-av-receiver-for-4k-120hz-passthrough-under-500`, swapped in over an
+  Onkyo that states 4K/120Hz passthrough, VRR and ALLM
+- heated throws of 50 x 60 inches in a queen bed guide
+
+Each writer flagged it, which is to their credit, and each thought the label
+was the fix. It is not. A reader scanning six picks reads six recommendations.
+
+The rule: **a lineup slot goes to a product that does the thing in the slug, or
+the lineup is shorter.** Five picks is the floor and a five-pick guide that says
+in its intro that the cap is thin is more useful than six where one cannot do
+the job. The exception is a guide whose own axis is the comparison, as
+`best-kvm-switch-with-usb-peripheral-sharing` legitimately ranks USB selectors
+against KVMs and says so in its intro.
+
+Two corollaries worth having:
+
+- **A weakness within the axis is not a disqualification from it.** The Onkyo
+  states 4K/120Hz without saying how many inputs carry it, which is a real
+  criticism and belongs in its description. It is still the right kind of
+  product. Do not trade a flawed on-topic pick for a clean off-topic one.
+- **Check the overlap arithmetic before accepting a swap.** The writer avoided
+  restoring the Onkyo because it feared pushing lineup overlap back over the
+  trigger. It would have gone to 3 of 6 against a trigger of 4, because an
+  earlier swap had already removed another shared pick. Do the sum: a fear of
+  one gate produced a worse answer on another.
+
+### Silence from `lineup-overlap.mjs` is the pass
+
+A writer reported that it could not confirm its own overlap count because the
+tool "printed no output when I filtered it for this slug". That tool reads every
+spec and prints only pairs at or above the trigger, so silence for a slug means
+that slug has cleared. Say so in the brief: a gate that prints nothing has
+answered, and a writer treating a pass as a failed measurement will either
+re-do work or leave a real problem alone on the same reasoning.
+
 ### The frame bar and the dupe bar are not the same kind of rule
 
 `cross-dupe` must reach zero: an identical sentence on two of our own competing

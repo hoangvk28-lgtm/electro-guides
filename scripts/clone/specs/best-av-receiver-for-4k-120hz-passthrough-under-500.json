@@ -59,7 +59,7 @@
           "value": "Bluetooth only"
         }
       ],
-      "description": "This is the only record under the cap that answers the counting question outright: four HDMI 2.1 8K inputs and one output, with eARC up to 40 Gbps. That is a stated count of fast ports, and it makes the receiver the safest buy for three fast sources, because no socket is a trap. The cap has not cost it any of the fast inputs, which is the finding of this guide.\n\nVRR and QFT are listed as separate features, as are Dolby Vision and HDR10+, and the 8K label sits beside an honest 4K120 capability. What Denon does not say is whether ALLM is supported, whether the output carries 4K120 to the TV, or which inputs support VRR. The power is 70W across five channels with a 310W draw, and since 5 x 70 is 350 the rating cannot be all channels driven.\n\nStreaming is Bluetooth only, so there is no Wi-Fi, HEOS or AirPlay, and the weight printed for it is a data error. It has an on-screen setup assistant with EQ settings. Against the Yamaha RX300A it counts its fast ports and lacks a named calibration, and against the Onkyo TX-NR5100 it counts and has five channels instead of seven. A buyer with three fast sources should start here.",
+      "description": "This is the only record under the cap that answers the counting question outright: four HDMI 2.1 8K inputs and one output, with eARC up to 40 Gbps. That is a stated count of fast ports, and it makes the receiver the safest buy for three fast sources, because no socket is a trap. The cap has not cost it any of the fast inputs, which is the finding of this guide.\n\nVRR and QFT are listed as separate features, as are Dolby Vision and HDR10+, and the 8K label sits beside an honest 4K120 capability. What Denon does not say is whether ALLM is supported, whether the output carries 4K120 to the TV, or which inputs support VRR. The power is 70W across five channels with a 310W draw, and since 5 x 70 is 350 the rating cannot be all channels driven.\n\nStreaming is Bluetooth only, so there is no Wi-Fi, HEOS or AirPlay, and the weight printed for it is a data error. It has an on-screen setup assistant with EQ settings. Against the Yamaha RX300A it counts its fast ports and lacks a named calibration, and against the Denon AVR-S660H it counts four fast inputs to three but gives up Wi-Fi, HEOS and AirPlay. A buyer with three fast sources should start here.",
       "bestFor": "A room where three fast sources need 4K at 120Hz on every input.",
       "pros": [
         "Four HDMI 2.1 8K inputs make the fast-port count unambiguous",
@@ -124,7 +124,7 @@
           "value": "16.8 pounds"
         }
       ],
-      "description": "Yamaha states 4K120 and 8K60 in one breath, with ALLM and VRR named separately, which is a fuller list of gaming features than the Denon's. It does not state how many of its inputs carry them, so I score it on disclosure below the Denon AVR-S570BT, and I would count one fast input until the manual says more. In practice a single fast input is enough for one console, and a second fast source needs the manual.\n\nThe 8K60 and 4K120 pairing is also worth reading carefully, because it means the port does one or the other, not both at once. The cap shows in the unstated input count and in the power, which is 70W without conditions. A setup microphone is included for automatic calibration and Bluetooth Multipoint pairs two sources, which are features the Denon lacks.\n\nIt weighs 16.8 pounds and plays 3.1.2 layouts with heights, a flexibility that matters if the room is not a classic five speaker one. Against the Onkyo TX-NR5100 it states less on eARC and more on gaming features, and it has five channels to the Onkyo's seven. A buyer with one console and a wish for calibration will find this the better box, and a buyer with several fast sources should check the manual first.",
+      "description": "Yamaha states 4K120 and 8K60 in one breath, with ALLM and VRR named separately, which is a fuller list of gaming features than the Denon's. It does not state how many of its inputs carry them, so I score it on disclosure below the Denon AVR-S570BT, and I would count one fast input until the manual says more. In practice a single fast input is enough for one console, and a second fast source needs the manual.\n\nThe 8K60 and 4K120 pairing is also worth reading carefully, because it means the port does one or the other, not both at once. The cap shows in the unstated input count and in the power, which is 70W without conditions. A setup microphone is included for automatic calibration and Bluetooth Multipoint pairs two sources, which are features the Denon lacks.\n\nIt weighs 16.8 pounds and plays 3.1.2 layouts with heights, a flexibility that matters if the room is not a classic five speaker one. Against the Denon AVR-S660H it states no count and has a calibration microphone, while the Denon names its three fast inputs and has HEOS. A buyer with one console and a wish for calibration will find this the better box, and a buyer with several fast sources should check the manual first.",
       "bestFor": "A living room with one console, ALLM and VRR needed, and a room that benefits from automatic calibration.",
       "pros": [
         "Names 4K120, 8K60, ALLM, VRR and eARC side by side in one list",
@@ -145,8 +145,73 @@
       "shortCtaLabel": "Check price"
     },
     {
+      "asin": "B09RKQ9686",
+      "badge": "Best stated count at a lower tier",
+      "name": "Denon AVR-S660H 5.2 channel, 3 dedicated 8K inputs, 75W per channel",
+      "specs": [
+        "3 dedicated 8K inputs, 4K/120 or 8K/60",
+        "VRR, QFT and ALLM",
+        "4:4:4, Dolby Vision, HDR10+ on all inputs",
+        "5.2 channel, 75W per channel",
+        "HEOS, Wi-Fi, AirPlay, Alexa"
+      ],
+      "specList": [
+        {
+          "label": "Fast inputs",
+          "value": "Three dedicated 8K inputs, 8K/60 or 4K/120 pass-through"
+        },
+        {
+          "label": "Gaming",
+          "value": "VRR, QFT and ALLM"
+        },
+        {
+          "label": "Video on all inputs",
+          "value": "4:4:4 Pure Color, HDR10, HDR10+, Dolby Vision, HLG"
+        },
+        {
+          "label": "Channels",
+          "value": "5.2, 75W per channel"
+        },
+        {
+          "label": "Audio",
+          "value": "Dolby TrueHD, Dolby Surround, DTS-HD Master Audio, DTS Neo:6"
+        },
+        {
+          "label": "Streaming",
+          "value": "HEOS multi-room, Wi-Fi, AirPlay, Bluetooth"
+        },
+        {
+          "label": "Voice",
+          "value": "Alexa and other major voice agents"
+        },
+        {
+          "label": "Upscaling",
+          "value": "8K upscaling of lower resolutions"
+        }
+      ],
+      "description": "Denon states a count for this one too, and that puts it in a small group: three dedicated 8K inputs that carry 8K at 60Hz or 4K at 120Hz, which is fewer than the Denon AVR-S570BT's four and still a number you can plan a rack around. It adds a line the S570BT lacks, that every HDMI input handles 4:4:4 Pure Color, HDR10, HDR10+, Dolby Vision and HLG, so even the slower sockets are not cheap ones. For a console, a PC and a streamer the arithmetic is simple: two fast inputs for the consoles and a third spare.\n\nVRR, QFT and ALLM are all named, the full trio that the S570BT leaves one short of, and the 8K label sits beside an honest 4K120 capability. Where it differs most from the Denon AVR-S570BT is the network side, since HEOS multi-room, Wi-Fi, AirPlay and Alexa are stated and the cheaper unit has Bluetooth only. Seventy-five watts a channel across five comes with no load or distortion figure, so judge it as a class label, and Denon never says what the output stage does at 4K120 or whether the HDMI output carries it.\n\nIt decodes Dolby TrueHD, DTS-HD Master Audio and Dolby Surround, and its DTS Neo:6 upmixer covers stereo sources. It states no eARC bandwidth and no room correction system, so the cost against the Yamaha RX300A is calibration and the cost against the S570BT is one fast input. A buyer who wants streaming built in and three counted fast inputs should start here, and one who needs four should take the S570BT.",
+      "bestFor": "A room with two consoles and a streamer that wants counted fast inputs and built-in multi-room streaming.",
+      "pros": [
+        "States three dedicated 8K inputs that carry 4K at 120Hz, so the count is known",
+        "VRR, QFT and ALLM are all named, which is the fullest list among the counted picks",
+        "Every HDMI input handles 4:4:4, HDR10+ and Dolby Vision, not just the fast ones",
+        "HEOS, Wi-Fi, AirPlay and Alexa add streaming that the S570BT lacks"
+      ],
+      "cons": [
+        "Three fast inputs is one fewer than the Denon AVR-S570BT counts",
+        "No eARC figure and no room correction system are stated",
+        "The 75W per channel rating has no load or distortion figure beside it"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B09RKQ9686?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31IfYjhjjvL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
       "asin": "B099X8SGJ5",
-      "badge": "Best seven channel gaming box",
+      "badge": "Best seven channel with every gaming feature",
       "name": "Onkyo TX-NR5100 7.2 channel, 4K/120 pass-through, VRR, ALLM, QFT",
       "specs": [
         "4K/120Hz HDR pass-through",
@@ -189,87 +254,22 @@
           "value": "18.52 pounds"
         }
       ],
-      "description": "A record built around the gaming claim: 4K/120Hz HDR pass-through, VRR, ALLM and QFT as four named bullets, and eARC carrying Atmos, DTS:X, Dolby TrueHD and DTS-HD Master Audio. That is the fullest gaming description in the guide, and the sort of list a console buyer wants to see. It does not state a count of fast inputs, a power figure or a calibration system.\n\nI score it just below the Yamaha RX300A for the same reason, a missing count, and above the Denon on feature breadth, since it states ALLM and the Denon does not. Seven amplified channels are the second advantage, so a 5.1 room has two spare for heights or a second pair of speakers. Whether the receiver has a Zone 2 is not stated, and I would not assume it.\n\nThe cap shows in the missing numbers and in the 18.52 pound weight, which is typical of the class. Among the six it sits closest to the $500 line, so it is the likeliest to drift above it. A buyer who wants a stated fast-input count should take the Denon AVR-S570BT, and one who wants gaming features, lossless eARC and room to grow should take this and read the manual for the input count.",
-      "bestFor": "A console and PC room that may grow to Atmos heights and wants every gaming feature named.",
+      "description": "Onkyo does the thing this guide is about: it passes 4K at 120Hz with HDR, and it names VRR, ALLM and QFT as separate features, with eARC carrying Atmos, DTS:X, Dolby TrueHD and DTS-HD Master Audio. That is the fullest gaming list in the group, and it is stated outright. What Onkyo does not say is how many of its HDMI inputs carry that bandwidth, and that missing count is the weakness on this guide's own axis.\n\nA reader with three fast sources should therefore take the Denon AVR-S570BT's stated four, because a receiver that passes 4K120 without a count has to be read as one fast input until the manual says otherwise. It still beats a receiver that passes only 4K60 on every socket, since a console owner needs at least one input that does the job. Seven amplified channels are a second advantage, leaving two spare for heights or a second pair of speakers, though no power figure is printed to check them against.\n\nIt weighs 18.52 pounds, states no calibration system and no Zone 2, and sits close to the $500 line, so it is the likeliest pick here to cost more than the cap on a given day. Against the Denon AVR-S660H it has seven channels and no streaming platform named, and against the Yamaha RX300A it adds QFT and loses the microphone. A buyer with one console and room to grow should choose it, and one with several fast sources should not.",
+      "bestFor": "A room with one console that wants every gaming feature named and seven channels to grow into.",
       "pros": [
         "VRR, ALLM and QFT are each named alongside 4K/120Hz HDR pass-through",
         "eARC carries Atmos, DTS:X, Dolby TrueHD and DTS-HD Master Audio",
-        "Seven amplified channels leave two spare for heights or a second pair",
-        "At 18.52 pounds it is lighter than a full-size flagship receiver"
+        "Seven amplified channels give two spare for heights or a second pair",
+        "Passes 4K at 120Hz, which three of the six picks here cannot"
       ],
       "cons": [
-        "The count of inputs carrying 4K120 is not stated, so assume one",
-        "No power figure, calibration system or zone feature is stated",
+        "Does not say how many inputs carry 4K120, so assume one fast input",
+        "No power, calibration system or zone feature is stated by Onkyo",
         "Priced close to the $500 line, with very little headroom left"
       ],
-      "rank": 3,
+      "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B099X8SGJ5?tag=electroguides-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31+HQDWbJZL._SL500_.jpg",
-      "price": "",
-      "ctaLabel": "Check price on Amazon",
-      "shortCtaLabel": "Check price"
-    },
-    {
-      "asin": "B078WG7HZY",
-      "badge": "Best honest 4K60 receiver",
-      "name": "Sony STR-DH590 5.2 channel, 4K HDR pass-through, 4 HDMI in, ARC",
-      "specs": [
-        "4K HDR pass-through, HDCP 2.2",
-        "4 HDMI in, 1 out, ARC",
-        "5.2 channel, 725W at 6 ohms",
-        "S-Force PRO virtual surround",
-        "Bluetooth standby"
-      ],
-      "specList": [
-        {
-          "label": "HDMI",
-          "value": "Four inputs, one output, ARC, 4K HDR pass-through"
-        },
-        {
-          "label": "Copy protection",
-          "value": "HDCP 2.2"
-        },
-        {
-          "label": "4K120",
-          "value": "Not stated, and HDCP 2.2 suggests 4K60"
-        },
-        {
-          "label": "Channels",
-          "value": "5.2"
-        },
-        {
-          "label": "Power",
-          "value": "725W at 6 ohms, 1kHz, 0.9% THD"
-        },
-        {
-          "label": "Surround",
-          "value": "S-Force PRO virtual front surround"
-        },
-        {
-          "label": "Wireless",
-          "value": "Bluetooth with standby"
-        },
-        {
-          "label": "Weight",
-          "value": "17.1 pounds"
-        }
-      ],
-      "description": "Sony answers the 4K120 question with a quiet no. It states 4K HDR pass-through and HDCP 2.2, and says nothing of 120Hz, VRR or eARC, which is how a four-K sixty-hertz receiver describes itself. HDCP 2.2 is the copy protection of that generation, and it sits two steps below the HDCP 2.3 on the newer boards. Four inputs and an ARC output are stated, so the port count is clear, and none of them is described as fast.\n\nIt is on the list because it is the honest end of the cap: a good receiver for a four-K television, a Blu-ray player and a streamer, and the wrong one for a PlayStation 5 at 120Hz. It states its power with conditions, 725W at 6 ohms and 1kHz with 0.9 percent distortion, which reads as a total, so about 145W per channel at one frequency. Bluetooth standby turns it on from a phone.\n\nAt 17.1 pounds it is mid-weight, with an FM tuner and four RCA inputs, and it states no room correction. Against the Denon AVR-S570BT it is cheaper and has none of the gaming features. A buyer who has no console that runs above 60Hz will be well served, and anyone with a current console should skip it.",
-      "bestFor": "A 4K60 system with a Blu-ray player and a TV, where no console needs 120Hz.",
-      "pros": [
-        "States 4K HDR pass-through and four inputs with ARC without inflating the label",
-        "Power is stated at 6 ohms, 1kHz and 0.9% THD, which is rare",
-        "A phone can switch the Sony on over Bluetooth, no remote needed",
-        "S-Force PRO adds virtual surround for a two-speaker layout"
-      ],
-      "cons": [
-        "No 4K120, VRR, ALLM or eARC is stated, so it is a 4K60 receiver",
-        "HDCP 2.2 sits two steps behind the newer HDMI boards on current sources",
-        "No room correction system is named, so levels are set by hand"
-      ],
-      "rank": 4,
-      "amazonUrl": "https://www.amazon.com/dp/B078WG7HZY?tag=electroguides-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/31RgC4qktpL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
@@ -319,7 +319,7 @@
           "value": "19.25 pounds"
         }
       ],
-      "description": "A composite video input and an MHL input are the first things in the specification that tell you the age of this design, and the second is the 4K pass-through statement with no HDR, no HDCP version and no 120Hz. It is a four-K receiver from an earlier generation, and Sony says so by listing what it has without making a gaming claim. For a buyer with a 4K60 television and old sources, that is a fair offer.\n\nThe power line is muddled. It prints 725W and 145 W x 7 at 6 ohms, which cannot both describe a five channel receiver, since seven channels of 145W would be 1015W. I treat the 725W as the sum across five and the seven as a printing error. It states four HDMI inputs, one output and ARC, with 4K pass-through and no fast-input claim, so it answers the 4K120 question with silence.\n\nAt 19.25 pounds it is heavier than the newer Sony, with USB high-resolution file playback and on-screen display. That fits a very specific buyer, someone keeping a legacy set-up alive, and the Sony STR-DH590 is the better modern equivalent. Anyone with a console should skip it, and anyone wanting a stated gaming feature should look at the Denon AVR-S570BT.",
+      "description": "A composite video input and an MHL input are the first things in the specification that tell you the age of this design, and the second is the 4K pass-through statement with no HDR, no HDCP version and no 120Hz. It is a four-K receiver from an earlier generation, and Sony says so by listing what it has without making a gaming claim. For a buyer with a 4K60 television and old sources, that is a fair offer.\n\nThe power line is muddled. It prints 725W and 145 W x 7 at 6 ohms, which cannot both describe a five channel receiver, since seven channels of 145W would be 1015W. I treat the 725W as the sum across five and the seven as a printing error. It states four HDMI inputs, one output and ARC, with 4K pass-through and no fast-input claim, so it answers the 4K120 question with silence.\n\nAt 19.25 pounds it is heavier than the newer Sony, with USB high-resolution file playback and on-screen display. That fits a very specific buyer, someone keeping a legacy set-up alive, and the Donner MAMP8 is the plainer modern alternative. Anyone with a console should skip it, and anyone wanting a stated gaming feature should look at the Denon AVR-S570BT.",
       "bestFor": "A legacy system with a 4K60 television and old sources such as composite video players.",
       "pros": [
         "Four HDMI inputs, one output and ARC are stated plainly",
@@ -384,7 +384,7 @@
           "value": "19.27 pounds"
         }
       ],
-      "description": "Donner is the plainest in the group about what it cannot do: Dolby and DTS decoding are not supported, and the HDMI is described as 4K HDR pass-through with two inputs and one output with ARC. It makes no 120Hz claim, no VRR claim and no eARC claim, so as a gaming receiver it answers nothing, and as an amplifier with a pass-through it is honest. For a buyer who only wants to pass a 4K signal through and drive five speakers, it does that.\n\nThe power is stated at a load: 75W for each front channel and 38W for each of the centre and surrounds, all at 4 ohms. That is more useful than any peak figure. The HDMI count of two inputs is a real limit for a console and a streamer and a player, so the box fits a small system. Bluetooth 5.3, a phono input and USB to 64GB cover music, and it saves its settings.\n\nAt 19.27 pounds it is heavy for what it does, and a TV must send PCM for surround. It is the right pick for a music-first system with a TV and a console that does not need 120Hz. Anyone who needs 4K120 should choose the Denon AVR-S570BT or Yamaha RX300A, and anyone who needs decoding should choose the Sony STR-DH590.",
+      "description": "Donner is the plainest in the group about what it cannot do: Dolby and DTS decoding are not supported, and the HDMI is described as 4K HDR pass-through with two inputs and one output with ARC. It makes no 120Hz claim, no VRR claim and no eARC claim, so as a gaming receiver it answers nothing, and as an amplifier with a pass-through it is honest. For a buyer who only wants to pass a 4K signal through and drive five speakers, it does that.\n\nThe power is stated at a load: 75W for each front channel and 38W for each of the centre and surrounds, all at 4 ohms. That is more useful than any peak figure. The HDMI count of two inputs is a real limit for a console and a streamer and a player, so the box fits a small system. Bluetooth 5.3, a phono input and USB to 64GB cover music, and it saves its settings.\n\nAt 19.27 pounds it is heavy for what it does, and a TV must send PCM for surround. It is the right pick for a music-first system with a TV and a console that does not need 120Hz. Anyone who needs 4K120 should choose the Denon AVR-S570BT or Yamaha RX300A, and anyone who needs decoding should choose the Denon AVR-S660H.",
       "bestFor": "A music-first 5.1 system with a 4K TV and no console that needs 120Hz.",
       "pros": [
         "States plainly that Dolby and DTS decoding are not supported",
@@ -408,7 +408,7 @@
   "buyingCriteria": [
     {
       "criterion": "Fast inputs counted, not sockets",
-      "explanation": "The Denon AVR-S570BT is the only record to state a count of fast inputs, four HDMI 2.1 8K inputs. The Yamaha RX300A and Onkyo TX-NR5100 state the capability without a count, so assume one until the manual says more. The Sony STR-DH590, Sony STR-DH550 and Donner MAMP8 state 4K pass-through only. Four inputs with a count of one is a different purchase from four inputs with a count of four, and the maker's wording decides which. The sum is simple: the stated count of fast inputs is 4 for one pick, unstated for 2 and 0 for the 3 that state 4K pass-through only."
+      "explanation": "The Denon AVR-S570BT is the only record to state a count of fast inputs, four HDMI 2.1 8K inputs. The Denon AVR-S660H counts three dedicated 8K inputs, while the Yamaha RX300A and Onkyo TX-NR5100 state the capability without a count, so assume one until the manual says more. The Sony STR-DH550 and Donner MAMP8 state 4K pass-through only. Four inputs with a count of one is a different purchase from four inputs with a count of four, and the maker's wording decides which. The sum is simple: the stated count of fast inputs is 4 for one pick, 3 for another, unstated for 2 and 0 for the 2 that state 4K pass-through only."
     },
     {
       "criterion": "Output as well as input",
@@ -416,11 +416,11 @@
     },
     {
       "criterion": "Gaming features listed separately",
-      "explanation": "Onkyo's TX-NR5100 and Yamaha's RX300A each list a different set of gaming features, so bandwidth alone settles nothing. The Onkyo TX-NR5100 lists VRR, ALLM and QFT with 4K120 pass-through, the Yamaha RX300A lists ALLM and VRR, and the Denon AVR-S570BT lists VRR and QFT. The two Sony boxes and the Donner MAMP8 list none. A port can carry 4K120 without VRR, so the features matter as much as the bandwidth."
+      "explanation": "Denon's AVR-S660H and Yamaha's RX300A each list a different set of gaming features, so bandwidth alone settles nothing. The Onkyo TX-NR5100 and Denon AVR-S660H both list VRR, ALLM and QFT, the Yamaha RX300A lists ALLM and VRR, and the Denon AVR-S570BT lists VRR and QFT. The Sony STR-DH550 and Donner MAMP8 list none. A port can carry 4K120 without VRR, so the features matter as much as the bandwidth."
     },
     {
       "criterion": "eARC against ARC",
-      "explanation": "eARC carries lossless Dolby TrueHD, DTS-HD Master Audio and Atmos from the TV, and ARC does not. The Onkyo TX-NR5100 states eARC with the lossless formats, the Yamaha RX300A eARC and ARC and the Denon AVR-S570BT eARC at 40 Gbps. The two Sony boxes and the Donner MAMP8 state plain ARC. If your TV apps matter, the first three are the ones to consider."
+      "explanation": "eARC carries lossless Dolby TrueHD, DTS-HD Master Audio and Atmos from the TV, and ARC does not. The Denon AVR-S570BT states eARC at 40 Gbps and the Yamaha RX300A eARC and ARC, while the Denon AVR-S660H decodes the lossless formats without stating an eARC figure. The Sony STR-DH550 and Donner MAMP8 state plain ARC. If your TV apps matter, the first two are the ones to consider."
     },
     {
       "criterion": "8K60 or 4K120, not both",
@@ -428,13 +428,13 @@
     },
     {
       "criterion": "Power with its conditions",
-      "explanation": "The Sony STR-DH590 states 725W at 6 ohms, 1kHz and 0.9% THD, the Donner MAMP8 states per-channel power at 4 ohms, and the Denon AVR-S570BT's 70W x 5 sits next to a 310W draw that shows it cannot be all channels. The Yamaha RX300A states 70W and the Onkyo TX-NR5100 nothing. Power is secondary to bandwidth in this guide, but conditions still tell you how honest a record is."
+      "explanation": "The Donner MAMP8 states per-channel power at 4 ohms, the Denon AVR-S660H 75W per channel without conditions, and the Denon AVR-S570BT's 70W x 5 sits next to a 310W draw that shows it cannot be all channels. The Yamaha RX300A states 70W and the Onkyo TX-NR5100 nothing. Power is secondary to bandwidth in this guide, but conditions still tell you how honest a record is."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "Fast inputs counted",
-      "description": "The axis for this guide is how many inputs carry full bandwidth, not the port count. We looked for a stated count, then for a stated capability and finally for silence. The Denon AVR-S570BT led with four stated inputs, the Yamaha RX300A and Onkyo TX-NR5100 followed with capability and no count, and the 4K60 boxes were scored as zero."
+      "description": "The axis for this guide is how many inputs carry full bandwidth, not the port count. We looked for a stated count, then for a stated capability and finally for silence. The Denon AVR-S570BT led with four stated inputs, the Denon AVR-S660H followed with three, the Yamaha RX300A and Onkyo TX-NR5100 came next with capability and no count, and the 4K60 boxes were scored as zero."
     },
     {
       "title": "What the cap does to the count",
@@ -442,11 +442,11 @@
     },
     {
       "title": "Gaming features read as separate claims",
-      "description": "VRR, ALLM, QFT and eARC were scored as four claims, since a port can carry bandwidth without them. The Onkyo TX-NR5100 stated all four and the Denon AVR-S570BT three, while the 4K60 boxes stated none. The score rewards a record that names its features and does not hide them in an HDMI 2.1 label."
+      "description": "VRR, ALLM, QFT and eARC were scored as four claims, since a port can carry bandwidth without them. The Denon AVR-S660H named VRR, ALLM and QFT and the Denon AVR-S570BT two, while the 4K60 boxes stated none. The score rewards a record that names its features and does not hide them in an HDMI 2.1 label."
     },
     {
       "title": "Honest 4K60 boxes credited",
-      "description": "A receiver that makes no 120Hz claim was not penalised for lacking one, and the Sony STR-DH590 and Donner MAMP8 were credited for the honesty of their descriptions. What cost them was the absence of any gaming feature, which matters for a buyer with a current console."
+      "description": "A receiver that makes no 120Hz claim was not penalised for lacking one, and the Sony STR-DH550 and Donner MAMP8 were credited for the honesty of their descriptions. What cost them was the absence of any gaming feature, which matters for a buyer with a current console."
     },
     {
       "title": "How the Performance Score is built",
@@ -475,14 +475,14 @@
             "Yamaha RX300A"
           ],
           [
+            "A console, a streamer and built-in multi-room",
+            "Three counted fast inputs and HEOS",
+            "Denon AVR-S660H"
+          ],
+          [
             "A console and heights to come",
             "All gaming features and seven channels",
             "Onkyo TX-NR5100"
-          ],
-          [
-            "A 4K60 TV and a Blu-ray player",
-            "A plain, honest 4K receiver",
-            "Sony STR-DH590"
           ],
           [
             "A legacy system with old sources",
@@ -511,7 +511,7 @@
           [
             "Picture tears with no VRR",
             "A port that carries bandwidth but not VRR",
-            "Onkyo TX-NR5100"
+            "Denon AVR-S660H"
           ],
           [
             "Lossless audio from TV apps is missing",
@@ -521,7 +521,7 @@
           [
             "HDR looks wrong after a firmware update",
             "A handshake failure on an older board",
-            "Sony STR-DH590"
+            "Sony STR-DH550"
           ],
           [
             "Surround never plays",
@@ -542,11 +542,11 @@
         },
         {
           "label": "4K120 without a count",
-          "text": "The Yamaha RX300A and Onkyo TX-NR5100 state the capability and not the count, so a second fast source needs the manual."
+          "text": "The Yamaha RX300A states the capability and not the count, so a second fast source needs the manual."
         },
         {
           "label": "4K60 with HDCP 2.2",
-          "text": "The Sony STR-DH590 passes 4K HDR at 60Hz. It is a fine receiver for films and no use for a 120Hz console."
+          "text": "The Sony STR-DH550 passes 4K at 60Hz. It is fine for films and no use for a 120Hz console."
         },
         {
           "label": "Pass-through only",
@@ -565,9 +565,9 @@
         ],
         "rows": [
           [
-            "Onkyo TX-NR5100",
-            "4K120, VRR, ALLM, QFT, eARC",
-            "Input count, power"
+            "Denon AVR-S660H",
+            "Three 8K inputs, 4K120, VRR, ALLM, QFT",
+            "eARC figure, room correction"
           ],
           [
             "Yamaha RX300A",
@@ -580,9 +580,9 @@
             "ALLM"
           ],
           [
-            "Sony STR-DH590",
-            "4K HDR pass-through, ARC",
-            "120Hz, VRR, ALLM, eARC"
+            "Onkyo TX-NR5100",
+            "4K120, VRR, ALLM, QFT, eARC",
+            "Input count, power"
           ],
           [
             "Donner MAMP8 and Sony STR-DH550",
@@ -599,7 +599,7 @@
       "cards": [
         {
           "label": "Input count",
-          "text": "The Yamaha RX300A and Onkyo TX-NR5100 give up the stated count that the Denon AVR-S570BT keeps."
+          "text": "The Yamaha RX300A gives up the stated count that the Denon AVR-S570BT and AVR-S660H keep."
         },
         {
           "label": "Streaming",
@@ -607,7 +607,7 @@
         },
         {
           "label": "Gaming features",
-          "text": "The Sony STR-DH590, Sony STR-DH550 and Donner MAMP8 give up every gaming feature, which is why they cost less."
+          "text": "The Sony STR-DH550 and Donner MAMP8 give up every gaming feature, which is why they cost less."
         },
         {
           "label": "Decoding",
@@ -629,7 +629,7 @@
     },
     {
       "spec": "VRR, ALLM and QFT",
-      "meaning": "The Onkyo TX-NR5100 lists three features beyond bandwidth. A port can carry 4K120 without any of them.",
+      "meaning": "The Denon AVR-S660H lists three features beyond bandwidth. A port can carry 4K120 without any of them.",
       "watchFor": "4K120 claimed with no gaming features named."
     },
     {
@@ -639,8 +639,8 @@
     },
     {
       "spec": "HDCP 2.2",
-      "meaning": "The Sony STR-DH590 carries the copy protection of 4K60 sources. It is two steps behind HDCP 2.3, which newer sources expect.",
-      "watchFor": "HDCP 2.2 on the Sony STR-DH590 with 4K printed larger than any refresh rate."
+      "meaning": "The Sony STR-DH550 sits in the 4K60 generation. It is two steps behind HDCP 2.3, which newer sources expect.",
+      "watchFor": "A 4K label printed larger than any refresh rate, as on the Sony STR-DH550."
     },
     {
       "spec": "4K HDR pass-through",
@@ -649,7 +649,7 @@
     },
     {
       "spec": "725W at 6 ohms, 1kHz, 0.9% THD",
-      "meaning": "The Sony STR-DH590 does name a load and a frequency, though 0.9% distortion is a lenient limit. It likely reads as a total across five channels.",
+      "meaning": "The Sony STR-DH550 prints 725W and 145 W x 7 at 6 ohms, which cannot both be true for five channels.",
       "watchFor": "Wattage quoted without a load or a distortion limit."
     }
   ],
@@ -662,7 +662,7 @@
     {
       "task": "Use certified Ultra High Speed cables",
       "interval": "At installation",
-      "why": "A cheap cable on the Onkyo TX-NR5100's 4K120 path is the commonest cause of a console dropping to 60Hz, long before the receiver is at fault."
+      "why": "A cheap cable on the Denon AVR-S660H's 4K120 path is the commonest cause of a console dropping to 60Hz, long before the receiver is at fault."
     },
     {
       "task": "Retest 4K120 after a console update",
@@ -683,15 +683,15 @@
   "faq": [
     {
       "q": "Can a receiver under $500 pass 4K at 120Hz?",
-      "a": "Yes, three can. The Denon AVR-S570BT states four HDMI 2.1 8K inputs, and the Yamaha RX300A and Onkyo TX-NR5100 state 4K120 pass-through. The other three state 4K pass-through only, which is almost certainly 60Hz. Any receiver you shortlist should be tested with the console set to 4K 120Hz on the first evening, before the return window ends."
+      "a": "Yes, three can. The Denon AVR-S570BT states four HDMI 2.1 8K inputs, the Denon AVR-S660H three dedicated 8K inputs and the Yamaha RX300A 4K120 pass-through. The other three stop at 4K60 or state pass-through only, which is almost certainly 60Hz. Any receiver you shortlist should be tested with the console set to 4K 120Hz on the first evening, before the return window ends."
     },
     {
       "q": "How many inputs will carry 4K120?",
-      "a": "Only the Denon AVR-S570BT states a count, four. The Yamaha RX300A and Onkyo TX-NR5100 do not, so assume one until the manual says more. Plan the cabling so the console takes the fast input and slower sources use the rest. A short cable under a metre from the console to the receiver is a cheap way to rule out the cable as the fault."
+      "a": "The Denon AVR-S570BT states four and the Denon AVR-S660H three. The Yamaha RX300A does not, so assume one until the manual says more. Plan the cabling so the console takes the fast input and slower sources use the rest. A short cable under a metre from the console to the receiver is a cheap way to rule out the cable as the fault."
     },
     {
       "q": "Do I need eARC?",
-      "a": "If you use your TV's apps with lossless audio, yes. The Onkyo TX-NR5100, Yamaha RX300A and Denon AVR-S570BT state it. The two Sony boxes and the Donner MAMP8 state plain ARC, which carries compressed Dolby Digital only. If your TV has only one 4K120 port, a receiver with four fast inputs still sends everything through that one door."
+      "a": "If you use your TV's apps with lossless audio, yes. The Yamaha RX300A and Denon AVR-S570BT state it. The Sony STR-DH550 and Donner MAMP8 state plain ARC, which carries compressed Dolby Digital only. If your TV has only one 4K120 port, a receiver with four fast inputs still sends everything through that one door."
     },
     {
       "q": "Is 8K worth paying for?",
@@ -707,7 +707,7 @@
     },
     {
       "q": "Which is best for a PlayStation 5?",
-      "a": "The Denon AVR-S570BT for the stated count, or the Yamaha RX300A for ALLM, VRR and calibration. The Onkyo TX-NR5100 adds QFT and seven channels. Avoid the 4K60 boxes. For a household with one console, any of the first three is a good answer."
+      "a": "The Denon AVR-S570BT for the biggest stated count, or the Yamaha RX300A for ALLM, VRR and calibration. The Denon AVR-S660H adds all three gaming features and streaming. Avoid the 4K60 boxes. For a household with one console, any of the first three is a good answer."
     }
   ],
   "relatedGuides": [
