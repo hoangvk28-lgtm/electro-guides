@@ -1,0 +1,35 @@
+# Cloudflare Pages redirects. Replaces next.config.ts redirects(), which a
+# static export does not apply.
+#
+# The apex -> www 301 is NOT done here: set it up in the Cloudflare dashboard
+# as a Redirect Rule on electroguides.com/* -> https://www.electroguides.com/$1
+# so it runs at the edge before Pages, and keep it matching NEXT_PUBLIC_SITE_URL.
+
+# EVERY rule below must be listed TWICE, once without a trailing slash and once
+# with one, and both forms are required. Pages normalises a trailing slash only
+# for a path that resolves to a real asset: /about-us/ 308s to /about-us because
+# that page exists. A path with no asset behind it 404s during asset resolution
+# and never reaches this file, so a slug-level rule written only without the
+# slash silently does nothing for the slashed URL. Since inbound links and
+# anything previously indexed almost always carry the slash, the slashed form is
+# the one that matters most. On the predecessor site a whole legacy inventory
+# sat broken for five waves because only the slash-less form was written.
+# Add both lines for any rule added here, and test the slashed form.
+
+/about            /about-us              301
+/about/           /about-us 301
+/author           /about-us              301
+/author/          /about-us 301
+/contact-us       /contact               301
+/contact-us/      /contact 301
+/terms-and-conditions   /terms-of-use    301
+/terms-and-conditions/  /terms-of-use 301
+
+# Add a line here for every renamed slug, so indexed URLs keep their value.
+# CLAUDE.md section 5: never rename a published slug without adding the 301.
+# /guide/<old-slug>  /guide/<new-slug>  301
+# /guide/<old-slug>/ /guide/<new-slug>  301
+
+# Where this site publishes nothing on a subject, add NO line: a 404 tells
+# Google the page is gone, while a redirect to an unrelated guide is a soft 404
+# and costs the signal.

@@ -1,0 +1,7 @@
+name = "electroguides"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "out"
+
+# This site is a static export with no Worker code, so it needs no secrets.
+# `--env-file .env.cloudflare` (an intentionally empty file) keeps wrangler from
+# picking up .env.local and uploading local keys. See package.json's deploy script.

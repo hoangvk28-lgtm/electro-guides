@@ -1,0 +1,36 @@
+{
+  "name": "electroguides",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "NODE_OPTIONS=--max-old-space-size=6144 next build",
+    "preview": "npx serve out",
+    "deploy": "npm run build && npx wrangler pages deploy out --project-name=electroguides --env-file=.env.cloudflare",
+    "lint": "eslint",
+    "typecheck": "tsc --noEmit",
+    "guide:build": "node scripts/build-guide.mjs",
+    "guide:register": "node scripts/register-dynamic-guide.mjs",
+    "guide:index": "node scripts/register-new-guides.mjs",
+    "audit": "node scripts/audit-guides.mjs",
+    "indexnow": "node scripts/indexnow.mjs"
+  },
+  "dependencies": {
+    "@tailwindcss/typography": "^0.5.19",
+    "marked": "^18.0.5",
+    "next": "16.2.6",
+    "react": "19.2.4",
+    "react-dom": "19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.6",
+    "tailwindcss": "^4",
+    "typescript": "^5",
+    "wrangler": "^4"
+  }
+}

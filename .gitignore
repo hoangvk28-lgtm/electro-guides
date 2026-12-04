@@ -1,0 +1,37 @@
+node_modules/
+.next/
+.env.local
+.env*.local
+*.tsbuildinfo
+.DS_Store
+npm-debug.log*
+.vercel/
+.vercel
+.env*
+
+/photo/
+!.env.example
+
+# clone pipeline scratch (keep specs only)
+scripts/clone/work/*
+!scripts/clone/work/*.spec.json
+build.log
+
+# Cloudflare / static export
+/out
+.wrangler
+
+# Source drop folder for the author photo (the published copy lives in public/authors/)
+/author image/
+
+# Source bundles for the imported informational guides (published copies live in data/guides/)
+/informational guide/
+tmp/
+
+# Amazon credential drops, never commit
+api amzon/
+*credentials*.csv
+
+# Coordinator scratch reports
+scripts/clone/cross-dupe-*.txt
+scripts/clone/near-dupe-*.txt

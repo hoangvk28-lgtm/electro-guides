@@ -1,0 +1,16 @@
+[
+ { "slug": "best-noise-cancelling-headphones", "categorySlug": "audio-video",
+   "keywords": ["noise cancelling headphones", "best anc headphones", "over ear noise cancelling headphones"] },
+ { "slug": "best-soundbar-under-200", "categorySlug": "audio-video",
+   "keywords": ["soundbar under 200", "budget soundbar", "best cheap soundbar"] },
+ { "slug": "best-portable-monitor", "categorySlug": "computers-laptops",
+   "keywords": ["portable monitor", "usb c portable monitor", "best travel monitor"] },
+ { "slug": "best-mesh-wifi-system", "categorySlug": "networking-storage",
+   "keywords": ["mesh wifi system", "best mesh router", "whole home wifi"] },
+ { "slug": "best-smart-plug", "categorySlug": "smart-home",
+   "keywords": ["smart plug", "best wifi smart plug", "smart outlet alexa"] },
+ { "slug": "best-air-purifier-for-large-rooms", "categorySlug": "home-appliances",
+   "keywords": ["air purifier for large rooms", "large room hepa air purifier", "best air purifier big room"] },
+ { "slug": "best-air-fryer-for-family-of-4", "categorySlug": "kitchen-electronics",
+   "keywords": ["air fryer for family of 4", "large air fryer", "best air fryer 6 quart"] }
+]

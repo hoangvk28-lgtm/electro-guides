@@ -1,0 +1,630 @@
+# ElectroGuides — CLAUDE.md
+
+@AGENTS.md
+
+Read `README.md` first: it holds the architecture, the guide pipeline and the
+Cloudflare deployment steps. This file holds the rules that override defaults.
+
+This site was cloned from ChairAdviser on 2026-12-04 and inherits its pipeline
+and its hard-won process rules. Section 4b is that inheritance: every rule in it
+was paid for once on a sibling site. Do not relearn them. Where a lesson is
+written against a chair, the shape of the failure is what transfers, not the
+furniture.
+
+**Nothing is published here yet.** Three consequences, all easy to forget:
+- Every published-set check returns an empty answer for wave 1 and becomes load
+  bearing from wave 2. Run them in wave 1 anyway, so the habit is in place.
+- `scripts/clone/junk.mjs` carries seed phrase lists that have **never been
+  tested against a fetched corpus**. Validating them against wave 1's kept
+  titles, by the procedure at the top of that file, is the first real job of the
+  first wave.
+- `scripts/clone/topics.json` holds seven seed topics, one per category, enough
+  to prove Stage A end to end. It is not a wave plan.
+
+---
+
+## 0. Communication
+
+- **Always address the user as "Cậu"** in every response, without exception.
+  This is the user's signal that CLAUDE.md was actually read this session.
+- **Never use em dashes (—) or en dashes (–) anywhere on the live site**: not in
+  hero copy, headings, body text, metadata or JSON-LD. Use a period, comma,
+  colon, or rewrite. Dashes are fine in code comments and in this file.
+- **Every internal `<Link>` from `next/link` must include `prefetch={false}`.**
+
+## 1. This is a static export on Cloudflare Pages
+
+`output: "export"` in `next.config.ts`. Before writing any route code:
+
+- `headers()` / `redirects()` / `rewrites()` in `next.config.ts` do nothing.
+  Edit `public/_headers` and `public/_redirects` instead.
+- No ISR, no `revalidate`, no API routes, no server actions, no middleware.
+- Every dynamic route needs an exhaustive `generateStaticParams()` plus
+  `export const dynamicParams = false`.
+- Any non-page build-time route (`icon`, `apple-icon`, `opengraph-image`,
+  `robots`, `sitemap`) needs `export const dynamic = "force-static"`.
+- Verify with `npm run build` and confirm "Compiled successfully" **and**
+  "Finished TypeScript" in the output. A wrapping pipe can report exit 0 over a
+  crashed build, so grep the text, do not trust the exit code.
+
+## 2. Next.js version
+
+This is Next.js 16.2.6, not the 14/15 you may know. Read the relevant guide in
+`node_modules/next/dist/docs/` before writing framework code.
+
+## 3. Adding a guide
+
+Three scripts, in order (see README section 3):
+
+```
+node scripts/build-guide.mjs <spec.json>
+node scripts/register-dynamic-guide.mjs <slug>
+node scripts/register-new-guides.mjs <slug>
+```
+
+Never hand-write a guide's rendering JSX, and never hand-edit
+`data/dynamic-guides-registry.ts` into a template-literal import.
+
+## 4. Content rules, non-negotiable
+
+### Voice: write as an electronics specialist, not a document reviewer
+
+The byline is a person who fits devices to rooms, networks and workloads for a
+living and has taken plenty of them apart. Write in that voice. The reader wants
+a verdict from someone who knows what 350 nits does to HDR in a sunlit room, not
+a summary of what a product page says about itself.
+
+**Never narrate the sourcing.** These phrases are banned from published copy:
+
+> the listing says / the listing does not support / according to the listing /
+> published specs / the manufacturer claims / the spec sheet / per the listing /
+> the product page / based on buyer feedback
+
+They are how we work, not what we publish. The reader did not ask where we got
+the number, and saying it in every paragraph reads as a liability notice.
+
+**Assert the mechanism, attribute only the contested claim.** A specification is
+just a fact: write "the panel holds 1,000 nits across a full white field" and
+move on. Attribute only when you are about to dispute something, and then name
+the brand, not the document: "VENTARO says the purifier clears a room in twelve
+minutes. There is no air change figure behind that, so ignore it and buy the
+unit for its 350 square foot rating and its cheap filters."
+
+**Lead with the consequence, not the figure.** Specifications are evidence for a
+judgement, never the judgement itself.
+
+- Weak: "Peak brightness is 350 nits, the dimmest here."
+- Right: "At 350 nits this panel gives up on HDR the moment a window is open, so
+  it belongs in a basement or a bedroom. In a dark room it is plenty."
+
+**Write the sentence only this guide could contain.** Name the product, give the
+number, say who it fails. "Good sound quality matters" belongs in no guide.
+
+### Honesty, and where the voice stops
+
+Confidence about mechanics is expertise. Claiming contact with a specific unit
+is fabrication. The line is absolute:
+
+- **Never** write "we tested", "we tried", "in our lab", "we measured", "I used",
+  "after a week with this unit", "on our test rig", or any sentence that puts us
+  or the author in front of a named device.
+- **Do** write with authority about how a mechanism behaves, what a figure means
+  for a room or a network, and how a device will age. That knowledge is real and
+  needs no hedge.
+- Say "we evaluated" or "we researched" **once at most**, in `howWeEvaluated`,
+  where the reader is explicitly asking about method. Never in product copy.
+- Scores are editorial Performance Scores, never lab measurements.
+- Never fabricate a statistic, standard or certification.
+- When a brand's claim is unsupported, say so in your own voice and name the
+  brand: not "the listing does not support this" but "that figure has no test
+  behind it". Then say what to judge the product on instead.
+- Never imply a warranty, certification, support window or capacity we have not
+  seen stated. Silence is better than a hedge sentence about documentation.
+
+### Amazon compliance
+- **No prices anywhere**: no price badge, no price column, no dollar figure in
+  prose. The "Check price on Amazon" button covers it. Anchor price talk in
+  relative terms ("the most affordable pick here") instead.
+  Exception: a slug ending `-under-N` may name the cap `$N`, since the cap is
+  the keyword. No other figure, and never a product price.
+- **No Amazon star ratings or review counts**, in prose or as structured
+  `rating`/`reviews` fields. Qualitative framing is fine, the number is not.
+- Affiliate links carry `rel="noopener noreferrer sponsored"` and
+  `target="_blank"`, and every page with them shows `<AffiliateDisclosureBar>`.
+- Never let raw Amazon feature-bullet text reach published prose. Strip `【...】`
+  and `[...]` labels wherever they appear, reject ad-copy openers ("Tired of",
+  "Introducing", "Experience"), and never hard-truncate a spec chip mid-word.
+  Before shipping a batch, grep `data/guides/*.ts` for literal `【` and `[`:
+  zero hits required.
+
+### SEO budgets, check the number, do not eyeball it
+- `metaTitle.length + 12 <= 60`.
+- `120 <= metaDescription.length <= 160`.
+- `guideTitle` always includes `(2026)`.
+- All metadata goes through `buildMetadata()` in `lib/seo.ts`. Never build a
+  `Metadata` object by hand, and never append "| ElectroGuides" yourself.
+
+### Depth
+A sentence that would read fine in any other guide of the same category is not
+deep enough. Every section names real products from this guide's lineup and real
+published numbers.
+- `introParagraphs`: category framing only. No model names, no spec numbers.
+- `buyingCriteria`: 5 or more, each a real paragraph with a named pick and a
+  number, not a definition.
+- `howWeEvaluated`: 4 to 5 category-specific methodology entries.
+- `howToChoose`: 4 to 6 subsections, every table row ending at a named pick.
+- Product `description`: 3 paragraphs split by `\n\n`, 8 to 10 sentences, the
+  third paragraph carrying genuinely new information (setup, consumable cost, a
+  named sibling comparison), not a restatement.
+- `pros`/`cons`: short bullet fragments, roughly 60 to 90 characters, no label
+  prefixes, at least one substantive tradeoff in `cons`.
+- `faq`: 5 to 7 entries across genuinely different angles, 2 to 4 sentences each.
+
+### Research
+Every new guide gets a competitor content-gap pass before the copy is written:
+search the main keyword plus "buying guide" / "how to choose" / "vs", find what
+top pages get vague or wrong, and encode 2 to 4 of those findings as specific
+`buyingCriteria` and `faq` entries. For a batch, research once per cluster and
+apply findings selectively. Never expose the research process in the copy, and
+never invent a standard or statistic to fill a gap.
+
+### Electronics accuracy
+- **A figure needs its measurement condition.** Sustained rather than peak
+  throughput, full-screen rather than peak brightness, battery life at a stated
+  volume or brightness, coverage area with its air changes per hour, noise at a
+  named speed. Where the condition is not stated, say so and judge the product
+  on what is.
+- Quote a **range** where the spec is a range: frequency response, a coverage
+  band across fan speeds, an operating temperature range. A single number hides
+  whether the product fits the reader's situation.
+- Do not call a repeater "mesh", an edge-lit LCD "OLED", an ioniser a "HEPA
+  stage", or a shared band "dedicated backhaul".
+- Say what an "ergonomic", "4K", "Hi-Res", "WiFi 6E" or "smart" label actually
+  covers on that model. A WiFi 6E router with one 2.5 Gbps port is a different
+  purchase from one with four.
+- Do not claim a standard (Energy Star, AHAM Verifide CADR, HDMI 2.1, Matter,
+  DisplayHDR, IP rating, UL listing) unless the listing names the specific one,
+  and say what it covers if it does.
+- Separate the hardware warranty from the software support window. Never imply
+  one covers the other, and never state a support window that is not published.
+- Name who a product does **not** suit. A mesh kit sized for a 4,000 square foot
+  house is a different purchase from a single router for an apartment.
+- Say plainly when a feature needs a subscription, a cloud account or an app
+  before it works at all.
+
+## 4a. AI writer batches
+
+Full procedure in `docs/AGENT-WRITER-PLAYBOOK.md`. Writers read only
+`docs/BEST-GUIDE-BRIEF-LEAN.md`, never this file.
+
+- Writers are Sonnet sub-agents. Max ~25 articles per agent; 26-50 = 2 agents in
+  parallel; over 50 = waves of 2. Never 3+ at once, and never agents of 5 to 10
+  articles. Under about 4 topics, write them in the main session: one agent's
+  startup is most of the cost of the round.
+- Split by topic cluster, never alphabetically. Sibling topics of one device
+  class or one price cap stay with one agent so lineups and sentences stay
+  distinct. Separate skip files per agent (skip-a / skip-b).
+- The coordinator does dedupe against the published set, the data fetch, the
+  prefilter and the per-cluster research BEFORE spawning writers. Writers never
+  register, build, commit or push.
+- The lean brief must carry per-section word budgets summing to ~10% above the
+  floor, and a ~5-tool-calls-per-article budget. ElectroGuides' floor is 4,200
+  words and its ceiling is 6,000.
+- Resume a stopped writer while its context is under ~150k; otherwise hand the
+  rest to a fresh agent with the previous writer's lessons pasted in.
+- Report tool calls per article and first-draft words, not just raw tokens:
+  cached context re-reads are billed at about a tenth of the price.
+- Push only after the owner approves the local preview.
+
+### Stage A, the zero-AI-token data step
+```bash
+git pull
+node scripts/clone/fetch.mjs scripts/clone/topics.json   # Amazon Creators API
+node scripts/clone/compact.mjs --all                     # drops accessories via junk.mjs
+node scripts/clone/prefilter.mjs 4                        # skips topics with under 4 real products
+```
+Credentials in `.env.local` (gitignored): `AMAZON_CREATORS_CREDENTIAL_ID`,
+`AMAZON_CREATORS_SECRET`, `AMAZON_CREATORS_VERSION=3.1`, `AMAZON_PARTNER_TAG`
+(the Associates account that issued the credentials, shared with ChairAdviser)
+and `SITE_AMAZON_TAG` (the tag written into published links, which is this
+site's own). The two tags differ on purpose. If `.compact.json` files already
+exist for the round, do not re-run Stage A.
+
+Then eyeball per-slug item counts and titles. Skip any topic with fewer than 4
+distinct real on-topic products, and never pad a lineup with an accessory.
+`scripts/clone/junk.mjs` is the single filter shared by compact and prefilter:
+phrase based only, and test any new term against a real product title first,
+because "air purifier with HEPA filter" is a purifier and "HEPA replacement
+filter" is not.
+
+A writer finishes a slug with `node scripts/clone/finish.mjs <slug>`, which
+fills the product data, runs `selfcheck.mjs` and builds the guide file.
+
+Before registering, the coordinator runs the check no writer can run on itself:
+
+```bash
+node scripts/clone/cross-dupe.mjs scripts/clone/list-b<N>-<W>.txt 45 2
+node scripts/clone/near-dupe.mjs  scripts/clone/list-b<N>-<W>.txt 0.9
+```
+
+`selfcheck.mjs` only ever reads one guide, so a writer can pass every per-slug
+check and still put the same sentence on every page in its list. `cross-dupe`
+must reach zero. `near-dupe` catches the same sentence with one noun swapped,
+which is what a writer produces if it fixes `cross-dupe` with a script, and it
+will not reach zero: two air fryers really can both hold 5.8 quarts, and a
+standard's scope is the same standard in every guide. Require the writer to say
+which near-duplicates it kept and why.
+
+Send both reports back to the writer. Never hand-rewrite them yourself: the
+writer still holds the context for every guide in its list, and a coordinator
+rewrite is both dearer and worse.
+
+The coordinator then registers, links, runs typecheck, lint and build, checks
+sibling lineups do not share 4 or more of 6 picks, and commits.
+
+## 4b. What the sibling sites' waves 1 to 12 got wrong
+
+Every rule here was paid for once, on ChairAdviser or the sites before it. The
+examples are furniture; the failures are not. Read the shape, not the noun.
+
+### A gate hit is a question, not a verdict
+
+`asin-provenance` once flagged a chair's seat range as fabricated. The listing
+printed `18-7/8" to 22"` and the gate could not parse fractions. Acting on the
+gate without checking the record cost a true spec and shipped a guide that told
+the reader the product publishes no range, which was worse than the original
+flag. **Before ordering a writer to delete a figure, open the record and read
+it.** Then fix the gate. A false positive that makes a writer delete a fact is
+more expensive than a miss, because it converts a gap into a false statement.
+
+Gates have been wrong in these specific ways, all now fixed, all worth
+remembering as a class:
+- `asin-provenance` could not read fractional specs.
+- `selfcheck` scanned `relatedGuides` for prices and failed every guide linked
+  to a capped sibling over a cap it does not itself name.
+- `numeric-provenance` reports arithmetic on two published figures as unsourced.
+  A subtraction such as "1.3 gigabits slower than the LUMEN" is the comparison
+  the reader came for. Only a figure with no record behind it is a real hit, and
+  `0 with a fabricated PRODUCT figure` is the line that matters.
+- Neither gate could divide a multi-pack weight. A set of two prints ONE weight
+  for the pack, so a single unit is that figure over `unitCount`. Three guides
+  were flagged for "About 14.9 lb each" against a record of 29.76 lb for two:
+  correct arithmetic, stated as arithmetic in the prose, with the published pack
+  figure sitting in `specList` exactly as it should. Three true specs would have
+  been deleted. The gates now admit the per-unit weight as evidence, and only
+  weight divides: a set of two is not half as tall as one unit. **When one
+  provenance gate is wrong about a figure, check whether the other one is wrong
+  about it in the same way.**
+- Neither gate could read a decimal broken by a space. Amazon bullets print
+  them: one listing reads `Interior: 50. 4 in. L x 19. 7 in. W`, so the gate saw
+  50 and 4 as separate numbers, found no 50.4, and called a figure copied
+  straight off the record fabricated. Both gates now join a spaced decimal when
+  a unit follows it. Same class as the fraction bug, and the same cost had it
+  been acted on.
+- `numeric-provenance` had never learned the mixed fractions that
+  `asin-provenance` had gained. **Keep the two gates in step.** When one gains a
+  parsing rule or a unit, the other needs it in the same commit. On this site
+  that matters more than on the predecessor, because the unit list is longer:
+  watts, nits, decibels, gigahertz, megabits, millilitres, quarts and square
+  feet were all added at once, and a unit present in one gate and absent in the
+  other produces a false positive on every guide that uses it.
+- A bullet that runs two sentences together puts a period against the next
+  figure: `...swiveling features.360 degree swivel`. The gate read `.360` as the
+  decimal 0.36. Fixed by splitting a period that sits between a letter and a
+  digit.
+- A thousands separator splits the number: a guide writing `1,000 nits` against
+  a record's `1000 nits` would be reported as attributing `000 nit` to the wrong
+  product. Fixed by stripping the separator on **both** sides, the record and
+  the scanned fields. Fixing only one side does nothing.
+
+Every gate bug so far is one shape: **the record states the figure in a form the
+gate cannot parse.** Fractions, pack weights, spaced decimals, a unit the gate
+does not know. One wave raised five provenance hits across 47 guides and **all
+five were the gate, none the writer.**
+
+The last one is the cautionary half. A guide was flagged on three heights, and
+the coordinator checked two records, found different numbers in the `dimensions`
+field, and told the writer the figures had been swapped between siblings. They
+had not. The bullets printed the real figures as fractions, and the writer had
+quoted them correctly. The coordinator's own grep had been written to find the
+shape it expected, so it could not see a fraction either.
+
+Two rules come out of it:
+- **A product's `dimensions` field is the packaging, not the product.** It
+  routinely disagrees with the bullets, and the bullets are the specification.
+  Finding a different number there is not evidence of fabrication.
+- **Read the record, do not grep it for the shape you expect.** The writer was
+  ordered to delete four true figures and only avoided it because it was told to
+  re-read the record first and pushed back. Order the re-read, never the
+  deletion, and treat a writer's pushback with a record citation as the likelier
+  truth.
+
+### A fixer edits the spec JSON, never the generated guide
+
+`scripts/clone/specs/<slug>.json` is the source of truth, and `finish.mjs`
+regenerates `data/guides/<slug>.ts` from it. `selfcheck`, `cross-dupe` and
+`near-dupe` all read the spec JSON. One editor hand-edited the `.ts` files
+first, discovered this after 76 edits, and had to transport them back into the
+specs with a one-off script, mangling several on the first attempt and restoring
+from backups. Any agent sent to fix a dupe or provenance report must be told, in
+the prompt, to edit the spec JSON and then run `finish.mjs`.
+
+### Check the pool's drop reasons, never just the count
+
+A thin pool and an over-filtered pool look identical in the item count. Print
+`junkReason` per candidate before you trust a number. Two different failures
+have both been caught this way:
+- **Lost real products.** `fetch.mjs` did not carry `categorySlug`, so every
+  topic was filtered under one profile and whole product classes were discarded
+  as "wrong category". A junk phrase also rejected the very products whose own
+  titles name the accessory they replace.
+- **Kept things that are not the product.** Car neck pillows passed a chair
+  filter because their titles say "Gaming Chair Pillow". A lineup once contained
+  a wheel stand with no seat on it. **A lineup is never padded with an
+  accessory, whatever the guide is about.**
+
+Before spawning, confirm each compact file's `categorySlug` and `cluster` are
+the ones you intended, and skim the kept titles of any topic whose count is
+unusual in either direction.
+
+**On this site that skim is mandatory for every pool in wave 1,** not only the
+unusual ones, because `junk.mjs`'s lists have never met a real corpus.
+
+### Adding a phrase to junk.mjs has a fixed procedure
+
+1. Prefer the narrowest phrase that does the job. `remote` would one day drop a
+   real TV that ships one; `replacement remote` cannot.
+2. Test the candidate against **every title the filter currently keeps**, not
+   against a guess. Required result: catches every accessory you are targeting,
+   matches zero real products.
+3. Diff old against new `junkReason` over the whole corpus and state the number.
+   `3,682 candidates, 0 verdicts changed` is what a safe category change looks
+   like.
+
+On the predecessor site, one pass added four phrases this way and reported
+**8,800 candidates, 23 verdicts changed, every one an accessory or a spare
+part, zero real products.** A second pass added nine more for 17 changes. That
+is the standard of evidence a phrase change needs.
+
+**The rejected candidates are the more useful half of such a pass.** Each of
+these was tested and thrown out because it matched real products: `tray table`
+matched five real home theater seats, which all advertise one. `with cup holder`
+is a real recliner feature. `cushion` alone is a real chair's upholstery.
+
+The pattern: **a phrase naming a thing the product HAS, or a thing it converts
+into, always matches real products. A phrase naming a connector spec, a pin
+count, or "only", "without" and "replacement" almost never does.** Reach for the
+second kind. For this site: `with remote` is a real TV feature and `remote only`
+is a spare part; `with HEPA filter` is a real purifier and `replacement filter`
+is not; `with case` is a real pair of earbuds and `case only` is not.
+
+A junk profile tuned on one category does not cover a new one. **When a wave
+opens a category the filter has not seen, read the kept titles of every pool in
+it before spawning, not just the thin ones.** Electronics categories are softer
+than furniture ones: a soundbar is a speaker, a NAS is a computer, a robot
+vacuum is both a smart home device and an appliance. Expect to move terms
+between `WRONG_CATEGORY` lists after the first corpus, and expect some topics to
+need a `junkProfile` rather than a category.
+
+### A thin pool usually deserves one retry before a skip
+
+Fresh keywords once rescued a topic from 2 items to 17 and another from 1 to 9.
+Stage A costs no AI tokens, so retry before skipping. Skip when the keyword's
+SERP is genuinely not the product class: one topic returned 24 mats and caster
+sets against 2 real products across two keyword attempts. Record every skip with
+its reason.
+
+### Writers template sentences, and only the coordinator can see it
+
+`selfcheck` reads one guide, so a writer can pass every per-slug check and still
+put one sentence on twenty-two pages. One wave came back with 35 cross-dupe
+sentences and 296 near-dupe pairs, of which six template sentences accounted for
+most of the count: the score disclosure on 17 pages, a standard's scope on 12, a
+mechanism fix on 8.
+
+- **The Performance Score disclosure is written per guide, around that guide's
+  own axes.** It is not boilerplate.
+- A standard's scope is the same standard everywhere, which the project accepts,
+  but anchor each statement of it to the product in *that* guide that does or
+  does not name a number.
+- **Never let a writer fix a dupe report with a script.** A script that swaps
+  nouns is what produces near-duplicates. Send the report back; the writer still
+  holds the context and a coordinator rewrite is dearer and worse.
+- The guide appearing in the most pairs is the one that borrowed hardest from
+  its siblings. Name it to the writer and have it reread that guide first.
+
+### The portable closer
+
+A sentence that is true, useful, and names no product and no number fits any
+guide and belongs to none. It passes the writer's own `cross-dupe` run and
+collides with a page from another wave. One wave shipped four, including "Prices
+move, so the cap is a ceiling and not a quote" and "Assembly takes about 15
+minutes with no extra tools". They appear in `howWeEvaluated`, `howToChoose`
+notes, `maintenance`, FAQ answers and closing lines. The published-set
+`cross-dupe` run is the only thing that catches them, which is why that run is
+not optional.
+
+### The template frame, the failure the dupe gates are blind to
+
+`cross-dupe` needs two sentences identical. `near-dupe` needs them about 90
+percent similar. A writer told never to reuse a sentence satisfies both by
+swapping one or two nouns per page. What survives is one sentence **skeleton**
+across dozens of pages, every instance unique as a string, and both gates
+silent. This is the portable closer's older and larger sibling: the closer is a
+sentence that fits any guide, and the frame is a sentence *shape* that does.
+
+`scripts/clone/template-frame.mjs` measures it. It reads the spec JSON rather
+than the built `.ts` so field names cannot pollute the count, drops the fields
+that hold names and labels, blanks every number and every capitalised word over
+two letters, and counts how many guides share each remaining 6-word skeleton.
+
+Run over the predecessor's whole published set for the first time, it found one
+frame on **196 of 486 guides**: the score disclosure, the one piece of wording
+its CLAUDE.md called absolutely non-negotiable and never boilerplate. Two fifths
+of the site shared a single frame for it. The next four frames, on 68, 44, 44 and
+21 guides, were the excluded-user sentence, the wear point, the upkeep line and
+the budget line, all of them required by the brief.
+
+Two lessons, both costly to relearn:
+- **A rule that mandates a sentence invites a template for it.** Every time this
+  file adds a required sentence, write the variation requirement next to it, or
+  the next wave satisfies the rule with one skeleton.
+- **Run `template-frame.mjs` before registering, at threshold 4 over the wave's
+  own list.** Nothing should exceed 3. Then run it over the whole set to watch
+  the backlog, which `cross-dupe` at any threshold will never show you.
+
+### Four gates no writer can run on itself
+
+Run all four before registering, and send the reports back to the writer:
+
+```bash
+node scripts/clone/cross-dupe.mjs <wave list> 45 2     # must reach zero
+node scripts/clone/near-dupe.mjs  <wave list> 0.9      # will not reach zero
+node scripts/clone/asin-provenance.mjs <wave list>     # must reach zero
+node scripts/clone/numeric-provenance.mjs <wave list>  # 0 fabricated PRODUCT figures
+```
+
+Then run `cross-dupe` again over **every published slug**, not just the wave.
+Writers cannot see the published set, and that run has twice found a new guide
+reusing a sentence from a page shipped months earlier. Build the list with
+`ls data/guides/*.ts`.
+
+`lineup-overlap.mjs` reads the specs, so run it **before** registering rather
+than discovering a 4-of-6 pair afterwards.
+
+### A pool can be exhausted, and the fix is Stage A, not a swap
+
+When two published guides shared 4 of 6 picks, the obvious fix failed: 16 of the
+17 candidates in that topic's pool already sat in another lineup and the 17th
+was off topic. A fresh `search.mjs` on three new keywords took the pool to 32
+and freed 11 candidates. **Check a candidate against every published spec, not
+just against the sibling you are fixing.**
+
+Where one product legitimately appears in several guides, each guide must give
+its own reason for ranking it, because each guide ranks it on a different axis.
+
+### Audit topic families yourself, semantically
+
+`wave.mjs` family() strips only a price cap and a cheap/budget prefix, so it
+splits families it cannot see. On the predecessor it separated a base topic from
+its two capped siblings and scattered five sizing variants across two writers.
+Read both lists before spawning and move slugs until every family sits with one
+writer. A split family produces two lineups arguing the same thing in the same
+words.
+
+Within one writer's list, give each sibling an axis it owns and say so in the
+brief. For this site: coverage area for a large-room guide, noise floor for a
+bedroom guide, filter cost for a budget guide, port speed for a wired guide,
+support window for a premium guide.
+
+### Dedupe against the published set catches what word overlap misses
+
+Normalising and sorting words finds `best-white-gaming-chair` against the
+published `best-white-gaming-chairs`. It does not find
+`best-gaming-chair-with-massage` against `best-vibrating-gaming-chair`, which is
+the same topic in different words. On this site the equivalent pairs are
+`best-noise-cancelling-headphones` against `best-anc-headphones`,
+`best-mesh-wifi-system` against `best-whole-home-wifi`, and
+`best-air-purifier-for-large-rooms` against `best-air-purifier-for-big-rooms`.
+**Read the published slug list for the category by eye as well.** Where the
+owner elects to keep a close pair, brief the writer on the exact angle each page
+owns and state what the published sibling already argues, so the new page cannot
+repeat it.
+
+### Word budget: the gate counts lower than you do
+
+Writers keep drafting descriptions at 11 to 14 sentences against a cap of 10,
+trimming with a script, falling through the 4,200 floor and padding back. That
+cycle cost about three `finish.mjs` rounds per article across two waves and was
+the largest avoidable cost of one of them.
+
+- Tell writers **9 sentences** per description, not 10. The gate counts every
+  period followed by whitespace.
+- The gate's word count runs roughly 600 below a naive count. Aim near 5,300
+  naive words to land safely inside 4,200 to 6,000.
+- **Never trim by dropping the shortest sentences.** That pass deleted the "who
+  this product does not suit" sentence from several picks, and a `cons` bullet
+  does not discharge that requirement. One wave proved the cost twice over: the
+  writer that admitted using a script to drop sentences left **35 of its 155
+  products** with no excluded-user sentence, against **1 of 144** for the writer
+  that trimmed by hand. That ratio is how you detect a script after the fact,
+  and no gate reports it. **Audit it yourself before registering.** Match on a
+  broad set of shapes, not one: "does not suit", "wrong choice for", "should
+  choose the", "a poor choice for", "anyone running more than", "too loud for a
+  bedroom". A narrow pattern first reported 120 of 299 products missing the
+  sentence, and reading the flagged descriptions showed almost all of them had
+  it in words the pattern did not cover. Acting on that first number would have
+  ordered 120 sound sentences rewritten. Trim by replacing the least specific
+  sentence, the one that would read fine in any guide.
+- A guide that lands within about 30 words of either limit is brittle: the next
+  edit breaks its own gate. Flag it rather than leave it at the edge.
+
+### Figures: round up or keep the decimal
+
+Writers truncate downward, turning a recorded 104.72 pounds into "104 Pounds"
+and 21.61 into "21 Pounds". Both understate the product and both trip
+`asin-provenance`. Quote the decimal or round up. The habit is systemic rather
+than occasional: one wave carried seven of them across 21 guides, so when you
+find one, have the writer scan every product's own fields against its record
+instead of fixing only the ones the gate named.
+
+### The provenance gates only see numbers
+
+`asin-provenance` and `numeric-provenance` compare figures. A claim with no
+digit in it is invisible to both, so a standard, a certification, a material, a
+panel type, a protocol or a mechanism can be lifted from a sibling product's
+record and ship unflagged. One wave attributed "BIFMA certified" to a product
+whose record says no such thing, carried in alongside a capacity figure the gate
+did catch. On this site the equivalents are "Matter compatible", "true HEPA",
+"DisplayHDR 600", "Energy Star" and "dedicated backhaul".
+
+`asin-provenance` also scans only `name`, the `specs` chips and `specList`, and
+deliberately not the `description`. That carve-out is correct, because a
+description legitimately names other products, but it leaves a real blind spot:
+**a figure attributed to a named sibling inside a description is checked by
+nothing.** One wave shipped "the MAXYOYO's 350 pound rating" where that product
+prints no capacity at all, and the writer found it by hand after being sent back
+for an unrelated fix. When a writer compares two products by number in prose,
+the comparison product's figure needs the same check as the subject's.
+
+So when a gate flags one figure on a product, treat the whole product entry as
+suspect and have the writer re-read that record end to end. And when auditing by
+hand, check the non-numeric claims: a named standard, a named certifying body,
+the filter or panel type, the protocols listed, and whether a feature is
+described as working without a subscription. Those are the claims a reader acts
+on and no script defends them.
+
+---
+
+## 5. Slugs, links, redirects
+- Slugs are lowercase kebab-case.
+- **Never rename a published slug without adding a 301 to `public/_redirects`**,
+  in both the slashed and unslashed form. Read the note at the top of that file:
+  the slashed form is the one that is indexed and the one that was broken for
+  five waves on the predecessor site.
+- Before adding `relatedGuides`, verify every target slug exists.
+- Before adding a round of slugs, check them against the published set in
+  `data/guides.ts` for near-duplicates: normalise by dropping `best-`, splitting
+  digit+unit forms, stripping plurals and stop words, then sorting the words.
+  Then read the list by eye for synonyms the normaliser cannot see
+  (noise-cancelling/ANC, mesh/whole-home, 4k/uhd, ssd/solid-state). A duplicate
+  topic competes with our own page and wastes the writing budget.
+
+## 6. Schema
+Allowed on a guide: `Article`, `BreadcrumbList`, `ItemList` (name and url only).
+Forbidden: `FAQPage` on commercial pages, `AggregateRating` from editorial
+scores, `Review` claiming hands-on testing, any fake price or rating count.
+
+## 7. Pre-commit gate
+1. `npm run typecheck` clean.
+2. `npm run lint` clean.
+3. `npm run build` shows "Compiled successfully" and "Finished TypeScript".
+4. Title has no doubled brand suffix, canonical has no trailing slash.
+5. Voice gate, zero hits required in `data/guides/*.ts`:
+   ```bash
+   grep -oiE "the listing|according to the listing|per the listing|published spec|the manufacturer claims|the spec sheet|based on buyer feedback|we tested|we tried|in our lab|we measured|I used|on our test rig" data/guides/*.ts
+   ```
+   One `we evaluated` or `we researched` inside `howWeEvaluated` is allowed.
+   Telling the reader what to look for on a product page they are browsing is
+   fine. The ban is on narrating where *we* got a number.
+6. No secrets staged. `.env.local` is never committed.

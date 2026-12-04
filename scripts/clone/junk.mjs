@@ -1,0 +1,173 @@
+// The single accessory and wrong-category filter, shared by compact.mjs and
+// prefilter.mjs. Phrase based only.
+//
+// ─── READ THIS BEFORE ADDING A PHRASE ────────────────────────────────────────
+// This file was seeded for a new site and its phrase lists have NOT yet been
+// validated against a fetched corpus. The predecessor site's lists were paid
+// for one accessory at a time over eleven waves, and every one of its costly
+// mistakes came from a phrase that looked obviously safe. The procedure is
+// fixed and it is not optional:
+//
+//   1. Prefer the narrowest phrase that does the job. "remote" would one day
+//      drop a real TV that ships one; "replacement remote" cannot.
+//   2. Test the candidate against EVERY title the filter currently keeps, not
+//      against a guess. Required result: catches every accessory you are
+//      targeting, matches zero real products.
+//   3. Diff old against new junkReason over the whole corpus and state the
+//      number. "3,682 candidates, 0 verdicts changed" is what a safe category
+//      change looks like.
+//
+// The pattern that holds across categories: a phrase naming a thing the product
+// HAS, or a thing it converts into, always matches real products. A phrase
+// naming a connector spec, a pin count, or "only", "without" and "replacement"
+// almost never does. Reach for the second kind. "with remote" is a real TV
+// feature; "remote only" is a spare part.
+//
+// Before the first wave, run Stage A, print junkReason per candidate for every
+// pool, and read the KEPT titles as well as the dropped ones. A thin pool and
+// an over-filtered pool look identical in the item count.
+
+// Phrases that make an item the real product whatever else the title says.
+// Checked first, because a product that names the accessory it replaces or
+// ships with reads exactly like that accessory.
+const DEFINITELY_A_PRODUCT = [
+  "with remote included",
+  "includes carrying case",
+];
+
+// Not the product, however the title is worded. Applied to every category and
+// deliberately NOT to a category where these ARE the product, which is what the
+// per-category exemptions below are for.
+const NOT_A_PRODUCT = [
+  // Protection and carry. None of these has the device in the box.
+  "screen protector", "tempered glass", "carrying case only", "case only",
+  "hard shell case", "travel case for", "sleeve for", "dust cover for",
+  "skin for", "decal", "wall mount bracket", "mounting bracket",
+  // Cables, adapters and power. "with power adapter" is a real feature, so the
+  // phrases name the part sold alone.
+  "replacement power supply", "replacement power cord", "replacement adapter",
+  "charging cable only", "cable only", "ac adapter for", "charger for",
+  "power strip", "extension cord", "wall plate",
+  // Spare parts and consumables. A product legitimately says "HEPA filter";
+  // only "replacement filter" and "filter for" name the part sold alone.
+  "replacement filter", "filter for", "replacement brush", "brush roll for",
+  "replacement battery for", "replacement remote", "remote only", "remote replacement",
+  "replacement gasket", "replacement carafe", "replacement basket", "replacement blade",
+  "replacement lid", "spare parts", "repair kit", "replacement pad",
+  // Controls and connectors. No real product title names its own pin count.
+  "5 pin", "5-pin", "4 pin", "4-pin", "handset", "hand control",
+  // Media, software and services. These match a search for the device and are
+  // never the device.
+  "user manual", "instruction book", "activation card", "gift card",
+  "subscription card", "license key", "software only",
+  // Furniture and fixtures that a device search returns.
+  "tv stand", "monitor arm", "monitor stand", "laptop stand", "desk pad",
+  "cleaning kit", "cleaning cloth",
+];
+
+// The real product, but from a different category than the guide. One list per
+// category, kept deliberately short: a term is only here when it names a
+// product the guide can never legitimately rank.
+//
+// These lists are the least validated part of this file. An electronics
+// category boundary is softer than a furniture one: a soundbar is a speaker, a
+// NAS is a computer, a robot vacuum is both a smart home device and an
+// appliance. Expect to move terms between these lists after reading the first
+// corpus, and expect some topics to need a junkProfile rather than a category.
+const WRONG_CATEGORY = {
+  "audio-video": [
+    "laptop", "desktop computer", "keyboard", "computer mouse",
+    "wifi router", "mesh system", "external hard drive",
+    "air purifier", "air fryer", "blender", "vacuum cleaner",
+  ],
+  "computers-laptops": [
+    "soundbar", "wireless earbuds", "over ear headphones", "projector screen",
+    "wifi router", "mesh wifi", "air purifier", "air fryer", "blender",
+    "robot vacuum", "smart plug", "video doorbell",
+  ],
+  // External drives and NAS live here, so storage terms are not rejected.
+  "networking-storage": [
+    "laptop", "soundbar", "wireless earbuds", "smart tv", "projector",
+    "air purifier", "air fryer", "blender", "robot vacuum",
+    "keyboard", "computer mouse",
+  ],
+  // Robot vacuums sit in home-appliances, not here, so the term is rejected.
+  "smart-home": [
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "external hard drive", "air fryer", "blender",
+    "robot vacuum", "keyboard", "computer mouse",
+  ],
+  // Robot vacuums, purifiers, fans, humidifiers and irons live here.
+  "home-appliances": [
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "wifi router", "mesh wifi", "external hard drive",
+    "air fryer", "blender", "coffee maker", "keyboard", "computer mouse",
+  ],
+  "kitchen-electronics": [
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "wifi router", "mesh wifi", "external hard drive",
+    "air purifier", "robot vacuum", "keyboard", "computer mouse",
+  ],
+};
+
+// Phrases from NOT_A_PRODUCT that one profile must not apply, because there the
+// phrase names what the product is for rather than naming an accessory. Each
+// entry here needs the same corpus test as a new phrase: state how many real
+// products it recovers and how many accessories it lets back in.
+//
+// A junkProfile is a FILTER profile, not a site category. Set it on the topic
+// and leave categorySlug on the real category. Use one when a topic's own
+// products title themselves after the accessory they replace, which is the
+// shape that cost the predecessor site a pool of real products.
+const ACCESSORY_EXEMPT = {
+  // A guide about laptop and monitor stands ranks the stand itself.
+  "desk-accessories": ["laptop stand", "monitor stand", "monitor arm", "desk pad", "tv stand"],
+  // A guide about cases or screen protectors ranks the case itself.
+  "device-protection": ["screen protector", "tempered glass", "hard shell case", "sleeve for", "skin for", "decal", "dust cover for"],
+  // A guide about cables, chargers or surge protection ranks the cable itself.
+  "power-cables": ["power strip", "extension cord", "charger for", "ac adapter for", "cable only", "charging cable only", "wall plate"],
+  // A guide about replacement filters ranks the filter itself.
+  "filters-consumables": ["replacement filter", "filter for", "replacement brush", "brush roll for"],
+};
+
+// A profile inherits its wrong-category list from the real category it serves.
+const PROFILE_CATEGORY = {
+  "desk-accessories": "computers-laptops",
+  "device-protection": "computers-laptops",
+  "power-cables": "networking-storage",
+  "filters-consumables": "home-appliances",
+};
+
+const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
+
+const DEFAULT_CATEGORY = "audio-video";
+
+export function junkReason(item, categorySlug = DEFAULT_CATEGORY) {
+  const profile = ACCESSORY_EXEMPT[categorySlug] ? categorySlug : null;
+  const cat = profile
+    ? PROFILE_CATEGORY[profile]
+    : (WRONG_CATEGORY[categorySlug] ? categorySlug : DEFAULT_CATEGORY);
+
+  const t = norm(item.title);
+  if (!t) return "no title";
+
+  const definitelyProduct = DEFINITELY_A_PRODUCT.some((p) => t.includes(p));
+  const exempt = profile ? ACCESSORY_EXEMPT[profile] : [];
+
+  if (!definitelyProduct) {
+    for (const p of NOT_A_PRODUCT) {
+      if (exempt.includes(p)) continue;
+      if (t.includes(p)) return `accessory: ${p}`;
+    }
+  }
+
+  for (const p of WRONG_CATEGORY[cat]) if (t.includes(p)) return `wrong category: ${p}`;
+  if (!item.imageUrl) return "no image";
+  return null;
+}
+
+export const isOnTopic = (item, categorySlug) => junkReason(item, categorySlug) === null;
+
+// Kept as an alias so compact.mjs and prefilter.mjs read the same on both
+// sites. Nothing new should call it.
+export const isChair = isOnTopic;
