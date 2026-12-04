@@ -97,6 +97,15 @@ const NOT_A_PRODUCT = [
   "bluetooth receiver for", "bluetooth adapter for", "rca to bluetooth",
   // Books. They match the device keyword exactly and are never the device.
   "handbook", "buyers guide", "buyer's guide",
+
+  // ── Added wave 2, tested against the 1,427 kept titles then in the corpus.
+  // Decorative ceiling lights that answer a projector search. 19 of the 100
+  // items in wave 2's portable-projector pools were these. A video projector
+  // never calls itself a galaxy or star projector.
+  "galaxy projector", "star projector", "planetarium", "astronaut galaxy",
+  // The sensor head sold on its own to repair a security light. Narrow on
+  // purpose: "motion sensor" alone is the product class.
+  "replacement motion sensor", "replacement motion detector",
 ];
 
 // The real product, but from a different category than the guide. One list per
@@ -109,6 +118,35 @@ const NOT_A_PRODUCT = [
 // appliance. Expect to move terms between these lists after reading the first
 // corpus, and expect some topics to need a junkProfile rather than a category.
 const WRONG_CATEGORY = {
+  // ── Profile lists. A profile named here uses this instead of inheriting. ──
+  // A KVM switch shares a keyboard, a mouse and a monitor between computers,
+  // so none of those three words can disqualify it. What it is never is an
+  // audio or appliance product, and never a bare cable or dock.
+  "kvm": [
+    "soundbar", "wireless earbuds", "smart tv", "projector",
+    "air purifier", "air fryer", "blender", "robot vacuum", "video doorbell",
+  ],
+  // A motion sensor reports movement to a hub or an alarm. A motion sensor
+  // LIGHT is a light fixture, and wave 2 found whole pools of them: the
+  // for-hallway-lights pools were 100 percent fixtures. Every term here names
+  // a luminaire, never a sensor. NOT tested as a global phrase, because
+  // "ceiling light" and "garage light" belong in their own categories, and NOT
+  // including "lumens" or "lm," which match real projectors.
+  "motion-sensor": [
+    "night light", "stair light", "ceiling light", "garage light",
+    "closet light", "under cabinet", "cabinet lighting", "wall light",
+    "puck light", "toilet bowl", "light switch", "floodlight", "flood light",
+    "shop light", "deck/stair", "wall sconce",
+    "soundbar", "wireless earbuds", "smart tv", "projector", "laptop",
+    "air fryer", "blender", "robot vacuum",
+  ],
+  // Same reasoning: a dock names laptops, monitors, keyboards and card readers
+  // because that is what it connects. It is still not an audio product.
+  "docking-station": [
+    "soundbar", "wireless earbuds", "smart tv", "projector",
+    "air purifier", "air fryer", "blender", "robot vacuum", "video doorbell",
+  ],
+
   "audio-video": [
     "laptop", "desktop computer", "keyboard", "computer mouse",
     "wifi router", "mesh system", "external hard drive",
@@ -162,6 +200,16 @@ const ACCESSORY_EXEMPT = {
   "power-cables": ["power strip", "extension cord", "charger for", "ac adapter for", "cable only", "charging cable only", "wall plate"],
   // A guide about replacement filters ranks the filter itself.
   "filters-consumables": ["replacement filter", "filter for", "replacement brush", "brush roll for"],
+  // A KVM switch IS a switch, and every real one names the keyboard and mouse
+  // it shares. Added wave 2 after the inherited list dropped 45 of 47 real
+  // switches. "hdmi switch" is exempt here and nowhere else.
+  "kvm": ["hdmi switch"],
+  // A motion sensor profile exists for its WRONG_CATEGORY list, not to exempt
+  // anything, but the key must be present for the profile to be recognised.
+  "motion-sensor": [],
+  // A docking station is sold to laptop owners and its title says so, and it
+  // legitimately names the ports and peripherals it adds.
+  "docking-station": [],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.
@@ -170,6 +218,9 @@ const PROFILE_CATEGORY = {
   "device-protection": "computers-laptops",
   "power-cables": "networking-storage",
   "filters-consumables": "home-appliances",
+  "kvm": "networking-storage",
+  "motion-sensor": "smart-home",
+  "docking-station": "computers-laptops",
 };
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
@@ -178,8 +229,13 @@ const DEFAULT_CATEGORY = "audio-video";
 
 export function junkReason(item, categorySlug = DEFAULT_CATEGORY) {
   const profile = ACCESSORY_EXEMPT[categorySlug] ? categorySlug : null;
+  // A profile with its own WRONG_CATEGORY list uses that list. Without one it
+  // inherits from the real category it serves. The kvm profile exists because
+  // a KVM switch is a Keyboard Video Mouse switch: its own product class is
+  // named after two things the networking-storage list rejects, so inheriting
+  // that list discarded 45 of 47 real switches in wave 2.
   const cat = profile
-    ? PROFILE_CATEGORY[profile]
+    ? (WRONG_CATEGORY[profile] ? profile : PROFILE_CATEGORY[profile])
     : (WRONG_CATEGORY[categorySlug] ? categorySlug : DEFAULT_CATEGORY);
 
   const t = norm(item.title);
