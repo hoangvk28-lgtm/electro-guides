@@ -1,0 +1,711 @@
+{
+  "guideSlug": "best-ups-battery-backup-for-gaming-pc",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "ups battery backup for gaming pc",
+  "guideTitle": "Best UPS Battery Backups for Gaming PCs (2026)",
+  "metaTitle": "Best UPS Battery Backups for Gaming PCs",
+  "metaDescription": "Six UPS battery backups for gaming PCs ranked on real watts against a graphics card's load spikes, plus which ones output a sine wave for modern supplies.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A gaming PC is the hardest load a home battery backup is asked to carry. The processor and graphics card together can pull several hundred watts in steady play, and the graphics card in particular does not draw evenly: it spikes for fractions of a second above its average, and a unit sized to the average will trip on the spike. Add two monitors, a router and a console and the sum is well beyond what a cheap unit can hold.",
+    "That is why the box number is the wrong guide. Volt-amps is the flattering figure and watts is the limit, and the two can differ by forty percent on a single model. A buyer who sizes a rig against 1500 volt-amps and finds a 900 watt unit has bought a battery that shuts off mid game. The only safe habit is to size against watts, with generous headroom, because the headroom is what absorbs a transient.",
+    "The second question is the waveform, because most modern gaming power supplies use active power factor correction and some of them dislike a stepped approximation of a sine wave. The mechanism is argued in our pure sine wave guide, so here it is a clause per pick. This guide ranks on watts first, then on a clean waveform, then on what a rig owner actually lives with, which is weight, noise and a battery that eventually dies."
+  ],
+  "expertTake": "Add up the watts of the tower, the monitors and the router, then double the tower figure to cover a graphics card spike and buy on that. Treat volt-amps as a curiosity. Then check that the unit states a sine wave, because stepped output is the usual cause of a PC that refuses to transfer. Everything else, from RGB to USB ports, is decoration, and a battery you can replace is worth more than any of it.",
+  "products": [
+    {
+      "asin": "B00429N19W",
+      "badge": "Best overall for a gaming PC",
+      "name": "CyberPower CP1500PFCLCD PFC Sinewave UPS, 1500VA/1000W",
+      "specs": [
+        "1500VA / 1000W",
+        "PFC sine wave output",
+        "AVR voltage correction",
+        "12 outlets: 6 on battery",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "1500VA / 1000W"
+        },
+        {
+          "label": "Waveform",
+          "value": "Sine wave, for active PFC supplies"
+        },
+        {
+          "label": "Voltage correction",
+          "value": "AVR"
+        },
+        {
+          "label": "Outlets",
+          "value": "12: 6 battery backed, 6 surge only"
+        },
+        {
+          "label": "USB charging",
+          "value": "1 Type-A and 1 Type-C"
+        },
+        {
+          "label": "Weight",
+          "value": "24.9 pounds"
+        },
+        {
+          "label": "Size",
+          "value": "14 x 3.9 x 11 inches"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, including the battery"
+        }
+      ],
+      "description": "The CP1500PFCLCD is the unit I would put under a gaming desk first, because it delivers the most real power, 1000 watts, and states the one waveform an active PFC supply wants. That 1000 watts from 1500VA is a power factor of about 0.67, the best ratio of the three big CyberPower and APC units here, and it means a 600 watt rig sits at 60 percent of the rating with room left for a graphics spike. It also names AVR, so a sagging supply is corrected without burning the battery.\n\nThe PFC sine wave is the point of the model name, and it is built to feed both active PFC and conventional power supplies. Six of twelve outlets are backed by the battery, and six are surge only, so the tower, the primary monitor and the router go on the first group and the printer and speakers on the second. A color LCD shows load and battery state, which matters when you are deciding whether a new graphics card will fit.\n\nIt weighs 24.9 pounds and measures 14 by 3.9 by 11 inches, so it stands on the floor beside the desk, not on it. The three year warranty includes the battery, though a sealed lead acid cell is still a three to five year part. A small form factor build with a modest card does not need this much, and the GOLDENMATE is the lighter answer for that reader.",
+      "bestFor": "A full tower with a high end graphics card and two monitors that needs real watts and a clean waveform.",
+      "pros": [
+        "1000 real watts is the most in this guide, so a spike has headroom",
+        "Sine wave output suits an active PFC power supply without a transfer fault",
+        "AVR corrects a sagging supply without spending the battery",
+        "Three year warranty includes the battery, a saving on the cell"
+      ],
+      "cons": [
+        "At 24.9 pounds it is a floor unit and needs a spot beside the desk",
+        "A sealed lead acid cell still ages out in about three to five years"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B00429N19W?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31DYxDN0bTL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GWFN7JTR",
+      "badge": "Best looking, with a caveat",
+      "name": "CyberPower GX150C2-E Gaming UPS, 1500VA/1000W, RGB",
+      "specs": [
+        "1500VA / 1000W",
+        "Standby with sine wave output",
+        "13 outlets: 7 on battery",
+        "RGB lighting, USB-C ports",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "1500VA / 1000W"
+        },
+        {
+          "label": "Design",
+          "value": "Standby, sine wave output"
+        },
+        {
+          "label": "Outlets",
+          "value": "13: 7 battery backed, 6 surge only"
+        },
+        {
+          "label": "Outlet spacing",
+          "value": "Widely spaced for gaming bricks"
+        },
+        {
+          "label": "USB charging",
+          "value": "USB-C fast charging ports"
+        },
+        {
+          "label": "Weight",
+          "value": "24.32 pounds"
+        },
+        {
+          "label": "Size",
+          "value": "13.78 x 3.94 x 11.02 inches"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, including the battery"
+        }
+      ],
+      "description": "The GX150C2-E carries the same 1000 watts as the PFC model and gives you seven battery backed outlets out of thirteen, the most battery sockets of any unit here. It dresses that up with RGB lighting and USB-C charging ports for controllers and headsets that keep charging in an outage, and its outlets are widely spaced for the oversized bricks a gaming desk collects. The weight is 24.32 pounds.\n\nThe caveat is the design: it describes itself as a standby unit that delivers sine wave output, and it names no AVR. A standby unit passes the mains straight through and wakes only on a failure, so a house whose lights dim will see it drop to battery on every sag, where the CP1500PFCLCD corrects the dip. The sine wave claim is the right one for a modern power supply, and I would trust it, but the correction is missing.\n\nIt is a sensible pick for someone with a steady supply who wants more battery backed sockets than the PFC model gives and likes the look. The GreenPower efficiency design trims the idle draw, and a 3 year warranty covers the battery. It does not suit a house with a flickering supply, and a buyer who wants correction and a clean wave together should choose the CP1500PFCLCD.",
+      "bestFor": "A desk on a steady supply with a tower, a console and many charging accessories on battery.",
+      "pros": [
+        "Seven battery backed outlets are the most here, so more gear stays up",
+        "Sine wave output is the right waveform for a modern power supply",
+        "USB-C ports keep controllers and headsets charging through a cut",
+        "Widely spaced outlets take oversized gaming bricks without losing a socket"
+      ],
+      "cons": [
+        "Names no AVR, so a sagging supply sends it to battery on every dip",
+        "At 24.32 pounds and 11 inches high it is a floor unit like the rest"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0GWFN7JTR?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41y5O0nt1SL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C4R5JK74",
+      "badge": "Best for a PC and a console together",
+      "name": "APC BGM1500B-US Gaming UPS, 1500VA/900W, Sine Wave, RGB",
+      "specs": [
+        "1500VA / 900W",
+        "Sine wave output with AVR",
+        "10 outlets: 6 on battery",
+        "1080J surge, RGB lighting",
+        "USB-C charger"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "1500VA / 900W"
+        },
+        {
+          "label": "Waveform",
+          "value": "Sine wave"
+        },
+        {
+          "label": "Voltage correction",
+          "value": "Automatic voltage regulation"
+        },
+        {
+          "label": "Outlets",
+          "value": "10: 6 battery backed, 4 surge only"
+        },
+        {
+          "label": "Surge rating",
+          "value": "1080 joules"
+        },
+        {
+          "label": "Display",
+          "value": "Tilted display at 160 degrees"
+        },
+        {
+          "label": "Weight",
+          "value": "30.86 pounds"
+        },
+        {
+          "label": "Size",
+          "value": "16.06 x 4.13 x 11.45 inches"
+        }
+      ],
+      "description": "The BGM1500B is the APC aimed squarely at a gaming desk, and it names a sine wave, AVR and a PS5 or Xbox Series X among its targets. It gives 900 watts from 1500VA, a power factor of 0.6, which is 100 watts under the CyberPower pair, and six of its ten outlets are on battery. A display tilted at 160 degrees shows runtime, load and power health at a glance, and twelve RGB colours sync with a setup.\n\nIts surge rating is 1080 joules, a figure none of the CyberPower units prints, and the unit is the heaviest in the guide at 30.86 pounds and 16 inches long. It will not fit under every desk. A sine wave with AVR is the right pairing for a modern supply on a poor circuit, and in that respect it matches the CP1500PFCLCD while giving up 100 watts.\n\nIf you own a tower and a console and want both on battery with a legible display, this is the unit. It does not state a runtime with a load, so how long it holds is a matter of your own draw. A rig that peaks above 700 watts should take the CP1500PFCLCD for its margin, and a reader who dislikes RGB will pay for it and never use it.",
+      "bestFor": "A desk with a tower and a console that wants a clear display and a stated sine wave with AVR.",
+      "pros": [
+        "States a sine wave and AVR together, the right pairing for a modern PC",
+        "A tilted display shows runtime, load and power health while you play",
+        "1080 joules of surge protection is printed, which rivals leave out",
+        "Six battery backed outlets carry a tower, a console and a router"
+      ],
+      "cons": [
+        "900 watts is 100 under the CyberPower pair, so there is less headroom",
+        "At 30.86 pounds and 16 inches it is the heaviest and longest here"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0C4R5JK74?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31hIcSpQaAL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D5QSYK69",
+      "badge": "Best compact unit with a lithium cell",
+      "name": "GOLDENMATE 1000VA/800W Lithium UPS, Pure Sine Wave",
+      "specs": [
+        "1000VA / 800W pure sine wave",
+        "230Wh LiFePO4 battery",
+        "8 outlets, all on battery",
+        "Over 5000 cycles stated",
+        "12.3 pounds"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "1000VA / 800W"
+        },
+        {
+          "label": "Waveform",
+          "value": "Pure sine wave"
+        },
+        {
+          "label": "Battery",
+          "value": "230Wh lithium iron phosphate"
+        },
+        {
+          "label": "Battery life",
+          "value": "Over 10 years, over 5000 cycles stated"
+        },
+        {
+          "label": "Outlets",
+          "value": "8, all with battery backup"
+        },
+        {
+          "label": "Input range",
+          "value": "90 to 140V AC"
+        },
+        {
+          "label": "Weight",
+          "value": "12.3 pounds"
+        },
+        {
+          "label": "Display",
+          "value": "Color LCD"
+        }
+      ],
+      "description": "The GOLDENMATE is the answer to a rig that cannot afford 25 pounds of lead beside the desk. It is 12.3 pounds with a 230Wh lithium iron phosphate pack and 800 watts from 1000VA, a power factor of 0.8 that is the best of any unit in the guide, and it states a pure sine wave. Every one of its eight outlets is battery backed, so none is a decoy.\n\nThe pack is rated for more than 5000 cycles and a life beyond ten years, which turns the usual three year battery cycle into a one time purchase. The trade is the watts: 800 is 200 under the CP1500PFCLCD, so a rig with a high end graphics card has half the headroom of the leader. It names no AVR and describes only that it corrects high and low voltage, and its input window is 90 to 140V AC.\n\nA mid range build with a card that draws a few hundred watts fits comfortably, and the lithium cell means the unit outlives three lead acid ones. The pack is not a user replaceable cell from a common format, so a failure is a whole unit. It does not suit a monster rig with a flagship card, and a reader who wants a swappable lead acid battery should read the BX1500M entry.",
+      "bestFor": "A mid range gaming PC on a shelf where a light unit with a battery that lasts a decade matters more than peak watts.",
+      "pros": [
+        "800 watts from a 12.3 pound box, a better ratio than lead acid managers",
+        "Lithium pack rated for 5000 cycles outlives several lead acid cells",
+        "All eight outlets are battery backed, so no socket is a decoy",
+        "Pure sine output suits an active PFC supply without a stepped wave"
+      ],
+      "cons": [
+        "800 watts leaves half the headroom of the leader for a flagship card",
+        "Not a common user swappable cell, so a failure replaces the whole unit"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0D5QSYK69?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41lBJ4oYPfL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B06VY6FXMM",
+      "badge": "Best battery you can swap",
+      "name": "APC BX1500M 1500VA/900W UPS, AVR, Replaceable Battery",
+      "specs": [
+        "1500VA / 900W",
+        "AVR voltage correction",
+        "10 outlets: 5 on battery",
+        "68 minutes at 100W stated",
+        "Active PFC compatible"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "1500VA / 900W"
+        },
+        {
+          "label": "Voltage correction",
+          "value": "AVR to a stable 120V"
+        },
+        {
+          "label": "Outlets",
+          "value": "10: 5 battery backed, 5 surge only"
+        },
+        {
+          "label": "Runtime",
+          "value": "Up to 68 minutes at a 100W load"
+        },
+        {
+          "label": "Surge rating",
+          "value": "789 joules"
+        },
+        {
+          "label": "Battery",
+          "value": "User replaceable, APCRBC124"
+        },
+        {
+          "label": "Weight",
+          "value": "24.25 pounds"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years hardware, 1 year battery"
+        }
+      ],
+      "description": "The BX1500M is the unit for a rig owner who expects to keep the box for years, because it takes a swappable APCRBC124 battery and is Energy Star certified. It says active PFC compatible and does not name the waveform that makes it so, which is a claim to check and not to trust. It delivers 900 watts at a ratio of 0.6, and it corrects the supply with AVR.\n\nThe one stated runtime, up to 68 minutes at a 100 watt load, is a number worth reading carefully. A gaming rig at load draws several times that, so the real figure is a fraction, and the 68 is the best case for an idle system. Five of ten outlets are battery backed and coax and Ethernet data line protection are built in, which is useful if the PC is wired.\n\nThe warranty splits: three years on the hardware and one on the battery, against the three year cover on the CyberPower cells. It weighs 24.25 pounds. If your power supply is active PFC and fussy, the unstated waveform is a risk the CP1500PFCLCD does not carry, and a buyer with a flagship card should size up. A rig owner who values a replaceable cell and AVR above waveform certainty will be happy.",
+      "bestFor": "A mid to high rig where a replaceable battery and AVR matter and the power supply is not fussy about the waveform.",
+      "pros": [
+        "A swappable APCRBC124 battery lets the unit outlive its first cell",
+        "AVR trims and boosts the supply to 120V without using the battery",
+        "Coax and Ethernet data line protection are built in beside the outlets",
+        "States 68 minutes at 100 watts, a runtime that carries its load"
+      ],
+      "cons": [
+        "Says active PFC compatible but never names the waveform it outputs",
+        "Battery warranty is one year against three on the hardware itself"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B06VY6FXMM?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31p-5+FvTgL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BCMLLSHL",
+      "badge": "Cheapest 900 watts, with a catch",
+      "name": "CyberPower CP1500AVRLCD3 1500VA/900W AVR UPS, 12 Outlets",
+      "specs": [
+        "1500VA / 900W",
+        "AVR voltage correction",
+        "Simulated sine wave",
+        "12 outlets: 6 on battery",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "1500VA / 900W"
+        },
+        {
+          "label": "Voltage correction",
+          "value": "AVR"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "12: 6 battery backed, 6 surge only"
+        },
+        {
+          "label": "USB charging",
+          "value": "1 Type-A and 1 Type-C"
+        },
+        {
+          "label": "Cord",
+          "value": "6 ft plug"
+        },
+        {
+          "label": "Weight",
+          "value": "23.8 pounds"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, including the battery"
+        }
+      ],
+      "description": "The CP1500AVRLCD3 is the plainest way to 900 watts with correction in this guide, and it states in its own bullets that the output is a simulated sine wave. That is the catch for a gaming rig: a stepped wave is the usual cause of a PC that refuses to transfer to battery, or that hums, when its power supply is active PFC. It names AVR, 12 outlets with 6 on battery, a Type-A and a Type-C USB port and a six foot cord.\n\nWatts are 900 from 1500VA, so it sits 100 under the leader, and it weighs 23.8 pounds, the lightest of the 1500VA units here. The color LCD shows load and battery state. For a rig with a conventional power supply, or a console and a monitor, it is a perfectly good unit, and the three year warranty includes the battery.\n\nI would not trust it with a modern high efficiency power supply without first checking that supply's label, because the failure it risks is the one that defeats a backup. Against the BGM1500B it has no sine wave and no joule rating. The PFC sine wave model costs more and removes the doubt, so a rig owner who is unsure should spend the difference. A flagship rig should skip this one entirely.",
+      "bestFor": "A rig with a conventional power supply, or a console and monitor, where 900 watts with AVR is the goal.",
+      "pros": [
+        "900 real watts with AVR is the cheapest route to this much capacity",
+        "Twelve outlets and a Type-C port cover a tower and its chargers",
+        "Three year warranty includes the battery as well as the unit",
+        "The color LCD shows load and battery state while you play"
+      ],
+      "cons": [
+        "Simulated sine wave risks a transfer fault on an active PFC supply",
+        "No surge joule rating is printed, so the surge side is unquantified"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0BCMLLSHL?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41DQroZLfSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Watts against a graphics card spike",
+      "explanation": "The watt figure is the limit and a graphics card does not draw evenly. The CyberPower CP1500PFCLCD and GX150C2-E give 1000 watts, the APC BGM1500B, the BX1500M and the CP1500AVRLCD3 give 900, and the GOLDENMATE gives 800. An illustrative 600 watt rig sits at 60 percent of the 1000 watt units and 75 percent of the 800, which is why the larger figures absorb a spike better. Size so that the steady draw is well under the rating, not at it. Do the same sum for the monitors and the router, and the 1000 watt units leave far more reserve than the 800 and 900 watt ones. The GOLDENMATE's 800 watts is fine for a card that draws a few hundred, and a poor fit for one that approaches the 800 on its own."
+    },
+    {
+      "criterion": "Why volt-amps flatter",
+      "explanation": "Volt-amps is the apparent power, and the ratio to watts is the power factor. The CP1500PFCLCD prints 1500VA and delivers 1000W, a ratio near 0.67, while the BGM1500B, BX1500M and CP1500AVRLCD3 print 1500VA and deliver 900W, a ratio of 0.6. The GOLDENMATE reaches 0.8 from 1000VA. A shopper who compares the 1500 across brands overlooks a hundred watts of real difference, which is a lot for a rig. The GOLDENMATE's 0.8 shows how far a modern design can push the ratio."
+    },
+    {
+      "criterion": "A sine wave for an active PFC supply",
+      "explanation": "Most modern gaming power supplies use active power factor correction, and a stepped wave can make one refuse the transfer or hum on battery. The CP1500PFCLCD, GX150C2-E, BGM1500B and GOLDENMATE name a sine wave, the CP1500AVRLCD3 says simulated, and the BX1500M says active PFC compatible without naming the wave. Our pure sine wave guide covers the mechanism, so here it is a filter, not a feature. The practical symptom is a PC that shuts down the instant the wall power drops, which is the opposite of what the unit was bought for. If you cannot tell whether your supply is active PFC, assume it is and buy the sine wave."
+    },
+    {
+      "criterion": "Correction against a standby design",
+      "explanation": "The CP1500PFCLCD, BGM1500B, BX1500M and CP1500AVRLCD3 name AVR, so a sagging supply is corrected without the battery. The GX150C2-E calls itself standby and the GOLDENMATE names no topology, so both may drop to battery on a dip. On a house with a steady supply it hardly matters, and on one where the lights dim every evening, a standby unit spends a battery cycle each time and ages early. The BGM1500B and the CP1500PFCLCD are the two that name both AVR and a sine wave, which is why they head the order, and the BX1500M comes close with AVR and an unnamed wave."
+    },
+    {
+      "criterion": "Battery type and the cost of year four",
+      "explanation": "A sealed lead acid cell lasts about three to five years, so the battery is the real running cost. The BX1500M takes a swappable APCRBC124, the CyberPower units cover the cell for three years inside the warranty, and the GOLDENMATE's lithium pack is rated over 5000 cycles. A heavy rig ages a battery faster because every outage draws a large current, so plan the replacement as part of the price. A lithium pack avoids the problem for a decade, and a lead acid cell does not, so the GOLDENMATE's higher price per watt is partly a prepaid battery."
+    },
+    {
+      "criterion": "Battery backed outlets and weight",
+      "explanation": "Half the sockets are usually surge only, so count the backed ones: 7 of 13 on the GX150C2-E, 6 of 10 on the BGM1500B, 6 of 12 on the CP1500PFCLCD and CP1500AVRLCD3, 5 of 10 on the BX1500M and all 8 on the GOLDENMATE. Weight matters too: 30.86 pounds on the BGM1500B is a floor unit, and 12.3 on the GOLDENMATE is a shelf one. Put the tower and primary monitor on the backed side. The heaviest unit is also the longest, 16.06 inches on the BGM1500B, so measure the space beside the desk before you commit to a floor unit."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Watts, then headroom",
+      "description": "Each unit was ranked on its real watt figure, with the power factor worked out from watts over volt-amps. We then asked how much room a graphics card spike leaves, which is why the 1000 watt pair lead the 800 watt lithium unit. The CP1500PFCLCD's ratio of about 0.67 against the 0.6 of the 900 watt units also counted for it."
+    },
+    {
+      "title": "Waveform in the unit's own words",
+      "description": "We read each unit's text for the waveform. The CP1500AVRLCD3 says simulated outright, the BX1500M says compatible without naming it, and four name a sine wave. A stated sine wave outranked a vague claim, and the mechanism is left to the pure sine wave guide. The GX150C2-E said sine wave and standby together, and we credited the first and recorded the second as a gap."
+    },
+    {
+      "title": "Runtime only with a load",
+      "description": "Only the BX1500M gives a runtime with a load, 68 minutes at 100 watts, and a gaming rig draws many times that. We did not credit minute figures with no load, and told readers to work from their own watts. Where a unit gave a runtime in minutes, we asked what a rig would do to that figure and told you the answer."
+    },
+    {
+      "title": "What the Performance Score is",
+      "description": "Our Performance Score here is a ranking of watts, waveform and ownership cost, each read from what the maker prints. A unit with great lighting and a stepped wave does not outrank a plain one with a clean sine, because the first fails the job it was bought for."
+    },
+    {
+      "title": "What the cluster owns",
+      "description": "The waveform, the replaceable battery and USB monitoring are argued in our pure sine wave, replaceable battery and NAS guides, and we cite each in a clause. This page owns the watt arithmetic against a graphics card, plus the gaming specific questions of weight and sockets. We left motor and inrush questions to the sump pump guide, since a PC has no inductive load."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from your rig's watts",
+      "intro": "Add the tower, the monitors and the router, then leave headroom for a graphics card spike.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A full tower with a flagship card",
+            "1000 watts and a sine wave",
+            "CyberPower CP1500PFCLCD PFC Sinewave UPS"
+          ],
+          [
+            "A steady supply and many accessories",
+            "Seven battery backed outlets",
+            "CyberPower GX150C2-E Gaming UPS"
+          ],
+          [
+            "A mid range build on a shelf",
+            "800 watts and a light lithium unit",
+            "GOLDENMATE 1000VA/800W Lithium UPS"
+          ],
+          [
+            "A tower and a console together",
+            "A display and a stated sine wave",
+            "APC BGM1500B-US Gaming UPS"
+          ]
+        ]
+      },
+      "note": "A rig that peaks near the rating will shut off in the outage it was bought for."
+    },
+    {
+      "subheading": "Match the unit to the complaint",
+      "intro": "Four common gaming problems each point to a different pick.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The PC refuses to transfer to battery",
+            "A stepped wave on an active PFC supply",
+            "CyberPower CP1500PFCLCD PFC Sinewave UPS"
+          ],
+          [
+            "The UPS clicks to battery on dips",
+            "A standby design with no AVR",
+            "APC BX1500M 1500VA/900W UPS"
+          ],
+          [
+            "The battery died in year four",
+            "A sealed cell nobody replaced",
+            "APC BX1500M 1500VA/900W UPS"
+          ],
+          [
+            "The unit is too heavy for the desk area",
+            "Lead acid weight in a big box",
+            "GOLDENMATE 1000VA/800W Lithium UPS"
+          ]
+        ]
+      },
+      "note": "The BX1500M answers two of the four, but it leaves the waveform question open."
+    },
+    {
+      "subheading": "Lead acid against lithium",
+      "intro": "The battery is the part that ages, and the two chemistries age differently.",
+      "cards": [
+        {
+          "label": "Lithium",
+          "text": "The GOLDENMATE's 230Wh pack is rated over 5000 cycles and ten years, at 12.3 pounds against about 24 for the lead acid units."
+        },
+        {
+          "label": "Sealed lead acid",
+          "text": "The CyberPower units cover the cell for three years, after which the replacement is yours."
+        },
+        {
+          "label": "Swappable lead acid",
+          "text": "The APC BX1500M takes an APCRBC124 you can fit yourself, so the unit outlives its first battery."
+        },
+        {
+          "label": "Weight",
+          "text": "The APC BGM1500B at 30.86 pounds is the heaviest, so plan its place on the floor before you buy."
+        }
+      ]
+    },
+    {
+      "subheading": "Sine wave and correction in one table",
+      "intro": "Two features decide whether a modern rig is safe, and each unit offers a different mix.",
+      "table": {
+        "headers": [
+          "Pick",
+          "Waveform and correction as stated",
+          "What it means for you"
+        ],
+        "rows": [
+          [
+            "CyberPower CP1500PFCLCD PFC Sinewave UPS",
+            "Sine wave and AVR",
+            "Both boxes ticked"
+          ],
+          [
+            "APC BGM1500B-US Gaming UPS",
+            "Sine wave and AVR",
+            "Both ticked at 900 watts"
+          ],
+          [
+            "CyberPower GX150C2-E Gaming UPS",
+            "Sine wave, standby",
+            "Right wave, no correction"
+          ],
+          [
+            "CyberPower CP1500AVRLCD3 AVR UPS",
+            "Simulated sine, AVR",
+            "Correction, wrong wave for a fussy supply"
+          ]
+        ]
+      },
+      "note": "Of the six, only two state both a sine wave and AVR."
+    },
+    {
+      "subheading": "What you give up going smaller or cheaper",
+      "intro": "The cheaper and lighter picks each drop something specific.",
+      "cards": [
+        {
+          "label": "The GOLDENMATE's watts",
+          "text": "At 800 watts the GOLDENMATE has two hundred fewer than the leader, so a flagship card leaves it little headroom."
+        },
+        {
+          "label": "The CP1500AVRLCD3's wave",
+          "text": "The CyberPower CP1500AVRLCD3 gives 900 watts and AVR for less, and pays with a simulated sine wave."
+        },
+        {
+          "label": "The GX150C2-E's topology",
+          "text": "The CyberPower GX150C2-E offers the most backed sockets and gives up AVR, so it suits a steady supply only."
+        },
+        {
+          "label": "The BX1500M's silence",
+          "text": "The APC BX1500M names active PFC compatibility and never the waveform, so you must check your own supply."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "1500VA / 1000W",
+      "meaning": "The CP1500PFCLCD's two ratings. The 1000 watts is the limit, and the ratio of about 0.67 is the best among the 1500VA units here.",
+      "watchFor": "A box that prints only the volt-amp figure, which hides a hundred watts of difference between units."
+    },
+    {
+      "spec": "PFC sine wave",
+      "meaning": "The CP1500PFCLCD's output is meant for active PFC power supplies, which most gaming rigs use. A stepped wave can upset them.",
+      "watchFor": "A waveform left unnamed, which usually means stepped."
+    },
+    {
+      "spec": "AVR",
+      "meaning": "Automatic voltage regulation on the BGM1500B, BX1500M, CP1500PFCLCD and CP1500AVRLCD3 corrects a sag without using the battery.",
+      "watchFor": "Standby units that print no correction, such as the GX150C2-E."
+    },
+    {
+      "spec": "Active PFC compatible",
+      "meaning": "The BX1500M's claim that it works with a modern power supply. It does not name the waveform that makes it so.",
+      "watchFor": "A compatibility claim with no waveform beside it."
+    },
+    {
+      "spec": "68 minutes at 100W",
+      "meaning": "The BX1500M's stated runtime with a load. A gaming rig draws several times 100 watts, so the real figure is a small fraction.",
+      "watchFor": "A runtime printed with no load."
+    },
+    {
+      "spec": "230Wh LiFePO4",
+      "meaning": "The GOLDENMATE's lithium iron phosphate pack, rated for over 5000 cycles. Wh sets how long it can hold a given load.",
+      "watchFor": "A cycle count quoted with no depth of discharge."
+    },
+    {
+      "spec": "1080 joules",
+      "meaning": "The BGM1500B's surge rating, a lifetime energy budget. Most UPS units here print none, so the surge side is unquantified.",
+      "watchFor": "A joule rating with no clamping voltage beside it."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Run a battery self test",
+      "interval": "Every 3 months",
+      "why": "The CP1500PFCLCD's LCD reports battery state, and a quarterly test finds a weak cell before an outage does."
+    },
+    {
+      "task": "Order the replacement cell",
+      "interval": "At year 3",
+      "why": "The BX1500M takes an APCRBC124, and ordering ahead avoids a gap with a dead unit under a valuable rig."
+    },
+    {
+      "task": "Re-add your draw",
+      "interval": "After a GPU upgrade",
+      "why": "A new graphics card changes the load, and a rig that fit the GOLDENMATE's 800 watts may not any more."
+    },
+    {
+      "task": "Check the outlet side",
+      "interval": "When you rearrange the desk",
+      "why": "Half the GX150C2-E's sockets are surge only, and a tower moved to the wrong side loses power with the wall."
+    },
+    {
+      "task": "Dust the vents",
+      "interval": "Each spring",
+      "why": "The BGM1500B is 30.86 pounds and runs warm under a heavy load, and clogged vents shorten the life of the cell."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many watts does a gaming PC need from a UPS?",
+      "a": "Add the steady draw of the tower, monitors and router, then leave headroom for a graphics card spike. A rig well under 600 watts fits the 800 and 900 watt units, while a flagship build wants the 1000 watts of the CP1500PFCLCD or the GX150C2-E. Size on watts and ignore volt-amps. A second monitor or a capture card adds to the draw, so redo the sum when the desk changes."
+    },
+    {
+      "q": "Does my gaming PC need a pure sine wave UPS?",
+      "a": "If its power supply is active PFC, which most modern ones are, a sine wave is the safe choice. A simulated wave like the CP1500AVRLCD3's can make a PC refuse to transfer. Check your power supply's label, and read our pure sine wave guide for the mechanism."
+    },
+    {
+      "q": "How long will a UPS run my rig?",
+      "a": "Not long. The BX1500M states 68 minutes at a 100 watt load, and a gaming rig draws many times that, so the real figure is a few minutes. The aim is a clean shutdown and not a gaming session, so work out your own draw and treat the stated minutes as the best case."
+    },
+    {
+      "q": "Is a lithium UPS worth it for a gaming PC?",
+      "a": "For a mid range rig, yes. The GOLDENMATE's pack is rated over 5000 cycles and weighs far less than lead acid, but it gives 800 watts and not 1000. For a flagship rig the extra watts matter more, so the CP1500PFCLCD wins despite the heavier cell."
+    },
+    {
+      "q": "Do I need AVR?",
+      "a": "If your lights dim or flicker, yes. A standby unit such as the GX150C2-E drops to battery on every dip and wears its cell early, where the CP1500PFCLCD corrects the supply first. On a steady supply the correction hardly matters, and the extra outlets of the GX150C2-E may be worth more."
+    },
+    {
+      "q": "Can I plug a laser printer into the battery side?",
+      "a": "Avoid it. A laser printer pulls a large current when its fuser warms, and that can flatten a unit that is already carrying a rig. Put the printer on a surge only outlet, and keep the battery side for the tower, the monitor and the router, which are the things that hurt to lose."
+    },
+    {
+      "q": "Why not simply buy the biggest UPS on the shelf?",
+      "a": "Size costs weight, money and a heavier battery to replace. The BGM1500B at 30.86 pounds and 16 inches is a floor unit that many desks cannot hold, and a mid range rig gets no benefit from its 900 watts over the GOLDENMATE's 800. Buy the watts your rig needs plus headroom, and no more."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Stations for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    },
+    {
+      "title": "Best KVM Switches for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best UPS Battery Backup With Pure Sine Wave Output",
+      "href": "/guide/best-ups-battery-backup-with-pure-sine-wave-output"
+    },
+    {
+      "title": "Best UPS Battery Backup for a NAS",
+      "href": "/guide/best-ups-battery-backup-for-nas"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31DYxDN0bTL._SL500_.jpg"
+}

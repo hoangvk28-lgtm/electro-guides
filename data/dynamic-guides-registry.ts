@@ -113,6 +113,16 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-motion-sensor-under-20": () => import("./guides/best-motion-sensor-under-20"),
   "best-motion-sensor-under-30": () => import("./guides/best-motion-sensor-under-30"),
   "best-motion-sensor-under-50": () => import("./guides/best-motion-sensor-under-50"),
+  "best-ups-battery-backup-for-home-office": () => import("./guides/best-ups-battery-backup-for-home-office"),
+  "best-ups-battery-backup-for-home-office-under-100": () => import("./guides/best-ups-battery-backup-for-home-office-under-100"),
+  "best-ups-battery-backup-for-home-office-under-50": () => import("./guides/best-ups-battery-backup-for-home-office-under-50"),
+  "best-ups-battery-backup-for-nas": () => import("./guides/best-ups-battery-backup-for-nas"),
+  "best-ups-battery-backup-for-sump-pumps": () => import("./guides/best-ups-battery-backup-for-sump-pumps"),
+  "best-ups-battery-backup-for-wifi-router-and-modem": () => import("./guides/best-ups-battery-backup-for-wifi-router-and-modem"),
+  "best-ups-battery-backup-for-wifi-router-and-modem-under-100": () => import("./guides/best-ups-battery-backup-for-wifi-router-and-modem-under-100"),
+  "best-ups-battery-backup-for-wifi-router-and-modem-under-50": () => import("./guides/best-ups-battery-backup-for-wifi-router-and-modem-under-50"),
+  "best-ups-battery-backup-with-pure-sine-wave-output": () => import("./guides/best-ups-battery-backup-with-pure-sine-wave-output"),
+  "best-ups-battery-backup-with-replaceable-batteries": () => import("./guides/best-ups-battery-backup-with-replaceable-batteries"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);
