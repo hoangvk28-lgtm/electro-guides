@@ -1,0 +1,737 @@
+{
+  "guideSlug": "best-motion-sensor-that-runs-on-batteries-for-a-year",
+  "categorySlug": "smart-home",
+  "mainKeyword": "motion sensor that runs on batteries for a year",
+  "guideTitle": "Best Motion Sensors That Run on Batteries for a Year (2026)",
+  "metaTitle": "Best Motion Sensors for a Year on Batteries",
+  "metaDescription": "Six battery motion sensors compared on the runtime they state and what that figure assumes, from five year Zigbee claims to a four month Bluetooth one.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A motion sensor that needs new batteries every few months is a chore dressed up as a convenience. The whole appeal of a wireless sensor is that you stick it on a wall and forget it, and a runtime of a year or more is the figure that makes that true. It is also the figure most often quoted without the conditions that produced it, which makes it the number to read most carefully.",
+    "Battery life in years is almost always a calculation. It takes the capacity of a small cell, divides by the current the sensor draws while asleep and while reporting, and assumes a certain number of triggers a day. Change the number of triggers and the answer moves. A sensor in a quiet spare room can hit its quoted life, and the same sensor in a busy hallway can fall well short, which is why the report rate behind a claim matters more than the claim.",
+    "The protocol sets the scale. Zigbee sleeps between reports and quotes years. Bluetooth and WiFi keep more of the radio alive and quote months. Radar draws more than infrared and usually needs bigger cells. This page ranks six sensors on the runtime they state and the assumptions they print alongside it, and it says plainly where a figure arrives with no conditions at all."
+  ],
+  "expertTake": "Read the condition behind every battery figure, because the number alone means almost nothing. A stated trigger count, a named report interval or a rated current is worth more than a bigger headline. Then match the protocol to the expectation: Zigbee for years, Bluetooth or WiFi for months. Ignore any battery life that arrives with no conditions, and plan on half of it for a busy hallway.",
+  "products": [
+    {
+      "asin": "B09QKVMMTB",
+      "badge": "Best stated runtime",
+      "name": "Aqara Zigbee 3.0 Motion Sensor P1, 1 Pack, 5 Year Battery",
+      "specs": [
+        "Zigbee 3.0, Aqara hub required",
+        "5 year battery stated",
+        "Timeout 1 to 200 seconds",
+        "150 to 170 degrees",
+        "Holds in low temperatures"
+      ],
+      "specList": [
+        {
+          "label": "Protocol",
+          "value": "Zigbee 3.0, Aqara hub only"
+        },
+        {
+          "label": "Battery",
+          "value": "Up to 5 years, stated to hold in low temperatures and with fast timeouts"
+        },
+        {
+          "label": "Timeout",
+          "value": "1 to 200 seconds, set in the app"
+        },
+        {
+          "label": "Detection",
+          "value": "PIR, 150 to 170 degree angle"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Aqara Home, HomeKit, Alexa, IFTTT, Home Assistant"
+        },
+        {
+          "label": "Report rate behind the figure",
+          "value": "Not stated"
+        },
+        {
+          "label": "Third party hubs",
+          "value": "Zigbee2MQTT and USB dongles not officially supported"
+        },
+        {
+          "label": "Weight",
+          "value": "0.13 pounds"
+        }
+      ],
+      "description": "Aqara's P1 states the longest battery life of any sensor on this page, up to five years, and it is also the figure with the least explanation. The maker adds that the runtime holds in low temperatures and with fast timeouts, which is a stronger claim than most. What it does not print is the number of triggers a day or the report interval that produced five years.\n\nAn adjustable timeout of 1 to 200 seconds is the lever that matters. A short timeout means the sensor reports more often and spends more of the cell, so the five year figure is best read as the quiet case. The detection angle of 150 to 170 degrees covers most of a room, and the cell is a coin type that the maker does not name.\n\nIt needs an Aqara Zigbee 3.0 hub and is stated as not working with other Zigbee hubs, so the real cost includes the hub. In a quiet spare room I would expect it to approach the claim, and in a busy hallway I would plan for less. For an Aqara household that wants the longest quoted life and a tunable timeout, it is the strongest buy.",
+      "bestFor": "An Aqara household that wants the longest stated runtime in quiet rooms and a tunable timeout.",
+      "pros": [
+        "States up to five years, the longest runtime on this page",
+        "Says the battery holds in low temperatures and at fast timeouts",
+        "A timeout from 1 to 200 seconds lets you trade response for battery",
+        "A 150 to 170 degree angle covers most of a room from a corner"
+      ],
+      "cons": [
+        "No trigger count or report interval is printed behind the five years",
+        "Works only with an Aqara Zigbee 3.0 hub, not other Zigbee hubs",
+        "A busy hallway will fall well short of the headline figure"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B09QKVMMTB?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31dT2GcN1nL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C1GB4DVR",
+      "badge": "Best named cell",
+      "name": "SONOFF SNZB-03P Zigbee Motion Sensor, 3-Year Battery",
+      "specs": [
+        "CR2477, over 3 years",
+        "Zigbee 3.0, hub required",
+        "5 second shortest interval",
+        "Local scenes without WiFi",
+        "Battery included"
+      ],
+      "specList": [
+        {
+          "label": "Battery",
+          "value": "CR2477 coin cell, over 3 years, included"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee 3.0, hub required"
+        },
+        {
+          "label": "Shortest interval",
+          "value": "5 seconds"
+        },
+        {
+          "label": "Hubs named",
+          "value": "NSPanel Pro, iHost, ZB Bridge Pro, ZBDongle-E, Echo Plus 2nd gen"
+        },
+        {
+          "label": "Local operation",
+          "value": "Zigbee scenes work if WiFi fails"
+        },
+        {
+          "label": "Report rate behind the figure",
+          "value": "Not stated"
+        },
+        {
+          "label": "Detection range and angle",
+          "value": "Not published"
+        },
+        {
+          "label": "Weight",
+          "value": "0.12 pounds"
+        }
+      ],
+      "description": "SONOFF's SNZB-03P names its cell, a CR2477, and states over three years, which is the clearest pairing of cell and claim on the page. A CR2477 is a large coin cell with more capacity than the common CR2450, and that is the physical reason the three year figure is believable. The cell is included.\n\nThe shortest interval is stated as 5 seconds, which is the other half of the story: the sensor can report that often, and each report costs charge. If the sensor fires a few times a day, three years is plausible, and if it fires hundreds of times, it is not. No trigger count is printed.\n\nIt joins any Zigbee 3.0 hub, with the NSPanel Pro, iHost, ZB Bridge Pro, ZBDongle-E and Echo Plus listed, and its scenes keep running if WiFi fails. No range or angle is published. A coin cell is harder to find in a drawer than an AA, which is the practical cost of its long life. For an unattended spare room or garage corner, it is the sensible pick.",
+      "bestFor": "A quiet corner or spare room on any Zigbee 3.0 hub where a three year coin cell is welcome.",
+      "pros": [
+        "Names a CR2477 cell and a three year life, a believable pairing",
+        "The cell is included, so the first three years cost nothing",
+        "Joins any Zigbee 3.0 hub, with five named, so lock in is low",
+        "Zigbee scenes run locally, so automations survive a WiFi outage"
+      ],
+      "cons": [
+        "No trigger count or report rate is printed behind the three years",
+        "No detection range or angle is published, so placement is a guess",
+        "A CR2477 coin cell is harder to find in a drawer than an AA"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0C1GB4DVR?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31KTql0wd1L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BYH66C3S",
+      "badge": "Best stated condition",
+      "name": "TP-Link Tapo T100 Motion Sensor, Tapo Hub H100 Required",
+      "specs": [
+        "CR2450, up to 2 years",
+        "Under 100 detections a day",
+        "PIR, 120 degrees, 23 ft",
+        "Sub-1G low power link",
+        "Magnetic or 3M adhesive"
+      ],
+      "specList": [
+        {
+          "label": "Battery",
+          "value": "1 x CR2450, up to 2 years, assuming fewer than 100 detections a day"
+        },
+        {
+          "label": "Protocol",
+          "value": "Sub-1G low power wireless to a Tapo Hub H100"
+        },
+        {
+          "label": "Hub",
+          "value": "H100 sold separately, connects up to 64 sensors, needs secured 2.4GHz WiFi"
+        },
+        {
+          "label": "Detection",
+          "value": "PIR, 120 degree angle, up to 23 feet, with 3, 5 or 7 m settings"
+        },
+        {
+          "label": "Why it lasts",
+          "value": "The maker says the sub-1G link extends battery life against WiFi"
+        },
+        {
+          "label": "Mounting",
+          "value": "3M adhesive or magnetic base"
+        },
+        {
+          "label": "Weight",
+          "value": "0.07 pounds"
+        },
+        {
+          "label": "Report rate behind the figure",
+          "value": "Fewer than 100 detections a day"
+        }
+      ],
+      "description": "Tapo is the only sensor here that prints the condition behind its battery life, and that makes it the most trustworthy figure on the page even though it is shorter than the headline claims. A single CR2450 lasts up to two years, assuming that motion is detected fewer than 100 times a day. That is a number you can compare with your own hallway.\n\nIt also says why the life is long: a sub-1G low power wireless link between the sensor and the hub, which the maker says extends battery life and widens coverage compared with WiFi. A busy landing may well exceed 100 detections a day, and then you should plan for less than two years. A quiet room will do better.\n\nThe hub is the cost, a Tapo Hub H100 that is sold separately, connects up to 64 sensors and needs secured 2.4GHz WiFi. Range settings of 3, 5 and 7 metres let you cut the field, and a shorter field also means fewer false triggers and a longer cell. For a reader who values an honest figure over a big one, this is the pick.",
+      "bestFor": "A reader who wants a runtime they can check against their own trigger count.",
+      "pros": [
+        "Prints the condition behind its figure, under 100 detections a day",
+        "A sub-1G link is stated to extend life and coverage against WiFi",
+        "Range settings of 3, 5 and 7 metres cut false triggers and battery drain",
+        "Magnetic and adhesive mounting needs no tools or screws"
+      ],
+      "cons": [
+        "Two years is shorter than the five and three year claims on this page",
+        "Needs the separate Tapo Hub H100 and secured 2.4GHz WiFi",
+        "A busy hallway may exceed 100 detections a day and shorten the life"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0BYH66C3S?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21aWN+L3SCL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HHFWFCHP",
+      "badge": "Best radar battery claim",
+      "name": "Besisglas MS01 Zigbee 24GHz Radar Motion Sensor, 2 AAA, 4 Pack",
+      "specs": [
+        "24GHz radar, 6 m motion",
+        "2 AAA, over 2 years rated",
+        "About 38 microamps average",
+        "100 degrees, 90 vertical",
+        "Fixed 30 second delay"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "24GHz radar, motion to 6 m, micro movement to 4 m"
+        },
+        {
+          "label": "Angle",
+          "value": "100 degrees horizontal, 90 degrees vertical"
+        },
+        {
+          "label": "Battery",
+          "value": "2 AAA, rated over 2 years under specified conditions"
+        },
+        {
+          "label": "Current",
+          "value": "Average operating current of about 38 microamps"
+        },
+        {
+          "label": "Delay",
+          "value": "Fixed 30 second clearance delay, not adjustable"
+        },
+        {
+          "label": "Protocol",
+          "value": "Zigbee IAS Zone reporting, tested with Zigbee2MQTT, hub required"
+        },
+        {
+          "label": "Limit",
+          "value": "Continuous detection of motionless people not guaranteed"
+        },
+        {
+          "label": "Quantity",
+          "value": "4 sensors in the pack"
+        }
+      ],
+      "description": "Besisglas does something rare for a radar sensor: it prints the current it draws, about 38 microamps on average, alongside a rated life of over two years on two AAA cells. That is the physics behind a battery claim written down, and it makes the figure checkable. It is also a radar that runs on batteries at all, which most radars cannot.\n\nThe maker is candid about the limits. Sensitivity, range and the 30 second clearance delay cannot be adjusted, and continuous detection of a completely motionless person is not guaranteed. That makes it a motion sensor with a radar element and not a true presence sensor, which is an important distinction for a buyer expecting radar to hold a still reader. It detects motion to 6 metres and subtle movement to 4 metres, across 100 degrees by 90.\n\nIt reports through standard Zigbee IAS Zone and was tested with Zigbee2MQTT, with platforms that may label it a motion sensor. A pack of four is useful for a house. For a household that wants low maintenance radar and accepts a fixed delay, it is interesting, and for one that wants adjustable presence, the Aqara sensors are better.",
+      "bestFor": "A Zigbee2MQTT household that wants radar on AAA cells and can live with a fixed 30 second delay.",
+      "pros": [
+        "Prints about 38 microamps average current, which makes the battery claim checkable",
+        "Radar on two AAA cells rated over two years is unusual at this class",
+        "Prints a 100 by 90 degree angle and a 6 m range, so a room can be planned",
+        "A pack of four covers several rooms at a lower cost per sensor"
+      ],
+      "cons": [
+        "Sensitivity, range and the 30 second delay cannot be adjusted",
+        "Continuous detection of a motionless person is not guaranteed",
+        "Some platforms label it a motion sensor, not a presence sensor"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0HHFWFCHP?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Ttb62I92L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FSRJT4KW",
+      "badge": "Best rechargeable style radar",
+      "name": "SwitchBot Smart mmWave Radar Motion Sensor, Bluetooth Presence",
+      "specs": [
+        "mmWave plus PIR plus light",
+        "Up to 2 years on a charge",
+        "120 degrees, 8 m moving, 5 m still",
+        "Bluetooth",
+        "Magnetic base"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "mmWave radar with PIR and light sensing"
+        },
+        {
+          "label": "Field",
+          "value": "120 degrees, up to 8 m for moving humans and 5 m for stationary humans"
+        },
+        {
+          "label": "Battery",
+          "value": "Up to 2 years on a single charge"
+        },
+        {
+          "label": "Protocol",
+          "value": "Bluetooth, Apple Home via a SwitchBot Matter Hub"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Home Assistant, Alexa, Google Home"
+        },
+        {
+          "label": "AI",
+          "value": "One click self learning filters fans and air conditioners"
+        },
+        {
+          "label": "Mounting",
+          "value": "Magnetic base, flat, wall mounted, adjustable angle"
+        },
+        {
+          "label": "Report rate behind the figure",
+          "value": "Not stated"
+        }
+      ],
+      "description": "SwitchBot's radar sensor states up to two years on a single charge, which is a notable claim for a Bluetooth device that carries a radar. It combines mmWave radar, PIR and a light sensor to detect the chest movement of a stationary person, and it prints a field of 120 degrees with 8 metres for moving people and 5 metres for still ones. That pair of ranges is exactly how radar presence should be quoted.\n\nThe condition behind the two years is not stated, and a Bluetooth sensor with radar is the kind of device whose runtime depends heavily on how often it fires. It uses one click AI self learning to filter fans and air conditioners, and a rotating magnetic base to aim away from pets. Apple Home works through a SwitchBot Matter Hub, and Home Assistant, Alexa and Google Home are listed.\n\nBecause it is Bluetooth, it needs something nearby to relay, in practice a SwitchBot hub or another of the brand's devices. The cell is rechargeable, which suits a bathroom or study where a socket is not close. For a still reader on a battery, it is the strongest radar here, with a hub and a charging habit attached.",
+      "bestFor": "A bathroom or study that needs still presence on a battery and sits near a SwitchBot hub.",
+      "pros": [
+        "Prints 8 m for moving and 5 m for still people, the correct radar quoting",
+        "Combines mmWave, PIR and light, so lamps respond only in the dark",
+        "States up to two years on a single charge for a radar sensor",
+        "A rotating magnetic base aims the field away from a pet's route"
+      ],
+      "cons": [
+        "The condition behind the two year claim is not printed anywhere",
+        "Bluetooth needs a nearby SwitchBot hub or device to relay",
+        "Apple Home needs the SwitchBot Matter Hub, an extra purchase"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FSRJT4KW?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41S9ogbb31L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BZ4215GC",
+      "badge": "Best honest short runtime",
+      "name": "GoveeLife Wireless Smart Motion Sensor, Bluetooth, 180 ft",
+      "specs": [
+        "Bluetooth, 180 ft to gateway",
+        "About 4 months battery",
+        "16 to 19 ft, 60 degrees",
+        "Trigger interval 60 to 180 s",
+        "Govee Home WiFi product needed"
+      ],
+      "specList": [
+        {
+          "label": "Detection",
+          "value": "PIR, 16 to 19 feet (5 to 6 m), sensing angle plus or minus 60 degrees"
+        },
+        {
+          "label": "Battery",
+          "value": "Support for about 4 months; pull the insulation strip first"
+        },
+        {
+          "label": "Trigger interval",
+          "value": "Adjustable from 60 to 180 seconds"
+        },
+        {
+          "label": "Protocol",
+          "value": "Bluetooth to a Govee WiFi gateway, effective 55 m (180 ft)"
+        },
+        {
+          "label": "Requirement",
+          "value": "Must own at least one Govee Home WiFi product as the gateway"
+        },
+        {
+          "label": "Voice",
+          "value": "Cannot connect to Alexa or Google Assistant"
+        },
+        {
+          "label": "Sensors per account",
+          "value": "Up to 10"
+        },
+        {
+          "label": "Mounting",
+          "value": "120 degree adjustable mount, adhesive backing"
+        }
+      ],
+      "description": "GoveeLife is on this list as the honest contrast: it states about four months of battery, a figure in months and not years, and it explains why. A Bluetooth sensor that talks to a gateway keeps more of its radio awake than a Zigbee one, which is why Bluetooth and WiFi sensors quote months. If you buy it expecting a year, you will be disappointed within a season.\n\nThe maker prints the detection facts a buyer needs, a range of 16 to 19 feet and a sensing angle of plus or minus 60 degrees, and an adjustable trigger interval of 60 to 180 seconds that cuts false triggers and saves cell. The minimum interval is 60 seconds, so it is a slow sensor and suits a bedroom more than a hallway.\n\nIt needs at least one Govee Home WiFi product as a gateway and cannot connect to Alexa or Google Assistant, both stated plainly. Up to ten sensors can share one account. It is the pick for a Govee household that does not mind changing a battery three times a year, and it makes the case for Zigbee on every other page.",
+      "bestFor": "A Govee household that wants motion control of Govee devices and accepts about four months per battery.",
+      "pros": [
+        "States its runtime honestly in months, so no year long surprise follows",
+        "Prints a 16 to 19 ft range and a plus or minus 60 degree angle together",
+        "An adjustable 60 to 180 second interval cuts false triggers and battery drain",
+        "A 180 ft Bluetooth link reaches a gateway across a house"
+      ],
+      "cons": [
+        "About four months per battery is far below the year this guide targets",
+        "Needs a Govee Home WiFi product as a gateway, and has no Alexa or Google",
+        "A minimum interval of 60 seconds makes it slow for a hallway"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0BZ4215GC?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31vpE2-733L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "What the runtime assumes",
+      "explanation": "A battery figure is a calculation, and the inputs matter. Tapo prints fewer than 100 detections a day, Besisglas prints about 38 microamps of average current, and Aqara, SONOFF and SwitchBot print nothing behind their claims. A sensor in a quiet room can approach its figure, and one in a busy hallway can fall far short. Prefer the maker that prints its assumption, and plan on half the headline for a busy room. Halving a five year claim still gives two and a half years, and halving a four month claim gives two months."
+    },
+    {
+      "criterion": "Protocol sets the scale",
+      "explanation": "Zigbee sensors sleep between reports and quote years, as Aqara's five and SONOFF's three do. Bluetooth sensors such as GoveeLife quote months, at about four, because the radio does more work. Radar draws more than infrared, so SwitchBot's two years and Besisglas's two years are notable. A year is a realistic target for Zigbee and a stretch for Bluetooth. If you want to avoid battery chores entirely, a sensor on mains power or a rechargeable cell is the other route."
+    },
+    {
+      "criterion": "Battery chemistry and replacement",
+      "explanation": "SONOFF uses a CR2477 coin cell, Tapo a CR2450, Besisglas two AAA cells, SwitchBot a rechargeable cell and GoveeLife an unnamed cell. AAA cells are in any drawer, and coin cells are not. A coin cell loses capacity in the cold, and a rechargeable cell needs a habit. Pick the chemistry that fits how you maintain devices. A household that checks batteries twice a year can live with coin cells, and one that never thinks about them should favour a stated, long runtime."
+    },
+    {
+      "criterion": "Report interval and cooldown",
+      "explanation": "A shorter interval means more reports and a faster drain. SONOFF's SNZB-03P reports as often as every 5 seconds, GoveeLife's minimum is 60 seconds, Besisglas has a fixed 30 second delay, and Aqara's timeout runs from 1 to 200 seconds. A long interval saves cell and slows the automation, so choose by room, not by claim. A bedroom that fires a dozen times a night wants a longer interval than a front hall."
+    },
+    {
+      "criterion": "Hub and what it adds",
+      "explanation": "Aqara needs an Aqara hub, Tapo needs its H100, SONOFF and Besisglas need a Zigbee hub, SwitchBot needs a nearby hub or device, and GoveeLife needs a Govee WiFi product. A sensor that quotes years but needs a hub that costs more than a year of batteries is not a saving. Count the hub before you count the battery. A hub that costs more than a year of batteries erases the saving from a long life."
+    },
+    {
+      "criterion": "Detection and presence trade offs",
+      "explanation": "Aqara's P1, SONOFF's SNZB-03P, Tapo and GoveeLife are PIR and lose a still person. Besisglas and SwitchBot use radar, and Besisglas states that continuous detection of a motionless person is not guaranteed. A long battery life is worth little if the sensor loses you in the chair. Choose the detection first and the battery second. Runtime is a maintenance question, and detection is whether the sensor works at all."
+    },
+    {
+      "criterion": "Cold, heat and the real cell",
+      "explanation": "Cells lose capacity in the cold, so a runtime quoted for a living room shrinks in a garage or an unheated hall. Aqara states that its five years hold in low temperatures, and Tapo, SONOFF and Besisglas state nothing about it. A sensor in an exposed spot should be judged on the cold figure and halved if none is printed. Keep a spare cell for any sensor that guards a cold space."
+    },
+    {
+      "criterion": "Detection range against drain",
+      "explanation": "A longer field and a higher sensitivity mean more triggers and a faster drain. Tapo lets you drop from 7 metres to 3 or 5, GoveeLife prints 16 to 19 feet with a 60 to 180 second interval, and Besisglas fixes its field at 6 metres for motion and 4 metres for micro movement. Shortening the field to the room you actually care about is the cheapest way to extend any of these cells. A sensor that fires at the next room is burning battery for nothing."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The condition behind every figure",
+      "description": "We read each runtime for the condition printed beside it. Tapo prints a trigger count, Besisglas prints a current and a pack condition, and the others print nothing. A figure with a condition outranked a longer figure without one, which is why Tapo sits above sensors with bigger claims."
+    },
+    {
+      "title": "Protocol against expectation",
+      "description": "We judged each runtime against what its protocol can deliver. Zigbee claims of years are plausible, Bluetooth claims of months are honest, and radar claims of two years are notable. A claim out of line with its protocol was discounted, though none of the six was wildly off."
+    },
+    {
+      "title": "Detection read alongside battery",
+      "description": "We read the detection method next to the battery, because a sensor that loses a still person has a different value from one that holds them. Besisglas's radar is not guaranteed on motionless people, and SwitchBot's is built for it, which separated them despite similar runtimes."
+    },
+    {
+      "title": "Hub and cell cost counted",
+      "description": "We counted the hub and the cell in the real cost. Aqara and Tapo need dedicated hubs, and GoveeLife needs a Govee product. That moved the cheapest looking sensors down, and it kept GoveeLife in the lower half despite its low shelf price."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is editorial, combining what the team found with what each maker states about runtime, conditions, protocol and hub. It is not a lab result and nobody ran these sensors for a year. A pick that printed its assumptions ranked above one that did not, and a missing cell name counted a little against a sensor."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how busy the room is",
+      "intro": "Estimate the triggers a day, because that single number decides which runtime figure applies to you.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A quiet spare room, an Aqara hub",
+            "The longest stated life",
+            "Aqara Motion Sensor P1"
+          ],
+          [
+            "A quiet corner on any Zigbee hub",
+            "A named cell and three years",
+            "SONOFF SNZB-03P"
+          ],
+          [
+            "A hallway with known traffic",
+            "A runtime tied to a trigger count",
+            "TP-Link Tapo T100"
+          ],
+          [
+            "Radar on batteries in Zigbee2MQTT",
+            "A printed current and a fixed delay",
+            "Besisglas MS01 Radar Sensor"
+          ],
+          [
+            "A bathroom where people sit still",
+            "Radar presence on a charge",
+            "SwitchBot mmWave Radar Sensor"
+          ]
+        ]
+      },
+      "note": "GoveeLife is the pick for a Govee household that accepts about four months per battery."
+    },
+    {
+      "subheading": "Match the dead sensor to the cause",
+      "intro": "A sensor that dies early nearly always has a cause in the room or the settings, and each has a fix.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The battery lasts half the claim",
+            "The hallway exceeds the trigger count",
+            "TP-Link Tapo T100"
+          ],
+          [
+            "The sensor dies every few months",
+            "A Bluetooth radio works harder",
+            "GoveeLife Wireless Smart Motion Sensor"
+          ],
+          [
+            "Radar loses a motionless person",
+            "The radar is tuned for motion",
+            "SwitchBot mmWave Radar Sensor"
+          ],
+          [
+            "A cold room kills the cell",
+            "A coin cell loses capacity in the cold",
+            "Aqara Motion Sensor P1"
+          ]
+        ]
+      },
+      "note": "Aqara states that its battery holds in low temperatures, which is the nearest thing to a cold fix on this page."
+    },
+    {
+      "subheading": "Zigbee years versus Bluetooth months",
+      "intro": "The protocol sets the scale of the battery claim, and the lineup holds both.",
+      "cards": [
+        {
+          "label": "Zigbee, years",
+          "text": "Aqara quotes five, SONOFF three and Tapo two, because a Zigbee radio sleeps between reports."
+        },
+        {
+          "label": "Radar, two years",
+          "text": "Besisglas and SwitchBot quote two years for radar, which is notable for a sensor that draws more."
+        },
+        {
+          "label": "Bluetooth, months",
+          "text": "GoveeLife quotes about four months, because the radio does more work per report."
+        },
+        {
+          "label": "The rule",
+          "text": "Treat a year as realistic for Zigbee such as Aqara and a stretch for Bluetooth such as GoveeLife, and discount both in a busy room."
+        }
+      ]
+    },
+    {
+      "subheading": "Coin cell, AAA or rechargeable",
+      "intro": "The cell type decides how you maintain the sensor, and the lineup offers three kinds.",
+      "cards": [
+        {
+          "label": "Coin cells",
+          "text": "SONOFF's CR2477 and Tapo's CR2450 are cheap and long lived, and lose capacity in the cold."
+        },
+        {
+          "label": "AAA cells",
+          "text": "Besisglas uses two AAA cells, which are in any drawer and easy to swap."
+        },
+        {
+          "label": "Rechargeable",
+          "text": "SwitchBot charges, so a habit replaces a purchase."
+        },
+        {
+          "label": "Unnamed",
+          "text": "Aqara and GoveeLife do not name the cell in the figures we saw, so keep a spare on hand."
+        }
+      ]
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "A cheaper sensor saves money in specific places, and each shows up in upkeep.",
+      "cards": [
+        {
+          "label": "Stated conditions",
+          "text": "Aqara, SONOFF and SwitchBot print no condition behind their figures, where Tapo prints a trigger count."
+        },
+        {
+          "label": "Runtime",
+          "text": "GoveeLife runs about four months, where Aqara's P1 states five years."
+        },
+        {
+          "label": "Presence",
+          "text": "The PIR sensors lose a still person, which SwitchBot holds."
+        },
+        {
+          "label": "Hub",
+          "text": "Tapo and Aqara each need a dedicated hub, which raises the true cost."
+        }
+      ]
+    },
+    {
+      "subheading": "Tuning for a longer life",
+      "intro": "Settings change runtime more than brand does, and the lineup offers different levers.",
+      "cards": [
+        {
+          "label": "Shorter field",
+          "text": "TP-Link Tapo offers 3, 5 and 7 metre settings, and the shorter ones cut triggers from next door."
+        },
+        {
+          "label": "Longer timeout",
+          "text": "Aqara's P1 sets its timeout from 1 to 200 seconds, and a longer value means fewer reports and a lasting cell."
+        },
+        {
+          "label": "Longer interval",
+          "text": "GoveeLife's 60 to 180 second interval is the lever for a slow bedroom, and 180 saves the most."
+        },
+        {
+          "label": "No tuning",
+          "text": "Besisglas has a fixed field and a fixed 30 second delay, so the only lever is placement."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Up to 5 years",
+      "meaning": "Aqara's P1 states it with a note about low temperatures and fast timeouts, and no trigger count.",
+      "watchFor": "A runtime with no report rate named."
+    },
+    {
+      "spec": "Fewer than 100 detections a day",
+      "meaning": "Tapo prints this as the condition behind its two years, so a busy hallway may fall short.",
+      "watchFor": "A trigger count that your room exceeds."
+    },
+    {
+      "spec": "About 38 microamps",
+      "meaning": "Besisglas prints its average operating current, which is the number a battery claim is built from.",
+      "watchFor": "A rated life with no current printed."
+    },
+    {
+      "spec": "Fixed 30 second delay",
+      "meaning": "Besisglas cannot be tuned, so it clears 30 seconds after the last motion whatever your room needs.",
+      "watchFor": "A sensor that hides an unadjustable delay."
+    },
+    {
+      "spec": "5 m for stationary humans",
+      "meaning": "SwitchBot prints a shorter range for still people than for moving ones, which is how radar presence is quoted.",
+      "watchFor": "A single range for moving and still targets."
+    },
+    {
+      "spec": "Up to 4 months",
+      "meaning": "GoveeLife states months because Bluetooth keeps more of the radio awake than Zigbee.",
+      "watchFor": "A Bluetooth or WiFi sensor quoting years."
+    },
+    {
+      "spec": "IAS Zone reporting",
+      "meaning": "Besisglas uses this standard Zigbee reporting, which is why some platforms label a radar as a motion sensor.",
+      "watchFor": "A radar sensor shown as PIR in an app."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Count the triggers",
+      "interval": "For a week after setup",
+      "why": "Tapo's two years assume fewer than 100 detections a day, and the hub's log shows whether your hall exceeds it."
+    },
+    {
+      "task": "Replace before the hub warns",
+      "interval": "At the first low battery report",
+      "why": "A dead sensor reports nothing, which looks like a quiet house, so act on Aqara's or SONOFF's first warning."
+    },
+    {
+      "task": "Recharge on a habit",
+      "interval": "Every few months",
+      "why": "SwitchBot's up to two years is per charge, and a reminder prevents a surprise."
+    },
+    {
+      "task": "Keep spare AAAs",
+      "interval": "Always",
+      "why": "Besisglas uses two AAA cells, and they are the easiest spares to keep in a drawer."
+    },
+    {
+      "task": "Log the replacement date",
+      "interval": "Whenever you change a cell",
+      "why": "Aqara's five years and SONOFF's three are only checkable if you note when each cell went in, and a log shows which room drains fastest."
+    },
+    {
+      "task": "Shorten the range to the room",
+      "interval": "At setup",
+      "why": "TP-Link Tapo's 3 metre setting stops a hallway sensor firing at a neighbouring room, which is the quickest battery saving."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can a motion sensor really last a year on batteries?",
+      "a": "Yes, if it is Zigbee and the room is quiet. Aqara states up to five years, SONOFF over three and Tapo up to two with a stated trigger count. A busy hallway shortens all of them. Bluetooth sensors such as GoveeLife quote about four months."
+    },
+    {
+      "q": "Why do WiFi and Bluetooth sensors quote months?",
+      "a": "Their radios do more work. A Zigbee sensor sleeps between reports and wakes briefly, while Bluetooth and WiFi keep more of the link alive. GoveeLife states about four months, and the trade is no hub in some cases."
+    },
+    {
+      "q": "What do battery years assume?",
+      "a": "A low report rate. Tapo prints fewer than 100 detections a day, and Besisglas prints about 38 microamps of average current. The others print nothing, so treat their figures as best cases."
+    },
+    {
+      "q": "Does radar drain batteries faster?",
+      "a": "It draws more than infrared, which is why Besisglas and SwitchBot quote two years and not five. Besisglas prints 38 microamps and SwitchBot does not state its condition."
+    },
+    {
+      "q": "Which would I buy first for a year of upkeep free use?",
+      "a": "SONOFF's SNZB-03P for a quiet corner on any Zigbee hub, Aqara's P1 for an Aqara home, and Tapo for a hallway where the figure should be checkable. None states a firmware window, so choose on the runtime conditions and the hub."
+    },
+    {
+      "q": "Is a rechargeable sensor better than a battery one?",
+      "a": "It depends on your habits. SwitchBot states up to two years per charge, which removes the disposable cell and adds a recharge. A coin cell sensor such as SONOFF asks nothing for three years and then a purchase. Pick the chore you will actually do."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Motion Sensors for Zigbee Networks",
+      "href": "/guide/best-motion-sensor-for-zigbee-networks"
+    },
+    {
+      "title": "Best Motion Sensors for a Garage",
+      "href": "/guide/best-motion-sensor-for-garage"
+    },
+    {
+      "title": "Best Motion Sensors for Hallway Lights",
+      "href": "/guide/best-motion-sensor-for-hallway-lights"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31dT2GcN1nL._SL500_.jpg"
+}

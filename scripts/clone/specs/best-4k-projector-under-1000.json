@@ -124,7 +124,7 @@
           "value": "3.42 pounds"
         }
       ],
-      "description": "This is the lightest of the triple lasers and the only one here with a real optical zoom, so it is the pick for a buyer who wants the durable source in the smallest box. A triple laser rated by its maker for colour accuracy, with an SGS-certified figure under 1 for colour error, is a source built to hold its picture, and at 3.42 pounds it will sit on a shelf or hang from a light bracket.\n\nAs with the JMGO, no hour rating is printed, so the durability argument rests on the technology and not on a number. Brightness is 1,600 ISO lumens, a standardised figure, and a 20,000:1 contrast ratio that the maker states as dynamic. The 0.98 to 1.3 optical zoom lets a 100 inch picture, about 7.25 feet wide, sit between roughly 7.1 and 9.4 feet from the wall without losing resolution. XGIMI claims 4K UHD without stating a native panel.\n\nGoogle TV, 1ms latency, VRR and ALLM are all listed, which makes it the best-documented gaming figure at this size, though the 1ms is quoted with no mode. It is a quarter of a pound lighter than the JMGO N1S and 100 ISO lumens dimmer. A buyer who needs a printed hour rating should look at the VISSPL or Dxyiitoo, and a buyer who needs brightness should know that nothing in this guide goes much above 1,700.",
+      "description": "This is the lightest of the triple lasers and the only one here with a real optical zoom, so buyers after a durable source in the smallest box should start here. A triple laser rated by its maker for colour accuracy, with an SGS-certified figure under 1 for colour error, is a source built to hold its picture, and at 3.42 pounds it will sit on a shelf or hang from a light bracket.\n\nAs with the JMGO, no hour rating is printed, so the durability argument rests on the technology and not on a number. Brightness is 1,600 ISO lumens, a standardised figure, and a 20,000:1 contrast ratio that the maker states as dynamic. The 0.98 to 1.3 optical zoom lets a 100 inch picture, about 7.25 feet wide, sit between roughly 7.1 and 9.4 feet from the wall without losing resolution. XGIMI claims 4K UHD without stating a native panel.\n\nGoogle TV, 1ms latency, VRR and ALLM are all listed, which makes it the best-documented gaming figure at this size, though the 1ms is quoted with no mode. It is a quarter of a pound lighter than the JMGO N1S and 100 ISO lumens dimmer. A buyer who needs a printed hour rating should look at the VISSPL or Dxyiitoo, and a buyer who needs brightness should know that nothing in this guide goes much above 1,700.",
       "bestFor": "A small room with an uncertain mount distance, where a compact triple laser and a real zoom are the attraction.",
       "pros": [
         "RGB triple laser source, with a stated colour accuracy figure under 1",
@@ -254,7 +254,7 @@
           "value": "2.09 pounds"
         }
       ],
-      "description": "The ownership story is the strongest on paper: a light source rated up to 100,000 hours, a fully sealed optical engine, a dual-fan cooling system with automatic temperature control and a stated three year repair coverage. Sealing the engine keeps dust off the panel, which is the commonest slow failure on small projectors, and the dual-fan layout points at heat as the thing the maker designed around. For long-run cost it is the best-described record here.\n\nThe weakness is the headline claim. 3,000 ANSI lumens on a 2.09 pound body is far above what a box of that size normally delivers, and no method is described, so I treat the number as a claim and the picture as a dim-room one. The hour rating, as with the VISSPL, names no mode, and the light source type is not stated at all, so I cannot say whether it is LED or laser. The panel is native 1080p with 4K decoding, and a 25,000:1 contrast and up to 98 percent NTSC are listed.\n\nA 360 degree rotatable stand and AI focus handle placement, and Netflix is listed as compatible and not licensed, so check it, while the warranty cover is hardware and says nothing of the apps. It beats the VISSPL on engine protection and repair cover, and loses to the JMGO N1S on documented brightness and platform licence. A buyer who wants a source type they can name should choose the JMGO or XGIMI instead.",
+      "description": "The ownership story is the strongest on paper: a light source rated up to 100,000 hours, a fully sealed optical engine, a dual-fan cooling system with automatic temperature control and a stated three year repair coverage. Sealing the engine keeps dust off the panel, which is the commonest slow failure on small projectors, and the dual-fan layout points at heat as the thing the maker designed around. For long-run cost it is the best-described unit here.\n\nThe weakness is the headline claim. 3,000 ANSI lumens on a 2.09 pound body is far above what a box of that size normally delivers, and no method is described, so I treat the number as a claim and the picture as a dim-room one. The hour rating, as with the VISSPL, names no mode, and the light source type is not stated at all, so I cannot say whether it is LED or laser. The panel is native 1080p with 4K decoding, and a 25,000:1 contrast and up to 98 percent NTSC are listed.\n\nA 360 degree rotatable stand and AI focus handle placement, and Netflix is listed as compatible and not licensed, so check it, while the warranty cover is hardware and says nothing of the apps. It beats the VISSPL on engine protection and repair cover, and loses to the JMGO N1S on documented brightness and platform licence. A buyer who wants a source type they can name should choose the JMGO or XGIMI instead.",
       "bestFor": "A dusty or humid room where a sealed engine and a long repair cover matter most.",
       "pros": [
         "Fully sealed optical engine keeps dust off the panel for years",
@@ -416,7 +416,7 @@
     },
     {
       "criterion": "Running cost in practice",
-      "explanation": "With no lamp among the 6 picks, the running cost is power and filters, not bulbs. The sealed engines on the Dxyiitoo and ONOAYO reduce the dust-cleaning chore, and the removable-filter units elsewhere need a monthly wipe. The honest comparison is how long the picture holds, and no record prints a brightness-decay figure. Choose a sealed engine if the room is dusty."
+      "explanation": "With no lamp among the 6 picks, the running cost is power and filters, not bulbs. The sealed engines on the Dxyiitoo and ONOAYO reduce the dust-cleaning chore, and the removable-filter units elsewhere need a monthly wipe. The honest comparison is how long the picture holds, and nobody prints a brightness-decay figure. Choose a sealed engine if the room is dusty."
     },
     {
       "criterion": "Brightness with a standard",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "Light source and running cost first",
-      "description": "The axis for this guide is the light source and what it costs to keep running. We read each record for the source type, the hour rating and the mode, and ranked the triple lasers highest for durability and colour, then the LEDs that print a life, then the units that print neither."
+      "description": "The axis for this guide is the light source and what it costs to keep running. We looked for the source type, the hour rating and the mode, and ranked the triple lasers highest for durability and colour, then the LEDs that print a life, then the units that print neither."
     },
     {
       "title": "Hour ratings converted into years",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Platform and warranty kept apart",
-      "description": "A licensed platform was credited separately from a hardware warranty. The JMGO N1S and ONOAYO earned platform credit, the TOPTRO X9 PRO and Dxyiitoo earned warranty credit, and nobody earned software-window credit because none prints one. The team's view is that apps die before a light source does."
+      "description": "A licensed platform was credited separately from a hardware warranty. The JMGO N1S and ONOAYO earned platform credit, the TOPTRO X9 PRO and Dxyiitoo earned warranty credit, and nobody earned software-window credit because none prints one. Apps die before a light source does."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering built from the source type, the printed hour rating, named brightness, platform licence and ownership terms each maker states. It carries no lab measurement and no fade test, and a pick that prints less is scored on less."
+      "description": "Source type, printed hour rating, named brightness, platform licence and ownership terms feed the score. No fade test was run, so it ranks what makers state about upkeep, and a unit silent on its hour rating cannot climb on durability."
     }
   ],
   "howToChoose": [
@@ -645,7 +645,7 @@
     {
       "spec": "Official licensed apps",
       "meaning": "The JMGO N1S and ONOAYO say their streaming apps are licensed, so Netflix works without sideloading.",
-      "watchFor": "Compatible with Netflix, which is not a licence."
+      "watchFor": "Dxyiitoo's compatible with Netflix is not the same as licensed."
     }
   ],
   "maintenance": [

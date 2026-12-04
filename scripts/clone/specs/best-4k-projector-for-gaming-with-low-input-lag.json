@@ -12,7 +12,7 @@
     "The second thing to understand is that projectors are not televisions. Most home projectors use a panel that refreshes at a modest native rate and accepts a faster input signal by dropping frames or reducing resolution to fit. A headline of two hundred forty hertz therefore usually means a mode at a lower resolution, and the same machine at full four-K may only manage sixty. Reading a gaming spec as a pair, rate and resolution together, is the habit that separates a good purchase from a disappointed one.",
     "Finally there is the matter of what a frame costs. At sixty frames a second one frame lasts a little under seventeen milliseconds, so a projector with that much lag is one frame behind the console, which competitive players notice and casual ones do not. This guide ranks six machines on the figure they publish, the mode it applies to, and the honesty of everything else each maker prints, and it says plainly when a number floats free of any named mode."
   ],
-  "expertTake": "Look for the input lag figure and then look for the resolution and refresh rate beside it. If they are missing, assume the fastest mode your console cannot reach at full resolution. Convert the figure into frames: a 16.7ms lag is one frame at 60Hz and a 4.2ms lag is about one frame at 240Hz. Check which HDMI version the ports are, because HDMI 2.0 caps 4K at 60Hz, and treat any native refresh claim with caution. A projector whose record names the mode it was measured in has told you more than one with a lower number and no conditions.",
+  "expertTake": "Look for the input lag figure and then look for the resolution and refresh rate beside it. If they are missing, assume the fastest mode your console cannot reach at full resolution. Convert the figure into frames: a 16.7ms lag is one frame at 60Hz and a 4.2ms lag is about one frame at 240Hz. Check which HDMI version the ports are, because HDMI 2.0 caps 4K at 60Hz, and treat any native refresh claim with caution. A projector whose maker names the mode it was measured in has told you more than one with a lower number and no conditions.",
   "products": [
     {
       "asin": "B0BGVGDB72",
@@ -69,7 +69,7 @@
       ],
       "cons": [
         "Lag at 4K is not stated, so a console at 60Hz may be slower",
-        "At 10.1 pounds it is the heaviest here and needs a joist mount",
+        "At 10.1 pounds it is the weightiest in this guide and wants a joist mount",
         "No throw ratio, zoom or keystone tools are described for placement"
       ],
       "rank": 1,
@@ -416,7 +416,7 @@
     },
     {
       "criterion": "HDMI generation, not just ports",
-      "explanation": "The Optoma 4K400x lists two HDMI 2.0 inputs, which cap 4K at 60Hz, so a console cannot send 4K at 120Hz to it. The other five state no HDMI version, which is a gap for a gaming buyer. 4K at 120Hz needs HDMI 2.1 or an equivalent, and the only 120Hz mode any record names is the ViewSonic PX749-4K and LX700-4K's 1440p at 120Hz. Test before the return window ends."
+      "explanation": "The Optoma 4K400x lists two HDMI 2.0 inputs, which cap 4K at 60Hz, so a console cannot send 4K at 120Hz to it. The other five state no HDMI version, which is a gap for a gaming buyer. 4K at 120Hz needs HDMI 2.1 or an equivalent, and the only 120Hz mode any maker names is the ViewSonic PX749-4K and LX700-4K's 1440p at 120Hz. Test before the return window ends."
     },
     {
       "criterion": "Native panel refresh versus input",
@@ -442,7 +442,7 @@
     },
     {
       "title": "Ports and generation checked",
-      "description": "We looked for the HDMI version because it caps what a console can send. The Optoma 4K400x states HDMI 2.0 and so cannot take 4K at 120Hz, and the others state nothing, which counted as a gap. The team's view is that a gaming record that omits its port generation has left out the most useful sentence."
+      "description": "We looked for the HDMI version because it caps what a console can send. The Optoma 4K400x states HDMI 2.0 and so cannot take 4K at 120Hz, and the others state nothing, which counted as a gap. A gaming projector whose maker omits its port generation has left out the most useful sentence."
     },
     {
       "title": "Room fit and ownership",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering built from what each maker prints about lag, mode, ports, brightness and ownership. It is not a latency measurement, and nothing in it came from a photodiode rig. A pick that names its mode and ports earned more than one that printed a better-looking number with no conditions."
+      "description": "Lag, mode, ports, brightness and ownership terms feed the number, in roughly that order. Nothing here was run through a photodiode rig. A maker that names its mode and ports beat one that printed a better-looking lag figure with no conditions."
     }
   ],
   "howToChoose": [
@@ -491,11 +491,11 @@
           ]
         ]
       },
-      "note": "If your console only outputs 4K at 60Hz, the 4K 60Hz lag is the figure that matters, and no record here states it."
+      "note": "If your console only outputs 4K at 60Hz, the 4K 60Hz lag is the figure that matters, and no maker here states it."
     },
     {
       "subheading": "Match the complaint to its cause",
-      "intro": "These are the usual disappointments, with the mechanism behind each.",
+      "intro": "The rows below pair each familiar gaming complaint with its cause.",
       "table": {
         "headers": [
           "What you notice",
@@ -686,7 +686,7 @@
     },
     {
       "q": "Can I play at 4K and 120Hz on these?",
-      "a": "Not on any record here. The Optoma 4K400x states HDMI 2.0, which caps 4K at 60Hz, and the others state no HDMI version. The ViewSonic PX749-4K and LX700-4K state 1440p at 120Hz, which is the closest. For 4K at 120Hz you need HDMI 2.1, and none of these claims it."
+      "a": "Not on any model here. The Optoma 4K400x states HDMI 2.0, which caps 4K at 60Hz, and the others state no HDMI version. The ViewSonic PX749-4K and LX700-4K state 1440p at 120Hz, which is the closest. For 4K at 120Hz you need HDMI 2.1, and none of these claims it."
     },
     {
       "q": "Is a 4K gaming projector worth it over 1080p?",

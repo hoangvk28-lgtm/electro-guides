@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Native 4K or a claim of 4K",
-      "explanation": "Only the Hisense C3 Ultra Max states native 4K UHD. The XGIMI, JMGO and Epson records say 4K without naming the panel, and the Epson's 8.29 million pixel claim does not settle it. At a normal viewing distance the difference is subtle, but at 120 inches and close seating a native panel looks cleaner. Price the claim accordingly."
+      "explanation": "Only the Hisense C3 Ultra Max states native 4K UHD. XGIMI, JMGO and Epson say 4K without naming the panel, and the Epson's 8.29 million pixel claim does not settle it. At a normal viewing distance the difference is subtle, but at 120 inches and close seating a native panel looks cleaner. Price the claim accordingly."
     },
     {
       "criterion": "Brightness with its standard",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "The printed shift range",
-      "description": "The axis for this guide is vertical and horizontal lens shift as the maker publishes it, quoted as a percentage of picture height and width. We evaluated each record for both figures and ranked the units that print both above the two that print neither, whatever else they offer."
+      "description": "The axis for this guide is vertical and horizontal lens shift as the maker publishes it, quoted as a percentage of picture height and width. We checked each maker for both figures and ranked the units that print both above the two that print neither, whatever else they offer."
     },
     {
       "title": "Percentages turned into inches",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The number is an editorial ordering assembled from what each maker publishes and what we judge a buyer will notice: shift range first, then zoom and weight, then brightness, then ownership terms such as warranty. No bench produced it, and a pick that prints less is scored on less."
+      "description": "Shift range comes first in this number, then zoom and weight, then brightness, then warranty and similar terms. It reflects what makers publish and what we think a buyer will notice, not a bench result, and it leaves the two units with unprinted shift ranges at the foot."
     }
   ],
   "howToChoose": [
@@ -640,7 +640,7 @@
     {
       "spec": "Native 4K UHD",
       "meaning": "The Hisense C3 Ultra Max states a native panel. The others say 4K without naming one, which may mean pixel shifting.",
-      "watchFor": "4K in the title with no native figure in the bullets."
+      "watchFor": "JMGO and XGIMI putting 4K in the title with no native panel anywhere."
     },
     {
       "spec": "800,000:1 dynamic contrast",
@@ -691,7 +691,7 @@
     },
     {
       "q": "Why do the Hisense and XGIMI Horizon 20 Pro print no range?",
-      "a": "Their records say lens shift without a figure, so a buyer cannot plan a mount around them. Absence does not prove the shift is small, but it means you rely on the maker's diagram. The XGIMI TITAN Noir Pro and the two JMGO units print theirs, which I count in their favour."
+      "a": "Hisense and XGIMI say lens shift without a figure, so a buyer cannot plan a mount around them. Absence does not prove the shift is small, but it means you rely on the maker's diagram. The XGIMI TITAN Noir Pro and the two JMGO units print theirs, which I count in their favour."
     },
     {
       "q": "Is a 3LCD Epson better than a triple laser DLP?",

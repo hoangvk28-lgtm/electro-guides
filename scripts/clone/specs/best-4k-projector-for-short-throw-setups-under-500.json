@@ -254,7 +254,7 @@
           "value": "0.96 pounds"
         }
       ],
-      "description": "The distance table is the strong part: 4.1 feet for 60 inches, 5.5 for 80 and 6.9 for 100, all consistent with 0.95:1. Against a 1.2:1 projector that needs 8.7 feet for 100 inches, it saves about 1.7 feet, a bit more than the Magcubic and a bit less than either 0.8:1 pick. For a bedroom with a bed against one wall that is enough to make a hundred inch picture possible.\n\nIt weighs 0.96 pounds, has a 270 degree stand that avoids a bracket, and automatic vertical keystone with manual focus. The maker calls it ultra short throw, which at 0.95:1 it is not, and states that it is built for night use and not for daytime, which is the clearest brightness advice any record gives here, even though no lumen figure appears. Warranty is two years with lifetime technical support, a hardware and service promise.\n\nWhat I would worry about is the missing brightness, since a buyer cannot tell a 100 lumen machine from a 400 one, and the maker's own warning suggests the former. It carries 1GB of memory and 8GB of storage, which limits the app store in year three. The Magcubic HY320Pro names 400 ANSI for a similar weight, and the LYNCAST MC475 names 200 ISO, so either gives you a number to plan with that this one withholds.",
+      "description": "The distance table is the strong part: 4.1 feet for 60 inches, 5.5 for 80 and 6.9 for 100, all consistent with 0.95:1. Against a 1.2:1 projector that needs 8.7 feet for 100 inches, it saves about 1.7 feet, a bit more than the Magcubic and a bit less than either 0.8:1 pick. For a bedroom with a bed against one wall that is enough to make a hundred inch picture possible.\n\nIt weighs 0.96 pounds, has a 270 degree stand that avoids a bracket, and automatic vertical keystone with manual focus. The maker calls it ultra short throw, which at 0.95:1 it is not, and states that it is built for night use and not for daytime, which is the clearest brightness advice any maker gives here, even though no lumen figure appears. Warranty is two years with lifetime technical support, a hardware and service promise.\n\nWhat I would worry about is the missing brightness, since a buyer cannot tell a 100 lumen machine from a 400 one, and the maker's own warning suggests the former. It carries 1GB of memory and 8GB of storage, which limits the app store in year three. The Magcubic HY320Pro names 400 ANSI for a similar weight, and the LYNCAST MC475 names 200 ISO, so either gives you a number to plan with that this one withholds.",
       "bestFor": "A dark bedroom or dorm with a bed against the wall and a hundred inch picture as the goal.",
       "pros": [
         "Printed 4.1, 5.5 and 6.9 foot distances agree with the 0.95:1 ratio",
@@ -328,7 +328,7 @@
         "OTA updates and a scheduled power off are listed for upkeep"
       ],
       "cons": [
-        "No throw ratio or distance is printed for this unit, so planning is guesswork",
+        "LYNCAST gives this unit no ratio, so planning is guesswork",
         "720p native is the lowest resolution in this guide and shows on large pictures",
         "The app platform carries no stated licence, so check Netflix first"
       ],
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering built from the distance saved, how checkable each maker's claims are, named brightness, resolution honesty and hardware cover. No lab bench produced it. A pick that states less is scored on less, and a pick that states a great deal without support is scored down, which is why the Goiaey sits last."
+      "description": "Distance saved sets the order, then how checkable each maker's printed claims are, named brightness, resolution honesty and hardware cover. Nothing was bench tested. The Goiaey sits last because it claims the most and documents the least."
     }
   ],
   "howToChoose": [
@@ -645,7 +645,7 @@
     {
       "spec": "Officially licensed apps",
       "meaning": "The LYNCAST MC475 and Goiaey GO2 state licences, so Netflix runs without sideloading and survives updates.",
-      "watchFor": "Compatible with Netflix, which is not a licence."
+      "watchFor": "Compatible with Netflix, as VOPLLS might write it, is not a licence."
     },
     {
       "spec": "8000 ANSI lumens",

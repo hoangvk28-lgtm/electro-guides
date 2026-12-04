@@ -254,7 +254,7 @@
           "value": "5.05 pounds"
         }
       ],
-      "description": "Pyle lists phono among a string of supported inputs, alongside optical, coaxial and a pair of HDMI sockets, and that is all it says about the stage. A turntable can plug in, though nothing published says the stage is a proper RIAA preamp, how much gain it has or which cartridge it suits, so a buyer takes it on trust. The 400W figure is a maximum with no continuous number and no impedance, so the amplifier behind the stage is also an open question.\n\nWhat it offers is range for its size. USB-A, SD card, FM radio and Bluetooth sit beside two microphone inputs with reverb and delay, and the front panel carries treble, bass, volume and subwoofer controls. That makes it a party and music box more than a hi-fi one, and the karaoke bias is plain in how the maker describes it.\n\nAt 5.05 pounds it is the lightest unit in this guide by a wide margin, which suits a desk or a bedside shelf and tells you something about the power supply inside. It is the pick if you want a turntable, a TV and a microphone on one small box and are happy to trust it. Anyone who wants a stated power or a stated phono standard should choose the Sony STR-DH190 or Donner MAMP2.",
+      "description": "Pyle lists phono among a string of supported inputs, alongside optical, coaxial and a pair of HDMI sockets, and that is all it says about the stage. A turntable can plug in, though nothing published says the stage is a proper RIAA preamp, how much gain it has or which cartridge it suits, so a buyer takes it on trust. The 400W figure is a maximum with no continuous number and no load rating, so the amplifier behind the stage is also an open question.\n\nWhat it offers is range for its size. USB-A, SD card, FM radio and Bluetooth sit beside two microphone inputs with reverb and delay, and the front panel carries treble, bass, volume and subwoofer controls. That makes it a party and music box more than a hi-fi one, and the karaoke bias is plain in how the maker describes it.\n\nAt 5.05 pounds it is the lightest unit in this guide by a wide margin, which suits a desk or a bedside shelf and tells you something about the power supply inside. It is the pick if you want a turntable, a TV and a microphone on one small box and are happy to trust it. Anyone who wants a stated power or a stated phono standard should choose the Sony STR-DH190 or Donner MAMP2.",
       "bestFor": "A desk, dorm or party corner with a turntable, a TV and a microphone on one very small box.",
       "pros": [
         "Lists phono beside optical, coaxial and HDMI on one very small chassis",
@@ -263,7 +263,7 @@
         "At 5.05 pounds it is the lightest unit in this guide by far"
       ],
       "cons": [
-        "400W max has no continuous figure, impedance or distortion behind it",
+        "Pyle's 400W max leaves the amplifier behind the stage an open question",
         "The phono stage's standard, gain and cartridge type are not described",
         "Skewed towards karaoke, so hi-fi detail is not what it promises"
       ],
@@ -319,7 +319,7 @@
           "value": "19 pounds"
         }
       ],
-      "description": "A receiver that lists its audio inputs exactly, two digital, two analogue, one coaxial and one phono, is telling you the phono jack is part of a designed set and not an afterthought. That is the case with this one, and two subwoofer pre-outs sit beside it, which suits a record corner that also has a sub. Eighty watts per channel comes with no impedance or distortion, so I rank it below the Donner MAMP8 on stated power.\n\nIt carries three dedicated 8K inputs among six HDMI inputs, Dolby Atmos, DTS:X and Height Virtualization, and the phono stage is as unspecified as its sibling's: no cartridge type, no gain figure. The same moving magnet assumption applies. HEOS, AirPlay 2, Bluetooth and Alexa cover streaming and voice control, and IP control suits a smart home.\n\nAt 19 pounds it is a quarter of a pound lighter than the Donner MAMP8 and decodes everything the Donner will not. It appears in the published 4K 120Hz guide, and for a turntable it is the same story: adequate for a casual listener, unproven for an enthusiast. A buyer who wants records and films on one box and does not need the extra ten watts will be well served, and one who wants the best phono stage should buy a dedicated stereo unit.",
+      "description": "A receiver that lists its audio inputs exactly, two digital, two analogue, one coaxial and one phono, is telling you the phono jack is part of a designed set and not an afterthought. That is the case with this one, and two subwoofer pre-outs sit beside it, which suits a record corner that also has a sub. Eighty watts per channel arrives with no load or distortion figure, so I rank it below the Donner MAMP8 on stated power.\n\nIt carries three dedicated 8K inputs among six HDMI inputs, Dolby Atmos, DTS:X and Height Virtualization, and the phono stage is as unspecified as its sibling's: no cartridge type, no gain figure. The same moving magnet assumption applies. HEOS, AirPlay 2, Bluetooth and Alexa cover streaming and voice control, and IP control suits a smart home.\n\nAt 19 pounds it is a quarter of a pound lighter than the Donner MAMP8 and decodes everything the Donner will not. It is a staple of our 4K 120Hz lineup, and for a turntable it is the same story: adequate for a casual listener, unproven for an enthusiast. A buyer who wants records and films on one box and does not need the extra ten watts will be well served, and one who wants the best phono stage should buy a dedicated stereo unit.",
       "bestFor": "A film room that also plays records, with a sub and a smart home to integrate.",
       "pros": [
         "Lists one phono input precisely among its analogue and digital inputs",
@@ -329,7 +329,7 @@
       ],
       "cons": [
         "The phono stage's cartridge type and gain are not stated anywhere",
-        "The 80W per channel rating gives no impedance, channels driven or distortion",
+        "Denon's 80W per channel has no test beside it to match Donner's 4 ohm figure",
         "At 19 pounds it needs a cabinet that can take a full-size receiver"
       ],
       "rank": 5,
@@ -442,7 +442,7 @@
     },
     {
       "title": "Stereo against home theatre",
-      "description": "We compared stereo boxes with the two Denon home theatre receivers on what each does for records and for everything else. The team's view is that a stereo amplifier is the better record player companion and a home theatre receiver the better compromise for a mixed room. That judgement came from using a stereo box for records and a home theatre receiver for films, not from a spreadsheet."
+      "description": "We compared stereo boxes with the two Denon home theatre receivers on what each does for records and for everything else. A stereo amplifier is the better turntable companion, and a home theatre receiver the better compromise for a mixed room. That judgement came from using a stereo box for records and a home theatre receiver for films, not from a spreadsheet."
     },
     {
       "title": "Power read with conditions",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from the stage's disclosure, power conditions, flexibility and what else each unit connects. It is not a bench result, and no cartridge was played through any of them. A pick that states less is scored on less."
+      "description": "The stage's disclosure leads, with power conditions, flexibility and what else each unit connects behind it. No cartridge was played through any unit, so this is an order of how well each maker describes its phono stage and the amplifier behind it."
     }
   ],
   "howToChoose": [
@@ -534,7 +534,7 @@
     },
     {
       "subheading": "Moving magnet against moving coil",
-      "intro": "The two cartridge types ask different things of the phono stage, and no record here states which it suits.",
+      "intro": "The two cartridge types ask different things of the phono stage, and none of the six states which it suits.",
       "cards": [
         {
           "label": "Moving magnet",
@@ -624,13 +624,13 @@
     },
     {
       "spec": "RIAA curve",
-      "meaning": "The standard every record is cut to, which a real phono stage reverses. None of the six names it, so none can be confirmed as more than a socket.",
+      "meaning": "The standard every vinyl disc is cut to, which a real phono stage reverses. None of the six names it, so none can be confirmed as more than a socket.",
       "watchFor": "A phono label with no word on a preamp or a curve."
     },
     {
       "spec": "100W x 2 at 8 ohms, 1kHz",
       "meaning": "The Sony STR-DH190 states load and test frequency. Two channels at one frequency flatter the number.",
-      "watchFor": "A power figure with no impedance."
+      "watchFor": "Denon's 80 watts with no load named."
     },
     {
       "spec": "60W x 2 RMS at 4 to 16 ohms",
@@ -640,7 +640,7 @@
     {
       "spec": "Two subwoofer pre-outs",
       "meaning": "The Denon AVR-X1700H can drive two powered subs, which helps small speakers on vinyl. It is a pre-out, not an included sub.",
-      "watchFor": "A 7.2 label read as two subwoofers in the box."
+      "watchFor": "A Denon 7.2 label read as two subwoofers in the carton."
     },
     {
       "spec": "10Hz to 100kHz",
@@ -650,7 +650,7 @@
     {
       "spec": "75W x 2 and 38W x 3 at 4 ohms",
       "meaning": "The Donner MAMP8 states per-channel power at a load. The 4 ohm figure is the one two speaker pairs present in parallel.",
-      "watchFor": "A power figure with no impedance."
+      "watchFor": "Pyle's 400W with no load named."
     }
   ],
   "maintenance": [
@@ -703,7 +703,7 @@
     },
     {
       "q": "How long will the receiver be supported?",
-      "a": "No maker prints a software window or a warranty length for these. The stereo boxes have little software to age, and the Denon AVR-X1700H gets firmware updates. A phono stage is analogue, so it should age slowly."
+      "a": "Donner, Pyle, Sony and Yamaha print no warranty length and no software window here. The stereo boxes have little software to age, and the Denon AVR-X1700H gets firmware updates. A phono stage is analogue, so it should age slowly."
     },
     {
       "q": "Can I connect a subwoofer?",

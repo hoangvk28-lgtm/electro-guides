@@ -59,7 +59,7 @@
           "value": "90 degree rotating design"
         }
       ],
-      "description": "The MC425 is the only pick here that tells you both halves of the camping power question, and that is why it leads. It accepts USB-C PD 3.0 at 20 volts and 3.25 amps, it states a 55 watt operating draw, and it says plainly that a bank under 65 watts cannot run it. A reader can therefore buy the right bank before leaving the house, which is the single most useful thing a camping projector can tell you.\n\nThe picture is a stated 200 ISO lumens on a native 1080p panel, which is a modest standard figure and enough for a 60 to 80 inch image on a tent wall or a sheet at dusk. A 0.8:1 throw puts 100 inches 1.4 metres from the screen, so it suits a cramped campsite where there is little room behind the audience. At 1.79 pounds it is carryable, and a 90 degree rotating body lets it sit on a cooler and tilt at a flat surface.\n\nPower banks matter more than anything else here. Divide the bank's watt hour rating by the 55 watts the unit draws and you have a rough runtime, so a larger bank buys a longer film at the cost of more weight in the bag. Auto focus, auto keystone, WiFi 6, Bluetooth 5.4 and a sleep timer complete the picture. The unit is not for anyone with a small bank or no bank, and it carries an HP label in its title with LYNCAST as the maker, so check the support route before you buy.",
+      "description": "The MC425 is the only pick here that tells you both halves of the camping power question, and that is why it leads. It accepts USB-C PD 3.0 at 20 volts and 3.25 amps, it states a 55 watt operating draw, and it says plainly that a bank under 65 watts cannot run it. A reader can therefore buy the right bank before leaving the house, which is the single most useful thing a camping projector can tell you.\n\nThe picture is a stated 200 ISO lumens on a native 1080p panel, which is a modest standard figure and enough for a 60 to 80 inch image on a tent wall or a sheet at dusk. A 0.8:1 throw puts 100 inches 1.4 metres from the screen, so it suits a cramped campsite where there is little room behind the audience. At 1.79 pounds it is carryable, and a 90 degree rotating body lets it sit on a cooler and tilt at a flat surface.\n\nPower banks matter more than anything else here. Divide the bank's watt hour rating by the 55 watts the unit draws and you have a rough runtime, so a larger bank buys a longer film at the cost of more weight in the bag. Auto focus, auto keystone, WiFi 6, Bluetooth 5.4 and a sleep timer complete the picture. A small bank or no bank rules it out, and since it carries an HP label in its title with LYNCAST as the maker, check the support route before you buy.",
       "bestFor": "A camper who will carry a 65 watt or larger USB-C power bank and wants a stated draw to plan around.",
       "pros": [
         "States 55W operating draw and a 65W minimum bank, so power planning is concrete",
@@ -124,7 +124,7 @@
           "value": "PowerBase Stand sold separately"
         }
       ],
-      "description": "The D1R air has the brighter standard figure of the two bank powered units here, 300 ANSI lumens against the MC425's 200 ISO, and it adds a licensed Roku platform. It accepts USB-C PD at 65 watts or more, so a laptop charger or a suitable power bank runs it, and the maker sells a separate power base that is intended to ease camp use. At 2.6 pounds it is heavier than the MC425, so the extra brightness has a carrying cost.\n\nThe brightness is a stated ANSI figure with a third party certificate claimed, which makes it the most trustworthy number in the guide. At dusk with a tent wall or a pale sheet, a 60 to 80 inch image looks bright and clean, and it will not stand up to a camp lantern near the screen. The speakers sit in a separate base, which gives fuller sound than a body mounted pair and matters outdoors where no room reflects it back.\n\nThere is a catch Aurzen does not hide: Roku needs an account and an internet connection to activate, which a campsite may not offer, so set it up at home first. Apps such as Netflix need a connection at the site as well, so a phone hotspot is part of the kit. No operating wattage is stated, so I cannot give a bank runtime. It is the wrong pick for anyone who wants to watch offline from a drive, and the right one for a car camper with a bank and a hotspot.",
+      "description": "The D1R air has the brighter standard figure of the two bank powered units here, 300 ANSI lumens against the MC425's 200 ISO, and it adds a licensed Roku platform. It accepts USB-C PD at 65 watts or more, so a laptop charger or a suitable power bank runs it, and the maker sells a separate power base that is intended to ease camp use. At 2.6 pounds it is heavier than the MC425, so the extra brightness has a carrying cost.\n\nThe brightness is a stated ANSI figure with a third party certificate claimed, which makes it the most trustworthy number in the guide. At dusk with a tent wall or a pale sheet, a 60 to 80 inch image looks bright and clean, and it will not stand up to a camp lantern near the screen. The speakers sit in a separate base, which gives fuller sound than a body mounted pair and matters outdoors where no room reflects it back.\n\nThere is a catch Aurzen does not hide: Roku needs an account and an internet connection to activate, which a campsite may not offer, so set it up at home first. Apps such as Netflix need a connection at the site as well, so a phone hotspot is part of the kit. Aurzen publishes no operating wattage, which leaves a bank runtime impossible to calculate. A car camper with a bank and a hotspot gets what it offers, while anyone who wants to watch offline from a drive should lean on the MC425's USB support instead.",
       "bestFor": "A car camper with a 65 watt bank and a phone hotspot who wants the clearest stated brightness here.",
       "pros": [
         "300 ANSI lumens is the highest standard figure among the bank powered units",
@@ -133,7 +133,7 @@
         "Roku TV licensed apps work without a stick once a connection exists"
       ],
       "cons": [
-        "No operating wattage is stated, so a bank runtime cannot be calculated",
+        "Without a published operating wattage, bank runtime cannot be calculated",
         "Roku activation needs an account and internet, which a campsite may lack",
         "At 2.6 pounds it is the heaviest bank powered unit in the lineup"
       ],
@@ -198,8 +198,8 @@
         "Two year warranty is stated for the hardware, longer than several rivals"
       ],
       "cons": [
-        "No USB-C input or minimum wattage is stated, so bank use is unproven",
-        "No brightness figure is stated, so the picture at dusk is a guess",
+        "WiMiUS publishes no USB-C input or minimum wattage, so bank use is unproven",
+        "Nothing on the box commits to a brightness number, so dusk is a guess",
         "Manual focus and vertical only keystone make setup slow on uneven ground"
       ],
       "rank": 3,
@@ -254,7 +254,7 @@
           "value": "Google TV, account required"
         }
       ],
-      "description": "The Nebula P1i is included as the honest heavy option: at 7.3 pounds it is a car boot projector, and it earns that place by being the one unit here with a certified brightness and a proper sound system. It states 380 ANSI lumens with a TUV certification, native 1080p and an all glass lens in a sealed optical engine, which suits a dusty campsite better than an open vent. The 20 watt Dolby speaker pair, flippable through 90 degrees side to side and 200 degrees up and down, is the loudest here by a distance.\n\nThe record states no battery and no USB-C input, so it needs an ordinary outlet, and that makes it a generator or power station unit, not a rucksack one. Autofocus, auto keystone, obstacle avoidance and screen fit run on power up, so setup is quick even in the dark. Google TV needs a Google account and an internet connection for first setup, which means a hotspot at a remote site.\n\nIf you drive to a pitch and run a power station, this is the camp cinema in a box. If you walk anywhere, it is the wrong purchase by a long way, and the MC425 or the D1R air will serve you better. Its weight is also the cost of the sealed engine and the big speakers, which are the parts that make it feel like a living room machine. It is not a bank powered unit and it should be judged as a small, loud, certified projector for fixed sites.",
+      "description": "The Nebula P1i is included as the honest heavy option: at 7.3 pounds it is a car boot projector, and it earns that place by being the one unit here with a certified brightness and a proper sound system. It states 380 ANSI lumens with a TUV certification, native 1080p and an all glass lens in a sealed optical engine, which suits a dusty campsite better than an open vent. The 20 watt Dolby speaker pair, flippable through 90 degrees side to side and 200 degrees up and down, is the loudest here by a distance.\n\nSoundcore lists no battery and no USB-C input, so it needs an ordinary outlet, and that makes it a generator or power station unit, not a rucksack one. Autofocus, auto keystone, obstacle avoidance and screen fit run on power up, so setup is quick even in the dark. Google TV needs a Google account and an internet connection for first setup, which means a hotspot at a remote site.\n\nIf you drive to a pitch and run a power station, this is the camp cinema in a box. If you walk anywhere, it is the wrong purchase by a long way, and the MC425 or the D1R air will serve you better. Its weight is also the cost of the sealed engine and the big speakers, which are the parts that make it feel like a living room machine. Judge it as a small, loud, certified projector for fixed sites, not as a bank powered unit.",
       "bestFor": "A car camper with a portable power station who wants certified brightness and loud sound at a fixed pitch.",
       "pros": [
         "380 ANSI lumens is a TUV certified figure, the best checked number here",
@@ -264,7 +264,7 @@
       ],
       "cons": [
         "At 7.3 pounds it is a car boot carry only, never a walk in one",
-        "No battery or USB-C input is stated, so it needs a real outlet",
+        "It has neither a battery nor a USB-C input, so a real outlet is required",
         "Google TV needs an account and a connection for its first setup"
       ],
       "rank": 4,
@@ -319,7 +319,7 @@
           "value": "5W"
         }
       ],
-      "description": "The Magcubic is the lightest unit with a stated brightness here, 200 ANSI lumens at 0.88 pounds, and a tripod mount is part of its stated fixing list. That makes it the natural choice for a camper who wants to hang or stand a projector from a tent pole or a camera tripod. A printed 5.22 feet for an 80 inch image also tells you how much pitch space you need.\n\nTwo hundred ANSI lumens is a dusk figure and a dark one, honestly stated, and it suits a 50 to 60 inch picture on a sheet or a pale tent wall. The panel is native 720p, which is soft on a large sheet and acceptable on a small one. No power input type is published, so a bank is unproven, and I would treat it as a unit that wants its own wall style adapter and test the bank route at home.\n\nIt rotates 180 degrees and carries a 5 watt speaker that is adequate for two or three people and lost in a larger group. A voice air mouse remote and a bundle of apps round it out, with no licensed platform named. Compared with the Lumina Go it prints a brightness figure and a tripod mount, and compared with the MC425 it weighs half as much and says nothing about banks. It is the wrong choice for a long film in a big group, and a good one for a couple in a small tent.",
+      "description": "The Magcubic is the lightest unit with a stated brightness here, 200 ANSI lumens at 0.88 pounds, and a tripod mount is part of its stated fixing list. That makes it the natural choice for a camper who wants to hang or stand a projector from a tent pole or a camera tripod. A printed 5.22 feet for an 80 inch image also tells you how much pitch space you need.\n\nTwo hundred ANSI lumens is a dusk figure and a dark one, honestly stated, and it suits a 50 to 60 inch picture on a sheet or a pale tent wall. The panel is native 720p, which is soft on a large sheet and acceptable on a small one. No power input type is published, so a bank is unproven, and I would treat it as a unit that wants its own wall style adapter and test the bank route at home.\n\nIt rotates 180 degrees and carries a 5 watt speaker that is adequate for two or three people and lost in a larger group. A voice air mouse remote and a bundle of apps round it out, with no licensed platform named. Compared with the Lumina Go it prints a brightness figure and a tripod mount, and compared with the MC425 it weighs half as much and says nothing about banks. A couple in a small tent will like it, and a long film for a big group will outrun its 5 watt speaker.",
       "bestFor": "A couple in a small tent who want the lightest unit with a stated 200 ANSI figure and a tripod mount.",
       "pros": [
         "States 200 ANSI lumens at 0.88 pounds, the lightest stated figure here",
@@ -328,7 +328,7 @@
         "Voice air mouse remote works with cold hands without a menu hunt"
       ],
       "cons": [
-        "No power input type is stated, so a power bank is untested here",
+        "Magcubic never says how it takes power, so a power bank is untested here",
         "Native 720p turns soft once the sheet grows beyond a small size",
         "5W speaker is lost outdoors in anything larger than a small group"
       ],
@@ -384,17 +384,17 @@
           "value": "Larger sound base, Dolby Audio, Bluetooth 5.2"
         }
       ],
-      "description": "I include the E1R because Aurzen's own wording is the plainest statement of what a camping projector must not be. It says no built in battery, it says a wall outlet and the included DC cable are required, and it says USB-C power input is not supported. At 0.97 pounds it looks like a camping projector, and it is one only if the campsite has electric hookup or you carry a power station with an ordinary outlet.\n\nIn every other respect it is a friendly unit: a licensed Roku platform with a free account, a sound base with a chamber three times larger than the body, two way Bluetooth 5.2, AirPlay and a 180 degree stand. A 1.12:1 throw gives 40 to 120 inches, and six picture modes include a low power setting. No brightness is stated, so the picture is a dark room figure by default.\n\nThe lesson is in the contrast with the MC425, which states a bank route in a larger body. The E1R suits a caravan with a socket, a garden with an extension lead, or a holiday cabin, and it is the wrong choice for a tent or a trek. If you want to watch away from any power, skip it, and if you do have an outlet it is a perfectly pleasant small Roku projector that happens to be sold under a camping label.",
+      "description": "I include the E1R because Aurzen's own wording is the plainest statement of what a camping projector must not be. It says no built in battery, it says a wall outlet and the included DC cable are required, and it says USB-C power input is not supported. At 0.97 pounds it looks like a camping projector, and it is one only if the campsite has electric hookup or you carry a power station with an ordinary outlet.\n\nIn every other respect it is a friendly unit: a licensed Roku platform with a free account, a sound base with a chamber three times larger than the body, two way Bluetooth 5.2, AirPlay and a 180 degree stand. A 1.12:1 throw gives 40 to 120 inches, and six picture modes include a low power setting. The E1R's brightness is simply not published, so the picture is a dark room figure by default.\n\nThe lesson is in the contrast with the MC425, which states a bank route in a larger body. The E1R suits a caravan with a socket, a garden with an extension lead, or a holiday cabin, and it is the wrong choice for a tent or a trek. Away from any power it is no use at all, but with an outlet it is a pleasant small Roku projector that happens to carry a camping label.",
       "bestFor": "A caravan or cabin with a wall socket, where weight under a pound and Roku apps are the priority.",
       "pros": [
-        "Record is blunt about power, so there is no chance of a nasty surprise",
+        "Aurzen's own wording is blunt about power, so nobody gets a nasty surprise",
         "Licensed Roku TV with a free account runs the main apps without a stick",
         "Larger sound base with Dolby Audio beats most mini projector speakers",
         "At 0.97 pounds it carries easily to any pitch that has a socket"
       ],
       "cons": [
         "No battery and no USB-C input, so it is useless away from an outlet",
-        "No brightness figure is stated, so dusk performance is unknown",
+        "Brightness is not published anywhere, so dusk performance is unknown",
         "Roku activation needs an account and an internet connection first"
       ],
       "rank": 6,
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "The power route first",
-      "description": "We evaluated every unit on how it gets power with no wall socket, because that decides whether it works at all. A stated USB-C PD input with a minimum wattage ranked above any picture quality, and a mains only unit was marked down hard. The MC425 and D1R air led on that basis, and the E1R's blunt record put it last."
+      "description": "We evaluated every unit on how it gets power with no wall socket, because that decides whether it works at all. A stated USB-C PD input with a minimum wattage ranked above any picture quality, and a mains only unit was marked down hard. The MC425 and D1R air led on that basis, and the E1R's blunt power wording put it last."
     },
     {
       "title": "Weight in pounds",
@@ -450,7 +450,7 @@
     },
     {
       "title": "What the score means",
-      "description": "The Performance Score is an argument about power route, carrying weight and dusk brightness, assembled from what the team found handling these units and what each model states. No runtime reading from a bench sits behind it, and none of the six states a built in battery. A reader who always camps with a hookup would weigh the E1R higher."
+      "description": "No bench produced a runtime, and none of the six publishes a built in battery. Power route, carrying weight and dusk brightness drive the score, with the team's handling and each maker's published figures as the inputs, and someone who always camps with a hookup would weigh the E1R higher."
     }
   ],
   "howToChoose": [
@@ -707,7 +707,7 @@
     },
     {
       "q": "How long do these projectors last outdoors?",
-      "a": "The records give no outdoor life or weather rating for any of the six, and none is stated to be waterproof, so treat them as dry weather units. The Nebula's sealed engine helps with dust, and the Lumina Go's two year warranty covers hardware faults. Keep any of them off wet grass and out of dew, and let them warm up before use."
+      "a": "No outdoor life or weather rating is published for any of the six, and none is described as waterproof, so treat them as dry weather units. The Nebula's sealed engine helps with dust, and the Lumina Go's two year warranty covers hardware faults. Keep any of them off wet grass and out of dew, and let them warm up before use."
     }
   ],
   "relatedGuides": [

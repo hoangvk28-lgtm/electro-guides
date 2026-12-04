@@ -68,7 +68,7 @@
         "Desktop, tripod, wall and ceiling positions give four ways to place it"
       ],
       "cons": [
-        "Native 1080p with 4K decoding only, so it is not a true 4K picture",
+        "Native 1080p with 4K decoding only, so 4K files are scaled down",
         "Zoom is not described as optical, so shrinking the image probably costs pixels",
         "No stand rotation is stated, so it needs a bracket to aim upward"
       ],
@@ -198,7 +198,7 @@
         "A stated two year replacement service beats most small units here"
       ],
       "cons": [
-        "No throw ratio or distance is printed, so a short room is a guess",
+        "HAPPRUN prints no distance for 100 inches, so a short room is a guess",
         "ISO 21118 is named but the actual lumen figure is not given",
         "Digital zoom crops the panel, so shrinking the image costs sharpness"
       ],
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Weight, stand rotation and throw distance carry most of it, with the honesty of the brightness figure and the platform behind. It is an editorial score assembled from the figures each maker prints and our own judgement of the compromises, so read it as an ordered argument for a low ceiling and not as a lab reading."
+      "description": "Weight, stand rotation and throw distance do most of the work in this score, with the honesty of the brightness figure and the app platform behind them. We assembled it from what each maker prints and our own sense of the compromises, which makes it an ordered argument about low ceilings and nothing like a lab reading."
     }
   ],
   "howToChoose": [
@@ -635,7 +635,7 @@
     {
       "spec": "3,000 ANSI lumens",
       "meaning": "The Dxyiitoo claims this on a 2.09 pound body, which is unusual for the size. No test is described beside it.",
-      "watchFor": "An ANSI figure that is several times what comparable small units state."
+      "watchFor": "Dxyiitoo's 3,000 ANSI, several times what comparable small units state."
     },
     {
       "spec": "About 25 dB",

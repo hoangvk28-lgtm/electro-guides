@@ -10,9 +10,9 @@
   "introParagraphs": [
     "A speaker is not a fixed resistance, however neatly its label says eight ohms. The figure printed on the back is a nominal one, a convenient summary of an impedance that rises and falls across the frequency range, and in many designs it dips well below the label in the bass or the upper midrange. A speaker marked eight ohms can present four for a stretch, and what an amplifier sees at that moment is what decides whether it copes.",
     "The physics is blunt. For the same voltage, halving the impedance doubles the current the amplifier has to supply, and current is what heats the output stage. A receiver built and rated only for eight ohm loads can run into its protection circuit when it meets a speaker that dips low at volume, and the result is a click, a silent room and a flashing light. The fix is not a bigger wattage number but a receiver that states it can drive lower loads, which is rarer than it should be.",
-    "This guide ranks six products on the impedance range they state, and says plainly when a maker states only one load or none. It also keeps the usual discipline about power, because a wattage with no impedance, channel count or distortion beside it is not a comparison. The result is a short list in which most picks tell you a little and one tells you a great deal. Whatever you choose, treat a printed load range as a design promise and test it with your own speakers."
+    "This guide ranks six products on the impedance range they state, and says plainly when a maker states only one load or none. It also keeps the usual discipline about power, because a wattage with no load, channel count or distortion beside it is not a comparison. The result is a short list in which most picks tell you a little and one tells you a great deal. Whatever you choose, treat a printed load range as a design promise and test it with your own speakers."
   ],
-  "expertTake": "Find the lowest impedance the maker says the amplifier will drive, and compare it with your speakers' nominal figure and their minimum. A nominal 8 ohm speaker can dip towards 4, so a receiver stated only for 8 is a risk at volume. Read power with its conditions: impedance, channels driven and distortion. A figure at 6 ohms with 10 percent distortion and one channel driven is a different number from 80 watts at 8 ohms and 0.08 percent. A receiver that states a 4 ohm floor has told you what it was built for, and one that does not has told you nothing.",
+  "expertTake": "Find the lowest impedance the maker says the amplifier will drive, and compare it with your speakers' nominal figure and their minimum. A nominal 8 ohm speaker can dip towards 4, so a receiver stated only for 8 is a risk at volume. Read power with its conditions: the load, the channel count and the distortion limit. A figure at 6 ohms with 10 percent distortion and one channel driven is a different number from 80 watts at 8 ohms and 0.08 percent. A receiver that states a 4 ohm floor has told you what it was built for, and one that does not has told you nothing.",
   "products": [
     {
       "asin": "B095PXJP7R",
@@ -59,7 +59,7 @@
           "value": "20.7 pounds"
         }
       ],
-      "description": "Pioneer prints two power figures with their conditions, and the pair is the most useful thing on this page. At 8 ohms the receiver gives 80 watts per channel from 20Hz to 20kHz with 0.08 percent distortion and two channels driven, which is the honest form of a rating. At 6 ohms it gives 170 watts at 1kHz with 10 percent distortion and a single channel driven, which is a much looser test, and the gap between the two numbers is the lesson: 170 is more than double 80, and it describes a very different machine state.\n\nThat means the second number tells you almost nothing about a speaker that dips to 4 ohms in the bass, while the first tells you what the amplifier does cleanly. A buyer with 8 ohm speakers has a straightforward match, and a buyer with 6 ohm speakers has evidence the amplifier is built for them. Neither figure speaks to 4 ohms, so the lowest load Pioneer states is 6.\n\nIt plays Dolby Atmos, DTS:X and a Height Virtualizer across seven channels, is a network receiver, and weighs 20.7 pounds. It states no HDMI version in what Pioneer publishes. It is the pick for a buyer who wants to understand their power, and the HZ5800 is the one for a buyer with a true 4 ohm load, though that is an amplifier with no decoding.",
+      "description": "Pioneer prints two power figures with their conditions, and the pair is the most useful thing on this page. At 8 ohms the receiver gives 80 watts per channel from 20Hz to 20kHz with 0.08 percent distortion and two channels driven, which is the honest form of a rating. At 6 ohms it gives 170 watts at 1kHz with 10 percent distortion and a single channel driven, which is a much looser test, and the gap between the two numbers is the lesson: 170 is more than double 80, and it describes a very different machine state.\n\nThat means the second number tells you almost nothing about a speaker that dips to 4 ohms in the bass, while the first tells you what the amplifier does cleanly. A buyer with 8 ohm speakers has a straightforward match, and a buyer with 6 ohm speakers has evidence the amplifier is built for them. Neither figure speaks to 4 ohms, so the lowest load Pioneer states is 6.\n\nIt plays Dolby Atmos, DTS:X and a Height Virtualizer across seven channels, is a network receiver, and weighs 20.7 pounds. It states no HDMI version in what Pioneer publishes. Buyers who want to understand their power should start here, and the HZ5800 is the one for a buyer with a true 4 ohm load, though that is an amplifier with no decoding.",
       "bestFor": "A room with 6 or 8 ohm speakers where the buyer wants to see the test conditions behind the wattage.",
       "pros": [
         "States power at both 8 ohms with 0.08% THD and 6 ohms with 10% THD",
@@ -254,7 +254,7 @@
           "value": "19 pounds"
         }
       ],
-      "description": "Denon says 80 watts per channel and stops, so for this guide's question the answer is silence: no impedance, no channel count driven and no distortion are published beside the figure. That is the situation for most receivers at this price, and it is not a fault so much as a gap. A buyer with 8 ohm speakers can use it with confidence, as most buyers do, and a buyer with 4 ohm speakers has to look elsewhere for evidence.\n\nWhat it does state is a full home theatre set: six HDMI inputs with three dedicated 8K, Atmos, DTS:X and Height Virtualization, HEOS multi-room, AirPlay 2 and Alexa. It also lists two subwoofer pre-outs, which let a powered sub take the bass off the main amplifier, and that matters with difficult speakers because the lowest frequencies are where the load is heaviest. A powered sub and small speakers on a high-pass crossover is the usual way to ease a hard load.\n\nIt weighs 19 pounds, which suggests a robust power supply without proving one. It sits in the published 4K 120Hz guide, and for loads the guidance is the same: a good receiver with an unquantified low-impedance ability. A buyer with demanding speakers should pair it with a high-pass crossover, and one who wants a stated load should choose the Pioneer VSX935.",
+      "description": "Denon says 80 watts per channel and stops, so for this guide's question the answer is silence: no load, no channel count and no distortion limit are published beside the figure. That is the situation for most receivers at this price, and it is not a fault so much as a gap. A buyer with 8 ohm speakers can use it with confidence, as most buyers do, and a buyer with 4 ohm speakers has to look elsewhere for evidence.\n\nWhat it does state is a full home theatre set: six HDMI inputs with three dedicated 8K, Atmos, DTS:X and Height Virtualization, HEOS multi-room, AirPlay 2 and Alexa. It also lists two subwoofer pre-outs, which let a powered sub take the bass off the main amplifier, and that matters with difficult speakers because the lowest frequencies are where the load is heaviest. A powered sub and small speakers on a high-pass crossover is the usual way to ease a hard load.\n\nIt weighs 19 pounds, which suggests a robust power supply without proving one. Our 4K 120Hz guide ranks it well, and for loads the verdict is similar: a good receiver with an unquantified low-impedance ability. A buyer with demanding speakers should pair it with a high-pass crossover, and one who wants a stated load should choose the Pioneer VSX935.",
       "bestFor": "A full home theatre with 8 ohm speakers and a subwoofer, where the load is gentle.",
       "pros": [
         "Two subwoofer pre-outs let a powered sub take the heaviest bass load",
@@ -263,7 +263,7 @@
         "At 19 pounds it is lighter than the Pioneer VSX935 for its feature set"
       ],
       "cons": [
-        "No impedance, channels driven or distortion is stated with the 80W",
+        "Denon states none of the test behind its 80W, so a 4 ohm load is a gamble",
         "No lowest load is named, so a 4 ohm speaker is a gamble",
         "A bigger wattage number would not fix an unstated load rating"
       ],
@@ -319,11 +319,11 @@
           "value": "16.8 pounds"
         }
       ],
-      "description": "Yamaha describes 70 watts of authoritative power and never states an impedance, so the load question goes unanswered here too. What it adds is a feature that quietly helps a difficult load: a setup microphone measures the room and speakers and adjusts the sound, and a good correction system trims excess bass energy that makes a low-impedance dip worse. That is a help to the sound and not to the amplifier's safety.\n\nThe unit is a modern, light, five channel receiver with 4K120 and 8K60 HDMI, ALLM, VRR and eARC, and at 16.8 pounds it is the lightest here with those features. Light does not mean weak, though it suggests a smaller power supply than the Pioneer VSX935 carries, and that is the thing that matters for a hard load. A buyer with 4 ohm speakers should not choose it on faith.\n\nIt is the pick for a small to medium room with ordinary 8 ohm speakers, a console and a wish for easy calibration, and it loses to the Pioneer on stated conditions and to the HZ5800 on a stated 4 ohm rating. Anyone with demanding speakers should add a subwoofer and a crossover, and a buyer whose speakers are efficient and 8 ohm will find it more than adequate.",
+      "description": "Yamaha describes 70 watts of authoritative power and never states an impedance, so the load question goes unanswered here too. What it adds is a feature that quietly helps a difficult load: a setup microphone measures the room and speakers and adjusts the sound, and a good correction system trims excess bass energy that makes a low-impedance dip worse. That is a help to the sound and not to the amplifier's safety.\n\nThe unit is a modern, light, five channel receiver with 4K120 and 8K60 HDMI, ALLM, VRR and eARC, and at 16.8 pounds it is the lightest here with those features. Light does not mean weak, though it suggests a smaller power supply than the Pioneer VSX935 carries, and that is the thing that matters for a hard load. A buyer with 4 ohm speakers should not choose it on faith.\n\nAim it at a small to medium room with ordinary 8 ohm speakers, a console and a wish for easy calibration, and it loses to the Pioneer on stated conditions and to the HZ5800 on a stated 4 ohm rating. Anyone with demanding speakers should add a subwoofer and a crossover, and a buyer whose speakers are efficient and 8 ohm will find it more than adequate.",
       "bestFor": "A small to medium room with ordinary 8 ohm speakers and a console that wants easy calibration.",
       "pros": [
         "An included microphone calibrates the room and trims bass excess",
-        "4K120 and 8K60 with ALLM, VRR and eARC are all stated together",
+        "Yamaha prints 4K120, 8K60, ALLM, VRR and eARC together as a set",
         "At 16.8 pounds it is the lightest unit here with modern HDMI",
         "Bluetooth Multipoint keeps two sources paired and switchable"
       ],
@@ -412,7 +412,7 @@
     },
     {
       "criterion": "Power with its three conditions",
-      "explanation": "A wattage figure needs impedance, channels driven and distortion. The Pioneer VSX935 gives all three twice: 80 watts at 8 ohms and 0.08% THD with two channels driven, and 170 watts at 6 ohms and 10% THD with one. That 170 is more than double the 80, because the test is looser, not because the amplifier is twice as strong. The Denon AVR-X1700H's 80W and Yamaha RX300A's 70W state none. Ask for the figure at 8 ohms with two channels driven and a distortion limit under 0.1 percent if you can find it."
+      "explanation": "A wattage figure needs a load, a channel count and a distortion limit. The Pioneer VSX935 gives all three twice: 80 watts at 8 ohms and 0.08% THD with two channels driven, and 170 watts at 6 ohms and 10% THD with one. That 170 is more than double the 80, because the test is looser, not because the amplifier is twice as strong. The Denon AVR-X1700H's 80W and Yamaha RX300A's 70W state none. Ask for the figure at 8 ohms with two channels driven and a distortion limit under 0.1 percent if you can find it."
     },
     {
       "criterion": "Peak against continuous",
@@ -438,7 +438,7 @@
     },
     {
       "title": "Power conditions checked",
-      "description": "We looked for impedance, channels driven and distortion beside every wattage. The Pioneer VSX935 supplied all three twice and earned top marks for it, while the Denon AVR-X1700H and Yamaha RX300A supplied none. The team's view is that a number without conditions is a label, and we ranked accordingly. Wherever a figure lacked its conditions, we scored it as a label rather than a measurement."
+      "description": "We looked for a load, a channel count and a distortion limit beside every wattage. The Pioneer VSX935 supplied all three twice and earned top marks for it, while the Denon AVR-X1700H and Yamaha RX300A supplied none. A number without conditions is a label, and we ranked accordingly. Wherever a figure lacked its conditions, we scored it as a label rather than a measurement."
     },
     {
       "title": "Peak figures discounted",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from the stated floor, the conditions behind the power, the protection and sub options, and what the unit decodes. It is not a bench result, and no speaker was driven to produce it. A pick that states less is scored on less. A score built this way ranks disclosure, which is the honest reading of what these makers have published."
+      "description": "The stated impedance floor leads, then the conditions behind the power, then protection and subwoofer options, then decoding. No speaker was driven for the score, which ranks what has been published about hard loads."
     }
   ],
   "howToChoose": [
@@ -620,7 +620,7 @@
     {
       "spec": "80W at 8 ohms, 0.08% THD, 2 channels driven",
       "meaning": "The Pioneer VSX935's honest rating: low distortion across the audio band with two channels working. It is the form to look for.",
-      "watchFor": "A wattage with no distortion or channels driven."
+      "watchFor": "Denon's 80W with no distortion limit or channel count beside it."
     },
     {
       "spec": "170W at 6 ohms, 10% THD, 1 channel driven",
@@ -650,7 +650,7 @@
     {
       "spec": "Two subwoofer pre-outs",
       "meaning": "The Denon AVR-X1700H can send the bass to powered subs, which unloads the main amplifier. They are outputs, not included subs.",
-      "watchFor": "A 7.2 label read as two subwoofers in the box."
+      "watchFor": "A 7.2 on the Denon AVR-X1700H taken to mean two subs ship with it."
     }
   ],
   "maintenance": [
@@ -703,7 +703,7 @@
     },
     {
       "q": "How long will the receiver be supported?",
-      "a": "No maker prints a software window or a warranty length for these. The network receivers get firmware updates, and the amplifiers have little to update. Test your speakers at volume before the return window closes. Whatever you buy, listen at high volume for ten minutes on day one and send it back if protection trips."
+      "a": "Pioneer, Denon, Yamaha, AUDISHAKO and Pyle state neither a warranty length nor a firmware window. The network receivers get firmware updates, and the amplifiers have little to update. Test your speakers at volume before the return window closes. Whatever you buy, listen at high volume for ten minutes on day one and send it back if protection trips."
     },
     {
       "q": "Can I run two pairs of speakers?",

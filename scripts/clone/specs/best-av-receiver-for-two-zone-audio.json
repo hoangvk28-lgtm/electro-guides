@@ -70,7 +70,7 @@
       "cons": [
         "Onkyo does not say whether the zone borrows main-room channels",
         "At 22.93 pounds it needs the deepest and best ventilated cabinet",
-        "The 210 W figure has no impedance, channels driven or distortion"
+        "Onkyo's 210W is printed with no load or channel count behind it"
       ],
       "rank": 1,
       "amazonUrl": "https://www.amazon.com/dp/B09LH9XZJ5?tag=electroguides-20",
@@ -134,7 +134,7 @@
       ],
       "cons": [
         "No amplified Zone 2 output is described, so a wired second room is unconfirmed",
-        "The 80W per channel rating gives no impedance or distortion",
+        "Denon's 80W per channel comes with no load or distortion figure",
         "A second HEOS device is an extra purchase for the other room"
       ],
       "rank": 2,
@@ -328,7 +328,7 @@
         "At 5.25 inches tall it slides into a standard AV cabinet"
       ],
       "cons": [
-        "Both pairs always play the same source, so it is not a true second zone",
+        "Both pairs always carry one source, so it cannot act as a separate zone",
         "Running two 8 ohm pairs together approaches 4 ohms, below its stated range",
         "No HDMI, decoding or surround, so it is stereo music only"
       ],
@@ -394,7 +394,7 @@
       ],
       "cons": [
         "No power figure is printed, so it cannot be ranked on wattage",
-        "Both pairs play the same source, so it is not a true second zone",
+        "Both pairs follow the same input, so there is no independent second source",
         "No HDMI, decoding or surround, so it is stereo music only"
       ],
       "rank": 6,
@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Impedance when two pairs share one amplifier",
-      "explanation": "Two 8 ohm speaker pairs wired in parallel present about 4 ohms, which a stereo amplifier rated for 6 to 16 ohms, like the Sony STR-DH190, may not like at volume. Two pairs on one pair of channels is the classic way to trip protection. A receiver that states a 4 ohm rating would be safer, and none of these six does. Use the A/B switch for one pair at a time if in doubt. The Yamaha R-S202BL prints no impedance range at all, which is a reason to keep it to one pair at a time."
+      "explanation": "Two 8 ohm speaker pairs wired in parallel present about 4 ohms, which a stereo amplifier rated for 6 to 16 ohms, like the Sony STR-DH190, may not like at volume. Two pairs on one pair of channels is the classic way to trip protection. A receiver that states a 4 ohm rating would be safer, and none of these six does. Use the A/B switch for one pair at a time if in doubt. The Yamaha R-S202BL prints no speaker load range at all, which is a reason to keep it to one pair at a time."
     },
     {
       "criterion": "HDMI and decoding in the main room",
@@ -434,11 +434,11 @@
   "howWeEvaluated": [
     {
       "title": "Discrete or borrowed, first",
-      "description": "The axis for this guide is whether a second zone is discrete or borrows channels from the main amplifier. We read each record for the word discrete, for a wired Zone 2 and for wireless multi-room, and ranked the Onkyo TX-NR6100 first because it is the only one to say discrete. A record that said only multi-room scored lower."
+      "description": "The axis for this guide is whether a second zone is discrete or borrows channels from the main amplifier. We looked for the word discrete, for a wired Zone 2 and for wireless multi-room, and ranked the Onkyo TX-NR6100 first because it is the only one to say discrete. A record that said only multi-room scored lower."
     },
     {
       "title": "Channel arithmetic done for each pick",
-      "description": "For every seven channel receiver we subtracted two channels for the zone and reported what the lounge keeps. That turned the Denon AVR-X1700H, Yamaha RX-V6A and Onkyo TX-NR5100 into 5.2 receivers when a wired zone runs, unless the manual says otherwise. The team's view is that this sum is the part buyers never see."
+      "description": "For every seven channel receiver we subtracted two channels for the zone and reported what the lounge keeps. That turned the Denon AVR-X1700H, Yamaha RX-V6A and Onkyo TX-NR5100 into 5.2 receivers when a wired zone runs, unless the manual says otherwise. This sum is the part buyers never see."
     },
     {
       "title": "Source and picture in the second room",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from zone disclosure, channel arithmetic, source flexibility and main-room features. It is not a bench result, and no zone was wired to produce it. A record that states less about its zone is scored on less, whatever its headline wattage."
+      "description": "Zone disclosure, channel arithmetic, source flexibility and main-room features make up this number. No second zone was wired to test it, and a receiver that says little about its zone is scored on that silence however large its wattage looks."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the complaint to its cause",
-      "intro": "These are the usual disappointments with a second zone, with the mechanism behind each.",
+      "intro": "A second zone goes wrong in familiar ways, and each row gives the mechanism.",
       "table": {
         "headers": [
           "What you notice",
@@ -640,7 +640,7 @@
     {
       "spec": "100W x 2 at 8 ohms, 1kHz",
       "meaning": "The Sony STR-DH190 states its load and test frequency. It drives two pairs in parallel at about half the impedance.",
-      "watchFor": "A power figure with no impedance, as on the Yamaha R-S202BL."
+      "watchFor": "Yamaha's R-S202BL prints no wattage load at all."
     },
     {
       "spec": "Speaker impedance 6 to 16 ohms",

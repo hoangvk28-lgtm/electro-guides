@@ -12,7 +12,7 @@
     "The trouble is that the phrase covers a wide range of products. The best systems sample several listening positions, correct a wide band of frequencies and let you review the result. The cheapest tiers measure one seat, correct a narrow range and set little more than levels and distances. A receiver can say room correction on the box and deliver either, and the maker rarely says which, so the buyer is left comparing a feature with no specification beside it.",
     "This guide ranks six receivers on exactly that gap. It looks for a named system, a stated number of listening positions and a stated frequency range, and it reports honestly that most of them state none of these. It also keeps the usual discipline about power, HDMI generation and what a five channel layout needs, because a good calibration on a receiver with a dead HDMI port is not a good purchase."
   ],
-  "expertTake": "Look for three things in each record: a named correction system, a microphone in the box and a stated number of listening positions. Under $500 you will usually get the first two at best. If a record says nothing, set levels and distances by hand with a tape measure and a phone app, and spend the saved money on speaker cables or a second sub. Then check HDMI and decoding, which age faster than calibration does. A receiver that describes how it measures your room is worth more than one that only says room correction on the front panel.",
+  "expertTake": "Look for three things on each receiver: a named correction system, a microphone in the box and a stated number of listening positions. Under $500 you will usually get the first two at best. If the maker says nothing, set levels and distances by hand with a tape measure and a phone app, and spend the saved money on speaker cables or a second sub. Then check HDMI and decoding, which age faster than calibration does. A receiver that describes how it measures your room is worth more than one that only says room correction on the front panel.",
   "products": [
     {
       "asin": "B0H17HMPYZ",
@@ -59,17 +59,17 @@
           "value": "16.8 pounds"
         }
       ],
-      "description": "This is the only record here that puts a setup microphone in the box and describes what it does: it measures the room's acoustics and the speakers' characteristics and optimises the sound automatically. It does not name the system, the number of listening positions or the frequency range, so I rank it first on the correction axis because it describes the process and not because it is proven. For a buyer who has never calibrated a room, a microphone in the box is the single most useful thing.\n\nThe rest of the specification is strong for the money. 4K at 120Hz and 8K at 60Hz are stated with ALLM, VRR and eARC, Dolby Atmos and DTS Virtual:X are listed, and layouts of 3.1.2 with up-firing or in-ceiling heights are explicitly described, which is rare on a five channel box. Bluetooth Multipoint lets two sources stay paired and switch instantly, and four scene presets store custom settings.\n\nThe 70W rating comes with no impedance, channels driven or distortion, and no HDMI input count is given, so a console, PC and streamer buyer should check which inputs carry the fast signal. It weighs 16.8 pounds. Against the Denon AVR-S570BT it is calibrated and uncounted, and the Denon is counted and uncalibrated. A buyer with an untreated room should choose this, and one who needs a certain count of 8K inputs should choose the Denon.",
+      "description": "This is the only unit here with a setup microphone in the box and describes what it does: it measures the room's acoustics and the speakers' characteristics and optimises the sound automatically. It does not name the system, the number of listening positions or the frequency range, so I rank it first on the correction axis because it describes the process and not because it is proven. For a buyer who has never calibrated a room, a microphone in the box is the single most useful thing.\n\nThe rest of the specification is strong for the money. 4K at 120Hz and 8K at 60Hz are stated with ALLM, VRR and eARC, Dolby Atmos and DTS Virtual:X are listed, and layouts of 3.1.2 with up-firing or in-ceiling heights are explicitly described, which is rare on a five channel box. Bluetooth Multipoint lets two sources stay paired and switch instantly, and four scene presets store custom settings.\n\nYamaha prints 70W with no test behind it and no HDMI input count either, so a console, PC and streamer buyer should check which inputs carry the fast signal. It weighs 16.8 pounds. Against the Denon AVR-S570BT it is calibrated and uncounted, and the Denon is counted and uncalibrated. A buyer with an untreated room should choose this, and one who needs a certain count of 8K inputs should choose the Denon.",
       "bestFor": "A living room with an untreated space, five speakers and a console, where a microphone in the box is the priority.",
       "pros": [
         "A setup microphone is included and the correction process is described",
-        "4K120 and 8K60 with ALLM, VRR and eARC are all stated together",
+        "Yamaha lists 4K120, 8K60, ALLM, VRR and eARC in one breath",
         "3.1.2 layouts with up-firing or ceiling heights are described outright",
         "Bluetooth Multipoint keeps two sources paired and switchable"
       ],
       "cons": [
         "The correction system, seat count and frequency range are not named",
-        "The 70W rating gives no impedance, channels driven or distortion",
+        "Yamaha's 70W has no load or channel count to hold against Denon's draw",
         "No count of full-bandwidth HDMI inputs is given for several devices"
       ],
       "rank": 1,
@@ -124,7 +124,7 @@
           "value": "16.3 pounds"
         }
       ],
-      "description": "YPAO is the only correction system any record here names, and for a buyer who wants to read about the thing before buying it, that is a real advantage. Yamaha's YPAO is widely understood to measure from the microphone position and set levels, distances and equalisation, though Yamaha does not say how many seats it samples or how many bands it corrects, so I report only the name. The audio delay range of 0 to 500ms is also stated.\n\nYamaha contradicts itself on HDMI, calling the ports HDMI 2.1 beside HDCP 2.2 and a plain 4K description, so I treat the 2.1 label as unproven. HDR10, Dolby Vision and HLG are listed, along with four inputs, one output and CEC. No wattage is printed, which makes it impossible to rank on power, and there is only Bluetooth for wireless.\n\nIt is the oldest design in the group, so look at the date on the box. Where it beats the Yamaha RX300A is the named system, and where it loses is the stated gaming features and the included microphone, which Yamaha does not mention here. A buyer with a Blu-ray player and a 4K TV gets what they need, and a buyer with a current console should step up.",
+      "description": "YPAO is the only correction system any of the six names, and for a buyer who wants to read about the thing before buying it, that is a real advantage. Yamaha's YPAO is widely understood to measure from the microphone position and set levels, distances and equalisation, though Yamaha does not say how many seats it samples or how many bands it corrects, so I report only the name. The audio delay range of 0 to 500ms is also stated.\n\nYamaha contradicts itself on HDMI, calling the ports HDMI 2.1 beside HDCP 2.2 and a plain 4K description, so I treat the 2.1 label as unproven. HDR10, Dolby Vision and HLG are listed, along with four inputs, one output and CEC. No wattage is printed, which makes it impossible to rank on power, and there is only Bluetooth for wireless.\n\nIt is the oldest design in the group, so look at the date on the box. Where it beats the Yamaha RX300A is the named system, and where it loses is the stated gaming features and the included microphone, which Yamaha does not mention here. Fine for a disc player and a 4K TV, and a poor fit once a current console joins the rack.",
       "bestFor": "A 5.1 room with a 4K TV and a Blu-ray player where a named, familiar calibration system is the draw.",
       "pros": [
         "YPAO is a named system, so the feature can be researched before buying",
@@ -189,8 +189,8 @@
           "value": "Not reliably stated"
         }
       ],
-      "description": "The HD Setup Assistant walks you through connecting the TV and offers specific EQ settings to optimise the surround sound, which is a guided set-up, not a measured one. No microphone is mentioned, no system is named and no seat count is given, so on this guide's axis it sits behind the two Yamahas. What it gains is the clearest HDMI statement in the category: four HDMI 2.1 8K inputs and one output, with eARC up to 40 Gbps.\n\nDenon also lets you check its power. It states 70W across five channels and a 310W draw from the wall, and 5 x 70 is 350, so the rating cannot describe all five channels at full output, which is exactly the sort of arithmetic that exposes a best-case claim. VRR and QFT are listed, as are Dolby Vision, HDR10+, DTS-HD Master Audio and Dolby TrueHD.\n\nIt is Bluetooth only for streaming, and the weight printed for it is clearly a data error, so I give none. For a buyer who knows how to set levels with a phone app, the HDMI count is worth more than a microphone, and it is the pick for a small room with several fast sources. Anyone new to calibration should choose the Yamaha RX300A.",
-      "bestFor": "A small room with a console, a PC and a streamer where every HDMI input needs to be fast and set-up is done by hand.",
+      "description": "The HD Setup Assistant walks you through connecting the TV and offers specific EQ settings to optimise the surround sound, which is a guided set-up, not a measured one. No microphone is mentioned, no system is named and no seat count is given, so on this guide's axis it sits behind the two Yamahas. What it gains is the clearest HDMI statement in the category: four HDMI 2.1 8K inputs and one output, with eARC up to 40 Gbps.\n\nDenon also lets you check its power. It states 70W across five channels and a 310W draw from the wall, and 5 x 70 is 350, so the rating cannot describe all five channels at full output, which is exactly the sort of arithmetic that exposes a best-case claim. VRR and QFT are listed, as are Dolby Vision, HDR10+, DTS-HD Master Audio and Dolby TrueHD.\n\nIt is Bluetooth only for streaming, and the weight printed for it is clearly a data error, so I give none. For a buyer who knows how to set levels with a phone app, the HDMI count is worth more than a microphone, and a small room with several fast sources is where it earns its place. Anyone new to calibration should choose the Yamaha RX300A.",
+      "bestFor": "A compact room where three fast sources share the rack and set-up is done by hand.",
       "pros": [
         "Four HDMI 2.1 8K inputs make the fast-port count unambiguous",
         "A stated 310W draw lets you sanity-check the 70W rating",
@@ -254,12 +254,12 @@
           "value": "17.1 pounds"
         }
       ],
-      "description": "Sony is the only maker that prints the conditions behind its power: 725W at 6 ohms, at 1kHz, with total harmonic distortion of 0.9 percent. That is more honest than most, though the distortion figure is a loose limit, ten times the 0.08 percent that a cleaner rating would use, and the 725W reads as a sum across the channels and not a per-channel number. If it is a sum, five channels share it at roughly 145W each into 6 ohms at 1kHz, which is a single frequency and not music.\n\nOn the correction axis it is the weakest of the real receivers, since no system, microphone or setup tool is named. It offers S-Force PRO, a virtual front surround that makes a two-speaker layout sound wider, which is a processing effect and not room correction. Four HDMI inputs, one output and ARC are stated, with 4K HDR pass-through, and Bluetooth standby turns the receiver on from a phone.\n\nIt weighs 17.1 pounds and has an FM tuner, four stereo RCA inputs and two digital audio outputs. HDMI generation is not stated beyond HDCP 2.2. It suits a buyer who values a published power condition and a plain layout, and it loses to the Yamaha RX300A on calibration and gaming. Sony says nothing about eARC or 4K at 120Hz.",
+      "description": "Sony is the only maker that prints the conditions behind its power: 725W at 6 ohms, at 1kHz, with total harmonic distortion of 0.9 percent. That is more honest than most, though the distortion figure is a loose limit, ten times the 0.08 percent that a cleaner rating would use, and the 725W reads as a sum across the channels and not a per-channel number. If it is a sum, five channels share it at roughly 145W each into 6 ohms at 1kHz, which is a single frequency and not music.\n\nOn the correction axis it is the weakest of the real receivers, since no system, microphone or setup tool is named. It offers S-Force PRO, a virtual front surround that makes a two-speaker layout sound wider, which is a processing effect and not room correction. Four HDMI inputs, one output and ARC are stated, with 4K HDR pass-through, and Bluetooth lets a phone wake it from standby.\n\nIt weighs 17.1 pounds and has an FM tuner, four stereo RCA inputs and two digital audio outputs. HDMI generation is not stated beyond HDCP 2.2. It suits a buyer who values a published power condition and a plain layout, and it loses to the Yamaha RX300A on calibration and gaming. Sony says nothing about eARC or 4K at 120Hz.",
       "bestFor": "A 5.1 room for a TV and a Blu-ray player where a stated power condition and Bluetooth standby matter more than calibration.",
       "pros": [
         "Power is stated at 6 ohms, 1kHz and 0.9% THD, which is rare",
         "Four HDMI inputs with ARC and 4K HDR pass-through cover a TV setup",
-        "Bluetooth standby turns the receiver on from a phone without a remote",
+        "A paired phone can wake the Sony from standby with no remote",
         "S-Force PRO gives a wider sound from a two-speaker layout"
       ],
       "cons": [
@@ -319,17 +319,17 @@
           "value": "11.24 pounds"
         }
       ],
-      "description": "This is a receiver in the plain sense: it decodes Dolby and DTS natively into five channels, has four HDMI inputs and one output with ARC, and weighs 11.24 pounds. That is all JBL says, and on the correction axis it says nothing at all, so the JBL has no named system, no microphone and no setup tool. A buyer who picks it is committing to setting levels and distances by hand, which is perfectly doable with a tape measure and a free phone app.\n\nSixty watts across five channels comes without impedance, channels driven or distortion. The 4K statement does not say whether HDR or 4K at 120Hz passes, and the ARC is plain ARC, so lossless audio from the TV is not promised. Bluetooth 5.1 with Low Energy is the only wireless feature. It is the lightest receiver in the group, which makes it easier to fit into a shallow shelf, and it is the simplest to understand.\n\nThe case for it is a bedroom or small lounge with a modest speaker set, where room correction is a luxury and weight matters. Against the Yamaha RX300A it saves five pounds and loses every feature that matters to a new buyer. Anyone with an awkward room should choose a unit with a microphone.",
+      "description": "This is a receiver in the plain sense: it decodes Dolby and DTS natively into five channels, has four HDMI inputs and one output with ARC, and weighs 11.24 pounds. That is all JBL says, and on the correction axis it says nothing at all, so the JBL has no named system, no microphone and no setup tool. A buyer who picks it is committing to setting levels and distances by hand, which is perfectly doable with a tape measure and a free phone app.\n\nJBL's sixty watts across five channels carries no test conditions. The 4K statement does not say whether HDR or 4K at 120Hz passes, and the ARC is plain ARC, so lossless audio from the TV is not promised. Bluetooth 5.1 with Low Energy is the only wireless feature. It is the lightest receiver in the group, which makes it easier to fit into a shallow shelf, and it is the simplest to understand.\n\nThe case for it is a bedroom or small lounge with a modest speaker set, where room correction is a luxury and weight matters. Against the Yamaha RX300A it saves five pounds and loses every feature that matters to a new buyer. Anyone with an awkward room should choose a unit with a microphone.",
       "bestFor": "A bedroom or small lounge where a light, plainly described decoder and a hand-set system are enough.",
       "pros": [
         "States native Dolby and DTS decoding, so it is a receiver and not an amplifier",
         "At 11.24 pounds it is the lightest receiver in this guide",
-        "Four HDMI inputs and ARC cover a TV, a console and a streamer",
+        "Four HDMI inputs with ARC suit a TV plus two further sources",
         "Bluetooth 5.1 with Low Energy keeps the wireless side simple to run"
       ],
       "cons": [
         "No room correction, microphone or setup tool is mentioned anywhere",
-        "60W x 5 gives no impedance, channels driven or distortion figure",
+        "JBL's 60W x 5 is a bare number, so it cannot be set beside Sony's",
         "Plain ARC and no stated HDR or 4K120 pass-through for new consoles"
       ],
       "rank": 5,
@@ -416,7 +416,7 @@
     },
     {
       "criterion": "Seats and bands, which nobody states",
-      "explanation": "The honest facts about a correction tier are how many listening positions it samples and how many frequency bands it corrects. None of the six records states either. The cheapest tiers measure one seat and a narrow range, and the best sample several seats across a wide one. Without numbers, assume the cheapest tier, and treat correction at this price as a level and distance fix with a little equalisation. Of the six picks here, the Yamaha RX300A and Yamaha RX-V385 come closest to a described process, while the Denon AVR-S570BT, Sony STR-DH590, JBL MA310 and SOBATTY describe none."
+      "explanation": "The honest facts about a correction tier are how many listening positions it samples and how many frequency bands it corrects. None of the six states either. The cheapest tiers measure one seat and a narrow range, and the best sample several seats across a wide one. Without numbers, assume the cheapest tier, and treat correction at this price as a level and distance fix with a little equalisation. Of the six picks here, the Yamaha RX300A and Yamaha RX-V385 come closest to a described process, while the Denon AVR-S570BT, Sony STR-DH590, JBL MA310 and SOBATTY describe none."
     },
     {
       "criterion": "HDMI generation and fast inputs",
@@ -434,11 +434,11 @@
   "howWeEvaluated": [
     {
       "title": "Room correction as the first axis",
-      "description": "The axis for this guide is room correction tier, so each record was read for a named system, a microphone, a seat count and a frequency range. The Yamaha RX300A and RX-V385 led, the Denon AVR-S570BT came next with a guided setup, and the remaining three, which state nothing, followed."
+      "description": "The axis for this guide is room correction tier, so each unit was read for a named system, a microphone, a seat count and a frequency range. The Yamaha RX300A and RX-V385 led, the Denon AVR-S570BT came next with a guided setup, and the remaining three, which state nothing, followed."
     },
     {
       "title": "What the maker leaves unsaid",
-      "description": "Because no record states a seat count or a band range, we evaluated the absence itself. A maker willing to describe its process earned credit over one that said only room correction or nothing. The team treated a missing specification as information and did not guess a tier on the maker's behalf. That is a harsher standard than a spec sheet reader expects, and it is the one a buyer faces at the till."
+      "description": "Because none of the six states a seat count or a band range, we evaluated the absence itself. A maker willing to describe its process earned credit over one that said only room correction or nothing. The team treated a missing specification as information and did not guess a tier on the maker's behalf. That is a harsher standard than a spec sheet reader expects, and it is the one a buyer faces at the till."
     },
     {
       "title": "HDMI and decoding as the ageing features",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering built from calibration disclosure, HDMI, decoding and the clarity of what each maker prints. It is not a measurement of the sound, and no room was measured to produce it. A pick that states less is scored on less."
+      "description": "Calibration disclosure leads, then HDMI, decoding and how clearly each maker describes the rest. No room was measured and no sound was scored. Where a maker says nothing about its correction system, the number reflects the silence."
     }
   ],
   "howToChoose": [
@@ -586,7 +586,7 @@
           ]
         ]
       },
-      "note": "None of these records states a seat count, so calibration remains the feature with the least evidence."
+      "note": "None of these six states a seat count, so calibration remains the feature with the least evidence."
     },
     {
       "subheading": "What you give up going cheaper",
@@ -630,7 +630,7 @@
     {
       "spec": "70W x 5 with a 310W draw",
       "meaning": "The Denon AVR-S570BT's two figures cannot both be at full power, since 350W of output exceeds 310W drawn.",
-      "watchFor": "A rating that exceeds the unit's consumption."
+      "watchFor": "A 70W x 5 rating beside a 310W draw, as on the Denon AVR-S570BT."
     },
     {
       "spec": "S-Force PRO",
@@ -645,14 +645,14 @@
     {
       "spec": "3.1.2",
       "meaning": "The Yamaha RX300A can drive three speakers up front, one sub and two height speakers, a layout a 5.2 receiver reaches by reassigning channels.",
-      "watchFor": "Atmos claimed on a five channel box with no layout described."
+      "watchFor": "Atmos on the JBL or Sony with no layout described beside it."
     }
   ],
   "maintenance": [
     {
       "task": "Rerun room correction",
       "interval": "After moving any speaker or the sofa",
-      "why": "The Yamaha RX300A's measurement is only valid for the layout it heard, and a sub moved a metre changes the bass."
+      "why": "Move the sub a metre and the RX300A's measurement describes a room that no longer exists."
     },
     {
       "task": "Keep the microphone safe",
@@ -698,7 +698,7 @@
     },
     {
       "q": "How long will the receiver be supported?",
-      "a": "No maker here prints a software support window, and the warranty is a separate hardware matter. HDMI firmware fixes tend to arrive in the first couple of years, so buy the generation you need today. If a receiver ever fails an HDMI handshake after a TV update, a power cycle of both devices is the first fix, whatever the brand."
+      "a": "Yamaha, Denon, Sony and JBL print no firmware window, and any warranty covers the hardware alone. HDMI firmware fixes tend to arrive in the first couple of years, so buy the generation you need today. If a receiver ever fails an HDMI handshake after a TV update, a power cycle of both devices is the first fix, whatever the brand."
     },
     {
       "q": "Can a 5.2 receiver do Atmos?",

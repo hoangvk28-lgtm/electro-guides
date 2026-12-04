@@ -384,7 +384,7 @@
           "value": "28 pounds"
         }
       ],
-      "description": "It is a cinema machine with no brightness number, which is the problem. AWOL VISION lists 4K triple laser, Dolby Vision, HDR10+, Dolby Atmos, 3D with active shutter glasses, 107 percent BT.2020 coverage and a built-in centre channel speaker, and never states a lumen figure, so the density at 120 inches cannot be calculated at all. The maker says it works best in darker rooms and recommends an ALR screen for daylight, which is the honest hint.\n\nThe geometry has an oddity. AWOL VISION gives a fixed 0.25:1 ratio and also says 8.54 inches for 100 inches and 12.84 for 150, and a ratio of 0.25 against an 87 inch wide picture is nearer 22 inches, so the printed offsets are measured from somewhere other than the lens. A motorised slider is offered if the cabinet is too shallow, which tells you the fit is tight. Plan the cabinet with the maker's drawing, not with arithmetic.\n\nAt 28 pounds it is the heaviest here, and PJLink IP control integrates with Control4 for a smart home. The warranty is not stated. It is a good machine for a dedicated, dark room built around an ALR screen and an Atmos speaker system, and a poor match for a living room, where the Optoma GT1090HDR or Hisense PX3-PRO would give more light and a simpler fit.",
+      "description": "It is a cinema machine with no brightness number, which is the problem. AWOL VISION lists 4K triple laser, Dolby Vision, HDR10+, Dolby Atmos, 3D with active shutter glasses, 107 percent BT.2020 coverage and a built-in centre channel speaker, and never states a lumen figure, so the density at 120 inches cannot be calculated at all. The maker says it works best in darker rooms and recommends an ALR screen for daylight, which is the honest hint.\n\nThe geometry has an oddity. AWOL VISION gives a fixed 0.25:1 ratio and also says 8.54 inches for 100 inches and 12.84 for 150, and a ratio of 0.25 against an 87 inch wide picture is nearer 22 inches, so the printed offsets are measured from somewhere other than the lens. A motorised slider is offered if the cabinet is too shallow, which tells you the fit is tight. Plan the cabinet with the maker's drawing, not with arithmetic.\n\nAt 28 pounds it outweighs the other five, and PJLink IP control integrates with Control4 for a smart home. The warranty is not stated. It is a good machine for a dedicated, dark room built around an ALR screen and an Atmos speaker system, and a poor match for a living room, where the Optoma GT1090HDR or Hisense PX3-PRO would give more light and a simpler fit.",
       "bestFor": "A dedicated, dark home theatre with an ALR screen, an Atmos system and a custom cabinet.",
       "pros": [
         "Built-in centre channel speaker maps dialogue to the screen",
@@ -395,7 +395,7 @@
       "cons": [
         "No brightness figure is printed, so light per square foot is unknown",
         "The 0.25:1 ratio and printed offsets disagree, so plan from drawings",
-        "At 28 pounds it is the heaviest here and the warranty is not stated"
+        "At 28 pounds it tops the weight table and no warranty is stated"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0CR13MB4F?tag=electroguides-20",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from the brightness density, throw fit, screen demand, resolution honesty and ownership terms each maker prints. No lux meter produced it. A pick that prints no brightness cannot be scored on density, which is why the AWOL VISION LTV-3000 Pro sits last despite its feature list."
+      "description": "Brightness density at 120 inches leads the score, then throw fit, screen demand, resolution honesty and ownership terms. No lux meter was used. The AWOL VISION LTV-3000 Pro sits last because without a brightness figure its density cannot be worked out, whatever its feature list says."
     }
   ],
   "howToChoose": [
@@ -625,7 +625,7 @@
     {
       "spec": "4,200 lumens",
       "meaning": "The Optoma GT1090HDR prints it with no standard, so it is a ceiling for the about 98 lumens a square foot it implies.",
-      "watchFor": "Lumens with neither ANSI nor ISO beside them."
+      "watchFor": "Optoma's 4,200 lumens, printed with no standard at all."
     },
     {
       "spec": "Up to 2,500 ISO lumens",
@@ -650,7 +650,7 @@
     {
       "spec": "Fixed 0.25:1 ultra short throw",
       "meaning": "The AWOL VISION LTV-3000 Pro has no zoom, so the cabinet depth fixes the picture size. Its printed offsets differ from the ratio's arithmetic.",
-      "watchFor": "A ratio and a printed distance that do not agree."
+      "watchFor": "AWOL's 0.25:1 beside printed offsets that do not reproduce it."
     }
   ],
   "maintenance": [
@@ -695,7 +695,7 @@
     },
     {
       "q": "Is 4K worth it at 120 inches?",
-      "a": "More than at smaller sizes, because pixels show up close. The Optoma GT1090HDR is 1080p and will look softer from the front row. None of the 4K records here proves a native panel, and two use a pixel-shifting chip, so treat the 4K as 4K-class."
+      "a": "More than at smaller sizes, because pixels show up close. The Optoma GT1090HDR is 1080p and will look softer from the front row. None of the 4K claims here proves a native panel, and two use a pixel-shifting chip, so treat the 4K as 4K-class."
     },
     {
       "q": "Which has the best sound?",

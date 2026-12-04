@@ -254,7 +254,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "I would shortlist this only after reading the title and the body text together, because they disagree. The title says 3000 Bright, a marketing phrase, while one bullet says 3000 ANSI lumens, and nothing else on the page supports the standard. If the figure is true it matches the HAPPRUN KC7 PRO and puts about 101 lumens on every square foot of a 100 inch picture, but I would treat it as unproven until the maker states how it was measured.\n\nThe rest is competent. Native 1080p with 4K decoding is stated honestly, Google TV with over 10,000 apps and a voice button removes the stick, and auto focus and keystone settle the picture within seconds. A built-in 360 degree rotating stand covers table, shelf and ceiling use, and Pignynt lists HDMI, USB and audio ports with Bluetooth 5.0 and WiFi 6.\n\nNo weight, throw ratio or distance is printed, which makes it impossible to plan a room around it, and the Google TV is not described as officially licensed, which matters for Netflix. It is among the cheaper picks in this guide, which is exactly why the brightness claim deserves suspicion. A buyer with a bright room should go to the ViewSonic PX749-4K and not hope this one is as bright as it says.",
+      "description": "I would shortlist this only after reading the title and the body text together, because they disagree. The title says 3000 Bright, a marketing phrase, while one bullet says 3000 ANSI lumens, and nothing else on the page supports the standard. If the figure is true it matches the HAPPRUN KC7 PRO and puts about 101 lumens on every square foot of a 100 inch picture, but I would treat it as unproven until the maker states how it was measured.\n\nThe rest is competent. Native 1080p with 4K decoding is stated honestly, Google TV with over 10,000 apps and a voice button removes the stick, and auto focus and keystone settle the picture within seconds. A built-in 360 degree rotating stand covers table, shelf and ceiling use, and Pignynt lists HDMI, USB and audio ports with Bluetooth 5.0 and WiFi 6.\n\nPignynt prints no weight, ratio or distance, which makes it impossible to plan a room around it, and the Google TV is not described as officially licensed, which matters for Netflix. It is among the cheaper picks in this guide, which is exactly why the brightness claim deserves suspicion. A buyer with a bright room should go to the ViewSonic PX749-4K and not hope this one is as bright as it says.",
       "bestFor": "A budget-minded buyer with a dim to moderate room who accepts that the brightness number is unverified.",
       "pros": [
         "Google TV with a voice button and 10,000 apps avoids the stick",
@@ -264,7 +264,7 @@
       ],
       "cons": [
         "Title says 3000 Bright and one bullet says ANSI, so the claim is unproven",
-        "No weight, throw ratio or distance is printed for room planning",
+        "Pignynt gives no weight or ratio for planning a room around it",
         "The Google TV is not described as officially licensed by Google"
       ],
       "rank": 4,
@@ -446,11 +446,11 @@
     },
     {
       "title": "Throw and room fit",
-      "description": "Printed ratios and distances were converted into feet for a 100 inch picture, and units that print neither lost marks for room planning. The team's view is that a bright projector which cannot fit the room is worse than a dimmer one that can, so the ViewSonic's 13 foot throw counted against it for short rooms."
+      "description": "Printed ratios and distances were converted into feet for a 100 inch picture, and units that print neither lost marks for room planning. A bright projector that cannot fit the room is worse than a dimmer one that can, so the ViewSonic's 13 foot throw counted against it for short rooms."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The number beside each pick is a judgement: most of it is brightness with a standard behind it, then placement and throw, then platform and ownership. It combines what the team found about each unit with what the maker prints, and nothing in it came from a light meter. A pick that prints less is scored on less."
+      "description": "Brightness leads the score here, but only brightness with ANSI or ISO beside it. Placement and throw follow, then platform and ownership. It is read off what makers print and what we make of it, with no light meter involved, so a unit that names no standard cannot climb on lumens."
     }
   ],
   "howToChoose": [

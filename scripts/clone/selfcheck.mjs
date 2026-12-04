@@ -73,6 +73,21 @@ const BANNED = [
   /published spec/i, /the manufacturer claims/i, /the spec sheet/i, /based on buyer feedback/i,
   /\b(the|its|that|this) record\b/i, /in the record/i, /the data (says|shows|gives)/i,
   /the compact file/i, /the product page/i,
+  // The plural and loose forms, added the same day after writer A reported 57
+  // of them surviving the singular ban: "no record states a seat count", "each
+  // record was read for", "any record here names", "none of the six records
+  // states either". Same sourcing narration, same fix. Deliberately NOT a bare
+  // /records?/ , because "a doorbell that records to a card" is the verb and is
+  // good copy: every pattern here needs a determiner or a reporting verb.
+  /\brecords?\s+(states?|shows?|says?|gives?|lists?|names?|carr(y|ies)|describes?|mentions?|puts?)\b/i,
+  // "which" and "whose" were in this list for about a minute and came straight
+  // out again: "the Tapo and Wyze units, which record nothing until a card is
+  // bought" is the verb and is the sentence we want. no/each/every/any cannot
+  // precede a verb, so they are safe.
+  /\b(no|each|every|any)\s+records?\b/i,
+  /\brecords?\s+(below|here|above|themselves)\b/i,
+  /\brecords?\s+(was|were|is|are)\s+(read|checked|silent|clear|quiet)\b/i,
+  /\b(in|from|against|across|off)\s+(the|these|those)\s+records?\b/i,
 ];
 for (const re of BANNED) if (re.test(all)) F(`banned phrase ${re.source}: see CLAUDE.md section 4 Voice`);
 

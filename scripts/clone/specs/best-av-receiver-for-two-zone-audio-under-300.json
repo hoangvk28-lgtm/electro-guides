@@ -70,7 +70,7 @@
       "cons": [
         "No zone feature, so a second room takes two of the five channels",
         "No decoding, so the TV must output PCM for any surround",
-        "At 19.27 pounds it is the heaviest here for a box with no decoder"
+        "At 19.27 pounds it is the weightiest of the six for a box with no decoder"
       ],
       "rank": 1,
       "amazonUrl": "https://www.amazon.com/dp/B0H2XP6LBK?tag=electroguides-20",
@@ -130,7 +130,7 @@
         "Seven channels leave five in the lounge after a second pair is wired in",
         "States HDMI 2.0 and 4K60 HDR plainly rather than inflating the label",
         "Optical and coaxial inputs cover older sources and a CD player",
-        "Three HDMI inputs and one output cover a TV, a console and a streamer"
+        "Three HDMI inputs and one output take a TV and two sources"
       ],
       "cons": [
         "No power, impedance, decoding formats or zone feature are stated",
@@ -189,7 +189,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "Nine channels is the headline and the best arithmetic in the guide: wire a stereo pair into the second room and the lounge keeps seven, a full 7.1 layout. If the box delivers nine real amplified channels, it is the only one here that can feed a second room without costing a 5.1 lounge anything. That is a large if, and Pyle's own wording is where the doubt starts.\n\nThe power is 3000W max, a peak figure with no continuous number, and spread over nine channels it works out at about 333W each, a figure no chassis in this class can deliver continuously. HDMI 2.1 with 8K and 4K pass-through is claimed without an input count, a bandwidth figure or any gaming feature named. Pyle never states decoding, a zone or a weight, and it appears in the published 4K 120Hz guide with the same caution.\n\nI would only buy it with a good return policy, and I would test nine channels with a multichannel test track before wiring a second room. If the claims hold, it beats the SOBATTY on channels left, and if not, the Donner MAMP8 is the honest purchase, while anyone with a modest room and a stereo second pair should not pay for nine channels they will not drive.",
+      "description": "Nine channels is the headline and the best arithmetic in the guide: wire a stereo pair into the second room and the lounge keeps seven, a full 7.1 layout. If the box delivers nine real amplified channels, it is the only one here that can feed a second room without costing a 5.1 lounge anything. That is a large if, and Pyle's own wording is where the doubt starts.\n\nThe power is 3000W max, a peak figure with no continuous number, and spread over nine channels it works out at about 333W each, a figure no chassis in this class can deliver continuously. HDMI 2.1 with 8K and 4K pass-through is claimed without an input count, a bandwidth figure or any gaming feature named. Pyle never states decoding, a zone or a weight, and our 4K 120Hz receiver guide treats it with the same caution.\n\nI would only buy it with a good return policy, and I would test nine channels with a multichannel test track before wiring a second room. If the claims hold, it beats the SOBATTY on channels left, and if not, the Donner MAMP8 is the honest purchase, while anyone with a modest room and a stereo second pair should not pay for nine channels they will not drive.",
       "bestFor": "A buyer with a generous return window who wants to test a nine channel box before trusting it.",
       "pros": [
         "Nine channels leave seven in the lounge after a second pair is wired in",
@@ -263,7 +263,7 @@
         "Bluetooth streaming keeps the wireless side simple to set up"
       ],
       "cons": [
-        "2000W max is a peak with no impedance, so the three channels left cannot be sized",
+        "Pyle's 2000W max is a bare peak, so the three channels left cannot be sized",
         "Decoding, HDMI generation and zone feature are never stated",
         "A second pair leaves the lounge with only three channels"
       ],
@@ -395,7 +395,7 @@
       "cons": [
         "Stereo only, so there is no surround in either of the two rooms",
         "No HDMI at all, so a TV must connect through the optical input",
-        "Both rooms play the same source, so it is not a true second zone"
+        "Both rooms share one source, so there is no independent zone"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0F7GY4TM7?tag=electroguides-20",
@@ -416,7 +416,7 @@
     },
     {
       "criterion": "Speaker load with a shared channel pair",
-      "explanation": "Two 8 ohm pairs in parallel present about 4 ohms. The Donner MAMP8 states its power at 4 ohms, the Donner MAMP2 states 4 to 16 ohms and the Pyle 6 channel states 4 to 8 ohms. The Pyle 9.1, SOBATTY and Pyle 5.2 state nothing. A protection shutdown at volume is the symptom of a load that is too low."
+      "explanation": "Two 8 ohm pairs in parallel present about 4 ohms. The Donner MAMP8 states its power at 4 ohms, the Donner MAMP2 states 4 to 16 ohms and the Pyle 6 channel states 4 to 8 ohms. The Pyle 9.1, SOBATTY and Pyle 5.2 state nothing. A SOBATTY or Pyle that shuts down at volume with a second pair connected is telling you the load is too low."
     },
     {
       "criterion": "Power stated with conditions",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "Channel arithmetic as the axis",
-      "description": "The axis for this guide is what the main room is left with after the zone is on. We counted amplified channels, subtracted two for a second pair and ranked the picks on what remained, then adjusted for how plainly each record stated its power and load. The Pyle 9.1 led the sum and lost marks for its claims."
+      "description": "The axis for this guide is what the main room is left with after the zone is on. We counted amplified channels, subtracted two for a second pair and ranked the picks on what remained, then adjusted for how plainly each maker stated its power and load. The Pyle 9.1 led the sum and lost marks for its claims."
     },
     {
       "title": "Load and power read with their conditions",
@@ -442,15 +442,15 @@
     },
     {
       "title": "No zone credited without a statement",
-      "description": "None of the records states a Zone 2, a second source or a video path, so none was credited with one. The team's view is that a second room on any of these boxes is a wiring choice, not a feature, and the ranking reflects how well each box supports that choice."
+      "description": "None of the six states a Zone 2, a second source or a video path, so none was credited with one. A second room on any of these boxes is a wiring choice and not a feature, and the ranking reflects how well each box supports that choice."
     },
     {
       "title": "Decoding and the TV chain",
-      "description": "We read each record for decoding and for what the TV has to send. The Donner MAMP8 stated PCM only and earned trust for it, and the SOBATTY's claimed chip and the Pyle boxes' silence were treated as unproven. A surround film in the main room depends on that chain."
+      "description": "We looked for decoding and for what the TV has to send. The Donner MAMP8 stated PCM only and earned trust for it, and the SOBATTY's claimed chip and the Pyle boxes' silence were treated as unproven. A surround film in the main room depends on that chain."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from channels left, stated load and power, decoding honesty and weight. It is not a bench result, and no second room was wired to produce it. A pick that states less is scored on less, whatever its headline wattage."
+      "description": "Channels left in the main room come first, then stated load and power, decoding honesty and weight. No second room was wired, and a big wattage claim does not rescue a box that states no load."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the complaint to its cause",
-      "intro": "These are the usual disappointments with a second room on a budget amplifier.",
+      "intro": "Budget amplifiers feeding a second room tend to let you down in the ways below.",
       "table": {
         "headers": [
           "What you notice",
@@ -591,7 +591,7 @@
           ]
         ]
       },
-      "note": "No record states a zone feature, so every figure here is the arithmetic of wiring a second pair yourself."
+      "note": "No maker states a zone feature, so every figure here is the arithmetic of wiring a second pair yourself."
     },
     {
       "subheading": "What you give up going cheaper",
@@ -620,7 +620,7 @@
     {
       "spec": "75W x 2 and 38W x 3 at 4 ohms",
       "meaning": "The Donner MAMP8 states power per channel at a named load. The 4 ohm load is the one two parallel pairs present.",
-      "watchFor": "A power figure with no impedance, as on the SOBATTY."
+      "watchFor": "The SOBATTY's silence on both power and load."
     },
     {
       "spec": "Dolby and DTS decoding not supported",
@@ -629,7 +629,7 @@
     },
     {
       "spec": "3000W max",
-      "meaning": "The Pyle 9.1 states a peak across nine channels, about 333W each. No continuous number is given.",
+      "meaning": "Pyle's 9.1 puts 3000W across nine channels, around 333W apiece at the peak. No continuous number is given.",
       "watchFor": "Thousands of watts from a small chassis."
     },
     {
@@ -687,7 +687,7 @@
     },
     {
       "q": "Can the second room play a different source?",
-      "a": "No record here states it. Every pick shares one selector, so both rooms play the same source. A different source in the second room needs a receiver with a stated discrete zone, which sits above this cap. That arithmetic holds whichever brand you choose, which is the only reason it is worth doing before you buy."
+      "a": "None of the six states it. Every pick shares one selector, so both rooms play the same source. A different source in the second room needs a receiver with a stated discrete zone, which sits above this cap. That arithmetic holds whichever brand you choose, which is the only reason it is worth doing before you buy."
     },
     {
       "q": "Which has the safest speaker load?",
@@ -703,7 +703,7 @@
     },
     {
       "q": "How long will they be supported?",
-      "a": "No maker prints a warranty length or a software window. These are simple amplifiers with little software, so the return window is the real protection. Test both rooms at volume in the first week. If a seller cannot state a warranty length in writing, the return window is the only promise you have."
+      "a": "Neither a warranty length nor a firmware window appears for the Donner or Pyle units. These are simple amplifiers with little software, so the return window is the real protection. Test both rooms at volume in the first week. If a seller cannot state a warranty length in writing, the return window is the only promise you have."
     },
     {
       "q": "Is it worth paying more for a real zone?",

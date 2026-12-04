@@ -254,7 +254,7 @@
           "value": "6.3 pounds"
         }
       ],
-      "description": "This is a business projector wearing a short throw label, and it earns its place because it is the only one in the guide that states ANSI lumens: 4,000 of them, and over a 100 inch picture of about 29.7 square feet that is roughly 135 lumens a square foot, far above anything else here. If the wall is bright and the picture has to be readable at noon, none of the home units beats it on the number.\n\nViewSonic contradicts itself on distance, which I want you to notice. A 0.5 throw ratio against a 7.25 foot wide picture gives about 3.6 feet, yet the same record says 100 inches from 4.5 feet, which is a ratio of about 0.62. Take the longer figure as the safe planning number. The resolution is WXGA 1280 x 800, a laptop shape rather than a film shape, so a widescreen film shows with bars.\n\nIt weighs 6.3 pounds, carries dual HDMI, VGA and RS232, and offers only vertical keystone and digital zoom, with a superficial colour boost called SuperColor. There is no streaming platform. It is the right buyer who runs lit meetings, classes or a daytime den, and the wrong one who wants a cinema picture, in which case the BenQ TH671ST is the better home projector.",
+      "description": "This is a business projector wearing a short throw label, and it earns its place because it is the only one in the guide that states ANSI lumens: 4,000 of them, and over a 100 inch picture of about 29.7 square feet that is roughly 135 lumens a square foot, far above anything else here. If the wall is bright and the picture has to be readable at noon, none of the home units beats it on the number.\n\nViewSonic contradicts itself on distance, which I want you to notice. A 0.5 throw ratio against a 7.25 foot wide picture gives about 3.6 feet, yet ViewSonic also says 100 inches from 4.5 feet, which is a ratio of about 0.62. Take the longer figure as the safe planning number. The resolution is WXGA 1280 x 800, a laptop shape rather than a film shape, so a widescreen film shows with bars.\n\nIt weighs 6.3 pounds, carries dual HDMI, VGA and RS232, and offers only vertical keystone and digital zoom, with a superficial colour boost called SuperColor. There is no streaming platform. It is the right buyer who runs lit meetings, classes or a daytime den, and the wrong one who wants a cinema picture, in which case the BenQ TH671ST is the better home projector.",
       "bestFor": "A daytime room or a classroom where 4,000 ANSI matters more than film-grade resolution.",
       "pros": [
         "4,000 ANSI lumens is a standardised figure far above its rivals here",
@@ -442,7 +442,7 @@
     },
     {
       "title": "Brightness only where named",
-      "description": "ANSI and ISO figures were treated as comparable and bare lumen numbers were not. We evaluated the ViewSonic PS502W's 4,000 ANSI and the TOPTRO A2's 650 ANSI as measurements, and set the Optoma and BenQ lumen figures aside as unlabelled. The team's view is that a short throw unit is chosen for the room, and brightness comes second."
+      "description": "The ViewSonic's ANSI figure and TOPTRO's ISO one were compared; Optoma's and BenQ's bare lumens were not. We evaluated the ViewSonic PS502W's 4,000 ANSI and the TOPTRO A2's 650 ANSI as measurements, and set the Optoma and BenQ lumen figures aside as unlabelled. A short throw unit is chosen for the room, and brightness comes second."
     },
     {
       "title": "Ownership, kept to hardware",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial argument from the figures each maker prints. Fit to the room carries the most weight, then the surface demanded, then labelled brightness, then ownership. It contains no lab measurement and no panel test, so treat it as an ordering for a short throw buyer and not as a reading."
+      "description": "Fit to the room carries the largest share, followed by the surface the ratio demands, labelled brightness and ownership. It comes from published figures and from how we judge the trade-offs, with no panel test or lab run behind it, so use it to order a short throw buyer's options and not as a reading."
     }
   ],
   "howToChoose": [
@@ -620,7 +620,7 @@
     {
       "spec": "0.5 throw ratio",
       "meaning": "On the ViewSonic PS502W it gives 3.6 feet for 100 inches, but the same record prints 4.5 feet. Plan on the larger number.",
-      "watchFor": "A ratio and a printed distance that do not agree."
+      "watchFor": "ViewSonic's 0.5 ratio set beside a 4.5 foot distance that implies 0.62."
     },
     {
       "spec": "3,800 lumens",

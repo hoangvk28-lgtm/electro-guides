@@ -10,7 +10,7 @@
   "introParagraphs": [
     "This is the price at which a buyer expects a projector called 4K to show a 4K picture. It is also the price at which the word starts to lose its meaning, because the cheapest way to put 4K on a box is to make the projector accept a 4K file and display it on a much smaller panel. The file plays, the label is true in a narrow sense, and the picture is a downscaled one. Nothing about that is illegal, and nothing about it is what the shopper imagined.",
     "The answer to the confusion is a single phrase in the specification, native resolution. A projector that states one is telling you the number of physical pixels on its chip. A projector that states only decoding is telling you what its processor can read. The two can differ by a factor of two in each direction, and the second kind frequently sits next to a headline that says 4K in the largest type on the page. This guide ranks six candidates on exactly that distinction.",
-    "It matters more than it used to. Pictures of a hundred inches and above show every pixel from a normal sofa, so a 720p panel stretched across a wall looks noticeably softer than a 1080p panel, and both look softer than a true 4K one. The cap in the title is generous enough that a buyer should expect honesty about the panel, and the records below show which makers offer it and which leave a decoding line to do the work."
+    "It matters more than it used to. Pictures of a hundred inches and above show every pixel from a normal sofa, so a 720p panel stretched across a wall looks noticeably softer than a 1080p panel, and both look softer than a true 4K one. The cap in the title is generous enough that a buyer should expect honesty about the panel, and the six picks below show which makers offer it and which leave a decoding line to do the work."
   ],
   "expertTake": "Look for the words native resolution and a pixel count. If you find 1920 x 1080 or 1280 x 720, that is the picture you will see, whatever the title says about 4K. If you find only decoding, support or compatible, assume the panel is 1080p or lower. Then check brightness for an ANSI or ISO standard, and check that the app platform is licensed, because under this cap most of the choice is between honest small projectors.",
   "products": [
@@ -434,11 +434,11 @@
   "howWeEvaluated": [
     {
       "title": "Native resolution first",
-      "description": "The axis for this guide is who publishes a native figure and who publishes only decoding. We read each record for the words native resolution and a pixel count, ranking the three native 1080p records above the Sovboi and ONOAYO, and treating the Magcubic HY300F's honest 720p as better than silence."
+      "description": "The axis for this guide is who publishes a native figure and who publishes only decoding. We looked for the words native resolution and a pixel count, ranking the three native 1080p units above the Sovboi and ONOAYO, and treating the Magcubic HY300F's honest 720p as better than silence."
     },
     {
       "title": "Decoding discounted",
-      "description": "Any 4K label without a native figure was read as decoding. We evaluated the picture on the likely native panel, which is 1080p or lower, and not on the label. The team's view is that a 100 inch wall exposes the panel, so a unit that hides it loses trust."
+      "description": "Any 4K label without a native figure was read as decoding. We evaluated the picture on the likely native panel, which is 1080p or lower, and not on the label. A 100 inch wall exposes the panel, so a unit that hides it loses trust."
     },
     {
       "title": "Brightness only where it has a name",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from the printed native resolution, the named brightness, the platform licence and the ownership terms. It is built from what each maker states and the team's judgement, not from a lab, and a pick that prints less is scored on less."
+      "description": "Printed native resolution, named brightness, platform licence and ownership terms build this score, in that order. It rests on what makers state and on our judgement of the trade-offs, with no lab behind it, and silence on any of the four costs a pick points."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the complaint to its cause",
-      "intro": "These are the usual disappointments with a so-called 4K projector at this price.",
+      "intro": "Four faults come up again and again with a projector that calls itself 4K at this price.",
       "table": {
         "headers": [
           "What you notice",
@@ -615,7 +615,7 @@
     {
       "spec": "Native 1080P with 4K decoding",
       "meaning": "The TOPTRO A2, Wielio CinePro and HAPPRUN show 1920 x 1080 pixels and accept 4K files. The picture is 1080p whatever the file.",
-      "watchFor": "4K in the title with no native figure in the bullets."
+      "watchFor": "ONOAYO's 4K in the title and only decoding in the bullets."
     },
     {
       "spec": "Native 720P with 4K support",

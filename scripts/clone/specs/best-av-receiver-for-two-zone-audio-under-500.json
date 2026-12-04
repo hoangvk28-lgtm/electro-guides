@@ -10,9 +10,9 @@
   "introParagraphs": [
     "Once the main room is sorted, the second question about a second room is what you can actually send to it. Audio is the easy part: any amplifier with a spare pair of speaker terminals can play music through a second pair of speakers. Everything beyond that is where the price rises. A picture needs its own HDMI path, a different source needs its own switching, and a source that can differ from the main room needs a receiver that was designed to do it.",
     "Under five hundred dollars the options split cleanly into two camps. One is the four channel stereo amplifier, which wires two pairs of speakers to two separate pairs of channels and plays the same source through both. The other is the surround receiver, which has more channels than the main room needs and may or may not tell you whether those extras can be a zone. Neither is wrong, but they answer different questions, and the buyer has to know which question they are asking.",
-    "This guide ranks six candidates on what the second zone can carry, and it is blunt about the gaps. Most of the records here never use the word zone, so the useful work is reading what each unit says about its outputs, its channels and its sources, and drawing the conclusions the maker will not. It also keeps the usual disciplines about power and HDMI, because a second zone is only as good as the amplifier that drives it."
+    "This guide ranks six candidates on what the second zone can carry, and it is blunt about the gaps. Most of the six never use the word zone, so the useful work is reading what each unit says about its outputs, its channels and its sources, and drawing the conclusions the maker will not. It also keeps the usual disciplines about power and HDMI, because a second zone is only as good as the amplifier that drives it."
   ],
-  "expertTake": "Decide first whether the second room needs sound only, a picture or its own source. If it needs a different source or a picture, a stereo amplifier cannot do it, and you need a receiver whose record states a discrete zone, which sits above this cap. Under it, a four channel amplifier gives you the same source in two rooms, and a surround receiver gives you two spare channels you must confirm in the manual. Never assume the word multi-room means a zone. Whatever you choose, test the second room at volume for an evening before the return window closes.",
+  "expertTake": "Decide first whether the second room needs sound only, a picture or its own source. If it needs a different source or a picture, a stereo amplifier cannot do it, and you need a receiver whose maker states a discrete zone, which sits above this cap. Under it, a four channel amplifier gives you the same source in two rooms, and a surround receiver gives you two spare channels you must confirm in the manual. Never assume the word multi-room means a zone. Whatever you choose, test the second room at volume for an evening before the return window closes.",
   "products": [
     {
       "asin": "B0912916D8",
@@ -124,7 +124,7 @@
           "value": "10.91 pounds"
         }
       ],
-      "description": "Pyle calls this a home stereo receiver with a four channel amplifier, and the channel count is what makes it a candidate: four channels are two stereo pairs, so it can feed two rooms. The 800W is a maximum with no continuous number and no impedance, which is less information than the Donner MAMP5 gives, since the Donner states a 4 to 16 ohm range and this does not. That leaves the speaker load as a guess, and I would only connect speakers of 8 ohms or higher.\n\nWhat it carries into the second room is audio from Bluetooth 5.0, USB with an MP3 player, SD cards, AUX, RCA, 3.5mm and FM, and nothing else. There is no HDMI, no decoding and no video path. The same selector feeds both pairs, so the second room hears what the first plays. Two microphone inputs with echo and tone controls point at karaoke and public address use, and a lighted-dial front panel with an LED display makes it easy to see.\n\nIt weighs 10.91 pounds, a little more than the Donner, and the wattage claim is a marketing number. The Donner MAMP5 is the clearer buy for two rooms of music, and this is the pick if the display and the dials appeal. Anyone wanting a different source in the second room should read the Denon AVR-S570BT entry, and a buyer who wants video in the kitchen needs a receiver with a stated zone.",
+      "description": "Pyle calls this a home stereo receiver with a four channel amplifier, and the channel count is what makes it a candidate: four channels are two stereo pairs, so it can feed two rooms. The 800W is a maximum with no continuous number and no load rating, which is less information than the Donner MAMP5 gives, since the Donner states a 4 to 16 ohm range and this does not. That leaves the speaker load as a guess, and I would only connect speakers of 8 ohms or higher.\n\nWhat it carries into the second room is audio from Bluetooth 5.0, USB with an MP3 player, SD cards, AUX, RCA, 3.5mm and FM, and nothing else. There is no HDMI, no decoding and no video path. The same selector feeds both pairs, so the second room hears what the first plays. Two microphone inputs with echo and tone controls point at karaoke and public address use, and a lighted-dial front panel with an LED display makes it easy to see.\n\nIt weighs 10.91 pounds, a little more than the Donner, and the wattage claim is a marketing number. The Donner MAMP5 is the clearer buy for two rooms of music, and this is the pick if the display and the dials appeal. Anyone wanting a different source in the second room should read the Denon AVR-S570BT entry, and a buyer who wants video in the kitchen needs a receiver with a stated zone.",
       "bestFor": "A casual two-room music setup where a visible display and dual microphones matter.",
       "pros": [
         "Four channels allow two stereo pairs, one in each room of the house",
@@ -134,7 +134,7 @@
       ],
       "cons": [
         "800W max has no continuous figure and the impedance is not stated",
-        "Both pairs play the same source, so it is not a true second zone",
+        "Both pairs hear one source, which makes it a shared feed and not a zone",
         "No HDMI and no decoding, so the second room carries sound only"
       ],
       "rank": 2,
@@ -193,7 +193,7 @@
       "bestFor": "A main-room-first buyer with a console who covers a second room with a Bluetooth speaker.",
       "pros": [
         "Four stated HDMI 2.1 8K inputs make the main room future-proof",
-        "States a Bluetooth multi-room claim, which no other surround record here does",
+        "States a Bluetooth multi-room claim, which no other surround receiver here does",
         "A 310W draw is stated, which lets you sanity-check the 70W rating",
         "DTS-HD Master Audio and Dolby TrueHD decode lossless soundtracks"
       ],
@@ -259,13 +259,13 @@
       "pros": [
         "An included microphone calibrates the main room automatically",
         "3.1.2 layouts with heights are described, showing flexible channel use",
-        "4K120 and 8K60 with ALLM, VRR and eARC are all stated together",
+        "Yamaha spells out 4K120, 8K60, ALLM, VRR and eARC together",
         "Bluetooth Multipoint keeps two sources paired and switchable"
       ],
       "cons": [
         "No Zone 2 is stated, so a wired second room is unconfirmed",
         "Five channels leave the lounge with three if two go next door",
-        "The 70W rating gives no impedance, channels driven or distortion"
+        "Yamaha's 70W has no load or channel count to size a zone against"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0H17HMPYZ?tag=electroguides-20",
@@ -319,7 +319,7 @@
           "value": "18.52 pounds"
         }
       ],
-      "description": "Seven channels is the reason this sits in the guide at all: a 5.1 main room leaves two spare, and two spare channels are exactly what a stereo second zone needs. Onkyo never says it has one, so this is a receiver that might do it and does not promise to. It describes 4K at 120Hz pass-through, VRR, ALLM, QFT and eARC with the lossless formats, and that is the whole record.\n\nThe arithmetic favours it. Seven minus two leaves five, so a wired second pair costs a 5.1 lounge nothing, and the Atmos height layout would be the thing lost. That is the only receiver in the group where the main room could stay at full strength, though Onkyo leaves the mechanism unsaid. There is no stated power, no stated HDMI input count and no stated calibration, and it weighs 18.52 pounds.\n\nIt sits at the top of the price band and is the one to read the manual on before buying, so if the manual describes a Zone 2 output, this is the best value here for a two-room house with a console, and if it does not, the Donner MAMP5 is the cleaner answer for music. Anyone who wants the zone confirmed in writing should choose the Onkyo TX-NR6100 and accept the extra cost.",
+      "description": "Seven channels is the reason this sits in the guide at all: a 5.1 main room leaves two spare, and two spare channels are exactly what a stereo second zone needs. Onkyo never says it has one, so this is a receiver that might do it and does not promise to. It describes 4K at 120Hz pass-through, VRR, ALLM, QFT and eARC with the lossless formats, and that is the whole record.\n\nThe arithmetic favours it. Seven minus two leaves five, so a wired second pair costs a 5.1 lounge nothing, and the Atmos height layout would be the thing lost. That is the only receiver in the group where the main room could stay at full strength, though Onkyo leaves the mechanism unsaid. There is no stated power, no stated HDMI input count and no stated calibration, and it weighs 18.52 pounds.\n\nIt is priced towards the cap and is the one to read the manual on before buying, so if the manual describes a Zone 2 output, this is the best value here for a two-room house with a console, and if it does not, the Donner MAMP5 is the cleaner answer for music. Anyone who wants the zone confirmed in writing should choose the Onkyo TX-NR6100 and accept the extra cost.",
       "bestFor": "A 5.1 lounge with a console where two spare channels might serve a second room, subject to the manual.",
       "pros": [
         "Seven channels leave two spare after a 5.1 layout in the main room",
@@ -330,7 +330,7 @@
       "cons": [
         "Onkyo does not say a second zone exists, so it is unconfirmed",
         "No power, input count or calibration system is stated by Onkyo",
-        "It sits at the top of the price band for a feature it does not promise"
+        "Priced near the cap for a feature that is never promised"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B099X8SGJ5?tag=electroguides-20",
@@ -412,7 +412,7 @@
     },
     {
       "criterion": "Whether the source can differ",
-      "explanation": "A different source in the second room needs a receiver with a separate selector for it, which is what a stated Zone 2 provides. None of the six records states one. The Donner MAMP5 and Pyle PTA77BU share one input selector across four channels, so both pairs hear the same thing, and the Sony STR-DH190's A/B switch does the same. The Denon AVR-S570BT's Bluetooth claim is the nearest to a separate source."
+      "explanation": "A different source in the second room needs a receiver with a separate selector for it, which is what a stated Zone 2 provides. None of the six states one. The Donner MAMP5 and Pyle PTA77BU share one input selector across four channels, so both pairs hear the same thing, and the Sony STR-DH190's A/B switch does the same. The Denon AVR-S570BT's Bluetooth claim is the nearest to a separate source."
     },
     {
       "criterion": "Channels the main room keeps",
@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Speaker load with two pairs",
-      "explanation": "Two 8 ohm pairs on one channel pair present about 4 ohms. The Donner MAMP5 states a 4 to 16 ohm range and is safe, while the Sony STR-DH190 states 6 to 16 ohms and is not. The Pyle PTA77BU, Denon AVR-S570BT, Yamaha RX300A and Onkyo TX-NR5100 state no range. A protection shutdown at volume is the symptom of a load that is too low."
+      "explanation": "Two 8 ohm pairs on one channel pair present about 4 ohms. The Donner MAMP5 states a 4 to 16 ohm range and is safe, while the Sony STR-DH190 states 6 to 16 ohms and is not. The Pyle PTA77BU, Denon AVR-S570BT, Yamaha RX300A and Onkyo TX-NR5100 state no range. If the Donner MAMP5 shuts down at volume with two 8 ohm pairs, the load has fallen below what it can drive."
     },
     {
       "criterion": "Power with its conditions",
@@ -434,7 +434,7 @@
   "howWeEvaluated": [
     {
       "title": "What the second zone can carry",
-      "description": "The axis for this guide is what the second zone carries, audio only or audio and video, and whether the source can differ. We read each record for a stated zone, a second HDMI path and a separate selector, and found none, which put the stereo amplifiers and the surround receivers on the same footing for the second room."
+      "description": "The axis for this guide is what the second zone carries, audio only or audio and video, and whether the source can differ. We looked for a stated zone, a second HDMI path and a separate selector, and found none, which put the stereo amplifiers and the surround receivers on the same footing for the second room."
     },
     {
       "title": "Channel arithmetic per pick",
@@ -442,7 +442,7 @@
     },
     {
       "title": "Speaker load read against two pairs",
-      "description": "The Donner MAMP5's 4 to 16 ohm range and the Sony STR-DH190's 6 to 16 ohm range were compared with the roughly 4 ohms that two 8 ohm pairs present. The team's view is that load is the safety question for any second room on a shared amplifier, and the units that state no range were marked down."
+      "description": "The Donner MAMP5's 4 to 16 ohm range and the Sony STR-DH190's 6 to 16 ohm range were compared with the roughly 4 ohms that two 8 ohm pairs present. Load is the safety question for any second room on a shared amplifier, and the units that state no range were marked down."
     },
     {
       "title": "Claims discounted without a zone statement",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from what the second room can carry, channel arithmetic, speaker load and main-room features, built from what each maker states. It is not a bench result, and no zone was wired to produce it. A record that says nothing about a zone is scored on its other strengths."
+      "description": "What the second room can carry sets the order, with channel arithmetic, speaker load and main-room features behind it. It is built from what makers print and not from wiring a room, and a unit with no zone statement is judged on its other strengths."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the complaint to its cause",
-      "intro": "These are the usual disappointments with a second room on a shared amplifier.",
+      "intro": "A second room on a shared amplifier fails in a handful of predictable ways.",
       "table": {
         "headers": [
           "What you notice",
@@ -635,7 +635,7 @@
     {
       "spec": "3.1.2",
       "meaning": "The Yamaha RX300A re-uses its five channels as three at the front, a sub and two heights. The same trick shows a channel can be reassigned.",
-      "watchFor": "Atmos claimed on a five channel box with no layout described."
+      "watchFor": "A five channel Yamaha selling Atmos without saying which speakers get dropped."
     },
     {
       "spec": "800W max",
@@ -650,7 +650,7 @@
     {
       "spec": "70W x 5 with a 310W draw",
       "meaning": "The Denon AVR-S570BT's two figures show the rating is not all channels at full power.",
-      "watchFor": "A rating that exceeds the unit's consumption."
+      "watchFor": "A 70W x 5 that cannot all be driven at the 310W Denon draws."
     }
   ],
   "maintenance": [
@@ -683,7 +683,7 @@
   "faq": [
     {
       "q": "Can a receiver under $500 play different sources in two rooms?",
-      "a": "None of the six records states it. A stated discrete Zone 2 is the feature that allows it, and the receiver that states one sits above this cap. The Denon AVR-S570BT's Bluetooth multi-room claim comes closest, by streaming to another Bluetooth device. A buyer who thinks of the second room as a luxury should still budget for the cable and a pair of decent speakers."
+      "a": "None of the six states it. A stated discrete Zone 2 is the feature that allows it, and the receiver that states one sits above this cap. The Denon AVR-S570BT's Bluetooth multi-room claim comes closest, by streaming to another Bluetooth device. A buyer who thinks of the second room as a luxury should still budget for the cable and a pair of decent speakers."
     },
     {
       "q": "Which is best for music in two rooms?",

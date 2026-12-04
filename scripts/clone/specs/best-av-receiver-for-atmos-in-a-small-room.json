@@ -59,7 +59,7 @@
           "value": "23.05 pounds"
         }
       ],
-      "description": "This is the receiver I would pick for a small room that wants real height speakers. Seven amplified channels drive a five point two point two layout, so two true height channels join the five main speakers, and Denon names the layout and the room size it expects, small to medium. That is the plain statement a small-room buyer needs, and it sits beside Dolby Atmos, DTS:X and DTS Virtual:X.\n\nIt also carries Height Virtualization, which is processing that adds height cues to the speakers you already have and uses no extra ones. That makes it the one unit here that covers both routes: wire two ceiling speakers now, or run on virtualisation until you can. Eighty watts across seven channels comes with no impedance or distortion figure, so I would not size a room on it, though a small room rarely needs much.\n\nThree dedicated 8K inputs with 8K/60 and 4K/120 pass-through, Dolby Vision and HDR10+ cover the video, and HEOS, Wi-Fi and AirPlay 2 cover streaming. At 23.05 pounds it is the heaviest here and needs a roomy cabinet, which a small room may not have. A buyer who only wants the effect should look at the Pioneer VSX-534, and one who wants calibration across many seats should read the Denon AVR-S970H entry.",
+      "description": "This is the receiver I would pick for a small room that wants real height speakers. Seven amplified channels drive a five point two point two layout, so two true height channels join the five main speakers, and Denon names the layout and the room size it expects, small to medium. That is the plain statement a small-room buyer needs, and it sits beside Dolby Atmos, DTS:X and DTS Virtual:X.\n\nIt also carries Height Virtualization, which is processing that adds height cues to the speakers you already have and uses no extra ones. That makes it the one unit here that covers both routes: wire two ceiling speakers now, or run on virtualisation until you can. Eighty watts across seven channels comes with no load or distortion figure beside it, so I would not size a room on it, though a small room rarely needs much.\n\nThree dedicated 8K inputs with 8K/60 and 4K/120 pass-through, Dolby Vision and HDR10+ cover the video, and HEOS, Wi-Fi and AirPlay 2 cover streaming. At 23.05 pounds it is the weightiest of the six and needs a roomy cabinet, which a small room may not have. A buyer who only wants the effect should look at the Pioneer VSX-534, and one who wants calibration across many seats should read the Denon AVR-S970H entry.",
       "bestFor": "A small to medium room with space for two ceiling or on-wall height speakers and a cabinet that can take a 23 pound receiver.",
       "pros": [
         "Seven channels drive 5.2.2 with two real height speakers",
@@ -68,7 +68,7 @@
         "Denon states plainly that it targets small to medium rooms"
       ],
       "cons": [
-        "The 80W x 7 figure has no impedance, channels driven or distortion",
+        "Denon's 80W x 7 has no test attached, so size the room by the speakers",
         "At 23.05 pounds it needs the most cabinet space of the six",
         "Atmos Height Virtualization is an effect, not a pair of speakers"
       ],
@@ -134,7 +134,7 @@
       ],
       "cons": [
         "No virtualisation mode is named for a room that never gets heights",
-        "The 70W rating gives no impedance, channels driven or distortion",
+        "Yamaha's 70W is a bare number, so the speakers' sensitivity matters more",
         "No count of full-bandwidth HDMI inputs is given for several devices"
       ],
       "rank": 2,
@@ -319,7 +319,7 @@
           "value": "16.8 pounds"
         }
       ],
-      "description": "Five amplified channels cannot drive five point two point two, and Yamaha says so by describing three point one point two instead: three speakers up front, a sub and two heights, with up-firing or in-ceiling height speakers. That is the honest version of Atmos on a five channel box, and it suits a small room that has a front stage and not much else. The surrounds go away and the heights arrive.\n\nIt is the receiver for a bedroom or a narrow living room where surround speakers have no sensible place, and the layout trade is a good one there. DTS Virtual:X adds a virtual effect for the case where nothing is mounted overhead, and an included microphone calibrates a small room that would otherwise sound boomy. The 70W rating states no impedance, channels driven or distortion.\n\nHDMI is 4K120 and 8K60 with ALLM, VRR and eARC, and at 16.8 pounds it is the lightest 4K120 unit in the group. It does not name Atmos Height Virtualization, which the Denon models do. A buyer who wants a full five speaker layout with two heights needs seven channels, which means the Yamaha RX500A or a Denon.",
+      "description": "Five amplified channels cannot drive five point two point two, and Yamaha says so by describing three point one point two instead: three speakers up front, a sub and two heights, with up-firing or in-ceiling height speakers. That is the honest version of Atmos on a five channel box, and it suits a small room that has a front stage and not much else. The surrounds go away and the heights arrive.\n\nIt is the receiver for a bedroom or a narrow living room where surround speakers have no sensible place, and the layout trade is a good one there. DTS Virtual:X adds a virtual effect for the case where nothing is mounted overhead, and an included microphone calibrates a small room that would otherwise sound boomy. The 70W comes with no test conditions attached.\n\nThe HDMI side runs 4K120 and 8K60, ALLM, VRR and eARC, and at 16.8 pounds it is the lightest 4K120 unit in the group. It does not name Atmos Height Virtualization, which the Denon models do. A buyer who wants a full five speaker layout with two heights needs seven channels, which means the Yamaha RX500A or a Denon.",
       "bestFor": "A bedroom or narrow living room with a front stage and two heights and no room for surrounds.",
       "pros": [
         "Describes 3.1.2 openly, the honest Atmos layout for five channels",
@@ -330,7 +330,7 @@
       "cons": [
         "Five channels cannot drive five speakers and two heights together",
         "No virtualisation processor is named beyond DTS Virtual:X",
-        "The 70W rating gives no impedance, channels driven or distortion"
+        "Yamaha's 70W says nothing about load, so choose efficient speakers"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0H17HMPYZ?tag=electroguides-20",
@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Power with its conditions",
-      "explanation": "The Denon AVR-S970H states 90W x 7, the Denon AVR-X1800H 80W x 7, the Onkyo TX-SR494 80 watts per channel, the Yamaha RX500A and Yamaha RX300A 70W. None states impedance, channels driven or distortion, so none is a comparison. In a small room efficient speakers matter more than the last twenty watts, so treat these figures as a class label."
+      "explanation": "The Denon AVR-S970H states 90W x 7, the Denon AVR-X1800H 80W x 7, the Onkyo TX-SR494 80 watts per channel, the Yamaha RX500A and Yamaha RX300A 70W. None of the five prints the load it was measured at, so none is a comparison. In a small room efficient speakers matter more than the last twenty watts, so treat these figures as a class label."
     },
     {
       "criterion": "HDMI and gaming features",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Room correction for a small room",
-      "explanation": "Small rooms have strong bass peaks and reflections, so calibration helps. The Yamaha RX500A and Yamaha RX300A include a microphone, the Onkyo TX-SR494 names AccuEQ with subwoofer EQ, and the Denon AVR-S970H mentions Audyssey calibration in its larger sibling's text only. The Pioneer VSX-534 mentions none. No maker states how many seats or bands its correction covers."
+      "explanation": "Small rooms have strong bass peaks and reflections, so calibration helps. The Yamaha RX500A and Yamaha RX300A include a microphone, the Onkyo TX-SR494 names AccuEQ with subwoofer EQ, and the Denon AVR-S970H mentions Audyssey calibration in its larger sibling's text only. The Pioneer VSX-534 mentions none. Neither Yamaha nor Onkyo says how many seats or bands its correction measures."
     }
   ],
   "howWeEvaluated": [
@@ -438,7 +438,7 @@
     },
     {
       "title": "Ceiling height as a hard limit",
-      "description": "We applied a 7.5 foot threshold to every up-firing claim, since a ceiling below it weakens the bounce. Receivers that state in-ceiling as well as up-firing heights, like the Yamaha RX500A, gained for flexibility. The team's view is that a small room should plan for ceiling or on-wall speakers first."
+      "description": "We applied a 7.5 foot threshold to every up-firing claim, since a ceiling below it weakens the bounce. Receivers that state in-ceiling as well as up-firing heights, like the Yamaha RX500A, gained for flexibility. A small room should plan for ceiling or on-wall speakers first."
     },
     {
       "title": "Channel arithmetic per pick",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Calibration and HDMI as ageing features",
-      "description": "Room correction and HDMI generation were scored as the features that age first. The Yamaha RX500A and Yamaha RX300A led on both, and the Pioneer VSX-534 and Onkyo TX-SR494 trailed on gaming. No maker states a firmware support window, so none earned credit for one."
+      "description": "Calibration and the HDMI board were given extra weight as the pieces most likely to date. The Yamaha RX500A and Yamaha RX300A led on both, and the Pioneer VSX-534 and Onkyo TX-SR494 trailed on gaming. No maker states a firmware support window, so none earned credit for one."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial ordering from real height channels, ceiling flexibility, calibration, HDMI and the plainness of each maker's wording. It is not a bench result, and no room was measured to produce it. A pick that states less is scored on less."
+      "description": "Real height channels carry most of the number, then ceiling flexibility, calibration, HDMI and how plainly each maker words its layout. No room was measured. A receiver that names a layout beat one that only said Atmos."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the complaint to its cause",
-      "intro": "These are the usual disappointments with Atmos in a small room, with the mechanism behind each.",
+      "intro": "Small-room Atmos tends to disappoint in a few predictable ways, listed below with their causes.",
       "table": {
         "headers": [
           "What you notice",
@@ -625,7 +625,7 @@
     {
       "spec": "3.1.2",
       "meaning": "Three front speakers, a sub and two heights on five channels. The Yamaha RX300A describes it as the honest five channel Atmos layout.",
-      "watchFor": "Atmos claimed on a five channel box with no layout described."
+      "watchFor": "Atmos on a five channel Pioneer with no layout named beside it."
     },
     {
       "spec": "Height Virtualization",
@@ -703,7 +703,7 @@
     },
     {
       "q": "How long will the receiver be supported?",
-      "a": "No maker prints a software window, and the warranty is a separate hardware matter. The Denon and Yamaha units are network receivers that get firmware updates, while the older Onkyo TX-SR494 is a 2019 design with less to expect. Warranty terms cover the hardware and say nothing about firmware, so keep the receipt."
+      "a": "Nobody prints a firmware window for the Denon or Yamaha units here, and a hardware warranty is another matter entirely. The Denon and Yamaha units are network receivers that get firmware updates, while the older Onkyo TX-SR494 is a 2019 design with less to expect. Warranty terms cover the hardware and say nothing about firmware, so keep the receipt."
     },
     {
       "q": "Will a receiver this size fit a small cabinet?",

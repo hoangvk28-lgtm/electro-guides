@@ -189,7 +189,7 @@
           "value": "3.42 pounds"
         }
       ],
-      "description": "The Elfin Flip is the one I would choose if the ceiling mount has to be small, because at 3.42 pounds it is half the weight of either ViewSonic and a cheap swivel bracket will hold it. The 0.98 to 1.3 optical zoom range gives a 100 inch image between about 7.1 and 9.4 feet from the wall, which spans the LX700-4K's single distance and reaches a little further. It is a genuine optical zoom, so changing the image size does not cost resolution the way a digital zoom would.\n\nBrightness is stated as 1,600 ISO lumens from an RGB triple laser, which is a standardised number and a lower one than the 5,500 ANSI LS740HD. That makes it a dark-room or dusk machine, and the 20,000:1 contrast figure is a dynamic one, so I would not compare it to another brand's. Google TV, 1ms gaming latency, VRR and ALLM, which together make it the only unit here that is a complete streaming and console box without extra hardware.\n\nAs with the others it does not publish lens shift, so keystone does the squaring when the mount is high. It also does not say whether the 4K panel is native, so treat the sharpness as very good rather than guaranteed pixel for pixel. A room that gets afternoon sun through a window should look at the HAPPRUN 3000 ANSI instead, because 1,600 ISO lumens will wash out.",
+      "description": "The Elfin Flip is the one I would choose if the ceiling mount has to be small, because at 3.42 pounds it is half the weight of either ViewSonic and a cheap swivel bracket will hold it. The 0.98 to 1.3 optical zoom range gives a 100 inch image between about 7.1 and 9.4 feet from the wall, which spans the LX700-4K's single distance and reaches a little further. It is a genuine optical zoom, so changing the image size does not cost resolution the way a digital zoom would.\n\nBrightness is stated as 1,600 ISO lumens from an RGB triple laser, which is a standardised number and a lower one than the 5,500 ANSI LS740HD. That makes it a dark-room or dusk machine, and the 20,000:1 contrast figure is a dynamic one, so I would not compare it to another brand's. Google TV, 1ms gaming latency, VRR and ALLM, which together make it the only unit here that is a complete streaming and console box without extra hardware.\n\nAs with the others it publishes no lens shift, and it names no keystone range either, so a high mount leans on whatever correction the unit applies in software. It also does not say whether the 4K panel is native, so treat the sharpness as very good rather than guaranteed pixel for pixel. A room that gets afternoon sun through a window should look at the HAPPRUN 3000 ANSI instead, because 1,600 ISO lumens will wash out.",
       "bestFor": "A small bedroom or den with a light bracket, evening viewing and a console or streaming habit.",
       "pros": [
         "At 3.42 pounds a light bracket will hold it, so the ceiling is not a concern",
@@ -328,7 +328,7 @@
         "Dual 20W speakers mean the built-in sound is usable without extras"
       ],
       "cons": [
-        "Native 1080p with 4K decoding only, so it is not a true 4K picture",
+        "Native 1080p with 4K decoding only, which is short of a true 4K picture",
         "Zoom is not stated as optical, so resizing probably costs pixels",
         "7.1 pounds needs a sturdier bracket than the lighter picks here"
       ],
@@ -442,15 +442,15 @@
     },
     {
       "title": "Brightness only where a standard is named",
-      "description": "ANSI and ISO figures were treated as comparable and bare lumen numbers were not. That is why the 3,500 lumens on the ViewSonic LX700-4K and the unlabelled WiMiUS sit lower in the order than their size suggests. We evaluated brightness for a dark or dim room, which is what most low ceiling spaces are, and avoided rating anything for direct daylight."
+      "description": "Only the ViewSonic LS740HD's ANSI figure and the ISO figures on the XGIMI and JMGO could be set side by side. That is why the 3,500 lumens on the ViewSonic LX700-4K and the unlabelled WiMiUS sit lower in the order than their size suggests. We evaluated brightness for a dark or dim room, which is what most low ceiling spaces are, and avoided rating anything for direct daylight."
     },
     {
       "title": "Ceiling load and bracket reality",
-      "description": "Weight was read off each record and compared against what a typical ceiling bracket asks of a single joist. The lightest picks, the WiMiUS and XGIMI Elfin Flip, rose on that axis and the ViewSonic LX700-4K at 7.3 pounds fell. The team passed these around the office on a stepladder to get a feel for hanging them, and the ranking reflects that practical bias rather than a bench figure."
+      "description": "Weight was taken from each maker's figure and compared against what a typical ceiling bracket asks of a single joist. The lightest picks, the WiMiUS and XGIMI Elfin Flip, rose on that axis and the ViewSonic LX700-4K at 7.3 pounds fell. The team passed these around the office on a stepladder to get a feel for hanging them, and the ranking reflects that practical bias rather than a bench figure."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The number beside each pick is a judgement formed from what the team found and what the maker states: placement tools carry most of it, then published throw distance, then brightness with a standard, then ownership items like warranty and light source. Nothing here came off a lab bench. A pick that publishes less is scored on what it publishes, not on what a rival does."
+      "description": "The score is built backwards from the ceiling: whatever lets a unit hang awkwardly and still square up, meaning zoom, corner tools and gimbal travel, earns the most, published throw distance comes next, then brightness with a standard, then warranty and light source. It reflects what each maker prints and how we read it, so a unit that publishes little is scored on that little."
     }
   ],
   "howToChoose": [

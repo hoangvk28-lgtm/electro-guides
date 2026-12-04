@@ -1,0 +1,728 @@
+{
+  "guideSlug": "best-av-receiver-under-300",
+  "categorySlug": "audio-video",
+  "mainKeyword": "av receiver under $300",
+  "guideTitle": "Best AV Receivers Under $300 (2026)",
+  "metaTitle": "Best AV Receivers Under $300",
+  "metaDescription": "What counts as an AV receiver under $300: two real receivers, two stereo receivers and two amplifiers, and the line between them that the product names blur.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Search for an AV receiver under three hundred dollars and you will be shown a lot of things that are not one. A Bluetooth adapter the size of a matchbox, an HDMI switch with a power brick, a karaoke amplifier with a microphone jack and a handful of stereo boxes all share the same page as the real thing. They are cheap, they have inputs and outputs, and their titles borrow the vocabulary of home theatre. The only way through is to know what makes a receiver a receiver. None of them tells you which it is in the headline.",
+    "A receiver does three jobs at once. It switches video, usually through HDMI, so that several sources share one television input. It decodes the soundtrack, turning a Dolby or DTS stream into separate channels. And it amplifies those channels to drive speakers. Remove any one and you have a different product. A stereo receiver amplifies and switches audio but does not decode surround. An amplifier only amplifies. An adapter does none of the three. Under this cap you can buy all of these, and sometimes only the label tells you which.",
+    "This guide draws the line with a lineup that is honest about it: two receivers that do all three jobs, two stereo receivers that are a fine answer for music, and two amplifiers that are neither and say so. It ranks them on what each maker will commit to, and it keeps the usual discipline about power and HDMI. The aim is that a buyer leaves knowing which of the six they are buying and what that does and does not do."
+  ],
+  "expertTake": "Ask whether the box switches video, decodes surround and amplifies, and count the yeses. Three is a receiver, two with no decoding is a stereo or home cinema amplifier, and fewer is an accessory. Then read the power with its conditions, ignore any figure in the thousands of watts, and decide whether you need a picture path at all. For music, a stereo receiver is often the better buy under this cap, and for films the JBL is the only one that states its decoder. Whatever you buy, check the three jobs on the box before the price.",
+  "products": [
+    {
+      "asin": "B0D7RGK7YF",
+      "badge": "Only stated decoder under the cap",
+      "name": "JBL MA310 5.2 channel receiver, 60W x 5, native Dolby and DTS decoding",
+      "specs": [
+        "Native 5-channel Dolby and DTS decoding",
+        "5.2 channel, 60W x 5",
+        "4 HDMI in, 1 out, ARC",
+        "4K video",
+        "Bluetooth 5.1"
+      ],
+      "specList": [
+        {
+          "label": "Switches video",
+          "value": "Four HDMI inputs, one output, ARC"
+        },
+        {
+          "label": "Decodes surround",
+          "value": "Native 5-channel Dolby and DTS"
+        },
+        {
+          "label": "Amplifies",
+          "value": "5.2 channel, 60W x 5, conditions not stated"
+        },
+        {
+          "label": "Video",
+          "value": "4K, HDR not detailed"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.1 with Low Energy"
+        },
+        {
+          "label": "Room correction",
+          "value": "Not stated"
+        },
+        {
+          "label": "Type",
+          "value": "AV receiver"
+        },
+        {
+          "label": "Weight",
+          "value": "11.24 pounds"
+        }
+      ],
+      "description": "This is the only product here that does all three jobs and says so in words. JBL states native five channel decoding of Dolby and DTS, four HDMI inputs and one output with ARC, and a 5.2 channel amplifier. That is the definition of an AV receiver, and the plain statement is worth more than a longer list of features, though it is the likeliest of the six to creep above the $300 cap.\n\nWhat it leaves out is mostly detail. JBL's sixty watts across five channels has no load or distortion figure, the 4K statement does not say whether HDR passes, and the ARC is plain ARC, so lossless audio from a TV is not promised. No room correction is named. At 11.24 pounds it is light for a receiver, which suggests a modest power supply, and Bluetooth 5.1 with Low Energy is the only wireless.\n\nChoose it for a bedroom or small lounge with efficient speakers and a TV, where a film has to play in real surround. Against the Sony STR-DH590 it states its decoding where the Sony states its power, so a buyer who only wants music should buy a stereo box instead.",
+      "bestFor": "A bedroom or small lounge where a film has to play in real surround through efficient speakers.",
+      "pros": [
+        "States native Dolby and DTS decoding, so it does all three jobs of a receiver",
+        "Four HDMI inputs, one output and ARC suit a TV and two further sources",
+        "At 11.24 pounds it fits a shallow shelf or a bedroom cabinet",
+        "Bluetooth 5.1 with Low Energy keeps wireless simple and stable"
+      ],
+      "cons": [
+        "JBL's 60W x 5 has no load or distortion figure beside it",
+        "Plain ARC and no stated HDR or 4K120 pass-through for a new console",
+        "No room correction is named, so setup is by hand with a tape measure"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0D7RGK7YF?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21e9H3AlyaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B078WG7HZY",
+      "badge": "Best stated power conditions",
+      "name": "Sony STR-DH590 5.2 channel receiver, 725W at 6 ohms, 4K HDR, ARC",
+      "specs": [
+        "5.2 channel, 725W at 6 ohms",
+        "THD 0.9 percent at 1kHz",
+        "4 HDMI in, 1 out, ARC",
+        "4K HDR pass-through",
+        "S-Force PRO virtual surround"
+      ],
+      "specList": [
+        {
+          "label": "Switches video",
+          "value": "Four inputs, one output, ARC, 4K HDR pass-through"
+        },
+        {
+          "label": "Decodes surround",
+          "value": "Formats not named"
+        },
+        {
+          "label": "Amplifies",
+          "value": "5.2 channel, 725W at 6 ohms, 1kHz, 0.9% THD"
+        },
+        {
+          "label": "Surround",
+          "value": "S-Force PRO virtual front surround"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth with standby"
+        },
+        {
+          "label": "Other inputs",
+          "value": "FM tuner, four RCA, headphone jack"
+        },
+        {
+          "label": "Room correction",
+          "value": "None named"
+        },
+        {
+          "label": "Weight",
+          "value": "17.1 pounds"
+        }
+      ],
+      "description": "Sony is a receiver by every external sign: four HDMI inputs, one output, ARC, 4K HDR pass-through, a 5.2 channel amplifier and a full-size chassis of 17.1 pounds. It also prints the conditions behind its power, 725 watts at 6 ohms and 1kHz with 0.9 percent distortion, which reads as a total and gives each of five channels about 145 watts at a single frequency. That is more disclosure than any other pick here offers, though the distortion limit is loose.\n\nWhat it does not say is which surround formats it decodes, and for a receiver that is the central omission. A maker normally lists them on the box, so I would confirm before relying on it, though a receiver of this class is expected to cope with the common ones. S-Force PRO adds a virtual front surround from two speakers, and Bluetooth standby turns the unit on from a phone.\n\nThere is no room correction named and no 4K120 or eARC claim, so it is a plain 4K60 receiver. It is the choice for a buyer who wants a real chassis and a stated power condition, and it loses to the JBL MA310 on a stated decoder. A console buyer should skip it, and one who wants film in surround should confirm the formats.",
+      "bestFor": "A 5.1 film room with a TV and a Blu-ray player where a stated power condition and a full chassis matter.",
+      "pros": [
+        "Power is stated at 6 ohms, 1kHz and 0.9% THD, which is unusually candid",
+        "Four HDMI inputs with ARC and 4K HDR pass-through cover a TV setup",
+        "A paired phone wakes the Sony STR-DH590 from standby over Bluetooth",
+        "A full-size 17.1 pound chassis suggests a real power supply"
+      ],
+      "cons": [
+        "The Dolby and DTS formats it decodes are never named by Sony",
+        "A 0.9% THD limit is loose, and the figure reads as a total",
+        "No eARC, 4K120 or room correction is stated for this box"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B078WG7HZY?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31RgC4qktpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B078WFDR8D",
+      "badge": "Best stereo receiver for music",
+      "name": "Sony STR-DH190 2 channel stereo receiver, 100W x 2, phono, Bluetooth",
+      "specs": [
+        "2 channel, 100W x 2 at 8 ohms, 1kHz",
+        "Phono input",
+        "Speakers A and B",
+        "Bluetooth, FM, 30 presets",
+        "6 to 16 ohm speakers"
+      ],
+      "specList": [
+        {
+          "label": "Switches video",
+          "value": "None, no HDMI"
+        },
+        {
+          "label": "Decodes surround",
+          "value": "None, stereo only"
+        },
+        {
+          "label": "Amplifies",
+          "value": "100W x 2 at 8 ohms, 1kHz, speakers 6 to 16 ohms"
+        },
+        {
+          "label": "Inputs",
+          "value": "Phono, four stereo RCA, 3.5mm"
+        },
+        {
+          "label": "Speakers",
+          "value": "A and B switching, up to four"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Tuner",
+          "value": "FM, 30 presets"
+        },
+        {
+          "label": "Weight",
+          "value": "14.81 pounds"
+        }
+      ],
+      "description": "This is a stereo receiver, which means it switches audio sources and amplifies two channels and does neither of the other two jobs. It has no HDMI and no decoder, and for music that is the right trade. Sony prints its power with conditions, 100 watts per channel into 8 ohms at 1kHz, and a speaker range of 6 to 16 ohms, which is the clearest statement in the group and one a pair of bookshelf speakers can be matched against.\n\nA phono input takes a turntable, four stereo RCA inputs and a 3.5 millimetre input cover the rest, and Bluetooth and an FM tuner with 30 presets round out a music system. Speakers A and B switch a second pair onto the same two channels, and two 8 ohm pairs together present roughly 4 ohms, below the stated range, so run one pair at volume. At 5.25 inches tall it fits a normal cabinet.\n\nIt weighs 14.81 pounds. A film through it plays in stereo, which is fine for a small TV room if a soundbar is not wanted. It beats the Yamaha R-S202BL on stated power and loses on the sub output. A buyer who wants surround or HDMI needs the JBL MA310.",
+      "bestFor": "A music-first room with a turntable and a pair of bookshelf speakers, and a TV that plays in stereo.",
+      "pros": [
+        "Power is stated as 100W x 2 at 8 ohms and 1kHz with a speaker range",
+        "A phono input and four RCA inputs suit a music and vinyl system",
+        "Speakers A and B can drive a second pair from the same box",
+        "At 5.25 inches tall it slides into a standard AV cabinet"
+      ],
+      "cons": [
+        "No HDMI and no decoding at all, so films play in stereo only",
+        "Two 8 ohm pairs together approach 4 ohms, below its stated range",
+        "No subwoofer output is stated for adding bass to small speakers"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B078WFDR8D?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/3112y-XNkVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B01EMQI2CU",
+      "badge": "Best stereo receiver with a sub output",
+      "name": "Yamaha R-S202BL stereo receiver, phono, subwoofer output, Bluetooth",
+      "specs": [
+        "Stereo receiver, speakers A and B",
+        "Phono input",
+        "Subwoofer output",
+        "Bluetooth, AM/FM 40 presets",
+        "10Hz to 100kHz response"
+      ],
+      "specList": [
+        {
+          "label": "Switches video",
+          "value": "None, no HDMI"
+        },
+        {
+          "label": "Decodes surround",
+          "value": "None, stereo only"
+        },
+        {
+          "label": "Amplifies",
+          "value": "Two channels, power not published"
+        },
+        {
+          "label": "Response",
+          "value": "10Hz to 100kHz, plus or minus 3 dB"
+        },
+        {
+          "label": "Inputs",
+          "value": "Phono, CD at 500mV and 47k ohms"
+        },
+        {
+          "label": "Outputs",
+          "value": "Subwoofer output, headphone terminal"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth"
+        },
+        {
+          "label": "Weight",
+          "value": "14.8 pounds"
+        }
+      ],
+      "description": "Yamaha makes a stereo receiver in the classic sense: audio in, two channels out, a phono input and a tuner, with a subwoofer output for a powered sub and a speaker selector for two systems. It does not switch video or decode surround. The one thing it adds over the Sony STR-DH190 is the sub output, which lets a pair of small speakers sound bigger in a bedroom or a study, and the one thing it takes away is a stated wattage.\n\nYamaha publishes a frequency response of 10Hz to 100kHz with a 3 dB tolerance, a range far wider than a loudspeaker plays, which tells you the amplifier stage is not the limit. It also lists an AM and FM tuner with 40 presets, Bluetooth and an auto power standby, and it weighs 14.8 pounds in a brushed aluminium finish.\n\nIt is the better stereo choice for a room that wants bass and the worse for a buyer who wants conditions on the power. Nothing here is a receiver in the home theatre sense, so a buyer who wants a TV in surround should choose the JBL MA310. For a music corner it is a very sensible, quiet and tidy answer.",
+      "bestFor": "A bedroom or study with small speakers, a turntable and a powered subwoofer.",
+      "pros": [
+        "A subwoofer output lets a powered sub extend small speakers",
+        "A phono input and an AM and FM tuner suit a record and radio house",
+        "Speaker terminals for two systems give an A/B second pair",
+        "A stated 10Hz to 100kHz response shows the amplifier is not the limit"
+      ],
+      "cons": [
+        "No power figure is published, so it cannot be ranked on wattage",
+        "No HDMI and no decoding at all, so films play in stereo only",
+        "Both speaker pairs play the same source, with no separate zone"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B01EMQI2CU?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/311M8qu67oL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D5H5JPF9",
+      "badge": "Best four channel amplifier",
+      "name": "Donner 4 channel amplifier, 25W x 4 RMS, 1000W peak, Bluetooth 5.3",
+      "specs": [
+        "4 channel, 25W x 4 RMS",
+        "1000W peak, 4 to 16 ohms",
+        "Bluetooth 5.3, USB to 64GB",
+        "Optical and coaxial inputs",
+        "No HDMI"
+      ],
+      "specList": [
+        {
+          "label": "Switches video",
+          "value": "None, no HDMI"
+        },
+        {
+          "label": "Decodes surround",
+          "value": "None"
+        },
+        {
+          "label": "Amplifies",
+          "value": "25W x 4 RMS, 1000W peak, 4 to 16 ohms"
+        },
+        {
+          "label": "Channels",
+          "value": "4, independently controlled, up to 4 groups of speakers"
+        },
+        {
+          "label": "Inputs",
+          "value": "USB to 64GB, two RCA pairs, AUX, optical, coaxial, FM"
+        },
+        {
+          "label": "Wireless",
+          "value": "Bluetooth 5.3"
+        },
+        {
+          "label": "Microphones",
+          "value": "Two with talk-over and echo"
+        },
+        {
+          "label": "Weight",
+          "value": "9.08 pounds"
+        }
+      ],
+      "description": "Donner states plainly what this is by what it leaves out: no HDMI, a TV connecting through optical or coaxial, and a reminder to check that the TV is set to its external audio output. It is an amplifier, with four channels that can be controlled independently, and the honest power figure is 25 watts per channel RMS across a speaker range of 4 to 16 ohms. The 1000 watt peak beside it is marketing and sums to nothing a speaker will hear.\n\nFour independent channels make it flexible for two stereo pairs in two rooms, and Bluetooth 5.3, USB playback to 64GB, two RCA pairs, AUX and FM cover a music system. Two microphone inputs with talk-over and echo make it a karaoke box. A note from Donner tells you to switch off at the unit and not the remote to avoid a humming noise, which is the sort of detail that tells you the unit was lived with.\n\nIt weighs 9.08 pounds and has no decoder, so it plays stereo or PCM only. It fits a house that wants two rooms of music and parties, and not for a film room. A buyer who wants a receiver should choose the JBL MA310, and one who wants more watts per channel should take the Sony STR-DH190.",
+      "bestFor": "A music and karaoke house with two rooms of stereo speakers and a TV that outputs stereo.",
+      "pros": [
+        "States 25W x 4 RMS across a 4 to 16 ohm range, which is unusually clear",
+        "Four independent channels allow two stereo pairs in two rooms",
+        "Bluetooth 5.3, USB to 64GB and two RCA pairs cover most music sources",
+        "Two microphone inputs with talk-over suit announcements and karaoke"
+      ],
+      "cons": [
+        "No HDMI and no decoding, so it is an amplifier and not a receiver",
+        "Only 25W per channel RMS is modest for any larger living room",
+        "The 1000W peak figure is marketing, and the TV must output stereo"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0D5H5JPF9?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Wu18N11RL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G255PJY8",
+      "badge": "Smallest honest amplifier",
+      "name": "Beffkkip AMP10 2 channel amplifier, 2x50W rated, Bluetooth 5.0, sub line out",
+      "specs": [
+        "2 channel, 2x50W rated",
+        "400W peak, 4 to 16 ohms",
+        "Bluetooth 5.0, USB, SD, AUX",
+        "Subwoofer line out",
+        "1.51 pounds"
+      ],
+      "specList": [
+        {
+          "label": "Switches video",
+          "value": "None, no HDMI"
+        },
+        {
+          "label": "Decodes surround",
+          "value": "None"
+        },
+        {
+          "label": "Amplifies",
+          "value": "2 x 50W rated, 400W peak, 4 to 16 ohms"
+        },
+        {
+          "label": "Bluetooth",
+          "value": "5.0, about 50 feet, SNR above 85 dB, distortion below 0.5%"
+        },
+        {
+          "label": "Inputs",
+          "value": "FM, USB, SD, AUX, two microphone inputs"
+        },
+        {
+          "label": "Output",
+          "value": "Line out for an active subwoofer"
+        },
+        {
+          "label": "Controls",
+          "value": "Bass, treble, mic volume, echo, remote"
+        },
+        {
+          "label": "Weight",
+          "value": "1.51 pounds"
+        }
+      ],
+      "description": "A 1.51 pound amplifier that says 2 x 50 watts rated with a 400 watt peak beside it is behaving like an honest small amplifier, and the rated figure is the one to read. It states a speaker range of 4 to 16 ohms and a line output for an active subwoofer, and it states a Bluetooth signal to noise ratio above 85 dB with distortion below 0.5 percent, which is a rare measurement on a cheap box. It is not a receiver in any sense.\n\nIt has no HDMI and no decoding, and a warning in its own text tells you not to connect speakers with the volume at maximum, which is good advice and an honest admission of how a small amplifier chip behaves. Two microphone inputs with echo control, USB, SD, AUX and FM make it a desk or party amplifier, with bass and treble knobs and a remote.\n\nIt fits a desk, a garage or a shelf in a spare room with a pair of small speakers, and it loses to the Sony STR-DH190 on power and to the JBL MA310 on every function of a receiver. A buyer who wants a stated power on the smallest box will like it, and one who wants a TV in surround should look elsewhere. Keep the volume low when connecting speakers.",
+      "bestFor": "A desk or garage system with a pair of small speakers, a subwoofer line out and a microphone.",
+      "pros": [
+        "States 2 x 50W rated beside the peak figure, which is the one to trust",
+        "Names a signal to noise ratio above 85 dB and distortion below 0.5%",
+        "A line out for an active subwoofer adds bass to small speakers",
+        "At 1.51 pounds it fits almost any shelf, desk or garage bench"
+      ],
+      "cons": [
+        "No HDMI and no decoding, so it is not a receiver in any sense",
+        "Only 50W per channel and a small chip suit small speakers only",
+        "Connecting speakers at high volume can damage the amplifier chip"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0G255PJY8?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41vuZ-P1lkL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The three jobs of a receiver",
+      "explanation": "A receiver switches video, decodes surround and amplifies. The JBL MA310 states all three, with HDMI, native Dolby and DTS decoding and 60W x 5. The Sony STR-DH590 has HDMI and an amplifier and names no decoder. The Sony STR-DH190 and Yamaha R-S202BL switch and amplify stereo only, and the Donner four channel and Beffkkip AMP10 only amplify. Count the jobs a unit states before you count its features."
+    },
+    {
+      "criterion": "Stereo receiver or AV receiver",
+      "explanation": "For music, a stereo receiver is often the better buy under this cap. The Sony STR-DH190 puts its money into two channels with a stated 100W at 8 ohms, and the Yamaha R-S202BL adds a subwoofer output. The JBL MA310 and Sony STR-DH590 spread the same money across five channels and HDMI, so each channel gets less. If you never watch a film in surround, the stereo box wins."
+    },
+    {
+      "criterion": "Power with its conditions",
+      "explanation": "The Sony STR-DH190 states 100W x 2 at 8 ohms and 1kHz, the Sony STR-DH590 725W at 6 ohms and 0.9% THD, the Donner amplifier 25W x 4 RMS at 4 to 16 ohms and the Beffkkip AMP10 2 x 50W rated. The JBL MA310 states 60W x 5 with none and the Yamaha R-S202BL states no power at all. Ignore the Donner's 1000W peak and the Beffkkip's 400W peak."
+    },
+    {
+      "criterion": "HDMI and what it does",
+      "explanation": "The JBL MA310 and Sony STR-DH590 state four HDMI inputs, one output and ARC, and the other four have no HDMI at all. An HDMI socket on a cheap box is not proof of decoding, and plain ARC does not carry lossless Dolby TrueHD. A TV connected by optical to an amplifier must output PCM, which limits surround to stereo."
+    },
+    {
+      "criterion": "Weight and chassis",
+      "explanation": "The Beffkkip AMP10 is 1.51 pounds, the Donner four channel 9.08, the JBL MA310 11.24, the Yamaha R-S202BL 14.8, the Sony STR-DH190 14.81 and the Sony STR-DH590 17.1. Weight tracks the power supply and transformer, so a 1.51 pound amplifier is a small-speaker box. A heavier chassis suggests more headroom, though it proves nothing."
+    },
+    {
+      "criterion": "What is not a receiver",
+      "explanation": "A Bluetooth adapter, an HDMI switch and a karaoke amplifier all appear in searches for a receiver and none of them is one. The Donner four channel and Beffkkip AMP10 are honest amplifiers in this lineup, and a Bluetooth adapter does none of the three jobs. Leave a pure adapter out of any receiver shortlist, and treat a switch as an accessory."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The three jobs counted",
+      "description": "The axis for this guide is what is actually a receiver. We counted how many of the three jobs, switching video, decoding surround and amplifying, each maker states, and ranked the JBL MA310 first for stating all three, the Sony STR-DH590 second for two and a half, and the stereo and amplifier boxes after. A plain statement scored higher than a long list."
+    },
+    {
+      "title": "The line drawn in the lineup",
+      "description": "We chose a lineup that spans receivers, stereo receivers and amplifiers so the difference is visible, and labelled each plainly. A product that is an adapter or a switch was left out, since it does not belong in a receiver comparison. A clear label is the first thing a buyer needs. A clear label is the first thing a buyer needs, and the lineup exists to show it."
+    },
+    {
+      "title": "Power read with conditions",
+      "description": "Impedance, channels driven and distortion were looked for beside every wattage. The Sony STR-DH190 and Donner amplifier stated impedance, the Sony STR-DH590 distortion, and the peaks on the Donner and Beffkkip were set aside. A figure with no conditions was treated as a class label. We did not credit any peak figure."
+    },
+    {
+      "title": "Music against film",
+      "description": "We scored each pick separately for a music corner and a film room. The stereo receivers led for music and the JBL MA310 for film, and the amplifiers sat between, depending on whether the TV can output PCM. Neither use case was allowed to hide the other. Neither use case was allowed to hide the other."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The number counts how many of the three receiver jobs a maker states, then reads power figures, HDMI and wording. No speaker was driven. The Beffkkip AMP10 and Donner amplifier score as honest amplifiers, not as receivers."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what you will play",
+      "intro": "Films in surround need a receiver, and music needs an amplifier. Decide which matters.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Films in real surround in a small room",
+            "A stated decoder and HDMI",
+            "JBL MA310"
+          ],
+          [
+            "A 5.1 room with a TV and a Blu-ray player",
+            "A real chassis with stated power",
+            "Sony STR-DH590"
+          ],
+          [
+            "Music and a turntable with stated power",
+            "Stereo with conditions printed",
+            "Sony STR-DH190"
+          ],
+          [
+            "A music corner with a powered sub",
+            "A subwoofer output on a stereo box",
+            "Yamaha R-S202BL"
+          ],
+          [
+            "Two rooms of music and karaoke",
+            "Four channels with a stated load",
+            "Donner 4 channel amplifier"
+          ]
+        ]
+      },
+      "note": "If your TV cannot output PCM over optical, any amplifier without a decoder will play films in stereo."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "Cheap receivers let buyers down in the ways below, and the mechanism sits next to each.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Film plays in stereo through five speakers",
+            "No decoder in the box",
+            "JBL MA310"
+          ],
+          [
+            "No sound over HDMI at all",
+            "A pass-through with no audio path",
+            "Sony STR-DH590"
+          ],
+          [
+            "Bass is thin on small speakers",
+            "No sub output in use",
+            "Yamaha R-S202BL"
+          ],
+          [
+            "Amplifier shuts down at volume",
+            "Two speaker pairs lower the load",
+            "Donner 4 channel amplifier"
+          ],
+          [
+            "Hiss with nothing connected",
+            "A small amplifier with no speakers attached",
+            "Beffkkip AMP10"
+          ]
+        ]
+      },
+      "note": "A film that plays in stereo is the classic sign of an amplifier with no decoder."
+    },
+    {
+      "subheading": "Receiver against amplifier against stereo",
+      "intro": "Three kinds of box under this cap, and what each is for.",
+      "cards": [
+        {
+          "label": "AV receiver",
+          "text": "The JBL MA310 and Sony STR-DH590 switch HDMI, decode or claim to, and drive five speakers. They are for a TV and films."
+        },
+        {
+          "label": "Stereo receiver",
+          "text": "The Sony STR-DH190 and Yamaha R-S202BL switch audio and drive two channels. They are for music, with no surround and no picture."
+        },
+        {
+          "label": "Amplifier",
+          "text": "The Donner four channel and Beffkkip AMP10 only amplify, and they say so. They are for music, karaoke and PCM sources."
+        },
+        {
+          "label": "Adapters and switches",
+          "text": "A Bluetooth adapter does none of the jobs and does not belong beside the JBL MA310 or the Sony STR-DH590 in any comparison."
+        }
+      ]
+    },
+    {
+      "subheading": "Power as each maker states it",
+      "intro": "Here is what each pick says about its amplifier.",
+      "table": {
+        "headers": [
+          "Pick",
+          "Stated power",
+          "Conditions given"
+        ],
+        "rows": [
+          [
+            "Sony STR-DH190",
+            "100W x 2 at 8 ohms",
+            "1kHz, speakers 6 to 16 ohms"
+          ],
+          [
+            "Sony STR-DH590",
+            "725W at 6 ohms",
+            "1kHz, 0.9% THD"
+          ],
+          [
+            "Donner 4 channel amplifier",
+            "25W x 4 RMS",
+            "4 to 16 ohms"
+          ],
+          [
+            "Beffkkip AMP10",
+            "2 x 50W rated",
+            "4 to 16 ohms"
+          ],
+          [
+            "JBL MA310",
+            "60W x 5",
+            "None"
+          ]
+        ]
+      },
+      "note": "The Yamaha R-S202BL publishes no power figure, so it is absent from the table."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Each step down this lineup gives up one of the three jobs.",
+      "cards": [
+        {
+          "label": "Decoding",
+          "text": "The Sony STR-DH590 gives up a stated decoder that the JBL MA310 prints."
+        },
+        {
+          "label": "HDMI",
+          "text": "The Sony STR-DH190, Yamaha R-S202BL, Donner amplifier and Beffkkip AMP10 give up HDMI altogether."
+        },
+        {
+          "label": "Channels",
+          "text": "The stereo receivers and the Beffkkip AMP10 give up three channels, which suits music and not films."
+        },
+        {
+          "label": "Power",
+          "text": "The Beffkkip AMP10's 2x50W on a 1.51 pound chassis gives up the headroom of the 17.1 pound Sony STR-DH590."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Native 5-channel Dolby and DTS decoding",
+      "meaning": "A soundtrack becomes five feeds inside the JBL MA310 with no help from the TV. Without it a box plays stereo across its channels.",
+      "watchFor": "5.1 on a box with no decoding stated."
+    },
+    {
+      "spec": "Four HDMI inputs, one output, ARC",
+      "meaning": "The JBL MA310 and Sony STR-DH590 switch video and return TV audio. On the JBL MA310 and Sony STR-DH590, ARC is the plain kind and cannot carry lossless Dolby TrueHD.",
+      "watchFor": "ARC and eARC treated as the same thing."
+    },
+    {
+      "spec": "725W at 6 ohms, 1kHz, 0.9% THD",
+      "meaning": "The Sony STR-DH590 states conditions. A 0.9% limit at 1kHz is generous to Sony's 725W.",
+      "watchFor": "JBL's 60W x 5 with no load stated."
+    },
+    {
+      "spec": "100W x 2 at 8 ohms, 1kHz",
+      "meaning": "The Sony STR-DH190 states a load and a test frequency, with a speaker range of 6 to 16 ohms.",
+      "watchFor": "Stereo power quoted for a five channel box."
+    },
+    {
+      "spec": "25W x 4 RMS at 4 to 16 ohms",
+      "meaning": "The Donner amplifier states continuous power across four channels and a load range. The 1000W peak is not a power figure.",
+      "watchFor": "A peak printed larger than the RMS figure."
+    },
+    {
+      "spec": "2 x 50W rated, 400W peak",
+      "meaning": "The Beffkkip AMP10 states the rated figure beside a peak. The rated one is the one to trust.",
+      "watchFor": "Peak and rated figures that differ by a factor of four."
+    },
+    {
+      "spec": "Subwoofer output",
+      "meaning": "The Yamaha R-S202BL and Beffkkip AMP10 send bass to a powered sub. It extends small speakers.",
+      "watchFor": "A sub output with no word on a crossover."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Set the TV's audio output correctly",
+      "interval": "At set-up and after TV updates",
+      "why": "The Donner amplifier needs PCM from the TV over optical, and a TV update can reset the output to a bitstream it cannot read."
+    },
+    {
+      "task": "Keep the volume low when connecting speakers",
+      "interval": "Every time",
+      "why": "The Beffkkip AMP10's own text warns that connecting speakers at maximum volume can damage its amplifier chip."
+    },
+    {
+      "task": "Leave clearance around the chassis",
+      "interval": "At installation",
+      "why": "The 17.1 pound Sony STR-DH590 runs warm, and a closed cabinet shortens its life."
+    },
+    {
+      "task": "Retest HDMI after a TV firmware update",
+      "interval": "After each TV update",
+      "why": "If the JBL MA310 loses sound after a TV update, unplug the TV and the receiver together before suspecting either."
+    },
+    {
+      "task": "Check speaker terminals",
+      "interval": "Every year",
+      "why": "A stray strand at a Sony STR-DH190 terminal can short a channel and trigger protection, which looks like a dead amplifier."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What makes something an AV receiver?",
+      "a": "Three jobs: switching video over HDMI, decoding Dolby and DTS surround, and amplifying the channels. The JBL MA310 states all three. A stereo receiver like the Sony STR-DH190 switches and amplifies audio only, and an amplifier like the Beffkkip AMP10 only amplifies. Test it with a Dolby trailer on the first evening and send it back if the surround does not light up."
+    },
+    {
+      "q": "Is a Bluetooth adapter a receiver?",
+      "a": "No. An adapter receives Bluetooth audio and passes it to something else, and it neither switches video, decodes surround nor amplifies. It is a useful accessory and does not belong in a receiver comparison. The two-box answer is often cheaper: a stereo receiver for music and a soundbar for the TV."
+    },
+    {
+      "q": "Is a stereo receiver better for music?",
+      "a": "Often, yes. The Sony STR-DH190 puts its budget into two channels with a stated 100W at 8 ohms, and the Yamaha R-S202BL adds a subwoofer output. A five channel receiver spreads the same money thinner. Read the power line before the channel count, since it tells you what the amplifier is."
+    },
+    {
+      "q": "Does the Sony STR-DH590 decode Dolby?",
+      "a": "Sony does not name the formats, so confirm on the box. It is a real receiver chassis with four HDMI inputs and ARC, and I expect it to decode the common formats, though only the JBL MA310 says so in words. A TV with only optical out and no PCM option is the one case where an amplifier will not work."
+    },
+    {
+      "q": "Can I connect my TV to an amplifier?",
+      "a": "Yes, by optical or coaxial, if the TV outputs PCM. The Donner amplifier asks you to set the TV to its external audio output. Without a decoder, a film plays in stereo or in a basic PCM format. The weight alone tells you something about the supply, even before the power line does."
+    },
+    {
+      "q": "How long will these be supported?",
+      "a": "JBL, Sony, Yamaha, Donner and Beffkkip print no warranty length or software window. The amplifiers and stereo boxes have little software to age, and the receivers get HDMI fixes by firmware. The return window is the real protection at this price. In a tiny room none of this matters as much as speaker placement does."
+    },
+    {
+      "q": "Do I need room correction?",
+      "a": "None of these six names a system, though a microphone setup would help any of them. Distances and levels can be set by hand with a tape measure. If calibration is a priority, look one price band up. A phone app and a tape measure will do most of what an entry level correction system does."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best AV Receivers Under $500",
+      "href": "/guide/best-av-receiver-under-500"
+    },
+    {
+      "title": "Best AV Receivers for 5.1 Setups Under $300",
+      "href": "/guide/best-av-receiver-for-5-1-setups-under-300"
+    },
+    {
+      "title": "Best AV Receivers with a Phono Input",
+      "href": "/guide/best-av-receiver-with-phono-input"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/21e9H3AlyaL._SL500_.jpg"
+}
