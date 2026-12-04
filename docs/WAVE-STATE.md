@@ -540,3 +540,46 @@ pool for a later wave with fresh keywords.
 
 Four lists of 10, 12, 14 and 14 with four axes briefs, every cluster and family
 whole, 50 of 50 topics READY with no thin pools.
+
+## Wave 3 spawned (2026-12-04)
+
+Four writers, the owner's 12-per-writer split: E 10 (UPS constraint families),
+F 12 (UPS gaming family, UPS bare caps, whole surge cluster), G 14 (whole
+remaining docking-station cluster), H 14 (whole electric-blanket cluster).
+
+### What changed in the prompts, and why
+
+Last round's four writers each needed repair rounds for the same thing, so the
+frame prevention moved from the end of the prompt to the top, before the
+mechanics, with the per-writer figures quoted so the instruction carries its
+own evidence: the Performance Score disclosure templated on 10 of 17, 12 of 20,
+16 of 27 and 18 of 25 guides.
+
+Six changes against the wave 2 prompts:
+
+1. **Frame prevention first, with the rotation spelled out.** Writers are given
+   a four-kind cycle for the excluded-user closer (a place doing something,
+   advice naming another pick, a flat refusal, a clause inside a longer
+   sentence) rather than being told to vary it.
+2. **The banned phrase is stated with its plural forms and with the good
+   version in full**, since the gate now enforces them and since last round
+   proved that a writer handed a synonym uses the synonym.
+3. **The two forbidden example sentences are described, not quoted.** Writer D
+   reproduced both after reading them as examples, so writer F is told the
+   shapes are forbidden and given the specific replacement instead.
+4. **"A pick must do the thing in the slug"** is now in every prompt with the
+   consequence stated: ship five and say the pool is thin rather than six with
+   one off-class. Three writers made that mistake last round behind an honest
+   label.
+5. **Word target raised to 4,700 to 5,400 by the gate's count**, because last
+   round several guides landed within 100 words of the 4,200 floor, which is
+   brittle.
+6. **Writers run `template-frame.mjs` themselves and are told to read the whole
+   output rather than pipe it through `tail`**, which is the coordinator's own
+   error from last round turned into an instruction.
+
+Writer F is told which four mechanisms writer E owns and to cite rather than
+rebuild them, and to write its surge guides first if E's pure-sine guide has
+not appeared yet. Writer G is told that three docking guides are already
+registered, that two of its slugs are capped siblings of a base it does not
+own, and that the heat and two-power-figures arguments are spoken for.
