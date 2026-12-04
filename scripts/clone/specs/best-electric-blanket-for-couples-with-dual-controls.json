@@ -315,7 +315,7 @@
           "value": "Couples, guest rooms and master bedrooms"
         }
       ],
-      "description": "LaffyLo is the straightforward queen, and it is straightforward in a useful way: dual controllers, 10 settings, a 1 to 12 hour timer, flannel on one side and Sherpa on the other, and a clear washing line that says cold, gentle and air dry. That last instruction is worth more than it sounds, because most makers leave the dryer unsaid. For a guest room or a master bedroom where the blanket is washed a few times a winter, the clarity is real value.\n\nThe controls match the YUSTAL's, and the Sherpa side gives it a warmer feel than a flannel-only blanket. Compared with the Bedsure it has finer heat steps and a longer timer, but no preheat and no stated lab testing. ETL certification is named alongside overheat protection, which is the standard safety statement in this group. The detachable controllers make washing straightforward.\n\nWhere it falls short is detail: it gives no heat range in degrees, no wire description and no warranty term, so it asks you to trust the brand. That makes it harder to compare against the Bearhug's 90 to 108 F or the KOOWEIBED's 108 F ceiling. A buyer who wants to know how warm it will actually get has nothing to go on, and a couple who sleep in a king should look at the Bearhug instead.",
+      "description": "LaffyLo is the straightforward queen, and it is straightforward in a useful way: dual controllers, 10 settings, a 1 to 12 hour timer, flannel on one side and Sherpa on the other, and a clear washing line that says cold, gentle and air dry. That last instruction is worth more than it sounds, because most makers leave the dryer unsaid. For a guest room or a master bedroom where the blanket is washed a few times a winter, the clarity is real value.\n\nThe controls match the YUSTAL's, and the Sherpa side gives it a warmer feel than a flannel-only blanket. Compared with the Bedsure it has finer heat steps and a longer timer, but no preheat and no stated lab testing. ETL certification is named alongside overheat protection, which is the standard safety statement in this group. The detachable controllers make washing straightforward.\n\nWhere it falls short is detail: it prints no temperatures, no wire description and no warranty term, so it asks you to trust the brand. That makes it harder to compare against the Bearhug's 90 to 108 F or the KOOWEIBED's 108 F ceiling. A buyer who wants to know how warm it will actually get has nothing to go on, and a couple who sleep in a king should look at the Bearhug instead.",
       "bestFor": "A couple in a queen bed, or a guest room, who want a simple washable dual blanket.",
       "pros": [
         "Gives a clear wash instruction: cold, gentle cycle and air dry",
@@ -324,7 +324,7 @@
         "ETL certification is named with overheat protection for shared use"
       ],
       "cons": [
-        "No heat range in degrees is given, so warmth is hard to compare",
+        "No temperatures are printed, so warmth is hard to compare",
         "No warranty term is stated, and no preheat or memory is offered"
       ],
       "rank": 5,
@@ -422,7 +422,7 @@
     },
     {
       "criterion": "Cords, washing and what covers the hardware",
-      "explanation": "Two cords mean two ways to trip, so check the distance from the bedside outlet before you buy. For washing, both controllers detach and the blanket is machine washable on all six, though LaffyLo is the only one that states air drying and none allows a tumble. No warranty term is stated by any of the six, so the controller, which is the part that fails first, is a risk you carry yourself. Of the six, the Bearhug has the most to wash and dry, at 100 by 90 inches, so it is worth planning a wash day around."
+      "explanation": "Two cords mean two ways to trip, so check the distance from the bedside outlet before you buy. For washing, both controllers detach and every blanket goes in the machine, though LaffyLo is the only one that states air drying and none allows a tumble. No warranty term is stated by any of the six, so the controller, which is the part that fails first, is a risk you carry yourself. Of the six, the Bearhug has the most to wash and dry, at 100 by 90 inches, so it is worth planning a wash day around."
     }
   ],
   "howWeEvaluated": [
@@ -578,7 +578,7 @@
       "cards": [
         {
           "label": "Detail",
-          "text": "The LaffyLo states no heat range in degrees, while the FVERWAG and Bearhug do, so warmth is harder to compare."
+          "text": "The LaffyLo prints no temperatures, while the FVERWAG and Bearhug do, so warmth is harder to compare."
         },
         {
           "label": "Comfort",
@@ -686,17 +686,33 @@
     },
     {
       "q": "Can I wash a dual blanket at home?",
-      "a": "Yes, all six are machine washable once both controllers are removed. LaffyLo says wash cold on a gentle cycle and air dry, and KOOWEIBED asks for slow agitation and a low spin. A queen or king is heavy when wet, so check your washer drum is large enough before you start. Wash on a cool morning with time to dry, and never plug a damp blanket in."
+      "a": "Yes, all six are machine washable once both controllers are removed. LaffyLo says cold, gentle, then air dry, and KOOWEIBED asks for slow agitation and a low spin. A queen or king is heavy when wet, so check your washer drum is large enough before you start. Wash on a cool morning with time to dry, and never plug a damp blanket in."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Best Electric Blanket with Low EMF (2026)",
-      "href": "/guide/best-electric-blanket-with-low-emf"
+      "title": "Best Electric Blanket for Couples with Dual Controls Under $60 (2026)",
+      "href": "/guide/best-electric-blanket-for-couples-with-dual-controls-under-60"
+    },
+    {
+      "title": "Best Electric Blanket for Couples with Dual Controls Under $40 (2026)",
+      "href": "/guide/best-electric-blanket-for-couples-with-dual-controls-under-40"
+    },
+    {
+      "title": "Best Electric Blanket for Queen Beds (2026)",
+      "href": "/guide/best-electric-blanket-for-queen-beds"
+    },
+    {
+      "title": "Best Electric Blanket for Queen Beds Under $60 (2026)",
+      "href": "/guide/best-electric-blanket-for-queen-beds-under-60"
     },
     {
       "title": "Best Electric Blanket That Is Machine Washable (2026)",
       "href": "/guide/best-electric-blanket-that-is-machine-washable"
+    },
+    {
+      "title": "Best Electric Blanket Under $100 (2026)",
+      "href": "/guide/best-electric-blanket-under-100"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/419sE46J-QL._SL500_.jpg"

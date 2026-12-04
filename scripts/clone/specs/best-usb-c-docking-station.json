@@ -69,7 +69,7 @@
       ],
       "cons": [
         "Two screens fall to 2K at 60Hz, so a dual 4K desk needs another dock",
-        "A Mac mirrors multiple screens and cannot extend across them",
+        "A Mac mirrors multiple screens and never extends across them",
         "The three USB-A ports print no speed, so a fast drive is a guess"
       ],
       "rank": 1,
@@ -258,7 +258,7 @@
       "bestFor": "A Windows laptop that moves between a desk and a bag and needs two screens and Ethernet without a second power brick.",
       "pros": [
         "Two HDMI ports hold 4K at 60Hz, and one can reach 8K at 30Hz for a single screen",
-        "States 85W pass-through and 15W reserved, so the charge budget is clear",
+        "Prints an 85W pass-through with 15W held back, so the figure to compare is plain",
         "Gigabit Ethernet and a card reader make it more than a hub",
         "At 0.22 pounds in aluminium it travels as easily as it sits on a desk"
       ],
@@ -329,7 +329,7 @@
       ],
       "cons": [
         "No Ethernet and no second screen, so it cannot run a full desk",
-        "A Mac shows the same content on every docked screen, whatever the box says",
+        "On macOS every docked screen repeats one picture, whatever the box says",
         "Only one 5Gbps USB-C port, with the rest slower USB-A ports on a short list"
       ],
       "rank": 5,
@@ -717,7 +717,7 @@
     },
     {
       "q": "How long will these last?",
-      "a": "Plan for two to three years of daily use. Anker prints 18 months on its boxes and the others print none that a buyer can rely on. A warranty covers hardware, and a dock outlives a laptop only if its port mix still suits you. A dock you keep for five years is one whose port mix you will still want in year four."
+      "a": "Expect a few years of daily use at most. Anker prints 18 months on its boxes, and the other makers print no term worth planning around. A warranty covers hardware, and a dock outlives a laptop only if its port mix still suits you. A dock you keep for five years is one whose port mix you will still want in year four."
     }
   ],
   "relatedGuides": [

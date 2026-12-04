@@ -59,7 +59,7 @@
           "value": "1.26 pounds"
         }
       ],
-      "description": "The PULWTOP is the dock that does the most for the least in this lineup, and it has a feature none of the others touch. A vertical stand with an M.2 NVMe enclosure built in, it takes an SSD of up to 4TB and moves data to it at 10Gbps, so a Mac with a small internal drive gains fast storage without another box on the desk. The SSD is not included and must be NVMe rather than SATA.\n\nThe display line is plain: two HDMI outputs at 4K and 60Hz on M4, M5 and M6 base chips, on every M1 to M5 Pro and Max, and on Intel Macs of 2016 to 2020, with base M1, M2 and M3 limited to one external screen. It says it needs no driver. The notes also describe a Terminal command that lets two screens work with the lid closed, which is a workaround worth knowing about and worth reading twice before running.\n\nCharging is the soft spot. The PD port is labelled 100W and the text asks for a 65W or larger supply that is not included, but no output figure reaches the Mac in print. Compared with the Melelink, which states 85W, the PULWTOP leaves the question open, so I would buy it for a Mac that sips power and pick a different dock for a hungry one. Anyone on a Windows laptop should skip it, because it is incompatible with Windows.",
+      "description": "The PULWTOP is the dock that does the most for the least in this lineup, and it has a feature none of the others touch. A vertical stand with an M.2 NVMe enclosure built in, it takes an SSD of up to 4TB and moves data to it at 10Gbps, so a Mac with a small internal drive gains fast storage without another box on the desk. The SSD is not included and must be NVMe rather than SATA.\n\nThe display line is plain: two HDMI outputs at 4K and 60Hz on M4, M5 and M6 base chips, on every M1 to M5 Pro and Max, and on Intel Macs of 2016 to 2020, with base M1, M2 and M3 limited to one external screen. It says it needs no driver. The notes also describe a Terminal command that lets two screens work with the lid closed, which is a workaround worth knowing about and worth reading twice before running.\n\nCharging is the soft spot. The PD port is labelled 100W and the text asks for a 65W or larger supply that is not included, but no output figure reaches the Mac in print. Compared with the Melelink, which states 85W, the PULWTOP leaves the question open, so it suits a Mac that sips power, and a hungry one needs a different dock. Anyone on a Windows laptop should skip it, because it is incompatible with Windows.",
       "bestFor": "An M4 or M5 MacBook that needs two 4K screens, wired Ethernet and fast storage in one vertical dock.",
       "pros": [
         "An M.2 NVMe enclosure adds up to 4TB of storage at 10Gbps inside the dock",
@@ -446,7 +446,7 @@
     },
     {
       "title": "Where the $50 line cuts",
-      "description": "The cap decides which numbers a maker prints, and each pick was read for what it left out. The PULWTOP omits its output, the LZYFZEA omits its charge figure entirely and the UANTIN omits Ethernet. The PULWTOP sits closest to the line, so it is the first to drift above the cap. The Melelink and the UANTIN are the two that leave the most of the budget for a charger."
+      "description": "The cap decides which numbers a maker prints, and each pick was read for what it left out. The PULWTOP omits its output, the LZYFZEA omits its charge figure entirely and the UANTIN omits Ethernet. The PULWTOP is the pick nearest the line and the one most likely to tip over it. A charger fits most easily beside the Melelink and the UANTIN."
     },
     {
       "title": "How the Performance Scores are set",
@@ -556,7 +556,7 @@
     },
     {
       "subheading": "What the cap does to the ports",
-      "intro": "The price line decides which ports a dock keeps, and the answer differs per pick.",
+      "intro": "Each pick keeps a different set of ports once the price line is paid for.",
       "table": {
         "headers": [
           "Your situation",
@@ -565,7 +565,7 @@
         ],
         "rows": [
           [
-            "A wired desk with a fast line",
+            "An office on a fast hardwired line",
             "Gigabit Ethernet",
             "MOKiN 12-in-2"
           ],
@@ -746,7 +746,7 @@
     },
     {
       "q": "How long will a dock this cheap last?",
-      "a": "Plan for two to three years and treat it as replaceable. None of these prints a warranty term, so there is no stated cover to lean on. The first parts to fail on this class are the USB connectors and the cable seat, so a case-free, gently handled dock lasts longest. Reading the fit rule before buying is the best protection against a return."
+      "a": "Expect a couple of years of daily use before the connectors loosen, and keep the receipt. None of these prints a warranty term, so there is no stated cover to lean on. The first parts to fail on this class are the USB connectors and the cable seat, so a case-free, gently handled dock lasts longest. Reading the fit rule before buying is the best protection against a return."
     }
   ],
   "relatedGuides": [

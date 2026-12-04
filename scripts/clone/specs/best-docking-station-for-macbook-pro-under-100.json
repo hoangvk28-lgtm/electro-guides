@@ -124,8 +124,8 @@
           "value": "24 months"
         }
       ],
-      "description": "The GIISSMO is the dock that does the most in this band for a Mac with a Pro or Max chip, and its 87W figure is joint second for the charge that reaches the laptop here. It carries two HDMI outputs that run 4K at 60Hz from a DisplayPort 1.4 Mac and 60Hz plus 30Hz from a DisplayPort 1.2 one. That is a fair statement of what dual 4K means across Mac generations, and it is printed rather than implied.\n\nThe maker is honest about the limit: original M1 Macs get a single display only, M1 Pro, M1 Max and M1 Ultra Macs get two, and the 2019 MacBook manages 4K at 30Hz at most. A double-ended USB-C cable in the box carries the connection, and the dock will not work with a MacBook Pro older than 2016 or a MacBook Air older than 2018.\n\nIt has one USB-C and one USB-A port at 10Gbps on the front, plus three USB 3.0 and two USB 2.0 ports, Gigabit Ethernet and SD and TF slots. Charger and cable details are less clear, since the text prints the 87W port without saying a charger is included. Compared with the iVANKY it has a faster data tier and a lower charge figure, so the choice is between ports and watts, and a Mac that runs hot under load should lean toward watts.",
-      "bestFor": "A Pro or Max MacBook that needs two 4K 60Hz screens and a fast external drive on the same desk.",
+      "description": "The GIISSMO is the dock that does the most in this band for a Mac with a Pro or Max chip, and its 87W figure is joint second for the charge that reaches the laptop here. It carries two HDMI outputs that run 4K at 60Hz from a DisplayPort 1.4 Mac and 60Hz plus 30Hz from a DisplayPort 1.2 one. That is a fair statement of what dual 4K means across Mac generations, and it is printed rather than implied.\n\nThe maker is honest about the limit: original M1 Macs get a single display only, M1 Pro, M1 Max and M1 Ultra Macs get two, and the 2019 MacBook manages 4K at 30Hz at most. A double-ended USB-C cable in the box carries the connection, and the dock will not work with a MacBook Pro older than 2016 or a MacBook Air older than 2018.\n\nIt has one USB-C and one USB-A port at 10Gbps on the front, plus three USB 3.0 and two USB 2.0 ports, Gigabit Ethernet and an SD and TF card pair. Charger and cable details are less clear, since the text prints the 87W port without saying a charger is included. Compared with the iVANKY it has a faster data tier and a lower charge figure, so the choice is between ports and watts, and a Mac that runs hot under load should lean toward watts.",
+      "bestFor": "A Pro or Max MacBook that drives a pair of 4K screens at 60Hz and shares the desk with a fast external drive.",
       "pros": [
         "Prints dual 4K 60Hz on DisplayPort 1.4 and the 30Hz fallback on DisplayPort 1.2",
         "An 87W PD 3.0 port returns a useful share of a 100W charger to the Mac",
@@ -254,7 +254,7 @@
           "value": "18 months"
         }
       ],
-      "description": "The Anker is the dock that tells you exactly what to buy alongside it, which is a 100W wall charger and a USB-C to USB-C cable, neither in the box. That clarity is a kind of generosity, because the number on the port, 85W, only holds with a charger that can supply it. A weaker charger turns an 85W dock into something much smaller, and the price tag does not warn you.\n\nIt prints its display behaviour in one sentence: one screen at 4K and 60Hz over HDMI, or two screens at 4K and 30Hz, with both screens showing the same picture on macOS. That makes the Anker a one-screen Mac dock with a spare, and it is the weakest of the six at dual 4K. Gigabit Ethernet, two USB-A data ports and an SD and microSD slot pair make a short but sensible list.\n\nAn 18 month warranty is printed, and the dock states it supports USB-C, USB4 and Thunderbolt hosts with DisplayPort Alt Mode and Power Delivery. It lists no compatibility with Linux. Compared with the LIONWEI it carries fewer ports, a lower charge figure and a more modest screen offer, and it makes up the difference by being clear about each.",
+      "description": "The Anker is the dock that tells you exactly what to buy alongside it, which is a 100W wall charger and a USB-C to USB-C cable, neither in the box. That clarity is a kind of generosity, because the number on the port, 85W, only holds with a charger that can supply it. A weaker charger turns an 85W dock into something much smaller, and the price tag does not warn you.\n\nIt prints its display behaviour in one sentence: a single 4K screen at 60Hz over HDMI, or two 4K screens at 30Hz, with both screens showing the same picture on macOS. That makes the Anker a one-screen Mac dock with a spare, and it is the weakest of the six at dual 4K. Gigabit Ethernet, two USB-A data ports and an SD and microSD slot pair make a short but sensible list.\n\nAn 18 month warranty is printed, and the dock states it supports USB-C, USB4 and Thunderbolt hosts with DisplayPort Alt Mode and Power Delivery. It lists no compatibility with Linux. Compared with the LIONWEI it carries fewer ports, a lower charge figure and a more modest screen offer, and it makes up the difference by being clear about each.",
       "bestFor": "A MacBook with one external 4K monitor at 60Hz and a 100W charger already on the desk.",
       "pros": [
         "States 85W pass-through and the 100W charger and cable it requires",
@@ -322,7 +322,7 @@
       "description": "The UGREEN is a clean example of a dock that prints the reserve instead of hiding it. Its power port is called 100W, and the text says it passes up to 85W and keeps 15W for its own work, so the Mac sees at most 85W. That is the same arithmetic as the Anker's, written more candidly, and it is the figure to hold against your Apple charger.\n\nThe display line is just as direct. Two HDMI ports can drive two 4K screens at 60Hz, or one 8K screen at 30Hz on HDMI 2, and macOS limits mean every docked display shows the same content on a MacBook. For a Mac that makes the UGREEN a mirroring dock and nothing more, whatever the dual 4K headline says.\n\nThe port list is thin at one 5Gbps USB-C data port, one USB 3.0 and two USB 2.0 ports, with Gigabit Ethernet and card slots. It weighs 0.22 pounds and the body is aluminium. For a MacBook that wants a second screen with a different window, it fails the one test that matters, and a Windows laptop owner gets the dual screens this dock withholds from a Mac.",
       "bestFor": "A MacBook that only needs to mirror one screen to a second display, with 85W of charge.",
       "pros": [
-        "States the 15W reserve and the 85W pass-through, so the charge budget is clear",
+        "States the 15W reserve and the 85W pass-through, which makes the Mac's charge easy to plan",
         "Two HDMI ports carry 4K 60Hz, and HDMI 2 reaches 8K 30Hz for one screen",
         "Aluminium housing and 0.22 pounds make it easy to carry between desks",
         "Gigabit Ethernet and an SD and microSD pair cover basic needs"
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Warranty and what it covers",
-      "explanation": "The iVANKY and the GIISSMO print 24 months and the LIONWEI and the Anker print 18, while the UGREEN prints none that a buyer can rely on. A warranty covers hardware and does not tell you how a macOS update will treat the dock. At this price, plan for two to three years of use and treat the dock as replaceable. A 24 month term from the iVANKY or the GIISSMO is the nearest this band gets to a promise, and it still stops at hardware."
+      "explanation": "The iVANKY and the GIISSMO print 24 months and the LIONWEI and the Anker print 18, while the UGREEN prints no term at all. A warranty covers hardware and does not tell you how a macOS update will treat the dock. At this price, plan for two to three years of use and treat the dock as replaceable. A 24 month term from the iVANKY or the GIISSMO is the nearest this band gets to a promise, and it still stops at hardware."
     }
   ],
   "howWeEvaluated": [
@@ -438,7 +438,7 @@
     },
     {
       "title": "The charger question",
-      "description": "Whether a charger ships was read as part of the price. The iVANKY includes one, and the other five send you shopping for a 100W brick. We evaluated the Anker's explicit statement of what to buy as a point in its favour, because a dock that names its requirement leaves no room for the wrong charger. The cap leaves little room for an extra purchase, so a dock with no charger and no guidance lost a place."
+      "description": "Charger inclusion counted toward the real price of each dock. The iVANKY includes one, and the other five send you shopping for a 100W brick. We evaluated the Anker's explicit statement of what to buy as a point in its favour, because a dock that names its requirement leaves no room for the wrong charger. The cap leaves little room for an extra purchase, so a dock with no charger and no guidance lost a place."
     },
     {
       "title": "Apple Silicon conditions",
@@ -703,7 +703,7 @@
     },
     {
       "q": "How long will these docks last?",
-      "a": "Plan for two to three years of daily use. The iVANKY and the GIISSMO print 24 months and the Anker and LIONWEI print 18. Warranty covers hardware faults and says nothing about whether future macOS releases will treat the dock the same way."
+      "a": "Expect a few years of daily use at most. The iVANKY and the GIISSMO print 24 months and the Anker and LIONWEI print 18. Warranty covers hardware faults and says nothing about how future macOS releases will treat the dock."
     },
     {
       "q": "Should I buy a hub instead of a dock?",

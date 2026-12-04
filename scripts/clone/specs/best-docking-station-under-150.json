@@ -60,7 +60,7 @@
         }
       ],
       "description": "The LIONWEI is the dock that pairs a Gigabit port with everything a wired desk needs, and it states the Ethernet figure without fuss. Its RJ45 port runs at Gigabit, which is ten times the 100Mbps of the slowest docks here and enough for any plan up to 1,000Mbps. That makes it the first dock I would put on a laptop that spends its day on a wired line.\n\nIt adds a pair of 4K 60Hz outputs, one HDMI and one DisplayPort, from a DisplayPort 1.4 source, which suits a two-screen Windows desk. The maker prints its own power arithmetic: 100W in, 13W used by the dock and 87W to the laptop. Eight USB ports cover three speed bands, with two USB-C at 10Gbps and one USB-A at 10Gbps, three at 5Gbps and two at 480Mbps.\n\nThe weakness is the Mac. On macOS the extend mode drives one monitor at 4K 60Hz, so a MacBook owner who wants two screens should look elsewhere. An 18 month warranty is printed, and it covers hardware and nothing about the drivers. A wired Windows desk is its home, and a MacBook is a poor fit.",
-      "bestFor": "A Windows laptop on a Gigabit wired line with two 4K 60Hz screens and a crowd of peripherals.",
+      "bestFor": "A Windows laptop on a Gigabit wired line, driving a pair of 4K screens at 60Hz beside a crowd of peripherals.",
       "pros": [
         "Gigabit Ethernet means a wired line is never throttled to 100Mbps",
         "HDMI and DisplayPort both reach 4K 60Hz from a DisplayPort 1.4 source",
@@ -124,17 +124,17 @@
           "value": "18 months"
         }
       ],
-      "description": "The Anker Nano is the Gigabit dock that arrives complete, and that is why it ranks second on an Ethernet list. A Gigabit RJ45 port sits beside a 140W adapter, a 10Gbps USB-C cable and a detachable 6-in-1 hub, so the first plug-in needs nothing from your drawer. It returns up to 100W to the laptop and shows a box built for a desk and a bag.\n\nThe display figures are honest and modest: one screen at 4K 60Hz, two at 2K 60Hz, three at 1080p 60Hz, with a Mac limited to mirroring. That makes it a poor choice for a dual 4K desk and a sound one for one good screen or two modest ones. Two USB-C data ports run at 5Gbps and 10Gbps, and three USB-A ports print no speed.\n\nAn 18 month warranty is printed, and the dock needs a laptop attached before any port or the blue light strip comes on. It sits near the top of the cap, so it is the pick most likely to drift above $150. For a Windows laptop that sits on a wired desk and travels sometimes it is the best box here, and for a MacBook that wants two screens it is the wrong one.",
+      "description": "The Anker Nano is the Gigabit dock that arrives complete, and that is why it ranks second on an Ethernet list. A Gigabit RJ45 port sits beside a 140W adapter, a 10Gbps USB-C cable and a detachable 6-in-1 hub, so the first plug-in needs nothing from your drawer. Its 100W return to the laptop and its split into a desk unit and a bag unit show a box built for both.\n\nThe display figures are honest and modest: one screen at 4K 60Hz, two at 2K 60Hz, three at 1080p 60Hz, with a Mac limited to mirroring. That makes it a poor choice for a dual 4K desk and a sound one for one good screen or two modest ones. Two USB-C data ports run at 5Gbps and 10Gbps, and three USB-A ports print no speed.\n\nAn 18 month warranty is printed, and the dock needs a laptop attached before any port or the blue light strip comes on. It sits near the top of the cap, so it is the pick most likely to drift above $150. For a Windows laptop that sits on a wired desk and travels sometimes it is the best box here, and for a MacBook that wants two screens it is the wrong one.",
       "bestFor": "A Windows laptop that sits on a wired desk, wants its charger in the box and travels with a small hub now and then.",
       "pros": [
         "Gigabit Ethernet sits beside a shipped 140W adapter and a 10Gbps cable",
         "A detachable 6-in-1 hub turns one dock into a desk unit and a travel unit",
-        "Returns up to 100W to the laptop, which covers most business machines",
+        "A 100W return covers most business machines without drama",
         "States its screen trade-offs plainly, from 4K for one to 1080p for three"
       ],
       "cons": [
         "Two screens fall to 2K at 60Hz, so a dual 4K desk needs another dock",
-        "A Mac mirrors multiple external screens and cannot extend across them",
+        "A Mac mirrors every external screen and never extends the desktop",
         "It sits near the top of the cap, so any price drift pushes it over"
       ],
       "rank": 2,
@@ -189,7 +189,7 @@
           "value": "0.81 pounds"
         }
       ],
-      "description": "The UD-3900 is the dock for the laptop nobody else will dock, and its Ethernet port is a good one. A Gigabit RJ45 connects through either a USB 3.0 or a USB-C plug on the same cable, so a laptop with no video-capable USB-C port can still get a wired network and two screens. It is the one dock here that says outright it does not charge the host.\n\nThe price of that universality is the screen. DisplayLink draws two HDMI displays at up to 1920x1200 at 60Hz, or one at 2560x1440 at 50Hz, and 4K is not supported. It also does not support gaming or HDCP-protected content such as streaming services, so a film on one of its screens will refuse to play. Windows 10 and 11 install the driver through Windows Update, and macOS 14 or later needs a manual DisplayLink installation.\n\nThe ports are two USB 3.0 and four USB 2.0, so the fast ones are few. Plugable prints two years of coverage and lifetime support from a North American team, which is the strongest written support in this guide. I would buy it for an office laptop that needs a network and two plain screens, and I would not buy it for a laptop that depends on the dock for power.",
+      "description": "The UD-3900 is the dock for the laptop nobody else will dock, and its Ethernet port is a good one. A Gigabit RJ45 connects through either a USB 3.0 or a USB-C plug on the same cable, so a laptop with no video-capable USB-C port can still get a wired network and two screens. Of the six, it alone says outright that it does not charge the host.\n\nThe price of that universality is the screen. DisplayLink draws two HDMI displays at up to 1920x1200 at 60Hz, or one at 2560x1440 at 50Hz, and 4K is not supported. It also does not support gaming or HDCP-protected content such as streaming services, so a film on one of its screens will refuse to play. Windows 10 and 11 install the driver through Windows Update, and macOS 14 or later needs a manual DisplayLink installation.\n\nThe ports are two USB 3.0 and four USB 2.0, so the fast ones are few. Plugable prints two years of coverage and lifetime support from a North American team, which is the strongest written support in this guide. It fits an office laptop that needs a network and two plain screens, and it fails any laptop that depends on the dock for power.",
       "bestFor": "An older Windows laptop on a wired office desk with two 1080p-class screens and its own charger.",
       "pros": [
         "Gigabit Ethernet through a USB 3.0 or USB-C cable suits an older wired laptop",
@@ -259,7 +259,7 @@
       "pros": [
         "Names 10/100/1000BASE-T, so the Ethernet port works on old and new switches",
         "Three 10Gbps USB ports are the most of any dock in this lineup",
-        "States 100W in and 87W out, so the charge budget is clear",
+        "States 100W in and 87W out, so a charger can be chosen with confidence",
         "An audio jack and SD and microSD slots round out a wired desk"
       ],
       "cons": [
@@ -384,11 +384,11 @@
           "value": "0.18 pounds"
         }
       ],
-      "description": "The LZYFZEA is the cheapest dock here and the one whose Ethernet port is the reason it ranks last. It prints 100Mbps, the second slowest figure in the lineup, and says so in its own title, which is more candid than most. For a MacBook on a modest plan that is enough, and for one on a fast line it is a quiet throttle.\n\nVideo is one 4K screen at 30Hz plus a VGA port for a mirrored or extended second screen, and no charging wattage is printed beyond the words PD pass-through. It claims compatibility with MacBook Pro and Air from M1 to M5 and Intel models from 2018 to 2026, and it is not for Windows. Four USB-A ports and SD and TF slots make a basic list, and a storage bag is included.\n\nAt 0.18 pounds in an aluminium shell, it travels well. I would not buy it for a wired desk with a fast line, and I would buy it as a cheap travel dock for a MacBook that only occasionally meets a cable. The LIONWEI is the sensible step up for a Windows machine, and a MacBook that needs more should look at our MacBook Pro guides.",
+      "description": "The LZYFZEA is the cheapest dock here and the one whose Ethernet port is the reason it ranks last. It prints 100Mbps, the second slowest figure in the lineup, and says so in its own title, which is more candid than most. For a MacBook on a modest plan that is enough, and for one on a fast line it is a quiet throttle.\n\nVideo is one 4K screen at 30Hz plus a VGA port for a mirrored or extended second screen, and no charging wattage is printed beyond the words PD pass-through. It claims compatibility with MacBook Pro and Air from M1 to M5 and Intel models from 2018 to 2026, and it is not for Windows. Four USB-A sockets and a card slot pair make a basic list, and a storage bag is included.\n\nAt 0.18 pounds in an aluminium shell, it travels well. I would not buy it for a wired desk with a fast line, and I would buy it as a cheap travel dock for a MacBook that only occasionally meets a cable. The LIONWEI is the sensible step up for a Windows machine, and a MacBook that needs more should look at our MacBook Pro guides.",
       "bestFor": "A MacBook that mostly lives on Wi-Fi and meets an Ethernet cable now and then on a modest plan.",
       "pros": [
         "States its 100Mbps Ethernet plainly in the title, so nobody is surprised",
-        "Four USB-A ports and SD and TF slots cover a photographer's basics",
+        "Four USB-A sockets and two card slots cover a photographer's basics",
         "A storage bag is included and the aluminium shell weighs 0.18 pounds",
         "VGA alongside the video port lets an old projector join the desk"
       ],
@@ -446,7 +446,7 @@
     },
     {
       "title": "Where the $150 line cuts",
-      "description": "The cap decides which ports a dock keeps, and each pick was read for what its saving removes: the LZYFZEA's Gigabit, the Plugable's charging and 4K, the Tioleje's speed. The Nano sits closest to the line, so it is the first to drift above $150. The Plugable and the Tioleje leave the most of the budget for a charger or an adapter."
+      "description": "Savings at $150 show up in the Ethernet row first: the LZYFZEA lost Gigabit, the Plugable lost charging and 4K, and the Tioleje lost speed. The Nano is the pick nearest $150, and a small price change would push it over. A charger or an adapter fits most easily beside the Plugable and the Tioleje."
     },
     {
       "title": "How the Performance Scores are set",
@@ -746,7 +746,7 @@
     },
     {
       "q": "How long will a dock at this price last?",
-      "a": "Plan for two to three years and treat it as replaceable. Plugable prints two years of coverage and lifetime support, and Anker, LIONWEI and Tioleje print 18 months. Warranty covers hardware, not whether the next operating system will treat the dock the same way. Anker's term on the Nano is the one to compare against."
+      "a": "Treat it as a part you will swap out with the laptop. Plugable prints two years of coverage and lifetime support, and Anker, LIONWEI and Tioleje print 18 months. Warranty covers hardware, and the next operating system release is outside it. Anker's term on the Nano is the one to compare against."
     }
   ],
   "relatedGuides": [

@@ -59,7 +59,7 @@
           "value": "Mirror only on external screens"
         }
       ],
-      "description": "The Acer prints both of the power figures the cap tends to hide, and that alone puts it first. It accepts up to 100W and passes up to 90W to the laptop, so the dock keeps about a tenth for its own electronics, and the maker says outright that a 100W or larger adapter is required and not included. That is the whole power story in one sentence, and the full argument sits in our one-cable guide.\n\nWhat the cap leaves around it is a tidy and slightly narrow dock. Both HDMI ports run 4K at 60Hz, every USB port runs at 5Gbps, and an SD and microSD pair reads at up to 104Mbps. The host cable is fixed at 0.65 feet, and a lock button handles a Windows laptop with one click.\n\nThe things the cap took are Ethernet and any 10Gbps port, and the Mac behaviour is the usual cheap-dock limit of mirroring. I would buy it for a Windows laptop on Wi-Fi with two sharp screens. A wired desk should look at the Anker Nano or the WD19S, and a fast SSD owner should choose the UGREEN.",
+      "description": "The Acer prints both of the power figures the cap tends to hide, and that alone puts it first. Up to 100W goes in and up to 90W comes out toward the laptop, with about a tenth kept for the dock's own electronics, and the maker says outright that a 100W or larger adapter is required and not included. That is the whole power story in one sentence, and the full argument sits in our one-cable guide.\n\nWhat the cap leaves around it is a tidy and slightly narrow dock. Both HDMI ports run 4K at 60Hz, every USB port runs at 5Gbps, and an SD and microSD pair reads at up to 104Mbps. The host cable is fixed at 0.65 feet, and a lock button handles a Windows laptop with one click.\n\nThe things the cap took are Ethernet and any 10Gbps port, and the Mac behaviour is the usual cheap-dock limit of mirroring. That makes it a fit for a Windows laptop on Wi-Fi with two sharp screens. A wired desk should look at the Anker Nano or the WD19S, and a fast SSD owner should choose the UGREEN.",
       "bestFor": "A Windows laptop on Wi-Fi with two 4K 60Hz screens and a 90W charge to feed it.",
       "pros": [
         "Prints both power figures, 100W in and 90W out, so the budget is clear",
@@ -124,7 +124,7 @@
           "value": "Full function USB-C or Thunderbolt 3 or 4"
         }
       ],
-      "description": "The UGREEN is the dock that spends its budget on speed rather than breadth, and it is the pick that tells you most about what the cap leaves. Four USB ports run at 10Gbps, two USB-A and two USB-C, which is a rare result at this level and the best case for a fast external drive. The ports carry data only, with no charging, video or audio, and the cable between the dock and a drive must also be rated for 10Gbps.\n\nIt pays for that with the power story. The charging port is labelled 100W, with the charger and cable not included, and no output figure is printed, so the share returned to the laptop is unknown. The two HDMI ports hold 4K at 60Hz, and the maker states that a DisplayPort 1.4 laptop is needed and that a Mac shows identical content on every extended monitor.\n\nThere is no Ethernet port, and the aluminium body and 0.2 pound weight suit a bag. I would pick it for a Windows laptop with a fast SSD and two screens, and I would skip it for any wired desk. The Acer prints its power better, and the WD19S is the business alternative.",
+      "description": "The UGREEN is the dock that spends its budget on speed rather than breadth, and it is the pick that tells you most about what the cap leaves. Four USB ports run at 10Gbps, two USB-A and two USB-C, which is a rare result at this level and the best case for a fast external drive. The ports carry data only, with no charging, video or audio, and the cable between the dock and a drive must also be rated for 10Gbps.\n\nIt pays for that with the power story. The charging port is labelled 100W and ships without a charger or cable, and the share returned to the laptop is nowhere stated. The two HDMI ports hold 4K at 60Hz, and the maker states that a DisplayPort 1.4 laptop is needed and that a Mac shows identical content on every extended monitor.\n\nThere is no Ethernet port, and the aluminium body and 0.2 pound weight suit a bag. I would pick it for a Windows laptop with a fast SSD and two screens, and I would skip it for any wired desk. The Acer prints its power better, and the WD19S is the business alternative.",
       "bestFor": "A Windows laptop with a fast external SSD, two 4K screens and a charger already on the desk.",
       "pros": [
         "Four 10Gbps USB ports are the fastest list of ports in this lineup",
@@ -189,7 +189,7 @@
           "value": "0.68 pounds"
         }
       ],
-      "description": "The TobenONE is the dock that puts the cap's savings in the box rather than the chip, and it shows in the count. Ten USB ports, two 4K HDMI outputs, Gigabit Ethernet, SD and microSD slots and an audio jack make a desk from one cable, with 5Gbps file transfer on the data ports. It is the most connected dock in this lineup by some margin, and the maker says the setup needs no drivers.\n\nThe cap shows in what is missing. No power adapter is included, the maker says the 100W pass-through needs a 65W or larger adapter, and no output figure is printed, so the share returned to the laptop is not known. No refresh rate is printed for the two 4K screens, which is the number I would want before buying for a desk that scrolls.\n\nIt is built for Windows and Chrome OS laptops with full-featured USB-C ports and is not recommended for Mac users, which the maker says outright. At 0.68 pounds it is a desk dock and not a bag dock. A crowded Windows desk is its home, and a MacBook or a travel bag is the wrong place for it.",
+      "description": "The TobenONE is the dock that puts the cap's savings in the box rather than the chip, and it shows in the count. Ten USB ports, two 4K HDMI outputs, Gigabit Ethernet, SD and microSD slots and an audio jack make a desk from one cable, with 5Gbps file transfer on the data ports. It is the most connected dock in this lineup by some margin, and the maker says the setup needs no drivers.\n\nThe cap shows in what is missing. No power adapter is included, the maker says the 100W pass-through needs a 65W or larger adapter, and the share that reaches the laptop is left unstated. No refresh rate is printed for the two 4K screens, which is the number I would want before buying for a desk that scrolls.\n\nIt is built for Windows and Chrome OS laptops with full-featured USB-C ports and is not recommended for Mac users, which the maker says outright. At 0.68 pounds it is a desk dock and not a bag dock. A crowded Windows desk is its home, and a MacBook or a travel bag is the wrong place for it.",
       "bestFor": "A Windows desk with many peripherals, a wired network and two monitors on a charger you already own.",
       "pros": [
         "Ten USB ports mean a crowded desk never needs a second hub",
@@ -259,7 +259,7 @@
       "pros": [
         "States the 15W reserve and the 85W output, so the arithmetic is on the box",
         "Windows extends the two HDMI screens through MST with no driver",
-        "Aluminium body and a braided cable are built for daily commuting",
+        "A metal body and a nylon-wrapped cable survive a daily commute",
         "Two data-only USB-C ports at 5Gbps leave the power port for charging"
       ],
       "cons": [
@@ -320,9 +320,9 @@
         }
       ],
       "description": "The WD19S is the only dock here that ships a large adapter, and it prints both numbers: 180W in and 130W to the laptop. That is the most generous pair in the lineup, and a charger you do not have to buy is worth real money against a hundred dollar cap. It returns 130W, which covers a business laptop whose own adapter is 90W or 130W.\n\nThe cap shows in what Dell leaves off the box. The title names HDMI and two DisplayPort outputs and nothing else, so the port list, the Ethernet speed and the refresh rates are all unprinted. It connects over USB-C and does not claim Thunderbolt. At 1.28 pounds it is a desk dock and not a travel dock.\n\nFor a Windows business laptop that needs three screens and a charger in the box, it is the strongest answer at the cap. For a buyer who wants a printed port list or a MacBook-friendly design, it is not. I would check Dell's own page for the model before buying, since the title leaves most of the questions open.",
-      "bestFor": "A Windows business laptop with a 130W adapter that needs three screens and a dock that ships its power.",
+      "bestFor": "A Windows work machine on a 130W charger that wants three screens and a dock bringing its own supply.",
       "pros": [
-        "A 180W adapter and 130W to the laptop are both printed and both generous",
+        "The 180W supply and the 130W it returns are both printed, and both are generous",
         "HDMI plus two DisplayPort outputs cover a three-screen desk without adapters",
         "The adapter ships in the box, which saves the charger purchase the cap hides",
         "A proven business design that fleets can repeat across a desk range"
@@ -384,7 +384,7 @@
           "value": "0.29 pounds"
         }
       ],
-      "description": "The HoDo is the dock where the cap has cut the USB and kept the video, and it prints enough to show both sides. The power pair is 100W in and 87W out, with a 65W adapter named as the minimum and a warning that a weaker one may raise a system warning, and no adapter is in the box. That is a clear statement and a small one.\n\nThe video list is the longest here: two HDMI ports at 4K, one at 60Hz and one at 30Hz, a DisplayPort at 4K 60Hz and a VGA port at 1080p. Plugging in the VGA port caps every display at 1080p, which is a rule worth knowing before you pull a cable out of a drawer. Every USB port is USB 2.0, three in all, so a drive or a card reader will crawl.\n\nThere is no Ethernet port, and a Mac shows the same picture on every screen. It is a dock for a Windows laptop with a mixed pile of monitors and a keyboard and a mouse, and nothing faster. A desk with a drive on it should skip it for the UGREEN, and a wired desk should skip it for the TobenONE.",
+      "description": "The HoDo is the dock where the cap has cut the USB and kept the video, and it prints enough to show both sides. The power pair is 100W in and 87W out, with a 65W adapter named as the minimum and a warning that a weaker one may raise a system warning, and no adapter is in the box. That is a clear statement and a small one.\n\nThe video list is the longest here: two HDMI ports at 4K, one at 60Hz and one at 30Hz, a DisplayPort at 4K 60Hz and a VGA port at 1080p. Plugging in the VGA port caps every display at 1080p, which is a rule worth knowing before you pull a cable out of a drawer. Every USB port is USB 2.0, three in all, so a drive or a card reader will crawl.\n\nNo Ethernet port is fitted, and macOS repeats one picture on every screen. It is a dock for a Windows laptop with a mixed pile of monitors and a keyboard and a mouse, and nothing faster. A desk with a drive on it should skip it for the UGREEN, and a wired desk should skip it for the TobenONE.",
       "bestFor": "A Windows laptop that connects to a pile of mixed monitors and needs only a keyboard and a mouse on USB.",
       "pros": [
         "Four video outputs let a Windows laptop run a crowded mixed-monitor desk",
@@ -394,7 +394,7 @@
       ],
       "cons": [
         "Every USB port is USB 2.0, which crawls with a drive or a card reader",
-        "No Ethernet port is stated, so a wired desk needs another device",
+        "No Ethernet port is stated, so a wired line means a second device",
         "Plugging in VGA caps every display at 1080p, which surprises buyers"
       ],
       "rank": 6,
@@ -711,7 +711,7 @@
     {
       "task": "Wipe the vents",
       "interval": "Every three months",
-      "why": "The WD19S runs a 180W adapter and a display controller in one case, and dust raises the temperature of both."
+      "why": "Dust in the WD19S's vents heats the 180W supply and the display controller sharing its case."
     },
     {
       "task": "Keep the receipt",
@@ -746,7 +746,7 @@
     },
     {
       "q": "How long will a dock like this last?",
-      "a": "Plan for two to three years and treat it as replaceable. None of the six prints a warranty term worth relying on. The first parts to wear are the fixed cable on the Acer and the UANTIN and the USB connectors. Plan the replacement when the laptop is replaced, since the port mix tends to date together."
+      "a": "Expect a short life, a few years at most, and replace it without sentiment. None of the six prints a warranty term worth relying on. The first parts to wear are the fixed cable on the Acer and the UANTIN and the USB connectors. Plan the replacement when the laptop is replaced, since the port mix tends to date together."
     }
   ],
   "relatedGuides": [

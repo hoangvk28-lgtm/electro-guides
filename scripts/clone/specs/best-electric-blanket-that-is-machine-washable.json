@@ -187,7 +187,7 @@
           "value": "Digital push button"
         }
       ],
-      "description": "GOTCOZY says its blanket is machine washable and dryer friendly, but it names no dryer temperature, and that omission is the whole story. Compared with the Texciting, which spells out low heat, this is a permission with the safety detail missing, so I would run it on the gentlest setting and air dry if the label inside the blanket says nothing more. Treat the dryer claim as a maybe until the care tag confirms it.\n\nThe rest is simple. It has 4 heat levels, a ceiling of 45 C and a fixed 3 hour auto shut-off, which is the same cut-off as the HOMLYNS but with less control. The fabric is silky plush on one side and Sherpa on the other, so it is warm to the touch before any wire heats, and the pile is thin enough that it should dry faster than the thick Sherpa full-sizes. The 50 by 60 inch throw size fits one adult on a couch.\n\nSafety wording names ETL and FCC and a system that watches the blanket temperature. Maintenance is the normal sequence of remove the controller, let it cool, then wash. The short timer rules out falling asleep under it, and anyone wanting more than 4 heat steps should choose the Texciting.",
+      "description": "GOTCOZY says its blanket is machine washable and dryer friendly, but it names no dryer temperature, and that omission is the whole story. Compared with the Texciting, which spells out low heat, this is a permission with the safety detail missing, so I would run it on the gentlest setting and air dry if the label inside the blanket says nothing more. Treat the dryer claim as a maybe until the care tag confirms it.\n\nThe rest is simple. It has 4 heat levels, a ceiling of 45 C and a fixed 3 hour auto shut-off, which is the same cut-off as the HOMLYNS but with less control. The fabric is silky plush on one side and Sherpa on the other, so it feels warm in the hand before the wire is switched on, and the pile is thin enough that it should dry faster than the thick Sherpa full-sizes. The 50 by 60 inch throw size fits one adult on a couch.\n\nSafety wording names ETL and FCC and a system that watches the blanket temperature. Maintenance is the normal sequence of remove the controller, let it cool, then wash. The short timer rules out falling asleep under it, and anyone wanting more than 4 heat steps should choose the Texciting.",
       "bestFor": "A buyer who wants a plush throw that may go in the dryer and does not need a long timer.",
       "pros": [
         "Claims both machine washable and dryer friendly, saving hand drying",
@@ -379,7 +379,7 @@
           "value": "Overheating protection and automatic shut-off"
         }
       ],
-      "description": "DANENOSA is the only queen in this washable lineup, and it comes with the least care detail. It says machine washable, tells you to remove the controller, and asks you to follow the care instructions, but it gives no water temperature and no dryer rule, so I would wash cold on a gentle cycle and air dry. The queen is 84 by 90 inches, which is wide enough for two but is served by only one controller.\n\nThe controls are sensible for the bed: 10 heat settings and an 8 hour timer that matches a night's sleep. Compared with the Sealy full, which stretches to 12 hours, 8 hours is ordinary, and it may leave you cold if you sleep late. The flannel top and Sherpa reverse are the same as most blankets in this category, and heat distribution is described as fast and even without any layout detail.\n\nNo ETL or UL listing is named, and the maker states overheat protection and an automatic shut-off only. That makes it the weakest on named safety marks of the six. Heat is described as fast and even but no heat range in degrees is given, so there is no way to compare it with the 95 to 113 F range on the Sealy. A couple who each want their own temperature should look at a dual-control blanket, and anyone who needs a listing on the label should choose the Sealy or Westinghouse instead.",
+      "description": "DANENOSA is the only queen in this washable lineup, and it comes with the least care detail. It says machine washable, tells you to remove the controller, and asks you to follow the care instructions, but it gives no water temperature and no dryer rule, so I would wash cold, keep the cycle gentle and air dry. The queen is 84 by 90 inches, which is wide enough for two but is served by only one controller.\n\nThe controls are sensible for the bed: 10 heat settings and an 8 hour timer that matches a night's sleep. Compared with the Sealy full, which stretches to 12 hours, 8 hours is ordinary, and it may leave you cold if you sleep late. The flannel top and Sherpa reverse are the same as most blankets in this category, and heat distribution is described as fast and even without any layout detail.\n\nThe safety copy stops at overheat protection and an automatic shut-off, with no test mark attached. That makes it the weakest on named safety marks of the six. Heat is described as fast and even but no temperatures are printed, so there is no way to compare it with the 95 to 113 F range on the Sealy. A couple who each want their own temperature should look at a dual-control blanket, and anyone who needs a listing on the label should choose the Sealy or Westinghouse instead.",
       "bestFor": "Two people sharing a queen bed who accept one temperature and will air dry.",
       "pros": [
         "Queen at 84 by 90 inches covers a double bed with room to spare",
@@ -389,7 +389,7 @@
       ],
       "cons": [
         "No dryer rule and no wash temperature are given, so care is guesswork",
-        "No ETL or UL listing is named, only overheat protection in general"
+        "Safety wording stops at overheat protection with no test mark behind it"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0H9K9LQG8?tag=electroguides-20",
@@ -662,7 +662,7 @@
   "faq": [
     {
       "q": "Is machine washable the same as dryer safe?",
-      "a": "No. They are separate permissions, and a blanket can be one without the other. Texciting and HOMLYNS allow a low tumble, Sealy recommends air drying, and Westinghouse and DANENOSA give no dryer instruction at all. The dryer is what damages wiring insulation, so treat silence as a no. When a maker gives only a washing rule, like DANENOSA, the safe move is to wash on cold and dry on a rack, which costs a day and protects the wire."
+      "a": "No. They are separate permissions, and a blanket can be one without the other. Texciting and HOMLYNS allow a low tumble, Sealy recommends air drying, and Westinghouse and DANENOSA give no dryer instruction at all. Drum heat is the usual culprit for wire insulation, so treat silence as a no. When a maker gives only a washing rule, like DANENOSA, the safe move is to wash on cold and dry on a rack, which costs a day and protects the wire."
     },
     {
       "q": "Can I wash the controller?",
@@ -693,6 +693,26 @@
     {
       "title": "Best Electric Blanket with Low EMF (2026)",
       "href": "/guide/best-electric-blanket-with-low-emf"
+    },
+    {
+      "title": "Best Electric Blanket for Queen Beds (2026)",
+      "href": "/guide/best-electric-blanket-for-queen-beds"
+    },
+    {
+      "title": "Best Electric Blanket for Recliners (2026)",
+      "href": "/guide/best-electric-blanket-for-recliners"
+    },
+    {
+      "title": "Best Electric Blanket for Couples with Dual Controls (2026)",
+      "href": "/guide/best-electric-blanket-for-couples-with-dual-controls"
+    },
+    {
+      "title": "Best Electric Blanket Under $60 (2026)",
+      "href": "/guide/best-electric-blanket-under-60"
+    },
+    {
+      "title": "Best Electric Blanket Under $40 (2026)",
+      "href": "/guide/best-electric-blanket-under-40"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/51EolULBoXL._SL500_.jpg"

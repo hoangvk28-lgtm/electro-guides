@@ -134,6 +134,20 @@ export const dynamicGuideLoaders: Record<string, () => Promise<Record<string, un
   "best-ups-battery-backup-under-200": () => import("./guides/best-ups-battery-backup-under-200"),
   "best-ups-battery-backup-under-300": () => import("./guides/best-ups-battery-backup-under-300"),
   "best-ups-battery-backup-under-50": () => import("./guides/best-ups-battery-backup-under-50"),
+  "best-docking-station-for-dell-laptops": () => import("./guides/best-docking-station-for-dell-laptops"),
+  "best-docking-station-for-dell-laptops-under-100": () => import("./guides/best-docking-station-for-dell-laptops-under-100"),
+  "best-docking-station-for-dell-laptops-under-50": () => import("./guides/best-docking-station-for-dell-laptops-under-50"),
+  "best-docking-station-for-dual-4k-monitors-under-100": () => import("./guides/best-docking-station-for-dual-4k-monitors-under-100"),
+  "best-docking-station-for-dual-4k-monitors-under-50": () => import("./guides/best-docking-station-for-dual-4k-monitors-under-50"),
+  "best-docking-station-for-macbook-pro": () => import("./guides/best-docking-station-for-macbook-pro"),
+  "best-docking-station-for-macbook-pro-under-100": () => import("./guides/best-docking-station-for-macbook-pro-under-100"),
+  "best-docking-station-for-macbook-pro-under-50": () => import("./guides/best-docking-station-for-macbook-pro-under-50"),
+  "best-docking-station-for-thunderbolt-4": () => import("./guides/best-docking-station-for-thunderbolt-4"),
+  "best-docking-station-under-100": () => import("./guides/best-docking-station-under-100"),
+  "best-docking-station-under-150": () => import("./guides/best-docking-station-under-150"),
+  "best-docking-station-under-250": () => import("./guides/best-docking-station-under-250"),
+  "best-docking-station-under-50": () => import("./guides/best-docking-station-under-50"),
+  "best-usb-c-docking-station": () => import("./guides/best-usb-c-docking-station"),
 };
 
 export const dynamicGuideSlugs: string[] = Object.keys(dynamicGuideLoaders);

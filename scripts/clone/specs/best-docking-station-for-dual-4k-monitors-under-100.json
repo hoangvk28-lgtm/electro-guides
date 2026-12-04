@@ -124,10 +124,10 @@
           "value": "Mirror only across external monitors"
         }
       ],
-      "description": "The Acer is the dock that tells you what it will do to your power budget, and that candour earns it second place. It accepts up to 100W and passes up to 90W to the laptop, so the dock keeps roughly a tenth for its own electronics, a figure most cheap docks leave you to discover. Both HDMI ports run 4K at 60Hz, with a note to check that every cable and monitor supports HDMI 2.0 or higher.\n\nThe host cable is built into the dock at 0.65 feet, which keeps the desk tidy and also means a bent plug kills the whole unit. A lock button covers a Windows laptop with one click and a Mac with a three second hold, a small convenience for shared desks. USB is five gigabit throughout, which is slower than the UGREEN's four 10Gbps ports but plenty for a keyboard, a mouse and a card reader.\n\nThe Mac limitation is stricter than usual: dual display output works only in mirrored arrangements, and macOS cannot extend across the two external screens. That makes the Acer a Windows dock for anyone wanting two independent desktops. If you need Gigabit Ethernet on the same cable, the LIONWEI below has it where this one does not.",
+      "description": "The Acer is the dock that tells you what it will do to your power budget, and that candour earns it second place. It accepts up to 100W and hands up to 90W on to the laptop, which means the dock holds back roughly a tenth for its own electronics, a figure most cheap docks leave you to discover. Both HDMI ports run 4K at 60Hz, with a note to check that every cable and monitor supports HDMI 2.0 or higher.\n\nThe host cable is built into the dock at 0.65 feet, which keeps the desk tidy and also means a bent plug kills the whole unit. A lock button covers a Windows laptop with one click and a Mac with a three second hold, a small convenience for shared desks. USB is five gigabit throughout, which is slower than the UGREEN's four 10Gbps ports but plenty for a keyboard, a mouse and a card reader.\n\nThe Mac limitation is stricter than usual: dual display output works only in mirrored arrangements, and macOS cannot extend across the two external screens. That makes the Acer a Windows dock for anyone wanting two independent desktops. If you need Gigabit Ethernet on the same cable, the LIONWEI below has it where this one does not.",
       "bestFor": "A Windows laptop that needs two 4K 60Hz screens and a 90W charge from a single short cable.",
       "pros": [
-        "States both power figures, 100W in and 90W out, so the charge budget is clear",
+        "Prints 100W in and 90W out, which leaves no doubt about the charge reaching the laptop",
         "Two HDMI outputs hold 4K at 60Hz, with the cable and monitor requirements spelled out",
         "Aluminium alloy body and a lock button suit a shared or hot-desk setup",
         "Built-in cable keeps the desk tidy and removes the cable lottery"
@@ -189,7 +189,7 @@
           "value": "Extend mode shows one monitor at 4K 60Hz"
         }
       ],
-      "description": "The LIONWEI is the dock that tries to be a whole desk, and it comes closest here. It pairs an HDMI port with a DisplayPort output and each can reach 4K at 60Hz, so two screens at the same speed is the headline, with an HDMI source on a DisplayPort 1.4 laptop. Windows supports both DisplayPort MST and single-stream modes, and a switching mode button is on the front.\n\nThe maker states its own power figures: 100W comes in, the dock uses 13W, and 87W reaches the laptop. That is a candid arithmetic and the reason a 100W charger leaves a 90W laptop short. On a Mac, extend mode drives only one monitor at 4K 60Hz, which makes this dock a Windows choice for two screens. LIONWEI prints an 18 month warranty, which is hardware cover and says nothing about driver or firmware support.\n\nIt has eight USB ports across 10Gbps, 5Gbps and 480Mbps generations, plus Gigabit Ethernet and audio. The mixed generations are the trap, because the faster ports are not labelled on a dock this small, and a drive plugged into a USB 2.0 port will crawl. Compared with the UGREEN it gives up the extra 10Gbps ports for Ethernet and an audio jack, and for a wired desk that is the right trade.",
+      "description": "The LIONWEI is the dock that tries to be a whole desk, and it comes closest here. It pairs an HDMI port with a DisplayPort output and each can reach 4K at 60Hz, so two screens at the same speed is the headline, with an HDMI source on a DisplayPort 1.4 laptop. Windows supports both DisplayPort MST and single-stream modes, and a switching mode button is on the front.\n\nThe maker states its own power figures: 100W comes in, the dock uses 13W, and 87W reaches the laptop. That is a candid arithmetic and the reason a 100W charger leaves a 90W laptop short. On a Mac, extend mode drives only one monitor at 4K 60Hz, which makes this dock a Windows choice for two screens. LIONWEI prints an 18 month warranty for the hardware and is silent on driver or firmware support.\n\nIt has eight USB ports across 10Gbps, 5Gbps and 480Mbps generations, plus Gigabit Ethernet and audio. The mixed generations are the trap, because the faster ports are not labelled on a dock this small, and a drive plugged into a USB 2.0 port will crawl. Compared with the UGREEN it gives up the extra 10Gbps ports for Ethernet and an audio jack, and for a wired desk that is the right trade.",
       "bestFor": "A Windows laptop on a wired desk with two 4K 60Hz screens and a long list of peripherals.",
       "pros": [
         "HDMI and DisplayPort each reach 4K 60Hz, so both screens can hold full speed",
@@ -388,7 +388,7 @@
       "bestFor": "A Windows laptop with one 4K monitor and a lower-resolution second screen on a wired desk.",
       "pros": [
         "One 4K screen runs at 60Hz from HDMI 1 or the DisplayPort output",
-        "Gigabit Ethernet and two 10Gbps USB-A ports cover a wired desk with a fast drive",
+        "Gigabit Ethernet and two 10Gbps USB-A ports suit a hardwired setup with a fast drive",
         "Prints its dual and triple display limits plainly, which no rival does as clearly",
         "100W input with 87W to the laptop is the same arithmetic as dearer docks"
       ],
@@ -708,7 +708,7 @@
     },
     {
       "q": "How long should a cheap dock last?",
-      "a": "Plan for two to three years of daily use and treat the dock as replaceable. The LIONWEI prints an 18 month warranty, and the others print none that a buyer can rely on. The parts that fail first on this class are the fixed cable and the USB connectors."
+      "a": "Plan for two to three years of daily use and treat the dock as replaceable. The LIONWEI prints an 18 month warranty, and the others give you no term to plan around. The parts that fail first on this class are the fixed cable and the USB connectors."
     },
     {
       "q": "Does the cap include a charger?",

@@ -257,7 +257,7 @@
       "description": "The WD19S is the two-figure dock in this lineup, and the two figures are the useful part: a 180W adapter feeds the dock, and the dock passes 130W to the laptop. The remainder runs the dock's own chips, a display controller and Ethernet, and any USB devices you plug into it. That is the arithmetic a Dell owner should check against the laptop's own adapter.\n\nVideo comes from an HDMI output and two DisplayPort outputs, which suits a three-screen desk on a laptop with the graphics to feed them. It connects over USB-C, so the laptop needs a full-featured USB-C port, and there is no Thunderbolt in the name. Dell's title is all there is on the box here, so the rest of the port list, including the Ethernet speed, has to come from Dell's own page for the model.\n\nThat sparse listing is the weakness. It is a proven design, and the WD19S sits between the Pro Dock and the cheaper Dell docks on features. For a Dell laptop whose adapter is 130W, it matches; for a 90W Dell it is generous, and for a laptop that needs 180W it falls short. A newer Dell should look at the WD25 and a Thunderbolt Dell at the WD19TBS.",
       "bestFor": "A Dell business laptop with a 130W adapter and a three-screen desk using HDMI and DisplayPort.",
       "pros": [
-        "States a 180W adapter and 130W to the laptop, so the charge budget is clear",
+        "A 180W adapter feeding 130W to the laptop is printed, so the sums can be checked",
         "HDMI plus two DisplayPort outputs cover a three-screen desk without adapters",
         "USB-C connection works with Dell business laptops that do not carry Thunderbolt",
         "A proven Dell design that sits between the Pro Dock and the cheaper docks"
@@ -607,7 +607,7 @@
         },
         {
           "label": "Dell D3100",
-          "text": "The D3100 sits at the same tier as the WD19S and gives up charging entirely, and Dell's own sheet lists a lower maximum resolution than its title."
+          "text": "The D3100 shares the WD19S's tier and gives up charging entirely, and Dell's own sheet lists a lower maximum resolution than its title."
         },
         {
           "label": "Dell WD19S",

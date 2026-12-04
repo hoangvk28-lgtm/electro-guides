@@ -59,7 +59,7 @@
           "value": "1.21 pounds"
         }
       ],
-      "description": "The WD25 is the only dock here that prints a native four-display figure, and native is the word that matters. Dell says it supports up to four high-resolution displays, not through a software route but through its own outputs, and it passes up to 100W to recent Dell and non-Dell PCs from a single USB-C cable. That is what the top of the cap should buy: more screens, driven the way the laptop drives its own.\n\nThe four-display count is a ceiling the laptop sets. A thin laptop with one display pipe will light two, and a workstation with a discrete GPU can light all four, so the dock's capability and the laptop's are different things. Dell prints no refresh rate beside the four-display claim, which is the number I would want before ordering for a four-screen desk.\n\nThe cable is the kind of detail that earns a place on a long-term desk: ambidextrous, routed left or right, with a connector Dell says is built for durability. It is not a Thunderbolt dock and does not claim to be, and it is aimed at managed business fleets. A home buyer with two monitors gets little from the extra outputs, and a MacBook owner should read the Plugable entry for a software route past Apple's limit.",
+      "description": "No other dock here prints a native four-display figure, and native is the word that matters. Dell says it supports up to four high-resolution displays, not through a software route but through its own outputs, and it passes up to 100W to recent Dell and non-Dell PCs from a single USB-C cable. That is what the top of the cap should buy: more screens, driven the way the laptop drives its own.\n\nThe four-display count is a ceiling the laptop sets. A thin laptop with one display pipe will light two, and a workstation with a discrete GPU can light all four, so the dock's capability and the laptop's are different things. Dell prints no refresh rate beside the four-display claim, which is the number I would want before ordering for a four-screen desk.\n\nThe cable is the kind of detail that earns a place on a long-term desk: ambidextrous, routed left or right, with a connector Dell says is built for durability. It is not a Thunderbolt dock and does not claim to be, and it is aimed at managed business fleets. A home buyer with two monitors gets little from the extra outputs, and a MacBook owner should read the Plugable entry for a software route past Apple's limit.",
       "bestFor": "A recent Dell or business laptop with a capable GPU that needs three or four screens from one USB-C cable.",
       "pros": [
         "Native support for four displays is the highest count printed in this lineup",
@@ -68,7 +68,7 @@
         "Standby power is cut by up to 72%, which lowers the idle draw of a desk dock"
       ],
       "cons": [
-        "No refresh rate is printed for the four-display figure, so check before ordering",
+        "The four-display figure carries no refresh rate, so check before ordering",
         "The real count depends on the laptop's graphics and often stops at two",
         "A Mac gets no promised workaround for Apple's per-chip display limit"
       ],
@@ -189,17 +189,17 @@
           "value": "Needs DisplayPort Alt Mode on the laptop"
         }
       ],
-      "description": "The UANTIN is the surprise of this lineup, because it lights three screens at a price well below the cap. Two HDMI ports and a DisplayPort carry three independent displays on Windows through MST, each up to 4K at 60Hz alone and 4K at 30Hz when all three run together. That last figure is the one to read: three screens is a status-panel result, and two screens is the one that keeps its speed.\n\nOn macOS it extends only two displays, which makes it a Windows dock for a triple desk. The USB-C ports are two dedicated data ports at 5Gbps and two USB-A ports at the same speed, so every port is one generation and nothing needs sorting. A 100W pass-through port keeps the laptop charged, with the charger plugged into the dock.\n\nNo Ethernet is stated, and the 30cm cable is built in, so a worn plug retires the dock. It is the right box for a Windows laptop that needs three monitors and not a whole desk, and the wrong one for anyone who needs a network port. If you have a budget well under $250 and a triple setup in mind, this is where I would look first.",
+      "description": "The UANTIN is the surprise of this lineup, because it lights three screens at a price well below the cap. Two HDMI ports and a DisplayPort carry three independent displays on Windows through MST, each up to 4K at 60Hz alone and 4K at 30Hz when all three run together. That last figure is the one to read: three screens is a status-panel result, and two screens is the one that keeps its speed.\n\nOn macOS it extends only two displays, which makes it a Windows dock for a triple desk. The USB-C ports are two dedicated data ports at 5Gbps and two USB-A ports at the same speed, so every port is one generation and nothing needs sorting. A 100W pass-through port keeps the laptop charged, with the charger plugged into the dock.\n\nNo Ethernet is stated, and the 30cm lead is fixed to the box, so one worn plug ends its life. It is the right box for a Windows laptop that needs three monitors and not a whole desk, and the wrong one for anyone who needs a network port. If you have a budget well under $250 and a triple setup in mind, this is where I would look first.",
       "bestFor": "A Windows laptop with a capable GPU that needs three monitors and nothing else from the dock.",
       "pros": [
         "Three independent displays on Windows through MST, from two HDMI and one DisplayPort",
-        "Every data port runs at 5Gbps, so no drive lands on a slow lane",
+        "One 5Gbps speed across every data port means no drive can pick the wrong lane",
         "A 100W pass-through port keeps the laptop charged from a charger you own",
         "An aluminium body and a braided cable are built to withstand daily use"
       ],
       "cons": [
         "Three screens together run at 4K 30Hz, which is slow for working windows",
-        "No Ethernet port is stated, so a wired desk needs another device",
+        "No Ethernet is printed, so a hardwired desk must buy an adapter",
         "A Mac extends only two displays, and the built-in cable is only 30cm"
       ],
       "rank": 3,
@@ -254,7 +254,7 @@
           "value": "1.49 pounds"
         }
       ],
-      "description": "The HP is a dock that tells you less than its rivals about its screens and more about its life. The title names HDMI 2.1 and 120Hz, which is a fast single-screen figure, and the text promises a single USB-C cable that carries up to 100W to the laptop. It does not print how many displays the dock drives or at what resolution, so the display count, the figure this guide is about, is an open question.\n\nWhat it does say is about durability and information. HP describes replaceable components for longevity, ambient LED lighting and on-screen notifications for device status, and plastic-free packaging. A second USB-C cable is in the box, which solves the most common single point of failure on a desk. It weighs 1.49 pounds and works with most USB-C or Thunderbolt laptops by HP's own account.\n\nI would buy it for a fast monitor and a single cable on a desk that the laptop leaves daily. I would not buy it for a four-screen desk because nothing says it can drive one, and I would check the port list on HP's page before ordering. The ports are named only as extra USB-C ports in the text.",
+      "description": "The HP is a dock that tells you less than its rivals about its screens and more about its life. The title names HDMI 2.1 and 120Hz, which is a fast single-screen figure, and the text promises a single USB-C cable that carries up to 100W across to the notebook. It does not print how many displays the dock drives or at what resolution, so the display count, the figure this guide is about, is an open question.\n\nWhat it does say is about durability and information. HP describes replaceable components for longevity, ambient LED lighting and on-screen notifications for device status, and plastic-free packaging. A second USB-C cable is in the box, which solves the most common single point of failure on a desk. It weighs 1.49 pounds and works with most USB-C or Thunderbolt laptops by HP's own account.\n\nIts natural desk has one fast monitor, one cable and a laptop that leaves every evening. I would not buy it for a four-screen desk because nothing says it can drive one, and I would check the port list on HP's page before ordering. The ports are named only as extra USB-C ports in the text.",
       "bestFor": "A laptop on a desk with one fast 120Hz screen that wants a spare cable and status lighting.",
       "pros": [
         "HDMI 2.1 and 120Hz in the title suit a single fast monitor on one cable",
@@ -320,9 +320,9 @@
         }
       ],
       "description": "The WD19S is the three-output business dock, and it is the one in the lineup that prints a charge figure larger than the cap's competitors. It carries a 180W adapter and returns 130W to the laptop, which suits a business Dell with a 130W adapter and comfortably covers a 100W machine. Video comes from an HDMI output and two DisplayPort outputs, which is three screens on a laptop with the graphics to drive them.\n\nThe weakness is everything Dell leaves off the box. Dell's title gives the outputs and the power and nothing else, so the port list, the Ethernet speed and the refresh rate are all unprinted, and I would read Dell's own page before ordering. It connects over USB-C and has no Thunderbolt in the name.\n\nIt is an older and proven design, and at this cap it competes with newer docks that print more. A home buyer will find the WD25 a better use of the budget, and a fleet that already owns the adapters will find it a safe repeat purchase. It is not for a MacBook, where it gains no workaround for the display limit.",
-      "bestFor": "A business laptop with a 130W adapter that needs three screens on HDMI and DisplayPort.",
+      "bestFor": "A work laptop whose charger is rated 130W, wired to three screens over HDMI and DisplayPort.",
       "pros": [
-        "A 180W adapter and 130W to the laptop are both printed, so the budget is clear",
+        "Prints a 180W supply and a 130W return to the laptop, so the arithmetic is checkable",
         "HDMI plus two DisplayPort outputs cover a three-screen desk without adapters",
         "A proven business design that fleets can repeat across a desk range",
         "USB-C connection works with Dell laptops that do not carry Thunderbolt"
@@ -384,7 +384,7 @@
           "value": "18 months"
         }
       ],
-      "description": "The Anker Nano is the dock that prints the most complete trade-off between screen count and sharpness, and it does so in one sentence. A single display gets 4K at 60Hz, two displays get 2K at 60Hz each, and three displays get 1080p at 60Hz each. That is exactly what a shared video pool looks like, and it is the right way to describe what the top of the cap buys on a simple dock.\n\nThe box is complete: a 140W adapter with a five foot cord and a 3 foot USB-C cable rated for 10Gbps come with it, and it returns up to 100W to the laptop. Gigabit Ethernet, two USB-C data ports at 5Gbps and 10Gbps, three USB-A ports and card slots fill a desk, and a detachable 6-in-1 hub travels. On macOS it mirrors only.\n\nIt is the most complete way here to a triple-screen result and the weakest at it, because three 1080p screens are a small result for a $250 budget. An 18 month warranty is printed. Choose it when completeness matters more than count, and choose the UANTIN or the Plugable when three screens are the point.",
+      "description": "The Anker Nano is the dock that prints the most complete trade-off between screen count and sharpness, and it does so in one sentence. A single display gets 4K at 60Hz, two displays get 2K at 60Hz each, and three displays get 1080p at 60Hz each. That is exactly what a shared video pool looks like, and it is the right way to describe what the top of the cap buys on a simple dock.\n\nThe box is complete: a 140W adapter with a five foot cord and a 3 foot USB-C cable rated for 10Gbps come with it, and the return to the laptop reaches 100W. Gigabit Ethernet, two USB-C data ports at 5Gbps and 10Gbps, three USB-A ports and card slots fill a desk, and a detachable 6-in-1 hub travels. On macOS it mirrors only.\n\nIt is the most complete way here to a triple-screen result and the weakest at it, because three 1080p screens are a small result for a $250 budget. An 18 month warranty is printed. Choose it when completeness matters more than count, and choose the UANTIN or the Plugable when three screens are the point.",
       "bestFor": "A Windows laptop with a desk, a bag and a need for a complete box with two modest screens.",
       "pros": [
         "States its screen trade-off plainly, from 4K for one to 1080p for three",
@@ -394,7 +394,7 @@
       ],
       "cons": [
         "Three screens fall to 1080p at 60Hz, which wastes a high cap",
-        "A Mac mirrors multiple external screens and cannot extend across them",
+        "A Mac mirrors every external screen and never extends the desktop",
         "The three USB-A ports print no speed, so a fast drive is a guess"
       ],
       "rank": 6,
@@ -603,7 +603,7 @@
         },
         {
           "label": "Anker Nano",
-          "text": "The Anker Nano sits at the same tier as the Plugable and gives up the third sharp screen, dropping to 1080p when three run."
+          "text": "The Anker Nano shares the Plugable's tier and gives up the third sharp screen, dropping to 1080p when three run."
         },
         {
           "label": "Dell WD19S",
@@ -683,7 +683,7 @@
     },
     {
       "spec": "130W from a 180W adapter",
-      "meaning": "The WD19S keeps the difference for the dock and its ports. A laptop with a larger adapter will charge slowly.",
+      "meaning": "The WD19S keeps the difference for the dock and its ports. Charging runs slower on a laptop shipped with a bigger brick.",
       "watchFor": "The output is the figure that charges."
     },
     {
@@ -742,11 +742,11 @@
     },
     {
       "q": "Will these docks charge my laptop?",
-      "a": "They return between 100W and 130W where a figure is printed. The WD19S returns 130W, the WD25, Nano and HP up to 100W, and the UANTIN and Plugable pass up to 100W from your own charger. A laptop with a larger adapter will charge slowly through any of them. The shipped adapter is the part of the price that the cap hides."
+      "a": "They return between 100W and 130W where a figure is printed. The WD19S returns 130W, the WD25, Nano and HP up to 100W, and the UANTIN and Plugable pass up to 100W from your own charger. Any of them will charge a laptop with a bigger brick more slowly than the wall would. The shipped adapter is the part of the price that the cap hides."
     },
     {
       "q": "How long will a dock like this last?",
-      "a": "A dock outlives two or three laptops if its port mix still suits you. Plugable prints lifetime support and two years of coverage, Anker 18 months, and Dell and HP print no term. A software-dependent dock like the Plugable also depends on driver updates. Buy for the count and ports you need now, and expect to replace the dock with the laptop."
+      "a": "A dock can outlive a couple of laptops, provided its port mix keeps suiting you. Plugable prints lifetime support and two years of coverage, Anker 18 months, and Dell and HP print no term. A software-dependent dock like the Plugable also depends on driver updates. Buy for the count and ports you need now, and expect to replace the dock with the laptop."
     }
   ],
   "relatedGuides": [

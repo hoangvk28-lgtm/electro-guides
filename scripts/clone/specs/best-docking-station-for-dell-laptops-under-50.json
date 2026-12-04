@@ -63,7 +63,7 @@
       "bestFor": "A Dell business laptop with a 130W adapter, one fast drive and a three-screen desk.",
       "pros": [
         "Prints every port generation, with one Gen 2 USB-C and three Gen 1 USB-A ports",
-        "A 180W adapter and 130W to the laptop are both printed, so the budget is clear",
+        "Both the 180W supply and the 130W returned to the laptop are printed on the box",
         "Dual DisplayPort 1.4, HDMI and a multifunction port cover a three-screen desk",
         "A 3.3 ft USB-C cable ships with it, so the first plug-in needs nothing extra"
       ],
@@ -125,9 +125,9 @@
         }
       ],
       "description": "The Acer is the dock that makes the simplest case for itself: every data port runs at 5Gbps, and the maker says so. Three USB-A ports and one USB-C port share a single generation, and an SD and microSD pair reads at up to 104Mbps. That removes the sorting problem entirely, because there is no slow port to land on and no fast one to save.\n\nPower is stated as up to 100W in and up to 90W to the laptop, which is a good match for a Dell with a 90W adapter and a poor one for a larger machine. Both HDMI ports run 4K at 60Hz, with a note that every cable and monitor must support HDMI 2.0 or higher. The host cable is built into the dock at 0.65 feet and the body is aluminium alloy.\n\nThe maker says a Mac can only mirror, and there is no Ethernet port, so a wired Dell needs a second device. A lock button locks a Windows laptop with one click, which suits an office desk where the dock stays plugged in. It is a good dock for a Dell on Wi-Fi with two sharp screens, and a bad one for a Dell on a wired line or a fast drive.",
-      "bestFor": "A Windows Dell on a Wi-Fi desk with two 4K 60Hz screens and a clear 90W charge.",
+      "bestFor": "A Windows Dell on a Wi-Fi desk, with a pair of 4K screens held at 60Hz and a clear 90W charge.",
       "pros": [
-        "Every data port runs at 5Gbps, so no drive lands on a slow lane by mistake",
+        "All four data ports share one 5Gbps tier, which stops a drive landing on a slow lane",
         "States 100W in and 90W out, a charge budget that fits a 90W Dell adapter",
         "Two HDMI outputs hold 4K at 60Hz, with the cable requirement spelled out",
         "A lock button and an aluminium alloy body suit a shared office desk"
@@ -264,7 +264,7 @@
       ],
       "cons": [
         "The USB port generations are not itemised, so a fast drive port is a guess",
-        "The 0.8m cable is built in, so a worn plug retires the whole dock",
+        "The 0.8m lead is fixed to the dock, and a worn plug retires the whole unit",
         "Needs a Thunderbolt laptop and gives little on plain USB-C"
       ],
       "rank": 4,
@@ -325,7 +325,7 @@
         "Prints the speed of every USB port, so the slow ones are known in advance",
         "States 15W reserved and 85W delivered, which keeps the charge budget honest",
         "Two HDMI ports extend on Windows through MST with no driver to install",
-        "Aluminium alloy body and a braided cable are built for a daily commute"
+        "The alloy shell and the nylon cable are made for a daily commute"
       ],
       "cons": [
         "Both screens run at 4K 30Hz, which is visibly choppy for scrolling and video",
@@ -384,8 +384,8 @@
           "value": "0.93 pounds"
         }
       ],
-      "description": "The WD15 is the oldest design in this lineup, and it is useful for exactly that reason: it shows what the cap buys when the dock is a decade of laptops old. Dell lists the Latitude, Precision and XPS models it was designed for, from the 3379 to the 9575, so it is a dock for a named fleet and not for a laptop bought this year. Three USB 3.0 ports run at SuperSpeed and two USB 2.0 ports run slow.\n\nVideo is HDMI, VGA and Mini DisplayPort, with a maximum of 3840 x 2160 at 30Hz or 2560 x 1600 at 60Hz. A 4K screen on it is a 30Hz screen, which is the clearest speed limit in this guide. A 180W adapter with a 7.4mm barrel plug is included, and no laptop charge figure is printed.\n\nThe missing charge figure matters for a Dell that wants the dock to feed it. Gigabit Ethernet and a headphone port are present, and the dock connects with a DisplayPort over USB Type-C cable. Buy it only for one of the named laptops and only when the price is right, and choose the WD19 for anything newer.",
-      "bestFor": "An older Latitude, Precision or XPS from the named list that already docks to this family.",
+      "description": "The WD15 is the oldest design in this lineup, and it is useful for exactly that reason: it shows what the cap buys when the dock is a decade of laptops old. Dell lists the Latitude, Precision and XPS models it was designed for, from the 3379 to the 9575, which makes it a named-fleet dock and a poor match for this year's laptop. Three USB 3.0 ports run at SuperSpeed and two USB 2.0 ports run slow.\n\nVideo is HDMI, VGA and Mini DisplayPort, with a maximum of 3840 x 2160 at 30Hz or 2560 x 1600 at 60Hz. A 4K screen on it is a 30Hz screen, which is the clearest speed limit in this guide. A 180W adapter with a 7.4mm barrel plug is included, and no laptop charge figure is printed.\n\nThe missing charge figure matters for a Dell that wants the dock to feed it. Gigabit Ethernet and a headphone port are present, and the dock connects with a DisplayPort over USB Type-C cable. Buy it only for one of the named laptops and only when the price is right, and choose the WD19 for anything newer.",
+      "bestFor": "One of the named older Latitude, Precision or XPS models, already part of a fleet on this dock family.",
       "pros": [
         "A 180W adapter ships with it, so no separate power purchase is needed",
         "HDMI, VGA and Mini DisplayPort suit an office with mixed old monitors",
@@ -446,7 +446,7 @@
     },
     {
       "title": "Where the $50 line cuts",
-      "description": "The cap decides which design generation a dock belongs to, and each pick was read for its saving. The WD15 and D6000 save by being old, the UANTIN saves on refresh rate and the Acer saves on Ethernet. The WD19 sits closest to the line and is the first to drift above it. The Acer and the UANTIN sit nearest the cheaper end and give up the most ports."
+      "description": "At $50 the price mostly sets how old the design is, so every pick was examined for what its age saved. The WD15 and D6000 save by being old, the UANTIN saves on refresh rate and the Acer saves on Ethernet. The WD19 is the pick nearest the cap, and a small price shift would lift it over. The Acer and the UANTIN sit nearest the cheaper end and give up the most ports."
     },
     {
       "title": "How the Performance Scores are set",
@@ -726,7 +726,7 @@
     },
     {
       "q": "Why does my drive copy so slowly?",
-      "a": "It is probably on a USB 2.0 port, which runs at 480Mbps. The UANTIN and the WD15 each carry two. The WD19's Gen 2 USB-C port is the fast one, and the Acer keeps everything at 5Gbps. Move the drive to a named fast port. A strip of tape on the right port is the cheapest fix for the whole problem."
+      "a": "The likeliest cause is a USB 2.0 port, which tops out at 480Mbps. The UANTIN and the WD15 each carry two. The WD19's Gen 2 USB-C port is the fast one, and the Acer keeps everything at 5Gbps. Move the drive to a named fast port. A strip of tape on the right port is the cheapest fix for the whole problem."
     },
     {
       "q": "Is an older dock a bad buy?",
@@ -746,7 +746,7 @@
     },
     {
       "q": "How long will a dock at this price last?",
-      "a": "Plan for two to three years and treat it as replaceable. The older designs depend on driver and firmware support that shrinks every year. Warranty covers hardware and not whether the next Windows release will treat the dock the same way. Reading the model year before buying is the best protection against disappointment."
+      "a": "Think of it as a purchase with a short shelf life. The older designs depend on driver and firmware support that shrinks every year. Warranty covers hardware, and drivers or firmware may age faster than the metal. Reading the model year before buying is the best protection against disappointment."
     }
   ],
   "relatedGuides": [
