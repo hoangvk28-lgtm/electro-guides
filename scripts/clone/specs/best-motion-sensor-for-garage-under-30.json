@@ -10,7 +10,7 @@
   "introParagraphs": [
     "An unheated garage punishes a cheap motion sensor in a way that a living room never does, and the weak point is usually the battery. Batteries are chemical devices, and chemistry slows down as the temperature falls. A sensor that promises years on a small cell in a warm hallway can lose a large part of that capacity in a freezing garage, and the first sign is not a warning but silence.",
     "That makes the battery type the single most useful thing to read on a budget garage sensor. A coin cell packs little energy into a thin disc and sags quickly in the cold. A pair of AA or AAA cells hold more and shrug off a chill better, and a sensor that can run from a USB lead avoids the question altogether. Which one you pick matters more than the brand on the front.",
-    "This page ranks six sensors under the cap on that question, and it separates three product classes that share a search result. A hub sensor reports to a smart home. A standalone siren sensor shouts on its own and tells nothing else. A door chime sensor pairs with a receiver in the house. Each is a legitimate product, and each solves a different garage problem."
+    "Six sensors under the cap are ranked here on that question, and it separates three product classes that share a search result. A hub sensor reports to a smart home. A standalone siren sensor shouts on its own and tells nothing else. A door chime sensor pairs with a receiver in the house. Each is a legitimate product, and each solves a different garage problem."
   ],
   "expertTake": "Read the battery type first and the brand second. A coin cell in an unheated garage is the likeliest failure, so favour AA, AAA or a USB power option if the garage freezes. Then decide the class: a hub sensor for automations, a siren for a loud deterrent, or a chime for a bell in the kitchen. Ignore any battery life quoted in years unless it names the temperature it assumes, because none of these do.",
   "products": [
@@ -319,7 +319,7 @@
           "value": "0.06 pounds"
         }
       ],
-      "description": "Shelly names garages and backyards in its own pitch, with a scene that reacts to prolonged motion in low light, and then prints nothing about battery or temperature. That gap is the point: the one pick with a stated garage use is the one that tells you least about whether it survives a garage. A three year warranty and professional support are stated, a hardware promise only.\n\nIt pairs with Shelly switches and bulbs, joins a Zigbee hub or a Bluetooth gateway, and carries a light sensor so lamps come on only in the dark. AES encryption protects the link. At 0.06 pounds it hides in a garage corner and could run on a coin cell, though the maker does not say.\n\nWithout a printed battery type or temperature range, I would treat it as an indoor sensor and keep a spare cell to hand. It fits a Shelly household that wants a garage scene, and the warranty is the best backing on the page. For a cold garage, choose a sensor that prints its range.",
+      "description": "Shelly names garages and backyards in its own pitch, with a scene that reacts to prolonged motion in low light, and then prints nothing about battery or temperature. That gap is the point: the one pick with a stated garage use is the one that tells you least about whether it survives a garage. Shelly states three years of warranty with professional support, which covers the hardware and nothing about firmware.\n\nIt pairs with Shelly switches and bulbs, joins a Zigbee hub or a Bluetooth gateway, and carries a light sensor so lamps come on only in the dark. AES encryption protects the link. At 0.06 pounds it hides in a garage corner and could run on a coin cell, though the maker does not say.\n\nWithout a printed battery type or temperature range, I would treat it as an indoor sensor and keep a spare cell to hand. It fits a Shelly household that wants a garage scene, and the warranty is the best backing on the page. For a cold garage, choose a sensor that prints its range.",
       "bestFor": "A Shelly household that wants a low light garage scene and values a stated warranty.",
       "pros": [
         "Names garages in its use cases, with a scene for prolonged low light motion",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Warranty and support",
-      "explanation": "Shelly states three years with professional support, CPVAN states 18 months with lifetime technical support, and the rest state little. These are hardware promises and say nothing about firmware. A garage is a hard room, so a stated warranty is worth a registration. Shelly's three years is the longest term on the page and the only one with a named support line."
+      "explanation": "Shelly states three years with professional support, CPVAN states 18 months with lifetime technical support, and the rest state little. Those terms cover hardware, and none of them speaks to firmware. A garage is a hard room, so a stated warranty is worth a registration. Shelly's three years is the longest term on the page and the only one with a named support line."
     },
     {
       "criterion": "Where the receiver sits",
@@ -499,7 +499,7 @@
           ]
         ]
       },
-      "note": "Shelly is the pick for a Shelly household that wants a low light garage scene and a stated warranty."
+      "note": "Shelly suits a household that wants a low light garage scene and a stated warranty."
     },
     {
       "subheading": "Match the failure to the cause",

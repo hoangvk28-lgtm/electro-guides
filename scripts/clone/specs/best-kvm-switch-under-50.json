@@ -4,15 +4,15 @@
   "mainKeyword": "kvm switch under $50",
   "guideTitle": "Best KVM Switches Under $50 (2026)",
   "metaTitle": "Best KVM Switches Under $50",
-  "metaDescription": "Four real KVM switches under $50 plus two USB selectors that are not, labelled so you can tell a video sharing box from one that only shares peripherals.",
+  "metaDescription": "Six real KVM switches under $50 that share video, keyboard and mouse, plus what separates them from the plain HDMI switches and USB selectors in the results.",
   "lastUpdated": "2026-12-04",
   "readTime": "15 min",
   "introParagraphs": [
     "Search for a cheap KVM switch and the results mix three different products under one name. A KVM switch shares a monitor, a keyboard and a mouse between computers. A plain HDMI switch shares a monitor only and leaves the keyboard on one machine. A USB selector shares keyboards, mice and drives and leaves video alone. All three are sold with the letters KVM somewhere in the title, and only the first one does what the letters promise.",
-    "The confusion is not harmless. A buyer who wants one screen and one keyboard for two computers and receives a USB selector has bought half a solution, and a buyer who wants to share a drive and receives a KVM has bought more video than the desk needs. The price band does not help, because all three cost about the same at this cap and look alike in a thumbnail.",
-    "This page draws the line. Four of the six picks below are KVM switches, and two are USB selectors that we have included on purpose and labelled as such, because they are what a lot of cheap searches return. Each one is judged on what it actually does, and the ordering rewards a switch that shares video and peripherals together over one that shares only half."
+    "The confusion is not harmless. A buyer who wants one screen and one keyboard for two computers and receives a USB selector has bought half a solution, and a buyer who wants to share a drive and receives a KVM has bought more video than the desk needs. The price band does not help, because all three cost about the same at this cap and look alike in a thumbnail. The thin pool at this cap makes the mistake easier, since only six real KVMs under the line are worth ranking and several search results are not KVMs at all.",
+    "This page draws the line by ranking only real KVMs. All six picks below share video, keyboard and mouse, and the plain HDMI switches and USB selectors that crowd cheap searches are named in the criteria and the FAQ as what to avoid when you want one screen for two computers. Within the six, connector, hub and EDID separate the good from the merely cheap."
   ],
-  "expertTake": "First decide what must be shared. If it includes a monitor, you need a KVM, and a USB selector will not help however good its hub is. If it is only peripherals and each computer already has a screen, a selector is the cheaper and cleaner purchase. Then check the connector: HDMI, DisplayPort and VGA are three different boxes. Ignore any title that says KVM without naming a video port, because that is usually a selector.",
+  "expertTake": "First decide what must be shared. If it includes a monitor, you need a KVM, and a USB selector will not help however good its hub is. Then check the connector: HDMI, DisplayPort and VGA are three different boxes. Look for an EDID line, count the USB 3.0 ports, and add the cables you must still buy. Ignore any title that says KVM without naming a video port, because that is usually a selector.",
   "products": [
     {
       "asin": "B0CFVBK4XQ",
@@ -189,7 +189,7 @@
           "value": "2 x USB 3.0; DisplayPort leads extra"
         }
       ],
-      "description": "CMSTEDCD is the KVM for a DisplayPort desk, and it is the only one in this lineup that reaches beyond 60Hz. It shares one DisplayPort monitor, a keyboard and a mouse between two computers, with a four port USB 3.0 hub at 5Gbps and a 12V adapter in the box. A plain HDMI switch could not do any of that.\n\nThe maker prints 8K at 60Hz and 4K at 120Hz and tells you to use a standard Super Speed DisplayPort 1.4 cable bought separately, which is the instruction that makes the figures believable. It warns that a computer's own port supplies little current to a drive, so the adapter should stay connected. Hotkeys are not supported.\n\nNothing is said about EDID, so a laptop may rearrange its windows after a switch. DisplayPort cables are the real expense, and cheap ones cap the refresh rate. It sits near the top of the cap. If your monitor and cards are HDMI only, skip it for the GREATHTEK.",
+      "description": "CMSTEDCD is the KVM for a DisplayPort desk, and it is the only one in this lineup that reaches beyond 60Hz. It shares one DisplayPort monitor, a keyboard and a mouse between two computers, with a four port USB 3.0 hub at 5Gbps and a 12V adapter in the box. A plain HDMI switch could not do any of that.\n\nThe maker prints 8K at 60Hz plus 4K at 120Hz and tells you to use a standard Super Speed DisplayPort 1.4 cable bought separately, which is the instruction that makes the figures believable. It warns that a computer's own port supplies little current to a drive, so the adapter should stay connected. Hotkeys are not supported.\n\nNothing is said about EDID, so a laptop may rearrange its windows after a switch. DisplayPort cables are the real expense, and cheap ones cap the refresh rate. It sits near the top of the cap. If your monitor and cards are HDMI only, skip it for the GREATHTEK.",
       "bestFor": "A DisplayPort monitor running above 60Hz shared between a gaming tower and a work machine.",
       "pros": [
         "DisplayPort 1.4 reaches 4K at 120Hz, which HDMI 2.0 boxes cannot match",
@@ -275,131 +275,131 @@
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B0CHY8L11W",
-      "badge": "Best USB selector, not a KVM",
-      "name": "BENFEI USB 3.0 Switch 2 Computers 4 USB, USB-C Power Slot",
+      "asin": "B0HGXQ7V38",
+      "badge": "Best wired button",
+      "name": "PVBCTCSID HDMI KVM 4K60, 4 USB 3.0, External Button",
       "specs": [
-        "USB selector, not a KVM",
-        "2 computers, 4 USB 3.0",
-        "5Gbps",
-        "Button + LED",
-        "18-month warranty"
+        "KVM, HDMI 4K@60Hz",
+        "4 USB 3.0 at 5Gbps",
+        "Wired external button",
+        "12V adapter included",
+        "One-year warranty stated"
       ],
       "specList": [
         {
           "label": "Product class",
-          "value": "USB selector, shares peripherals only, no video"
+          "value": "KVM switch, 2 computers, 1 HDMI monitor"
         },
         {
-          "label": "Hosts / devices",
-          "value": "2 computers, 4 USB peripherals"
+          "label": "Maximum video",
+          "value": "3840 x 2160 at 60Hz"
         },
         {
-          "label": "USB speed",
-          "value": "USB 3.0 at 5Gbps, backward compatible with USB 2.0"
+          "label": "USB hub",
+          "value": "4 x USB 3.0, up to 5Gbps"
         },
         {
           "label": "Switching",
-          "value": "One button with LED indicators"
+          "value": "Front push button or wired external button"
         },
         {
           "label": "Power",
-          "value": "USB-C 5V 3A slot; cable included, adapter not included"
+          "value": "DC 12V power supply included"
         },
         {
-          "label": "Cable note",
-          "value": "Works only with the BENFEI USB A to USB A cable"
+          "label": "Cables included",
+          "value": "2 x USB 3.0; HDMI not listed"
+        },
+        {
+          "label": "Cable limit",
+          "value": "HDMI cables of 5 metres or less for 4K at 60Hz"
         },
         {
           "label": "Warranty",
-          "value": "18 months stated"
-        },
-        {
-          "label": "Weight",
-          "value": "0.51 pounds"
+          "value": "One-year warranty stated"
         }
       ],
-      "description": "BENFEI is not a KVM, and it appears here because it is what many cheap KVM searches return. It shares four USB devices between two computers and carries no video, so each computer still needs its own monitor or a monitor input switch. A keyboard, mouse and drive can follow your hand from one machine to the other.\n\nThe four USB 3.0 ports run at 5Gbps and are backward compatible, and a button with LED indicators makes the active computer obvious. A USB-C power slot takes 5V and 3A for hungry devices, and the cable is included while the adapter is not. The maker states that it works only with its own USB A to A cable.\n\nAn eighteen month warranty is stated, a hardware promise only. If your two computers have their own monitors, this is the cleanest and cheapest way to share the peripherals, and a KVM would add a video path you do not need. If you have one monitor, it will not help, and you want the GREATHTEK.",
-      "bestFor": "Two computers that each have their own monitor and need to share a keyboard, mouse and drive.",
+      "description": "PVBCTCSID is a true KVM that pairs a USB 3.0 hub with the power adapter that makes the hub honest. It shares one HDMI monitor, a keyboard and a mouse between two computers, and four USB 3.0 ports at 5Gbps carry a webcam and a drive besides. For a drive on the hub, the 12V supply is the line that matters.\n\nVideo is 4K at 60Hz, and the maker asks for HDMI cables of 5 metres or less, which is the usual reason a picture drops to 30Hz when ignored. A wired external button lets the box hide under the desk while the control stays within reach. The brand states a one-year warranty, a hardware promise only.\n\nHDMI cables are not listed in the carton, so three are an extra purchase, and nothing is said about EDID. It ranks fifth because GREATHTEK names EDID and UGREEN states its limits more fully. For a desk that shares a drive between two machines, it is the best hub under the cap.",
+      "bestFor": "A single HDMI monitor shared between two computers that also share a backup drive.",
       "pros": [
-        "Four USB 3.0 ports at 5Gbps share a keyboard, mouse and a drive",
-        "A USB-C 5V 3A power slot supports hungry devices on the hub",
-        "A button with LED indicators makes the active computer obvious",
-        "An eighteen month warranty is stated by the maker, a hardware promise"
+        "Four USB 3.0 ports at 5Gbps carry a drive and a webcam together",
+        "A 12V adapter ships, so a bus hungry drive keeps its connection",
+        "A wired external button lets the box hide under the desk",
+        "States a one-year warranty, a hardware promise rare at this cap"
       ],
       "cons": [
-        "It carries no video, so it cannot share a monitor between computers",
-        "Works only with its own USB A to A cable, so a spare will not do",
-        "The power adapter is not included, so hungry devices need a charger"
+        "No HDMI cables are listed, so three leads are an extra purchase",
+        "Nothing is said about EDID, so layouts may reshuffle on switching",
+        "HDMI cables beyond 5 metres risk a fall to 30Hz without any error"
       ],
       "rank": 5,
-      "amazonUrl": "https://www.amazon.com/dp/B0CHY8L11W?tag=electroguides-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41s6i96cOoL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0HGXQ7V38?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Dc1yC6zFL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B0C8MSP967",
-      "badge": "Best selector with a controller",
-      "name": "UGREEN USB 3.0 Switch 2 Computers, USB-C and A, Controller",
+      "asin": "B0GXTVSCW8",
+      "badge": "Best dual monitor under the cap",
+      "name": "cenmate 8K HDMI KVM 2 Monitors 2 PCs, 4 USB 3.0, Cables",
       "specs": [
-        "USB selector, not a KVM",
-        "1 USB-C + 3 USB-A, 5Gbps",
-        "Button + controller",
-        "No video output",
-        "USB-C power input"
+        "KVM, 2 monitors, 2 computers",
+        "HDMI 2.1, 8K@60Hz stated",
+        "4 USB 3.0 at 5Gbps",
+        "4 HDMI + 2 USB cables",
+        "EDID not supported"
       ],
       "specList": [
         {
           "label": "Product class",
-          "value": "USB selector, stated by the maker as not a KVM"
+          "value": "KVM switch, 2 computers, 2 HDMI monitors"
         },
         {
-          "label": "Hosts / devices",
-          "value": "2 computers, 4 USB peripherals"
+          "label": "Maximum video",
+          "value": "8K@60Hz per output, with 4K at 240Hz, 144Hz, 120Hz and 60Hz"
         },
         {
-          "label": "USB speed",
-          "value": "USB 3.0 at 5Gbps, 1 USB-C and 3 USB-A"
+          "label": "Standards",
+          "value": "HDMI 2.1, HDR10+, HDCP 2.3/1.4, VRR, FreeSync, G-Sync"
+        },
+        {
+          "label": "USB hub",
+          "value": "4 x USB 3.0 Type-A, 5Gbps"
+        },
+        {
+          "label": "EDID and hotkeys",
+          "value": "Both stated as not supported"
+        },
+        {
+          "label": "Cables included",
+          "value": "4 x HDMI, 2 x USB A, power adapter, controller"
         },
         {
           "label": "Switching",
           "value": "Button and desktop controller"
         },
         {
-          "label": "Power",
-          "value": "Optional USB-C power port for hungry devices"
-        },
-        {
-          "label": "Cables included",
-          "value": "2 x USB 3.0"
-        },
-        {
-          "label": "Limit",
-          "value": "USB-C port cannot carry video or work with a display dock"
-        },
-        {
-          "label": "Weight",
-          "value": "0.75 pounds"
+          "label": "Requirement",
+          "value": "Each computer needs two HDMI outputs and one USB-A port"
         }
       ],
-      "description": "UGREEN's selector says in its first bullet that it is not a KVM switch and does not support a monitor or video, which is the honesty this category needs. It shares four USB devices between two computers, one USB-C and three USB-A, at 5Gbps, with a desktop controller so the box can hide. It is the better built of the two selectors here.\n\nThe notes carry the useful limits. A USB-C input device needs an adapter, a camera shared through it may collide with a built in webcam, and the USB-C port cannot carry video or work with a display dock. The ports are for data and are not recommended for charging, and an optional USB-C power port steadies hungry devices.\n\nTwo USB 3.0 cables ship with it. It carries no video, so it is the wrong purchase if you hoped to share one screen. Pick it when each computer has a monitor and you want a Type-C port on the hub, and pick the BENFEI if you prefer a warranty on the label.",
-      "bestFor": "Two computers with their own monitors that need a Type-C port on a shared peripheral hub.",
+      "description": "cenmate is the surprise of the cap: a dual monitor KVM with four HDMI cables, two USB cables, a power adapter and a controller in the carton. Most dual boxes cost far more than this, and bundling the cables is what makes the sticker believable. If you have two monitors and two computers with two HDMI outputs each, no other box here serves both screens.\n\nThe figures are ceilings and not promises: 8K at 60Hz per output with 4K at 240Hz, 144Hz, 120Hz and 60Hz listed as fallbacks, HDR10+, VRR, FreeSync and G-Sync. The maker is plain that EDID is not supported and that hotkeys are not supported either, so windows across two screens can scramble on a switch. The two monitors show one computer at a time, and a laptop with a single video port cannot use it.\n\nFour USB 3.0 Type-A ports share a keyboard, mouse, webcam and drive, and the adapter keeps the hub steady. It is an HDMI box, so a DisplayPort desk needs another unit. Choose it for two screens on a budget, and choose GREATHTEK for one screen with a named EDID.",
+      "bestFor": "Two HDMI monitors shared between two computers that each have two HDMI outputs.",
       "pros": [
-        "States plainly that it is not a KVM, which saves a wrong purchase",
-        "One USB-C and three USB-A ports at 5Gbps match modern peripherals",
-        "A desktop controller lets the box hide while a button stays near",
-        "Two USB 3.0 cables ship in the carton, so each computer has a lead"
+        "Shares two monitors between two computers at a price that usually buys one",
+        "Four HDMI cables, two USB cables and an adapter ship in the carton",
+        "Four USB 3.0 Type-A ports at 5Gbps share a keyboard, webcam and drive",
+        "States its limits plainly, including no EDID and no hotkeys"
       ],
       "cons": [
-        "It carries no video at all, so it cannot share a monitor",
-        "The USB-C port cannot carry video or work with a display dock",
-        "Ports are not recommended for charging, so a phone still needs a charger"
+        "EDID emulation is not supported, so two screens may reshuffle after switching",
+        "Each computer needs two real HDMI outputs, which excludes many laptops",
+        "HDMI only, and no USB-C port on the hub for a modern dock"
       ],
       "rank": 6,
-      "amazonUrl": "https://www.amazon.com/dp/B0C8MSP967?tag=electroguides-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41SfAjYjdsL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0GXTVSCW8?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41i5TqPIhDL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
@@ -408,7 +408,7 @@
   "buyingCriteria": [
     {
       "criterion": "KVM, HDMI switch or USB selector",
-      "explanation": "Three different products share the KVM name at this cap. A KVM shares video, keyboard and mouse, which is GREATHTEK, UGREEN's HDMI box, CMSTEDCD and DGODRT here. A plain HDMI switch shares video only, and none of these six is one. A USB selector shares peripherals only, which is BENFEI and UGREEN's USB switch. If you have one monitor and two computers, you need the first kind, and the cheap selectors will not help however good their ports are. Two of the six here are in the second camp, and we kept them in the lineup precisely so you can see what they are."
+      "explanation": "Three different products share the KVM name at this cap, and only the first one is ranked here. A KVM shares video, keyboard and mouse, which is every pick on this page. A plain HDMI switch shares video only, and a USB selector shares peripherals and no video, so neither belongs in a guide about sharing one screen between two computers. If you have one monitor and two computers, buy a KVM, and read the first bullet of any title that says KVM and never names a video port. GREATHTEK and UGREEN's HDMI box are the plainest examples of the class here, and both state their video connector in the first line, which is the habit to look for."
     },
     {
       "criterion": "Video connector",
@@ -416,23 +416,23 @@
     },
     {
       "criterion": "USB generation and ports",
-      "explanation": "GREATHTEK gives three USB 3.0 ports, UGREEN and CMSTEDCD give four, and DGODRT gives USB 2.0 for three devices. Both selectors give four USB 3.0 ports at 5Gbps. USB 3.0 runs ten times faster than 2.0, which decides whether a drive or webcam works well. A keyboard and mouse are indifferent, so count what must follow the switch. A keyboard, mouse, webcam and headset dongle is four, which leaves GREATHTEK one short."
+      "explanation": "GREATHTEK gives three USB 3.0 ports, UGREEN, PVBCTCSID, CMSTEDCD and cenmate give four, and DGODRT gives USB 2.0 for three devices. USB 3.0 runs ten times faster than 2.0, which decides whether a drive or webcam works well. A keyboard and mouse are indifferent, so count what must follow the switch."
     },
     {
       "criterion": "EDID and layout memory",
-      "explanation": "Only GREATHTEK names adaptive EDID among the four KVMs, and UGREEN states that emulation is not supported. CMSTEDCD says nothing, and DGODRT relies on the older DDC identification. A selector has no video, so the question does not arise. If a laptop is one of your computers, GREATHTEK is the safer buy, since a laptop is the machine most likely to redraw its desktop when it loses sight of a screen."
+      "explanation": "Only GREATHTEK names adaptive EDID among the six, and UGREEN and cenmate state that emulation is not supported. CMSTEDCD and PVBCTCSID say nothing, and DGODRT relies on the older DDC identification. If a laptop is one of your computers, GREATHTEK is the safer buy, since a laptop is the machine most likely to redraw its desktop when it loses sight of a screen."
     },
     {
       "criterion": "Cables in the carton",
-      "explanation": "Cables decide the real cost at this cap. DGODRT ships two combined VGA and USB cables, UGREEN's selector ships two USB 3.0 cables, and GREATHTEK ships USB leads and a remote lead but no HDMI at all. CMSTEDCD ships USB leads and a 12V adapter. Three HDMI cables can cost nearly as much as the switch, so add them before comparing. DGODRT is the one pick here whose carton leaves nothing to buy for a VGA desk."
+      "explanation": "Cables decide the real cost at this cap. cenmate ships four HDMI and two USB cables, DGODRT ships two combined VGA and USB cables, and GREATHTEK ships USB leads and a remote lead but no HDMI at all. CMSTEDCD and PVBCTCSID ship USB leads and an adapter. Three HDMI cables can cost nearly as much as the switch, so add them before comparing."
     },
     {
       "criterion": "Power for the hub",
-      "explanation": "A hub shared by two computers needs more current than a computer port gives when a drive is attached. CMSTEDCD ships a 12V adapter, BENFEI offers a USB-C 5V 3A slot with no adapter, and UGREEN's selector offers an optional USB-C power port. GREATHTEK needs none and has three ports. A drive that vanishes at each switch usually points to missing power, and the fix is a supply, not a new box."
+      "explanation": "A hub shared by two computers needs more current than a computer port gives when a drive is attached. CMSTEDCD, PVBCTCSID and cenmate ship power adapters, and GREATHTEK needs none and has three ports. A drive that vanishes at each switch usually points to missing power, and the fix is a supply, not a new box."
     },
     {
       "criterion": "Switching method and reach",
-      "explanation": "GREATHTEK ships a wired remote with a 1m lead, UGREEN's HDMI box ships a desktop controller, CMSTEDCD ships a desktop wire controller, DGODRT ships a wired desktop controller, and the two selectors use a button, with UGREEN's adding a controller. None supports keyboard hotkeys. Measure from the box to your hand before choosing, since a hidden box without a lead is a box you stop using."
+      "explanation": "GREATHTEK ships a wired remote with a 1m lead, UGREEN's HDMI box ships a desktop controller, CMSTEDCD and DGODRT ship desktop controllers, PVBCTCSID ships a wired external button and cenmate ships a controller. None supports keyboard hotkeys. Measure from the box to your hand before choosing, since a hidden box without a lead is a box you stop using."
     },
     {
       "criterion": "What the cap leaves out",
@@ -442,7 +442,7 @@
   "howWeEvaluated": [
     {
       "title": "Class stated before rank",
-      "description": "We sorted the six into KVM switches and USB selectors before ranking, and every card states which it is. Four are KVMs and two are selectors. A selector never outranked a KVM that shared the same hub, because it cannot do the job that most buyers have in mind. We kept the two selectors in the lineup for honesty, since the search results mix them in anyway."
+      "description": "We checked that every pick shares video, keyboard and mouse together, and left out the USB selectors and plain HDMI switches that the same search returns. That gave six real KVMs in three connector families. Within them, a box with a named EDID or a full cable bundle ranked above one with only headline numbers."
     },
     {
       "title": "Connector checked against the claim",
@@ -458,7 +458,7 @@
     },
     {
       "title": "What the class label changed",
-      "description": "Class came before score. A KVM that shares video, keyboard and mouse ranked above a selector that shares only peripherals, and UGREEN's USB switch earned credit for saying in its first line that it is not a KVM. Within a class I weighed connector, hub and EDID, from published figures and my own judgement."
+      "description": "Connector decided the first cut, hub and power the second, and EDID the third. cenmate gained credit for bundling every cable on a dual box and lost it for the missing EDID, and GREATHTEK led on its named handshake. Those weights are my judgement from published figures, and no bench produced them."
     }
   ],
   "howToChoose": [
@@ -493,13 +493,13 @@
             "DGODRT USB VGA KVM"
           ],
           [
-            "Each computer has its own monitor",
-            "A selector for peripherals only",
-            "BENFEI USB 3.0 Switch"
+            "Two monitors and two HDMI computers",
+            "A dual KVM with cables",
+            "cenmate 8K HDMI KVM Dual Monitor"
           ]
         ]
       },
-      "note": "UGREEN's USB switch is the selector to choose when you want a Type-C port and a controller."
+      "note": "PVBCTCSID is the pick when a backup drive shares the hub and you want a wired button."
     },
     {
       "subheading": "Match the symptom to the cause",
@@ -512,9 +512,9 @@
         ],
         "rows": [
           [
-            "Only the keyboard moved, the screen did not",
-            "A USB selector was bought",
-            "GREATHTEK HDMI KVM"
+            "A drive drops after switching",
+            "The hub is starved of power",
+            "PVBCTCSID HDMI KVM"
           ],
           [
             "No picture from a modern laptop",
@@ -533,27 +533,27 @@
           ]
         ]
       },
-      "note": "UGREEN's selector states in its first bullet that it does not support video, which is the line a KVM shopper should look for."
+      "note": "CMSTEDCD and PVBCTCSID both ship a 12V adapter, which is the usual cure for a drive that vanishes at each switch."
     },
     {
-      "subheading": "KVM versus selector",
-      "intro": "The two classes solve different halves of the desk, and the lineup covers both.",
+      "subheading": "One screen versus two",
+      "intro": "The cap buys one screen on five of the picks and two on one, and the cards show what each family gives.",
       "cards": [
         {
-          "label": "KVM, one screen",
-          "text": "GREATHTEK, UGREEN and CMSTEDCD share a monitor, keyboard and mouse together, which is what most buyers mean by KVM."
+          "label": "One HDMI screen",
+          "text": "GREATHTEK, UGREEN and PVBCTCSID share a single HDMI monitor, a keyboard and a mouse between two computers."
         },
         {
-          "label": "Selector, two screens",
-          "text": "BENFEI and UGREEN's USB switch share peripherals only, which suits computers that each keep their own monitor."
+          "label": "One DisplayPort screen",
+          "text": "CMSTEDCD shares a single DisplayPort monitor at 4K and 120Hz."
         },
         {
-          "label": "VGA KVM",
-          "text": "DGODRT shares a VGA monitor and keeps its three USB 2.0 devices, which is a legacy class of its own."
+          "label": "One VGA screen",
+          "text": "DGODRT shares a VGA monitor up to 1920 by 1440, which suits only an old display."
         },
         {
-          "label": "The test",
-          "text": "If a product title never names a video port, it is almost certainly a selector, as with BENFEI and UGREEN's USB switch here."
+          "label": "Two HDMI screens",
+          "text": "cenmate alone shares two monitors in this lineup, and it ships the four HDMI cables to do it."
         }
       ]
     },
@@ -563,7 +563,7 @@
       "cards": [
         {
           "label": "Video",
-          "text": "BENFEI and UGREEN's USB switch carry none, which is the price of a lower cost per port."
+          "text": "DGODRT stops at 1920 by 1440 and USB 2.0, which is the price of a VGA box."
         },
         {
           "label": "Handshake",
@@ -596,8 +596,8 @@
           "text": "GREATHTEK and UGREEN ship USB leads without HDMI, so three video cables are needed."
         },
         {
-          "label": "Selector cables",
-          "text": "UGREEN's USB switch ships two USB 3.0 cables, and BENFEI works only with its own USB A to A cable."
+          "label": "Neither",
+          "text": "UGREEN and GREATHTEK ship USB leads without a power adapter, so check the hub before attaching a drive."
         }
       ]
     },
@@ -618,17 +618,17 @@
           "text": "DGODRT suits an older monitor that tops out at 1920 by 1440, and nothing else here can drive one."
         },
         {
-          "label": "No video needed",
-          "text": "BENFEI and UGREEN's USB switch suit computers that already have their own screens."
+          "label": "A second screen",
+          "text": "cenmate shares two monitors, which no other pick here can do at this cap."
         }
       ]
     }
   ],
   "specDecoder": [
     {
-      "spec": "USB selector, not a KVM",
-      "meaning": "BENFEI and UGREEN's USB switch share peripherals and carry no video, so each computer keeps its own screen.",
-      "watchFor": "A title that says KVM and never names a video port."
+      "spec": "4 HDMI + 2 USB cables",
+      "meaning": "cenmate ships a full dual monitor set, so each computer gets two video leads and one USB lead on arrival.",
+      "watchFor": "A dual monitor box that lists no video cables."
     },
     {
       "spec": "Adaptive EDID",
@@ -647,13 +647,13 @@
     },
     {
       "spec": "USB-C 5V 3A power slot",
-      "meaning": "BENFEI offers it for hungry devices, and the cable is included while the adapter is not.",
+      "meaning": "PVBCTCSID and CMSTEDCD ship 12V adapters for hungry devices on the hub.",
       "watchFor": "A hub with no power slot at all."
     },
     {
-      "spec": "Not recommended for charging",
-      "meaning": "UGREEN's USB switch says its ports are for data and not charging, so a phone still needs a charger.",
-      "watchFor": "A selector sold as a charging hub."
+      "spec": "Hotkeys not supported",
+      "meaning": "cenmate, GREATHTEK and UGREEN's HDMI box state it, so a button or controller is the only way to switch.",
+      "watchFor": "A controller lead too short for your desk edge."
     },
     {
       "spec": "Hotkeys not supported",
@@ -670,7 +670,7 @@
     {
       "task": "Check the product class before opening",
       "interval": "At purchase",
-      "why": "BENFEI and UGREEN's USB switch share peripherals only, so a buyer who wanted one screen should read the first bullet before ordering."
+      "why": "PVBCTCSID and cenmate ship USB leads that must reach both computers, and a missing data lead is the usual cause of a dead keyboard."
     },
     {
       "task": "Check the refresh rate in display settings",
@@ -683,9 +683,9 @@
       "why": "CMSTEDCD relies on it for the USB hub, and a borrowed charger of the wrong voltage can harm it."
     },
     {
-      "task": "Use the supplied USB cable",
-      "interval": "When the selector misbehaves",
-      "why": "BENFEI works only with its own USB A to A cable, so a spare lead is the usual cause of a dead hub."
+      "task": "Reseat the USB data cables",
+      "interval": "When the hub looks dead",
+      "why": "PVBCTCSID needs a data lead from each computer, and a loose Type-A plug is the usual reason a drive disappears."
     },
     {
       "task": "Dust the vents",
@@ -696,16 +696,17 @@
       "task": "Test with one computer asleep",
       "interval": "The first week",
       "why": "GREATHTEK and UGREEN's HDMI box both depend on the sleeping machine staying quiet, so learn how yours behaves before you rely on it."
+    },
+    {
+      "task": "Confirm the video connector before ordering",
+      "interval": "At purchase",
+      "why": "GREATHTEK and UGREEN take HDMI, CMSTEDCD takes DisplayPort and DGODRT takes VGA, and the wrong connector is the commonest reason a KVM goes back."
     }
   ],
   "faq": [
     {
       "q": "What is the difference between a KVM and a USB switch?",
-      "a": "A KVM shares a monitor, keyboard and mouse between computers. A USB switch shares keyboards, mice and drives and leaves video alone. If you have one monitor and two computers, you need a KVM. If each computer has its own screen, a USB switch such as BENFEI's is cheaper and does the job."
-    },
-    {
-      "q": "Is a plain HDMI switch a KVM?",
-      "a": "No. A plain HDMI switch moves video only, so the keyboard and mouse stay with one computer. None of the six here is one, because the guide ranks products that share keyboard and mouse as well. If you already own two keyboards, a video only box is cheaper still, and it avoids the USB hub you may not need."
+      "a": "A KVM shares a monitor, keyboard and mouse between computers. A USB switch shares keyboards, mice and drives and leaves video alone, so it is a different purchase. If you have one monitor and two computers, you need a KVM, which is every pick on this page."
     },
     {
       "q": "Can I get 4K at 60Hz under $50?",
@@ -721,11 +722,15 @@
     },
     {
       "q": "What does the warranty cover?",
-      "a": "Hardware only. BENFEI states 18 months, and the other five state less. A passive switch has no firmware window, so the practical protection is the return window and a receipt."
+      "a": "Hardware only. PVBCTCSID states one year and the others state little. A passive switch has no firmware window, so the practical protection is the return window and a receipt."
     },
     {
       "q": "Which one would I buy first?",
-      "a": "For one screen and two computers, GREATHTEK, because it names EDID and ships a remote. For a Type-C hub, UGREEN's HDMI box. For DisplayPort, CMSTEDCD. If every computer has its own screen, BENFEI's selector at the lowest cost. None of them promises firmware updates, so keep the receipt."
+      "a": "For one screen and two computers, GREATHTEK, because it names EDID and ships a remote. For two screens, cenmate, with its bundled cables. For DisplayPort, CMSTEDCD. For a drive on the hub, PVBCTCSID. None of them states a firmware window."
+    },
+    {
+      "q": "Why not rank the USB switches here?",
+      "a": "A USB switch shares keyboards, mice and drives and carries no video, so it cannot do the job a buyer with one monitor and two computers has in mind. They sell at the same cap under the same KVM keyword, which is why the criteria name them. If every computer already has its own screen, a USB switch such as the ones in our peripheral sharing guide is the cheaper and cleaner purchase."
     }
   ],
   "relatedGuides": [

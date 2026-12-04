@@ -141,6 +141,14 @@ const NOT_A_PRODUCT = [
   // run that no receiver, speaker or projector has; "kvm extender" names a
   // product class we do not rank.
   "kvm extender", "extender over cat",
+  // Third pass, wave 2 follow-up. A fresh search on an exhausted AV receiver
+  // pool returned HDMI plumbing that the earlier phrases could not reach,
+  // because the titles interpolate the version: "HDMI 2.1 Switch" is not
+  // "hdmi switch". Same shape as the UPS battery that defeated "replacement
+  // battery for". TESTED AND REJECTED: "hdmi splitter" (four real USB-C docks
+  // advertise an HDMI splitter function), "hdmi cable" (31 real KVM switches
+  // ship cables) and "in 1 out" (20 real KVMs describe their ports that way).
+  "audio extractor", "hdmi 2.1 switch", "splitter 1 in 2 out", "hdmi 2.1 cable",
   // Bluetooth dongles returned by receiver searches. A real receiver says
   // "with Bluetooth"; these say they are the Bluetooth part.
   "bluetooth receiver for", "bluetooth adapter for", "rca to bluetooth",

@@ -189,7 +189,7 @@
           "value": "5120 x 1440 above 100Hz not guaranteed"
         }
       ],
-      "description": "BINZET is the HDMI answer to the DisplayPort boxes, and it is the only HDMI unit in this lineup that reaches beyond 60Hz. It prints 4K at 165Hz with full 4:4:4 colour, which needs an HDMI 2.1 output on the computer, an HDMI 2.1 cable and a monitor to match. Without all three it runs at 60Hz like its cheaper rivals.\n\nIt also names an adaptive EDID in its title, which makes it the better pick when a laptop is one of your two machines. BINZET is blunt about the delay when switching, three to five seconds, and about two limits: a 5120 by 1440 ultrawide above 100Hz is not guaranteed, and Samsung DeX is unsupported. An infrared remote supplements the front button, though it needs line of sight.\n\nOnly one high speed port is named on the USB 3.0 hub, so a keyboard, mouse and webcam may not all get 5Gbps. It needs no external power, which suits a tidy desk. If you have an HDMI 2.0 monitor, the Jancane below does the same job for less, and this one is wasted.",
+      "description": "BINZET is the HDMI answer to the DisplayPort boxes, and it is the only HDMI unit in this lineup that reaches beyond 60Hz. It prints 4K at 165Hz with full 4:4:4 colour, which needs an HDMI 2.1 output on the computer, an HDMI 2.1 cable and a monitor to match. Without all three it runs at 60Hz like its cheaper rivals.\n\nIt also names an adaptive EDID in its title, which makes it the better pick if either machine is a laptop. BINZET is blunt about the delay when switching, three to five seconds, and about two limits: a 5120 by 1440 ultrawide above 100Hz is not guaranteed, and Samsung DeX is unsupported. An infrared remote supplements the front button, though it needs line of sight.\n\nOnly one high speed port is named on the USB 3.0 hub, so a keyboard, mouse and webcam may not all get 5Gbps. It needs no external power, which suits a tidy desk. If you have an HDMI 2.0 monitor, the Jancane below does the same job for less, and this one is wasted.",
       "bestFor": "An HDMI 2.1 monitor above 60Hz shared between a tower and a laptop that needs a stable layout.",
       "pros": [
         "Reaches 4K at 165Hz on HDMI 2.1, which no other HDMI pick here can",
@@ -257,7 +257,7 @@
       "description": "Jancane is the plain HDMI 2.0 choice for a desk that wants 4K at 60Hz and nothing else. It is the only HDMI box here that ships its video cables, two 1.2 metre HDMI leads and two 1.2 metre USB 2.0 leads, so you can plug it in the day it arrives. For the cap, that is a real advantage over boxes that leave you to shop for cables.\n\nVideo is 4K at 60Hz with a fallback to 4K at 30Hz, and 1080p is also stated. The USB side is 2.0, so a keyboard, mouse and printer are fine and a drive or a 4K webcam will feel slow. A single button with a green or blue LED switches the computer, and no external power is needed.\n\nThe brand states lifetime technical support, which is a promise of help and not a firmware window. It has no remote or controller, so the box must sit where your hand can reach it. If you have a DisplayPort monitor, the Aoyvsktv suits you better, and if you need a Type-C hub the sibling UGREEN does.",
       "bestFor": "A compact HDMI desk where a keyboard, mouse and printer are the only shared devices.",
       "pros": [
-        "Two HDMI and two USB cables are included, so day one costs nothing extra",
+        "Two HDMI and two USB cables ship in the carton, so the first evening is free of shopping",
         "A single button with a colour LED makes the active computer obvious",
         "No external power is required, so there is one less adapter to find",
         "4K at 60Hz is stated with 4K at 30Hz as an honest fallback"
@@ -384,7 +384,7 @@
           "value": "5.16 x 2.13 x 0.65 inches"
         }
       ],
-      "description": "upxuntek is the budget route to four computers on one monitor, and it ships four combined HDMI and USB cables, which is the part that usually costs the most. For a bench with a tower, a laptop, a mini PC and a console, that is a clear saving. The box is aluminium alloy, small at 5.16 inches long and light at 0.25 pounds.\n\nVideo is HDMI at 4K and 60Hz, and the USB hub is the older USB 2.0 generation, so peripherals work and drives are slow. Front panel buttons and a wired remote switch between the four ports. No battery comes with the remote, which suits a wired design but is worth knowing.\n\nNothing is said about EDID, so layouts may shift when you hop between machines. It is the only four computer box under the cap here, and for two computers it is overkill. If you only have two machines, the Jancane costs less and the Aoyvsktv has a faster hub. Choose this one when the machine count is the problem, and keep the four cables labelled so a swap during troubleshooting does not scramble the order.",
+      "description": "upxuntek is the budget route to four computers on one monitor, and it ships four combined HDMI and USB cables, which is the part that usually costs the most. For a bench with a tower, a laptop, a mini PC and a console, that is a clear saving. The box is aluminium alloy, small at 5.16 inches long and light at 0.25 pounds.\n\nVideo is HDMI at 4K and 60Hz, and the USB hub is the older USB 2.0 generation, so peripherals work and drives are slow. Four ports are selected from the front panel or a wired remote. No battery comes with the remote, which suits a wired design but is worth knowing.\n\nNothing is said about EDID, so layouts may shift when you hop between machines. It is the only four computer box under the cap here, and for two computers it is overkill. If you only have two machines, the Jancane costs less and the Aoyvsktv has a faster hub. Choose this one when the machine count is the problem, and keep the four cables labelled so a swap during troubleshooting does not scramble the order.",
       "bestFor": "A bench with four machines sharing one 4K monitor, a keyboard and a mouse.",
       "pros": [
         "Four combined HDMI and USB cables are included for a four machine bench",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "EDID and layout memory",
-      "explanation": "Only BINZET names an adaptive EDID among these six, and the rest are silent. At this cap, silence should be read as absent, which means a laptop may rearrange windows after each switch. A desktop pair with a fixed layout will not notice. If a laptop is one of your two machines, put BINZET at the top of the list. The cost is a few seconds of delay on each switch, which BINZET itself calls normal, and a hub that names only one high speed port."
+      "explanation": "Only BINZET names an adaptive EDID among these six, and the rest are silent. At this cap, silence should be read as absent, which means a laptop may rearrange windows after each switch. Two desktops that keep fixed layouts will see nothing. With a laptop in the pair, put BINZET at the top of the list. The cost is a few seconds of delay on each switch, which BINZET itself calls normal, and a hub that names only one high speed port."
     }
   ],
   "howWeEvaluated": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the symptom to the cause",
-      "intro": "A slow or flickering 4K picture usually points to one of four causes, and each has a pick that avoids it.",
+      "intro": "A slow or flickering 4K picture usually points to one of four causes, and a different pick answers each of them.",
       "table": {
         "headers": [
           "What you notice",

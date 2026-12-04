@@ -134,7 +134,7 @@
       ],
       "cons": [
         "No power cable or adapter is included, so hungry drives may drop out",
-        "EDID emulation and hotkeys are both stated as unsupported",
+        "No EDID emulation and no hotkeys, going by the brand's own notes",
         "HDMI only, so a DisplayPort monitor needs a different box"
       ],
       "rank": 2,
@@ -200,7 +200,7 @@
       "cons": [
         "DisplayPort cables and the power adapter are both left out of the carton",
         "Switching does not work in sleep mode, so a sleeping machine strands the hub",
-        "EDID emulation and hotkeys are both stated as unsupported"
+        "No EDID emulation and no hotkeys, going by the brand's own notes"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0GTPW6ZMN?tag=electroguides-20",
@@ -499,7 +499,7 @@
     },
     {
       "subheading": "Match the symptom to the cause",
-      "intro": "Most peripheral complaints trace to power, generation or switching during a transfer, and each has a pick that avoids it.",
+      "intro": "Most peripheral complaints trace to power, generation or switching during a transfer, and the rows below name the box that avoids each.",
       "table": {
         "headers": [
           "What you notice",

@@ -189,7 +189,7 @@
           "value": "2.3 x 1.7 x 1.7 inches"
         }
       ],
-      "description": "SONOFF's PR2 gives you the one pet tool a PIR sensor can really use: an adjustable head that rotates 360 degrees. Aim it up and away from the floor and the animal drops out of the field, which is the mounting trick that does more than any badge. The detection interval is adjustable from 5 to 60 seconds, so short settings suit a hallway and long ones suit a bedroom.\n\nIt carries a light sensor with calibration and exportable history, so a lamp can come on only when a room is occupied and dark. Mounting is magnetic, adhesive or standalone, and an optional downlight accessory allows a ceiling position, which is the best place to keep a cat below the field. It needs a Zigbee hub and works with Home Assistant, Alexa and SmartThings.\n\nNo pet claim is made, so the protection is geometry and nothing else. That is the fair reading at this cap, and the adjustable head makes it the better of the two SONOFF PIR picks for a pet owner. Choose it for a small cat and a ceiling mount, and skip it if a large dog roams at head height.",
+      "description": "SONOFF's PR2 gives you the one pet tool a PIR sensor can really use: an adjustable head that rotates 360 degrees. Aim it up and away from the floor and the animal drops out of the field, which is the mounting trick that does more than any badge. The detection interval is adjustable from 5 to 60 seconds, so short settings suit a hallway and long ones suit a bedroom.\n\nIt carries a light sensor with calibration and exportable history, so a lamp can come on only when a room is occupied and dark. Mounting is magnetic, adhesive or standalone, and an optional downlight accessory allows a ceiling position, which is the best place to keep a cat below the field. A Zigbee hub is required, and Home Assistant, Alexa and SmartThings are all listed.\n\nNo pet claim is made, so the protection is geometry and nothing else. That is the fair reading at this cap, and the adjustable head makes it the better of the two SONOFF PIR picks for a pet owner. Choose it for a small cat and a ceiling mount, and skip it if a large dog roams at head height.",
       "bestFor": "A bedroom or hallway where the sensor can be aimed above a cat and a lamp should respond to lux.",
       "pros": [
         "A 360 degree adjustable head lets you aim above the floor, where pets are",
@@ -503,7 +503,7 @@
     },
     {
       "subheading": "Match the false alert to the cause",
-      "intro": "Pet false alerts trace to height, weight or technology, and each has a pick that sidesteps it.",
+      "intro": "Pet false alerts trace to height, weight or technology, and a specific sensor in the lineup answers each.",
       "table": {
         "headers": [
           "What you notice",

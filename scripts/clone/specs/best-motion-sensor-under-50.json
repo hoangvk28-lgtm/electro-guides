@@ -319,7 +319,7 @@
           "value": "0.06 pounds"
         }
       ],
-      "description": "Shelly is the PIR sensor that does not make you choose a protocol, because it speaks both Zigbee and Bluetooth. That means a household can start with a Bluetooth gateway and move to a Zigbee hub later without replacing the sensor. A three year warranty and professional support are stated, a hardware promise only.\n\nIt carries a light sensor and AES encryption, and it pairs with Shelly switches and bulbs in the app, with scenes for hallways, entryways and garage reminders. What it leaves out is the detection range, the angle and the battery life, so you cannot plan a room or a maintenance schedule.\n\nIt is a plain PIR sensor, so a still person is reported as gone, and the timeout lives in the app. At 0.06 pounds it hides on a frame. Its flexibility is real, and its silence on the figures that matter keeps it in the middle of the table. A Shelly household should buy it, and anyone else should prefer the Tapo.",
+      "description": "Shelly is the PIR sensor that does not make you choose a protocol, because it speaks both Zigbee and Bluetooth. That means a household can start with a Bluetooth gateway and move to a Zigbee hub later without replacing the sensor. The maker states a three year warranty and professional help, and both concern the hardware.\n\nIt carries a light sensor and AES encryption, and it pairs with Shelly switches and bulbs in the app, with scenes for hallways, entryways and garage reminders. What it leaves out is the detection range, the angle and the battery life, so you cannot plan a room or a maintenance schedule.\n\nIt is a plain PIR sensor, so a still person is reported as gone, and the timeout lives in the app. At 0.06 pounds it hides on a frame. Its flexibility is real, and its silence on the figures that matter keeps it in the middle of the table. A Shelly household should buy it, and anyone else should prefer the Tapo.",
       "bestFor": "A Shelly household that wants hallway and entry scenes without committing to one protocol.",
       "pros": [
         "Speaks Zigbee and Bluetooth, so the protocol decision can wait",
@@ -454,7 +454,7 @@
     },
     {
       "title": "Pet and battery claims checked for substance",
-      "description": "We separated claims with a figure from claims with a label. Ring's 50 lb setting and Tapo's 100 detections a day are figures, and the rest of the pet and battery lines are silence. A figure beat a label, and a missing battery number counted against a sensor."
+      "description": "Claims carrying a figure were kept apart from claims carrying only a label. Ring's 50 lb setting and Tapo's 100 detections a day are figures, and the rest of the pet and battery lines are silence. A figure beat a label, and a missing battery number counted against a sensor."
     },
     {
       "title": "What the technology audit changed",
@@ -701,7 +701,7 @@
   "faq": [
     {
       "q": "Is radar worth it under $50?",
-      "a": "Only if lights going out on a still person is your problem. Every pick here is PIR, which loses a person sitting still. Radar sensors such as SwitchBot's mmWave sit in the cheaper guides and hold a still person at the cost of power and false triggers. A fan in the field is the usual false trigger."
+      "a": "Only when lights going out on someone sitting still is the complaint you have. Every pick here is PIR, which loses a person sitting still. Radar sensors such as SwitchBot's mmWave sit in the cheaper guides and hold a still person at the cost of power and false triggers. A fan in the field is the usual false trigger."
     },
     {
       "q": "Do I need a hub?",

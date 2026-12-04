@@ -384,7 +384,7 @@
           "value": "120 degree adjustable mount, adhesive backing"
         }
       ],
-      "description": "GoveeLife is on this list as the honest contrast: it states about four months of battery, a figure in months and not years, and it explains why. A Bluetooth sensor that talks to a gateway keeps more of its radio awake than a Zigbee one, which is why Bluetooth and WiFi sensors quote months. If you buy it expecting a year, you will be disappointed within a season.\n\nThe maker prints the detection facts a buyer needs, a range of 16 to 19 feet and a sensing angle of plus or minus 60 degrees, and an adjustable trigger interval of 60 to 180 seconds that cuts false triggers and saves cell. The minimum interval is 60 seconds, so it is a slow sensor and suits a bedroom more than a hallway.\n\nIt needs at least one Govee Home WiFi product as a gateway and cannot connect to Alexa or Google Assistant, both stated plainly. Up to ten sensors can share one account. It is the pick for a Govee household that does not mind changing a battery three times a year, and it makes the case for Zigbee on every other page.",
+      "description": "GoveeLife is on this list as the honest contrast: it states about four months of battery, a figure in months and not years, and it explains why. A Bluetooth sensor that talks to a gateway keeps more of its radio awake than a Zigbee one, which is why Bluetooth and WiFi sensors quote months. If you buy it expecting a year, you will be disappointed within a season.\n\nThe maker prints the detection facts a buyer needs, a range of 16 to 19 feet and a sensing angle of plus or minus 60 degrees, and an adjustable trigger interval of 60 to 180 seconds that cuts false triggers and saves cell. The minimum interval is 60 seconds, so it is a slow sensor and suits a bedroom more than a hallway.\n\nIt needs at least one Govee Home WiFi product as a gateway and cannot connect to Alexa or Google Assistant, both stated plainly. Up to ten sensors can share one account. It suits a Govee household that does not mind changing a battery three times a year, and it makes the case for Zigbee on every other page.",
       "bestFor": "A Govee household that wants motion control of Govee devices and accepts about four months per battery.",
       "pros": [
         "States its runtime honestly in months, so no year long surprise follows",
@@ -499,7 +499,7 @@
           ]
         ]
       },
-      "note": "GoveeLife is the pick for a Govee household that accepts about four months per battery."
+      "note": "GoveeLife suits a Govee household that accepts about four months per battery."
     },
     {
       "subheading": "Match the dead sensor to the cause",

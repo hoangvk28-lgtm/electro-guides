@@ -124,7 +124,7 @@
           "value": "One-year warranty stated"
         }
       ],
-      "description": "PVBCTCSID is the pick when you want the 60Hz picture and a switch you can reach without leaning behind the monitor. PVBCTCSID asks for HDMI cables of 5 metres or less, which is the sort of specific condition that explains why a 4K signal collapses on a long run. It does not say what happens beyond that length, but the fallback in this class is 30Hz.\n\nA 12V power supply is included, and four USB 3.0 ports at 5Gbps share a keyboard, mouse, webcam and a drive. The wired external button means the box can sit under the desk while the control stays within reach, and no auto-switching exists to surprise you. The brand states a one-year warranty, which is a hardware promise only.\n\nHDMI cables are not listed among the contents, so three must be bought, and that purchase is the true price of 60Hz. There is no EDID statement either, so a laptop that rearranges windows may do so here. It ranks just under the Closs because the Closs includes the HDMI cables, and above the UGREEN because of the adapter and the faster hub.",
+      "description": "PVBCTCSID is the pick when you want the 60Hz picture and a switch you can reach without leaning behind the monitor. PVBCTCSID asks for HDMI cables of 5 metres or less, which is the sort of specific condition that explains why a 4K signal collapses on a long run. It does not say what happens beyond that length, but the fallback in this class is 30Hz.\n\nA 12V power supply is included, and four USB 3.0 ports at 5Gbps carry the input devices, a webcam and a drive. The wired external button means the box can sit under the desk while the control stays within reach, and no auto-switching exists to surprise you. The brand states a one-year warranty, which is a hardware promise only.\n\nHDMI cables are not listed among the contents, so three must be bought, and that purchase is the true price of 60Hz. There is no EDID statement either, so a laptop that rearranges windows may do so here. It ranks just under the Closs because the Closs includes the HDMI cables, and above the UGREEN because of the adapter and the faster hub.",
       "bestFor": "A 4K desk where the box hides under the monitor and a button stays on the surface.",
       "pros": [
         "A wired external button keeps the switch reachable without line of sight",
@@ -189,7 +189,7 @@
           "value": "One monitor only, no docking station"
         }
       ],
-      "description": "UGREEN lists the 30Hz fallback in so many words, and that makes it the clearest teacher of the 60Hz question under the cap. UGREEN says 4K at 60Hz, then also 4K at 30Hz, then 1440p at 120Hz, which tells you what the box does when the link cannot hold the top mode. It also states that the HDMI cable must be 5 metres or less for the 60Hz mode.\n\nTwo HDMI cables and two USB cables ship in the carton, so a first setup is quick. The hub is described at USB 2.0 class, so it suits a keyboard, mouse and printer and not a drive or a high resolution webcam. A desktop controller and a button switch the computers, and the brand states that EDID emulation and hotkeys are not supported.\n\nIt will not work through a docking station and supports one monitor only, both stated plainly. UGREEN also asks you to keep input and output resolutions consistent, which is the usual cure for a flicker. It ranks third because the hub is slow, but it is the box to buy if you want the clearest documentation and the 1440p at 120Hz option for a gaming monitor.",
+      "description": "UGREEN lists the 30Hz fallback in so many words, and that makes it the clearest teacher of the 60Hz question under the cap. UGREEN says 4K at 60Hz, then also 4K at 30Hz, then 1440p at 120Hz, which tells you what the box does when the link cannot hold the top mode. It also states that the HDMI cable must be 5 metres or less for the 60Hz mode.\n\nTwo HDMI cables and two USB cables ship in the carton, so a first setup is quick. The hub is described at USB 2.0 class, so it suits a keyboard, mouse and printer and not a drive or a high resolution webcam. A desktop controller and a button switch the computers, and the brand rules out both EDID emulation and hotkey switching.\n\nIt will not work through a docking station and supports one monitor only, both stated plainly. UGREEN also asks you to keep input and output resolutions consistent, which is the usual cure for a flicker. It ranks third because the hub is slow, but it is the box to buy if you want the clearest documentation and the 1440p at 120Hz option for a gaming monitor.",
       "bestFor": "Two desktops where a 1440p gaming monitor and a 4K office monitor might both be used with the same switch.",
       "pros": [
         "Documents 4K at 60Hz, 4K at 30Hz and 1440p at 120Hz, so limits are known",
@@ -199,7 +199,7 @@
       ],
       "cons": [
         "USB 2.0 class hub is too slow for external drives and webcams",
-        "EDID emulation and hotkeys are both stated as unsupported here",
+        "Neither EDID emulation nor hotkeys are offered, by the brand's own statement",
         "Cannot be used with a docking station, and drives one monitor only"
       ],
       "rank": 3,
@@ -265,7 +265,7 @@
       "cons": [
         "No USB-C or HDMI cables ship, so three cables are an extra cost",
         "USB-C docking stations are unsupported, so only a hub can add ports",
-        "EDID emulation and hotkeys are both stated as not supported"
+        "The maker lists no EDID emulation and no hotkey switching at all"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0FR7X2XFC?tag=electroguides-20",
@@ -319,7 +319,7 @@
           "value": "Not listed"
         }
       ],
-      "description": "Rantecks gives you an infrared remote at the cap, which is unusual and handy if the box lives on a shelf. It names HDMI 2.0 with HDCP 2.2, so 4K at 60Hz is the ceiling and protected streams still play. Rantecks says nothing about a fallback, so you must test whether your cables hold 60Hz.\n\nFour USB 2.0 ports handle a keyboard, mouse and printer, and LEDs show the active computer. No drivers are needed. The contents are not listed, so plan to buy every cable and keep the receipt.\n\nInfrared needs line of sight, so a box tucked behind a metal stand will ignore the remote. With no stated cable limit and no fallback documentation, it is harder to diagnose when the picture drops to 30Hz. It sits fifth because the Closs and PVBCTCSID give you more information and a faster hub. Pick it when a remote from the sofa matters more than a hub you rarely use.",
+      "description": "Rantecks gives you an infrared remote at the cap, which is unusual and handy if the box lives on a shelf. It names HDMI 2.0 with HDCP 2.2, so 4K at 60Hz is the ceiling and protected streams still play. Rantecks says nothing about a fallback, so you must test whether your cables hold 60Hz.\n\nFour USB 2.0 ports handle a keyboard, mouse and printer, and LEDs show the active computer. No drivers are needed. The contents are not listed, so plan to buy every cable and keep the receipt.\n\nAn infrared remote only works when its receiver can see you, so a box behind a metal stand may ignore it. With no stated cable limit and no fallback documentation, it is harder to diagnose when the picture drops to 30Hz. It sits fifth because the Closs and PVBCTCSID give you more information and a faster hub. Pick it when a remote from the sofa matters more than a hub you rarely use.",
       "bestFor": "A shelf mounted box shared by a console and a laptop and switched from the sofa.",
       "pros": [
         "An infrared remote lets you switch without touching the box",
@@ -385,7 +385,7 @@
         }
       ],
       "description": "BMKZAYR is here because it sits at the bottom of the band and still states the number that matters: 4K at 60Hz, with 1080p at 120Hz as a lower mode. BMKZAYR also gives a warning that is worth more than the figure. Conversion cables and adapters may cause flickering or intermittent disconnects, so each computer and the monitor needs a real HDMI port of its own.\n\nFour USB 2.0 ports with hot swap handle a keyboard, mouse and printer. A front button switches the computer and the LEDs show which one is active. The contents are not listed, which means all leads are likely extra.\n\nThe hub is the older generation, so a drive or a webcam will feel slow. There is no remote, controller or EDID statement, so you press a button each time and a laptop may redraw windows. It ranks last because it gives the least information and the slowest hub, yet it is still a legitimate way to get 4K at 60Hz at the lowest outlay. Pick it for a second unit on a spare desk.",
-      "bestFor": "A spare room desk where a keyboard, mouse and printer are the only shared devices.",
+      "bestFor": "A guest room desk that shares nothing heavier than a keyboard, mouse and printer.",
       "pros": [
         "Reaches 4K at 60Hz at the lowest price tier in this lineup",
         "Hot swap lets you move a mouse or printer without rebooting",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "EDID and layout memory",
-      "explanation": "None of the six names EDID emulation, and UGREEN and MLEEDA state it is unsupported. At this cap, treat silence as absence. A desktop with a fixed layout will not notice, but a laptop may rearrange windows on every switch. If layout memory matters, the sibling guide's Hearvo and GREATHTEK are the picks to look at, and they sit above this cap."
+      "explanation": "None of the six names EDID emulation, and UGREEN and MLEEDA state it is unsupported. At this cap, treat silence as absence. A fixed desktop layout rarely suffers, though a laptop may redraw its windows each time you switch. If layout memory matters, the sibling guide's Hearvo and GREATHTEK are the picks to look at, and they sit above this cap."
     },
     {
       "criterion": "What the cap leaves out",
@@ -450,7 +450,7 @@
     },
     {
       "title": "Carton contents counted",
-      "description": "We counted the cables and adapters each box ships. Closs and UGREEN ship HDMI leads, PVBCTCSID ships a 12V adapter, and Rantecks and BMKZAYR list nothing. That count moved Closs up and Rantecks down, and it explains why a box with a slower hub can still beat one with a faster hub and an empty carton."
+      "description": "Cables and power adapters were tallied per box, because the 60Hz chain needs three video leads. Closs and UGREEN ship HDMI leads, PVBCTCSID ships a 12V adapter, and Rantecks and BMKZAYR list nothing. That count moved Closs up and Rantecks down, and it explains why a box with a slower hub can still beat one with a faster hub and an empty carton."
     },
     {
       "title": "What decided the order here",
@@ -499,7 +499,7 @@
     },
     {
       "subheading": "Match the symptom to the cause",
-      "intro": "A sluggish 4K picture under the cap is nearly always a cable, an input or a mismatch, and each has a pick that avoids it.",
+      "intro": "A sluggish 4K picture under the cap is nearly always a cable, an input or a mismatch, and the cards below pair every cause with the box that dodges it.",
       "table": {
         "headers": [
           "What you notice",
@@ -632,7 +632,7 @@
     {
       "spec": "Hot swap",
       "meaning": "BMKZAYR lets you connect a mouse or printer without rebooting, which is handy when you move devices between computers.",
-      "watchFor": "A drive pulled without ejecting, which can corrupt files whatever the hub allows."
+      "watchFor": "Unplugging a drive without ejecting it, which risks corrupted files on any hub."
     }
   ],
   "maintenance": [
@@ -677,7 +677,7 @@
     },
     {
       "q": "Will these keep my window layout?",
-      "a": "Probably not reliably. None of the six names EDID emulation, and UGREEN and MLEEDA state it is unsupported. A desktop with a fixed layout will not notice. A laptop may rearrange windows on every switch, and for that the Hearvo and GREATHTEK in the sibling guide are the safer buys."
+      "a": "Probably not reliably. None of the six names EDID emulation, and UGREEN and MLEEDA state it is unsupported. A pair of desktops with fixed layouts will see little change. A laptop may rearrange windows on every switch, and for that the Hearvo and GREATHTEK in the sibling guide are the safer buys."
     },
     {
       "q": "Can I use these with USB-C laptops?",
@@ -685,7 +685,7 @@
     },
     {
       "q": "What does the warranty cover?",
-      "a": "Hardware only. PVBCTCSID states one year, Closs states twelve months of after-sales service, and MLEEDA states twelve months. None of the six names a firmware support window, so a future computer that changes its handshake may stop working with it. Keep the receipt and test every port in the first fortnight."
+      "a": "Hardware only. PVBCTCSID states one year, Closs states twelve months of after-sales service, and MLEEDA states twelve months. No maker lists a firmware support window, so a future computer that changes its handshake may stop working with it. Hold on to the receipt, and try each USB port within the first two weeks."
     },
     {
       "q": "Which one would I buy first under this cap?",

@@ -60,7 +60,7 @@
         }
       ],
       "description": "UGREEN is the dual monitor box that makes the most sense under this cap, because it ships everything a dual desk needs: four HDMI cables, two USB cables, a power adapter and a desktop controller. For a pair of monitors the cable bill is the part that usually breaks a budget, and here it is already paid. The brand states in plain words that EDID emulation is not supported, so you know before buying what it will not do.\n\nVideo is 4K at 60Hz on each output with HDR10+, and the two monitors always follow one computer at a time. A hub of four USB 3.0 ports, three Type-A and one Type-C, shares a keyboard, mouse and webcam. Each computer needs two HDMI outputs and one USB-A port, and a laptop with a single video port cannot drive it.\n\nIt is HDMI only, so a DisplayPort desk should look at the JCYMELE. A laptop with only USB-C needs the OTG adapter route that UGREEN describes. Against the cheaper single monitor boxes below, you are paying for the second video path and the bundled cables, and for two screens that is a fair price.",
-      "bestFor": "A work laptop and a personal tower, each with two HDMI outputs, sharing two 4K monitors.",
+      "bestFor": "A laptop and a tower with two HDMI outputs apiece, feeding a pair of 4K office monitors.",
       "pros": [
         "Four HDMI cables, two USB cables, an adapter and a controller ship",
         "States its limits plainly, including no EDID emulation and no hotkeys",
@@ -125,7 +125,7 @@
         }
       ],
       "description": "JCYMELE is the dual monitor box for DisplayPort desks, and it is the one that reaches a high refresh on two screens. The maker pairs 4K at 144Hz with 8K at 60Hz as alternatives and adds that the real result depends on your graphics card, monitors and DisplayPort cables. That honesty matters, because a dual box rarely sustains the top figure on both outputs at once.\n\nIt asks each computer to supply two DisplayPort outputs and one USB-A connection, and it explains that DP A and DP B must be connected to the same computer to enable dual switching. Adapter cables are discouraged, which tells you the box fails quietly when fed through converters. A 12V adapter ships, and four USB 3.0 ports share peripherals at 5Gbps.\n\nDisplayPort cables are not included, and four decent ones are the largest extra cost. Hotkeys are not supported, and a wired controller with an extension cable lets the box hide. No statement covers EDID, so test layout behaviour inside the return window. Against UGREEN you gain refresh rate and give up the all in one carton.",
-      "bestFor": "Two DisplayPort monitors at high refresh on a pair of gaming or workstation computers.",
+      "bestFor": "A pair of high refresh DisplayPort monitors driven by two gaming or workstation machines.",
       "pros": [
         "4K at 144Hz on DisplayPort suits gaming monitors that HDMI 2.0 would cap",
         "A 12V adapter ships, so the USB hub stays steady with a drive attached",
@@ -189,8 +189,8 @@
           "value": "Extended and mirror"
         }
       ],
-      "description": "CMSTEDCD solves a problem that most dual monitor buyers discover too late: a computer with one HDMI output and one DisplayPort output driving two monitors. Instead of forcing both screens onto a single connector type, this box takes one HDMI and one DisplayPort per computer and sends them to a matching monitor pair. If your desk already has that mixed arrangement, nothing else under the cap avoids an adapter.\n\nVideo is capped at 4K at 60Hz, and HDMI to DisplayPort adapters in either direction are explicitly unsupported. The brand says the 12V adapter must be used for stable transmission, and it ships in the box. Four USB 3.0 ports at 5Gbps share a keyboard, mouse, webcam and a drive.\n\nSwitching is by front buttons or a wired controller, and hotkeys are not supported. A twelve month after-sales service is stated, a hardware promise only. Nothing is said about EDID, so layouts may reshuffle. If both your monitors use the same connector, the UGREEN is simpler and ships cables, and this one earns its place only on a mixed desk.",
-      "bestFor": "A desk where each computer has one HDMI and one DisplayPort output feeding two monitors.",
+      "description": "CMSTEDCD solves a problem that most dual monitor buyers discover too late: a computer with one HDMI output and one DisplayPort output driving two monitors. Instead of forcing both screens onto a single connector type, this box takes one HDMI and one DisplayPort per computer and sends them to a matching monitor pair. If your desk already has that mixed arrangement, nothing else under the cap avoids an adapter.\n\nVideo is capped at 4K at 60Hz, and HDMI to DisplayPort adapters in either direction are explicitly unsupported. The brand says the 12V adapter must be used for stable transmission, and it ships in the box. The hub of four USB 3.0 ports runs at 5Gbps, enough for input devices plus a drive.\n\nSwitching is by front buttons or a wired controller, and hotkeys are not supported. A twelve month after-sales service is stated, a hardware promise only. Nothing is said about EDID, so layouts may reshuffle. If both your monitors use the same connector, the UGREEN is simpler and ships cables, and this one earns its place only on a mixed desk.",
+      "bestFor": "A mixed connector desk, one HDMI and one DisplayPort per computer, driving two screens.",
       "pros": [
         "Takes one HDMI and one DisplayPort per computer, so no adapter is needed",
         "Four USB 3.0 ports at 5Gbps cover a keyboard, webcam and a drive",
@@ -319,11 +319,11 @@
           "value": "Not listed"
         }
       ],
-      "description": "BENFEI is the unusual one, because it clamps to the edge of a monitor or a desk with an adjustable screw and a rubber cover. For a desk with no room behind the monitor, that clamp is a practical answer, and it keeps the switch within reach without a wired remote. The clamp opens from 0.19 to 1.41 inches, which suits most monitor bezels and desk edges.\n\nVideo is HDMI 2.1 with a stated 8K at 60Hz and 4K at 240Hz, plus CEC and HDR, and each of those needs HDMI 2.1 cables and a matching monitor. Four USB 3.0 ports at 5Gbps share peripherals, and older USB 2.0 devices work too. The brand states an eighteen month warranty, a hardware promise only.\n\nThe contents of the carton are not listed, so plan to buy every cable. How you switch is not described beyond a button on the unit, and EDID is not mentioned. It is a single monitor box, so the second video path of the dual boxes above is not here. It suits a compact desk better than any of them, and the clamp is why.",
+      "description": "BENFEI is the unusual one, because it clamps to the edge of a monitor or a desk with an adjustable screw and a rubber cover. For a desk with no room behind the monitor, that clamp is a practical answer, and it keeps the switch within reach without a wired remote. The clamp opens from 0.19 to 1.41 inches, which suits most monitor bezels and desk edges.\n\nVideo is HDMI 2.1 with stated ceilings of 8K, 60Hz and 4K, 240Hz, plus CEC and HDR, and each of those needs HDMI 2.1 cables and a matching monitor. Four USB 3.0 ports at 5Gbps share peripherals, and older USB 2.0 devices work too. BENFEI backs it with an eighteen month warranty, a hardware promise.\n\nThe contents of the carton are not listed, so plan to buy every cable. How you switch is not described beyond a button on the unit, and EDID is not mentioned. It is a single monitor box, so the second video path of the dual boxes above is not here. It suits a compact desk better than any of them, and the clamp is why.",
       "bestFor": "A compact desk with no space behind the monitor, shared between two computers.",
       "pros": [
         "A clamp for 0.19 to 1.41 inch edges keeps the switch within reach",
-        "HDMI 2.1 with 8K at 60Hz and 4K at 240Hz leaves headroom for upgrades",
+        "HDMI 2.1 with 8K 60Hz and 4K 240Hz ceilings leaves headroom for upgrades",
         "Four USB 3.0 ports at 5Gbps carry a drive and a webcam together",
         "An eighteen month warranty is stated by the maker, a hardware promise"
       ],
@@ -424,7 +424,7 @@
     },
     {
       "criterion": "EDID and layout memory",
-      "explanation": "GREATHTEK is the only pick that names adaptive EDID, and UGREEN states that emulation is not supported. The others are silent. On a dual box a missing handshake scrambles two screens, which is why GREATHTEK's single monitor strength is worth noting. If a laptop is one of your two machines and layout matters, that line outweighs a second screen. Windows that return to where you left them are worth more than a second monitor that rearranges them."
+      "explanation": "GREATHTEK is the only pick that names adaptive EDID, and UGREEN states that emulation is not supported. The others are silent. On a dual box a missing handshake scrambles two screens, which is why GREATHTEK's single monitor strength is worth noting. With a laptop in the pair and layout mattering, that line outweighs a second screen. Windows that return to where you left them are worth more than a second monitor that rearranges them."
     },
     {
       "criterion": "Build and mounting",
@@ -507,7 +507,7 @@
     },
     {
       "subheading": "Match the symptom to the cause",
-      "intro": "Dual monitor complaints trace to the outputs, the cables or the handshake, and each has a pick that avoids it.",
+      "intro": "Dual monitor complaints trace to the outputs, the cables or the handshake, and the table gives the cure for each.",
       "table": {
         "headers": [
           "What you notice",

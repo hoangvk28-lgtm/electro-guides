@@ -254,7 +254,7 @@
           "value": "Compact tower shape"
         }
       ],
-      "description": "CMSTEDCD solves a problem most people do not know they have: a computer with one HDMI output and one DisplayPort output driving two monitors. Instead of forcing both screens onto one connector type, the box accepts one HDMI and one DisplayPort per computer and sends them to a matching pair of monitors. If your desk already has that mixed arrangement, this is the only box in the lineup that avoids an adapter.\n\nVideo is capped at 4K at 60Hz, which is the honest figure for a mixed box, and CMSTEDCD warns that HDMI to DisplayPort and DisplayPort to HDMI adapters are not supported. The 12V adapter must be used, because the brand states the box needs external power for stable signal transmission. Four USB 3.0 ports at 5Gbps share a keyboard, mouse, webcam and a drive.\n\nSwitching is by the front buttons or the wired controller, and keyboard hotkeys are not supported. A twelve month after-sales service is stated, a hardware promise and not a firmware window. It names nothing about EDID, so layout memory is untested. The UGREEN is simpler for an all HDMI desk, and this one is the pick only when your connectors are mixed.",
+      "description": "CMSTEDCD solves a problem most people do not know they have: a computer with one HDMI output and one DisplayPort output driving two monitors. Instead of forcing both screens onto one connector type, the box accepts one HDMI and one DisplayPort per computer and sends them to a matching pair of monitors. If your desk already has that mixed arrangement, this is the only box in the lineup that avoids an adapter.\n\nVideo is capped at 4K at 60Hz, which is the honest figure for a mixed box, and CMSTEDCD warns that HDMI to DisplayPort and DisplayPort to HDMI adapters are not supported. The 12V adapter must be used, because the brand states the box needs external power for stable signal transmission. Its four USB 3.0 ports at 5Gbps take a keyboard, mouse, a webcam and a drive.\n\nSwitching is by the front buttons or the wired controller, and keyboard hotkeys are not supported. A twelve month after-sales service is stated, a hardware promise and not a firmware window. It names nothing about EDID, so layout memory is untested. The UGREEN is simpler for an all HDMI desk, and this one is the pick only when your connectors are mixed.",
       "bestFor": "A desk where each computer has one HDMI and one DisplayPort output feeding two monitors.",
       "pros": [
         "Takes one HDMI and one DisplayPort per computer, so no adapter is needed",
@@ -328,7 +328,7 @@
         "Supports mixed resolution monitors, so an older second screen still works"
       ],
       "cons": [
-        "EDID emulation and hotkeys are both stated as not supported",
+        "Brand notes rule out both EDID emulation and keyboard hotkey switching",
         "The power adapter is not included, so a 5V/2A charger is an extra",
         "Base M1 and M2 MacBooks cannot drive two external displays"
       ],

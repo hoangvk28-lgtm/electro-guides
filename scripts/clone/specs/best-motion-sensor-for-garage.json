@@ -503,7 +503,7 @@
     },
     {
       "subheading": "Match the failure to the cause",
-      "intro": "Garage sensor failures trace to cold, damp or range, and each has a pick that sidesteps it.",
+      "intro": "Garage sensor failures trace to cold, damp or range, and the rows below set a pick against each fault.",
       "table": {
         "headers": [
           "What you notice",

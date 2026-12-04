@@ -384,7 +384,7 @@
           "value": "120 degree adjustable mount, adhesive backing"
         }
       ],
-      "description": "GoveeLife is the honest short runtime on this page: about four months on a battery, stated plainly, with no pretence of years. It prints a 16 to 19 foot range and a plus or minus 60 degree angle, which is a full pair, and an adjustable trigger interval of 60 to 180 seconds. For a room you pass through slowly, that is plenty.\n\nIt needs at least one Govee Home WiFi product as a gateway and cannot connect to Alexa or Google Assistant, both stated plainly. Up to ten sensors share one account. A Bluetooth sensor at this cap is for someone who already owns Govee lights and wants them to respond to movement.\n\nThe four month battery means three changes a year, and a minimum interval of 60 seconds makes it slow for a hallway. Its price is the lowest tier here. It suits a Govee household, and it shows by contrast why a Zigbee sensor is better for everyone else.",
+      "description": "GoveeLife is the honest short runtime on this page: about four months on a battery, stated plainly, with no pretence of years. It prints a 16 to 19 foot range and a plus or minus 60 degree angle, which is a full pair, and an adjustable trigger interval of 60 to 180 seconds. For a room you pass through slowly, that is plenty.\n\nIt requires at least one Govee Home WiFi product as a gateway, and Alexa and Google Assistant are both ruled out by the maker. Up to ten sensors share one account. A Bluetooth sensor at this cap is for someone who already owns Govee lights and wants them to respond to movement.\n\nThe four month battery means three changes a year, and a minimum interval of 60 seconds makes it slow for a hallway. Its price is the lowest tier here. It suits a Govee household, and it shows by contrast why a Zigbee sensor is better for everyone else.",
       "bestFor": "A Govee household that wants motion control of Govee lights and accepts three battery changes a year.",
       "pros": [
         "States its battery honestly at about four months, so no surprise follows",
@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Detection field figures",
-      "explanation": "Tapo prints 120 degrees and 23 feet, Zecamin prints 128 degrees and 6 metres, SwitchBot prints 110 by 55 degrees and almost 30 feet, and GoveeLife prints 16 to 19 feet at plus or minus 60 degrees. SONOFF prints none for either of its sensors. A sensor with a printed field is easier to place and cheaper to be wrong about. SONOFF's two sensors print neither range nor angle, so a test walk is the plan."
+      "explanation": "Tapo prints 120 degrees and 23 feet, Zecamin prints 128 degrees and 6 metres, SwitchBot prints 110 by 55 degrees and almost 30 feet, and GoveeLife prints 16 to 19 feet at plus or minus 60 degrees. SONOFF prints none for either of its sensors. A printed field makes a sensor easier to place and cheaper to get wrong. SONOFF's two sensors print neither range nor angle, so a test walk is the plan."
     },
     {
       "criterion": "Pet handling",
@@ -656,7 +656,7 @@
     },
     {
       "spec": "Smart Life and Tuya",
-      "meaning": "Zecamin runs on the Tuya cloud app, so alerts and routines depend on that account.",
+      "meaning": "Zecamin leans on the Tuya cloud app, which means alerts and routines live or die with that account.",
       "watchFor": "An app not available in your region."
     },
     {

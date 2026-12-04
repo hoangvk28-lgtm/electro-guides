@@ -125,7 +125,7 @@
         }
       ],
       "description": "UGREEN's triple monitor box is the biggest thing you can buy under this cap, and it is a good example of what the budget can do. Two computers share three monitors, which means each computer needs two DisplayPort outputs and one HDMI output. The carton is generous: four DisplayPort cables, two HDMI cables, two USB cables, a power adapter and a controller.\n\nThe figures are ambitious and conditional. It prints 8K at 60Hz on each output and 4K at 240Hz, with HDR10+, VRR, FreeSync and G-Sync listed, but UGREEN warns that both computers must support triple monitor output and that 8K needs matching cables. EDID emulation is stated as unsupported, which hurts most on a three screen layout where windows are arranged carefully.\n\nThe aluminium case sheds the heat of a six port video path and a four port hub. It is the only pick under the cap that goes past two screens, and it is overbuilt for anyone with fewer. If you have three monitors and two machines, this is the one. For two monitors, the Acer and VPFET below are the better value.",
-      "bestFor": "A trading or editing desk with three monitors shared between a tower and a laptop with three outputs.",
+      "bestFor": "A three screen trading or editing desk fed by a tower and a laptop that both have three outputs.",
       "pros": [
         "Shares three monitors between two computers, which no other pick here can",
         "Four DisplayPort and two HDMI cables are included, so setup is one trip",
@@ -193,7 +193,7 @@
       "bestFor": "Two HDMI monitors where window layout must survive switching between a laptop and a tower.",
       "pros": [
         "Names built in EDID emulation, so two monitors keep their arrangement",
-        "States 8K at 60Hz and 4K at 240Hz with honest conditions attached",
+        "States 8K 60Hz and 4K 240Hz ceilings with honest conditions attached",
         "A wired keypad and a USB-C power cable are included in the carton",
         "HDCP 2.3 compatibility keeps protected streams playing on both screens"
       ],
@@ -254,7 +254,7 @@
           "value": "Replacement within 24 months of use stated"
         }
       ],
-      "description": "VPFET builds its DisplayPort dual monitor box in metal and backs it with the longest stated replacement period in the lineup: 24 months. VPFET describes a sturdy, quiet, compact case with heat dissipation and a DC12V/1A supply, which together are the build signals a bigger budget should buy. Four USB 3.0 ports at 5Gbps share a keyboard, mouse, webcam and a drive.\n\nVideo is 8K at 60Hz and 4K at 120Hz over DisplayPort, with backward compatibility for 2K at 144Hz. VPFET asks that each computer has two DisplayPort ports and each monitor has one, and it recommends that all cables stay under 1.5 metres, which is a tight limit worth planning for. Extended and copy modes are both supported.\n\nDisplayPort cables are not included and only two USB cables ship. Keyboard hotkeys are not supported, and nothing is said about EDID. A push button and a wired extension button switch the computers. For a metal dual monitor box with a stated replacement period, this is the one, and the GREATHTEK is the pick if EDID matters more than the shell.",
+      "description": "VPFET builds its DisplayPort dual monitor box in metal and backs it with the longest stated replacement period in the lineup: 24 months. VPFET describes a sturdy, quiet, compact case with heat dissipation and a DC12V/1A supply, which together are the build signals a bigger budget should buy. Its four USB 3.0 ports run at 5Gbps and cope with a webcam and a drive on top of the input devices.\n\nDisplayPort carries 8K at 60Hz as one option and 4K at 120Hz as another, with backward compatibility for 2K at 144Hz. VPFET asks that each computer has two DisplayPort ports and each monitor has one, and it recommends that all cables stay under 1.5 metres, which is a tight limit worth planning for. Extended and copy modes are both supported.\n\nDisplayPort cables are not included and only two USB cables ship. Keyboard hotkeys are not supported, and nothing is said about EDID. A push button and a wired extension button switch the computers. For a metal dual monitor box with a stated replacement period, this is the one, and the GREATHTEK is the pick if EDID matters more than the shell.",
       "bestFor": "Two DisplayPort monitors on a gaming tower and a work machine, with cable runs under 1.5 metres.",
       "pros": [
         "Metal casing and a stated 24-month replacement period suit a desk box",
@@ -319,7 +319,7 @@
           "value": "HDMI cable of 3m or less, no docking stations"
         }
       ],
-      "description": "Buerlaseul is the plain two computer box with the best build per dollar here, and it is a reminder that a bigger cap does not mean a bigger product. A metal casing is stated to run stably up to 50 degrees Celsius, and the carton holds two HDMI cables, two USB 3.0 cables, a power lead and a controller. For a first KVM at this budget, nothing else is as ready to use.\n\nVideo is 4K at 60Hz with fallbacks to 4K at 30Hz and 1080p, and Buerlaseul asks that the computer, cable and monitor all support 4K at 60Hz and that the cable stay within three metres. Four USB 3.0 ports at 5Gbps are plenty. A desktop controller sits on the desk while the box hides below.\n\nIt does not support hotkeys, docking stations or USB hubs on the input side, and no EDID line is printed. It carries one monitor and two computers, so it is the right size for a simple desk. If you want more inputs or outputs, the UGREEN four way and the three monitor box are the ones that use the larger budget properly.",
+      "description": "Buerlaseul is the plain two computer box with the best build per dollar here, and it is a reminder that a bigger cap does not mean a bigger product. A metal casing is stated to run stably up to 50 degrees Celsius, and the carton holds two HDMI cables, two USB 3.0 cables, a power lead and a controller. For a first KVM at this budget, nothing else is as ready to use.\n\nBuerlaseul drives 4K at 60Hz and drops to 4K at 30Hz or 1080p when a link is weak, and it asks that the computer, cable and monitor all support 4K at 60Hz and that the cable stay within three metres. Four USB 3.0 ports at 5Gbps are plenty. A desktop controller sits on the desk while the box hides below.\n\nIt does not support hotkeys, docking stations or USB hubs on the input side, and no EDID line is printed. It carries one monitor and two computers, so it is the right size for a simple desk. If you want more inputs or outputs, the UGREEN four way and the three monitor box are the ones that use the larger budget properly.",
       "bestFor": "A simple two computer desk that wants a metal case and every cable but one in the carton.",
       "pros": [
         "Metal casing is stated stable up to 50 degrees C on a warm desk",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Stated support",
-      "explanation": "VPFET states replacement within 24 months, the longest here, and the others state shorter or no periods. These are hardware promises, and none of the six names a firmware window. A passive box does not need one, but a stated period tells you the maker expects it to last."
+      "explanation": "VPFET states replacement within 24 months, the longest here, and the others state shorter or no periods. These are hardware promises, and no maker lists a firmware window. A passive box does not need one, but a stated period tells you the maker expects it to last."
     },
     {
       "criterion": "Video connector and refresh",
@@ -503,7 +503,7 @@
     },
     {
       "subheading": "Match the symptom to the cause",
-      "intro": "A bigger box fails in bigger ways, and each has a pick that avoids it.",
+      "intro": "A bigger box fails in bigger ways, so the fixes below are matched to the faults.",
       "table": {
         "headers": [
           "What you notice",
@@ -663,7 +663,7 @@
     {
       "spec": "Extended and mirror modes",
       "meaning": "Acer, VPFET and GREATHTEK all support both, so each computer can send a different desktop to each monitor or the same image to both.",
-      "watchFor": "A computer that supports only one mode, which disables the dual function."
+      "watchFor": "A machine limited to a single display mode, which switches the dual function off."
     },
     {
       "spec": "Wired desktop keypad",
