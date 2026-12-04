@@ -42,11 +42,42 @@ first wave.
    the cluster reuse it with no web search.
 
 ## 3. Agent split
+
+**The owner's standing decision, taken 2026-12-04 after wave 1 and 2: about 12
+topics per writer, four writers to a wave of 50.** This replaces the inherited
+table below, which came from a site where a round was 20 guides and a writer
+was never asked to hold 27.
+
 | Topics in the round | Writers |
 |---|---|
-| up to 25 | 1 agent |
-| 26 to 50 | 2 agents in parallel, about 25 each |
-| over 50 | waves of 2 agents, about 25 each |
+| up to 12 | 1 agent |
+| 13 to 25 | 2 agents, about 12 each |
+| 26 to 50 | 4 agents, about 12 each |
+| over 50 | waves of 4, about 12 each |
+
+Why the inherited "about 25 each" was wrong here, with this round's figures:
+
+| Writer | Topics | Tokens | Wall clock | Repair rounds |
+|---|---|---|---|---|
+| A | 27 | 848k | 58 min + repairs | 1 |
+| B | 18 | 589k | 40 min + repairs | 2 |
+| C | 20 | 684k | 41 min + repairs | 2 |
+
+- **A prompt error is multiplied by the list length.** One wrong line in the
+  prompt, the synonym for a banned phrase, cost 234 hand fixes in writer A's 27
+  guides against 89 in writer C's 20. At 12 the same error costs half that and
+  is visible sooner, because the first report arrives earlier.
+- **Wall clock, not just tokens.** Four writers of 12 finish in roughly the time
+  one writer of 27 takes, and the coordinator can start gating the first list
+  while the others run.
+- **The frame problem scales with the list.** Writer B brought 17 guides to zero
+  frames at threshold 4. Writers A and C, on 27 and 20, stopped at 50 and 41.
+  A writer writing 12 guides from one pool has far fewer chances to template.
+- The cost is four startups rather than two, which is roughly 10 to 15k tokens
+  each and is cheap against any of the above.
+
+Keep every topic family with one writer: that constraint comes first and the
+twelve is a target, so a writer may take 9 or 15 to keep a family whole.
 
 - Never 3+ agents at once, never agents of 5 to 10 topics: each startup costs
   ~10 to 15k tokens. Under about 4 topics, write them in the main session
