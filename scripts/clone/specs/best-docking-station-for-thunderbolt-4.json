@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-docking-station-for-thunderbolt-4",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "docking station for thunderbolt 4",
+  "guideTitle": "Best Docking Station for Thunderbolt 4 (2026)",
+  "metaTitle": "Best Docking Station for Thunderbolt 4",
+  "metaDescription": "Six Thunderbolt 4 docks ranked on what the standard really guarantees, what your laptop's port can use, and how many displays each one drives.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Thunderbolt 4 is a promise about a port, not a feature of a dock. The standard sets a floor: one bandwidth ceiling shared by every display and drive, a minimum display count, and protection against a rogue peripheral reading system memory. A dock wearing the logo inherits that floor only when the laptop's own port is a Thunderbolt 4 port, and the connector shape tells you nothing about which kind you have.",
+    "That is why this category produces so many disappointed buyers. The same silver oval is stamped on laptops that carry full Thunderbolt, on laptops that carry USB4 with a subset of it, and on laptops that carry plain USB-C with a DisplayPort lane and nothing else. A dock cannot lift a port above what the laptop built into it, so a premium dock on a modest port performs like a modest dock and costs like a premium one.",
+    "Past the port question the differences are practical rather than theoretical. They are how many screens come out of the back, how many watts reach the laptop, whether a cable ships in the box, and whether the maker supports the thing for as long as you will use it. The ranking below sorts docks on how much of the Thunderbolt 4 floor each one turns into something you can plug a monitor into."
+  ],
+  "expertTake": "Look at your laptop before you look at any dock. Find the lightning bolt logo next to the port or the Thunderbolt entry in the system information panel, because a plain USB-C port caps every dock on this page. Then fix the display count, then the charge figure against your own charger, then the cable. Ignore the in-one count, which includes ports no desk ever uses, and ignore claims of 8K unless you own an 8K display.",
+  "products": [
+    {
+      "asin": "B0BQJWKBMF",
+      "badge": "Best all round, cable included",
+      "name": "Plugable 16-in-1 Thunderbolt 4 dock, dual 4K 60Hz, 100W",
+      "specs": [
+        "Dual 4K 60Hz",
+        "2.5Gbps Ethernet",
+        "100W charging",
+        "7 USB ports",
+        "TB4 cable included"
+      ],
+      "specList": [
+        {
+          "label": "Host link",
+          "value": "Thunderbolt 4, 40Gbps cable of 3.3 ft included"
+        },
+        {
+          "label": "Displays",
+          "value": "Two 4K 60Hz via HDMI or DisplayPort, no driver"
+        },
+        {
+          "label": "Charging",
+          "value": "100W Power Delivery to the laptop"
+        },
+        {
+          "label": "Ethernet",
+          "value": "2.5Gbps"
+        },
+        {
+          "label": "USB",
+          "value": "7 ports"
+        },
+        {
+          "label": "Card slots",
+          "value": "SD and microSD"
+        },
+        {
+          "label": "Host support",
+          "value": "Thunderbolt 5, Thunderbolt 4, USB4 and USB-C laptops"
+        },
+        {
+          "label": "Weight",
+          "value": "1.42 pounds"
+        }
+      ],
+      "description": "I start with the Plugable because it asks the least of the buyer. A Thunderbolt 4 cable ships in the box, so the 40Gbps link never depends on a lead you own already and may have bought only for charging. Two 4K displays at 60Hz come out of HDMI or DisplayPort with no driver to install, which is the Thunderbolt 4 display floor delivered rather than described.\n\nCharging stops at 100W, enough for an ultrabook or a 14 inch workstation and short for a 16 inch machine under sustained load. The 2.5Gbps Ethernet port pays off only when the router and switch behind it also speak 2.5Gbps, so check them before counting it as a reason to buy. Seven USB ports plus SD and microSD slots make this the best stocked dock here by a distance.\n\nPlugable says it works from Thunderbolt 5, Thunderbolt 4, USB4 and USB-C laptops, and that last entry deserves a slow read. A plain USB-C port will carry charge and probably one display through this dock, and nothing in the box turns that port into Thunderbolt, so the dual 4K promise belongs to Thunderbolt 4 and USB4 hosts. Compared with the Belkin it offers more than three times the ports from the same single cable, and anyone who wants a bolted-on tether should read the Lenovo entry instead.",
+      "bestFor": "A Thunderbolt 4 or USB4 laptop that needs two 4K screens, wired 2.5Gbps networking and a full set of ports.",
+      "pros": [
+        "Ships with a Thunderbolt 4 cable, so the full link works on day one",
+        "Two 4K 60Hz outputs need no driver on a Thunderbolt 4 or USB4 host",
+        "2.5Gbps Ethernet and seven USB ports cover a whole desk from one plug",
+        "Works with Windows and macOS 11 or later, so a mixed household can share it"
+      ],
+      "cons": [
+        "100W charging runs short for a 16 inch laptop doing heavy rendering",
+        "A plain USB-C laptop port cannot reach the dual 4K figure through it",
+        "Seven USB ports of mixed speed make it easy to put a drive on a slow one"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0BQJWKBMF?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F7SFQM2Y",
+      "badge": "Most displays and most power",
+      "name": "Dell Pro Thunderbolt 4 Smart Dock SD25TB4, 130W, 2.5GbE",
+      "specs": [
+        "Up to four 4K displays",
+        "130W for Dell laptops",
+        "2.5GbE",
+        "Two Thunderbolt 4 ports",
+        "HDMI 2.1"
+      ],
+      "specList": [
+        {
+          "label": "Video outputs",
+          "value": "HDMI 2.1, two DisplayPort 1.4, USB-C and Thunderbolt 4"
+        },
+        {
+          "label": "Displays",
+          "value": "Up to four 4K monitors"
+        },
+        {
+          "label": "Charging",
+          "value": "Up to 130W for Dell laptops, 96W for other brands"
+        },
+        {
+          "label": "Thunderbolt ports",
+          "value": "Two Thunderbolt 4, chain up to 6 devices"
+        },
+        {
+          "label": "Ethernet",
+          "value": "2.5GbE"
+        },
+        {
+          "label": "Management",
+          "value": "Dell Console and Intel AMT over Wi-Fi"
+        },
+        {
+          "label": "Security",
+          "value": "WPA3, PXE boot, MAC filtering, DMA protection"
+        },
+        {
+          "label": "Weight",
+          "value": "1.28 pounds"
+        }
+      ],
+      "description": "The Dell is the dock for a reader whose laptop can actually use everything Thunderbolt 4 offers. It lists four 4K monitors across HDMI 2.1, two DisplayPort 1.4 outputs, USB-C and Thunderbolt 4, which is a bigger display count than any other dock in this lineup prints. Two downstream Thunderbolt 4 ports let you chain up to six devices, so a fast drive or a second dock can hang off the first.\n\nThe charging line is the part to read carefully. It delivers up to 130W to Dell laptops and 96W to other brands, so the dock is tuned to Dell's own power negotiation, and a non-Dell 16 inch machine that wants more than 96W will charge slower than it would from its own brick. Dell also lists WPA3 encryption, MAC filtering, PXE boot and DMA protection, and remote management through Dell Console and Intel AMT over Wi-Fi, which is fleet-IT material that a home user will never open.\n\nThe four-display figure is a ceiling that depends on the laptop's graphics, not on the dock, and most thin laptops will run out of display pipes before they run out of ports. Plugable's 16-in-1 is easier to live with on a Mac, and a buyer with one monitor and an ultrabook is paying for management features they cannot use.",
+      "bestFor": "A Dell or business laptop that has to drive three or four displays and charge at the full 130W.",
+      "pros": [
+        "Prints support for four 4K displays, the highest count in this lineup",
+        "Charges Dell laptops at up to 130W, enough for a workstation class machine",
+        "Two Thunderbolt 4 downstream ports allow a chain of up to six devices",
+        "2.5GbE Ethernet and HDMI 2.1 keep a modern desk from outgrowing the dock"
+      ],
+      "cons": [
+        "Non-Dell laptops get 96W, so a 16 inch machine may charge below its own brick",
+        "Remote management and PXE boot suit a fleet and go unused on a home desk",
+        "The four-display claim is capped by the laptop's graphics, not by this dock"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0F7SFQM2Y?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21A8RHrbnyL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G25VRNP2",
+      "badge": "Best tethered cable, 144Hz capable",
+      "name": "Lenovo ThinkPad Thunderbolt 4 Smart Dock Gen 2 7500, 100W",
+      "specs": [
+        "Integrated 1m Thunderbolt 4 cable",
+        "100W PD 3.1",
+        "Two 4K 144Hz",
+        "HDMI 2.1",
+        "40Gbps"
+      ],
+      "specList": [
+        {
+          "label": "Host link",
+          "value": "Thunderbolt 4, integrated 1m cable, 40Gbps"
+        },
+        {
+          "label": "Displays",
+          "value": "One 8K 60Hz or two 4K 144Hz"
+        },
+        {
+          "label": "Charging",
+          "value": "Up to 100W, PD 3.1"
+        },
+        {
+          "label": "Video ports",
+          "value": "HDMI 2.1 and DisplayPort 1.4"
+        },
+        {
+          "label": "USB",
+          "value": "USB-A 3.2 Gen 2 and USB-C 3.2 Gen 2"
+        },
+        {
+          "label": "Ethernet",
+          "value": "RJ45, speed not stated"
+        },
+        {
+          "label": "Management",
+          "value": "Lenovo Accessories Fleet Manager"
+        },
+        {
+          "label": "Weight",
+          "value": "1.21 pounds"
+        }
+      ],
+      "description": "The Lenovo is the one dock here that gives you a number above 60Hz. Its Thunderbolt 4 link supports one 8K display at 60Hz or two 4K displays at 144Hz, which is the right shape for a fast panel and not just an office one. The cable is built into the dock at one metre long, so there is no loose lead to lose or to swap for a slower one.\n\nThe integrated cable cuts both ways. It removes the cable lottery that ruins many Thunderbolt setups, and it also means a damaged connector or a laptop port on the far side of the desk is a problem for the whole dock. Power is PD 3.1 up to 100W, which sits in the same band as the Plugable and the Belkin and well under the Dell's 130W. Ethernet is an RJ45 port with no speed printed, so I would not assume 2.5Gbps from the shape of the jack.\n\nThe ports are a short list by this lineup's standard: HDMI 2.1, DisplayPort 1.4, one USB-A 3.2 Gen 2 and one USB-C 3.2 Gen 2. A reader who needs seven USB ports or a card slot will find Plugable's dock kinder, and Lenovo's fleet manager is built for IT departments who deploy more than a handful at once.",
+      "bestFor": "A fast-refresh desk with two 4K monitors, where an integrated cable beats a loose one.",
+      "pros": [
+        "Supports two 4K displays at 144Hz, which no other dock here prints",
+        "The 1m cable is built in, so no slower lead can be swapped in by mistake",
+        "PD 3.1 charging up to 100W covers ultrabooks and most 14 inch laptops",
+        "Lenovo's fleet manager lets an IT team update many docks from a browser"
+      ],
+      "cons": [
+        "Ethernet speed is not stated, so do not assume 2.5Gbps from the jack",
+        "A fixed cable means one worn connector retires the whole dock",
+        "Only two USB data ports here, which a crowded desk will outgrow quickly"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0G25VRNP2?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31iGXezdD3L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DSVVJXK5",
+      "badge": "Best if your laptop is Thunderbolt 5",
+      "name": "Anker Prime TB5 14-in-1 dock, 140W, 2.5Gbps Ethernet",
+      "specs": [
+        "Thunderbolt 5 upstream",
+        "120Gbps",
+        "140W upstream",
+        "2.5Gbps Ethernet",
+        "24 month warranty"
+      ],
+      "specList": [
+        {
+          "label": "Host link",
+          "value": "Thunderbolt 5 upstream, 120Gbps maximum"
+        },
+        {
+          "label": "Downstream",
+          "value": "Two Thunderbolt 5 ports, two USB-C, three USB-A"
+        },
+        {
+          "label": "Displays",
+          "value": "8K 60Hz single, dual 8K 60Hz on Thunderbolt 5 Windows laptops"
+        },
+        {
+          "label": "Charging",
+          "value": "140W maximum, PD 3.1; front USB-C ports share 45W"
+        },
+        {
+          "label": "Ethernet",
+          "value": "2.5Gbps"
+        },
+        {
+          "label": "Cooling",
+          "value": "Active cooling system"
+        },
+        {
+          "label": "Warranty",
+          "value": "24 months"
+        },
+        {
+          "label": "Weight",
+          "value": "2.37 pounds"
+        }
+      ],
+      "description": "The Anker is the only dock here built on Thunderbolt 5, and it earns its place by what it does with a Thunderbolt 4 laptop as much as a Thunderbolt 5 one. Plugged into a Thunderbolt 4 port, the link falls back to the older standard's ceiling, because the laptop sets the speed, so the 120Gbps headline is real only with a Thunderbolt 5 host. Dual 8K at 60Hz is promised for Thunderbolt 5 Windows laptops only.\n\nWhat survives on any host is a 2.5Gbps Ethernet port, three USB-A ports, an SD and a TF slot, and 140W of charging at the upstream port. A 140W figure is the highest in the lineup and the only one that fully feeds a 16 inch workstation, though most laptops will draw less than the dock can give. The two front USB-C ports share a total of 45W, so charging a phone and a tablet there at once splits a small budget.\n\nIt weighs 2.37 pounds and includes an active cooling system, which means a fan, and a fan is a noise source on a quiet desk. Anker states a 24 month warranty, which is hardware cover and says nothing about how long the firmware will be updated. For a Thunderbolt 4 laptop with no upgrade planned, the Plugable delivers the same dual 4K result for a lighter dock, and the extra headroom here is paid for before you can use it.",
+      "bestFor": "A Thunderbolt 5 laptop or a buyer upgrading within a year who wants the dock to outlast the laptop.",
+      "pros": [
+        "Thunderbolt 5 upstream gives headroom a Thunderbolt 4 dock cannot match",
+        "140W charging at the host port is the only figure that feeds a 16 inch machine",
+        "2.5Gbps Ethernet and three USB-A ports keep legacy peripherals useful",
+        "A stated 24 month warranty is the longest hardware cover printed in this lineup"
+      ],
+      "cons": [
+        "On a Thunderbolt 4 laptop the 120Gbps headline never applies at all",
+        "Active cooling means a fan, which can be heard in a quiet room",
+        "At 2.37 pounds it is the heaviest dock here and takes real desk space"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0DSVVJXK5?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41mGW0G5I3L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C7V6ZSGP",
+      "badge": "Fewest ports, supply included",
+      "name": "Belkin Connect Thunderbolt 4 dock, 5-in-1, 96W",
+      "specs": [
+        "Dual 4K 60Hz or one 8K 30Hz",
+        "96W charging",
+        "Daisy chain 6 devices",
+        "Cable and supply included",
+        "5-in-1"
+      ],
+      "specList": [
+        {
+          "label": "Host link",
+          "value": "Thunderbolt 4, up to 40Gbps"
+        },
+        {
+          "label": "Displays",
+          "value": "Dual 4K 60Hz, or one 8K 30Hz"
+        },
+        {
+          "label": "Charging",
+          "value": "96W Power Delivery"
+        },
+        {
+          "label": "Downstream charging",
+          "value": "Up to 15W"
+        },
+        {
+          "label": "Chain",
+          "value": "Up to 6 daisy-chained devices"
+        },
+        {
+          "label": "In the box",
+          "value": "Thunderbolt 4 cable and power supply"
+        },
+        {
+          "label": "Ports",
+          "value": "Five in total, Thunderbolt-led"
+        },
+        {
+          "label": "Weight",
+          "value": "1.98 pounds"
+        }
+      ],
+      "description": "The Belkin is a Thunderbolt 4 dock stripped to the minimum, and that is both its appeal and its limit. It drives two 4K displays at 60Hz or one 8K display at 30Hz, charges the laptop at 96W, and chains up to six devices over Thunderbolt 4. A Thunderbolt 4 cable and a power supply are both in the box, which removes the two accessories that most often turn out to be the wrong ones.\n\nThe 5-in-1 label is honest about how few ports there are, and it matters more than it sounds. Belkin names no Ethernet port and no card slot, so a desk that needs a wired connection will need a second device hung off a downstream Thunderbolt port. Belkin states up to 15W of charging for a downstream device, which is useful for a phone and no help for a tablet that wants more.\n\nIt weighs 1.98 pounds, about as much as docks with three times its port count, and the weight sits in the power supply and the housing rather than in anything you can use. I would buy it for a desk that already owns its monitors and peripherals and only needs a clean Thunderbolt 4 hub behind them. A laptop that depends on wired Ethernet should skip it, because Belkin names no Ethernet port at all.",
+      "bestFor": "A tidy desk with two monitors and a few peripherals, where Thunderbolt 4 daisy chaining matters more than port count.",
+      "pros": [
+        "Cable and power supply are both included, so the first plug-in just works",
+        "Dual 4K 60Hz with 96W charging covers a typical two-monitor desk",
+        "Chaining up to six Thunderbolt 4 devices leaves room for a fast drive",
+        "Simple five-port layout keeps the desk tidy and the dock easy to explain"
+      ],
+      "cons": [
+        "No Ethernet or card reader is named, so wired networking needs another device",
+        "Its 96W output falls short of a workstation laptop under load",
+        "At 1.98 pounds it weighs more than its short port list suggests"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0C7V6ZSGP?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/315HcyQlcVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0B7P6ZNFB",
+      "badge": "Best modular dock for Windows Dell",
+      "name": "Dell WD22TB4 Thunderbolt 4 dock, modular, 180W adapter",
+      "specs": [
+        "Two Thunderbolt 4 ports",
+        "180W adapter",
+        "Gigabit Ethernet",
+        "HDMI 2.0 and two DP 1.4",
+        "Swappable module"
+      ],
+      "specList": [
+        {
+          "label": "Thunderbolt",
+          "value": "Two Thunderbolt 4 ports"
+        },
+        {
+          "label": "Video",
+          "value": "HDMI 2.0, two DisplayPort 1.4, one USB-C multifunction DisplayPort"
+        },
+        {
+          "label": "USB",
+          "value": "USB-C 3.2 Gen 2, USB-A 3.2 Gen 1 with PowerShare, two USB-A 3.2 Gen 1"
+        },
+        {
+          "label": "Ethernet",
+          "value": "Gigabit RJ45"
+        },
+        {
+          "label": "Power adapter",
+          "value": "180W"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 10 and Windows 11"
+        },
+        {
+          "label": "Design",
+          "value": "Modular, swappable module"
+        },
+        {
+          "label": "Weight",
+          "value": "1.43 pounds"
+        }
+      ],
+      "description": "The WD22TB4 is Dell's modular Thunderbolt 4 dock, and the module is the reason to consider it. Dell describes a swappable module for upgrades, which means a future change of ports does not have to retire the whole box. It lists two Thunderbolt 4 ports, a USB-C 3.2 Gen 2 port, three USB-A ports, HDMI 2.0 and two DisplayPort 1.4 outputs, so display options are broad on Windows.\n\nPower comes from a 180W adapter, though Dell's text here does not name the figure that reaches the laptop, so I would not assume the Dell SD25TB4's 130W line applies. Gigabit Ethernet is a clear step behind the 2.5Gbps ports on the Plugable, the Anker and the newer Dell, which matters on a fast line and not at all on a typical home connection. It is listed for Windows 10 and Windows 11 only, so a Mac owner should not treat it as a candidate.\n\nThis is the older Dell design and it shows next to the Smart Dock, which offers a larger display count, faster Ethernet and wireless management. I would pick the WD22TB4 for a Windows fleet that already standardises on its modular family. A new buyer starting fresh should compare it first against the Plugable or the Lenovo before committing.",
+      "bestFor": "A Windows Dell fleet already using this modular family, where swappable ports beat a faster Ethernet jack.",
+      "pros": [
+        "Modular design lets a later port change avoid replacing the whole dock",
+        "Two Thunderbolt 4 ports plus HDMI and two DisplayPort outputs on Windows",
+        "A 180W adapter leaves headroom for a laptop and its downstream peripherals",
+        "USB-A with PowerShare charges a phone even when the laptop is asleep"
+      ],
+      "cons": [
+        "Gigabit Ethernet trails the 2.5Gbps ports on three other docks here",
+        "Listed for Windows 10 and 11 only, so a Mac owner has no support to lean on",
+        "The charge figure to the laptop is not printed, unlike on the newer Dell"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0B7P6ZNFB?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21RAHBqYtaL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The laptop's own port",
+      "explanation": "Thunderbolt 4 is a floor that applies only if the host port meets it. A laptop with USB4, or with plain USB-C and DisplayPort Alt Mode, will pair with any dock here and then run to its own limit. The Plugable lists Thunderbolt 5, Thunderbolt 4, USB4 and USB-C hosts in a single line, and that line is a compatibility list, not a promise of dual 4K from all four. Open the laptop's system information before buying anything, and look for the lightning bolt printed beside the port."
+    },
+    {
+      "criterion": "Display count and refresh rate",
+      "explanation": "Quote every display claim with a refresh rate, because four 4K screens at 30Hz and two at 60Hz are different purchases. The Dell SD25TB4 lists four 4K monitors, the Plugable and the Belkin drive two 4K screens at 60Hz, and the Lenovo is the one dock that prints two 4K screens at 144Hz. The laptop's graphics set the final count, and thin laptops often cap at two external screens regardless of the dock. Match the dock's printed figure to your monitors' refresh rate, not to the highest number on the box."
+    },
+    {
+      "criterion": "Charge output against your charger",
+      "explanation": "A dock that feeds your laptop less than its own charger will charge it slowly or drain it under load. The Anker prints 140W at the host port, the Dell SD25TB4 gives 130W to Dell laptops and 96W to other brands, the Plugable and Lenovo stop at 100W, and the Belkin gives 96W. Read the number printed on your laptop's brick and choose a dock at or above it. A dock below the brick works for typing and browsing and loses ground during rendering or gaming."
+    },
+    {
+      "criterion": "Ethernet and port speeds",
+      "explanation": "Two docks here carry 2.5Gbps Ethernet as a stated feature, the Plugable and the Anker, and the Dell SD25TB4 does as well. The Dell WD22TB4 offers Gigabit, and the Lenovo prints an RJ45 with no speed at all. That distinction is worth paying for only on a router and switch that also speak 2.5Gbps. USB ports carry the same trap: the Lenovo lists USB 3.2 Gen 2 ports, and many other ports on mixed docks are slower, so put a fast drive on the port that is labelled as fast."
+    },
+    {
+      "criterion": "Cable and what ships in the box",
+      "explanation": "A Thunderbolt 4 dock is only as fast as its cable, and a charging lead cannot carry the link. The Plugable includes a 3.3 foot Thunderbolt 4 cable, the Belkin includes a cable and a power supply, and the Lenovo builds a 1m cable into the dock itself. The Anker includes a 3.3 foot Thunderbolt 5 cable and a 6 foot AC cord. Check what ships before you order a cable separately, because a mismatched lead is the cheapest way to lose half the bandwidth you paid for."
+    },
+    {
+      "criterion": "Management and the support window",
+      "explanation": "A home desk rarely needs remote management, and an IT team deploying ten docks needs little else. Dell's SD25TB4 offers Dell Console and Intel AMT over Wi-Fi, and the Lenovo offers a cloud fleet manager in a browser. Hardware cover is a separate matter: Anker states 24 months and Plugable states lifetime support, and neither tells you how long firmware updates will arrive. Buy the management tier your situation needs, and treat the warranty and the software window as two different promises."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Reading the port before the dock",
+      "description": "Each dock was read against the Thunderbolt 4 floor first: the host link, the display claim with its refresh rate, and whether the claim depends on a Thunderbolt host rather than any USB-C port. The Plugable, Belkin and Lenovo state their links outright, and the Anker's 120Gbps figure was held to Thunderbolt 5 hosts only. A claim that needs a particular laptop was ranked as conditional."
+    },
+    {
+      "title": "Display counts and refresh rates",
+      "description": "Every display figure was written down with its refresh rate or left out. The Lenovo's 144Hz claim is the highest and the Belkin's 8K figure is 30Hz, which are different promises from the Dell's four 4K monitors. We evaluated these figures against what a typical two-monitor desk uses, and a number that needs more displays than most buyers own did not move a dock up the list."
+    },
+    {
+      "title": "Power to the laptop",
+      "description": "Charge output was compared as a figure to the laptop, never as the adapter's size. The Dell SD25TB4's 130W applies to Dell laptops only and falls to 96W elsewhere, and the WD22TB4 prints a 180W adapter with no laptop figure beside it. Docks that state a number outranked docks that state a brick, and the gap shows in the order."
+    },
+    {
+      "title": "Support, warranty and software",
+      "description": "Hardware warranty and software support were kept apart. Anker states 24 months of cover, Plugable states lifetime support from its North American team, and neither publishes a firmware window. Dell and Lenovo document fleet management but give no update window either. A dock was never credited with a software promise that the hardware warranty only implies."
+    },
+    {
+      "title": "How the Performance Scores are set",
+      "description": "Each score leans on three things: how many displays the dock drives with a stated refresh rate, whether the charge figure reaches the laptop, and how much of the host link survives a USB4 laptop. The team's time with these dock classes and the printed figures set the weights. No lab instrument produced a number, and the ranking says so."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the port on your laptop",
+      "intro": "The host port decides the ceiling, so settle what you have before you compare any two docks.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A Thunderbolt 5 laptop you intend to keep",
+            "A dock with a matching upstream port",
+            "Anker Prime TB5"
+          ],
+          [
+            "A Thunderbolt 4 laptop and two 4K screens",
+            "Dual 4K 60Hz with a cable in the box",
+            "Plugable 16-in-1"
+          ],
+          [
+            "A laptop with USB4 only",
+            "A dock that lists USB4 hosts by name",
+            "Plugable 16-in-1"
+          ],
+          [
+            "A Dell business laptop",
+            "130W to a Dell machine and four displays",
+            "Dell Pro Thunderbolt 4 Smart Dock SD25TB4"
+          ],
+          [
+            "A ThinkPad with two fast 4K panels",
+            "144Hz output and a fixed cable",
+            "Lenovo ThinkPad Smart Dock"
+          ]
+        ]
+      },
+      "note": "The Belkin works from any Thunderbolt 4 host, but it adds nothing a plain USB-C port could use."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Most Thunderbolt 4 disappointments are really a mismatch between the dock and what is plugged into it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Only one screen lights up",
+            "The laptop port is USB-C, not Thunderbolt",
+            "Plugable 16-in-1"
+          ],
+          [
+            "The laptop charges slowly under load",
+            "Dock output is below the laptop's brick",
+            "Anker Prime TB5"
+          ],
+          [
+            "Ethernet tops out at Gigabit",
+            "The dock has a Gigabit jack",
+            "Dell Pro Thunderbolt 4 Smart Dock SD25TB4"
+          ],
+          [
+            "The link runs below 40Gbps",
+            "A charging cable replaced the Thunderbolt lead",
+            "Belkin Connect"
+          ],
+          [
+            "Cable swaps keep breaking the link",
+            "A loose lead was swapped for a slow one",
+            "Lenovo ThinkPad Smart Dock"
+          ]
+        ]
+      },
+      "note": "Only the Lenovo removes the cable question completely, because its lead is part of the dock."
+    },
+    {
+      "subheading": "Plugable versus Dell",
+      "intro": "These two are the pair most readers weigh, and they solve different problems with the same standard.",
+      "cards": [
+        {
+          "label": "Ports",
+          "text": "The Plugable has seven USB ports and card slots, where the Dell SD25TB4 trades some of that for four display outputs and a pair of Thunderbolt 4 downstream ports."
+        },
+        {
+          "label": "Power",
+          "text": "The Dell's 130W applies to Dell laptops, while the Plugable stops at 100W and is the same for every brand."
+        },
+        {
+          "label": "Platform",
+          "text": "The Plugable lists macOS 11 and later alongside Windows, and the Dell's management tools are written for a Dell-managed fleet."
+        },
+        {
+          "label": "Cost of ownership",
+          "text": "The Plugable ships its own Thunderbolt 4 cable, and the Dell expects you to supply the right one or use its integrated lead."
+        }
+      ]
+    },
+    {
+      "subheading": "How many screens and how much power",
+      "intro": "Pair a screen target with a wattage target and the list shrinks to one or two docks.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Three or four screens",
+            "Four-display capability and graphics to match",
+            "Dell Pro Thunderbolt 4 Smart Dock SD25TB4"
+          ],
+          [
+            "Two 4K at 144Hz",
+            "A Thunderbolt 4 link with high refresh headroom",
+            "Lenovo ThinkPad Smart Dock"
+          ],
+          [
+            "A 16 inch workstation",
+            "140W at the host port",
+            "Anker Prime TB5"
+          ],
+          [
+            "An ultrabook and one monitor",
+            "A modest dock with a cable included",
+            "Belkin Connect"
+          ],
+          [
+            "A Windows fleet with older Dell laptops",
+            "Modular ports and two Thunderbolt 4 outputs",
+            "Dell WD22TB4"
+          ]
+        ]
+      },
+      "note": "No dock raises the display count above what the laptop's graphics can address."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower priced docks here save money in different places, and each one costs something specific.",
+      "cards": [
+        {
+          "label": "Belkin Connect",
+          "text": "The Belkin is a five-port design with no Ethernet or card slot named, so a desk that needs a wired connection must add another device behind it."
+        },
+        {
+          "label": "Dell SD25TB4",
+          "text": "It undercuts the Anker on money and gives back the Thunderbolt 5 upstream and the 140W charge, which matters only to a laptop that can use them."
+        },
+        {
+          "label": "Dell WD22TB4",
+          "text": "Gigabit Ethernet and a quieter list of features trade against the Plugable's 2.5Gbps port, and it is listed for Windows only."
+        },
+        {
+          "label": "Lenovo ThinkPad Smart Dock",
+          "text": "It costs less than the Plugable and the Anker and gives up the card slot, the seven-port spread and Ethernet speed, since its jack prints no figure."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Thunderbolt 4",
+      "meaning": "On the Plugable and the Belkin, it means a 40Gbps link and the display floor the standard sets. It describes the dock's port and never changes the laptop's.",
+      "watchFor": "Ask what the laptop's own port is."
+    },
+    {
+      "spec": "Thunderbolt 5, 120Gbps",
+      "meaning": "The Anker's headline speed needs a Thunderbolt 5 host. A Thunderbolt 4 laptop runs the dock at the older standard's ceiling.",
+      "watchFor": "Check the host before paying for headroom."
+    },
+    {
+      "spec": "100W Power Delivery",
+      "meaning": "The Lenovo and the Plugable pass up to 100W to the laptop. A 16 inch laptop that wants more will charge slowly under load.",
+      "watchFor": "Compare it to the laptop's own charger."
+    },
+    {
+      "spec": "Dual 4K at 60Hz",
+      "meaning": "The Belkin and the Plugable both print it, which is the Thunderbolt 4 display minimum. It depends on the laptop's graphics as well.",
+      "watchFor": "Look for the refresh rate beside the resolution."
+    },
+    {
+      "spec": "2.5Gbps Ethernet",
+      "meaning": "The Anker and the Plugable carry it, which helps on a multi-gig router and does nothing on a Gigabit switch.",
+      "watchFor": "Check the router and the switch."
+    },
+    {
+      "spec": "Daisy chain up to 6 devices",
+      "meaning": "The Belkin and the Dell SD25TB4 use their Thunderbolt 4 downstream ports to link more devices on one cable. Bandwidth is still shared.",
+      "watchFor": "Bandwidth is shared across the whole chain."
+    },
+    {
+      "spec": "Integrated 1m cable",
+      "meaning": "The Lenovo's lead is part of the dock, so no one can swap in a slow cable. A damaged connector means a dead dock.",
+      "watchFor": "A fixed cable is a single point of failure."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Replace the cable if links drop",
+      "interval": "At the first dropout",
+      "why": "On the Plugable, a lead that is not rated for 40Gbps is the cause of most dropped links. Swap in the bundled cable before blaming the dock."
+    },
+    {
+      "task": "Update the dock firmware",
+      "interval": "Twice a year",
+      "why": "The Dell and Lenovo docks use their fleet tools to push firmware. A home user should check the maker's utility, which is usually Windows only."
+    },
+    {
+      "task": "Check the downstream chain",
+      "interval": "When adding a device",
+      "why": "Chained devices on the Belkin share one 40Gbps link, so a new fast drive can starve the display."
+    },
+    {
+      "task": "Clear the intake and vents",
+      "interval": "Every three months",
+      "why": "The Anker's active cooling pulls room dust into the case, and a clogged intake raises fan noise before it affects performance."
+    },
+    {
+      "task": "Reseat the host connector",
+      "interval": "Once a year",
+      "why": "The Lenovo's fixed cable puts all the strain on one plug. Look for a loose fit in the laptop port."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does a Thunderbolt 4 dock work on a plain USB-C laptop?",
+      "a": "It usually connects and charges, but the display count and speeds drop to whatever the laptop's port supports. A plain USB-C port with DisplayPort Alt Mode will typically give one display and a slow link. The Plugable states USB-C support by name, which is honest about that fallback. Do not buy a dock for its dual 4K figure unless the laptop's port is Thunderbolt 4 or USB4."
+    },
+    {
+      "q": "Is Thunderbolt 5 worth buying for a Thunderbolt 4 laptop?",
+      "a": "Not for the speed, because the laptop's port sets the link and the Anker's 120Gbps headline never applies. The reasons to buy it are 140W at the host port, 2.5Gbps Ethernet and a laptop upgrade you already plan. If your next laptop is two years away, the Plugable gives the same dual 4K result today with less to carry."
+    },
+    {
+      "q": "Why does my dock charge the laptop slowly?",
+      "a": "The dock keeps part of its power for its own work and passes the rest on. The Belkin passes 96W and the Lenovo up to 100W, while the Dell SD25TB4 gives Dell laptops 130W. A laptop whose brick is rated above the dock's output will charge slowly or drain under heavy use. Compare the figures printed on the brick and on the dock."
+    },
+    {
+      "q": "Can I run four monitors from one Thunderbolt 4 dock?",
+      "a": "The Dell SD25TB4 lists up to four 4K monitors, and the other docks here stop at two. The laptop must supply the pipes: many thin laptops and base-chip Macs cap at two external displays. Plugable's own text says base M1 and M2 MacBooks support a single external display. Check the laptop's display limit before you count monitors."
+    },
+    {
+      "q": "How long will a Thunderbolt 4 dock keep working?",
+      "a": "A dock outlives two or three laptops if its port mix still suits you. Anker prints a 24 month warranty, Plugable prints lifetime support, and neither publishes how long firmware will be updated. Warranty and software support are different promises, and the second one is the one that decides whether a new operating system still works."
+    },
+    {
+      "q": "Do I need the cable that comes with the dock?",
+      "a": "Yes, for the first plug-in at least. A Thunderbolt 4 dock needs a 40Gbps rated cable, and a charging lead or a standard USB-C cable will carry the connection at a lower speed. The Plugable and the Belkin ship the right cable, and the Lenovo's is built in. Never replace it with the cable from a phone charger."
+    },
+    {
+      "q": "What does DMA protection mean on a dock?",
+      "a": "Dell lists DMA protection on the SD25TB4, which stops a connected device from reading system memory directly. It is part of the Thunderbolt 4 security floor and matters on shared desks and in business settings. For a home desk it is a quiet benefit rather than a feature you will notice."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Stations for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    },
+    {
+      "title": "Best Docking Station for Ethernet and Power in One Cable",
+      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+    },
+    {
+      "title": "Best Docking Stations That Do Not Overheat",
+      "href": "/guide/best-docking-station-that-does-not-overheat"
+    },
+    {
+      "title": "Best KVM Switch for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best KVM Switch for 4K 60Hz",
+      "href": "/guide/best-kvm-switch-for-4k-60hz"
+    },
+    {
+      "title": "Best KVM Switch with USB Peripheral Sharing",
+      "href": "/guide/best-kvm-switch-with-usb-peripheral-sharing"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41vRhWPsvhL._SL500_.jpg"
+}

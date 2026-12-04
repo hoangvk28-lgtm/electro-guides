@@ -1,0 +1,695 @@
+{
+  "guideSlug": "best-ups-battery-backup-for-wifi-router-and-modem-under-100",
+  "categorySlug": "networking-storage",
+  "mainKeyword": "ups battery backup for wifi router and modem under $100",
+  "guideTitle": "Best UPS Battery Backup for WiFi Router and Modem Under $100 (2026)",
+  "metaTitle": "Best Router and Modem UPS Under $100",
+  "metaDescription": "Six backups for a router and modem at or under $100, sorted by who prints both the VA and the watt rating and who hides one of them.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "At this budget a buyer meets two very different boxes under one heading. One is a small mains UPS with an inverter, a lead acid battery and a pair of ratings on the label. The other is a pocket sized DC unit that feeds a router straight from a lithium pack and prints something quite different, usually a milliamp hour figure and a list of voltages.",
+    "That mismatch is the real shopping problem. Mains units publish apparent power and real power, which lets you check them against what you plug in. DC units tend to publish capacity and outputs and leave the load for you to work out. Comparing the two on a single number is how a buyer ends up with a router that browns out on the first storm.",
+    "A cap also changes what a reader should forgive. Pure sine, a color display and software are luxuries at this price, and a router does not need any of them. What a router does need is an honest rating, a battery that can be swapped, and an alarm that can be silenced, so those are the things this list weighs."
+  ],
+  "expertTake": "At this cap, read the ratings before you read the price. A mains unit that prints both VA and watts has told you its real limit, and one that prints only VA has hidden it. A DC unit needs a voltage and amp match with your router's adapter, and nothing else matters if it fails that. Pick the mains unit for mixed loads and the DC unit for a long evening on a router alone.",
+  "products": [
+    {
+      "asin": "B01FWAZEIU",
+      "badge": "Best overall",
+      "name": "APC BE600M1 UPS 600VA/330W, 7 Outlets, Replaceable Battery",
+      "specs": [
+        "600VA / 330W",
+        "23 min at 100W",
+        "5 backed + 2 surge outlets",
+        "Replaceable battery",
+        "1.5A USB port"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "600VA / 330W"
+        },
+        {
+          "label": "Runtime",
+          "value": "23 minutes at a 100W load"
+        },
+        {
+          "label": "Outlets",
+          "value": "7 total, 5 battery backed, 2 surge only"
+        },
+        {
+          "label": "USB",
+          "value": "1.5A port that works during outages"
+        },
+        {
+          "label": "Battery",
+          "value": "User replaceable, APCRBC154, sold separately"
+        },
+        {
+          "label": "Weight",
+          "value": "7.5 pounds"
+        },
+        {
+          "label": "Use named",
+          "value": "Computer, WiFi router and NAS"
+        }
+      ],
+      "description": "In the upper band of this cap, the BE600M1 is the unit that prints everything: 600VA, 330W, and a runtime of 23 minutes at a named 100W load. Few units under a hundred dollars give you all three. The two ratings together reveal a power factor of roughly 0.55, which is the honest way to read a number that the VA figure alone would inflate.\n\nIt has seven outlets, five backed and two surge only, and a 1.5A USB port that keeps working in an outage. A router, a modem and an ONT sit comfortably on the five backed sockets with room for a small switch. Compared with the BE425M, a 425VA and 255W sibling from the same brand, it gives 75 more watts and a longer quoted runtime for a slightly heavier case.\n\nThe battery is a user replaceable cartridge named APCRBC154, sold separately, so the cost at year four is a cartridge and not a new box. APC prints no warranty term for this model, so judge the unit on the battery serviceability rather than on a cover it never states. If a long overnight cut is the scenario, skip all of the mains units and look at the Shanqiu or the Hosyond, because 23 minutes at 100W is a ceiling for a PC and not a router.",
+      "bestFor": "A router, modem and a small PC on a desk where honest ratings and a swappable battery both matter.",
+      "pros": [
+        "Prints VA, watts and a runtime at 100W, so every claim can be checked",
+        "User replaceable APCRBC154 cartridge keeps the cost of year four low",
+        "Five backed outlets fit a modem, a router, an ONT and a small switch",
+        "USB port keeps phones charging through the outage, no extra adapter"
+      ],
+      "cons": [
+        "No warranty term is published for the model in its own text",
+        "At 7.5 pounds it is the heaviest mains unit here and needs a shelf"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B01HDC236Q",
+      "badge": "Best compact mains unit",
+      "name": "APC BE425M UPS 425VA/255W, 6 Outlets, Quick-Mute Alarm",
+      "specs": [
+        "425VA / 255W",
+        "15 min at 100W",
+        "4 backed + 2 surge outlets",
+        "Wall mountable",
+        "3 year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "425VA / 255W"
+        },
+        {
+          "label": "Runtime",
+          "value": "Up to 15 minutes at a 100W load"
+        },
+        {
+          "label": "Outlets",
+          "value": "6 total, 4 battery backed, 2 surge only"
+        },
+        {
+          "label": "Alarm",
+          "value": "Quick-mute"
+        },
+        {
+          "label": "Mounting",
+          "value": "Under a desk or on a wall"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        },
+        {
+          "label": "Weight",
+          "value": "5.72 pounds"
+        },
+        {
+          "label": "Listing",
+          "value": "UL"
+        }
+      ],
+      "description": "The BE425M is the small APC for a router shelf, and it earns its place by publishing both numbers and a runtime. It is 425VA and 255W, and APC quotes up to 15 minutes at a 100W load, a figure that says plainly where the line is. A power factor near 0.6 falls out of those two ratings, so no hidden catch lurks in the VA.\n\nIt has six outlets, four backed and two surge only, which is enough for a router, a modem and two small devices. The alarm has a quick mute, the case mounts on a wall or sits under a desk, and a 3 year warranty comes with a listing for UL. Beside the CyberPower ST425, which matches it at 425VA and 260W, it gives 5 fewer watts and gains a published runtime and a mute button.\n\nThe small battery is the thing to plan around. A 100W load drains it in a quarter of an hour, so the unit only suits a router and modem that draw a small fraction of that. No statement says the battery can be replaced by the user, which makes year four a question. A household that wants anything more than a ride through a short flicker should buy the larger BE600M1, which holds a cartridge you can buy.",
+      "bestFor": "A shelf or a wall in an apartment where a quiet mute button and a 3 year warranty count most.",
+      "pros": [
+        "Quick-mute alarm means a night outage does not force you to unplug the unit",
+        "Prints 425VA, 255W and 15 minutes at 100W, a full set of checkable numbers",
+        "Wall mountable at 5.72 pounds, which frees a shelf in a cramped network corner",
+        "3 year warranty and a UL listing give a straightforward ownership story"
+      ],
+      "cons": [
+        "Only 15 minutes at 100W limits it to a flicker or a short cut",
+        "The battery swap goes undescribed, so year four may be a rebuy"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B01HDC236Q?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31+W2PrkIsL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07GZR981Y",
+      "badge": "Best for transformer bricks",
+      "name": "CyberPower ST425 Standby UPS 425VA/260W, 8 Outlets",
+      "specs": [
+        "425VA / 260W",
+        "Standby topology",
+        "4 backed + 4 surge outlets",
+        "Transformer spaced outlets",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "425VA / 260W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 4 battery backed, 4 surge only"
+        },
+        {
+          "label": "Outlet spacing",
+          "value": "Transformer spaced"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "3.8 pounds"
+        },
+        {
+          "label": "Listing",
+          "value": "UL safety certified"
+        }
+      ],
+      "description": "The ST425 is the lightest mains unit here at 3.8 pounds, and its argument is outlet spacing. Eight sockets are arranged for transformer bricks, with four backed and four surge only, so a modem's wall wart no longer blocks the router beside it. At 425VA and 260W it prints both ratings, though it prints no runtime at any load.\n\nIt describes itself as a standby unit and admits to simulated sine wave, a shape a router accepts without a murmur. CyberPower covers the battery inside a 3 year warranty, worth more than a hardware only cover, and names UL for safety. Against the APC BE425M it gives 5 more watts, double the socket count and a lighter case, but loses the published runtime and the mute button.\n\nLeaving runtime unstated means you have to infer. A 425VA battery with a 260W inverter is a small cell by any reasoning, and a router drawing little will last longer than a PC, but no figure supports how long. The same silence covers the battery, which is not described as user replaceable. Do not buy this to cover a long storm, and do not expect an alarm you can mute, because nothing about this model mentions one.",
+      "bestFor": "A crowded power strip where bulky adapters need space between the sockets.",
+      "pros": [
+        "Eight outlets spaced for transformer bricks stop a modem blocking its neighbour",
+        "Prints both 425VA and 260W, so the real limit is visible on the label",
+        "Battery sits inside the 3 year warranty, covering the component most likely to fade",
+        "At 3.8 pounds it is the lightest mains unit in this under 100 lineup"
+      ],
+      "cons": [
+        "Prints no runtime for any load, so cover time must be guessed",
+        "Four surge only sockets are half the strip, so mark the backed ones"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B07GZR981Y?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/419Vaq+T56L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FCS21J17",
+      "badge": "Best PoE capable DC unit",
+      "name": "Hosyond Mini DC UPS 18W, 5V 9V 12V 15V 24V Outputs",
+      "specs": [
+        "18W, five output ports",
+        "USB 5V/2A, DC 5V, 9V, 12V",
+        "PoE 15V or 24V",
+        "85V to 265V AC input",
+        "LED capacity indicator"
+      ],
+      "specList": [
+        {
+          "label": "Maximum output",
+          "value": "18W"
+        },
+        {
+          "label": "USB output",
+          "value": "5V at 2A"
+        },
+        {
+          "label": "DC outputs",
+          "value": "5V at 2A, 9V at 1A, 12V at 1A"
+        },
+        {
+          "label": "PoE output",
+          "value": "15V or 24V at 0.6A"
+        },
+        {
+          "label": "AC input",
+          "value": "85V to 265V"
+        },
+        {
+          "label": "Battery",
+          "value": "Built in, capacity not stated"
+        },
+        {
+          "label": "Weight",
+          "value": "1.12 pounds"
+        }
+      ],
+      "description": "The Hosyond is the pocket sized DC unit with the best spread of outputs, and what it hides is its own capacity. It offers a USB port, DC at 5V, 9V and 12V, and a PoE port at 15V or 24V, all within an 18W total, and it accepts anywhere from 85V to 265V of AC. That range means it will run from a mains socket in most countries without an adapter.\n\nBecause it is a DC unit the arithmetic that works for a mains UPS fails: there is no VA to compare and no watt rating beyond the 18W ceiling, and neither milliamp hours nor watt-hours is printed. Hosyond says it will run a router for several hours, which is a claim with no load and no capacity behind it. An LED shows the remaining charge, which helps you notice a drained pack but not predict one.\n\nTreat it as a router and ONT unit and nothing bigger. The 12V port tops out at 1A, so a router whose adapter reads 12V at 1.5A or more will brown out on it, and the PoE port gives 0.6A, enough for a single small camera. There is no surge protection and no mains outlet, so anyone who wants a PC kept alive should buy the APC BE600M1 instead. Compared with the Shanqiu, it is the better PoE option and the weaker one on stated capacity.",
+      "bestFor": "A router and a PoE camera on low voltage adapters, with no PC on the same circuit.",
+      "pros": [
+        "Offers USB, three DC voltages and PoE from a single 18W unit",
+        "Takes 85V to 265V AC, so it works on a US or an overseas supply",
+        "LED indicator shows remaining charge before a storm, not after it",
+        "At 1.12 pounds it tucks beside a router with nothing else to plug in"
+      ],
+      "cons": [
+        "Battery capacity is never printed, so hours cannot be calculated honestly",
+        "12V output stops at 1A, which rules out routers with larger adapters"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0FCS21J17?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Y6JAzaAZL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CDP7WFJ8",
+      "badge": "Best DC capacity figure",
+      "name": "Shanqiu Mini UPS 20000mAh 74Wh, USB 5V DC 5V 9V 12V",
+      "specs": [
+        "20000mAh, 74Wh pack",
+        "60W maximum output",
+        "USB 5V, DC 5V, 9V, 2 x 12V",
+        "100V to 240V AC input",
+        "Aluminium housing"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "20000mAh, 74Wh"
+        },
+        {
+          "label": "Maximum output",
+          "value": "60W"
+        },
+        {
+          "label": "Outputs",
+          "value": "1 x 5V USB, 1 x 5V DC, 1 x 9V DC, 2 x 12V DC"
+        },
+        {
+          "label": "Shared limits",
+          "value": "USB and DC 5V share 3A, 9V is 3A, the two 12V ports share 5A"
+        },
+        {
+          "label": "AC input",
+          "value": "100V to 240V"
+        },
+        {
+          "label": "Housing",
+          "value": "Aluminium alloy"
+        },
+        {
+          "label": "Also works as",
+          "value": "A power bank through its USB output"
+        }
+      ],
+      "description": "The Shanqiu publishes the capacity the Hosyond keeps quiet, and that single fact makes it the better unit for a long outage. It holds 74Wh in a 20000mAh pack, so a 10W router and modem pair could in principle run just under seven hours before conversion losses. It is also the most powerful DC unit here, with a 60W ceiling and two 12V ports that share 5A.\n\nThe two 12V outputs mean a router and a modem each get their own port, which is the setup most households need. The AC input accepts 100V to 240V, an aluminium case sheds heat, and the unit doubles as a power bank through its USB output. Compared with the Hosyond it has fewer voltages, no PoE, and a clearer capacity figure.\n\nWhat it does not have is any mains protection beyond what a DC unit offers: there is no surge protection, no outlet, and nothing for a PC. Shanqiu says plainly that no standalone batteries are sold with it, which means you cannot replace the cell yourself, and a pack that fades in year four ends the unit. A router drawing near 5A on 12V, an unusual load, would need a bigger unit, and a household that wants surge cover beside the battery should buy the APC BE600M1.",
+      "bestFor": "A router and a modem on separate 12V ports that must survive an evening outage.",
+      "pros": [
+        "States 74Wh, so hours can be calculated from your router's real draw",
+        "Two 12V ports give a router and a modem each their own supply",
+        "60W maximum is the highest DC ceiling in this under 100 list",
+        "Aluminium housing sheds heat and the pack doubles as a power bank"
+      ],
+      "cons": [
+        "No surge protection or mains outlet, so it protects only the DC loads",
+        "The pack cannot be swapped and Shanqiu states no warranty length"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0CDP7WFJ8?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31E3uhSa9cL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CQR5GMN4",
+      "badge": "Best for travel and spares",
+      "name": "SKE DC20000 Plus Altair Mini DC UPS 20000mAh, 5V 9V 12V",
+      "specs": [
+        "20000mAh battery",
+        "5V, 9V and 12V DC outputs",
+        "USB and Type-C ports",
+        "AVR claim",
+        "1.4 lb, portable"
+      ],
+      "specList": [
+        {
+          "label": "Capacity",
+          "value": "20000mAh"
+        },
+        {
+          "label": "DC outputs",
+          "value": "5V, 9V and 12V"
+        },
+        {
+          "label": "USB outputs",
+          "value": "USB and Type-C charging"
+        },
+        {
+          "label": "Regulation",
+          "value": "Built-in AVR"
+        },
+        {
+          "label": "Indicator",
+          "value": "LED showing remaining capacity"
+        },
+        {
+          "label": "Weight",
+          "value": "1.4 pounds"
+        },
+        {
+          "label": "Use named",
+          "value": "Routers, modems, cameras and travel"
+        }
+      ],
+      "description": "The SKE publishes the least of any pick here, and that is the story of its place at the bottom of this list. There is no VA, no watt rating, no watt-hour figure and no amp limit for any port, only a 20000mAh label and a list of voltages. A milliamp hour number needs a voltage to become energy, and the unit never gives the one that matters.\n\nWhat it does offer is breadth for a low price: 5V, 9V and 12V DC outputs plus USB and Type-C ports, an LED that shows how full the pack is, and a case that weighs 1.4 pounds. It also claims automatic voltage regulation, which on a DC pack is a vague phrase rather than a rating. Beside the Shanqiu, which prints 74Wh and a 60W ceiling, it is the same idea with the arithmetic removed.\n\nThat makes it a sensible second unit and an awkward first one. A router that sits on a 12V adapter of unknown amps is a gamble on this pack, because no port rating tells you whether it will hold. Anyone who needs a surge protector, a mains outlet or a runtime they can verify should buy the APC BE600M1 instead. Use it for a camera, a hotspot or a trip, and let the Shanqiu carry the router.",
+      "bestFor": "A low voltage camera or hotspot that also wants a power pack for trips.",
+      "pros": [
+        "Offers 5V, 9V and 12V DC plus USB and Type-C from a single compact pack",
+        "LED capacity indicator shows how full the pack is before a storm arrives",
+        "At 1.4 pounds it moves from the router shelf to a bag without any effort",
+        "Large 20000mAh label gives enough reserve for light loads over an evening"
+      ],
+      "cons": [
+        "No watt-hours, ceiling or per-port amps are printed, so sizing is guesswork",
+        "Portable build has no surge protection and AVR on DC is a vague promise"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0CQR5GMN4?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41CH0ulmnKL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "VA against watts, and who prints both",
+      "explanation": "At this cap the APC BE600M1 and BE425M and the CyberPower ST425 print both numbers, giving 600VA over 330W, 425VA over 255W and 425VA over 260W. The ratio between them is the power factor, about 0.55 for the BE600M1 and 0.6 for the BE425M, and it tells you the watts are the true ceiling. The DC units print watts or amps only, so there is no VA to inflate. A mains unit that printed VA alone would have hidden its real limit, and none of these six does. Where the two ratings sit far apart, as they would on a gaming unit, the gap would be the first thing to question, and at 330W and 255W these small APC units are honest about what a router and a modem need."
+    },
+    {
+      "criterion": "Capacity you can divide by load",
+      "explanation": "Only the Shanqiu prints a watt-hour figure, 74Wh, which divides by your gear's draw to give hours. At 10W combined that is a little under seven hours before losses. The Hosyond prints no capacity at all, and the mains units print minutes at a load instead: 23 minutes at 100W for the BE600M1, 15 minutes at 100W for the BE425M. Choose the unit whose figure you can use in a sum, and discount the one that only says several hours. A runtime at a stated 100W is also a safe upper bound for a router, because the draw of a router and modem sits far below it and the minutes only stretch."
+    },
+    {
+      "criterion": "Where the cap actually bites",
+      "explanation": "The BE600M1 and the Shanqiu sit in the upper band of this cap, and the CyberPower ST425 and the Hosyond sit lower. That pushes the choice toward what a few extra dollars buy: 75 more watts and a replaceable battery from APC, or a named 74Wh capacity from Shanqiu. Prices move, so treat the $100 line as a ceiling rather than a quote, and expect the BE600M1 to be the first to cross it. The Shanqiu is the other pick near the line, and if either moves above the cap, the BE425M and the CyberPower ST425 are the fallbacks that stay inside it."
+    },
+    {
+      "criterion": "Battery you can service",
+      "explanation": "A small sealed battery fades in three to five years whatever the weather. The BE600M1 names APCRBC154 as a cartridge you swap yourself, while the BE425M, the ST425 and both DC units never say so, and the Shanqiu states plainly that no standalone batteries are sold. For a unit that sits idle for years, serviceability is worth more than a few extra watts, because a router UPS spends most of its life waiting and the battery ages while it waits."
+    },
+    {
+      "criterion": "Outlet split and alarms",
+      "explanation": "The APC BE600M1 has 5 backed outlets and 2 surge only, the BE425M has 4 and 2, and the CyberPower ST425 has 4 and 4. A modem, a router and an ONT use three backed sockets before anything else is plugged in. Only the APC BE425M advertises a quick-mute alarm. A device plugged into the wrong sort of outlet gets surge protection and no backup, so label the sockets the day you install the unit. An alarm that cannot be muted at night is the usual reason a unit ends up unplugged."
+    },
+    {
+      "criterion": "Voltage and amp match on DC",
+      "explanation": "A DC unit is useless if the plug and rating do not match your router. The Hosyond gives 12V at 1A, the Shanqiu gives two 12V ports that share 5A, and neither suits a router whose adapter label says more than the port can supply. Read the label on your router's brick, and size the DC unit to at least the amps printed there. A connector that does not fit is solved by an adaptor, while a voltage that does not match can damage the router, so never guess the voltage."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Both ratings or neither",
+      "description": "I checked whether each mains unit printed its VA and its watts together, because a lone VA figure hides the real limit. The APC BE600M1, the BE425M and the CyberPower ST425 all print both, and none of the three flatters itself. DC units were checked for watts or amps instead, since they have no VA at all."
+    },
+    {
+      "title": "A runtime or a capacity that can be divided",
+      "description": "We evaluated the picks on whether a hours claim can be turned into arithmetic. The BE600M1 prints 23 minutes at 100W, the BE425M prints 15 minutes at 100W, and the Shanqiu prints 74Wh. The Hosyond prints nothing to divide, so it ranks below units whose claims can be checked."
+    },
+    {
+      "title": "How the cap constrains the lineup",
+      "description": "Every pick here sits at or under $100, with the BE600M1 and Shanqiu closest to the line. No unit was kept because it was cheap; each was kept because it explains what it does, so cheaper still units that print only a milliamp hour figure were dropped. Hosyond survived the cut for its PoE port, and it ranks low because its capacity is the one number it never prints."
+    },
+    {
+      "title": "Battery serviceability and warranty",
+      "description": "The APC BE600M1 names a replaceable cartridge, the BE425M carries a 3 year warranty, the CyberPower ST425 includes its battery in a 3 year warranty, and the Shanqiu says its pack is not swappable. These were weighed against each other as separate promises rather than one blended note, since a warranty on a sealed battery is a different thing from a cartridge you can buy."
+    },
+    {
+      "title": "What the score weights",
+      "description": "Scores here lean on a single axis, the pairing of VA and watts, because at this cap that pairing separates straight sellers from flatterers. Capacity, outlets and warranty fill in the rest, all read from what each unit prints and how someone who has plugged in a router would use it."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the ratings reveal",
+      "intro": "A mains unit that prints both its VA and its watts has already shown its real limit.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A router, modem and desktop together",
+            "Watts at or above 330 and a stated runtime",
+            "APC BE600M1"
+          ],
+          [
+            "A router and modem on a wall",
+            "A small unit with a mute button",
+            "APC BE425M"
+          ],
+          [
+            "A strip full of chunky adapters",
+            "Outlets spaced for bricks",
+            "CyberPower ST425"
+          ],
+          [
+            "A router and a camera on PoE",
+            "A DC unit with a PoE port",
+            "Hosyond Mini DC UPS"
+          ]
+        ]
+      },
+      "note": "The Shanqiu covers the DC routers the APC units cannot, provided its 12V ports match your adapter."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Most failures at this price trace to a mismatched port or a battery that faded.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The router reboots on a DC unit",
+            "The adapter needs more amps than the port gives",
+            "Shanqiu Mini UPS"
+          ],
+          [
+            "Internet dies in a few minutes",
+            "A small cell and an inverter loss",
+            "Shanqiu Mini UPS"
+          ],
+          [
+            "The modem has no backup",
+            "It is in a surge only socket",
+            "APC BE600M1"
+          ],
+          [
+            "The alarm keeps waking the house",
+            "No quick mute on the unit",
+            "APC BE425M"
+          ]
+        ]
+      },
+      "note": "A power factor near 0.55 on the BE600M1 is normal at this size and not a fault."
+    },
+    {
+      "subheading": "Mains versus DC at under $100",
+      "intro": "Both families fit the cap, and they trade different things.",
+      "cards": [
+        {
+          "label": "Mains for mixed loads",
+          "text": "The APC BE600M1 and BE425M back up sockets for a PC as well as a router, and print runtimes at 100W that you can check."
+        },
+        {
+          "label": "DC for hours",
+          "text": "The Shanqiu's 74Wh runs a 10W pair for a little under seven hours before losses, which no mains unit here can match."
+        },
+        {
+          "label": "PoE for cameras",
+          "text": "The Hosyond is the only pick with a PoE port, at 15V or 24V and 0.6A, so one small camera and a router can share it."
+        },
+        {
+          "label": "Spacing for crowded desks",
+          "text": "The CyberPower ST425 spaces its outlets for transformer bricks, which solves a modem blocking its neighbour at the cost of a stated runtime."
+        }
+      ]
+    },
+    {
+      "subheading": "How much battery the cap really buys",
+      "intro": "Runtime numbers at this price are small, and arithmetic shows how small.",
+      "table": {
+        "headers": [
+          "Your load",
+          "What the published figure implies",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "100W for a PC and router",
+            "23 minutes is the stated ceiling",
+            "APC BE600M1"
+          ],
+          [
+            "100W on the smaller unit",
+            "15 minutes is the stated ceiling",
+            "APC BE425M"
+          ],
+          [
+            "10W for a router and modem",
+            "74Wh gives a little under seven hours",
+            "Shanqiu Mini UPS"
+          ],
+          [
+            "Unknown draw, small unit",
+            "No runtime is printed",
+            "CyberPower ST425"
+          ]
+        ]
+      },
+      "note": "The Hosyond promises several hours and prints neither a load nor a capacity, so its figure cannot be checked."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Each saving at this cap costs one specific thing.",
+      "cards": [
+        {
+          "label": "ST425 gives up the runtime",
+          "text": "The CyberPower ST425 is the lightest and best spaced mains unit here, and it pays for that with no stated runtime and no mute button against the APC BE425M."
+        },
+        {
+          "label": "Hosyond gives up the capacity",
+          "text": "The Hosyond is the cheapest route to a PoE port, and it pays with a battery size that is never printed against the Shanqiu's 74Wh."
+        },
+        {
+          "label": "Shanqiu gives up the surge cover",
+          "text": "The Shanqiu buys the largest stated DC capacity and pays with no surge protection and a pack nobody can swap."
+        },
+        {
+          "label": "BE425M gives up the runway",
+          "text": "The APC BE425M buys a 3 year warranty and a mute button and gives up ten minutes of runtime against the BE600M1 at the same 100W."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "600VA / 330W",
+      "meaning": "The APC BE600M1 prints apparent and real power together, a ratio near 0.55 that sets the true ceiling.",
+      "watchFor": "A unit that prints VA only has not told you its limit."
+    },
+    {
+      "spec": "15 minutes at 100W",
+      "meaning": "The BE425M ties its minutes to a named 100W draw, so it is a ceiling for anything lighter.",
+      "watchFor": "Runtime scales steeply, so the figure at 20W is not a simple multiple of the figure at 100W, and the APC BE425M prints no number for it."
+    },
+    {
+      "spec": "74Wh",
+      "meaning": "The Shanqiu's energy figure turns a load into hours with one division, before conversion losses.",
+      "watchFor": "A milliamp hour figure with no voltage is not a capacity."
+    },
+    {
+      "spec": "85V to 265V AC input",
+      "meaning": "The Hosyond accepts a wide mains range, so it runs from a US or an overseas supply without an adapter.",
+      "watchFor": "Input range does not tell you the output capacity, and the Hosyond prints no battery size anywhere."
+    },
+    {
+      "spec": "Transformer spaced",
+      "meaning": "The CyberPower ST425 spreads its sockets so bulky modem and router bricks do not overlap.",
+      "watchFor": "Spacing is not a rating, so check that the outlet you use is a backed one."
+    },
+    {
+      "spec": "12V at 1A",
+      "meaning": "The Hosyond's 12V port suits a small router, and anything needing more will brown out.",
+      "watchFor": "The label on your router's own adapter states the amps you need."
+    },
+    {
+      "spec": "Quick-mute alarm",
+      "meaning": "The APC BE425M lets you silence the beep with a press, a feature no other mains pick here names.",
+      "watchFor": "Muting hides the warning, so watch the status light, and press the button only after you have read why the unit sounded."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Simulate an outage",
+      "interval": "Every three months",
+      "why": "Pull the mains plug and confirm the modem stays up. The APC BE600M1 and BE425M both fail visibly when their battery fades, with the modem dropping within seconds rather than minutes."
+    },
+    {
+      "task": "Replace the cartridge",
+      "interval": "Every three to five years",
+      "why": "The BE600M1 takes APCRBC154, which you swap yourself. The CyberPower ST425 is not described as replaceable."
+    },
+    {
+      "task": "Top up the DC pack",
+      "interval": "Every month",
+      "why": "The Shanqiu and Hosyond sit at full charge for months, and a lithium pack that is never cycled can lose capacity."
+    },
+    {
+      "task": "Check the adapter label",
+      "interval": "Whenever you change a router",
+      "why": "A new router may draw more than the Hosyond's 1A on 12V, and a quiet brown out is the symptom."
+    },
+    {
+      "task": "Re-label the outlets",
+      "interval": "After any rewiring",
+      "why": "The ST425 has four backed sockets in a row of eight, and a moved cable can fall into a surge only one."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a sub $100 UPS good enough for a router?",
+      "a": "Yes, because a router draws a few tens of watts and the units here are sized for that and more. What changes between them is the runtime, the battery serviceability and whether the ratings are honest. The APC BE600M1 is the best balance of those three, and the DC units are the better choice when the only load is a router and a modem and the outage is long."
+    },
+    {
+      "q": "Why do the DC units not print VA?",
+      "a": "VA is an AC concept, and a DC unit supplies direct current at a few volts. They print watts, amps and a battery capacity instead. The Shanqiu is the one that prints its watt-hours at 74Wh, which is the number that lets you do the sum. Divide it by the watts your router and modem draw together and subtract a margin for conversion losses."
+    },
+    {
+      "q": "Can the Hosyond power my router for hours?",
+      "a": "Hosyond says several hours and prints no battery capacity or load behind it. That claim has no figure to check, so treat it as unproven. If hours are the goal, the Shanqiu's 74Wh is a number you can work with, and the Hosyond is better bought for its PoE port than for its endurance."
+    },
+    {
+      "q": "Will a 425VA unit run a PC and a router?",
+      "a": "Both the APC BE425M and the CyberPower ST425 are rated 255W and 260W, which is enough for a modest PC plus a router for a short time. The runtime falls sharply at those loads, and the BE425M quotes only 15 minutes at 100W. A PC makes a bigger unit sensible, and the APC BE600M1 at 330W is the smallest one here that leaves headroom."
+    },
+    {
+      "q": "What does the $100 cap mean for the BE600M1?",
+      "a": "The BE600M1 sits in the upper band of the cap, so it is the pick most likely to cross the line when prices move. If that happens, the BE425M and the ST425 are the fallbacks, and the Shanqiu stays lower. Check the current figure before you buy, and remember the cap is a hard line for this list."
+    },
+    {
+      "q": "Do I need pure sine for a router?",
+      "a": "No. A router's small adapter accepts a stepped wave, and the CyberPower ST425's simulated sine is no obstacle. Pure sine matters for PCs with active PFC supplies, which a router does not have, so the money saved on the waveform is better spent on a cartridge you can swap."
+    },
+    {
+      "q": "How do I check a DC unit fits my router?",
+      "a": "Read the label on the router's adapter, note the voltage and the amps, and match them to a port that offers at least that. The Shanqiu's two 12V ports share 5A, and the Hosyond's 12V port gives 1A. A connector size mismatch is fixed by an adaptor and a voltage mismatch is not, so check the volts first and the plug second."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Motion Sensor for Zigbee Networks",
+      "href": "/guide/best-motion-sensor-for-zigbee-networks"
+    },
+    {
+      "title": "Best KVM Switch Under $100",
+      "href": "/guide/best-kvm-switch-under-100"
+    },
+    {
+      "title": "Best Video Doorbell Under $100",
+      "href": "/guide/best-video-doorbell-under-100"
+    },
+    {
+      "title": "Best Video Doorbell Without WiFi",
+      "href": "/guide/best-video-doorbell-without-wifi"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg"
+}

@@ -1,0 +1,779 @@
+{
+  "guideSlug": "best-docking-station-for-dual-4k-monitors-under-50",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "docking station for dual 4k monitors under $50",
+  "guideTitle": "Best Docking Stations for Dual 4K Monitors Under $50 (2026)",
+  "metaTitle": "Best Dual 4K Docking Station Under $50",
+  "metaDescription": "Six dual 4K docks at the $50 line, judged on how each splits one USB-C cable between two screens, what that needs from your laptop, and what a Mac does.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Two monitors from one USB-C cable is a trick of bookkeeping. The laptop sends a single stream of video down the cable, and something has to cut that stream in two and hand each half to a screen. There are only two ways to do it, and a dock at the lowest price tier uses the cheaper of them. It is worth knowing which, because the method decides what your laptop and your operating system must already be able to do.",
+    "The first method is DisplayPort multi-streaming, which asks the laptop's graphics to produce two separate pictures and the operating system to accept the arrangement. It costs the dock very little, since the splitting happens on the laptop, and it fails the moment the laptop or the operating system declines. The second method is software: a driver on the laptop draws the second screen, compresses it and sends it over USB, which works nearly anywhere and costs processor time. Neither method is a fault: they are two bargains with different costs.",
+    "At the bottom of the price range the choice is made for you, because the software route needs a chip that has its own price. So the useful questions are narrower. Which cheap dock states what it needs from the laptop, which one admits what happens on a Mac, and which one keeps enough ports after paying for the second screen. This guide ranks six on those three, in that order."
+  ],
+  "expertTake": "Start with the laptop and its operating system, because a dock at this price can only pass on what they already do. Windows laptops with a modern DisplayPort output usually extend two screens through multi-streaming, and macOS usually mirrors instead. If you own a Mac and want two different windows, none of these is the answer. Otherwise rank on refresh rate for both outputs, then on the charge figure that reaches the laptop.",
+  "products": [
+    {
+      "asin": "B0HGPVX5KQ",
+      "badge": "Best at saying what it needs",
+      "name": "JCYMELE 12-in-1 dock, dual DisplayPort 4K 120Hz, HDMI, 90W",
+      "specs": [
+        "Dual DP 4K 120Hz",
+        "HDMI 4K 60Hz",
+        "100W in, 90W out",
+        "Gigabit Ethernet",
+        "10Gbps USB-C"
+      ],
+      "specList": [
+        {
+          "label": "Video outputs",
+          "value": "2 DisplayPort and 1 HDMI"
+        },
+        {
+          "label": "Two screens",
+          "value": "4K 120Hz each on DisplayPort, needs a DisplayPort 1.4 laptop"
+        },
+        {
+          "label": "Three screens",
+          "value": "4K 60Hz each"
+        },
+        {
+          "label": "Power",
+          "value": "100W input, up to 90W to the laptop"
+        },
+        {
+          "label": "USB",
+          "value": "2 USB-C at 10Gbps, 2 USB-A 3.0"
+        },
+        {
+          "label": "Ethernet",
+          "value": "1000Mbps"
+        },
+        {
+          "label": "Cards",
+          "value": "SD and TF, up to 104MB/s"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "Mirror mode only"
+        }
+      ],
+      "description": "The JCYMELE leads this list because it is the only dock that tells you the conditions under which its headline works. Two DisplayPort outputs can each reach 4K at 120Hz, but only from a laptop with DisplayPort 1.4 output and only with monitors and cables rated for it. With all three outputs in use, every screen drops to 4K at 60Hz, and JCYMELE prints that number too.\n\nThe maker states that full independent triple display needs a Windows laptop with Thunderbolt 4 or better. It adds that a MacBook gets mirror mode only. That candour is what a multi-streaming dock owes the buyer, because everything it can do is borrowed from the laptop and a vague promise would be worse than none.\n\nCharging is a clear 100W in and up to 90W out. Two USB-C ports at 10Gbps, two USB-A 3.0 ports, SD and TF slots and Gigabit Ethernet make it the best stocked dock in the list. It uses DisplayPort rather than a pair of HDMI outputs, so the monitors need DisplayPort cables or adapters, and a buyer whose screens only have HDMI should look at the Anker below. A Mac owner should skip it altogether.",
+      "bestFor": "A Windows laptop with DisplayPort 1.4 and monitors that take DisplayPort, where fast refresh matters.",
+      "pros": [
+        "States its conditions for 4K 120Hz, so the headline is checkable before you buy",
+        "Dual DisplayPort outputs reach 4K 120Hz, the fastest refresh at this price",
+        "100W in and up to 90W out gives a charge budget you can plan around",
+        "Gigabit Ethernet and two 10Gbps USB-C ports make it a complete desk"
+      ],
+      "cons": [
+        "A Mac gets mirror mode only, which defeats the point of two screens",
+        "Three screens at once drop every one of them to 4K 60Hz",
+        "Two DisplayPort outputs mean HDMI-only monitors need adapters"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0HGPVX5KQ?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41wN7MYkBdL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GVJBCZXM",
+      "badge": "Best at stating the shared bandwidth",
+      "name": "SWITCHFLUX triple display dock, two DP 4K 120Hz, HDMI 4K 60Hz",
+      "specs": [
+        "Two DP at 4K 120Hz",
+        "HDMI 4K 60Hz",
+        "38Gbit/s total video",
+        "100W PD",
+        "Gigabit Ethernet"
+      ],
+      "specList": [
+        {
+          "label": "Video outputs",
+          "value": "2 DisplayPort at 4K 120Hz, 1 HDMI at 4K 60Hz"
+        },
+        {
+          "label": "Total video bandwidth",
+          "value": "38Gbit/s"
+        },
+        {
+          "label": "Charging",
+          "value": "100W PD, charge-only port, charger not included"
+        },
+        {
+          "label": "USB",
+          "value": "4 USB 3.0-A and 1 USB-C 3.0, data only on the USB-C"
+        },
+        {
+          "label": "Ethernet",
+          "value": "Gigabit RJ45"
+        },
+        {
+          "label": "Audio",
+          "value": "3.5mm combo jack"
+        },
+        {
+          "label": "Laptop port",
+          "value": "Full-featured USB-C or Thunderbolt 3 or 4 with DP Alt Mode"
+        },
+        {
+          "label": "Drivers",
+          "value": "None required"
+        }
+      ],
+      "description": "The SWITCHFLUX is the dock that prints the bandwidth, and that one figure explains the rest of its behaviour. It states a 38Gbit/s total for video, shared among two DisplayPort outputs at 4K and 120Hz each and one HDMI output at 4K and 60Hz. A shared pool is the honest way to describe multi-streaming, and it tells you why plugging in all three outputs cannot give each the maximum.\n\nIt asks for a full-featured USB-C or Thunderbolt 3 or 4 port with DisplayPort Alt Mode, which is the real gate, because a USB-C port with only charging and data cannot feed it. SWITCHFLUX says it needs no drivers and works with Dell, HP, Lenovo and MacBook laptops, but it says nothing about what a MacBook does with the second screen, so I would not assume extension.\n\nThe PD port takes 100W with the charger and cable not included, and no output figure is printed for how much reaches the laptop. Compared with the JCYMELE, which prints 90W out, the SWITCHFLUX leaves that arithmetic to you. It has four USB 3.0 ports, a USB-C data port, Gigabit Ethernet and audio, which makes it a dock for a desk, not a bag. Anyone on a Mac who needs two different windows should look past it.",
+      "bestFor": "A Windows desk with two fast DisplayPort monitors and a hardwired network.",
+      "pros": [
+        "States 38Gbit/s as the shared video total, which is the real design limit",
+        "Dual 4K 120Hz on DisplayPort suits a fast monitor pair on a Windows laptop",
+        "Four USB 3.0-A ports and Gigabit Ethernet cover a full wired desk",
+        "No driver is needed, which keeps a work laptop's software untouched"
+      ],
+      "cons": [
+        "Says nothing about how a MacBook handles the second screen",
+        "Prints no output figure, so the charge reaching the laptop is a guess",
+        "Charger and cable are not included, so a 100W brick is an extra cost"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0GVJBCZXM?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41-wj3BBXSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GX4MGD9X",
+      "badge": "Best at naming MST on Windows",
+      "name": "UANTIN 10-in-1 USB-C dock, dual HDMI 4K 30Hz, 100W PD",
+      "specs": [
+        "Dual HDMI 4K 30Hz",
+        "MST on Windows",
+        "100W in, 85W out",
+        "Two 5Gbps USB-C",
+        "Aluminium body"
+      ],
+      "specList": [
+        {
+          "label": "Displays",
+          "value": "Two HDMI at up to 4K 30Hz"
+        },
+        {
+          "label": "Method",
+          "value": "MST extend on Windows, mirror on macOS"
+        },
+        {
+          "label": "Power",
+          "value": "Up to 100W in, about 15W reserved, up to 85W out"
+        },
+        {
+          "label": "USB-C",
+          "value": "Two ports at 5Gbps, data only"
+        },
+        {
+          "label": "USB-A",
+          "value": "One 3.0 at 5Gbps, two 2.0"
+        },
+        {
+          "label": "Cards",
+          "value": "SD and microSD"
+        },
+        {
+          "label": "Host cable",
+          "value": "Built-in nylon braided, 0.98 ft"
+        },
+        {
+          "label": "Drivers",
+          "value": "None required"
+        }
+      ],
+      "description": "The UANTIN is the one dock here that names the mechanism in plain words. On Windows it extends the two HDMI screens through MST, and on macOS it mirrors, with no driver in either case. That sentence is the whole story of a dock at this price, and I would rather read it on the box than discover it on the desk.\n\nThe price of that candour is 4K at 30Hz on both screens. At 30Hz a cursor loses a frame for every one it keeps, and scrolling a long page makes the text smear, which a spreadsheet will forgive and a video will not. The JCYMELE and the SWITCHFLUX run the same multi-streaming approach at far higher refresh rates, but they use DisplayPort and cost more.\n\nPower arithmetic is stated well: about 15W is reserved for the dock and up to 85W reaches the laptop from a 100W input. Two USB-C ports carry 5Gbps data only, and the body is aluminium with a built-in braided cable of 0.98 feet. There is no Ethernet. A Mac owner who wants two separate windows should buy something with DisplayLink instead, and a buyer who scrolls video for a living should skip the 30Hz ceiling.",
+      "bestFor": "A Windows laptop with two HDMI monitors that show documents, not motion.",
+      "pros": [
+        "Names MST on Windows and mirror on macOS, so the mechanism is clear",
+        "Two HDMI outputs suit common office monitors without any adapters",
+        "States 15W reserved and 85W delivered, so the charge arithmetic is open",
+        "Aluminium body and braided cable are built to survive a daily commute"
+      ],
+      "cons": [
+        "Both screens run at 4K 30Hz, which makes scrolling and video choppy",
+        "No Ethernet port is stated, so a wired desk needs another device",
+        "A Mac mirrors both screens and never extends them across the dock"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0GX4MGD9X?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41NDxCWyQNL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0874M3KW4",
+      "badge": "Best for one screen at 60Hz",
+      "name": "Anker 8-in-1 USB-C dock, dual HDMI, 4K 60Hz single, 85W",
+      "specs": [
+        "4K 60Hz single screen",
+        "Dual HDMI 4K 30Hz",
+        "85W pass-through",
+        "Gigabit Ethernet",
+        "18 month warranty"
+      ],
+      "specList": [
+        {
+          "label": "One screen",
+          "value": "4K 60Hz over HDMI"
+        },
+        {
+          "label": "Two screens",
+          "value": "4K 30Hz on both HDMI ports"
+        },
+        {
+          "label": "Charging",
+          "value": "Up to 85W pass-through, 100W charger and C-to-C cable needed"
+        },
+        {
+          "label": "USB",
+          "value": "Two USB-A data ports"
+        },
+        {
+          "label": "Ethernet",
+          "value": "1Gbps"
+        },
+        {
+          "label": "Cards",
+          "value": "microSD and SD"
+        },
+        {
+          "label": "Warranty",
+          "value": "18 months"
+        },
+        {
+          "label": "OS",
+          "value": "Windows 10 and 11 and ChromeOS, not Linux, identical screens on macOS"
+        }
+      ],
+      "description": "The Anker is the best dock in this lineup for one screen and a decent one for two, and it puts the difference in its own text. A single monitor runs at 4K and 60Hz over HDMI, while a pair of displays runs at 4K and 30Hz. That is the multi-streaming trade-off in one sentence, and the Anker is the maker that spells it out in the title area rather than three paragraphs down.\n\nCharging is up to 85W pass-through, with a 100W wall charger and a USB-C to USB-C cable required and not included. Gigabit Ethernet and two USB-A data ports round out a short list, with an SD and microSD slot pair. On macOS the two external displays show the same picture, so a Mac does not get independent screens, and Anker says the dock is not compatible with Linux.\n\nIt carries an 18 month warranty, which is hardware cover and no promise about Chrome OS or Windows updates. At this price band it sits closest to the line, so it is the pick most likely to drift above the cap. Compare it with the UANTIN, which prints the same 30Hz ceiling for two screens inside an aluminium body, and with the JCYMELE if both of your screens need to refresh faster.",
+      "bestFor": "A single 4K monitor at 60Hz now, with an occasional second screen at 30Hz.",
+      "pros": [
+        "States 4K 60Hz for one screen and 4K 30Hz for two, so nothing is hidden",
+        "Gigabit Ethernet and 85W pass-through suit a home office laptop on a wired line",
+        "A printed 18 month warranty gives the budget tier a real term to read",
+        "Plain port list is easy to understand and easy to match to a desk"
+      ],
+      "cons": [
+        "Two screens fall to 4K 30Hz, visibly choppy for moving content",
+        "Only two USB-A data ports, and no USB-C data port for a modern drive",
+        "Not compatible with Linux, and a Mac mirrors both screens"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0874M3KW4?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41jaFGKHJgL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CRDJRZP6",
+      "badge": "Best at showing the trade-off",
+      "name": "HoDo 8-in-1 USB-C dock, 2 HDMI plus DP plus VGA, 87W",
+      "specs": [
+        "Dual HDMI 4K 60Hz and 30Hz",
+        "DisplayPort 4K 60Hz",
+        "VGA 1080p",
+        "100W in, 87W out",
+        "Three USB 2.0"
+      ],
+      "specList": [
+        {
+          "label": "HDMI",
+          "value": "Two ports, one at 4K 60Hz and one at 4K 30Hz"
+        },
+        {
+          "label": "DisplayPort",
+          "value": "One port at 4K 60Hz, DP 1.4 laptop needed"
+        },
+        {
+          "label": "VGA",
+          "value": "1080p, and connecting it caps every display at 1080p"
+        },
+        {
+          "label": "Four screens",
+          "value": "All four outputs run at 1080p 60Hz"
+        },
+        {
+          "label": "Power",
+          "value": "Up to 100W in, 87W out, 65W adapter minimum"
+        },
+        {
+          "label": "USB",
+          "value": "Three USB 2.0 ports at up to 480Mbps"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "External screens show the same picture"
+        },
+        {
+          "label": "Laptop port",
+          "value": "Full-featured USB-C with DisplayPort Alt Mode"
+        }
+      ],
+      "description": "The HoDo is the dock that demonstrates what the other five save you from. It offers four video outputs, which sounds like the best deal here, and the fine print shows each of the four has a cost. Two HDMI ports run at 4K and either 60Hz or 30Hz, one at each speed, and the DisplayPort runs 4K at 60Hz.\n\nUsing all four outputs drops every one to 1080p at 60Hz, and plugging in the VGA port alone caps every display at 1080p. That is multi-streaming at its most transparent: one pool of video bandwidth, divided by whatever you plug in. For two 4K screens at 60Hz, a combination of DisplayPort and HDMI 1 is the one to use, and the second HDMI port is the weak link.\n\nThe power figures are 100W in and 87W out, with a 65W adapter named as the minimum and a warning that a weaker charger may trigger a system warning. USB is three USB 2.0 ports at 480Mbps, which is slow for any drive and fine for a keyboard and a mouse. A Mac shows the same picture on every external screen. The dock suits a Windows laptop that wants one 4K screen and a spare, and it does not suit a Mac or a video editor.",
+      "bestFor": "A Windows laptop with one 4K monitor and a spare screen of any quality, on a mostly document desk.",
+      "pros": [
+        "Four video outputs let a Windows laptop run a crowded office desk",
+        "Prints its own limits plainly, including the VGA cap and the four-screen drop",
+        "States 100W in and 87W out, with a 65W minimum charger named",
+        "DisplayPort 4K 60Hz plus HDMI 4K 60Hz gives a usable two-screen pair"
+      ],
+      "cons": [
+        "Three USB 2.0 ports at 480Mbps are too slow for a modern external drive",
+        "The second HDMI port tops out at 4K 30Hz, so the pair is uneven",
+        "Plugging in VGA or a fourth screen drops everything to 1080p"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0CRDJRZP6?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41oeLbIgAwL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GC9PQ41M",
+      "badge": "Most ports, with the Mac limit stated",
+      "name": "MOKiN 14-in-1 dock, two HDMI plus two DP, Ethernet, 87W PD",
+      "specs": [
+        "Two HDMI and two DisplayPort",
+        "Gigabit Ethernet",
+        "87W PD",
+        "Screen off button",
+        "Single stream on Mac"
+      ],
+      "specList": [
+        {
+          "label": "Video ports",
+          "value": "2 HDMI and 2 DisplayPort, three screens at once"
+        },
+        {
+          "label": "Refresh rate",
+          "value": "Not stated for dual 4K"
+        },
+        {
+          "label": "Charging",
+          "value": "Title prints 87W PD, port takes up to 100W"
+        },
+        {
+          "label": "USB",
+          "value": "Two USB-C and one USB-A at 5Gbps, two USB-A 2.0"
+        },
+        {
+          "label": "Ethernet",
+          "value": "1000Mbps"
+        },
+        {
+          "label": "Cards",
+          "value": "SD and microSD"
+        },
+        {
+          "label": "Controls",
+          "value": "Short-press screen off"
+        },
+        {
+          "label": "Mac behaviour",
+          "value": "SST mode, all screens mirror"
+        }
+      ],
+      "description": "The MOKiN has the most connectors of the six, and it finishes last because it says the least about speed. Two HDMI and two DisplayPort outputs can be mixed as two HDMI plus one DisplayPort or two DisplayPort plus one HDMI, which is three monitors from a single cable on a capable Windows laptop. What no one tells you is the refresh rate when two or three of them run together.\n\nIt does say how it works, which is the useful part. On a Mac the dock runs in SST mode, a single stream, so all external screens show the same picture, and MOKiN states this outright. The title prints 87W of Power Delivery and the port accepts 100W, so the sensible planning figure is 87W and a charger of 100W or more is wise for full load.\n\nSD and microSD slots, Gigabit Ethernet and five 5Gbps USB ports round out a good desk dock, and a short press on the button blanks the screens. The package holds the dock, a manual and two cables with no charger. Compared with the HoDo it is the more complete dock, and it is the better pick for three screens on Windows, though two 4K screens at 60Hz are not promised.",
+      "bestFor": "A Windows laptop on a three-screen desk where Ethernet and USB matter as much as video.",
+      "pros": [
+        "Four video outputs allow three screens on a capable Windows laptop",
+        "Gigabit Ethernet and five 5Gbps USB ports make it a full desk dock",
+        "Names SST mode on a Mac, so the mirroring limit is not a surprise",
+        "A short press on the button blanks the screens for a quick privacy lock"
+      ],
+      "cons": [
+        "No refresh rate is printed for two or three screens running at once",
+        "A Mac shows every screen identically, which defeats a multi-monitor desk",
+        "The 87W in the title is below the 100W the port accepts, and no charger ships"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0GC9PQ41M?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51esCN05HhL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The method behind the second screen",
+      "explanation": "Every dock here splits one DisplayPort stream between its outputs, a method called MST, and none of the six uses a driver-based DisplayLink chip. MST costs the dock almost nothing and hands the work to the laptop's graphics and the operating system. The UANTIN names MST on Windows outright, the JCYMELE says full triple display needs a Windows laptop with Thunderbolt 4, and every one of them admits a Mac mirrors. DisplayLink docks, which need a driver and spend processor time, cost more than this cap allows. The practical outcome is that you are buying a Windows feature in a metal box, and you should price the dock accordingly."
+    },
+    {
+      "criterion": "Refresh rate when both screens run",
+      "explanation": "The headline refresh rate is the best case with one screen, and the number that matters is the one with both lit. The JCYMELE holds 4K 120Hz on two DisplayPort outputs and drops to 4K 60Hz with three, the Anker holds 4K 60Hz for one screen and 4K 30Hz for two, and the HoDo drops all four outputs to 1080p. Ask for the two-screen figure, not the single-screen one, before you buy. Only the MOKiN prints no two-screen figure at all, so treat that silence as the lower number."
+    },
+    {
+      "criterion": "What the laptop already does",
+      "explanation": "A dock on MST borrows everything from the laptop. The SWITCHFLUX needs a full-featured USB-C or Thunderbolt 3 or 4 port with DisplayPort Alt Mode, the JCYMELE needs DisplayPort 1.4 for 4K 120Hz, and the HoDo says plainly that a USB-C port with only data and charging cannot use it. A laptop whose port lacks video output cannot use any dock here, whatever it costs, so test the port before the dock. The test takes thirty seconds: plug a single monitor straight into the laptop's USB-C port with a cable and see if a picture appears."
+    },
+    {
+      "criterion": "Power in and power out",
+      "explanation": "Where a dock prints both figures, the output is the one that charges. The JCYMELE gives up to 90W from 100W, the HoDo gives 87W, the UANTIN gives 85W and the Anker gives up to 85W. A 90W laptop on the UANTIN will lose charge under load. The SWITCHFLUX prints only its 100W input, which leaves the figure that matters unknown. A phone-class charger will keep a thin laptop alive while it browses and will not keep up with a game or a render."
+    },
+    {
+      "criterion": "Ethernet and USB speed",
+      "explanation": "The JCYMELE, the SWITCHFLUX, the Anker, the HoDo, and the MOKiN all carry wired networking where the UANTIN does not, though the HoDo's three USB 2.0 ports at 480Mbps are slow for a drive. The JCYMELE's two USB-C ports at 10Gbps are the fastest here and the MOKiN's five 5Gbps ports the most numerous. Decide which of network, drive speed or port count you need before picking. The Anker offers Gigabit and two USB-A ports, which is the thinnest port list here and still enough for a laptop that only needs a keyboard, a mouse and a network."
+    },
+    {
+      "criterion": "Warranty and software support",
+      "explanation": "Only the Anker prints a term, 18 months, and the other five print none that a buyer can rely on. A warranty covers hardware failure and says nothing about whether a driver or firmware will arrive for a future operating system. At this price the realistic plan is to treat the dock as replaceable in two or three years, and to choose the one whose limits are written down. Where the term is printed, check whether it counts from purchase or from delivery, because docks bought late in a model run can have little cover left."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Reading the mechanism first",
+      "description": "Every dock was read for how it splits the video stream, and for whether the box says so. The UANTIN names MST on Windows and mirroring on macOS, the SWITCHFLUX states its shared 38Gbit/s total and the JCYMELE lists the conditions for 4K 120Hz. A dock that hid the mechanism lost ground to one that stated it."
+    },
+    {
+      "title": "Two screens, not one",
+      "description": "The refresh rate was always read for the case of two screens lit together. The Anker's 4K 60Hz belongs to a single screen and its two-screen rate is 4K 30Hz, so that is the figure it was ranked on. We evaluated the HoDo on its four-screen drop to 1080p as well, because a dock that falls that far with every output in use is making a promise it cannot keep."
+    },
+    {
+      "title": "Mac behaviour, side by side",
+      "description": "The macOS line was read for every dock, because it is where the budget tier fails most often. All six mirror or run a single stream, and the JCYMELE says so before you buy. A dock that was vague about the Mac was marked down, and none of the six earns a recommendation to a Mac owner who wants two independent windows."
+    },
+    {
+      "title": "Where the $50 line cuts",
+      "description": "The cap forces choices, and each pick was read for what it saves: the UANTIN halves the refresh rate, the HoDo spends bandwidth on a VGA port and the Anker drops to 30Hz for two screens. The Anker sits closest to the line in the lineup, so it is the first to drift above the cap."
+    },
+    {
+      "title": "How the Performance Scores were built",
+      "description": "Not a bench result: each Performance Score is our judgement of mechanism. We weighed how a dock splits one cable between two screens, what that split asks of the laptop and the operating system, and which ports survive once the second screen is paid for, from the team's use of this dock class and the printed figures."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from your laptop and its operating system",
+      "intro": "MST works only if the laptop's graphics and the operating system agree to it, so settle that before comparing docks.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A Windows laptop with Thunderbolt 4",
+            "Triple display with independent screens",
+            "JCYMELE 12-in-1"
+          ],
+          [
+            "A Windows laptop with DisplayPort 1.4",
+            "Dual 4K at 120Hz over DisplayPort",
+            "SWITCHFLUX triple display dock"
+          ],
+          [
+            "A Windows laptop with HDMI monitors",
+            "MST to two HDMI ports",
+            "UANTIN 10-in-1"
+          ],
+          [
+            "A single 4K monitor today",
+            "4K 60Hz on one HDMI port",
+            "Anker 8-in-1"
+          ],
+          [
+            "A MacBook that needs two different windows",
+            "A dock with a driver, which none of these six has",
+            "Skip all of them, then compare the UANTIN only for a mirrored pair"
+          ]
+        ]
+      },
+      "note": "The last row is the honest answer for a Mac: DisplayLink docks sit above this cap."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Most complaints about a cheap dock trace to one of the limits below.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The mouse lags on the second screen",
+            "That output is running at 30Hz",
+            "JCYMELE 12-in-1"
+          ],
+          [
+            "Both screens show the same picture on a Mac",
+            "The dock runs a single stream",
+            "MOKiN 14-in-1"
+          ],
+          [
+            "Every screen drops to 1080p",
+            "A VGA port or fourth screen shares the bandwidth",
+            "HoDo 8-in-1"
+          ],
+          [
+            "The laptop charges slowly",
+            "The dock keeps part of the input",
+            "UANTIN 10-in-1"
+          ],
+          [
+            "No wired network",
+            "The dock has no Ethernet port",
+            "Anker 8-in-1"
+          ]
+        ]
+      },
+      "note": "The first three complaints come from the shared video stream, not from a fault in the unit."
+    },
+    {
+      "subheading": "JCYMELE versus SWITCHFLUX",
+      "intro": "These two are close in specification and differ in what they tell you.",
+      "cards": [
+        {
+          "label": "Refresh",
+          "text": "Both claim dual DisplayPort at 4K 120Hz and HDMI at 4K 60Hz, though the JCYMELE adds that all three drop to 4K 60Hz together."
+        },
+        {
+          "label": "Power",
+          "text": "The JCYMELE prints 90W out from 100W in, where the SWITCHFLUX prints only the 100W input."
+        },
+        {
+          "label": "Ports",
+          "text": "The JCYMELE carries two 10Gbps USB-C ports, and the SWITCHFLUX carries four USB 3.0-A ports and a data USB-C."
+        },
+        {
+          "label": "Mac note",
+          "text": "The JCYMELE says plainly that a Mac mirrors, while the SWITCHFLUX says nothing and leaves the buyer to guess."
+        }
+      ]
+    },
+    {
+      "subheading": "What the cap does to the ports",
+      "intro": "The $50 line decides which ports a dock keeps once the video outputs are paid for.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A fast external SSD",
+            "A 10Gbps USB-C port",
+            "JCYMELE 12-in-1"
+          ],
+          [
+            "A crowded keyboard and mouse desk",
+            "Four or more USB-A ports",
+            "SWITCHFLUX triple display dock"
+          ],
+          [
+            "A laptop that lives on a wired line",
+            "Gigabit Ethernet",
+            "MOKiN 14-in-1"
+          ],
+          [
+            "A travel bag",
+            "A short built-in cable",
+            "UANTIN 10-in-1"
+          ],
+          [
+            "A card reader for photos",
+            "SD and microSD slots",
+            "Anker 8-in-1"
+          ]
+        ]
+      },
+      "note": "The UANTIN is the only pick here with no Ethernet at all."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "At this price every dock saves money somewhere you can name.",
+      "cards": [
+        {
+          "label": "HoDo 8-in-1",
+          "text": "The HoDo spends its video bandwidth on a fourth output, so a VGA cable alone drops every screen to 1080p."
+        },
+        {
+          "label": "UANTIN 10-in-1",
+          "text": "The UANTIN is the cheapest way to extend two HDMI screens on Windows, and it pays with 30Hz on both."
+        },
+        {
+          "label": "Anker 8-in-1",
+          "text": "The Anker keeps one screen at 60Hz and pays for the second with 30Hz and a short port list."
+        },
+        {
+          "label": "MOKiN 14-in-1",
+          "text": "The MOKiN buys the most ports and prints no refresh rate for two screens, which is the figure this guide is about."
+        }
+      ]
+    },
+    {
+      "subheading": "Which cable to buy with it",
+      "intro": "The cable between laptop and monitor decides whether a dock's refresh rate shows up on the screen.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Two DisplayPort monitors at 120Hz",
+            "DisplayPort cables rated for 4K 120Hz",
+            "JCYMELE 12-in-1"
+          ],
+          [
+            "Two HDMI monitors at 4K 30Hz",
+            "Any HDMI 2.0 lead",
+            "UANTIN 10-in-1"
+          ],
+          [
+            "One HDMI monitor at 4K 60Hz",
+            "An HDMI 2.0 or newer lead",
+            "Anker 8-in-1"
+          ],
+          [
+            "A DisplayPort monitor beside an HDMI one",
+            "One lead of each type, both rated for 4K",
+            "SWITCHFLUX triple display dock"
+          ],
+          [
+            "An old monitor with VGA only",
+            "A VGA lead, accepting a drop to 1080p on every screen",
+            "HoDo 8-in-1"
+          ]
+        ]
+      },
+      "note": "A cable rated for less than the dock offers is the commonest reason a pair of screens refuses to leave 30Hz."
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "MST",
+      "meaning": "Multi-stream transport splits one DisplayPort signal between screens, and the UANTIN uses it on Windows. It needs the laptop's graphics and the operating system to agree. Windows has handled it for years on the laptops that support it.",
+      "watchFor": "macOS mirrors on every dock here."
+    },
+    {
+      "spec": "DisplayLink",
+      "meaning": "A driver-based method that draws a screen in software and sends it over USB. None of these six uses it. It tends to be the Mac answer, and it costs more than this cap.",
+      "watchFor": "It costs processor time and needs an installer."
+    },
+    {
+      "spec": "4K 120Hz",
+      "meaning": "The JCYMELE and the SWITCHFLUX print it for DisplayPort, and it needs DisplayPort 1.4 on the laptop plus a rated cable. Few office monitors accept it, so check the screens you own.",
+      "watchFor": "Three screens at once fall to 4K 60Hz."
+    },
+    {
+      "spec": "38Gbit/s total",
+      "meaning": "The SWITCHFLUX's shared video bandwidth. Every output draws from the same pool, so more screens means less for each. It is a fair statement of the real limit and a rare one to see printed.",
+      "watchFor": "Look for a total, not a per-port maximum."
+    },
+    {
+      "spec": "85W pass-through",
+      "meaning": "The Anker passes up to 85W to the laptop from a 100W charger. The dock keeps the rest for itself. The remainder powers the dock's own chips and ports.",
+      "watchFor": "Compare it to the laptop's own charger."
+    },
+    {
+      "spec": "SST mode",
+      "meaning": "The MOKiN runs a single stream on macOS, so every external screen shows the same picture. Single stream transport sends one picture to all outputs.",
+      "watchFor": "It is not a fault, it is the Mac limit."
+    },
+    {
+      "spec": "Full-featured USB-C",
+      "meaning": "The SWITCHFLUX and HoDo need a port with DisplayPort Alt Mode, not just data and charging. The cable matters as well, since a charging lead may carry no video.",
+      "watchFor": "A charge-only port cannot drive any screen."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test both screens at their rated refresh",
+      "interval": "At setup",
+      "why": "A dock like the JCYMELE can leave one screen on a slower rate until the display settings are set by hand."
+    },
+    {
+      "task": "Replace a suspect DisplayPort cable",
+      "interval": "If a screen flickers",
+      "why": "The SWITCHFLUX at 4K 120Hz needs a cable rated for it, and an older lead is the usual reason it falls back."
+    },
+    {
+      "task": "Check the charger rating",
+      "interval": "When changing laptops",
+      "why": "The HoDo names a 65W minimum, and a weaker charger triggers a system warning."
+    },
+    {
+      "task": "Wipe the vents and the aluminium",
+      "interval": "Every three months",
+      "why": "The UANTIN's body is the heat path for its chip, and a film of dust works against it."
+    },
+    {
+      "task": "Reseat the host cable",
+      "interval": "Once a year",
+      "why": "The UANTIN's cable is permanently attached, so a loose seat in the laptop port shows up as a flickering screen."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is MST or DisplayLink better at this price?",
+      "a": "At $50 you get MST, because DisplayLink docks sit above the cap. MST is free for the dock and depends on the laptop and the operating system, which suits a Windows laptop and fails a Mac. DisplayLink works on a Mac but needs a driver and spends processor time. If you own a Mac and want two separate screens, look at the DisplayLink docks in our base guide. In practice that means picking by operating system first and price second."
+    },
+    {
+      "q": "Why do both screens mirror on my Mac?",
+      "a": "macOS does not use MST to extend through these docks, so it falls back to showing the same picture on every external screen. The UANTIN, the JCYMELE, the MOKiN and the HoDo all say so. No setting changes it. A different kind of dock is the only fix, not a different cable."
+    },
+    {
+      "q": "Can I get dual 4K at 60Hz under $50?",
+      "a": "On paper, yes: the JCYMELE and the SWITCHFLUX print 4K 120Hz for two DisplayPort outputs, and the HoDo prints 4K 60Hz on HDMI 1 and DisplayPort. The conditions are strict: a DisplayPort 1.4 laptop, DisplayPort cables, and monitors that take DisplayPort. Without them the pair falls to 30Hz. Read the monitor's own manual to confirm that its DisplayPort input accepts 120Hz, as some panels cap lower."
+    },
+    {
+      "q": "What does a USB-C port need to run a dock?",
+      "a": "It needs DisplayPort Alt Mode or Thunderbolt, which the SWITCHFLUX and the HoDo both name. Many USB-C ports carry only data and charging, and no dock can add the video lane they lack. Check the laptop's manual for the video output logo or the Thunderbolt bolt before you buy."
+    },
+    {
+      "q": "Why does my laptop charge slowly?",
+      "a": "The dock keeps part of its input. The JCYMELE gives up to 90W, the HoDo 87W and the UANTIN 85W. A laptop whose own charger is 90W will charge slowly on the UANTIN under load. The SWITCHFLUX prints only its 100W input, so its output is unknown. A dock at this price rarely publishes its idle draw, so the output figure is the only reliable one."
+    },
+    {
+      "q": "Are these docks safe for a work laptop?",
+      "a": "They are driver-free, which keeps the laptop's software untouched, but none of them states a safety listing, and none publishes a firmware update window. Use a branded charger and do not treat an unlabelled dock as business-grade. A work laptop on a managed fleet should use the dock its IT team supports. If a fault appears, the evidence points first to the cable and then to the charger, before the dock itself."
+    },
+    {
+      "q": "How long will a dock at this price last?",
+      "a": "Plan for two to three years and treat it as replaceable. Only the Anker prints a warranty, 18 months, and the other five print none a buyer can rely on. The fixed cable on the UANTIN and the USB connectors are the first things to wear."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Stations for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    },
+    {
+      "title": "Best Docking Station for Ethernet and Power in One Cable",
+      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+    },
+    {
+      "title": "Best Docking Stations That Do Not Overheat",
+      "href": "/guide/best-docking-station-that-does-not-overheat"
+    },
+    {
+      "title": "Best KVM Switch for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best KVM Switch Under $50",
+      "href": "/guide/best-kvm-switch-under-50"
+    },
+    {
+      "title": "Best KVM Switch for 4K 60Hz Under $50",
+      "href": "/guide/best-kvm-switch-for-4k-60hz-under-50"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41wN7MYkBdL._SL500_.jpg"
+}

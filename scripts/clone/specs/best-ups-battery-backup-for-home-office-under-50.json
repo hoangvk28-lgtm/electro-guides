@@ -1,0 +1,699 @@
+{
+  "guideSlug": "best-ups-battery-backup-for-home-office-under-50",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "ups battery backup for home office under $50",
+  "guideTitle": "Best UPS Battery Backup for Home Office Under $50 (2026)",
+  "metaTitle": "Best Home Office UPS Under $50",
+  "metaDescription": "Six home office UPS units at $50 or less, judged on topology and transfer time: what a standby design gives a desk and what it quietly leaves out.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Under fifty dollars every UPS is the same kind of UPS, and the useful question is what that kind does. The cheapest design is the standby, sometimes called offline: mains power passes straight through to your equipment while a battery and an inverter wait, and they only wake after the power has already failed. That gap, however short, is the thing you are trading for the low price.",
+    "A more expensive design, the line-interactive, adds a small transformer that trims high and low voltage without touching the battery, and a still more expensive one, the online unit, runs the inverter all the time so there is no gap at all. Neither fits the cap. What fits is a standby box with a few backed outlets and a small cell, which is perfectly adequate for a laptop and a monitor and worth understanding before you plug in anything fussy.",
+    "Transfer time is the figure that describes that gap, measured in milliseconds, and almost no budget unit prints it. So this list reads what each unit does say about its design, whether that is a stated topology, a runtime at a stated load, or a warranty that covers the battery, and it is candid about the rest. It also explains what a standby UPS cannot do, so you do not buy one for the wrong job."
+  ],
+  "expertTake": "At this cap you are buying a standby UPS whether the box says so or not, so shop on what else is printed. Prefer a unit that names its topology, prints a runtime with a load, and covers the battery in its warranty. Do not expect voltage regulation, a sine wave or a stated transfer time, and do not plug in a desktop with a picky supply unless you have tested the transfer. A laptop, a monitor and a router are the right customers. The BE425M is the sensible default.",
+  "products": [
+    {
+      "asin": "B073Q48Z95",
+      "badge": "Best overall",
+      "name": "Amazon Basics UPS 400VA/255W Standby, 6 Outlets",
+      "specs": [
+        "400VA / 255W",
+        "Named standby topology",
+        "6 min at 127.5W half load",
+        "3 backed + 3 surge outlets",
+        "Software download"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "400VA / 255W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Runtime",
+          "value": "About 6 minutes at 127.5W, about 1.5 minutes at 255W"
+        },
+        {
+          "label": "Outlets",
+          "value": "6 total, 3 surge protected, 3 backed and surge protected"
+        },
+        {
+          "label": "Cord",
+          "value": "5 feet, right angle plug"
+        },
+        {
+          "label": "Load guidance",
+          "value": "Keep the load below 80% of rated capacity"
+        },
+        {
+          "label": "Weight",
+          "value": "3.8 pounds"
+        }
+      ],
+      "description": "Amazon Basics is the pick that tells you the most about what you are buying, and at this cap that is worth more than any extra feature. It states plainly that it is a standby unit, and it prints runtime at two loads: about 6 minutes at half load, 127.5W, and about 1.5 minutes at the full 255W. That pair of figures exposes the cost of a small cell as clearly as any review could.\n\nIt has six outlets split evenly, three backed and three surge only, a 5 foot cord with a right angle plug, and a recommendation to keep the load below 80 percent of rated capacity. That guidance means about 204W at most on the backed side, which suits a laptop and a monitor with room to spare. Power management software is available to download, giving a connected PC a route to a clean shutdown.\n\nWhat it leaves out is everything above the minimum. It states no transfer time, no voltage regulation, no battery swap, no warranty term, no USB port and no display, and the waveform is not described. A desktop with a fussy power supply may not like the switch, and nothing here says it will. Anyone who wants a figure for the switch should accept that none of these six prints one, and anyone running a gaming tower on this unit will find 1.5 minutes at full load no help at all.",
+      "bestFor": "A laptop, a monitor and a router where a named topology and a runtime curve matter.",
+      "pros": [
+        "Names itself a standby unit and prints runtime at both half and full load",
+        "Software download gives a connected PC a route to a clean shutdown",
+        "Guidance to stay below 80% of rated capacity sets a safe working limit",
+        "5 foot right angle cord reaches a socket behind a desk without a strip"
+      ],
+      "cons": [
+        "About 1.5 minutes at full load is no help to anything near 255W",
+        "No transfer time, voltage regulation, battery swap or warranty term is stated"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B073Q48Z95?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31wLN4XrN9L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B01HDC236Q",
+      "badge": "Best warranty and alarm",
+      "name": "APC BE425M UPS 425VA/255W, 6 Outlets, Quick-Mute Alarm",
+      "specs": [
+        "425VA / 255W",
+        "15 min at 100W",
+        "4 backed + 2 surge outlets",
+        "Quick-mute alarm",
+        "3 year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "425VA / 255W"
+        },
+        {
+          "label": "Runtime",
+          "value": "Up to 15 minutes at a 100W load"
+        },
+        {
+          "label": "Outlets",
+          "value": "6 total, 4 battery backed, 2 surge only"
+        },
+        {
+          "label": "Alarm",
+          "value": "Quick-mute"
+        },
+        {
+          "label": "Mounting",
+          "value": "Under a desk or on a wall"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        },
+        {
+          "label": "Weight",
+          "value": "5.72 pounds"
+        },
+        {
+          "label": "Listing",
+          "value": "UL"
+        }
+      ],
+      "description": "The BE425M is the one in this list that publishes a runtime at a round, comparable 100W load, and the figure is 15 minutes. That is the sort of number a desk can use: a laptop and a monitor drawing a little under 100W will be held for about that long, enough to save and shut down. APC does not name the topology, but at this size and price it is a standby design in all but word.\n\nIt carries a quick-mute alarm, which is the small feature that decides whether a unit stays plugged in, and the case mounts on a wall or sits under a desk. Six outlets split four backed and two surge only, and a 3 year warranty comes with a UL listing. Against Amazon Basics at the same 255W it gives a longer, simpler runtime claim, a warranty term and a mute button, and costs a little more.\n\nYou also get a heavier box at 5.72 pounds, and the usual silences. No transfer time is published, no voltage regulation is claimed, and nothing says the battery is user replaceable, so year four is a replacement of the whole unit. A desktop that is sensitive to the switch will not be reassured by the 3 year warranty. For a desk that is a laptop and a monitor, this is the tidy answer.",
+      "bestFor": "A wall or under desk laptop setup where a mute button and a warranty both count.",
+      "pros": [
+        "Quick-mute alarm lets you silence a night outage without unplugging the unit",
+        "Prints 15 minutes at a clean 100W load, a figure a desk can actually use",
+        "3 year warranty with a UL listing gives a clear ownership story",
+        "Wall mountable at 5.72 pounds, so it can leave the floor entirely"
+      ],
+      "cons": [
+        "Nothing says the battery is user replaceable, so year four is a rebuy",
+        "No topology, transfer time or voltage regulation is named for the unit"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B01HDC236Q?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31+W2PrkIsL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07GZR981Y",
+      "badge": "Best for crowded strips",
+      "name": "CyberPower ST425 Standby UPS 425VA/260W, 8 Outlets",
+      "specs": [
+        "425VA / 260W",
+        "Named standby topology",
+        "4 backed + 4 surge outlets",
+        "Transformer spaced outlets",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "425VA / 260W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 4 battery backed, 4 surge only"
+        },
+        {
+          "label": "Outlet spacing",
+          "value": "Transformer spaced"
+        },
+        {
+          "label": "Status light",
+          "value": "LED for power on and wiring fault"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "3.8 pounds"
+        }
+      ],
+      "description": "The ST425 is the unit that is most open about its design after Amazon Basics, because it names itself standby and admits to a simulated sine wave. Those two words describe exactly what you get: mains straight through, a stepped wave on battery, and a switch that takes however long it takes. It is rated 425VA and 260W, so the watt limit is five above the BE425M's.\n\nEight outlets are spaced for transformer bricks, four backed and four surge only, which matters when a laptop adapter and a monitor adapter sit side by side. An LED shows power and a wiring fault, which is a quiet safety feature in an old house with a miswired socket. The 3 year warranty includes the battery, and UL is named as the safety listing.\n\nThe drawbacks are standard for the cap. It quotes no runtime at any load, so you cannot say how long it holds a laptop, and nothing says the battery can be swapped. The simulated wave is fine for a laptop brick and a risk for an active PFC desktop, which is the sort of machine that a buyer at this price often owns without realising it. Compared with Amazon Basics it gives a warranty and spaced sockets and gives up a published runtime.",
+      "bestFor": "A power strip crowded with chunky adapters where a 3 year battery warranty counts.",
+      "pros": [
+        "Names a standby topology and a simulated wave, so you know what you are buying",
+        "Eight transformer spaced outlets stop bulky adapters blocking each other",
+        "LED flags a wiring fault, a useful warning in an older house",
+        "3 year warranty includes the battery, the part most likely to fade first"
+      ],
+      "cons": [
+        "Quotes no runtime, so how long it holds a laptop is unknown",
+        "Battery replacement is never described, so year four may mean a new unit"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B07GZR981Y?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/419Vaq+T56L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07GZR9DSK",
+      "badge": "Best for phone charging",
+      "name": "CyberPower ST625U Standby UPS 625VA/360W, 8 Outlets",
+      "specs": [
+        "625VA / 360W",
+        "Named standby topology",
+        "4 backed + 4 surge outlets",
+        "2 USB ports, 2.1A shared",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "625VA / 360W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 4 battery backed, 4 surge only"
+        },
+        {
+          "label": "USB ports",
+          "value": "2 ports sharing 2.1A"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel, free download"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "5 pounds"
+        }
+      ],
+      "description": "The ST625U is the largest unit in this list that names itself standby, and its 360W rating is the highest of the standby units here. At 625VA it gives a laptop desk plenty of room, and it adds two USB ports that share 2.1A so a phone and a tablet can charge without a backed outlet. PowerPanel software is a free download and gives a PC a route to a clean shutdown.\n\nIt has eight outlets split four and four, the same even split as the ST425, and the same simulated sine wave. A 3 year warranty includes the battery and UL is named for safety. At 5 pounds it is light and sits easily on a shelf. Against the APC BE425M it gives 105 more watts but no published runtime and no mute button, so you buy room in the rating and give up the figures.\n\nThe even split is the thing to watch, since half the sockets are surge only, and a computer plugged into the wrong sort has no backup, with a marking that is small. Nothing says the battery is user replaceable, and anyone expecting the switch to be invisible to a desktop with a picky supply should test it, because a standby unit always has a gap. It is an honest laptop desk unit with a higher ceiling than its siblings.",
+      "bestFor": "A laptop desk where a higher watt ceiling and phone charging matter more than a runtime figure.",
+      "pros": [
+        "360W is the highest rating among the units that name a standby topology",
+        "Two USB ports charge a phone and tablet without using a backed outlet",
+        "Free PowerPanel software and a 3 year warranty that includes the battery",
+        "At 5 pounds it sits on a shelf next to the monitor with no strain"
+      ],
+      "cons": [
+        "Half the eight outlets are surge only, so a misplugged PC gets no backup",
+        "No runtime is published and the battery swap is never described"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B07GZR9DSK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41RpdrMTUFL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B01FWAZEIU",
+      "badge": "Best runtime and battery",
+      "name": "APC BE600M1 UPS 600VA/330W, 7 Outlets, Replaceable Battery",
+      "specs": [
+        "600VA / 330W",
+        "23 min at 100W",
+        "5 backed + 2 surge outlets",
+        "Replaceable battery",
+        "1.5A USB port"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "600VA / 330W"
+        },
+        {
+          "label": "Runtime",
+          "value": "23 minutes at a 100W load"
+        },
+        {
+          "label": "Outlets",
+          "value": "7 total, 5 battery backed, 2 surge only"
+        },
+        {
+          "label": "USB",
+          "value": "1.5A port that works during outages"
+        },
+        {
+          "label": "Battery",
+          "value": "User replaceable, APCRBC154, sold separately"
+        },
+        {
+          "label": "Weight",
+          "value": "7.5 pounds"
+        },
+        {
+          "label": "Use named",
+          "value": "Computer, WiFi router and NAS"
+        }
+      ],
+      "description": "The BE600M1 gives the longest published runtime in the list, 23 minutes at a 100W load, and it is the only unit under $50 here that names a user replaceable battery. That battery cartridge, APCRBC154, is what changes the economics, because a standby unit spends years waiting and ages while it waits. A swap in year four costs a cartridge, not a new box.\n\nThe rating is 600VA and 330W and five of its seven outlets are backed, so a computer, a monitor, a router, a modem and a drive all fit. A 1.5A USB port keeps working in an outage. APC does not name the topology, and it is a standby design at this price, so the transfer is a gap you cannot see on paper and might notice on a picky supply.\n\nIt is also the heaviest unit here at 7.5 pounds, and APC prints no warranty term for the model. Against the APC BE425M it gives 75 more watts and a longer runtime and swaps a warranty for a battery you can service. A desk running a tower with a high end GPU will outgrow 330W, and nothing at this cap will cope with that. Of the six it sits closest to the line, so it is the pick most likely to drift above $50.",
+      "bestFor": "A desk with several devices where a swappable battery and a long quoted runtime count.",
+      "pros": [
+        "Longest published runtime here at 23 minutes at a stated 100W load",
+        "Only unit in this list to name a user replaceable battery, APCRBC154",
+        "Five backed outlets cover a computer, monitor, router, modem and a drive",
+        "USB port keeps charging a phone through the outage, no extra adapter"
+      ],
+      "cons": [
+        "Topology and transfer time are never stated, and no warranty term is printed",
+        "At 7.5 pounds it is the heaviest and nearest the cap of the six"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B00DBAA696",
+      "badge": "Best for idle draw",
+      "name": "CyberPower EC850LCD Ecologic UPS 850VA/510W, 12 Outlets",
+      "specs": [
+        "850VA / 510W",
+        "6 backed + 6 surge outlets",
+        "ECO mode outlets",
+        "LCD panel",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "850VA / 510W"
+        },
+        {
+          "label": "Outlets",
+          "value": "12 total, 6 battery backed, 6 surge only, 3 ECO controlled"
+        },
+        {
+          "label": "ECO mode",
+          "value": "Cuts power to peripherals when the computer is off or asleep"
+        },
+        {
+          "label": "Display",
+          "value": "Multifunction LCD"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel Personal Edition, free download"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "7.7 pounds"
+        }
+      ],
+      "description": "The EC850LCD offers the most rating and the most outlets here, 850VA and 510W with twelve sockets, and it adds a feature that none of the others has. Three outlets are ECO controlled, so when the computer sleeps or turns off, the unit cuts power to the printer, the speakers and the monitor on those sockets. A desk that leaves a laser printer on all day will see the saving.\n\nSix outlets are backed and six are surge only, and the LCD shows battery and power conditions. PowerPanel Personal Edition is a free download, and a 3 year warranty includes the battery. It does not name a topology or a waveform, so at this price assume standby and a simulated wave, a combination that suits a laptop and monitor and a printer.\n\nThe ECO outlets are a feature and a trap together, because anything on them loses power the moment the computer sleeps. Plug the router there and your internet disappears every time the desk idles, and the labels that tell you which sockets those are, are small. At 7.7 pounds it is large for the cap, and it quotes no runtime at any load. A desk with a laptop only wastes the 510W and should buy the APC BE425M.",
+      "bestFor": "A desk with a printer, speakers and a scanner that sit idle through most of the day.",
+      "pros": [
+        "ECO outlets cut power to peripherals when the computer sleeps, saving idle draw",
+        "510W is the highest watt rating in the list, with 12 outlets to match",
+        "LCD shows battery and power conditions, so sizing mistakes are visible",
+        "Free PowerPanel Personal Edition and a 3 year warranty with the battery"
+      ],
+      "cons": [
+        "Anything on an ECO outlet loses power when the computer sleeps",
+        "No topology, waveform or runtime figure is stated for the unit"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B00DBAA696?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ceJ0z5B6L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Standby topology, and what it costs",
+      "explanation": "A standby UPS passes mains straight through and wakes only on a failure, so the switch to battery takes a few milliseconds. Amazon Basics, the CyberPower ST425 and the ST625U name the topology, and the APC BE425M, BE600M1 and the EC850LCD do not, though at this price they are the same design. For a laptop and a monitor the gap is unnoticeable. For a desktop with a fussy supply it is the thing to test, because no unit at this cap prints a transfer time. A laptop on a brick has a large internal buffer in its own battery, so it does not care. The real risk is a tower with a small capacitor bank, and the APC BE600M1 is the unit with the most watts of margin to carry it."
+    },
+    {
+      "criterion": "No voltage regulation at this cap",
+      "explanation": "A line-interactive unit corrects over and under voltage without using the battery, and none of the six names an automatic voltage regulator. That means a brownout, where mains sags rather than fails, can send the unit onto battery for a moment and burn a charge cycle. The APC BE600M1 and CyberPower ST625U are the ones to watch in a house with flickering lights, since a battery that cycles often fades sooner. A line-interactive unit costs more because the transformer is a real piece of copper, and that is why every pick here stays a plain standby design."
+    },
+    {
+      "criterion": "Runtime that names its load",
+      "explanation": "Amazon Basics prints 6 minutes at 127.5W and 1.5 minutes at 255W, the APC BE425M prints 15 minutes at 100W and the BE600M1 prints 23 minutes at 100W. The CyberPower units print none. A desk needs only the five minutes or so to save and shut down, so the BE425M and the BE600M1 are more than enough for a laptop desk. Ignore any figure that arrives without a load. Multiply the BE425M's 15 minutes by nothing: runtime does not scale in a straight line, and a desk drawing 30W will outlast it by a wide margin."
+    },
+    {
+      "criterion": "Warranty and the battery",
+      "explanation": "The battery is the first part to wear, and a warranty that covers it is the one to look for. CyberPower includes the battery in a 3 year warranty on the ST425, ST625U and EC850LCD, APC states 3 years on the BE425M, and Amazon Basics and the BE600M1 print no term. The BE600M1's replaceable cartridge, APCRBC154, is a different kind of promise that matters in year four. The EC850LCD's cover is the most generous on paper, since it pairs a 3 year term with the largest rating, and the ST425 is the cheapest way to get it."
+    },
+    {
+      "criterion": "Outlet split, even or not",
+      "explanation": "Every unit here splits its sockets, and an even split is the easiest to misplug. Amazon Basics has 3 backed and 3 surge only, the ST425 and ST625U have 4 and 4, the BE425M has 4 and 2, the BE600M1 has 5 and 2, and the EC850LCD has 6 backed, 6 surge only and 3 of those ECO controlled. Label the backed sockets on day one. A sixth device cannot fit on a unit with only three backed sockets, and Amazon Basics has exactly that limit, so count before you buy."
+    },
+    {
+      "criterion": "Where the cap bites",
+      "explanation": "The BE600M1 sits closest to the $50 line and Amazon Basics sits lowest. Prices move, so treat the cap as a ceiling for the whole list and expect the BE600M1 to be the first to cross it. If it does, the BE425M keeps a stated 100W runtime and a 3 year warranty well inside the cap. Amazon Basics and the ST425 are the units that stay well inside the line when prices drift."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Topology as stated",
+      "description": "I read each unit for what it says about its design. Amazon Basics, the ST425 and the ST625U name standby, and the APC units and the EC850LCD name nothing, which was read as silence rather than a different design. None names an automatic voltage regulator or a transfer time, so topology could only separate units by honesty. Where a unit named nothing, the sensible reading is standby, and that is how we read it."
+    },
+    {
+      "title": "Runtime tied to a load",
+      "description": "A runtime figure counted only with a load beside it. The BE600M1 at 23 minutes at 100W, the BE425M at 15 minutes at 100W and Amazon Basics at 6 minutes at 127.5W qualify, and the CyberPower units print none. The qualifying figures anchored the ranking. Figures were then compared as best cases and never as promises for a larger load."
+    },
+    {
+      "title": "Warranty cover for the battery",
+      "description": "We evaluated what each unit promises about its battery, the part that fades. CyberPower's 3 years including the battery and APC's 3 years on the BE425M are real promises, and the APC BE600M1's named cartridge is another kind. Amazon Basics prints neither. The EC850LCD's pairing of a 3 year term and the largest rating put it near the top on cover."
+    },
+    {
+      "title": "Outlet honesty",
+      "description": "Outlet counts were reduced to backed sockets and special cases. The EC850LCD's ECO outlets were scored as both a saving and a hazard. The BE600M1 and EC850LCD lead on backed sockets at 5 and 6, and the even splits on the CyberPower units were marked down for the misplugging risk. The ST425 and ST625U were scored as equals on outlet logic, since they share a split."
+    },
+    {
+      "title": "How the score reads at $50",
+      "description": "Here the Performance Score asks how far a unit tells the truth about what it is. A named topology, a runtime at a stated load and a cover for the battery lift a unit, and a missing figure drops it a place. Features such as ECO mode count only where the desk can use them, and every unit is judged against a laptop, a monitor and a router. Each unit is judged against a laptop, a monitor and a router and nothing larger."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the desk draws at the wall",
+      "intro": "Measure the laptop, monitor and router together, then keep it below about half of the rating.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A laptop and a monitor",
+            "About 255W with a stated topology",
+            "Amazon Basics 400VA"
+          ],
+          [
+            "A laptop desk with a runtime you can quote",
+            "A runtime at a 100W load",
+            "APC BE425M"
+          ],
+          [
+            "A desk with five devices to keep up",
+            "Five backed outlets",
+            "APC BE600M1"
+          ],
+          [
+            "A desk with idle peripherals",
+            "ECO outlets and 510W",
+            "CyberPower EC850LCD"
+          ]
+        ]
+      },
+      "note": "Amazon Basics advises staying under 80 percent of rated capacity, which on 255W is about 204W."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Standby units fail in a few predictable ways, each with an easy fix.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "A desktop reboots at the switch",
+            "A standby gap too long for its supply",
+            "APC BE600M1"
+          ],
+          [
+            "The unit alarms all night",
+            "No quick mute on the alarm",
+            "APC BE425M"
+          ],
+          [
+            "The router drops when the PC sleeps",
+            "It sits on an ECO controlled outlet",
+            "CyberPower EC850LCD"
+          ],
+          [
+            "Bulky adapters block each other",
+            "Sockets too close together",
+            "CyberPower ST425"
+          ]
+        ]
+      },
+      "note": "The first symptom has no fix at this cap other than a bigger, dearer unit with a different topology."
+    },
+    {
+      "subheading": "Standby, line-interactive and online",
+      "intro": "These three designs differ in how a unit handles a sag and a failure, and the cap buys only the first.",
+      "cards": [
+        {
+          "label": "Standby, what you get",
+          "text": "Amazon Basics, the CyberPower ST425 and the ST625U name standby, so mains passes straight through and the inverter wakes on a failure."
+        },
+        {
+          "label": "Line-interactive, what you miss",
+          "text": "An automatic voltage regulator trims sags without the battery, and none of the six here names one, including the APC BE600M1."
+        },
+        {
+          "label": "Online, what is out of range",
+          "text": "A double conversion unit has no gap and sits far above the cap, so no pick here claims it, the CyberPower EC850LCD included."
+        },
+        {
+          "label": "Unnamed, assume standby",
+          "text": "The APC BE425M and BE600M1 name no topology, and at this price the sensible assumption is standby."
+        }
+      ]
+    },
+    {
+      "subheading": "The cost of a gap, in practice",
+      "intro": "What a few milliseconds means depends on the supply behind it.",
+      "table": {
+        "headers": [
+          "The load",
+          "What a gap does",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A laptop on its brick",
+            "Nothing, the battery rides the gap",
+            "Amazon Basics 400VA"
+          ],
+          [
+            "A monitor and a router",
+            "Nothing visible",
+            "CyberPower ST625U"
+          ],
+          [
+            "A desktop with a large capacitor supply",
+            "Usually nothing, rarely a reboot",
+            "APC BE600M1"
+          ],
+          [
+            "A desktop with active PFC",
+            "May refuse the stepped wave",
+            "CyberPower EC850LCD"
+          ]
+        ]
+      },
+      "note": "If a reboot happens at the switch, the fix is a bigger unit with a sine wave, not a different cheap one."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Every saving at this cap removes a particular thing.",
+      "cards": [
+        {
+          "label": "Amazon Basics gives up the warranty",
+          "text": "Amazon Basics is the cheapest honest standby unit and pays with no stated warranty term, no battery swap and no mute button against the APC BE425M."
+        },
+        {
+          "label": "ST425 gives up the runtime",
+          "text": "The CyberPower ST425 buys spaced sockets and a 3 year battery warranty and gives up any published runtime."
+        },
+        {
+          "label": "BE425M gives up the watts",
+          "text": "The APC BE425M buys a stated 100W runtime and a mute button and gives up 105 watts against the ST625U."
+        },
+        {
+          "label": "EC850LCD gives up the statements",
+          "text": "The CyberPower EC850LCD buys ECO outlets and 510W and gives up any topology, waveform or runtime statement."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Standby",
+      "meaning": "Amazon Basics, the CyberPower ST425 and the ST625U name this topology, where mains passes through and the inverter wakes on failure. The three that name it say nothing about how long the gap lasts.",
+      "watchFor": "A unit that does not name its topology at this price is almost certainly standby."
+    },
+    {
+      "spec": "About 6 minutes at 127.5W",
+      "meaning": "Amazon Basics prints a half load runtime and a full load runtime, 1.5 minutes at 255W, so the curve is visible. Both runtimes quoted are best cases for a unit with a fresh battery.",
+      "watchFor": "A runtime without a load tells you nothing about your desk. The curve is steep, so a lighter load stretches the figure a long way."
+    },
+    {
+      "spec": "15 minutes at 100W",
+      "meaning": "The APC BE425M gives a round, comparable figure that suits a laptop desk. That is a tidy figure for a desk that draws a little under 100W.",
+      "watchFor": "Scaling that figure up to a bigger load is not a simple multiple."
+    },
+    {
+      "spec": "Simulated sine wave",
+      "meaning": "The CyberPower ST425 and ST625U state a stepped output, which a laptop brick accepts. Neither CyberPower standby unit prints a figure for the transition.",
+      "watchFor": "An active PFC desktop may not accept it."
+    },
+    {
+      "spec": "Transformer spaced",
+      "meaning": "The CyberPower ST425 spaces its sockets so bulky adapters do not overlap. The wide spacing helps most where a laptop and a monitor brick share a strip.",
+      "watchFor": "Spacing says nothing about whether a socket is backed."
+    },
+    {
+      "spec": "ECO controlled outlet",
+      "meaning": "Three EC850LCD sockets cut power when the computer sleeps, saving idle draw from peripherals. Only the EC850LCD has them, and it marks three of its twelve outlets this way.",
+      "watchFor": "A router on an ECO socket goes down every time the PC sleeps."
+    },
+    {
+      "spec": "Quick-mute alarm",
+      "meaning": "The APC BE425M lets you silence the outage beep with a single press. Only the BE425M names one, and the others rely on an unmuted beep.",
+      "watchFor": "A muted alarm hides the warning, so watch the status light."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test the transfer on purpose",
+      "interval": "Every three months",
+      "why": "Pull the mains plug with the desk running. A standby unit like the CyberPower ST625U should hold, and a desktop that reboots tells you the gap is too long for its supply. A reboot at the swap tells you the supply and the unit disagree."
+    },
+    {
+      "task": "Replace the battery",
+      "interval": "Every three to five years",
+      "why": "The APC BE600M1 takes the APCRBC154 cartridge, while Amazon Basics and the CyberPower units state no swap, so plan a whole new unit. Cartridge swaps take minutes, whole unit swaps take an afternoon."
+    },
+    {
+      "task": "Check the outlet labels",
+      "interval": "After any rewiring",
+      "why": "The EC850LCD's ECO sockets and every surge only socket skip the battery, and a moved cable can fall into one. Tape a label beside each backed socket so a guest does not undo the setup."
+    },
+    {
+      "task": "Watch the load",
+      "interval": "After adding a device",
+      "why": "Amazon Basics advises staying below 80 percent of rated capacity, and a new monitor on a 255W unit uses much of it. A running total on a sticky note beats memory when a new gadget arrives."
+    },
+    {
+      "task": "Note brownout events",
+      "interval": "Monthly",
+      "why": "None of the six has a voltage regulator, so a unit that beeps on every dimming of the lights is cycling its battery and ageing fast. A beep that coincides with the lights dimming is the sign to look for."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is transfer time and why does it matter?",
+      "a": "It is the few milliseconds a standby UPS takes to switch from mains to battery after a failure. A laptop brick rides through it, and a desktop with a picky supply may reboot. None of these six prints a figure, so test the unit by pulling the plug while the desk is running. Run the test once a quarter and note whether the desk survives."
+    },
+    {
+      "q": "Is a standby UPS good enough for a home office?",
+      "a": "For a laptop, a monitor and a router, yes. The gap is unnoticeable and the battery gives you time to save and shut down. A desktop with an active PFC supply is the case to test, and one that reboots needs a sine unit above this cap. The gap is a physical property of the design and not a flaw in a particular unit."
+    },
+    {
+      "q": "Why do none of these have voltage regulation?",
+      "a": "Because the transformer that trims voltage costs more than the cap allows. Without it, a brownout can put the unit on battery for a moment. In a house with flickering lights, expect the battery to age faster, and plan the swap in year four. A laptop's own battery hides most of the damage, so the unit mainly protects against a power cut."
+    },
+    {
+      "q": "Which unit has the longest runtime?",
+      "a": "The APC BE600M1 at 23 minutes at a stated 100W load, with the BE425M at 15 minutes. Amazon Basics gives 6 minutes at 127.5W and the CyberPower units give none. Runtime shrinks fast as the load rises, so these are best cases. A real outage rarely lasts less than a few minutes, so size on shutting down, not on staying up."
+    },
+    {
+      "q": "What does the $50 cap mean for the BE600M1?",
+      "a": "It sits nearest the line, so it is the pick most likely to cross $50 when prices move. If it does, the BE425M is the fallback with a stated runtime and a warranty. Check the current figure before buying. A cap is a ceiling for the list, and the fallback ordering is part of the answer."
+    },
+    {
+      "q": "Should I use the ECO outlets on the EC850LCD?",
+      "a": "Only for peripherals that you want to switch off with the computer, such as a printer or speakers. Plug the computer, monitor and router into the six backed sockets that are not ECO controlled. A router on an ECO outlet drops off the network whenever the PC sleeps. Check the label next to each socket and write it on the strip with tape."
+    },
+    {
+      "q": "How big a laptop desk can the 255W units run?",
+      "a": "Amazon Basics and the APC BE425M both rate 255W, and Amazon Basics advises staying below 80 percent, about 204W. A laptop, a monitor and a router is far below that. A desktop and two monitors is not, and it belongs on a bigger unit. Add up the watts on the adapters, not the VA on the box, before you decide."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switch Under $50",
+      "href": "/guide/best-kvm-switch-under-50"
+    },
+    {
+      "title": "Best KVM Switch Under $30",
+      "href": "/guide/best-kvm-switch-under-30"
+    },
+    {
+      "title": "Best Docking Station That Does Not Overheat",
+      "href": "/guide/best-docking-station-that-does-not-overheat"
+    },
+    {
+      "title": "Best Motion Sensor Under $50",
+      "href": "/guide/best-motion-sensor-under-50"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31wLN4XrN9L._SL500_.jpg"
+}

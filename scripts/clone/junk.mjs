@@ -171,6 +171,11 @@ const NOT_A_PRODUCT = [
   // cells and the RBC4 pack and zero real units.
   "ah replacement", "compatible battery replacement",
   "replacement ups battery", "replacement for apc",
+  // Wave 3: a battery sold to go INSIDE or ALONGSIDE the product. An extended
+  // battery module bolts onto a rack UPS and a standby AGM battery feeds a
+  // sump pump backup; neither is the product a reader is choosing between.
+  // Both matched 2 and 1 items and zero real units.
+  "battery module", "standby battery for",
   // A blanket that labels itself Non-Heated in its own title, which is the
   // single cleanest junk phrase found on this site so far: the product states
   // that it is not the product. One hit in 96 electric blanket items.

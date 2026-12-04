@@ -1,0 +1,707 @@
+{
+  "guideSlug": "best-ups-battery-backup-for-home-office-under-100",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "ups battery backup for home office under $100",
+  "guideTitle": "Best UPS Battery Backup for Home Office Under $100 (2026)",
+  "metaTitle": "Best Home Office UPS Under $100",
+  "metaDescription": "Six home office UPS units at $100 or less, compared on the split between backed and surge only outlets, so a PC never lands on the wrong socket.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "At a hundred dollars a home office UPS is a bargain in watts and a trap in outlets. The box says eight or ten outlets and the buyer reads that as eight or ten sockets with a battery behind them. In practice half of them are surge protectors only, and the labels that tell the two kinds apart are small, moulded into the case and easy to miss when you are crawling behind a desk. This list reads each unit the way you will, from the floor behind the desk.",
+    "That split is where the money goes wrong. A computer plugged into the wrong sort of socket goes dark with the lights, which defeats the whole purchase, and nothing about the unit tells you so until the first outage. A buyer who counts the backed sockets and plans which device goes where has solved most of the problem before comparing a single rating.",
+    "The cap also decides what is left out. Pure sine, a color display and generous runtime do not usually fit under it, and for a laptop, a monitor and a router they are not needed. What fits is a standby unit of 400 to 600 watts with a few backed outlets, so this list concentrates on how honestly each one divides its sockets."
+  ],
+  "expertTake": "Count the backed outlets before anything else and write down which device goes in which socket. Then check the watt rating against what the desk draws, and prefer a unit that states it plainly. Skip the VA headline, ignore the total outlet count, and pay for a warranty that includes the battery. A simulated sine wave is fine for a laptop desk and a gamble for an active PFC desktop.",
+  "products": [
+    {
+      "asin": "B01FWAZEIU",
+      "badge": "Best overall",
+      "name": "APC BE600M1 UPS 600VA/330W, 7 Outlets, Replaceable Battery",
+      "specs": [
+        "600VA / 330W",
+        "5 backed + 2 surge outlets",
+        "23 min at 100W",
+        "Replaceable battery",
+        "1.5A USB port"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "600VA / 330W"
+        },
+        {
+          "label": "Outlets",
+          "value": "7 total, 5 battery backed, 2 surge only"
+        },
+        {
+          "label": "Runtime",
+          "value": "23 minutes at a 100W load"
+        },
+        {
+          "label": "USB",
+          "value": "1.5A port that works during outages"
+        },
+        {
+          "label": "Battery",
+          "value": "User replaceable, APCRBC154, sold separately"
+        },
+        {
+          "label": "Weight",
+          "value": "7.5 pounds"
+        },
+        {
+          "label": "Use named",
+          "value": "Computer, WiFi router and NAS"
+        }
+      ],
+      "description": "The BE600M1 has the best ratio of backed to surge only outlets in this list, five against two, and that ratio is why it leads. Seven sockets with five backed means a computer, a monitor, a router, a modem and a small drive can all sit on the battery with two spare sockets for a lamp and a charger. APC describes five well-spaced outlets with full battery backup and surge protection, plus two surge only sockets for less critical gear.\n\nIt is rated 600VA and 330W, with a quoted 23 minutes at a 100W load, which is a runtime tied to a stated number and so a figure you can reason from. A USB port at 1.5A keeps working in an outage. The battery is a user replaceable cartridge, APC names it APCRBC154, so year four is a swap and not a rebuy.\n\nThe weak spot for a home office is the 330W ceiling, which suits a laptop or a small desktop and monitor and runs out quickly on anything with a discrete GPU. The unit is heavier than the CyberPower alternatives at 7.5 pounds, and APC prints no warranty term in the text for this model. If your desk pulls more than about 200W, the BE650G1 gives more room, and a gaming tower belongs on a much bigger unit than anything at this cap.",
+      "bestFor": "A laptop or small desktop, a monitor, a router and a drive on five backed sockets.",
+      "pros": [
+        "Five of seven outlets are backed, the best split in this under 100 lineup",
+        "Prints 23 minutes at 100W, a runtime tied to a stated and checkable load",
+        "User replaceable APCRBC154 battery means year four is a swap, not a rebuy",
+        "USB port keeps charging a phone during the outage without an extra adapter"
+      ],
+      "cons": [
+        "330W ceiling runs out quickly on a desktop with a discrete GPU",
+        "No warranty term is printed for the model, and it is the heaviest at 7.5 pounds"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B005GZRUZW",
+      "badge": "Best for a bigger desk",
+      "name": "APC BE650G1 UPS 650VA/390W, 8 Outlets, Replaceable Battery",
+      "specs": [
+        "650VA / 390W by name",
+        "4 backed + 4 surge outlets",
+        "22 min at 100W",
+        "Replaceable battery",
+        "3 year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "650VA / 390W in the model name, 550VA / 330W in the text"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 4 battery backed, 4 surge only"
+        },
+        {
+          "label": "Runtime",
+          "value": "Up to 22 minutes at a 100W load"
+        },
+        {
+          "label": "Battery",
+          "value": "User replaceable, APCRBC110, sold separately"
+        },
+        {
+          "label": "Alarm",
+          "value": "Mutable audible alerts"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        },
+        {
+          "label": "Weight",
+          "value": "13.64 pounds"
+        }
+      ],
+      "description": "The BE650G1 is the bigger APC with the usual APC trade, and the first thing to know is that its own text gives two ratings. The model name says 650VA and 390W, while a bullet says 550VA and 330W, so size a desk against the lower figure and treat anything more as a bonus. Eight outlets divide evenly between backed and surge only, with status indicators and an alarm that can be muted.\n\nIt quotes 22 minutes at a 100W load and names a user replaceable battery, APCRBC110, sold separately, with a 3 year warranty. The case weighs 13.64 pounds, almost twice the BE600M1, and the extra mass is a larger battery. Against the BE600M1 it gives the same sort of runtime and two fewer backed sockets, so you are paying in outlets for the ratings that the text then muddies.\n\nThat muddle decides who should buy it. A desk that needs every backed outlet it can get, a desktop and two monitors and a router and a printer, will find four a squeeze. A household with one laptop wants the BE600M1 and not this. If the label on the box reads 550VA and 330W when it arrives, you have bought the smaller unit at the larger price, so read the label before plugging in.",
+      "bestFor": "A desktop and one monitor where a 3 year warranty and a mutable alarm beat outlet count.",
+      "pros": [
+        "Names a user replaceable APCRBC110 battery, keeping year four affordable",
+        "3 year warranty and a mutable alarm make for a calm ownership story",
+        "Quotes 22 minutes at 100W, a runtime tied to a stated load",
+        "Eight outlets give room for a monitor, a router and a drive on one unit"
+      ],
+      "cons": [
+        "Own text gives two ratings, 650VA/390W and 550VA/330W, so size to the lower",
+        "Only four of eight outlets are backed and the case is 13.64 pounds"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B005GZRUZW?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31pgnLVo0dL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07GZR9DSK",
+      "badge": "Best warranty value",
+      "name": "CyberPower ST625U Standby UPS 625VA/360W, 8 Outlets",
+      "specs": [
+        "625VA / 360W",
+        "4 backed + 4 surge outlets",
+        "2 USB ports, 2.1A shared",
+        "3 year warranty with battery",
+        "PowerPanel software"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "625VA / 360W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 4 battery backed, 4 surge only"
+        },
+        {
+          "label": "USB ports",
+          "value": "2 ports sharing 2.1A"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel, free download"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "5 pounds"
+        }
+      ],
+      "description": "The ST625U is the unit that spends its budget on the warranty, and for a desk that is a sensible place to spend it. CyberPower covers the unit for 3 years including the battery, names UL for safety, and offers free PowerPanel software for the shutdown. It is a standby unit rated 625VA and 360W, light at 5 pounds, with two USB ports sharing 2.1A.\n\nEight outlets are split four and four, which makes it the most even split in the list and the most easily misread. Half the sockets are surge only, so a computer plugged into the wrong one has no backup, and the labels are small. Against the CyberPower SL700U, which has five backed sockets and 370W, it gives one fewer backed outlet and 10 fewer watts, so the SL700U is the stronger unit on paper.\n\nWhy buy it then? The answer is price and size, because the ST625U is the lighter, cheaper option for a laptop desk. It outputs a simulated sine wave and quotes no minutes at any load, so you cannot size it by runtime. A desktop with an active PFC supply is the wrong customer, and anyone who owns one should step up to a sine unit that sits above this cap.",
+      "bestFor": "A laptop desk where a 3 year battery warranty and low weight matter more than outlet count.",
+      "pros": [
+        "Battery is inside the 3 year warranty, the part most likely to fade first",
+        "Free PowerPanel software lets a PC shut itself down automatically",
+        "At 5 pounds it is light enough to sit on a shelf beside the monitor",
+        "Two USB ports charge phones without using up a backed outlet"
+      ],
+      "cons": [
+        "Only four of eight outlets are backed, so half the sockets are traps",
+        "Its sine wave is simulated and no runtime is quoted for any load"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B07GZR9DSK?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41RpdrMTUFL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07SKX78PV",
+      "badge": "Best slim unit",
+      "name": "CyberPower SL700U Standby UPS 700VA/370W, 8 Outlets",
+      "specs": [
+        "700VA / 370W",
+        "5 backed + 3 surge outlets",
+        "Widely spaced outlets",
+        "2 USB ports, 2.4A shared",
+        "3 year warranty with battery"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "700VA / 370W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 5 battery backed, 3 surge only"
+        },
+        {
+          "label": "Outlet spacing",
+          "value": "Two widely spaced for larger plugs"
+        },
+        {
+          "label": "USB ports",
+          "value": "2 ports sharing 2.4A"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "6.77 pounds"
+        }
+      ],
+      "description": "The SL700U is the slim unit with the second best outlet split here, five backed and three surge only. That arrangement leaves room for a monitor, a laptop dock, a router, a modem and a drive on the battery, and two of the sockets are widely spaced for bulky plugs, which matters when a laptop brick sits beside a monitor adapter. It is rated 700VA and 370W and sits upright in a slim case at 6.77 pounds, with two USB ports sharing 2.4A.\n\nCyberPower includes the battery in a 3 year warranty and names UL as the safety listing, and free PowerPanel software provides the shutdown route. It is a standby unit that outputs a simulated sine wave, a shape that a laptop's brick and a monitor take without comment. Compared with the APC BE600M1, it has the same five backed outlets, 40 more watts and a warranty term, but publishes no runtime at any load.\n\nThat missing runtime is the price of the extra watts and the warranty. You cannot say how long it holds a laptop, only that the rating is higher. Nothing says the battery can be swapped, so a fading cell in year four means a whole unit. A gaming tower will blow through 370W the moment the GPU wakes, and a small desk of office gear will not, so the SL700U fits the second and not the first.",
+      "bestFor": "A laptop dock, a monitor and a router that need five backed sockets and a good warranty.",
+      "pros": [
+        "Five backed outlets and three surge only leave room for a full desk setup",
+        "Two outlets are widely spaced, so bulky laptop bricks do not block neighbours",
+        "Free PowerPanel software and a battery covered by the 3 year warranty",
+        "370W rating gives 40 more watts than the BE600M1 in a slim 6.77 pound case"
+      ],
+      "cons": [
+        "Prints no runtime for any load, so how long it holds is unknown",
+        "A battery swap goes undescribed, so year four could mean a new unit"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31u-pK1+OwL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D498PHNG",
+      "badge": "Best for LCD readouts",
+      "name": "Gitroso GF1000 Offline UPS 1000VA/500W, LCD, AVR",
+      "specs": [
+        "1000VA / 500W",
+        "5 backed + 2 surge outlets",
+        "AVR",
+        "LCD with input and output voltage",
+        "FCC and CE"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "1000VA / 500W"
+        },
+        {
+          "label": "Topology",
+          "value": "Offline"
+        },
+        {
+          "label": "Outlets",
+          "value": "7 total, 5 black backed outlets, 2 white surge only"
+        },
+        {
+          "label": "Voltage regulation",
+          "value": "AVR"
+        },
+        {
+          "label": "Display",
+          "value": "LCD showing input and output voltage, battery and load"
+        },
+        {
+          "label": "Alarm",
+          "value": "Beeps 6 to 10 seconds after switching to battery, can be silenced"
+        },
+        {
+          "label": "Listings named",
+          "value": "FCC and CE"
+        },
+        {
+          "label": "Weight",
+          "value": "15 pounds"
+        }
+      ],
+      "description": "The Gitroso GF1000 is the unit for people who want to see the numbers, and its LCD is what it spends the money on. The screen shows input voltage, output voltage, battery capacity and load, which turns a UPS from a mystery box into something you can read from the chair. It is an offline unit rated 1000VA and 500W with automatic voltage regulation, and five black outlets are backed while two white ones are surge only.\n\nThe colour code is a small kindness, because the sockets that matter are marked by shade and not by tiny print. The beep starts 6 to 10 seconds after the switch to battery and can be silenced with a light touch, and the screen blanks itself after 30 seconds. At 15 pounds it is the heaviest unit here, so it sits on the floor.\n\nThe safety story is where it falls short. It names FCC and CE and no UL standard, which is not the same thing as a safety certification for a UPS, and no warranty term, runtime or waveform is stated. Anyone who wants a named UL listing should choose a CyberPower or an APC, and a computer that is sensitive to waveform should assume a stepped output from an offline unit. It is a good readout in an unknown box.",
+      "bestFor": "A desk where reading live voltage and load on a screen matters to the owner.",
+      "pros": [
+        "LCD shows input and output voltage, battery and load, so sizing is visible",
+        "Black and white outlets mark backed against surge only by colour",
+        "1000VA and 500W rating gives a desktop and a monitor real headroom",
+        "Alarm can be silenced with a touch, so a night outage need not wake the house"
+      ],
+      "cons": [
+        "Names FCC and CE only, with no UL safety listing, runtime or warranty term",
+        "At 15 pounds it is the heaviest unit here, and the waveform is not stated"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0D498PHNG?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41H5ScmKNgL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DJ8FG19S",
+      "badge": "Best for network surge cover",
+      "name": "SKE VL625 UPS 625VA/360W, 7 Outlets, RJ45 Port, AVR",
+      "specs": [
+        "625VA / 360W",
+        "5 backed + 2 surge outlets",
+        "AVR, simulated sine",
+        "USB and Type-C charging",
+        "User replaceable battery"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "625VA / 360W"
+        },
+        {
+          "label": "Outlets",
+          "value": "7 total, 5 battery backed, 2 surge only"
+        },
+        {
+          "label": "Voltage regulation",
+          "value": "AVR"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "USB",
+          "value": "USB and Type-C charging without using backed outlets"
+        },
+        {
+          "label": "Data line",
+          "value": "RJ45 port for network surge protection"
+        },
+        {
+          "label": "Battery",
+          "value": "User replaceable"
+        },
+        {
+          "label": "Weight",
+          "value": "9 pounds"
+        }
+      ],
+      "description": "The SKE VL625 is the only pick here that protects the network cable as well as the power cord. An RJ45 port passes the Ethernet line through the unit so a surge arriving on the cable is clipped before it reaches the computer, which matters for a desk that is hardwired to a router. It is rated 625VA and 360W with five backed outlets and two surge only, a split that matches the APC BE600M1.\n\nAutomatic voltage regulation corrects a sagging outlet without using the battery, and USB and Type-C ports charge phones and tablets without taking a backed socket. SKE names a user replaceable battery, so year four is a swap, and the compact tower design fits under a desk. It outputs a simulated sine wave, which a laptop and a monitor accept without comment.\n\nThe unknowns are the ones that come with a newer brand. SKE quotes no runtime, no warranty length and no UL listing, so the ratings are all there is to go on. At 9 pounds it is heavier than the CyberPower units and lighter than the Gitroso. A desktop with an active PFC supply should step up to a sine unit above this cap, and anyone who wants a named safety listing before buying should take the CyberPower SL700U instead.",
+      "bestFor": "A hardwired desk where Ethernet surge protection and a swappable battery both matter.",
+      "pros": [
+        "RJ45 port clips surges on the Ethernet cable before they reach the computer",
+        "Five backed outlets and two surge only match the best split in this lineup",
+        "User replaceable battery makes year four a swap and not a new purchase",
+        "AVR corrects sags without drawing on the battery and wearing it out early"
+      ],
+      "cons": [
+        "No runtime, warranty term or UL listing is printed for the unit",
+        "Simulated sine wave may upset a desktop with an active PFC supply"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0DJ8FG19S?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41TW7lRBgcL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The outlet split, counted twice",
+      "explanation": "Count the backed sockets and ignore the total. The APC BE600M1 has 5 backed of 7, the CyberPower SL700U 5 of 8, the Gitroso GF1000 5 of 7, and the CyberPower ST625U and APC BE650G1 only 4 of 8. A desk with a computer, a monitor, a router, a modem and a drive needs five backed sockets, and a unit with four forces a choice. The remaining sockets are for lamps and chargers, which may lose power in an outage without harm. The SKE VL625 matches the APC split at five of seven, and it adds an RJ45 pass through, which is a different kind of protection altogether."
+    },
+    {
+      "criterion": "Watts against the desk",
+      "explanation": "The watt rating is the limit, and at this cap it sits between 330W and 500W. The APC BE600M1 gives 330W, the CyberPower ST625U 360W, the SL700U 370W, the BE650G1 390W by name and the GF1000 500W. A laptop desk draws a small fraction of that, a desktop and a monitor can approach it, and a gaming tower will exceed it. Measure the load and keep it below about half of the rating. The SKE VL625 prints 360W, and the Gitroso's 500W from 1000VA is the largest watt rating in the lineup."
+    },
+    {
+      "criterion": "Runtime that names its load",
+      "explanation": "Two of the six print a runtime with a load, the APC BE600M1 at 23 minutes and 100W and the BE650G1 at 22 minutes and 100W. The CyberPower units and the Gitroso print none. At this size the point of a runtime is to save and shut down, which needs about five minutes, so a figure of 20 minutes at 100W is more than enough for a laptop desk and not for a PC. The SKE VL625 prints neither runtime nor warranty, so a buyer is trusting its rating alone."
+    },
+    {
+      "criterion": "Warranty that includes the battery",
+      "explanation": "The battery is the part that fades, and a warranty that excludes it covers little. CyberPower includes the battery in a 3 year warranty on the ST625U and SL700U, and APC states 3 years on the BE650G1. The BE600M1 prints no term and the Gitroso prints none either. Paying a little more for a unit with the battery covered is usually better value than a cheaper one with no cover. A unit whose warranty excludes the battery is promising the case and not the cell."
+    },
+    {
+      "criterion": "Cap pressure and prices that move",
+      "explanation": "At a $100 ceiling the picks do not all sit at the same price, and the BE650G1 and the Gitroso are nearer the line than the CyberPower units. Prices move, so treat the cap as a limit and the lineup as a range. If the BE650G1 drifts above $100, the BE600M1 is the fallback that keeps the best outlet split."
+    },
+    {
+      "criterion": "Waveform and the supply you own",
+      "explanation": "The CyberPower ST625U and SL700U state a simulated sine wave, and the other units state nothing about their waveform. A laptop and a monitor take that without complaint, while a desktop with an active PFC supply may refuse to transfer. Check the label on your power supply, and if it says active PFC, buy a sine unit above this cap. The Gitroso, as an offline unit, makes no waveform claim, so assume a stepped output."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Backed against surge only",
+      "description": "I counted the backed sockets first, because the total is the number that misleads. The APC BE600M1 and the CyberPower SL700U lead with five backed outlets, and the ST625U and BE650G1 sit at four. A unit that mixed them evenly was marked as a trap for anyone who plugs in without reading the label. The VL625 and Gitroso, at five of seven each, tie with the BE600M1."
+    },
+    {
+      "title": "Watts, not VA",
+      "description": "Each unit was reduced to its watt rating and compared with a laptop desk and a desktop desk. The GF1000 at 500W has the most room, the BE600M1 at 330W the least, and the CyberPower pair sit between. VA figures were set aside because they flatter. A unit's watts were then compared with the half load rule of thumb."
+    },
+    {
+      "title": "Warranty and battery honesty",
+      "description": "We evaluated what each unit promises about its battery. CyberPower includes it in a 3 year warranty, APC names a replaceable cartridge on both models, and the Gitroso names nothing. A unit that is silent about its battery was ranked below one that explains it. The SKE VL625 names a swap and no warranty, which put it in the middle."
+    },
+    {
+      "title": "Readouts and alarms",
+      "description": "Screens and alarms were weighed for usefulness. The Gitroso's LCD shows voltage and load, the BE650G1 has a mutable alarm, and the CyberPower pair rely on status lights. A silence button earned credit because an alarm that cannot be muted is why units end up unplugged. The VL625's RJ45 port was credited as protection and not as a readout."
+    },
+    {
+      "title": "How the score leans",
+      "description": "Scores here are weighted toward outlet honesty: how many sockets are backed, how clearly each is marked, and how much desk the watts cover. Warranty and software only break ties, and everything is read from what each unit prints and how a practitioner would use it."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the number of devices that must stay up",
+      "intro": "Count the devices you cannot lose, then count the backed sockets.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Five devices must stay up",
+            "Five backed outlets",
+            "APC BE600M1"
+          ],
+          [
+            "Five devices and a bulky laptop brick",
+            "Five backed outlets with spacing",
+            "CyberPower SL700U"
+          ],
+          [
+            "Four devices and a long warranty",
+            "Four backed outlets and a battery cover",
+            "CyberPower ST625U"
+          ],
+          [
+            "A desktop and a monitor drawing near 400W",
+            "500W of rating",
+            "Gitroso GF1000"
+          ]
+        ]
+      },
+      "note": "A sixth device that cannot fit means the unit is too small, not that the sockets are too few."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Almost every home office UPS complaint at this price is a plugging mistake.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The monitor stays lit and the PC dies",
+            "The PC is in a surge only socket",
+            "APC BE600M1"
+          ],
+          [
+            "The unit alarms all night",
+            "An outage alarm with no quick silence",
+            "Gitroso GF1000"
+          ],
+          [
+            "A laptop brick blocks the next socket",
+            "The outlets are too close together",
+            "CyberPower SL700U"
+          ],
+          [
+            "The unit dies after three years",
+            "The battery faded and was not replaceable",
+            "APC BE650G1"
+          ]
+        ]
+      },
+      "note": "The first symptom is a one minute fix with a change of socket, and it is the commonest."
+    },
+    {
+      "subheading": "Even split versus lopsided split",
+      "intro": "A unit that divides its sockets evenly is easy to misplug, and one that favours backed sockets is not.",
+      "cards": [
+        {
+          "label": "Lopsided in your favour",
+          "text": "The APC BE600M1 gives five backed sockets of seven, so two surge only sockets are the exception and not the rule."
+        },
+        {
+          "label": "Even split",
+          "text": "The CyberPower ST625U splits eight sockets four and four, so half the strip is a trap, and the labels are small."
+        },
+        {
+          "label": "Colour coded",
+          "text": "The Gitroso marks backed sockets black and surge only sockets white, so a glance tells you which is which."
+        },
+        {
+          "label": "Spaced for bricks",
+          "text": "The CyberPower SL700U widely spaces two sockets, which solves a laptop brick sitting on its neighbour."
+        }
+      ]
+    },
+    {
+      "subheading": "Runtime and watts together",
+      "intro": "Two printed runtimes and four missing ones shape how far you can trust each unit.",
+      "table": {
+        "headers": [
+          "What is printed",
+          "What it tells you",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "23 minutes at 100W",
+            "A laptop desk survives several minutes",
+            "APC BE600M1"
+          ],
+          [
+            "22 minutes at 100W",
+            "A similar figure on a larger case",
+            "APC BE650G1"
+          ],
+          [
+            "No runtime, 370W rating",
+            "Watts but no minutes",
+            "CyberPower SL700U"
+          ],
+          [
+            "No runtime, 500W rating",
+            "The largest watt figure, unproven minutes",
+            "Gitroso GF1000"
+          ]
+        ]
+      },
+      "note": "A printed runtime at a stated load is worth more than a bigger rating with no minutes behind it."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The cheaper picks drop different things, and each drop is specific.",
+      "cards": [
+        {
+          "label": "ST625U gives up an outlet",
+          "text": "The CyberPower ST625U is the lightest route to a 3 year battery warranty and pays with one fewer backed outlet than the SL700U."
+        },
+        {
+          "label": "GF1000 gives up the paperwork",
+          "text": "The Gitroso gives the most watts and a live readout for the money, and pays with no UL listing, no runtime and no warranty term."
+        },
+        {
+          "label": "BE650G1 gives up outlets",
+          "text": "The APC BE650G1 buys a warranty and a mute button and pays with four backed outlets, one fewer than the BE600M1."
+        },
+        {
+          "label": "BE600M1 gives up the watts",
+          "text": "The APC BE600M1 buys the best outlet split and a named battery, and pays with the lowest watt rating here at 330W."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "5 backed + 2 surge only",
+      "meaning": "The APC BE600M1 keeps five sockets on the battery and gives the other two surge protection only.",
+      "watchFor": "A computer on a surge only socket has no backup at all. The labels are tiny and worth checking with a torch."
+    },
+    {
+      "spec": "650VA / 390W vs 550VA / 330W",
+      "meaning": "The APC BE650G1's text gives both pairs, so the lower is the safe figure to size against.",
+      "watchFor": "Read the label on the box, since it settles which unit you bought. The two ratings differ by 60 watts, which is more than a monitor."
+    },
+    {
+      "spec": "Offline topology",
+      "meaning": "The Gitroso GF1000 passes mains through and switches to battery on failure, the same as a standby unit.",
+      "watchFor": "Offline units quote no transfer time, so a very picky supply may notice the gap."
+    },
+    {
+      "spec": "FCC and CE",
+      "meaning": "The Gitroso names these two marks, which concern emissions and conformity and not the safety of a UPS.",
+      "watchFor": "A UL listing with a standard number is what shows a UPS was safety tested."
+    },
+    {
+      "spec": "Simulated sine wave",
+      "meaning": "The CyberPower ST625U and SL700U output a stepped wave that a laptop brick accepts.",
+      "watchFor": "A desktop with an active PFC supply may not. The SKE VL625 states the same wave and also an RJ45 pass through."
+    },
+    {
+      "spec": "3 year warranty including battery",
+      "meaning": "The CyberPower ST625U and SL700U cover the battery, the part that fades first.",
+      "watchFor": "Warranty terms never state the battery's expected life."
+    },
+    {
+      "spec": "Alarm mute",
+      "meaning": "The BE650G1 offers mutable audible alerts and the Gitroso silences with a light touch.",
+      "watchFor": "Silencing the alarm leaves the status light as the only warning left."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Label the backed sockets",
+      "interval": "The day you install it",
+      "why": "The APC BE600M1's markings are small, and a strip of tape beside each backed socket stops a PC landing on a surge only one. Note the first test date, because it is the baseline for the next."
+    },
+    {
+      "task": "Test an outage",
+      "interval": "Every six months",
+      "why": "Pull the plug with the PC idle. The CyberPower SL700U and APC BE650G1 should both hold, and a unit that does not has a faded battery. Record the result beside the unit so a slow decline shows early."
+    },
+    {
+      "task": "Replace the cartridge",
+      "interval": "Every three to five years",
+      "why": "The BE600M1 takes APCRBC154 and the BE650G1 takes APCRBC110, both swapped by hand. CyberPower never says its battery is replaceable. Mark the new cartridge date on the case so the next swap is not a surprise."
+    },
+    {
+      "task": "Read the Gitroso's display",
+      "interval": "Once a month",
+      "why": "Input voltage and load on the LCD show whether the unit is sagging or overloaded, which is a warning before a failure. Write down the reading, since a drifting input voltage points at the wall and not the unit."
+    },
+    {
+      "task": "Re-check after adding a device",
+      "interval": "Whenever the desk changes",
+      "why": "A new monitor can push a 330W BE600M1 close to its limit, and a new cable can land on a surge only socket. Jot the watts on the strip so the next upgrade starts from a real number."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which outlets on a UPS actually have battery backup?",
+      "a": "The ones marked as battery backup, which is a subset of the total. The APC BE600M1 has 5 of 7 and the CyberPower ST625U has 4 of 8, so the printed total is misleading. Plug the computer, monitor and router into backed sockets and everything else into surge only. It is the commonest single mistake with a UPS, and it takes ten seconds to avoid."
+    },
+    {
+      "q": "Is a 500W unit big enough for a home office?",
+      "a": "For a laptop, a monitor and a router, easily. The Gitroso GF1000 gives 500W and a laptop desk draws a small fraction of that. A desktop with a discrete GPU can approach it, so measure the load first and keep it under half the rating. The load on a laptop desk is small enough that every unit here has headroom."
+    },
+    {
+      "q": "What is the difference between offline and standby?",
+      "a": "Nothing meaningful at this price. Both pass mains through and switch to battery on a failure, and the Gitroso's offline label is the same topology as the CyberPower ST625U's standby label. Neither prints a transfer time. If you compare two listings and one says offline, you can read it as the same thing."
+    },
+    {
+      "q": "Is FCC and CE a safety certification?",
+      "a": "Not for a UPS. FCC and CE cover radio emissions and a conformity declaration, and the Gitroso names only those. The CyberPower units name UL as a safety listing, which is the one that bears on a battery and an inverter in your house. Treat any other claim of a safety certification with suspicion until a standard number appears."
+    },
+    {
+      "q": "How does the $100 cap change the choice?",
+      "a": "It removes pure sine and large watts, leaving small standby units. The APC BE650G1 and Gitroso sit nearest the line, so they are the first to drift above it when prices move. The APC BE600M1 is the fallback with the best outlet split. Spend the saving on a battery cover rather than extra outlets."
+    },
+    {
+      "q": "Will it shut my PC down automatically?",
+      "a": "Only with software and a data connection. CyberPower names free PowerPanel for the ST625U and SL700U, and APC and Gitroso name nothing for these models. Without software the unit gives you minutes, and a shutdown by hand. Write the install date on the case so you know when the battery is due."
+    },
+    {
+      "q": "How long will the battery last?",
+      "a": "Sealed lead acid cells fade in roughly three to five years. APC names replaceable cartridges for the BE600M1 and BE650G1, and CyberPower includes the battery in a 3 year warranty. Plan the replacement in year four and note the date. Set a low battery threshold that leaves enough minutes for the machine to close its files."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switch Under $100",
+      "href": "/guide/best-kvm-switch-under-100"
+    },
+    {
+      "title": "Best KVM Switches Under $50",
+      "href": "/guide/best-kvm-switch-under-50"
+    },
+    {
+      "title": "Best Docking Station for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    },
+    {
+      "title": "Best KVM Switch for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best KVM Switch for 4K 60Hz",
+      "href": "/guide/best-kvm-switch-for-4k-60hz"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg"
+}

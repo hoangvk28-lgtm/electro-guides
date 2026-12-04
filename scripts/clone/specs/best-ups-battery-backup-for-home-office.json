@@ -1,0 +1,707 @@
+{
+  "guideSlug": "best-ups-battery-backup-for-home-office",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "ups battery backup for home office",
+  "guideTitle": "Best UPS Battery Backup for Home Office (2026)",
+  "metaTitle": "Best UPS Battery Backup for Home Office",
+  "metaDescription": "Six UPS units for a desktop, monitor and router at a home desk, ranked on watts you can use, shutdown software and what each outlet really protects.",
+  "lastUpdated": "2026-12-04",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A home office UPS is bought for one moment: the instant the lights flicker while a file is half saved. The box has only a few minutes of power in it, and that is the point. What it buys you is time to let the computer close its files and shut down cleanly, instead of dropping dead with a document open and a drive mid write. That tradeoff, a few minutes for a clean ending, is what this whole category sells.",
+    "That framing changes what to shop on. Runtime in minutes is a distraction, because nobody should sit through an outage working on a battery. What matters is whether the unit can tell the computer to shut down on its own, whether it is sized in watts for the desktop and monitor you actually own, and whether the outlets you plug into really have a battery behind them.",
+    "Most buyers do all three wrong. They size on the VA figure, which flatters, they plug the computer into a surge only socket, and they never install the software that makes the shutdown automatic. The result is a UPS that quietly runs out of battery while a machine sits unattended. This guide is built around avoiding that."
+  ],
+  "expertTake": "Start by finding out what your desk really draws at the wall, desktop and monitor together, then buy a unit whose watt rating is roughly double that. Confirm the unit names shutdown software, and install it the day it arrives, because a UPS that cannot talk to the computer only buys a few minutes you will not be there to use. Count backed outlets separately, and ignore the VA figure on the front of the box.",
+  "products": [
+    {
+      "asin": "B0D825R9S4",
+      "badge": "Best overall",
+      "name": "CyberPower SL950U Standby UPS 950VA/510W, 8 Outlets",
+      "specs": [
+        "950VA / 510W",
+        "5 backed + 3 surge outlets",
+        "USB-C 18W PD plus USB-A",
+        "3 year warranty with battery",
+        "PowerPanel Personal software"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "950VA / 510W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 5 battery backed, 3 surge only"
+        },
+        {
+          "label": "USB ports",
+          "value": "USB-A at 2.4A and USB-C at 18W PD"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel Personal, free download"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "7.05 pounds"
+        }
+      ],
+      "description": "The SL950U is the unit I would put under most home desks, because its 510W rating sits well above what a desktop and a monitor ask for. CyberPower names free PowerPanel Personal software, which is the route to an automatic shutdown, and the unit is a slim standby design that fits behind a desk. Eight outlets are split 5 backed and 3 surge only, with two spaced for bulky adapters.\n\nIt includes a USB-A port at 2.4A and a USB-C port at 18W PD, so a phone or a tablet charges from the unit and not from a backed outlet. CyberPower puts the battery inside the 3 year warranty and names UL for safety. Beside the SL700U, a sibling at 700VA and 370W, it gives 140 more watts and the USB-C port, which is the difference between a desktop with a GPU and one without.\n\nThe tradeoffs are plain. It outputs a simulated sine wave, so a desktop with an active PFC supply may complain on transfer, and a high end gaming tower belongs on the CP1500PFCLCD instead. Neither a runtime at any load nor a battery swap is described for it. A workstation that pulls near 500W will reach this unit's ceiling and only just survive, so anyone running one needs a larger unit.",
+      "bestFor": "A single desktop, a monitor and a router at a home desk where software shutdown is the goal.",
+      "pros": [
+        "510W rating leaves real headroom for a desktop and a monitor on one unit",
+        "Names PowerPanel Personal, the route to an automatic and clean shutdown",
+        "USB-C at 18W PD charges a laptop or phone without using a backed outlet",
+        "3 year warranty includes the battery, the part that fades first"
+      ],
+      "cons": [
+        "Simulated sine wave may trouble an active PFC supply on a modern gaming PC",
+        "Runtime goes unquoted at every load and a battery swap is never described"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0D825R9S4?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31td-JyCcBL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B00429N19W",
+      "badge": "Best for high power desks",
+      "name": "CyberPower CP1500PFCLCD Sinewave UPS 1500VA/1000W",
+      "specs": [
+        "1500VA / 1000W",
+        "Sine wave output",
+        "6 backed + 6 surge outlets",
+        "Color LCD, AVR",
+        "PowerPanel software"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "1500VA / 1000W"
+        },
+        {
+          "label": "Waveform",
+          "value": "Sine wave, for active PFC supplies"
+        },
+        {
+          "label": "Outlets",
+          "value": "12 total, 6 battery backed, 6 surge only"
+        },
+        {
+          "label": "Voltage regulation",
+          "value": "AVR"
+        },
+        {
+          "label": "Display",
+          "value": "Color LCD, tilts up to 22 degrees"
+        },
+        {
+          "label": "USB ports",
+          "value": "1 Type-A and 1 Type-C, charge only"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel, free download"
+        },
+        {
+          "label": "Weight",
+          "value": "24.9 pounds"
+        }
+      ],
+      "description": "A workstation with a discrete GPU, two monitors and a drive dock draws more than a typical home desk, and the CP1500PFCLCD is the unit sized for it. It is rated 1500VA and 1000W and outputs a sine wave for active PFC and conventional power supplies, which matters because a stepped output can make those supplies refuse to transfer. The color LCD tilts up to 22 degrees and shows the load in real time.\n\nTwelve outlets sound like plenty, and half of them are surge only, so the six backed sockets are the real count. That is enough for a tower, two monitors, a router and a switch. PowerPanel software is a free download, and the 3 year warranty includes the battery. Compared with the SL950U, it carries about twice the watts and a proper waveform, in a case that weighs 24.9 pounds.\n\nA 24.9 pound floor unit is a heavy answer to a small desk, and a home office with one laptop and a monitor does not need it. Minutes are not quoted at any load, and nothing printed says the battery can be swapped. A bedroom study with a thin desk and a laptop dock wastes the capacity, and the SL700U or the SL950U would do the same job lighter, so buy this one for the watts and not the display.",
+      "bestFor": "A workstation with a discrete GPU and two monitors that outgrows a 500W unit.",
+      "pros": [
+        "1000W with a sine output suits a tower with a discrete GPU and two monitors",
+        "Six backed outlets cover the tower, monitors, router and a switch together",
+        "Tilting color LCD shows the live load, so sizing mistakes show up early",
+        "3 year warranty includes the battery and PowerPanel software is free"
+      ],
+      "cons": [
+        "24.9 pounds is heavy and overkill for a laptop and one monitor desk",
+        "Prints no runtime at any load and does not describe a battery swap"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B00429N19W?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31DYxDN0bTL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B00DBAA696",
+      "badge": "Best for energy saving",
+      "name": "CyberPower EC850LCD Ecologic UPS 850VA/510W, 12 Outlets",
+      "specs": [
+        "850VA / 510W",
+        "6 backed + 6 surge outlets",
+        "ECO mode outlets",
+        "LCD panel",
+        "PowerPanel Personal software"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "850VA / 510W"
+        },
+        {
+          "label": "Outlets",
+          "value": "12 total, 6 battery backed, 6 surge only, 3 ECO controlled"
+        },
+        {
+          "label": "ECO mode",
+          "value": "Cuts power to peripherals when the computer is off or asleep"
+        },
+        {
+          "label": "Display",
+          "value": "Multifunction LCD"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel Personal Edition, free download"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "7.7 pounds"
+        }
+      ],
+      "description": "Only the EC850LCD thinks about the desk when you are not at it. Three of its outlets are ECO controlled, so when the computer goes to sleep or off, the unit cuts power to the printer, the speakers and the monitor on those sockets and they stop drawing standby power. It is rated 850VA and 510W and has 12 outlets, 6 of them backed.\n\nThat ECO feature is a real saving on a desk that holds a printer, a scanner and a lamp, and it is the reason to prefer it to a bare unit. A multifunction LCD shows battery and power conditions, and PowerPanel Personal Edition is free to download. The 3 year warranty includes the battery, and the case is 7.7 pounds.\n\nThe things it does not state are the usual ones. There is no waveform claim, no AVR claim and no runtime figure, so you are buying the rating and the outlet logic and little else. A computer plugged into an ECO controlled outlet will lose power when the computer sleeps, which is the reverse of what you want, so label the sockets the day you install it. A household with a single laptop and no peripherals gains nothing from ECO mode and should buy the SL950U instead.",
+      "bestFor": "A desk with a printer, speakers and a scanner that all sit idle most of the day.",
+      "pros": [
+        "ECO outlets cut power to peripherals when the computer sleeps, saving idle draw",
+        "510W rating covers a desktop, a monitor and a router with room to spare",
+        "Twelve outlets with six backed leave space for every plug a desk collects",
+        "Free PowerPanel Personal Edition and a 3 year warranty with the battery"
+      ],
+      "cons": [
+        "A computer plugged into an ECO outlet loses power when the PC sleeps",
+        "No waveform, AVR or runtime figure is stated anywhere for this model"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B00DBAA696?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ceJ0z5B6L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BCMLLSHL",
+      "badge": "Best for crowded desks",
+      "name": "CyberPower CP1500AVRLCD3 Intelligent LCD UPS 1500VA/900W",
+      "specs": [
+        "1500VA / 900W",
+        "6 backed + 6 surge outlets",
+        "AVR, color LCD",
+        "Simulated sine wave",
+        "PowerPanel Personal software"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "1500VA / 900W"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "12 total, 6 battery backed, 6 surge only"
+        },
+        {
+          "label": "Voltage regulation",
+          "value": "AVR, corrects without using the battery"
+        },
+        {
+          "label": "USB ports",
+          "value": "1 Type-A and 1 Type-C, charging"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel Personal, free download"
+        },
+        {
+          "label": "Cord",
+          "value": "6 foot"
+        },
+        {
+          "label": "Weight",
+          "value": "23.8 pounds"
+        }
+      ],
+      "description": "The CP1500AVRLCD3 is the budget route to 900W with twelve outlets, and the word that decides it is simulated. The unit says outright that it produces a simulated sine wave, which suits monitors, routers and drives and is a gamble for a desktop with an active PFC supply. It has AVR, so a sagging outlet is corrected without using battery, and a color LCD flags problems before they cost downtime.\n\nSix outlets are backed and six surge only, and a 6 foot cord reaches a socket that a 5 foot one misses. PowerPanel Personal is a free download and the 3 year warranty includes the battery. Compared with the CP1500PFCLCD, it gives up 100 watts and the sine output and weighs 23.8 pounds against 24.9, so the saving is the waveform, not the weight.\n\nThat tradeoff decides who should buy it. A desk of older equipment, a laptop with a dock, a monitor and a printer will run on it happily and so will a Mac mini with an external drive. A modern gaming or workstation tower with an active PFC supply might refuse to transfer, and there is no version of this that fixes that. Judge it on watts, since it quotes no minutes at any load, and expect to replace the unit and not the cell when the battery fades.",
+      "bestFor": "A desk of laptops, monitors, drives and a printer that do not need a sine output.",
+      "pros": [
+        "900W with AVR gives a big desk real headroom without paying for a sine output",
+        "Six backed outlets and a 6 foot cord reach across a crowded workstation",
+        "Free PowerPanel Personal software and a 3 year warranty include the battery",
+        "USB-C and USB-A charge ports keep phones off the backed outlets"
+      ],
+      "cons": [
+        "Simulated sine wave can make an active PFC desktop refuse the handoff",
+        "No runtime is published and no battery swap is described for the unit"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0BCMLLSHL?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41DQroZLfSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D5QSYK69",
+      "badge": "Best lithium option",
+      "name": "GOLDENMATE 1000VA/800W Lithium Pure Sine UPS, 8 Outlets",
+      "specs": [
+        "1000VA / 800W",
+        "Pure sine wave",
+        "230Wh LiFePO4 battery",
+        "5000+ cycles, 10+ years",
+        "Color LCD"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "1000VA / 800W"
+        },
+        {
+          "label": "Waveform",
+          "value": "Pure sine wave"
+        },
+        {
+          "label": "Battery",
+          "value": "230Wh lithium iron phosphate (LiFePO4)"
+        },
+        {
+          "label": "Battery life",
+          "value": "More than 5000 charge cycles, over 10 years"
+        },
+        {
+          "label": "Outlets",
+          "value": "8, battery backup with surge protection"
+        },
+        {
+          "label": "Display",
+          "value": "Color LCD with real time battery and power status"
+        },
+        {
+          "label": "Cooling fan",
+          "value": "Below 50 dB, faster under heavy battery use"
+        },
+        {
+          "label": "Weight",
+          "value": "12.3 pounds"
+        }
+      ],
+      "description": "The GOLDENMATE answers the question of what happens to a home office UPS in year five. Its 230Wh lithium iron phosphate pack is rated for more than 5000 cycles and over 10 years, against the three to five years of a sealed lead acid cell. It also commits to a pure sine wave at 1000VA and 800W, which is enough for a tower with a GPU and a monitor.\n\nAll eight outlets are described as battery backup with surge protection, so there is no surge only socket to plug a computer into by mistake. A color LCD shows battery and power conditions in real time, and the buzzer mutes from the switch button. The cooling fan is quoted below 50 dB and runs faster under heavy battery use, which is audible in a quiet study.\n\nThe gap is the one this guide cares about: nothing names shutdown software or a communication port for this model, and the warranty length goes unstated. A desk that depends on automatic shutdown should buy a CyberPower unit with PowerPanel, because without software the unit only buys minutes you will not be there to use. On its own it never talks to the computer. Treat it as the long life option for someone who will shut down by hand, and as an overpay for anyone who will not.",
+      "bestFor": "A desk where a ten year pure sine unit matters more than named shutdown software.",
+      "pros": [
+        "LiFePO4 pack rated past 5000 cycles outlasts two or three lead acid batteries",
+        "Pure sine at 800W suits a tower with an active PFC supply and a GPU",
+        "All eight outlets are backed, so a PC cannot land in a surge only socket",
+        "Buzzer mutes from the switch button, so a night outage does not demand unplugging"
+      ],
+      "cons": [
+        "No shutdown software or communication port is named for this model",
+        "States no warranty length, and the fan speeds up audibly under load"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0D5QSYK69?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41lBJ4oYPfL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07SKX78PV",
+      "badge": "Best value mains unit",
+      "name": "CyberPower SL700U Standby UPS 700VA/370W, 8 Outlets",
+      "specs": [
+        "700VA / 370W",
+        "5 backed + 3 surge outlets",
+        "2 USB charge ports",
+        "3 year warranty with battery",
+        "PowerPanel software"
+      ],
+      "specList": [
+        {
+          "label": "Rating",
+          "value": "700VA / 370W"
+        },
+        {
+          "label": "Topology",
+          "value": "Standby"
+        },
+        {
+          "label": "Waveform",
+          "value": "Simulated sine wave"
+        },
+        {
+          "label": "Outlets",
+          "value": "8 total, 5 battery backed, 3 surge only"
+        },
+        {
+          "label": "USB ports",
+          "value": "2 ports, 2.4A shared"
+        },
+        {
+          "label": "Software",
+          "value": "PowerPanel Management Software, free download"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years, battery included"
+        },
+        {
+          "label": "Weight",
+          "value": "6.77 pounds"
+        }
+      ],
+      "description": "The SL700U is the plain, sensible unit for a laptop, a monitor and a router, and it gets there on a warranty and a software line. CyberPower includes the battery in a 3 year warranty, names UL as the safety listing, and offers free PowerPanel software for the shutdown. At 700VA and 370W it has enough watts for a laptop dock and a monitor and not much more.\n\nIt has eight outlets of which five are backed, and two are widely spaced for bulky plugs. Two USB ports share 2.4A. It is a standby unit that passes mains through and wakes on failure, outputting simulated sine wave, which a laptop's brick tolerates without complaint, from a slim 6.77 pound case that sits upright on a desk. \n\nIt is the smallest of the desk units, and that is the whole constraint. Add a desktop tower with a mid range GPU and the 370W ceiling is within reach, so confirm what your desk pulls at the wall before buying. It quotes no minutes at any load, and nothing says the battery is user replaceable. A gaming tower needs the CP1500PFCLCD, not this.",
+      "bestFor": "A laptop, a monitor and a router where a 3 year warranty and shutdown software come first.",
+      "pros": [
+        "3 year warranty includes the battery, covering the part that fades first",
+        "Free PowerPanel software provides the automatic shutdown route for a desk",
+        "Two widely spaced outlets fit bulky laptop and monitor adapters side by side",
+        "Slim 6.77 pound standby case sits upright on a desk without fuss"
+      ],
+      "cons": [
+        "370W ceiling is reached quickly by a desktop with a mid range GPU",
+        "No runtime is published and the battery is not described as replaceable"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=electroguides-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31u-pK1+OwL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Shutdown software that actually exists",
+      "explanation": "A UPS that cannot tell the computer to shut down is only a few minutes of delay. CyberPower names PowerPanel for every unit in this list that uses it, free on the SL950U, SL700U, EC850LCD and CP1500AVRLCD3 and in the CP1500PFCLCD, which is the route to a graceful close when the battery runs low. The GOLDENMATE names no software for this model, so a desk that must shut down while you are away needs a CyberPower. Install the software on day one, because a shutdown that has never been set up never happens. The same logic applies to alarms: a unit that beeps all night with no mute button ends up unplugged, so check for a way to silence it."
+    },
+    {
+      "criterion": "Watts sized to your desk",
+      "explanation": "The VA figure flatters and the watt figure limits. The CyberPower SL950U gives 510W from 950VA, the CP1500AVRLCD3 gives 900W from 1500VA, and the CP1500PFCLCD gives 1000W from 1500VA. Read the load off a wall meter for the desktop and monitor together, then buy a unit rated at roughly double, so a GPU spike does not trip an overload. A desk that sits at 300W on the meter is comfortable on the SL950U and strained on the SL700U. The EC850LCD matches the SL950U at 510W from 850VA, which shows how the VA figure moves around while the watts stay put, so shop on the watts and treat VA as decoration."
+    },
+    {
+      "criterion": "Backed outlets, counted separately",
+      "explanation": "Every unit here splits its outlets, and the computer must sit on a backed one. The SL950U has 5 backed and 3 surge only, the CP1500PFCLCD has 6 and 6, the EC850LCD has 6 backed and 6 surge only, and the GOLDENMATE makes all eight backed. The EC850LCD adds a trap, since three of its outlets are ECO controlled and cut power when the computer sleeps. A computer on the wrong sort of socket gets nothing in an outage. Label the backed sockets with a strip of tape the day the unit arrives, because the markings moulded into the case are small and wear off."
+    },
+    {
+      "criterion": "Waveform for the supply you own",
+      "explanation": "A modern desktop with an active PFC power supply may refuse a stepped wave, and a laptop brick will not care. The CP1500PFCLCD and the GOLDENMATE state a sine output, while the SL950U, SL700U and CP1500AVRLCD3 state a simulated one. Check your supply's label for active PFC, and if it is there, buy the sine unit. A desk of laptops and monitors can use the simulated one and save the money. The cost of being wrong is a shutdown on transfer, which is the one event a UPS exists to prevent, so the money saved on a simulated unit is a bet on your own supply."
+    },
+    {
+      "criterion": "Battery life and the third year",
+      "explanation": "A sealed lead acid battery lasts roughly three to five years, so the warranty term matters. CyberPower includes the battery in a 3 year warranty on the SL950U, SL700U, EC850LCD and CP1500PFCLCD, which covers most of the first life. The GOLDENMATE's lithium pack is rated past 5000 cycles and over 10 years but publishes no warranty term. Plan to replace a lead acid unit around year four. A lithium pack changes the arithmetic, because a single GOLDENMATE could cover what two lead acid replacements would, though it prints no warranty term to hold anyone to that."
+    },
+    {
+      "criterion": "Charge ports that do not use the battery",
+      "explanation": "USB ports on a UPS charge phones and tablets without taking a backed outlet. The CyberPower SL950U has a USB-C at 18W PD and a USB-A at 2.4A, the SL700U has two ports sharing 2.4A, and the CP1500AVRLCD3 has USB-A and USB-C. A laptop that charges over USB-C benefits from the SL950U's 18W port, though 18W is a trickle for a larger notebook. The SL700U's two ports share 2.4A between them, so two phones charge slowly together, and the CP1500PFCLCD's two charge ports do not carry a stated watt rating."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Shutdown path first",
+      "description": "I checked each unit for a named route to a graceful shutdown before anything else, because a UPS that cannot talk to the computer is a few minutes of delay. Four CyberPower units name PowerPanel in their text, and the GOLDENMATE names nothing for this model, which dropped it to a conditional pick however long its battery lasts. That left the SL950U, SL700U and EC850LCD as the straightforward desktop picks."
+    },
+    {
+      "title": "Watts against a desktop and a monitor",
+      "description": "Each rating was reduced to watts and compared with a desktop and a monitor drawing together. The SL700U at 370W suits a laptop desk, the SL950U and EC850LCD at 510W suit a desktop, and the CP1500AVRLCD3 and CP1500PFCLCD at 900W and 1000W suit a workstation. VA figures were set aside. A unit rated twice the measured load ranked above one running near its limit."
+    },
+    {
+      "title": "Outlet logic and traps",
+      "description": "Outlet counts were reduced to backed sockets, and any special behaviour was noted. We evaluated the EC850LCD's ECO outlets as a feature and a trap at once, since a computer plugged into one loses power when it sleeps. Units with all outlets backed, like the GOLDENMATE, were credited for removing the mistake."
+    },
+    {
+      "title": "Battery age and warranty",
+      "description": "Warranty terms were read as a promise about year three. CyberPower's 3 years including the battery on four units is a genuine promise, and the GOLDENMATE's lithium pack makes a different promise with a ten year life but no term printed. Neither was treated as the other."
+    },
+    {
+      "title": "How the Performance Score weighs a desk",
+      "description": "The score is a way of saying which unit I would leave under my own desk. It rewards a named shutdown route, honest watts and outlets that cannot be misplugged, and it is a judgement drawn from what each unit prints, with no lab bench behind it."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the desk draws at the wall",
+      "intro": "Put a plug in meter between the wall and the power strip and read the peak, desktop and monitor together.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A laptop dock, a monitor and a router",
+            "Around 370W of rating",
+            "CyberPower SL700U"
+          ],
+          [
+            "A desktop with a modest GPU and a monitor",
+            "Around 510W of rating",
+            "CyberPower SL950U"
+          ],
+          [
+            "A workstation with a high end GPU",
+            "1000W and a sine output",
+            "CyberPower CP1500PFCLCD"
+          ],
+          [
+            "A big desk of older equipment",
+            "900W and twelve outlets",
+            "CyberPower CP1500AVRLCD3"
+          ]
+        ]
+      },
+      "note": "A reading near half of a unit's watt rating is the comfortable zone, and a reading at its limit is a unit that is too small. The SL950U sits in the middle of the range, which is where most desks land."
+    },
+    {
+      "subheading": "Match the complaint to the cause",
+      "intro": "Most home office UPS problems trace to a misplugged socket or a missing driver.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The PC dies the instant the lights go",
+            "It was in a surge only outlet or the wave is stepped",
+            "CyberPower CP1500PFCLCD"
+          ],
+          [
+            "The computer loses power when it sleeps",
+            "It was plugged into an ECO controlled outlet",
+            "CyberPower EC850LCD"
+          ],
+          [
+            "The UPS runs flat while you are away",
+            "No shutdown software is installed",
+            "CyberPower SL950U"
+          ],
+          [
+            "The unit dies in year four",
+            "A sealed lead acid cell reached its life",
+            "GOLDENMATE 1000VA"
+          ]
+        ]
+      },
+      "note": "The first symptom is the most common and the cheapest to fix, with one change of socket."
+    },
+    {
+      "subheading": "Simulated sine versus pure sine",
+      "intro": "The waveform matters only when the supply or a motor demands it.",
+      "cards": [
+        {
+          "label": "Simulated for laptops",
+          "text": "The CyberPower SL700U and SL950U output a simulated wave, which a laptop brick and a monitor accept without complaint, and which saves money."
+        },
+        {
+          "label": "Sine for active PFC",
+          "text": "The CyberPower CP1500PFCLCD and the GOLDENMATE state a sine wave, which suits a desktop whose supply label says active PFC."
+        },
+        {
+          "label": "Simulated at higher watts",
+          "text": "The CyberPower CP1500AVRLCD3 gives 900W on a simulated wave, which is the tradeoff: capacity without the waveform."
+        },
+        {
+          "label": "A middle path",
+          "text": "The CyberPower EC850LCD states neither, so the sensible assumption is simulated and the sensible use is a laptop desk."
+        }
+      ]
+    },
+    {
+      "subheading": "Automatic shutdown, step by step",
+      "intro": "A UPS shuts the computer down only if the connection and the software are both in place.",
+      "table": {
+        "headers": [
+          "The step",
+          "What it requires",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Name the software",
+            "A vendor tool such as PowerPanel",
+            "CyberPower SL950U"
+          ],
+          [
+            "Connect the unit",
+            "A data connection from the UPS to the PC",
+            "CyberPower SL700U"
+          ],
+          [
+            "Set the threshold",
+            "A low battery point that leaves time",
+            "CyberPower CP1500AVRLCD3"
+          ],
+          [
+            "Skip the step",
+            "Shut down by hand after the alarm",
+            "GOLDENMATE 1000VA"
+          ]
+        ]
+      },
+      "note": "The last row is the GOLDENMATE's honest position: it does not name software, so the shutdown is yours. Whichever unit you buy, run a test outage once after setup to confirm the shutdown fires."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Each cheaper unit drops something different, and each drop has a name.",
+      "cards": [
+        {
+          "label": "SL700U gives up headroom",
+          "text": "The CyberPower SL700U is the most affordable route to a 3 year battery warranty, and it pays with 140 fewer watts than the SL950U."
+        },
+        {
+          "label": "CP1500AVRLCD3 gives up the waveform",
+          "text": "The CyberPower CP1500AVRLCD3 reaches 900W for less than the PFC model, and pays with a simulated wave and 100 fewer watts."
+        },
+        {
+          "label": "EC850LCD gives up the figures",
+          "text": "The CyberPower EC850LCD buys ECO outlets and twelve sockets, and gives up any waveform, AVR or runtime statement."
+        },
+        {
+          "label": "GOLDENMATE gives up the software",
+          "text": "The GOLDENMATE buys a ten year pure sine cell and gives up named shutdown software and a printed warranty term."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "950VA / 510W",
+      "meaning": "The CyberPower SL950U gives the real power next to the apparent power, a ratio near 0.54 that sets the true ceiling for a desk.",
+      "watchFor": "A box that shows only the VA figure has hidden its watts."
+    },
+    {
+      "spec": "PowerPanel",
+      "meaning": "CyberPower's software is the route to an automatic shutdown on the SL950U, SL700U, EC850LCD and CP1500 units.",
+      "watchFor": "A unit with no named software leaves shutdown to you, and an install that never happened does nothing."
+    },
+    {
+      "spec": "ECO controlled outlets",
+      "meaning": "The EC850LCD cuts power on three sockets when the computer sleeps, which saves idle draw from peripherals.",
+      "watchFor": "A computer on an ECO outlet loses power when it sleeps."
+    },
+    {
+      "spec": "Simulated sine wave",
+      "meaning": "A stepped output that the SL700U, SL950U and CP1500AVRLCD3 state in their own text.",
+      "watchFor": "An active PFC supply may refuse to transfer to it."
+    },
+    {
+      "spec": "AVR",
+      "meaning": "The CP1500AVRLCD3 corrects minor voltage swings without switching to battery, saving charge cycles.",
+      "watchFor": "AVR and a clean waveform are different promises, and this unit names the first only."
+    },
+    {
+      "spec": "USB-C 18W PD",
+      "meaning": "The SL950U charges a phone or small laptop from its USB-C port without a backed outlet.",
+      "watchFor": "18W is a trickle for a large notebook."
+    },
+    {
+      "spec": "LiFePO4 5000+ cycles",
+      "meaning": "The GOLDENMATE's 230Wh lithium pack should outlast two or three lead acid cells.",
+      "watchFor": "Cycle ratings assume a depth of discharge the unit never states."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Run a controlled outage test",
+      "interval": "Every six months",
+      "why": "Pull the plug with the PC idle and confirm it stays on, then confirm the shutdown software fires. The SL950U and CP1500PFCLCD should both pass. A test that you never run is a test that fails in the dark, so put a reminder in a calendar."
+    },
+    {
+      "task": "Check the software connection",
+      "interval": "After any operating system update",
+      "why": "PowerPanel can lose its link after a major update, and a shutdown that does not fire is the failure that matters."
+    },
+    {
+      "task": "Replace the lead acid battery",
+      "interval": "Every three to five years",
+      "why": "The CyberPower warranty covers the battery for 3 years, and the cell fades anyway. Only the GOLDENMATE's lithium pack escapes that schedule."
+    },
+    {
+      "task": "Re-check which outlet the PC uses",
+      "interval": "After any desk rearrangement",
+      "why": "The EC850LCD's ECO outlets and every surge only socket cut or skip the backup, and a moved cable can fall into one. The cheapest check is a glance at the outlet label before you plug in a new device."
+    },
+    {
+      "task": "Dust the vents",
+      "interval": "Twice a year",
+      "why": "The GOLDENMATE's fan speeds up under load and clogs sooner, and a clogged vent warms the pack."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What size UPS does a home office desk need?",
+      "a": "Measure the desktop and monitor at the wall with a plug in meter, then buy a unit rated in watts at about double that. A 300W desk fits the SL950U at 510W comfortably, and a workstation near 600W wants the CP1500PFCLCD at 1000W. Ignore the VA figure, because it flatters. Re-measure whenever you add a monitor or upgrade the GPU, because the load moves."
+    },
+    {
+      "q": "How long will the UPS keep my PC running?",
+      "a": "Long enough to save and shut down, not long enough to keep working. Not one of these six ties a runtime to a named load, so plan on a few minutes for a desktop and treat any longer figure as a bonus. A UPS sized for minutes is exactly what a home office needs. A unit rated for more minutes only matters if the shutdown software is not installed."
+    },
+    {
+      "q": "Do I need pure sine for a home office?",
+      "a": "Only if your desktop has an active PFC power supply, which is common in modern builds. The CP1500PFCLCD and GOLDENMATE state a sine output for that reason. A laptop and monitor desk runs on the SL700U or SL950U without any trouble. Check the supply's label, because it may list active PFC in small print."
+    },
+    {
+      "q": "What does the EC850LCD's ECO mode do?",
+      "a": "It turns off power to three outlets when the unit senses the computer is off or asleep, so the printer and speakers stop drawing standby power. The catch is that anything on those sockets loses power when the PC sleeps. Keep the computer on a normal backed outlet. The saving is real on a desk with several chargers and a printer."
+    },
+    {
+      "q": "Is the GOLDENMATE worth the extra for a home office?",
+      "a": "If you plan to keep the unit more than five years and will shut down by hand, yes, because the lithium pack should outlive a lead acid cell. If automatic shutdown matters, no, because the GOLDENMATE names no software for this model. A CyberPower with PowerPanel is the safer pick for an unattended desk. Weigh that against a CyberPower's named software and a 3 year warranty that includes the battery."
+    },
+    {
+      "q": "Can I plug a laser printer into the UPS?",
+      "a": "A laser printer draws a large current in short bursts and can overload a small unit, so it belongs on a surge only outlet. The SL700U at 370W has little spare for it, and the CP1500AVRLCD3 at 900W has plenty. Keep the printer off the backed side either way. A small laser printer's fuser may draw as much as the rest of a laptop desk combined."
+    },
+    {
+      "q": "How long does a UPS battery last?",
+      "a": "Sealed lead acid cells wear out in roughly three to five years, whether or not the power ever fails. CyberPower's 3 year warranty includes the battery on four of these units, which covers most of that life. The GOLDENMATE's lithium pack is rated past 5000 cycles and over 10 years. Plan the replacement in year four, and note the date on the case."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best KVM Switches for Two Computers, One Monitor",
+      "href": "/guide/best-kvm-switch-for-two-computers-one-monitor"
+    },
+    {
+      "title": "Best Docking Stations That Do Not Overheat",
+      "href": "/guide/best-docking-station-that-does-not-overheat"
+    },
+    {
+      "title": "Best KVM Switch for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best Docking Station for Dual 4K Monitors",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31td-JyCcBL._SL500_.jpg"
+}
