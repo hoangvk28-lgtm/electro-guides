@@ -189,6 +189,7 @@ const RENAMES = new Map(
 );
 
 let droppedFigures = 0;
+let creditedGuides = 0;
 let unwrapped = 0;
 const deadLinks = new Map();
 
@@ -235,13 +236,29 @@ for (const a of articles) {
   // ... and a list item that was nothing but that link goes entirely
   html = html.replace(/<li>\s*<\/li>\s*/g, "");
 
-  // 5. images: repoint at the local copy, or drop the figure
+  // 5. images: repoint at the local copy, or drop the figure. The drops put a
+  //    "Photo source: ..." line in every single figcaption, which the owner
+  //    does not want under each image, so the credit is lifted out here and
+  //    the captions are removed. The collected credits become one small note
+  //    at the foot of the article, in step 5b.
+  const credits = new Map(); // photo page url -> { provider, label }
   html = html.replace(/<figure>[\s\S]*?<\/figure>/g, (fig) => {
     const src = fig.match(/src="(https?:\/\/[^"]+)"/)?.[1];
     if (!src) return fig;
     const local = localImage(src);
     if (!local) { droppedFigures++; return ""; }
-    return fig.replace(src, local);
+
+    const page = fig.match(/<figcaption>[\s\S]*?href="(https?:\/\/(?:www\.)?(?:unsplash|pexels)\.com\/[^"]+)"/)?.[1];
+    if (page) {
+      const provider = /unsplash\.com/.test(page) ? "Unsplash" : "Pexels";
+      // The photo page's own slug describes the picture, and it does so better
+      // than the alt text, which several drops repeat verbatim on every image.
+      let label = page.replace(/\/$/, "").split("/").pop().replace(/-[A-Za-z0-9_-]{11}$/, "").replace(/-\d+$/, "").replace(/-/g, " ").trim();
+      if (!label) label = fig.match(/alt="([^"]*)"/)?.[1]?.trim() ?? provider;
+      credits.set(page, { provider, label });
+    }
+
+    return fig.replace(src, local).replace(/<figcaption>[\s\S]*?<\/figcaption>/, "");
   });
   html = html.replace(/src="(https?:\/\/(?:images\.pexels\.com|images\.unsplash\.com)[^"]+)"/g, (full, url) => {
     const local = localImage(url);
@@ -251,6 +268,16 @@ for (const a of articles) {
   // 6. external links open in a new tab
   html = html.replace(/<a href="(https?:\/\/[^"]+)"(?![^>]*target=)/g,
     '<a href="$1" target="_blank" rel="noopener noreferrer"');
+
+  // 5b. one small credits note at the foot of the article
+  if (credits.size) {
+    const items = [...credits.entries()].map(
+      ([url, { provider, label }]) =>
+        `<a href="${url}" target="_blank" rel="noopener noreferrer">${label}</a> (${provider})`
+    );
+    creditedGuides++;
+    html += `\n<p class="photo-credits">Photographs in this guide are illustrative, not product shots: ${items.join(", ")}.</p>`;
+  }
 
   html = html.replace(/\n{3,}/g, "\n\n").trim();
 
@@ -299,6 +326,7 @@ export const html = ${j(html)};
 console.log(`\nWrote ${articles.length} info guides.`);
 if (unwrapped) console.log(`  ${unwrapped} cross-link(s) unwrapped to plain text (target not served here):`);
 for (const [s, n] of [...deadLinks.entries()].sort((x, y) => y[1] - x[1])) console.log(`    ${String(n).padStart(3)}x  ${s}`);
+if (creditedGuides) console.log(`  ${creditedGuides} guide(s) carry a photo-credits note`);
 if (droppedFigures) console.log(`  ${droppedFigures} figure(s) dropped, no local image copy`);
 if (problems.length) {
   console.error(`\n! ${problems.length} problem(s):`);

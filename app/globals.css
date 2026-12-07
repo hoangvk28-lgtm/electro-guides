@@ -305,6 +305,21 @@
   color: var(--color-ink-secondary);
   text-decoration: underline;
 }
+/* The photo-credits note at the foot of an imported informational guide. The
+   drops put a "Photo source: ..." line under every image; the importer lifts
+   those out and leaves this one small line instead. */
+.prose-article .photo-credits {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.8125rem;
+  line-height: 1.7;
+  color: var(--color-ink-muted);
+}
+.prose-article .photo-credits a {
+  color: var(--color-ink-secondary);
+  text-decoration: underline;
+}
 .prose-article a {
   color: var(--color-cta);
   text-decoration: underline;
