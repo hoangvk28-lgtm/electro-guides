@@ -1,0 +1,106 @@
+
+<article>
+<h1>Microphone Polar Patterns Explained: Cardioid, Supercardioid, Hypercardioid, Omni, and Figure-8</h1>
+<p>A polar pattern is a map of how a microphone responds to sound arriving from different angles. It is not a direct measure of sensitivity, sound quality, or how "professional" a microphone is. The pattern is useful because it predicts which sources will be emphasized, which will be reduced, and how much room sound, stage spill, or feedback risk reaches the capsule from different directions.</p>
+<p>The first mistake to avoid is treating the familiar polar diagram as a fixed shape. Real microphones change directivity with frequency. A cardioid may look beautifully symmetrical around 1 kHz while becoming less directional in the bass and more irregular in the upper treble. Shure explicitly notes that off-axis coloration is a real characteristic of directional microphones, which means the sound arriving from the side may not simply be quieter. Its frequency balance can change too.</p>
+
+<h2>Quick comparison</h2>
+<table>
+<thead><tr><th>Pattern</th><th>Front pickup</th><th>Rear behavior</th><th>Typical strength</th><th>Main caution</th></tr></thead>
+<tbody>
+<tr><td>Cardioid</td><td>Wide</td><td>Deepest rejection near 180°</td><td>General vocals, instruments, untreated rooms</td><td>Off-axis sound can be colored</td></tr>
+<tr><td>Supercardioid</td><td>Narrower</td><td>Small rear lobe, nulls around rear-side angles</td><td>Higher isolation on loud stages</td><td>Do not place a wedge directly behind it</td></tr>
+<tr><td>Hypercardioid</td><td>Narrower again</td><td>Larger rear lobe</td><td>Strong side rejection</td><td>Requires disciplined aiming</td></tr>
+<tr><td>Omnidirectional</td><td>360°</td><td>No directional null</td><td>Natural room pickup, ensembles, lavaliers</td><td>More ambient sound and less feedback control</td></tr>
+<tr><td>Figure-8</td><td>Front and rear</td><td>Strong side nulls</td><td>Mid-side, Blumlein, two-source recording</td><td>Rear sound is intentionally captured</td></tr>
+</tbody>
+</table>
+
+<h2>How to read a polar plot</h2>
+<p>A polar plot places the microphone capsule at the center and shows relative output as a sound source moves around it. Zero degrees is normally the front of the microphone. The important features are the coverage angle, the deepest nulls, the size of any rear lobe, and how the shape changes across frequency.</p>
+<p>Do not use a single plot without checking the legend. Some manufacturers overlay several frequencies on one diagram. That is more informative than a single 1 kHz plot because it shows whether the microphone keeps a consistent pattern across the voice or instrument range. A pattern with smooth off-axis behavior often sounds more natural when room reflections reach the capsule, even if another microphone has a tighter-looking nominal pattern.</p>
+
+<h2>Cardioid: the general-purpose directional pattern</h2>
+<p>Cardioid microphones are most sensitive from the front and reject most strongly from the rear. Shure describes cardioid as the most common directional pattern, with the least sensitivity around 180 degrees. That geometry is convenient on stage because a floor monitor can often be placed directly behind the microphone where rejection is strongest.</p>
+<p>Cardioid is also forgiving for presenters and singers who move slightly. Its front lobe is wider than supercardioid or hypercardioid, so small changes in mouth angle create less abrupt level and tonal changes. For home recording, cardioid is often a sensible starting point because it reduces some rear room pickup without demanding extremely precise aiming.</p>
+<p>The trade-off is that cardioid does not erase a bad room. Reflections arriving from the sides still reach the capsule, and low frequencies often become less directional. Moving the microphone closer to the source usually improves the direct-to-room ratio more effectively than replacing a cardioid with a dramatically tighter pattern while keeping the microphone far away.</p>
+
+<h2>Supercardioid: narrower front pickup with a rear lobe</h2>
+<p>Supercardioid narrows the front acceptance angle and increases side rejection, but it does not simply create a "more cardioid" shape. It introduces a rear pickup lobe. Shure's BETA 58A guidance places maximum rejection around 120 degrees toward the rear, which is why a stage monitor should be aimed into those null areas instead of sitting directly behind the microphone.</p>
+<p>This makes supercardioid useful on a crowded stage where drums, guitar cabinets, and other singers surround the target source. It can improve isolation when the performer maintains a consistent microphone position. The same narrowness becomes a disadvantage if the singer frequently moves off-axis or cups the grille, because the tonal response can change more noticeably.</p>
+<p>When comparing a cardioid and supercardioid vocal microphone, level-match them and keep mouth distance constant. Then deliberately move 20 to 30 degrees off-axis. The useful comparison is not only which microphone becomes quieter, but which one stays tonally intelligible as the singer moves.</p>
+
+<h2>Hypercardioid: stronger side rejection, more rear pickup</h2>
+<p>Hypercardioid narrows the front lobe further and places its deepest nulls closer to the rear-side angles. Shure notes that hypercardioid has more rear sensitivity than supercardioid. That can be excellent when unwanted sources are primarily to the sides, but poor when a loud source sits directly behind the microphone.</p>
+<p>In dialogue recording, a hypercardioid can be a strong indoor boom choice because it isolates the actor while avoiding some of the comb-filtering behavior associated with long interference-tube shotgun microphones in reflective rooms. On stage, it demands careful monitor and performer positioning. A user who thinks "hypercardioid rejects the most from everywhere except the front" is misunderstanding the pattern.</p>
+
+<h2>Omnidirectional: more room, less proximity effect</h2>
+<p>An omnidirectional microphone is intentionally sensitive in every direction. Because a pressure microphone does not rely on the front-versus-rear pressure difference used to create common directional patterns, it does not exhibit the same proximity-effect bass boost.</p>
+<p>Omni can sound remarkably natural because there is less off-axis coloration. It is useful for room recording, choirs, orchestras, lavalier microphones, measurement, and any situation where the sound field around the microphone is part of the desired capture. It also allows the performer to move around the microphone with fewer tonal changes.</p>
+<p>The cost is isolation. In a noisy room, omni captures more of the room. On a loud PA stage, it offers less gain before feedback than a well-positioned directional microphone. The correct question is not whether omni is "worse at rejecting noise." It is whether the recording needs the surrounding acoustic space.</p>
+
+<h2>Figure-8: front and rear by design</h2>
+<p>A bidirectional or figure-8 microphone is sensitive at the front and rear while rejecting strongly at the sides. This pattern is central to classic stereo techniques. Mid-side uses a forward-facing cardioid or omni "mid" microphone with a sideways figure-8 "side" microphone. Blumlein uses two figure-8 microphones at 90 degrees.</p>
+<p>Figure-8 can also be practical for two singers or speakers facing each other across one microphone. The side nulls can reject unwanted sound or reduce spill from adjacent sources. However, the rear lobe captures the room behind the microphone, so wall distance matters. A figure-8 ribbon placed 20 cm from a reflective wall can sound very different from the same microphone moved a meter into the room.</p>
+
+<h2>Proximity effect is part of directional behavior</h2>
+<p>Directional microphones commonly exhibit proximity effect: bass response increases as the source gets very close. Shure's guidance for the BETA 58A describes a 6 to 10 dB rise below 100 Hz at very close distances. That is large enough to change vocal balance dramatically.</p>
+<p>Proximity effect can be useful. Close vocal work can sound fuller, broadcast voices can gain weight, and a thin source can be made more substantial without EQ. It can also cause mud, plosive energy, and large tonal changes when the performer moves back and forth.</p>
+<p>When testing a directional microphone, compare 3 cm, 10 cm, and 30 cm positions at matched recording level. Do not simply record the farther microphone quieter. Adjust gain so you can hear the tonal change separately from the level change.</p>
+
+<h2>Off-axis rejection is not the same as off-axis sound quality</h2>
+<p>A microphone can reject a source strongly and still make the remaining spill sound unpleasant. High frequencies often become irregular first as sound moves off-axis. That matters in multi-mic recording because cymbals, room reflections, and other instruments still enter the microphone even when they are quieter.</p>
+<p>If two microphones have similar front frequency response, record pink noise or speech while rotating the microphone in 30-degree steps. Listen to how the tone changes, not only how much the level falls. Smooth off-axis response can make a microphone easier to mix because leakage remains more natural.</p>
+
+<h2>Polar pattern and feedback</h2>
+<p>Feedback occurs when sound from a loudspeaker re-enters the microphone, is amplified again, and builds into a loop. Directionality helps by reducing the microphone's sensitivity toward the loudspeaker. The benefit only appears when the loudspeaker is actually placed near the microphone's null.</p>
+<p>For cardioid, the strongest rejection is typically behind the microphone. For supercardioid and hypercardioid, the rear lobe changes the best monitor location. This is why copying a stage-monitor position from one microphone to another can reduce gain before feedback even when the second microphone is nominally "tighter."</p>
+
+<h2>Pattern consistency matters more than the label</h2>
+<p>Two microphones can both be marketed as cardioid and behave very differently. One may hold its cardioid shape well through the midrange while widening in the bass. Another may develop irregular treble lobes. The label tells you the family; the frequency-specific polar plots tell you how the implementation behaves.</p>
+<p>For podcasting, a consistent pattern can help a host sound stable while moving slightly. For live vocals, predictable nulls make stage setup easier. For instruments, natural off-axis response can be more important than maximum rejection because leakage is unavoidable.</p>
+
+<h2>Practical placement examples</h2>
+<h3>Live vocal with a wedge monitor</h3>
+<p>With a cardioid microphone, begin with the wedge directly behind the microphone. With a supercardioid, move the wedge toward the rear-side null angle recommended by the manufacturer. Keep the singer's mouth distance constant and raise monitor level gradually while listening for the first feedback frequency.</p>
+<h3>Home voice recording</h3>
+<p>Place the most absorbent part of the room behind the performer so the microphone's sensitive front faces a less reflective path. A cardioid microphone positioned 10 to 15 cm from the mouth usually improves room rejection more than a distant hypercardioid microphone.</p>
+<h3>Two-person interview</h3>
+<p>A figure-8 microphone between two people can capture both while rejecting the sides. If the room behind either speaker is reflective, two separate cardioid microphones may provide cleaner control.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Choosing the narrowest pattern without checking the rear lobe.</li>
+<li>Putting a wedge directly behind a supercardioid microphone.</li>
+<li>Judging rejection from one frequency plot.</li>
+<li>Ignoring proximity effect when comparing microphones at different distances.</li>
+<li>Assuming a directional microphone can remove room sound while placed far from the source.</li>
+<li>Cupping a handheld microphone grille, which changes its acoustic ports and can alter the intended pattern.</li>
+</ul>
+
+<h2>How to choose the right pattern</h2>
+<p>Choose cardioid when you want a forgiving directional microphone for general vocals, instruments, podcasting, or home recording. Choose supercardioid or hypercardioid when side isolation is especially important and you can control microphone and monitor placement. Choose omni when you want a natural sound field, freedom of movement, or minimal proximity effect. Choose figure-8 for stereo techniques, two opposite sources, or strong side rejection.</p>
+<p>The final decision should be made from the actual polar plots, room, microphone distance, and source arrangement. A pattern name is not a score. It is a geometry.</p>
+
+
+<h2>Angle and Distance Test</h2><p>Place a fixed speaker one meter from the microphone and record 0°, 30°, 60°, 90°, 120°, 150°, and 180° positions. Normalize the front reference only once. The resulting files reveal both rejection and off-axis coloration. Repeat at a lower-frequency tone and a higher-frequency noise band; a real microphone will not keep one perfect textbook shape across the spectrum.</p>
+
+<h2>Frequency-dependent polar behavior</h2>
+<p>A polar pattern should always be read with frequency in mind. Low-frequency wavelengths are large relative to the microphone body, so many directional microphones become less directional in the bass. At high frequencies, capsule geometry, grille diffraction, and acoustic ports can create narrower lobes or irregular side response. This matters because stage spill is broadband. A cymbal entering 90 degrees off-axis may lose much more treble than midrange, making the leakage sound dull rather than simply quieter.</p>
+<p>When manufacturers publish multiple polar plots, compare at least one bass frequency, one midrange frequency, and one upper-mid/treble frequency. A microphone with modest nominal rejection but smooth off-axis tone can be easier to mix than one with a dramatic null and highly colored side pickup.</p>
+
+<h2>Why cupping the grille changes directionality</h2>
+<p>Directional handheld microphones rely on rear or side acoustic ports to create pressure-gradient behavior. Covering those ports with a hand alters the acoustic path and can make the pattern less predictable, often reducing rejection and increasing feedback risk. The tonal balance can change at the same time.</p>
+<p>This is why a singer who cups a supercardioid grille can defeat the very pattern that was chosen to improve stage isolation. The correct fix is microphone technique, monitor placement, and gain structure, not simply lowering the PA volume after feedback begins.</p>
+
+<h2>Polar pattern for podcasts and desk use</h2>
+<p>At a desk, the unwanted sources are often a keyboard below the microphone, computer fans behind it, and room reflections from side walls. A cardioid microphone aimed at the mouth can place the rear toward the monitor or PC, but keyboard rejection depends on the keyboard's angle relative to the microphone rather than the word cardioid alone.</p>
+<p>Move the microphone closer to the mouth and lower gain before buying a tighter pattern. A 10 cm cardioid setup can outperform a 40 cm supercardioid setup because the direct voice is much stronger relative to room and desk noise.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics" rel="nofollow noopener">Shure: Microphone Directionality and Polar Pattern Basics</a></li>
+<li><a href="https://www.shure.com/en-US/docs/guide/BETA58A" rel="nofollow noopener">Shure BETA 58A User Guide</a></li>
+<li><a href="https://www.shure.com/en-US/docs/guide/SM58" rel="nofollow noopener">Shure SM58 User Guide</a></li>
+</ul>
+</article>

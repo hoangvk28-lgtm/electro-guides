@@ -1,0 +1,120 @@
+
+<article>
+<h1>Router QoS and Bufferbloat Explained: Latency Under Load, SQM, Upload Saturation, and Gaming</h1>
+<p>A connection can deliver a perfect 500 Mbps speed test and still feel terrible during a game or video call when somebody starts an upload. The problem is often queueing delay. When packets build up in an oversized buffer, small interactive packets wait behind bulk traffic. This is bufferbloat.</p>
+
+<h2>Bandwidth and latency are different</h2>
+<p>Bandwidth is how much data can move per second. Latency is how long a packet takes to travel through the path. A network can have high bandwidth and high latency at the same time.</p>
+<p>Gaming, voice calls, remote desktop, and web interactions often need only modest bandwidth but are very sensitive to delay and jitter.</p>
+
+<h2>How bufferbloat happens</h2>
+<p>Imagine an upload link that can transmit 20 Mbps. A PC sends 50 Mbps worth of queued backup data toward the router. The router or modem must store the excess packets until the slower upstream link can transmit them.</p>
+<p>If the buffer can hold seconds of data, a tiny game packet arriving behind the backup waits in the same queue. The connection is not "slow" in throughput; it is slow to respond.</p>
+
+<h2>Why upload saturation is common</h2>
+<p>Many consumer internet plans have asymmetric speed, such as 500 Mbps down and 20 or 50 Mbps up. Cloud backup, video upload, security cameras, and file sync can therefore saturate upstream bandwidth much more easily than downstream.</p>
+<p>Once the upstream queue is full, acknowledgments and interactive packets are delayed too, which can degrade download behavior as a side effect.</p>
+
+<h2>Traditional QoS</h2>
+<p>Traditional Quality of Service classifies traffic and gives certain classes priority. It can help when the router controls the actual bottleneck queue and classification is accurate.</p>
+<p>The weakness is that prioritizing "gaming" does not automatically keep queues short. If bulk traffic still fills a large upstream buffer outside the router's control, high-priority packets can remain delayed.</p>
+
+<h2>Smart Queue Management</h2>
+<p>SQM combines traffic shaping with active queue management and flow fairness. The router intentionally limits traffic slightly below the true bottleneck rate so the queue forms on the router, where the algorithm can manage it.</p>
+<p>OpenWrt recommends tools such as CAKE or fq_codel for bufferbloat control and suggests tuning shaping rates until latency remains low without sacrificing unnecessary throughput.</p>
+
+<h2>Why shaping below line rate works</h2>
+<p>If the ISP uplink is 50 Mbps but the router sends at 55 Mbps, packets accumulate downstream in the modem or ISP equipment. The router cannot control a queue it does not own.</p>
+<p>If the router shapes at 47 Mbps, it becomes the bottleneck first. SQM can now schedule flows intelligently and avoid building seconds of backlog in the modem.</p>
+
+<h2>CAKE and fq_codel</h2>
+<p>FQ-CoDel combines fair queueing with Controlled Delay active queue management. CAKE builds on related concepts and includes additional shaping, fairness, and link-layer features.</p>
+<p>The exact choice matters less than correct configuration. A powerful algorithm running on a router CPU that cannot process the full line rate can become the new performance limit.</p>
+
+<h2>Flow fairness</h2>
+<p>Fair queueing separates traffic flows so one large download or upload does not monopolize the entire queue. This is often more robust than trying to identify every application by port number.</p>
+<p>A cloud backup can consume most spare bandwidth while the game or voice call still receives timely scheduling.</p>
+
+<h2>Gaming traffic uses little bandwidth</h2>
+<p>Most online games use relatively little data compared with video streaming or backups. Their problem is delay, jitter, and packet loss, not raw Mbps.</p>
+<p>Buying a gigabit plan will not fix bufferbloat if the router still allows a saturated uplink to build a huge queue.</p>
+
+<h2>Video calls</h2>
+<p>Video calls use more bandwidth than games but still prioritize steady latency. A 20 Mbps upload is sufficient for many calls, yet a simultaneous 20 Mbps cloud backup can ruin call quality without queue management.</p>
+
+<h2>Measure loaded latency</h2>
+<p>Idle ping is not enough. Run a latency test while saturating upload and download. The key metric is how much ping increases under load.</p>
+<p>If idle latency is 15 ms and loaded upload latency becomes 300 ms, the network has a queueing problem even if the throughput score is excellent.</p>
+
+<h2>Set the shaping rate</h2>
+<p>Start slightly below the stable measured line rate, often around 90-95 percent as a practical initial point. Run loaded-latency tests. Increase gradually until bufferbloat begins to return, then step back.</p>
+<p>Connections with variable rate, such as some cable, cellular, or wireless links, can require more conservative settings because the true bottleneck changes over time.</p>
+
+<h2>Router CPU limits</h2>
+<p>SQM is computationally expensive. A low-end router may shape 100 Mbps easily but fail to process 1 Gbps with CAKE. If enabling SQM cuts throughput far below the configured rate, the router CPU may be saturated.</p>
+<p>Check CPU usage and choose hardware appropriate for the internet speed.</p>
+
+<h2>Hardware offload</h2>
+<p>Some routers use hardware acceleration to achieve high throughput. SQM may require packets to pass through the CPU instead, disabling part of that acceleration.</p>
+<p>This can reduce peak speed but improve latency. The trade-off is often worthwhile on interactive home networks.</p>
+
+<h2>Example: 500/50 Mbps connection</h2>
+<p>A speed test shows 520 Mbps down and 52 Mbps up. During a large upload, ping rises from 12 ms to 250 ms. Configure SQM at roughly 480/47 Mbps and retest.</p>
+<p>If loaded latency falls to 25 ms while throughput remains around 470/46 Mbps, the network has traded a small amount of peak bandwidth for a much more responsive connection.</p>
+
+<h2>Why game priority alone may fail</h2>
+<p>Suppose the router marks game traffic as highest priority but the ISP modem holds a giant queue after the router. The game packet leaves the router first and then waits behind traffic already buffered in the modem. Classification did not control the real bottleneck.</p>
+
+<h2>Common mistakes</h2>
+<ul>
+<li>Testing only idle ping.</li>
+<li>Setting SQM above the real line rate.</li>
+<li>Prioritizing games without controlling queue depth.</li>
+<li>Ignoring upload saturation.</li>
+<li>Running SQM on hardware too slow for the connection.</li>
+<li>Assuming a faster internet plan automatically fixes latency under load.</li>
+</ul>
+
+
+<h2>Loaded-Latency Test</h2><p>Measure idle ping, then ping during a full upload and download. If latency rises from 15 ms to 250 ms under upload, shape slightly below the true upstream rate and retest. The target is controlled delay, not maximum speed-test bragging rights.</p>
+
+<h2>Wi-Fi bufferbloat can have two bottlenecks</h2>
+<p>An SQM router can control the WAN queue while a weak or congested Wi-Fi link creates its own queueing and retransmission. If loaded latency remains high only on wireless clients, test by Ethernet before changing WAN shaping.</p>
+<p>The router cannot use CAKE to repair poor radio airtime if the bottleneck is the client's Wi-Fi link.</p>
+
+<h2>Adaptive-rate internet is harder to shape</h2>
+<p>Cellular, fixed wireless, and some cable connections can change available bandwidth rapidly. A shaper configured for yesterday's 100 Mbps uplink may sit above today's 60 Mbps bottleneck, allowing queues to move back into the ISP network.</p>
+<p>Dynamic or conservative shaping is more useful on highly variable services.</p>
+
+<h2>Gaming console downloads are a useful test</h2>
+<p>A console downloading a large game can saturate the downstream link while another device uploads cloud photos. Run a voice call or continuous ping during that combined load.</p>
+<p>If SQM is working, interactive latency should remain controlled even though the large transfers take slightly longer.</p>
+
+
+<h2>CAKE overhead settings</h2>
+<p>DSL, DOCSIS, Ethernet, and other links add different framing overhead. If the shaper underestimates on-wire packet size, the actual physical link can still saturate before SQM expects it to.</p>
+<p>OpenWrt provides link-layer options for this reason. Accurate overhead settings matter most on slower links where per-packet framing consumes a larger fraction of capacity.</p>
+
+<h2>Per-host fairness</h2>
+<p>CAKE can apply host isolation so one device opening many parallel flows does not dominate another device with one flow. This is useful in households where download managers, game launchers, or cloud-sync clients create many simultaneous connections.</p>
+<p>Flow fairness and host fairness solve a different problem from simple application priority.</p>
+
+
+<h2>Download shaping can require IFB or equivalent techniques</h2>
+<p>Routers naturally control packets they transmit upstream. Download traffic has already arrived from the ISP, so SQM systems often use an intermediate virtual device or ingress shaping technique to create a controllable bottleneck before the client.</p>
+<p>This is why download SQM implementation can be more complex than limiting upload.</p>
+
+<h2>Measure jitter, not only average ping</h2>
+<p>A call can tolerate a stable 30 ms path better than a connection that jumps unpredictably between 10 and 150 ms. Loaded-latency tests should therefore include variability as well as the average.</p>
+<p>Packet loss under saturation is another warning that the queue or link is being driven too aggressively.</p>
+
+
+<h2>Why speed tests can mask the user complaint</h2>
+<p>A conventional speed test often rewards maximum throughput and reports one idle latency number. A user complaining that calls fail during backup needs a loaded-latency test instead.</p>
+<p>Run the exact simultaneous activities that create the complaint. If the call becomes clean after shaping even though the speed-test score drops slightly, SQM is solving the relevant problem.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm" rel="nofollow noopener">OpenWrt: Smart Queue Management</a></li>
+</ul>
+</article>

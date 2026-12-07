@@ -1,0 +1,119 @@
+
+<article>
+<h1>Smart Lock Connectivity Explained: Wi-Fi, Bluetooth, Z-Wave, Thread, Matter, Battery Life, and Remote Access</h1>
+<p>A smart lock is a mechanical lock first and a connected device second. Connectivity determines how the lock talks to phones, hubs, and cloud services, but it also affects battery life, remote access, latency, and what happens when the internet or hub is unavailable. The most reliable purchase starts with door compatibility and mechanical fit, then chooses the radio architecture that matches the home.</p>
+
+<h2>Bluetooth: efficient local control</h2>
+<p>Bluetooth is common because it allows a phone near the door to communicate directly with the lock while using relatively little power. Many locks use Bluetooth for setup, local unlocking, and firmware management even when another radio handles remote access.</p>
+<p>The limitation is range. Bluetooth alone does not normally provide control from outside the home unless a bridge, hub, or another device relays the connection.</p>
+
+<h2>Direct Wi-Fi</h2>
+<p>A Wi-Fi lock connects directly to the home IP network and can provide remote access without a separate bridge. This is simple for buyers who want one device and one app.</p>
+<p>Wi-Fi generally consumes more power than low-power mesh radios, so vendors must balance radio sleep behavior against remote responsiveness. Battery life depends on signal quality, use frequency, motor effort, temperature, and firmware, not only the radio name.</p>
+
+<h2>Bridge-based designs</h2>
+<p>Some locks keep the battery device on Bluetooth, Z-Wave, or another low-power protocol while a mains-powered bridge connects to Wi-Fi or Ethernet. This moves the high-power internet connection away from the lock.</p>
+<p>The bridge becomes another dependency. If it loses power, local keypad or key operation can still work while remote app control stops.</p>
+
+<h2>Z-Wave</h2>
+<p>Z-Wave is a sub-GHz mesh technology widely used in security and home-automation systems. A Z-Wave lock normally joins a compatible hub rather than connecting directly to Wi-Fi.</p>
+<p>Its lower radio frequency can propagate differently from 2.4 GHz Wi-Fi or Thread. The practical requirement is a strong mesh near the door and a controller that exposes the features you need.</p>
+
+<h2>Thread</h2>
+<p>Thread is a low-power IPv6 mesh network. A Thread smart lock communicates through the Thread mesh and reaches the rest of the IP network through a Thread Border Router.</p>
+<p>Thread is attractive for battery devices because powered mesh nodes and border routers can provide resilient local connectivity without keeping the lock on a high-power Wi-Fi connection continuously.</p>
+
+<h2>Matter</h2>
+<p>Matter is an application-layer interoperability standard. A Matter lock can use Thread as its network transport, but Matter itself is not the radio. Schlage's current Sense Pro is an example of a Matter-over-Thread smart lock.</p>
+<p>Matter can make basic lock/unlock status and ecosystem integration more portable across platforms, but advanced vendor features can still differ between apps.</p>
+
+<h2>Built-in Wi-Fi plus Matter/Thread</h2>
+<p>Some modern locks include more than one connectivity path. Schlage's Sense Pro, for example, combines Matter over Thread support with built-in Wi-Fi for its own app ecosystem.</p>
+<p>This gives flexibility but also makes the architecture more complex. Understand which features use which radio so you know what remains available when the internet, border router, or vendor cloud is offline.</p>
+
+<h2>Remote access</h2>
+<p>Remote access requires some path from the lock to the internet: direct Wi-Fi, a Wi-Fi bridge, a Z-Wave hub, or a Matter controller/Thread Border Router connected to the home network.</p>
+<p>If remote locking is critical, put the relevant hub, router, and bridge on backup power. A battery lock can remain alive during an outage while the network path disappears.</p>
+
+<h2>Battery life</h2>
+<p>Battery drain is influenced by more than radio choice. A poorly aligned deadbolt that rubs the strike plate forces the motor to work harder every cycle. Cold weather reduces battery performance. Frequent auto-locking, keypad use, wakeups, and weak radio signal also add load.</p>
+<p>If a lock's batteries die much faster than expected, check door alignment before replacing the radio infrastructure.</p>
+
+<h2>Mechanical fit</h2>
+<p>The bolt should move freely with the door open and closed. If the smart motor struggles only when the door is shut, the problem is usually strike alignment, frame movement, or weather seal pressure.</p>
+<p>A powerful motor is not a substitute for a correctly aligned door.</p>
+
+<h2>Keypad access codes</h2>
+<p>A keypad lets family, cleaners, guests, or contractors enter without installing an app. Better systems allow unique codes with schedules and activity history.</p>
+<p>Temporary access is often the most valuable smart-lock feature because it replaces physical key sharing.</p>
+
+<h2>Phone keys and hands-free entry</h2>
+<p>Some locks support phone-based credentials, NFC/home key, Bluetooth proximity, or UWB-assisted hands-free unlock. These features are convenient but should be evaluated for false unlock prevention and recovery when the phone battery is dead.</p>
+
+<h2>Physical key backup</h2>
+<p>A traditional key cylinder is still valuable for users who want a simple offline fallback. Keyless-only designs can be secure and convenient but need another documented emergency method, such as external battery contacts.</p>
+
+<h2>Dead-battery recovery</h2>
+<p>Good locks warn before batteries are exhausted and provide a way to power the keypad temporarily from outside. Some use a 9 V battery contact or USB emergency power. Know the procedure before you need it.</p>
+
+<h2>Internet outage behavior</h2>
+<p>Test the lock with the router or internet connection disabled. Local keypad, physical key, Bluetooth, and some local hub functions may continue even when cloud app control is unavailable.</p>
+<p>A smart lock should never make a normal door unusable simply because a cloud service is down.</p>
+
+<h2>Security updates</h2>
+<p>Long-term ownership depends on firmware updates and account security. Use strong unique account passwords and multi-factor authentication when supported. Keep the lock and hub firmware current.</p>
+
+<h2>Example: Wi-Fi lock</h2>
+<p>A direct-Wi-Fi lock is straightforward for an apartment owner who wants remote access without buying a hub. Check signal strength at the door and expect battery life to depend on how often the lock wakes its Wi-Fi radio.</p>
+
+<h2>Example: Matter-over-Thread lock</h2>
+<p>A Thread lock can be a better fit in a home that already has compatible Border Routers and wants local multi-ecosystem integration. Confirm that the desired platform exposes code management, activity history, and other features, because Matter interoperability does not guarantee identical UI features.</p>
+
+<h2>Buying checklist</h2>
+<ul>
+<li>Door thickness and backset compatibility.</li>
+<li>Deadbolt alignment and free mechanical movement.</li>
+<li>Local keypad or key access.</li>
+<li>Remote access architecture.</li>
+<li>Hub/bridge/Border Router requirements.</li>
+<li>Battery type and emergency-power method.</li>
+<li>Guest-code management.</li>
+<li>Firmware and support history.</li>
+<li>Behavior when internet or hub is offline.</li>
+</ul>
+
+
+<h2>Failure-Recovery Checklist</h2><p>Test four failures deliberately: internet down, hub/bridge down, phone unavailable, and lock batteries nearly empty. Confirm which of keypad, key, Bluetooth, Matter/Thread, or emergency-power entry remains available in each case.</p>
+
+<h2>Door alignment is a battery-life variable</h2>
+<p>A deadbolt that rubs the strike plate requires more motor torque every cycle. The lock may still complete the action, but batteries drain faster and cold-weather failures become more likely.</p>
+<p>With the door open, the bolt should extend and retract freely. With the door closed, it should feel nearly as easy. Fix hinges or strike alignment before judging the electronics.</p>
+
+<h2>Auto-lock timers need context</h2>
+<p>Auto-lock can improve security but can also lock the door while someone is bringing groceries in or stepping outside briefly. Door-position sensing helps distinguish a closed door from an open door, but implementations vary.</p>
+<p>Choose a timeout that fits the household and verify that the lock does not repeatedly drive the bolt against an open or misaligned door.</p>
+
+<h2>Guest codes should be individually identifiable</h2>
+<p>One shared family code is convenient but provides little audit value. Unique codes for cleaners, guests, contractors, or short-term renters can be scheduled and revoked without changing everyone else's access.</p>
+<p>Check how many codes the lock stores locally and whether schedule enforcement still works during an internet outage.</p>
+
+
+<h2>Cold weather can expose a marginal installation</h2>
+<p>Battery voltage falls more under load in cold conditions, lubricants and door seals stiffen, and a slightly misaligned bolt can require more torque. A lock that works perfectly in autumn can struggle during winter.</p>
+<p>For exterior doors in cold climates, use the recommended battery chemistry, keep the strike aligned, and replace batteries before they are nearly exhausted.</p>
+
+<h2>Activity history depends on identity quality</h2>
+<p>A lock can report that "the door unlocked" without knowing which person used a physical key. Unique keypad codes or phone credentials provide richer audit history.</p>
+<p>If access logs matter for a rental or office, check which entry methods are individually identified and how long history is retained.</p>
+
+
+<h2>Bridge and hub placement affects lock reliability</h2>
+<p>A Bluetooth bridge hidden in a basement or a Thread/Z-Wave router several walls away can make remote status intermittent even when the lock itself works locally. Put powered infrastructure close enough to the exterior door for reliable two-way communication.</p>
+<p>Check signal quality after the door is closed, because a metal exterior door can attenuate the path differently from an open-door installation test.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.schlage.com/en/home/smart-locks/sense-pro.html" rel="nofollow noopener">Schlage Sense Pro smart lock</a></li>
+<li><a href="https://www.schlage.com/en/home/about-us/news-and-events/schlage-launches-sense-pro-smart-deadbolt.html" rel="nofollow noopener">Schlage Sense Pro launch and Matter over Thread details</a></li>
+</ul>
+</article>

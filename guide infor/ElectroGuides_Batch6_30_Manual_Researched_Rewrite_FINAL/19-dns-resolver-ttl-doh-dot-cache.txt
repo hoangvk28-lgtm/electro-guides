@@ -1,0 +1,127 @@
+
+<article>
+<h1>DNS Explained for Home Networks: Resolvers, TTL, Cache, DoH, DoT, Latency, and Troubleshooting</h1>
+<p>DNS translates names such as example.com into addresses that computers can use. Most DNS problems are not caused by the internet "propagating" a change slowly. They come from layers of caching, different resolvers, stale local data, split DNS, or encrypted-DNS settings that send one device to a different resolver than the rest of the network.</p>
+
+<h2>Authoritative DNS versus recursive resolver</h2>
+<p>The authoritative DNS service publishes records for a domain. A recursive resolver accepts a client query and finds or retrieves the authoritative answer, then caches it.</p>
+<p>Your home devices normally query a resolver provided by the router, ISP, operating system, VPN, browser, or a public provider such as Cloudflare or Google.</p>
+
+<h2>What TTL means</h2>
+<p>Time To Live tells a resolver how long a DNS record can be cached before it should be refreshed. Cloudflare describes TTL as the field controlling how long a record remains cached and therefore how quickly changes can reach users.</p>
+<p>A 3600-second TTL means a resolver may keep the old answer for up to one hour after it was cached. It does not mean every resolver worldwide waits exactly one hour after you press Save.</p>
+
+<h2>Why DNS changes appear at different times</h2>
+<p>Resolver A may have cached the old record one minute before your change and keep it for nearly the full TTL. Resolver B may have no cached copy and request the new record immediately.</p>
+<p>This is why two phones on different networks can see different answers without either DNS service being broken.</p>
+
+<h2>Local caches</h2>
+<p>Operating systems cache DNS. Browsers can maintain their own caches. Routers may cache DNS. Applications can also keep long-lived connections and never perform a new lookup.</p>
+<p>Flushing the Windows DNS cache does not clear the ISP resolver's cache. Closing a browser does not necessarily reset a router cache. Diagnose the correct layer.</p>
+
+<h2>Negative caching</h2>
+<p>Resolvers can cache the fact that a record or name did not exist. If you query a hostname before creating its DNS record, that negative answer may remain cached for a while after the record is added.</p>
+<p>This is a common reason a newly created subdomain works on one resolver and fails on another.</p>
+
+<h2>DNS latency and web speed</h2>
+<p>DNS latency affects the beginning of a new connection. Once the browser has the IP address and the TCP/QUIC/TLS session is established, the DNS resolver does not control the throughput of a large download.</p>
+<p>Changing from a 30 ms resolver to a 10 ms resolver can make some uncached page loads begin slightly faster. It cannot turn a 100 Mbps internet link into 500 Mbps.</p>
+
+<h2>DNS over HTTPS</h2>
+<p>DoH encrypts DNS queries inside HTTPS, normally over port 443. Cloudflare notes that this makes DNS traffic resemble normal HTTPS traffic and protects the queries from simple on-path reading or modification.</p>
+<p>Browsers can enable their own DoH independent of the operating system. This is why one browser may resolve a site through Cloudflare while command-line tools use the router or ISP resolver.</p>
+
+<h2>DNS over TLS</h2>
+<p>DoT encrypts DNS using a dedicated TLS connection, commonly port 853. It provides similar confidentiality goals to DoH but uses a distinct transport.</p>
+<p>Routers and mobile operating systems often support DoT at the system level, while browsers commonly expose DoH settings.</p>
+
+<h2>Encrypted DNS does not hide everything</h2>
+<p>DoH and DoT hide the DNS query from simple observers between the client and resolver. The resolver itself still sees the query unless additional privacy systems such as ODoH are used. Network connections to destination IPs also reveal information outside DNS.</p>
+
+<h2>Split DNS</h2>
+<p>A home or business can return different DNS answers internally and externally. For example, nas.example.com may resolve to a private 192.168.x.x address inside the home and a public or VPN address outside.</p>
+<p>A browser using external DoH can bypass the local resolver and break that split-DNS design. This is a configuration issue, not necessarily a failed DNS server.</p>
+
+<h2>VPN DNS</h2>
+<p>VPN clients often push their own DNS resolver so internal company names resolve through the tunnel. If the browser ignores that resolver and uses public DoH, internal sites can fail.</p>
+<p>Enterprise-managed browsers may disable or redirect secure DNS for exactly this reason.</p>
+
+<h2>TTL planning before a DNS change</h2>
+<p>If you know a migration is coming, lower TTL well before the cutover. Wait at least the old TTL long enough for caches to replace the previous long value. Then change the record at migration time.</p>
+<p>After the new service is stable, raise TTL again if a longer cache interval is desirable.</p>
+
+<h2>Example: 3600-second TTL</h2>
+<p>A record has TTL 3600. Resolver A cached the old IP at 10:59. You change the authoritative record at 11:00. Resolver A can keep using the old answer until roughly 11:59. Resolver B that queries for the first time at 11:05 can receive the new IP immediately.</p>
+<p>There is no single "propagation complete" moment shared by every resolver.</p>
+
+<h2>Troubleshooting workflow</h2>
+<ol>
+<li>Query the authoritative DNS or verify the record at the provider.</li>
+<li>Query the recursive resolver you expect the client to use.</li>
+<li>Compare another public resolver.</li>
+<li>Check the operating-system DNS configuration.</li>
+<li>Check browser DoH/secure-DNS settings.</li>
+<li>Flush only the cache layer you are actually testing.</li>
+<li>Test direct IP connectivity separately from name resolution.</li>
+</ol>
+
+<h2>Common DNS mistakes</h2>
+<ul>
+<li>Calling every cached answer "propagation."</li>
+<li>Changing TTL after the outage has already started and expecting old caches to obey the new value.</li>
+<li>Assuming browser DoH uses the same resolver as the OS.</li>
+<li>Blaming DNS for slow download throughput.</li>
+<li>Forgetting negative caching after creating a new record.</li>
+<li>Breaking split DNS with an external secure resolver.</li>
+</ul>
+
+
+<h2>TTL Timeline</h2><p>If a 3600-second record is cached at 10:59 and changed authoritatively at 11:00, that resolver can legally keep the old answer until about 11:59. Another resolver with no cached copy can see the new answer immediately.</p>
+
+<h2>CNAME chains add lookup work</h2>
+<p>A hostname can point to another hostname through CNAME records, which may require additional DNS lookups before the final address is known. CDNs commonly use this pattern.</p>
+<p>Caching reduces the cost on repeated visits, but complicated chains can add noticeable work on cold resolution and complicate debugging.</p>
+
+<h2>DNSSEC validates authenticity</h2>
+<p>DNSSEC adds cryptographic signatures that allow validating resolvers to detect forged or modified DNS data for signed zones. It does not encrypt the query itself.</p>
+<p>DNSSEC and DoH/DoT therefore solve different problems: authenticity of DNS data versus confidentiality of the transport between client and resolver.</p>
+
+<h2>Changing resolver can change CDN answers</h2>
+<p>CDNs can use resolver location or EDNS Client Subnet information when choosing which edge address to return. Switching from an ISP resolver to a public resolver can therefore produce a different CDN path.</p>
+<p>That can change performance in either direction; the resolver with the lowest query latency is not automatically the one that yields the fastest application path.</p>
+
+
+<h2>Resolver caching improves resilience too</h2>
+<p>A cached DNS answer can be returned without contacting the authoritative service again, reducing latency and dependency on remote DNS availability for the duration of the TTL.</p>
+<p>This is one reason very low TTL is not always desirable. It increases query volume and makes clients depend on authoritative availability more frequently.</p>
+
+<h2>Local DNS for home services</h2>
+<p>A local resolver can give friendly names to NAS, printers, cameras, and servers instead of relying on raw IP addresses. Keep these local records in a domain or subdomain that will not conflict unexpectedly with public DNS.</p>
+<p>If a VPN also uses internal DNS, document which resolver is authoritative for each private namespace.</p>
+
+
+<h2>DNS failover is not instantaneous</h2>
+<p>Publishing two A records does not guarantee clients switch immediately if one server fails. Applications, load balancers, resolver caching, and connection timeouts all influence failover.</p>
+<p>For critical services, design availability at the application or load-balancer layer rather than treating DNS alone as a real-time health checker.</p>
+
+<h2>Hosts files bypass normal resolver behavior</h2>
+<p>A local hosts-file entry can override DNS and create confusing one-device failures. When one computer resolves a name differently after every cache flush, inspect hosts files, VPN clients, endpoint-security software, and browser secure-DNS settings.</p>
+<p>Always compare the result from a direct DNS query with the application's actual connection target.</p>
+
+
+<h2>DNS troubleshooting should separate resolution from reachability</h2>
+<p>If a hostname resolves correctly but the service still fails, test the returned IP directly and inspect routing, firewall, TLS certificate, or application state. Continuing to change DNS at that point wastes time.</p>
+<p>Conversely, if direct IP connectivity works while the hostname fails, stay focused on resolver, cache, search-domain, or record configuration.</p>
+
+
+<h2>Resolver choice and privacy policy</h2>
+<p>Choosing a public DNS resolver moves query visibility from the ISP path to the resolver operator. Encryption protects the transport but does not make the resolver unable to see normal queries it answers.</p>
+<p>Compare logging, retention, filtering, ECS behavior, and jurisdiction when privacy is part of the reason for changing resolvers.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://developers.cloudflare.com/dns/manage-dns-records/reference/ttl/" rel="nofollow noopener">Cloudflare: DNS TTL</a></li>
+<li><a href="https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/" rel="nofollow noopener">Cloudflare: DNS over HTTPS</a></li>
+<li><a href="https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-tls/" rel="nofollow noopener">Cloudflare: DNS over TLS</a></li>
+</ul>
+</article>

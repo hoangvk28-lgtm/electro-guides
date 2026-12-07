@@ -1,0 +1,228 @@
+<article>
+<h1>Motion Sensor Placement Guide: Height, Detection Angle, Cross-Traffic, and Blind Spots</h1>
+
+<p>A motion sensor can have an impressive advertised angle and range and still miss the movement you care about. PIR sensors do not see a room as one continuous volume. Their lenses divide the scene into detection zones, and movement across those zones produces a stronger change than movement straight toward the sensor.</p>
+
+<p>This makes placement more important than the maximum range printed on the box.</p>
+
+<h2>Why cross-traffic is easier to detect</h2>
+<p>A PIR sensor responds to changes in infrared energy. When a person walks sideways across the field, their warm body moves through several detection zones in sequence. The change is strong and easy to recognize.</p>
+<p>When the same person walks directly toward the sensor, they can remain inside one zone for longer. Detection may happen later.</p>
+<p>In a hallway, mounting the sensor so people cross its field can therefore produce faster response than placing it at the far end facing straight down the corridor.</p>
+
+<h2>Mounting height changes the pattern</h2>
+<p>The PIR lens is designed around a particular mounting geometry. Aqara’s P1 manual, for example, recommends roughly 1.2 to 2 meters and warns that mounting higher can create a blind zone near the bottom.</p>
+<p>Putting the sensor higher is not automatically better. It can improve far coverage while making near-field coverage worse.</p>
+
+<h2>Think about the path people actually walk</h2>
+<p>Stand where the sensor will be mounted and imagine the first three steps a person takes when entering the room. Those steps should cross several detection zones.</p>
+<p>For a hallway light, the goal is early detection before the person reaches the dark area. For a garage, the goal may be detecting someone entering through an internal door while ignoring movement outside a window.</p>
+
+<h2>Furniture creates real blind spots</h2>
+<p>PIR is line-of-sight. A sofa, cabinet, parked vehicle, or shelving unit blocks the sensor’s view. Moving the sensor higher may help, but only if the new angle still covers the important near-field area.</p>
+<p>Install the sensor after the main furniture layout is known rather than choosing a position on an empty room plan.</p>
+
+<h2>Windows and glass</h2>
+<p>PIR sensors generally do not detect body heat reliably through ordinary window glass. This is useful because people walking outside are less likely to trigger an indoor PIR through a closed window.</p>
+<p>However, sunlight heating the floor, curtains, or objects can change infrared conditions inside the room and create false triggers in a poorly chosen position.</p>
+
+<h2>HVAC vents and heat sources</h2>
+<p>Do not point a PIR directly at radiators, fireplaces, or strong HVAC airflow around warm objects. The sensor is looking for changes in infrared energy, and rapidly changing thermal backgrounds can resemble movement.</p>
+<p>A garage is particularly challenging because cars, concrete, and direct sun can create large temperature swings.</p>
+
+<h2>Garages need a wider environmental check</h2>
+<p>In addition to detection geometry, check the sensor’s operating temperature and humidity range. A device intended for a climate-controlled hallway may be unreliable in a very hot or freezing garage.</p>
+<p>Radio coverage can also be weaker because metal garage doors and exterior walls attenuate Zigbee or Wi-Fi signals.</p>
+
+<h2>Pet movement</h2>
+<p>A standard motion sensor near the floor can see a cat or dog as easily as a person. Pet-immune designs try to reduce sensitivity to lower zones or evaluate the size and pattern of movement.</p>
+<p>Placement still matters. A cat jumping onto a tall piece of furniture can enter a zone intended for human movement and defeat the pet-immunity strategy.</p>
+
+<h2>Walk testing the right way</h2>
+<p>After mounting, walk sideways across the far edge of coverage, then approach directly, then test very close to the sensor. Repeat from each doorway.</p>
+<p>Perform the test at normal walking speed and again slowly. A sensor that catches only fast movement can feel unreliable in daily use.</p>
+
+<h2>Automation delay is not always a sensing problem</h2>
+<p>If the sensor LED indicates motion immediately but the light turns on two seconds later, the PIR is probably not the bottleneck. The delay can come from the wireless network, hub, cloud service, or automation rule.</p>
+<p>Use local hub logs when available to separate the physical detection time from the automation-response time.</p>
+
+<h2>Choosing a mounting location</h2>
+<p>The best location is the one that gives early cross-traffic detection, avoids heat sources, has a strong radio link, and does not look into an adjacent room where unrelated movement will trigger the automation.</p>
+<p>That location is often a corner near the entrance rather than the geometric center of the room.</p>
+
+
+<h2>Detection distance changes with temperature contrast</h2>
+<p>PIR works best when the moving person is thermally distinct from the background. On a cool day, a human body can create strong contrast. In a hot garage where walls and objects approach body temperature, detection distance can fall.</p>
+<p>This is one reason manufacturer range numbers should be treated as controlled-test references rather than guaranteed room dimensions.</p>
+<h2>Corner mounting versus flat-wall mounting</h2>
+<p>A corner gives a sensor a broad diagonal view and can make cross-traffic easier to capture. A flat wall can be better when the goal is to monitor one specific doorway and ignore adjacent movement.</p>
+<p>Choose the position based on traffic pattern rather than which mounting method looks cleaner.</p>
+<h2>Hallway placement example</h2>
+<p>Imagine a 10-meter hallway. A sensor at one end sees people walking directly toward it for much of the corridor. A sensor mounted on a side wall near the entrance sees the same person cross several zones immediately.</p>
+<p>The side-wall location can therefore switch lights earlier even though the maximum advertised detection range is the same.</p>
+<h2>Garage vehicle movement</h2>
+<p>A hot engine and moving vehicle create a large infrared change. If the goal is to automate human lighting rather than detect vehicles, place the sensor so the car occupies as little of the active field as practical.</p>
+<p>Conversely, if vehicle arrival is the event you want, a PIR motion sensor may not be the best tool because garage temperature and vehicle heat vary widely. A contact sensor or presence system can be more deterministic.</p>
+<h2>Outdoor-facing windows</h2>
+<p>While PIR does not see body heat through glass well, sunlight can heat curtains and floors rapidly. Aim the sensor away from strong sun patches when possible.</p>
+<p>Morning and afternoon sun angles differ, so test at more than one time of day.</p>
+<h2>Microwave and mmWave sensors are different</h2>
+<p>Radar-based presence sensors can detect smaller motion than PIR and may see through some light materials. They can also trigger through walls or doors if sensitivity is too high.</p>
+<p>Do not use PIR placement advice unchanged for mmWave. The technologies have different detection physics.</p>
+<h2>Mounting adhesive versus screws</h2>
+<p>Adhesive mounting is convenient but can fail on dusty, textured, or hot surfaces. A falling sensor changes its angle and can appear to have random detection problems.</p>
+<p>For garages or long-term installations, screws or a secure bracket can be more reliable.</p>
+<h2>Battery access after mounting</h2>
+<p>A perfect high corner is inconvenient if the sensor must be removed every few months to replace a battery. Check how the cover opens and leave enough clearance.</p>
+<p>Maintenance accessibility is part of placement, especially on stairs or tall garage walls.</p>
+<h2>Testing automation latency</h2>
+<p>Use a stopwatch or phone video to compare the instant the sensor LED reacts with the instant the light turns on. If the sensor reacts immediately but the light is late, improve the automation path rather than moving the PIR.</p>
+<p>Local Zigbee or Thread automations are often faster and more consistent than cloud-dependent rules.</p>
+<h2>Documenting a successful placement</h2>
+<p>Once the sensor works well, photograph its angle and note sensitivity settings. If it is removed for painting or battery replacement, you can restore the same geometry instead of repeating the whole walk test.</p>
+
+
+<h2>Near-field blind zones</h2>
+<p>A sensor mounted high on the wall can look over the area directly underneath it. Aqara explicitly warns that mounting above its recommended range can create a blind zone near the bottom.</p>
+<p>Test standing and crouching close to the wall below the sensor. This matters on stairs and narrow hallways where people can enter very near the mounting point.</p>
+
+<h2>Staircase placement</h2>
+<p>Stairs combine changing height and direction. A sensor at the top may see people approaching directly, while a sensor on a side wall can catch cross-traffic earlier.</p>
+<p>Place the sensor so the light comes on before the user reaches the first dark step, not after they are already halfway up.</p>
+
+<h2>Bathroom motion sensors</h2>
+<p>Bathrooms have changing temperature and humidity. Steam itself is not a person, but hot air around surfaces can change the thermal scene.</p>
+<p>A PIR can work well for entry lighting, while a presence sensor is better if the light must remain on when someone is relatively still.</p>
+
+<h2>Closet sensors</h2>
+<p>A closet has a short detection distance but many obstructions. Mounting above the door and aiming inward can work, but shelves and hanging clothes can block the field.</p>
+<p>For small closets, a door-contact sensor can be simpler and more deterministic than PIR.</p>
+
+<h2>Hallway pets</h2>
+<p>A dog moving through the same cross-traffic zone as a person can trigger a standard PIR reliably. Pet-immunity claims need to be matched to animal size and mounting geometry.</p>
+<p>If pet triggers are unacceptable, test at night when the animal normally moves rather than only during daytime setup.</p>
+
+<h2>Sensor sensitivity settings</h2>
+<p>Some motion sensors offer low, medium, and high sensitivity. Higher sensitivity can extend detection but also increase unwanted triggers.</p>
+<p>Start at the default setting and improve placement before raising sensitivity. A poor angle cannot always be fixed by making the sensor more sensitive.</p>
+
+<h2>Multiple sensors in one area</h2>
+<p>Long hallways or L-shaped spaces can work better with two sensors than one sensor pushed to maximum range. Automations can turn on the same lights when either sensor detects movement.</p>
+<p>This reduces blind spots and allows each sensor to operate in a more favorable geometry.</p>
+
+<h2>False triggers from curtains</h2>
+<p>Moving curtains can expose and cover sun-warmed surfaces, creating rapid infrared changes. A sensor pointed at a sunny window can therefore trigger even though the fabric itself is not warm like a person.</p>
+<p>Redirecting the sensor away from the window is usually better than reducing sensitivity for the whole room.</p>
+
+
+<h2>Presence versus motion</h2>
+<p>PIR sensors excel at detecting movement but can stop reporting occupancy when a person sits still. This is why bathroom lights or office automations sometimes turn off while someone is reading or typing.</p>
+<p>mmWave presence sensors can detect smaller motion, but they introduce different placement and false-trigger challenges.</p>
+
+<h2>Combining a door sensor with PIR</h2>
+<p>A contact sensor can tell an automation that a door opened, while PIR confirms that someone actually entered. Combining the two can reduce false decisions in closets, bathrooms, and garages.</p>
+<p>Multi-sensor logic is often more reliable than pushing one PIR to maximum sensitivity.</p>
+
+<h2>Entry delay versus occupancy hold time</h2>
+<p>Lighting automations usually need two timers: how quickly the light turns on and how long it remains on after the last motion. These are separate from the sensor’s hardware detection range.</p>
+<p>If lights turn off too quickly, increase occupancy timeout before replacing the sensor.</p>
+
+<h2>Testing at the hottest time of day</h2>
+<p>Because PIR depends on thermal contrast, a garage sensor should be tested during summer heat as well as on a cool evening. The same placement can have different effective range.</p>
+<p>Seasonal testing is especially important for sensors near exterior doors.</p>
+
+<h2>Radio signal strength</h2>
+<p>A perfect PIR placement can still miss automations if Zigbee, Thread, or Wi-Fi coverage is poor. Check whether the sensor itself logs motion locally before moving it.</p>
+<p>If local detection is immediate but the hub misses events, improve the network path instead of changing the field of view.</p>
+
+<h2>Buying priority</h2>
+<p>Choose a sensor whose detection technology, operating temperature, mounting options, radio ecosystem, and battery access fit the location. Maximum range should come after those basics.</p>
+<p>A well-placed moderate-range sensor is more useful than a long-range sensor installed in the wrong geometry.</p>
+
+
+<h2>Detection zones are created by the Fresnel lens</h2>
+<p>The faceted plastic lens on a PIR sensor divides the field of view into multiple infrared zones. The sensor is not measuring a detailed thermal image. It is looking for changes as warm objects move between those zones.</p>
+<p>This explains why small changes in mounting angle can move detection zones onto or away from the path a person actually walks.</p>
+
+<h2>Why walking slowly can be harder to detect</h2>
+<p>Slow movement produces smaller changes over time than brisk cross-traffic. A sensor that responds instantly to someone walking normally can be less reliable for an older person moving slowly.</p>
+<p>Include slow walking in the acceptance test when the automation serves stairs, nighttime navigation, or elderly users.</p>
+
+<h2>Ceiling-mounted PIR patterns</h2>
+<p>Ceiling sensors use different lens geometry from wall-mounted sensors and can provide 360-degree coverage. They can be effective in central rooms where people approach from several directions.</p>
+<p>A wall sensor should not be mounted flat on the ceiling unless the manufacturer explicitly supports that orientation because its detection zones were designed differently.</p>
+
+<h2>Door swing can block the sensor</h2>
+<p>A hallway or closet sensor mounted too close to a door can be hidden when the door opens. The user enters before the sensor has a clear view.</p>
+<p>Check the full door-swing arc during placement, not only the room with the door closed.</p>
+
+<h2>Mirrors and reflective surfaces</h2>
+<p>PIR detection is based on infrared energy reaching the sensor, and mirrors do not behave like visible-light mirrors across all infrared wavelengths. Do not expect a household mirror to let a PIR “see around a corner.”</p>
+<p>Use direct line of sight to the movement area rather than relying on reflections.</p>
+
+<h2>False triggers from small animals</h2>
+<p>A pet close to the sensor can occupy a large apparent portion of the field even if it is physically small. Pet immunity depends on mounting height, lens zones, animal weight, and whether the animal can climb onto furniture.</p>
+<p>Test the pet’s actual nighttime routes before trusting a pet-immune label.</p>
+
+<h2>Heating vents near the ceiling</h2>
+<p>Warm air from a vent can move curtains or rapidly heat nearby surfaces. Either effect can create changing infrared patterns.</p>
+<p>Keep PIR sensors away from strong HVAC flow when possible.</p>
+
+<h2>Outdoor PIR versus indoor PIR</h2>
+<p>Outdoor sensors are designed for wider temperature swings, weather exposure, insects, and moving vegetation. An indoor smart-home sensor in a covered porch can still fall outside its environmental rating.</p>
+<p>Use an outdoor-rated device when the installation is genuinely exposed.</p>
+
+<h2>Latency from cloud automations</h2>
+<p>If the sensor sends an event to a cloud service before the light command comes back to the house, internet latency and service availability become part of the experience.</p>
+<p>Local hub automations can reduce this delay and continue working during an internet outage.</p>
+
+<h2>When to use two sensors</h2>
+<p>An L-shaped hallway or staircase can have geometry that one PIR cannot cover well. Two inexpensive sensors placed at the natural entry points can outperform one long-range sensor aimed awkwardly.</p>
+<p>Use automation logic that treats motion from either sensor as occupancy.</p>
+
+
+<h2>Using sensitivity settings after placement, not before</h2>
+<p>If a sensor supports low, medium, and high sensitivity, begin with the default after finding a good mounting position. Raising sensitivity is useful for a real coverage gap but can also increase unwanted detection at the edge of the field.</p>
+<p>Placement should solve geometry first. Sensitivity is the fine adjustment.</p>
+
+<h2>Cooldown and occupancy timeout are different</h2>
+<p>The sensor's cooldown controls how often new motion events can be reported. The automation's occupancy timeout controls how long a light stays on after the last useful event.</p>
+<p>A long hallway-light timeout can compensate for a sensor that does not report continuous motion, while a short timeout can make a perfectly good PIR seem unreliable.</p>
+
+<h2>Testing after furniture moves</h2>
+<p>A new cabinet, coat rack, or parked vehicle can block detection zones that were clear during installation. If an old automation suddenly becomes inconsistent, compare the room layout with the original placement before replacing the sensor.</p>
+<p>Taking one setup photo when the system works makes later troubleshooting much faster.</p>
+
+<h2>What range numbers are best used for</h2>
+<p>Advertised range is useful for deciding whether a sensor is broadly suitable for a small room or large garage. It is not a promise that every person will be detected at that distance in every direction.</p>
+<p>Use range as a screening specification, then use a walk test to validate the final installation.</p>
+
+<h2>Detection range should include the approach that matters most</h2>
+<p>A garage sensor might technically detect 7 meters across the room but still respond late to someone entering directly through a door. A hallway sensor can have the opposite behavior.</p>
+<p>Define success by the real entry path and response time, not by the farthest point at which the LED can be made to flash.</p>
+<h2>Bottom line on placement</h2>
+<p>Mount within the manufacturer's height guidance, favor cross-traffic, avoid thermal disturbances, confirm radio delivery separately, and walk-test every meaningful approach. Placement quality can improve a basic PIR more than paying for a larger theoretical range.</p>
+
+<h2>Acceptance criteria for a hallway sensor</h2>
+<p>A good hallway installation should detect the first normal step into the space, avoid triggering from unrelated rooms, keep working at the hottest and coldest expected temperatures, and deliver the event to the hub without noticeable delay. If one of those conditions fails, solve placement or network quality before increasing sensitivity.</p>
+
+
+<h2>Mounting angle should be documented after tuning</h2>
+<p>Once the sensor responds correctly, mark or photograph the bracket angle. A few degrees of rotation can move the PIR zones enough to change near-field or doorway coverage. This is especially useful after battery changes, repainting, or cleaning when the sensor may be removed from its mount.</p>
+<p>Documenting the successful geometry turns future maintenance into a quick restore instead of another full placement experiment.</p>
+
+<h2>Final PIR rule</h2><p>Mount for the real walking path, test slow and fast movement, and separate radio delay from sensing delay. A well-placed moderate-range sensor usually beats a badly aimed long-range one.</p>
+<h2>Related ElectroGuides buying guides</h2>
+<ul>
+<li><a href="https://www.electroguides.com/guide/best-motion-sensor-for-hallway-lights">Best motion sensors for hallway lights</a></li>
+<li><a href="https://www.electroguides.com/guide/best-motion-sensor-for-garage">Best motion sensors for garages</a></li>
+<li><a href="https://www.electroguides.com/guide/best-motion-sensor-under-30">Best motion sensors under $30</a></li>
+</ul>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://customer.resideo.com/resources/Techlit/TechLitDocuments/62-0000s/62-0300.pdf" rel="nofollow noopener">Resideo PIR occupancy-sensor installation guidance</a></li>
+<li><a href="https://cdn.aqara.com/cdn/website/mainland/static/docs/Motion-Sensor-P1_User-Manual.pdf" rel="nofollow noopener">Aqara Motion Sensor P1 manual</a></li>
+</ul>
+
+</article>

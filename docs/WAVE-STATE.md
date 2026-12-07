@@ -583,3 +583,109 @@ rebuild them, and to write its surge guides first if E's pure-sine guide has
 not appeared yet. Writer G is told that three docking guides are already
 registered, that two of its slugs are capped siblings of a base it does not
 own, and that the heat and two-power-figures arguments are spoken for.
+
+---
+
+## Informational guides: the first 90, 2026-12-07
+
+Five HTML bundles sat in `guide infor/` and none had ever been imported, so the
+whole `kind: "info"` path inherited from ChairAdviser was unexercised:
+`scripts/info-guide-overrides.json` was `{}` and `data/guides/` held zero info
+modules. 90 of the 120 articles are now live. What this round cost and what it
+taught:
+
+### Batch5's 30 articles were rejected, and the count was no clue
+
+Batch5 reads as prose until you read two sections of the same article. Every one
+of its 30 guides repeats one sentence skeleton with the section heading
+interpolated into the blanks, about ten times each:
+
+> "Compare impedance versus loudness while current-limited sources stays
+> unchanged." ... "Compare sensitivity units while 32 ohm vs 300 ohm stays
+> unchanged."
+
+`grep -c "stays unchanged"` gives 10 on all 30 files and 0 on the other 80
+articles. That is roughly 300 instances of one frame against a bar of 3 guides
+per frame. The owner's decision was to drop the bundle rather than publish it.
+
+**The lesson is the detection, not the verdict.** Its word counts, its CSV, its
+internal link map and its content-gap summary all looked like the bundles that
+were fine. Nothing in the metadata distinguished it. So: **read two sections of
+one article from every new bundle before trusting any of its paperwork.** This
+is section 4c's "check the drop reasons on a NEW category even when the count
+looks fine", arriving in the content pipeline rather than the fetch.
+
+### Every bundle disagrees with every other bundle
+
+The importer was written against the first drop and worked on nothing else. The
+four published bundles differ in all of: CSV column names and casing, whether
+the CSV carries a category at all, whether it carries a meta description at all
+(Batch4 carries neither, so 20 descriptions were written by hand), whether the
+HTML has a metadata comment header, whether it is a fragment or a full
+`<!doctype html>` document, and whether the body is wrapped in `<article>`.
+The importer now normalises all of it and matches the HTML file by filename
+suffix rather than by a comment header only one bundle has.
+
+**Two bugs worth remembering, both the same shape as section 4b's gate bugs:**
+
+- The body's own `<h1>` was being kept, and `InfoGuidePage` renders the title
+  itself, so every page would have shipped two `<h1>` elements. The importer
+  strips it now.
+- `localImage()` derived the CDN prefix from the id's *shape* rather than from
+  the host. An Unsplash id is usually all digits, so every Unsplash figure went
+  looking for a `pexels-` file, found none, and had its whole `<figure>`
+  dropped: 114 silent image losses reported only as a count. Same class as a
+  gate that cannot parse a fraction, and caught the same way, by printing what
+  was rejected rather than how many.
+
+### A dead internal link is worse than no link
+
+The drops cross-link against slugs this site does not serve, including Batch5's
+now that Batch5 is gone. 35 of those resolve to a real sibling through
+`linkAliases`. The rest are **unwrapped to plain text** rather than left
+pointing at a 404 on our own domain. `/guide/all`, `/categories/<slug>` and the
+top-level pages are real routes and are kept as they are, which an earlier pass
+got wrong by folding `/categories/audio-video` into `/guide/`.
+
+### The near-duplicate pairs are cross-linked, not cut
+
+Dropping Batch5 resolved 9 of the 10 duplicate-topic collisions by itself, which
+is the cheapest dedupe this project has had. Seven pairs remain, each a real
+difference in angle (PoE standards against PoE budgets, mouse DPI against
+polling rate, switch types against actuation force, RAID against 3-2-1,
+navigation against suction, sealed HEPA against filter media). `crossLinkPairs`
+in the overrides forces each to the front of the other's `relatedGuides`, so a
+reader who lands on one is handed the other angle.
+
+### Checks run, and what is not covered
+
+Zero em dashes, zero voice-gate hits, zero literal `【`, zero hotlinked CDN
+images, one `<h1>` per page, 90 of 90 in the sitemap, no doubled brand suffix,
+no trailing-slash canonical, no `FAQPage` and no `AggregateRating`. A
+sentence-level cross-dupe over the 90, and again over all 233 guides, reaches
+**zero**: the only repeated strings are the importer's own file-header comments.
+
+Six sentences were rewritten in the bundles themselves: five sourcing-narration
+hits ("the spec sheet", "the listing") and two product prices. The dollar
+figures that remain are a subscription fee and vacuum-bag running costs, which
+are not Amazon product prices and are the point of the paragraphs they sit in.
+
+`cross-dupe.mjs`, `near-dupe.mjs`, `template-frame.mjs` and both provenance
+gates all read `scripts/clone/specs/<slug>.json`, which an info guide does not
+have, so **none of the five gates sees an info guide.** The checks above were
+run by hand. Porting the gates to read a `kind: "info"` module is open work and
+the next info round should not go out without it.
+
+Also worth knowing: the project's voice gate matches `the record`, which
+false-positives on "the recording", "the recorder" and a DNS record. Five hits
+in this round, all false. Section 4c's "a rule you enforce by grep is only as
+wide as the grep" cuts both ways.
+
+### One flaky build
+
+The first clean build after registering all 90 failed with 28 Turbopack errors,
+every one a Google Font resolve failure: `next/font/google queries have exactly
+one entry`. It reproduced twice, cleared with the registry reverted, and then
+**passed at the same 233 entries** after bisecting up from 45. It was not the
+content and not the registry size. If it reappears, bisect before believing it,
+and do not read a font error as a symptom of guide count.

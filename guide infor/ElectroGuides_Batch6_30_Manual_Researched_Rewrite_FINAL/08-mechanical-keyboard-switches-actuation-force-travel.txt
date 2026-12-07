@@ -1,0 +1,110 @@
+
+<article>
+<h1>Mechanical Keyboard Switches Explained: Linear vs Tactile vs Clicky, Force, Actuation, and Travel</h1>
+<p>Mechanical keyboard switch descriptions often collapse several independent characteristics into one word such as linear, tactile, or clicky. A better comparison separates force curve, actuation point, reset behavior, total travel, sound mechanism, wobble, lubrication, and keyboard construction. The same switch can also feel different in two boards because plate material, keycaps, mounting style, and case acoustics change the experience.</p>
+
+<h2>Linear switches</h2>
+<p>A linear switch moves through its travel without a deliberately designed tactile bump. Force usually rises gradually as the spring compresses. Gamers often like linears because repeated key presses feel smooth and there is no tactile event to push through.</p>
+<p>Linear does not mean light. A linear can use a heavy spring and require more force than a tactile switch. It also does not mean quiet. Bottom-out, top-out, switch housing, keycap, plate, and case can make a linear board loud.</p>
+
+<h2>Tactile switches</h2>
+<p>Tactile switches create a force change or bump during travel. The bump gives the finger information that the key has moved through a specific region, which some typists use to avoid bottoming out.</p>
+<p>The important details are bump position, bump width, peak force, post-bump force, and whether electrical actuation occurs before, during, or after the tactile event. Two switches both labeled tactile can feel completely different.</p>
+
+<h2>Clicky switches</h2>
+<p>Clicky switches add an audible event to the tactile experience. Different mechanisms create the click. A click jacket produces a different sound and reset behavior from a click bar.</p>
+<p>Clicky switches are useful when strong audible and tactile confirmation is desirable. They can be disruptive in shared offices, voice calls, or late-night rooms. Microphone placement matters too: a keyboard directly below a podcast condenser can dominate a recording regardless of switch marketing.</p>
+
+<h2>Actuation force versus bottom-out force</h2>
+<p>Actuation force is the force around the electrical trigger point. Bottom-out force is what the spring resists near full travel. The numbers are often different. A switch can actuate around 45 g and bottom out much heavier.</p>
+<p>For long typing sessions, the force curve matters more than one quoted gram number. A sharp tactile bump can feel heavier than its nominal actuation force suggests, while a progressive spring can feel light at the top and firm at the bottom.</p>
+
+<h2>Pre-travel and total travel</h2>
+<p>Pre-travel is the distance the key moves before actuation. Total travel is the full mechanical motion. A traditional switch might actuate around 2 mm with roughly 4 mm total travel, while speed switches reduce pre-travel.</p>
+<p>Shorter actuation can make repeated inputs feel quicker, but it also increases accidental presses for users who rest fingers heavily on keys. Faster is only better when control remains reliable.</p>
+
+<h2>Reset point</h2>
+<p>Traditional mechanical contacts have a reset point that can differ from the actuation point because of hysteresis. The key must rise far enough for the contact to reset before another press can register.</p>
+<p>This matters in rhythm games and rapid strafing where keys are repeatedly pressed and released. A large reset distance can feel slower even if the initial actuation point is short.</p>
+
+<h2>Hall-effect switches and rapid trigger</h2>
+<p>Hall-effect keyboards measure key position magnetically instead of relying on one fixed metal contact point. That allows software to set adjustable actuation and dynamic reset behavior.</p>
+<p>Wooting's Rapid Trigger, for example, resets a key based on movement distance rather than waiting for one fixed reset point. The feature is especially relevant to games that benefit from extremely fast direction changes.</p>
+<p>This does not make Hall-effect automatically better for every user. Very shallow actuation can create accidental inputs, and some typists prefer the fixed feel and broad switch choice of traditional mechanical boards.</p>
+
+<h2>Debounce</h2>
+<p>Mechanical contacts can bounce electrically for a brief period after closing. Keyboard firmware applies debounce logic so one physical press does not produce several characters.</p>
+<p>Long debounce can add latency, while overly aggressive debounce can allow chatter from worn switches. Optical and Hall-effect designs avoid the same metal-contact bounce mechanism, although their firmware still performs signal processing.</p>
+
+<h2>Polling rate is separate from switch actuation</h2>
+<p>A keyboard can scan keys quickly but report to the PC at a lower USB polling rate. Likewise, an 8000 Hz USB report rate does not eliminate switch travel, scan time, firmware processing, or game-engine delay.</p>
+<p>When manufacturers advertise 8000 Hz keyboards, read the entire latency path rather than assuming the reciprocal polling interval equals key-to-screen response.</p>
+
+<h2>Force curves are more useful than one number</h2>
+<p>A force curve plots how much force is needed throughout travel. For a linear switch it shows spring progression. For a tactile switch it reveals the rise into the bump, the drop after it, and the bottom-out region.</p>
+<p>If you are sensitive to finger fatigue, compare the full curve or test the switch in person. Two 55 g switches can distribute that force very differently.</p>
+
+<h2>Sound comes from the keyboard, not just the switch</h2>
+<p>Switch type contributes to sound, but plate material, case material, mounting system, foam, stabilizers, keycap thickness, desk surface, and typing force also matter. A clicky switch has an intentional click source, but a linear board can still be loud if every key is bottomed out hard against a stiff plate.</p>
+<p>Sound tests should use the same microphone position and typing force. Online recordings can be misleading because automatic gain control and room acoustics change the apparent character.</p>
+
+<h2>Keycaps change feel</h2>
+<p>Thick PBT keycaps can sound and feel different from thin ABS. Profile changes finger angle and perceived travel. Heavier caps can also alter return feel on very light springs.</p>
+<p>If a switch tester feels excellent but the full keyboard does not, the difference may be keycaps, stabilizers, plate, or mounting rather than the switch itself.</p>
+
+<h2>Linear versus tactile for gaming</h2>
+<p>Linears are popular for games because they allow smooth repeated motion and predictable release. Tactiles can reduce accidental presses by giving the finger a reference event. Neither type has a universal competitive advantage.</p>
+<p>For movement-heavy shooters, adjustable Hall-effect switches and rapid trigger can reduce reset distance. For strategy, MMO, or casual gaming, layout and key feel may matter more.</p>
+
+<h2>Typing use</h2>
+<p>Typists who naturally bottom out may prefer a slightly heavier or tactile switch that provides feedback before the key reaches the floor. Others find a smooth linear less fatiguing because there is no bump to overcome.</p>
+<p>Test for at least several paragraphs. A switch that feels exciting for ten key presses can become tiring over a full workday.</p>
+
+<h2>Example: 45 g linear versus 55 g tactile</h2>
+<p>The 45 g linear may actuate with less force and travel smoothly to bottom-out. The 55 g tactile may have a bump requiring more peak force but allow a skilled typist to release immediately after the tactile event instead of bottoming out.</p>
+<p>Therefore the heavier nominal switch can sometimes feel less harsh in long typing if the user does not bottom out, while the lighter switch can feel faster in repeated gaming inputs.</p>
+
+<h2>How to test a switch properly</h2>
+<ol>
+<li>Type normal text, not only WASD.</li>
+<li>Hold movement keys for a game and practice rapid direction changes.</li>
+<li>Listen for spring ping, leaf noise, click mechanism, top-out, and bottom-out separately.</li>
+<li>Check stabilizers on Space, Enter, Shift, and Backspace.</li>
+<li>If the board is Hall-effect, test conservative actuation before using extreme 0.1 mm settings.</li>
+<li>Disable rapid trigger temporarily to understand the base switch feel.</li>
+</ol>
+
+<h2>Buying checklist</h2>
+<ul>
+<li>Switch family: linear, tactile, clicky, optical, or Hall-effect.</li>
+<li>Actuation force and bottom-out force.</li>
+<li>Pre-travel and total travel.</li>
+<li>Reset behavior and rapid-trigger options.</li>
+<li>Hot-swap socket compatibility.</li>
+<li>Keycap profile and material.</li>
+<li>Plate and mount style.</li>
+<li>Polling and scan-rate behavior if low latency is important.</li>
+<li>Software quality and onboard profile support.</li>
+</ul>
+
+
+<h2>Force-Curve Comparison</h2><p>Do not compare switches only at the printed actuation force. A tactile switch can rise to a high peak at the bump and then fall, while a linear spring increases smoothly. Plot or feel the entire stroke and note where electrical actuation and reset occur.</p>
+
+<h2>Switch wobble and housing tolerances</h2>
+<p>Stem wobble describes lateral movement of the key stem inside the switch housing. It can affect feel and sound, especially on tall keycaps. Tight housings can feel more precise but may create more friction if manufacturing tolerances or lubrication are poor.</p>
+<p>Wobble is not captured by actuation-force specifications. A switch tester or full keyboard is more informative than a force number when this characteristic matters.</p>
+
+<h2>Hot-swap compatibility</h2>
+<p>Hot-swap sockets let users replace switches without soldering, but socket standards still matter. Traditional MX-style mechanical sockets are not automatically compatible with optical or magnetic Hall-effect switches. Even among mechanical boards, north-facing LEDs, plate cutouts, and switch-pin layout can affect fit.</p>
+<p>Buy replacement switches for the keyboard's actual switch technology rather than assuming every cross-shaped stem means electrical compatibility.</p>
+
+<h2>Lubrication and factory consistency</h2>
+<p>Factory lubrication can reduce spring noise and friction, but uneven application creates key-to-key variation. Hand-lubing can change feel substantially, particularly on linears, but it also adds labor and can damage switches if lubricant reaches inappropriate parts.</p>
+<p>For a ready-to-use keyboard, consistency across 80 or 100 switches can be more important than how one sample feels on a tester.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://help.wooting.io/article/102-how-to-set-up-rapid-trigger" rel="nofollow noopener">Wooting: How to Set Up Rapid Trigger</a></li>
+<li><a href="https://wooting.io/rapid-trigger" rel="nofollow noopener">Wooting: Rapid Trigger</a></li>
+</ul>
+</article>

@@ -1,0 +1,31 @@
+#,Category,Title,Slug,Word count
+1,Audio & Video,"Microphone Polar Patterns Explained: Cardioid, Supercardioid, Hypercardioid, Omni, and Figure-8",microphone-polar-patterns-cardioid-supercardioid-omni,2214
+2,Audio & Video,"Dynamic vs Condenser Microphones: Sensitivity, SPL, Phantom Power, Noise, and Best Use",dynamic-vs-condenser-microphones,1819
+3,Audio & Video,"Phono Preamp Explained: Moving Magnet vs Moving Coil, Gain, Loading, RIAA EQ, and Cartridge Matching",phono-preamp-mm-vs-mc-cartridges,1794
+4,Audio & Video,"Speaker Impedance and Amplifier Power Explained: 4 Ohm vs 8 Ohm, Sensitivity, Current, and Headroom",speaker-impedance-amplifier-power-matching,1724
+5,Audio & Video,"Subwoofer Crossover and Phase Explained: Low-Pass, LFE, 80 Hz, Phase, Delay, and Placement",subwoofer-crossover-phase-placement,1582
+6,Audio & Video,"Stereo Speaker Placement Guide: Toe-In, Listening Triangle, Wall Distance, Imaging, and Bass",stereo-speaker-placement-toe-in-imaging,1690
+7,Computers & Laptops,"Mouse DPI and Polling Rate Explained: 1000 Hz vs 4000 Hz vs 8000 Hz, Sensitivity, and Latency",mouse-dpi-polling-rate-latency,1650
+8,Computers & Laptops,"Mechanical Keyboard Switches Explained: Linear vs Tactile vs Clicky, Force, Actuation, and Travel",mechanical-keyboard-switches-actuation-force-travel,1525
+9,Computers & Laptops,"OLED Monitor Burn-In Explained: Image Retention, Pixel Aging, Brightness, Static UI, and Pixel Care",oled-monitor-burn-in-image-retention-pixel-care,1580
+10,Computers & Laptops,"USB-C Power Delivery Explained: 65W, 100W, 140W, 240W, EPR, Cables, and Laptop Charging",usb-c-pd-charger-wattage-epr-240w,1508
+11,Computers & Laptops,"Monitor Pixel Density and Scaling Explained: 4K at 27 vs 32 Inches, PPI, UI Size, and Text Clarity",monitor-pixel-density-scaling-4k-27-vs-32,1517
+12,Computers & Laptops,"Single-Channel vs Dual-Channel RAM: Memory Bandwidth, Integrated Graphics, Capacity, and Upgrade Planning",single-vs-dual-channel-ram-memory-bandwidth,1551
+13,Networking & Storage,"Cat5e vs Cat6 vs Cat6a Ethernet: Speed, Distance, Crosstalk, Connectors, and Home Wiring",ethernet-cat5e-cat6-cat6a-speed-distance,1504
+14,Networking & Storage,"Power over Ethernet Explained: 802.3af, 802.3at, 802.3bt, PoE Budgets, Cable Loss, and Device Classes",poe-af-at-bt-power-budget,1491
+15,Networking & Storage,"NAS 3-2-1 Backup Guide: Snapshots, Sync, External Drives, Cloud Copies, and Restore Testing",nas-3-2-1-backup-snapshots-sync,1541
+16,Networking & Storage,"NAS Hard Drives Explained: Rotational Vibration, Workload Ratings, TLER/ERC, and Multi-Bay Reliability",nas-hard-drives-rotational-vibration-workload,1519
+17,Networking & Storage,"NVMe SSD Thermal Throttling Explained: Controller Heat, NAND Temperature, Heatsinks, Airflow, and Sustained Writes",nvme-ssd-thermal-throttling-heatsink,1567
+18,Networking & Storage,"Router QoS and Bufferbloat Explained: Latency Under Load, SQM, Upload Saturation, and Gaming",router-qos-bufferbloat-sqm,1501
+19,Networking & Storage,"DNS Explained for Home Networks: Resolvers, TTL, Cache, DoH, DoT, Latency, and Troubleshooting",dns-resolver-ttl-doh-dot-cache,1497
+20,Networking & Storage,"Wi-Fi Roaming Explained: 802.11k, 802.11v, 802.11r, Sticky Clients, RSSI, and Access Point Handoff",wifi-roaming-80211k-v-r-sticky-clients,1501
+21,Smart Home,"PIR vs mmWave Presence Sensors: Motion, Static Presence, False Triggers, Zones, and Power",pir-vs-mmwave-presence-sensors,1489
+22,Smart Home,"Door and Window Contact Sensors Explained: Reed Switches, Magnets, Alignment, Gap, and Tamper Detection",door-window-contact-sensor-reed-switch-magnet,1369
+23,Smart Home,"Smart Thermostat C-Wire Explained: R, C, Y, G, W, Heat Pumps, Power Extenders, and Compatibility",smart-thermostat-c-wire-hvac-compatibility,1445
+24,Smart Home,"Smart Lock Connectivity Explained: Wi-Fi, Bluetooth, Z-Wave, Thread, Matter, Battery Life, and Remote Access",smart-lock-wifi-bluetooth-z-wave-matter,1470
+25,Smart Home,"Smart Bulbs and Wall Switches Explained: Why Bulbs Go Offline, Dimming Compatibility, Neutral Wires, and In-Wall Modules",smart-bulbs-wall-switches-power-cutoff-dimming,1403
+26,Home Appliances,Vacuum Suction vs Airflow vs Air Watts: What the Numbers Mean and Why Floorhead Design Matters,vacuum-suction-airflow-air-watts,1575
+27,Home Appliances,"Sealed HEPA Vacuum Explained: Filter Efficiency, Bypass Leaks, Exhaust Dust, Bags, and Allergy Use",sealed-hepa-vacuum-filtration,1443
+28,Home Appliances,"Robot Vacuum Navigation Explained: LiDAR vs Camera vs Gyroscope, Mapping, Localization, and Obstacle Avoidance",robot-vacuum-navigation-lidar-camera-gyro,1378
+29,Home Appliances,"Ceiling Fan CFM Explained: Blade Span, Airflow, CFM per Watt, Room Size, and Fan Direction",ceiling-fan-cfm-blade-span-efficiency,1349
+30,Home Appliances,"Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",bagged-vs-bagless-vacuum,1547

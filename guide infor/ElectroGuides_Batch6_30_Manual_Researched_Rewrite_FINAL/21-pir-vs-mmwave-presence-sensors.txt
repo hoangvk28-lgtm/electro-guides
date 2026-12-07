@@ -1,0 +1,114 @@
+
+<article>
+<h1>PIR vs mmWave Presence Sensors: Motion, Static Presence, False Triggers, Zones, and Power</h1>
+<p>PIR and mmWave solve different sensing problems. A passive infrared sensor is excellent at detecting a warm body moving across its field of view. A millimeter-wave radar can detect much smaller movement and therefore keep reporting presence when a person is sitting, reading, typing, or even breathing. The best smart-home design often uses the two technologies for different stages of the same automation.</p>
+
+<h2>How PIR detects motion</h2>
+<p>A PIR sensor does not create a thermal image. It watches changes in infrared energy across zones created by its Fresnel lens. When a warm body moves from one zone to another, the sensor output changes and the electronics report motion.</p>
+<p>This is why cross-traffic is usually easier for PIR to detect than someone walking directly toward the sensor. The moving person crosses more lens zones.</p>
+
+<h2>Why PIR misses a motionless person</h2>
+<p>If a person sits still long enough, the infrared pattern at the sensor stops changing. The PIR has no reason to send a new motion event. A light controlled only by PIR can therefore turn off while somebody is quietly reading or working.</p>
+<p>Increasing the automation timeout can hide the problem, but it does not turn motion detection into true presence detection.</p>
+
+<h2>How mmWave detects presence</h2>
+<p>mmWave sensors transmit radio energy and analyze reflections. Very small changes in the reflected signal can reveal small body motion. Aqara's FP2, for example, is marketed specifically around presence detection while people are sitting or sleeping and requires continuous wired power.</p>
+<p>This sensitivity enables automations that need to know whether a room remains occupied, not merely whether someone moved recently.</p>
+
+<h2>Static presence</h2>
+<p>For an office, bedroom, bathroom, or media room, static presence is the main mmWave advantage. A user can type at a desk or sit on a sofa without waving an arm every few minutes to keep the lights on.</p>
+<p>The trade-off is that a sensor sensitive enough to detect tiny human motion can also react to unintended movement or reflections.</p>
+
+<h2>Zone positioning</h2>
+<p>Some mmWave products map a room into virtual zones. Aqara documents up to 30 zones on the FP2 and supports multi-person tracking. A sofa zone, desk zone, and doorway zone can trigger different automations.</p>
+<p>This is more powerful than a single binary room motion sensor, but it requires careful calibration and stable mounting.</p>
+
+<h2>Multiple people</h2>
+<p>Radar systems can sometimes track several targets simultaneously. This is useful for rooms where one person leaves but another remains.</p>
+<p>Do not assume the maximum advertised person count is the same as best accuracy. Aqara notes that its best results can occur with fewer targets than the absolute maximum.</p>
+
+<h2>Reflections and ghost presence</h2>
+<p>Radar energy reflects from walls, furniture, glass, metal, and moving objects. A target can sometimes appear in the wrong zone or remain as a ghost after the person leaves.</p>
+<p>Calibration, edge-zone exclusion, sensitivity adjustment, and correct mounting are essential. Start with conservative sensitivity rather than enabling the maximum value immediately.</p>
+
+<h2>Fans, curtains, and pets</h2>
+<p>Moving curtains, ceiling fans, robot vacuums, pets, and vibrating objects can create unwanted radar activity depending on sensor design. Some products include algorithms to filter known movement patterns.</p>
+<p>Test the room during normal life, not only while standing still in front of the sensor during installation.</p>
+
+<h2>PIR false triggers</h2>
+<p>PIR false triggers have different causes: rapid thermal changes, sunlight heating surfaces, HVAC vents moving warm air, or pets crossing sensitive lens zones.</p>
+<p>Placement fixes many PIR problems. Aim away from strong heat sources and test the exact walking paths.</p>
+
+<h2>Power requirements</h2>
+<p>Battery PIR sensors can operate for months or years because they sleep almost all the time and wake only to report events. Always-on radar processing uses much more energy, so many mmWave presence sensors require USB or mains power.</p>
+<p>If a sensor must be installed in a location with no convenient power, PIR may be the more practical technology.</p>
+
+<h2>Privacy</h2>
+<p>mmWave radar provides occupancy information without a camera image. Aqara emphasizes this as a privacy advantage. However, presence and zone data can still reveal occupancy patterns, so local processing and account security remain relevant.</p>
+
+<h2>Local automation</h2>
+<p>A presence sensor is most useful when its events can drive local automations with low latency. Cloud-dependent round trips can make lights feel slow and fail during internet outages.</p>
+<p>If the ecosystem supports local rules, use them for basic occupancy lighting and reserve cloud services for notifications or remote access.</p>
+
+<h2>Best use: hallway</h2>
+<p>PIR is usually ideal in a hallway. People are moving, the event needs to be fast, and static presence is not important. A battery sensor can be mounted easily without running power.</p>
+
+<h2>Best use: office</h2>
+<p>mmWave is stronger in an office where the user sits mostly still. Configure a desk zone and use a longer absence confirmation period so a brief radar dropout does not shut off lights immediately.</p>
+
+<h2>Best use: bathroom</h2>
+<p>A combined strategy can work well. PIR turns the light on instantly when someone enters. mmWave keeps occupancy active while the person is still. A door contact can add another signal for more reliable logic.</p>
+
+<h2>Combining PIR and mmWave</h2>
+<p>Use PIR for fast entry and mmWave for hold. The light can turn on from either an entry motion or door event, then stay on while mmWave reports presence. Turn off only after radar has reported absence for a defined time.</p>
+<p>This architecture is often more reliable than forcing one sensor to do everything.</p>
+
+<h2>Installation checklist</h2>
+<ul>
+<li>Define whether the automation needs motion or continuous presence.</li>
+<li>Choose a mounting angle around the real human path.</li>
+<li>For mmWave, map exclusion zones around fans, curtains, or reflective edges.</li>
+<li>Use conservative sensitivity first.</li>
+<li>Test seated, standing, walking, and empty-room behavior.</li>
+<li>Verify automation latency separately from sensor detection.</li>
+</ul>
+
+
+<h2>Presence Hold Logic</h2><p>Use PIR or door state for immediate entry, then let mmWave maintain occupancy. Turn lights off only after radar reports absence continuously for a defined period. This reduces both delayed entry and lights switching off on a motionless person.</p>
+
+<h2>Why mmWave placement can create room-boundary errors</h2>
+<p>Radar can penetrate or reflect from some lightweight materials, so a sensor aimed toward a thin wall may report movement in an adjacent room. Aqara provides edge and interference-zone calibration partly for this reason. Mounting the sensor so the strongest beam points into the intended occupied area reduces the amount of filtering software must do.</p>
+<p>Before creating automations, leave the room empty and observe whether any target remains. Then walk adjacent rooms and hallways. A false target that appears consistently from one direction should be excluded or solved by repositioning rather than by increasing presence timeout.</p>
+
+<h2>Absence timeout is an automation design choice</h2>
+<p>Even a sensitive presence sensor can briefly lose a target when a person changes posture, lies under bedding, or moves behind furniture. Turning lights off on the first absent frame makes the automation feel unstable.</p>
+<p>Use a short confirmation delay for active rooms and a longer one for bedrooms or bathrooms. The correct value depends on consequence: a 30-second delay is harmless for lights but may be too slow for a security-oriented vacancy rule.</p>
+
+<h2>Multi-person tracking needs realistic expectations</h2>
+<p>Two people crossing paths, sitting close together, or moving near reflective furniture are harder to track than one isolated target. Vendor maximum-person claims should therefore be tested in the actual room.</p>
+<p>If the automation only needs occupied/not occupied, disable unnecessary person-level complexity. Simpler state logic is often more robust.</p>
+
+
+<h2>Bed presence is a difficult mmWave use case</h2>
+<p>A sleeping person can be largely motionless under thick bedding while fans or curtains continue moving elsewhere. Mounting angle and sensitivity must favor the bed zone without allowing adjacent movement to dominate.</p>
+<p>For sleep automations, combine radar presence with time, bed pressure, door state, or another signal if a false vacancy would trigger disruptive lights or HVAC changes.</p>
+
+<h2>Radar range should be limited to the room you care about</h2>
+<p>Maximum detection distance is not automatically desirable. A sensor that sees through an open doorway into a hallway can keep a room occupied after the person leaves.</p>
+<p>Use zones, range boundaries, and physical orientation to make the sensing volume match the automation volume.</p>
+
+
+<h2>Bathroom and bedroom automations need different absence logic</h2>
+<p>In a bathroom, the sensor may need to retain presence through periods of almost no movement, but a long false-presence event wastes light and ventilation. In a bedroom, false absence can be more disruptive because lights or HVAC may change while someone sleeps.</p>
+<p>Use different absence timers and zone sensitivity for each room rather than cloning one mmWave automation throughout the house.</p>
+
+<h2>Radar height and orientation</h2>
+<p>A wall-mounted radar aimed horizontally sees the room differently from a ceiling-mounted sensor looking downward. Furniture can shadow low body motion, while ceiling installation can simplify zone geometry.</p>
+<p>Follow the vendor's supported mounting modes because its algorithms and zone maps are usually calibrated around those orientations.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://aqara.com/en/product/presence-sensor-fp2/" rel="nofollow noopener">Aqara Presence Sensor FP2</a></li>
+<li><a href="https://cdn.aqara.com/cdn/website/mainland/static/docs/Presence-Sensor-FP2_User-Manual.pdf" rel="nofollow noopener">Aqara FP2 User Manual</a></li>
+</ul>
+</article>

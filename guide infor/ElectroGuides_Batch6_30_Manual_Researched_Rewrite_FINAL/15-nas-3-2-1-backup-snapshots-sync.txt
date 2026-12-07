@@ -1,0 +1,118 @@
+
+<article>
+<h1>NAS 3-2-1 Backup Guide: Snapshots, Sync, External Drives, Cloud Copies, and Restore Testing</h1>
+<p>A NAS can be the center of an excellent backup strategy, but RAID alone is not backup. The 3-2-1 rule provides a simple design target: keep at least three copies of important data, use two different storage systems or media, and keep at least one copy offsite. Synology still recommends this model in its current backup guidance.</p>
+
+<h2>What counts as three copies</h2>
+<p>Your working data is copy one. A backup on another storage system is copy two. A second backup in another failure domain is copy three.</p>
+<p>Two mirrored disks inside the same NAS do not count as two independent backup copies. They share the same chassis, power supply, controller, administrator, location, and ransomware exposure.</p>
+
+<h2>What "two media" really means</h2>
+<p>The original 3-2-1 phrasing says two different media. In modern practice, the more useful idea is two independent storage systems or failure domains. A NAS plus an external USB disk is meaningfully different. A NAS plus object storage in a cloud region is even more separated.</p>
+<p>Two folders on the same RAID volume are not independent simply because the files have different names.</p>
+
+<h2>Why one copy should be offsite</h2>
+<p>Fire, flood, theft, severe electrical damage, and other site-wide events can destroy the primary NAS and every local USB disk beside it. An offsite copy survives that class of failure.</p>
+<p>Offsite can mean cloud storage, another NAS at a family member's house, a business branch, or a periodically rotated encrypted drive stored elsewhere.</p>
+
+<h2>Snapshots</h2>
+<p>Snapshots preserve point-in-time versions inside a snapshot-capable file system. They are excellent for fast recovery from accidental deletion, bad software updates, and some ransomware events.</p>
+<p>Snapshots are not inherently independent backups. If the entire NAS, storage pool, or site is destroyed, snapshots on the same pool disappear too. Treat snapshots as a fast recovery layer inside a broader backup plan.</p>
+
+<h2>Immutable snapshots</h2>
+<p>Some NAS platforms can make selected snapshots immutable for a retention period. This reduces the chance that malware or an administrator account deletes every recovery point immediately.</p>
+<p>Immutability improves resilience but still does not replace offsite backup. A thief can carry away the entire appliance, and a catastrophic hardware failure can still make local recovery difficult.</p>
+
+<h2>Sync versus backup</h2>
+<p>Synchronization is designed to keep locations consistent. Delete a file on the source and the deletion may propagate to the destination. Encrypt thousands of files with ransomware and the modified versions may also sync.</p>
+<p>A versioned backup keeps historical states, allowing you to return to a point before the damage. Cloud Sync can be useful, but it should not be mistaken for multi-version backup unless the destination or service provides version history that meets your retention needs.</p>
+
+<h2>External USB drives</h2>
+<p>USB hard drives are inexpensive and fast for local backup. They are excellent for large photo/video libraries and can provide very fast restore speeds.</p>
+<p>The weakness is proximity. A drive permanently connected to the NAS can be exposed to ransomware, power events, theft, or accidental deletion. Rotating two drives and disconnecting the inactive copy adds useful separation.</p>
+
+<h2>Second NAS</h2>
+<p>A second NAS can receive Hyper Backup, replication, or other backup jobs. If it is located at another physical site, it provides both fast structured backup and offsite protection.</p>
+<p>The remote NAS should use separate credentials and avoid exposing unnecessary management interfaces to the internet. A VPN or vendor-supported secure relay is preferable to opening broad admin ports.</p>
+
+<h2>Cloud backup</h2>
+<p>Cloud object storage provides geographic separation without maintaining a second physical appliance. It is attractive for documents and irreplaceable media, but cost includes storage, requests, and potentially data retrieval.</p>
+<p>The biggest operational constraint for large home NAS systems is upload speed. Sending 20 TB over a 50 Mbps uplink can take weeks. Initial seeding and full disaster restore time should be considered before choosing a service.</p>
+
+<h2>Retention</h2>
+<p>Retention determines how far back you can recover. Keeping only the last three days of backups is useless if corruption is discovered a month later. On the other hand, keeping daily versions forever can consume enormous storage.</p>
+<p>A common model is denser recent versions and fewer old versions: hourly for a day, daily for several weeks, weekly for several months, and monthly for longer-term history. The exact policy should match how quickly problems are likely to be noticed.</p>
+
+<h2>Backup encryption</h2>
+<p>Offsite backups should be encrypted when they contain sensitive data. Client-side encryption protects data before it leaves the NAS, but it creates a new responsibility: the encryption key or password must be stored safely.</p>
+<p>A backup you cannot decrypt is not a backup. Store recovery keys outside the NAS, ideally in a password manager and another secure documented location.</p>
+
+<h2>Backup credentials</h2>
+<p>Use dedicated backup accounts with the minimum privileges required. If the main NAS administrator account is compromised, the attacker should not automatically gain deletion rights over every backup destination.</p>
+<p>Separate credentials are particularly important for ransomware resistance.</p>
+
+<h2>Restore testing</h2>
+<p>A backup job showing "Success" proves that data was written somewhere. It does not prove that the data is complete, decryptable, fast enough to restore, or understood by the person who will need it during a crisis.</p>
+<p>Choose a representative folder every few months and restore it to a separate location. Open files, verify dates, confirm application data, and document the procedure.</p>
+
+<h2>Example home 3-2-1 plan</h2>
+<p>A family keeps 8 TB of photos, documents, and videos on a four-bay NAS. The NAS uses RAID for availability and hourly snapshots for quick rollback. Every night, Hyper Backup writes versioned data to a 12 TB USB drive. A second encrypted backup sends the irreplaceable 2 TB photo/document subset to cloud storage.</p>
+<p>This produces the working NAS copy, a local versioned USB copy, and an offsite cloud copy. RAID and snapshots improve availability/recovery but are not counted as separate offsite copies.</p>
+
+<h2>Example small business plan</h2>
+<p>Workstations back up to NAS A. NAS A takes frequent snapshots. Each night, backup data is replicated to NAS B at another office. A weekly cloud copy protects critical accounting and project data with longer retention.</p>
+<p>Network and backup credentials are separated, and quarterly restore tests verify both local and remote recovery.</p>
+
+<h2>What to back up first</h2>
+<p>Prioritize data that cannot be recreated: personal photos, business records, original project files, encryption keys, configuration exports, and databases. Applications and downloaded media may be easier to reinstall than unique user data.</p>
+
+<h2>Common backup mistakes</h2>
+<ul>
+<li>Calling RAID a backup.</li>
+<li>Keeping every copy in the same room.</li>
+<li>Using sync with no history as the only second copy.</li>
+<li>Never disconnecting or protecting local backup media.</li>
+<li>Using one administrator credential everywhere.</li>
+<li>Never testing restore.</li>
+<li>Forgetting to save encryption keys.</li>
+</ul>
+
+
+<h2>Restore-Time Planning</h2><p>A 10 TB cloud backup over a 50 Mbps uplink has a theoretical upload time well above two weeks before overhead and interruptions. Recovery planning must include transfer time, not only monthly storage price.</p>
+
+<h2>RPO and RTO make backup requirements concrete</h2>
+<p>Recovery Point Objective describes how much recent data the business can afford to lose. Recovery Time Objective describes how long recovery can take. A nightly backup might provide a 24-hour RPO, while hourly snapshots reduce local recovery loss to roughly an hour.</p>
+<p>These targets determine schedule and architecture more clearly than saying "back up often."</p>
+
+<h2>Cloud egress and restore logistics</h2>
+<p>Cloud storage pricing often separates stored capacity from retrieval or egress. A service that is inexpensive for 10 TB at rest can become costly or slow when all 10 TB must be restored after a disaster.</p>
+<p>For very large data sets, check whether the provider offers physical import/export appliances or other accelerated restore options.</p>
+
+<h2>Back up the NAS configuration too</h2>
+<p>Files are only part of recovery. Export NAS configuration, application settings, encryption keys, container definitions, database dumps, and documentation needed to rebuild services.</p>
+<p>A perfect copy of the data can still lead to a long outage if nobody remembers how permissions, shares, or applications were configured.</p>
+
+
+<h2>Versioning protects against delayed discovery</h2>
+<p>Some corruption is not noticed immediately. A photo catalog can be damaged on Monday and discovered three weeks later. If retention keeps only seven days, every available backup may already contain the damaged state.</p>
+<p>Retention should therefore reflect the longest realistic discovery delay for important data, not merely available disk capacity.</p>
+
+<h2>Backup jobs need monitoring</h2>
+<p>A scheduled job can stop because credentials expire, the destination fills, or a USB disk disconnects. Configure notifications and review backup history periodically.</p>
+<p>A backup plan that silently failed six months ago provides the same disaster protection as no backup at all.</p>
+
+
+<h2>Snapshots need separate protection</h2>
+<p>If ransomware gains administrator access, it may try to delete snapshots before encrypting files. Immutable snapshots or separate administrative credentials improve resistance, but they still reside on the same appliance unless replicated elsewhere.</p>
+<p>Use local snapshots for speed and independent backup copies for disaster separation.</p>
+
+<h2>Document the recovery order</h2>
+<p>A business recovery can require DNS, directory services, databases, file shares, and applications to return in a particular sequence. Restoring files without that dependency map can create a long outage even when every backup is intact.</p>
+<p>Keep a short offline recovery checklist with account credentials, encryption-key locations, and first-priority services.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://kb.synology.com/en-af/DSM/tutorial/How_to_back_up_your_Synology_NAS" rel="nofollow noopener">Synology: How can I back up my NAS?</a></li>
+<li><a href="https://www.synology.com/en-global/dsm/solution/data_backup" rel="nofollow noopener">Synology: Backup and Data Protection</a></li>
+</ul>
+</article>

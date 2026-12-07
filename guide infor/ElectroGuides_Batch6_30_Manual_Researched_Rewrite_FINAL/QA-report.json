@@ -1,0 +1,51 @@
+{
+  "articles": 30,
+  "total_words": 46743,
+  "min_words": 1349,
+  "median_words": 1518.0,
+  "max_words": 2214,
+  "exact_duplicate_paragraphs": 0,
+  "exact_duplicate_long_sentences": 0,
+  "max_8word_jaccard_pair": {
+    "files": [
+      "27-sealed-hepa-vacuum-filtration.html",
+      "30-bagged-vs-bagless-vacuum.html"
+    ],
+    "score": 0.0029634507737899243
+  },
+  "8word_phrases_in_5_or_more_articles": 0,
+  "top_common_8grams": [],
+  "em_dash_count": 0,
+  "word_counts": {
+    "01-microphone-polar-patterns-cardioid-supercardioid-omni.html": 2214,
+    "02-dynamic-vs-condenser-microphones.html": 1819,
+    "03-phono-preamp-mm-vs-mc-cartridges.html": 1794,
+    "04-speaker-impedance-amplifier-power-matching.html": 1724,
+    "05-subwoofer-crossover-phase-placement.html": 1582,
+    "06-stereo-speaker-placement-toe-in-imaging.html": 1690,
+    "07-mouse-dpi-polling-rate-latency.html": 1650,
+    "08-mechanical-keyboard-switches-actuation-force-travel.html": 1525,
+    "09-oled-monitor-burn-in-image-retention-pixel-care.html": 1580,
+    "10-usb-c-pd-charger-wattage-epr-240w.html": 1508,
+    "11-monitor-pixel-density-scaling-4k-27-vs-32.html": 1517,
+    "12-single-vs-dual-channel-ram-memory-bandwidth.html": 1551,
+    "13-ethernet-cat5e-cat6-cat6a-speed-distance.html": 1504,
+    "14-poe-af-at-bt-power-budget.html": 1491,
+    "15-nas-3-2-1-backup-snapshots-sync.html": 1541,
+    "16-nas-hard-drives-rotational-vibration-workload.html": 1519,
+    "17-nvme-ssd-thermal-throttling-heatsink.html": 1567,
+    "18-router-qos-bufferbloat-sqm.html": 1501,
+    "19-dns-resolver-ttl-doh-dot-cache.html": 1497,
+    "20-wifi-roaming-80211k-v-r-sticky-clients.html": 1501,
+    "21-pir-vs-mmwave-presence-sensors.html": 1489,
+    "22-door-window-contact-sensor-reed-switch-magnet.html": 1369,
+    "23-smart-thermostat-c-wire-hvac-compatibility.html": 1445,
+    "24-smart-lock-wifi-bluetooth-z-wave-matter.html": 1470,
+    "25-smart-bulbs-wall-switches-power-cutoff-dimming.html": 1403,
+    "26-vacuum-suction-airflow-air-watts.html": 1575,
+    "27-sealed-hepa-vacuum-filtration.html": 1443,
+    "28-robot-vacuum-navigation-lidar-camera-gyro.html": 1378,
+    "29-ceiling-fan-cfm-blade-span-efficiency.html": 1349,
+    "30-bagged-vs-bagless-vacuum.html": 1547
+  }
+}

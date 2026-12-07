@@ -1,0 +1,41 @@
+{
+  "articles": 20,
+  "total_words": 60508,
+  "min_words": 3005,
+  "max_words": 3073,
+  "all_at_least_3000": true,
+  "exact_duplicate_paragraphs_across_batch": 0,
+  "exact_duplicate_long_sentences_across_batch": 0,
+  "max_8word_jaccard_pair": {
+    "files": [
+      "10-motion-sensor-placement-height-angle-detection-pattern.html",
+      "13-motion-sensor-lux-light-level-automation-thresholds.html"
+    ],
+    "score": 0.0017967984318850048
+  },
+  "8word_phrases_in_5_or_more_articles": 0,
+  "top_common_8grams": [],
+  "em_dash_count": 0,
+  "counts": {
+    "01-portable-projector-battery-runtime-wh-mah-brightness.html": 3035,
+    "02-iphone-projector-mirroring-airplay-hdmi-usb-c.html": 3045,
+    "03-projector-autofocus-auto-keystone-fit-to-screen-explained.html": 3012,
+    "04-outdoor-projector-setup-brightness-screen-power-audio.html": 3016,
+    "05-kvm-hdmi-vs-displayport-bandwidth-refresh-rate.html": 3031,
+    "06-kvm-usb-2-vs-usb-3-bandwidth-peripherals.html": 3015,
+    "07-kvm-mac-pc-keyboard-mapping-hotkeys-edid.html": 3073,
+    "08-docking-station-overheating-thermal-design-power-delivery.html": 3037,
+    "09-docking-station-ethernet-usb-bandwidth-contention.html": 3008,
+    "10-motion-sensor-placement-height-angle-detection-pattern.html": 3012,
+    "11-motion-sensor-battery-life-trigger-interval-reporting.html": 3035,
+    "12-zigbee-motion-sensor-sleepy-end-device-mesh-routing.html": 3005,
+    "13-motion-sensor-lux-light-level-automation-thresholds.html": 3033,
+    "14-ups-transfer-time-standby-line-interactive-online.html": 3024,
+    "15-ups-battery-wh-ah-runtime-math.html": 3009,
+    "16-ups-usb-network-shutdown-nas-graceful-poweroff.html": 3022,
+    "17-surge-protector-vs-ups-vs-power-strip.html": 3039,
+    "18-electric-blanket-dual-controls-zones-controller-compatibility.html": 3014,
+    "19-low-emf-electric-blankets-explained.html": 3022,
+    "20-heated-throw-vs-electric-blanket-vs-heated-mattress-pad.html": 3021
+  }
+}

@@ -1,0 +1,53 @@
+Slug,Source,URL
+microphone-polar-patterns-cardioid-supercardioid-omni,Shure: Microphone Directionality and Polar Pattern Basics,https://www.shure.com/en-US/insights/microphone-directionality-polar-pattern-basics
+microphone-polar-patterns-cardioid-supercardioid-omni,Shure BETA 58A User Guide,https://www.shure.com/en-US/docs/guide/BETA58A
+microphone-polar-patterns-cardioid-supercardioid-omni,Shure SM58 User Guide,https://www.shure.com/en-US/docs/guide/SM58
+dynamic-vs-condenser-microphones,Shure: Microphone Basics,https://www.shure.com/en-US/insights/microphone-basics-transducers-polar-patterns-frequency-response
+dynamic-vs-condenser-microphones,Shure: Microphone Techniques for Recording,https://www.shure.com/en-US/docs/education/Microphone-Techniques-for-Recording
+dynamic-vs-condenser-microphones,Shure KSM9 User Guide,https://www.shure.com/en-US/docs/guide/KSM9
+phono-preamp-mm-vs-mc-cartridges,Audio-Technica Cartridge Glossary,https://docs.audio-technica.com/eu/Cartridges_Glossary_EN.pdf
+speaker-impedance-amplifier-power-matching,Yamaha: Understanding Basic Audio,https://www.yamaha.com/US/houseofworship/downloadables/Audio-System-How-to-Guides/Understanding-Basic-Audio-Updated.pdf
+subwoofer-crossover-phase-placement,Yamaha: How to Shop for a Subwoofer,https://hub.yamaha.com/audio/a-how-to/how-to-shop-for-a-subwoofer/
+subwoofer-crossover-phase-placement,Yamaha receiver manual: crossover and subwoofer phase controls,https://data.yamaha.com/files/download/other_assets/7/335167/RX-V863_U.pdf
+stereo-speaker-placement-toe-in-imaging,Dolby: Speaker Setup Guidance,https://www.dolby.com/about/support/guide/dolby-atmos-speaker-setup/
+mouse-dpi-polling-rate-latency,Razer HyperPolling Technology,https://www.razer.com/eu-en/technology/razer-hyperpolling
+mouse-dpi-polling-rate-latency,Razer 8000 Hz HyperPolling announcement,https://www.razer.com/newsroom/product-news/razer-introduces-hyperpolling-technology-to-power-the-worlds-fastest-gaming-mouse
+mechanical-keyboard-switches-actuation-force-travel,Wooting: How to Set Up Rapid Trigger,https://help.wooting.io/article/102-how-to-set-up-rapid-trigger
+mechanical-keyboard-switches-actuation-force-travel,Wooting: Rapid Trigger,https://wooting.io/rapid-trigger
+oled-monitor-burn-in-image-retention-pixel-care,LG: OLED Monitor Image Cleaning,https://www.lg.com/us/support/help-library/how-to-fix-lines-or-marks-on-your-lg-oled-monitor-using-image-cleaning-CT10000030-20155383934193
+oled-monitor-burn-in-image-retention-pixel-care,LG: OLED Burn-In and Pixel Cleaning,https://www.lg.com/us/support/help-library/troubleshooting-image-burn-in-on-an-lg-oled-tv-CT10000018-20152745607830
+usb-c-pd-charger-wattage-epr-240w,USB-IF: Cables and Connectors,https://www.usb.org/cable_connector
+usb-c-pd-charger-wattage-epr-240w,USB-IF Compliance Updates: 240 W EPR cable marking,https://compliance.usb.org/index.asp?Format=Standard&amp;UpdateFile=Cables+and+Connectors
+monitor-pixel-density-scaling-4k-27-vs-32,Microsoft: High DPI and Windows scaling,https://learn.microsoft.com/en-us/windows-hardware/manufacture/desktop/high-dpi-and-windows?view=windows-11
+single-vs-dual-channel-ram-memory-bandwidth,Intel NUC Technical Product Specification: memory configurations,https://www.intel.com/content/dam/support/us/en/documents/mini-pcs/nuc-kits/NUC8i7HNK_TechProdSpec.pdf
+single-vs-dual-channel-ram-memory-bandwidth,Intel: integrated graphics uses system memory,https://www.intel.com/content/www/us/en/support/articles/000020962/graphics.html
+ethernet-cat5e-cat6-cat6a-speed-distance,Intel: Ethernet Cabling Specifications,https://www.intel.com/content/www/us/en/support/articles/000007187/ethernet-products.html
+poe-af-at-bt-power-budget,Cisco PoE Configuration Guide,https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/infra/poe/poe-configuration-guide/g-poe/c-poe.html
+poe-af-at-bt-power-budget,Cisco: PoE power at PSE and PD,https://www.cisco.com/c/en/us/products/collateral/networking/industrial-switches/poe-ind-data-control-single-cable-so.html
+nas-3-2-1-backup-snapshots-sync,Synology: How can I back up my NAS?,https://kb.synology.com/en-af/DSM/tutorial/How_to_back_up_your_Synology_NAS
+nas-3-2-1-backup-snapshots-sync,Synology: Backup and Data Protection,https://www.synology.com/en-global/dsm/solution/data_backup
+nas-hard-drives-rotational-vibration-workload,Seagate IronWolf NAS hard drives,https://www.seagate.com/products/nas-drives/ironwolf-hard-drive/
+nas-hard-drives-rotational-vibration-workload,Seagate IronWolf support and specifications,https://www.seagate.com/support/internal-hard-drives/nas-drives/ironwolf/
+nvme-ssd-thermal-throttling-heatsink,Kingston: M.2 NVMe SSD cooling and heatsinks,https://www.kingston.com/en/blog/pc-performance/ssd-cooling-m2-nvme-heatsink
+nvme-ssd-thermal-throttling-heatsink,Kingston: thermal throttling under heavy NVMe workloads,https://www.kingston.com/en/support/technical/products/skc2000?capacity=1tb
+router-qos-bufferbloat-sqm,OpenWrt: Smart Queue Management,https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm
+dns-resolver-ttl-doh-dot-cache,Cloudflare: DNS TTL,https://developers.cloudflare.com/dns/manage-dns-records/reference/ttl/
+dns-resolver-ttl-doh-dot-cache,Cloudflare: DNS over HTTPS,https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-https/
+dns-resolver-ttl-doh-dot-cache,Cloudflare: DNS over TLS,https://developers.cloudflare.com/1.1.1.1/encryption/dns-over-tls/
+wifi-roaming-80211k-v-r-sticky-clients,Cisco: 802.11r/11k/11v Fast Roaming,https://www.cisco.com/c/en/us/support/docs/wireless/catalyst-9800-series-wireless-controllers/221671-understand-802-11r-11k-11v-fast-roams-on.html
+wifi-roaming-80211k-v-r-sticky-clients,Cisco: Enterprise roaming practices for Apple clients,https://www.cisco.com/c/en/us/products/collateral/wireless/access-points/enterprise-best-practices-ios-ipados-wp.html
+pir-vs-mmwave-presence-sensors,Aqara Presence Sensor FP2,https://aqara.com/en/product/presence-sensor-fp2/
+pir-vs-mmwave-presence-sensors,Aqara FP2 User Manual,https://cdn.aqara.com/cdn/website/mainland/static/docs/Presence-Sensor-FP2_User-Manual.pdf
+door-window-contact-sensor-reed-switch-magnet,Aqara smart sensor support and FAQ,https://www.aqara.com/eu/support/installation-video/faq/
+smart-thermostat-c-wire-hvac-compatibility,ecobee: Installing with the Power Extender Kit,https://support.ecobee.com/s/articles/Installing-your-ecobee-thermostat-with-the-Power-Extender-Kit-no-C-wire?language=en_US
+smart-thermostat-c-wire-hvac-compatibility,ecobee Power Extender Kit,https://www.ecobee.com/en-us/thermostat-accessories/power-extender-kit/
+smart-lock-wifi-bluetooth-z-wave-matter,Schlage Sense Pro smart lock,https://www.schlage.com/en/home/smart-locks/sense-pro.html
+smart-lock-wifi-bluetooth-z-wave-matter,Schlage Sense Pro launch and Matter over Thread details,https://www.schlage.com/en/home/about-us/news-and-events/schlage-launches-sense-pro-smart-deadbolt.html
+smart-bulbs-wall-switches-power-cutoff-dimming,Philips Hue: In-Wall Solutions Guide,https://www.philips-hue.com/en-in/support/article/wall-switch-modules/000016
+vacuum-suction-airflow-air-watts,RTINGS: vacuum suction testing and comparisons,https://www.rtings.com/vacuum/reviews/best/suction/
+vacuum-suction-airflow-air-watts,EPA: Indoor Particulate Matter,https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm
+sealed-hepa-vacuum-filtration,EPA: Sources of Indoor Particulate Matter,https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm
+robot-vacuum-navigation-lidar-camera-gyro,ECOVACS: LiDAR robot vacuum navigation,https://www.ecovacs.com/us/robot-vacuums/lidar-robot-vacuums
+ceiling-fan-cfm-blade-span-efficiency,U.S. DOE: Fan performance metrics and CFM/W,https://www.energy.gov/sites/prod/files/2018/07/f54/ONE%20PAGER%20Large%20Diameter%20Fan%20Performance%20v2.pdf
+ceiling-fan-cfm-blade-span-efficiency,U.S. DOE: Ceiling Fan Test Procedure,https://www.energy.gov/sites/default/files/2022-08/ceiling-fan-tp-fr.pdf
+bagged-vs-bagless-vacuum,EPA: Indoor Particulate Matter and HEPA Vacuum Guidance,https://www.epa.gov/indoor-air-quality-iaq/sources-indoor-particulate-matter-pm

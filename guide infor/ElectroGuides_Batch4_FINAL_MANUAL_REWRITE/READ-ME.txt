@@ -1,0 +1,18 @@
+ElectroGuides Batch 4 - FINAL MANUAL REWRITE
+
+This package replaces the earlier Batch 4 versions.
+
+QA:
+- Articles: 20
+- Total rendered words: 60,508
+- Minimum article length: 3,005
+- Maximum article length: 3,073
+- 20/20 at least 3,000 words: True
+- Exact duplicate paragraphs across batch: 0
+- Exact duplicate long sentences across batch: 0
+- Highest pairwise 8-word Jaccard overlap: 0.1797%
+- 8-word phrases appearing in at least 5 articles: 0
+- Em dash count: 0
+
+Editorial note:
+The earlier version was rejected for template-heavy expansion. This final rewrite was rebuilt article by article around topic-specific mechanisms, calculations, troubleshooting, and use-case decisions.

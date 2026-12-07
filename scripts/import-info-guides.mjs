@@ -4,29 +4,38 @@
 //
 // Usage: node scripts/import-info-guides.mjs "<bundle dir>" ["<bundle dir>" ...]
 //
-// What it does to each article's HTML:
-//  - drops the leading metadata comment block
-//  - rewrites internal links from the bundle's root-relative form
-//    (/some-slug/) to this site's guide path (/guide/some-slug)
-//  - repoints Pexels CDN <img> tags at the local webp copies in
-//    public/images/info, so no page hotlinks a third-party CDN
-//  - marks external links target=_blank rel=noopener
-//  - rewrites absolute https://electroguides.com/<slug>/ links to /guide/<slug>,
-//    mapping through overrides.linkAliases and any renameSlug
-//  - derives readTime from the rendered word count
+// The drops disagree on nearly every convention, so each step below is written
+// against the union of the formats seen so far rather than against one of them:
 //
-// Metadata (title, slug, description, primary keyword) comes from each
-// bundle's SEO-metadata.csv, not from the HTML comment, so the CSV stays the
-// source of truth for SEO fields. Column names are normalised, because the
-// drops disagree on casing ("Meta description" vs "meta_description").
+//  - Metadata comes from each bundle's SEO-metadata.csv. Column names are
+//    normalised, because the drops disagree on casing and wording
+//    ("Meta description" vs "meta_description", "Rendered word count" vs
+//    "word_count"). A bundle whose CSV carries no description falls back to the
+//    HTML's own <meta name="description">, then to the overrides file.
+//  - The HTML file is matched by filename suffix (NN-<slug>.html), not by the
+//    Slug: line in a comment header, because only the first drop has one.
+//  - The body is unwrapped: a leading metadata comment, a full
+//    <!doctype html> document, and an <article> wrapper are all stripped, and
+//    so is the body's own <h1>. InfoGuidePage renders the title itself, so a
+//    body h1 would put two on the page.
+//  - Internal links are rewritten from every form the drops use
+//    (/slug/, https://electroguides.com/slug/, .../guide/slug,
+//    .../categories/slug) to this site's /guide/<slug>. A link whose target
+//    this site does not serve is UNWRAPPED to plain text rather than left
+//    pointing at a 404 on our own domain.
+//  - Pexels and Unsplash <img> tags are repointed at local copies under
+//    public/images/info, so no page hotlinks a third-party CDN. An image with
+//    no local copy has its whole <figure> dropped.
+//  - readTime is derived from the rendered word count.
 //
-// scripts/info-guide-overrides.json carries what the drop cannot: a short
-// metaTitle per slug (CLAUDE.md's title + 12 <= 60 budget), the real category,
-// shortened slugs for drops that slugified the whole H1, and the alias map for
-// cross-links written against slug forms this site does not serve.
+// scripts/info-guide-overrides.json carries what the drops cannot: a short
+// metaTitle per slug (CLAUDE.md's title + 12 <= 60 budget), the category for
+// bundles whose CSV omits it, descriptions for bundles whose CSV omits those,
+// shortened slugs, and the alias map for cross-links written against slug
+// forms this site does not serve.
 
 import { readFileSync, writeFileSync, readdirSync, existsSync } from "fs";
-import { resolve, join, dirname } from "path";
+import { resolve, join, dirname, basename } from "path";
 import { fileURLToPath } from "url";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
@@ -36,11 +45,34 @@ const LAST_UPDATED = new Date().toISOString().slice(0, 10);
 const OVERRIDES = JSON.parse(readFileSync(resolve(__dirname, "info-guide-overrides.json"), "utf-8"));
 const GUIDE_OVERRIDES = OVERRIDES.guides ?? {};
 const LINK_ALIASES = OVERRIDES.linkAliases ?? {};
+/** slug -> the sibling that argues the same topic from another angle. */
+const CROSS_LINKS = new Map();
+for (const [a, b] of OVERRIDES.crossLinkPairs ?? []) {
+  CROSS_LINKS.set(a, [...(CROSS_LINKS.get(a) ?? []), b]);
+  CROSS_LINKS.set(b, [...(CROSS_LINKS.get(b) ?? []), a]);
+}
+
+/** Category display names as the drops spell them -> this site's slugs. */
+const CATEGORY_SLUGS = {
+  "audio & video": "audio-video",
+  "computers & laptops": "computers-laptops",
+  "networking & storage": "networking-storage",
+  "smart home": "smart-home",
+  "home appliances": "home-appliances",
+  "kitchen electronics": "kitchen-electronics",
+};
 
 /** Slugs data/guides.ts already serves, so cross-links to them can resolve. */
 const PUBLISHED_SLUGS = new Set(
   [...readFileSync(resolve(ROOT, "data/guides.ts"), "utf-8").matchAll(/slug: "([a-z0-9-]+)"/g)].map((m) => m[1])
 );
+/** Category listing pages live at /guide/<category-slug> as well as /categories/<slug>. */
+const CATEGORY_PAGES = new Set(Object.values(CATEGORY_SLUGS));
+/** Routes outside /guide/ that the drops link to and this site really serves. */
+const STATIC_PATHS = new Set([
+  "/guide/all", "/guide", "/how-we-review", "/about-us", "/contact",
+  "/affiliate-disclosure", "/privacy-policy", "/terms-of-use", "/categories",
+]);
 
 /** Trims a meta description into the 120..160 band at a clause boundary. */
 function trimDescription(text, slug) {
@@ -51,7 +83,7 @@ function trimDescription(text, slug) {
     const i = cut.lastIndexOf(sep);
     if (i >= 120) {
       d = cut.slice(0, i).replace(/[,;:]$/, "");
-      return sep === ". " ? `${d}.` : `${d}.`;
+      return `${d}.`;
     }
   }
   console.error(`! ${slug}: could not trim the description cleanly`);
@@ -64,7 +96,7 @@ if (dirs.length === 0) {
   process.exit(1);
 }
 
-// ── Minimal CSV reader (quoted fields, embedded commas and newlines) ─────────
+// -- Minimal CSV reader (quoted fields, embedded commas and newlines) --------
 function parseCsv(text) {
   const rows = [];
   let row = [], field = "", inQuotes = false;
@@ -92,16 +124,25 @@ function parseCsv(text) {
     );
 }
 
-// ── Image map: pexels CDN url -> local webp ──────────────────────────────────
+// -- Image map: a CDN url -> the local copy, by photo id --------------------
 function localImage(src) {
-  const m = src.match(/photos\/(\d+)\//);
-  if (!m) return null;
-  const path = `/images/info/pexels-${m[1]}.webp`;
-  return existsSync(join(ROOT, "public", path)) ? path : null;
+  // The host decides the prefix. Deriving it from the id's shape instead was a
+  // bug: an Unsplash id is often all digits, so every Unsplash figure went
+  // looking for a pexels- file and was dropped.
+  const pexels = src.match(/images\.pexels\.com\/photos\/(\d+)\//)?.[1];
+  const unsplash = src.match(/images\.unsplash\.com\/photo-([a-z0-9]+)/)?.[1];
+  const stem = pexels ? `pexels-${pexels}` : unsplash ? `unsplash-${unsplash}` : null;
+  if (!stem) return null;
+  for (const ext of ["webp", "jpg"]) {
+    const path = `/images/info/${stem}.${ext}`;
+    if (existsSync(join(ROOT, "public", path))) return path;
+  }
+  return null;
 }
 
 const ALL_SLUGS = new Set();
 const articles = [];
+const problems = [];
 
 for (const dir of dirs) {
   const base = resolve(process.cwd(), dir);
@@ -113,24 +154,32 @@ for (const dir of dirs) {
     if (!csvSlug) continue;
     const ov = GUIDE_OVERRIDES[csvSlug] ?? {};
     const slug = ov.renameSlug ?? csvSlug;
-    // Match the HTML file by the Slug: line in its comment header.
-    const file = files.find((f) =>
-      new RegExp(`^Slug:\\s*${csvSlug}\\s*$`, "m").test(readFileSync(join(base, f), "utf-8"))
-    );
-    if (!file) { console.error(`✗ ${slug}: no HTML file carries this slug, skipping`); continue; }
-    if (ALL_SLUGS.has(slug)) { console.error(`✗ ${slug}: duplicate slug, skipping`); continue; }
+    const file = files.find((f) => basename(f, ".html").endsWith(`-${csvSlug}`) || basename(f, ".html") === csvSlug);
+    if (!file) { problems.push(`${slug}: no HTML file in ${dir} carries this slug`); continue; }
+    if (ALL_SLUGS.has(slug)) { problems.push(`${slug}: duplicate slug across bundles, skipped`); continue; }
+    const raw = readFileSync(join(base, file), "utf-8");
+
+    const title = (row.title ?? "").trim() || raw.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]?.trim() || "";
+    if (!title) { problems.push(`${slug}: no title in the CSV and no h1 in the HTML`); continue; }
+
+    const csvDesc = (row.meta_description ?? "").trim();
+    const htmlDesc = raw.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim() ?? "";
+    const description = csvDesc || htmlDesc || (ov.metaDescription ?? "").trim();
+    if (!description) { problems.push(`${slug}: no meta description in the CSV, the HTML or the overrides`); continue; }
+    if (description.length < 120) problems.push(`${slug}: description is ${description.length} chars, under the 120 floor`);
+
+    const csvCat = (row.category ?? "").trim().toLowerCase();
+    const categorySlug = ov.categorySlug ?? CATEGORY_SLUGS[csvCat] ?? "";
+    if (!categorySlug) { problems.push(`${slug}: no category in the CSV and none in the overrides`); continue; }
+
+    const metaTitle = (ov.metaTitle ?? "").trim() || title;
+    if (metaTitle.length + 12 > 60) problems.push(`${slug}: metaTitle is ${metaTitle.length} chars, over the 48-char budget`);
+
     ALL_SLUGS.add(slug);
-    const title = row.title.trim();
-    if (!ov.metaTitle) console.error(`! ${slug}: no metaTitle override, the full H1 (${title.length} chars) will blow the SEO budget`);
     articles.push({
-      slug,
-      csvSlug,
-      file: join(base, file),
-      title,
-      metaTitle: ov.metaTitle ?? title,
-      categorySlug: ov.categorySlug ?? "audio-video",
+      slug, csvSlug, bundle: dir, file: join(base, file), raw,
+      title, metaTitle, categorySlug, description: trimDescription(description, slug),
       mainKeyword: (row.primary_keyword ?? "").trim().toLowerCase() || slug.replace(/-/g, " "),
-      description: trimDescription(row.meta_description.trim(), slug),
     });
   }
 }
@@ -139,64 +188,96 @@ const RENAMES = new Map(
   articles.filter((a) => a.csvSlug !== a.slug).map((a) => [a.csvSlug, a.slug])
 );
 
-let missingImages = 0;
-const deadLinks = [];
+let droppedFigures = 0;
+let unwrapped = 0;
+const deadLinks = new Map();
 
 for (const a of articles) {
-  let html = readFileSync(a.file, "utf-8");
+  let html = a.raw;
 
-  // 1. drop the leading metadata comment
+  // 1. drop a leading metadata comment, then unwrap a full HTML document
   html = html.replace(/^\s*<!--[\s\S]*?-->\s*/, "");
+  html = html.replace(/^[\s\S]*?<body[^>]*>/i, "");
+  html = html.replace(/<\/body>[\s\S]*$/i, "");
+  html = html.replace(/^\s*<article[^>]*>/i, "").replace(/<\/article>\s*$/i, "");
 
-  // 2. internal links -> /guide/<slug>, both the root-relative form the older
-  //    drops used and the absolute electroguides.com form these ones use.
+  // 2. the body's own h1: InfoGuidePage renders the title, so this is a second one
+  html = html.replace(/\s*<h1[^>]*>[\s\S]*?<\/h1>\s*/i, "\n");
+
+  // 3. internal links -> /guide/<slug>, from every form the drops use
   const resolveSlug = (s) => {
     const target = RENAMES.get(s) ?? LINK_ALIASES[s] ?? s;
-    return ALL_SLUGS.has(target) || PUBLISHED_SLUGS.has(target) ? target : null;
+    return ALL_SLUGS.has(target) || PUBLISHED_SLUGS.has(target) || CATEGORY_PAGES.has(target) ? target : null;
   };
-  html = html.replace(/href="\/([a-z0-9-]+)\/?"/g, (full, s) => {
-    const t = resolveSlug(s);
-    return t ? `href="/guide/${t}"` : full;
-  });
-  html = html.replace(/href="https?:\/\/(?:www\.)?electroguides\.com\/([a-z0-9-]+)\/?"/g, (full, s) => {
-    const t = resolveSlug(s);
-    if (!t) { deadLinks.push(`${a.slug} -> /${s}/`); return full; }
-    return `href="/guide/${t}"`;
-  });
+  const SITE = "https?:\\/\\/(?:www\\.)?electroguides\\.com";
+  const rewrite = (pattern, prefix) => {
+    html = html.replace(new RegExp(pattern, "g"), (full, s) => {
+      if (STATIC_PATHS.has(`${prefix}/${s}`)) return `href="${prefix}/${s}"`;
+      const t = resolveSlug(s);
+      if (t) return `href="/guide/${t}"`;
+      deadLinks.set(`${prefix}/${s}`, (deadLinks.get(`${prefix}/${s}`) ?? 0) + 1);
+      return `href="DEAD:${s}"`;
+    });
+  };
+  // A category link keeps its own route rather than being folded into /guide/.
+  html = html.replace(new RegExp(`href="${SITE}\\/categories\\/([a-z0-9-]+)\\/?"`, "g"), (full, s) =>
+    CATEGORY_PAGES.has(s) ? `href="/categories/${s}"` : full
+  );
+  rewrite(`href="${SITE}\\/guide\\/([a-z0-9-]+)\\/?"`, "/guide");
+  rewrite(`href="${SITE}\\/([a-z0-9-]+)\\/?"`, "");
+  rewrite(`href="\\/([a-z0-9-]+)\\/?"`, "");
 
-  // 3. images: repoint at the local webp copy
-  html = html.replace(/src="(https:\/\/images\.pexels\.com\/[^"]+)"/g, (full, url) => {
+  // 4. a link this site cannot serve becomes plain text, never a 404 on our domain
+  html = html.replace(/<a href="DEAD:[a-z0-9-]+"[^>]*>([\s\S]*?)<\/a>/g, (full, text) => {
+    unwrapped++;
+    return text;
+  });
+  // ... and a list item that was nothing but that link goes entirely
+  html = html.replace(/<li>\s*<\/li>\s*/g, "");
+
+  // 5. images: repoint at the local copy, or drop the figure
+  html = html.replace(/<figure>[\s\S]*?<\/figure>/g, (fig) => {
+    const src = fig.match(/src="(https?:\/\/[^"]+)"/)?.[1];
+    if (!src) return fig;
+    const local = localImage(src);
+    if (!local) { droppedFigures++; return ""; }
+    return fig.replace(src, local);
+  });
+  html = html.replace(/src="(https?:\/\/(?:images\.pexels\.com|images\.unsplash\.com)[^"]+)"/g, (full, url) => {
     const local = localImage(url);
-    if (!local) { missingImages++; return full; }
-    return `src="${local}"`;
+    return local ? `src="${local}"` : full;
   });
 
-  // 4. external links open in a new tab
+  // 6. external links open in a new tab
   html = html.replace(/<a href="(https?:\/\/[^"]+)"(?![^>]*target=)/g,
     '<a href="$1" target="_blank" rel="noopener noreferrer"');
 
-  // 5. read time from the rendered word count
+  html = html.replace(/\n{3,}/g, "\n\n").trim();
+
+  // 7. read time from the rendered word count
   const words = html.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
   const readTime = `${Math.max(1, Math.round(words / 225))} min`;
 
-  // hero: the article's first image
   const hero = html.match(/src="(\/images\/info\/[^"]+)"/)?.[1] ?? "";
 
-  // related: up to 4 other articles this one links to, else the next ones in order
-  // Only slugs from this import can fill relatedGuides, because that is where
-  // the titles come from. Cross-links to already-published guides stay inline
-  // in the body; counting them here would silently empty the related list.
-  const linked = [...new Set([...html.matchAll(/href="\/guide\/([a-z0-9-]+)"/g)].map((m) => m[1]))]
+  // related: up to 4 other articles this one links to, else same-category siblings
+  // A near-duplicate sibling goes first: two pages on the same topic should
+  // hand the reader the other angle rather than quietly compete for it.
+  const forced = (CROSS_LINKS.get(a.slug) ?? []).filter((s) => articles.some((x) => x.slug === s));
+  const linked = [...new Set([...forced, ...[...html.matchAll(/href="\/guide\/([a-z0-9-]+)"/g)].map((m) => m[1])])]
     .filter((s) => s !== a.slug && articles.some((x) => x.slug === s));
-  const fallback = articles.map((x) => x.slug).filter((s) => s !== a.slug && !linked.includes(s));
-  const related = [...linked, ...fallback].slice(0, 4)
+  const sameCat = articles.filter((x) => x.slug !== a.slug && x.categorySlug === a.categorySlug).map((x) => x.slug);
+  const fallback = [...sameCat, ...articles.map((x) => x.slug)].filter((s) => s !== a.slug && !linked.includes(s));
+  const related = [...new Set([...linked, ...fallback])].slice(0, 4)
     .map((s) => articles.find((x) => x.slug === s))
     .filter(Boolean)
     .map((x) => ({ title: x.title, href: `/guide/${x.slug}` }));
 
   const j = JSON.stringify;
-  const out = `// Imported from the informational-guide bundle by
-// scripts/import-info-guides.mjs. The article body is pre-sanitised HTML.
+  const out = `// Imported from the informational-guide bundle
+// ${a.bundle}
+// by scripts/import-info-guides.mjs. The article body is pre-sanitised HTML;
+// edit the bundle and re-run the importer rather than this file.
 export const kind = "info" as const;
 export const guideSlug = ${j(a.slug)};
 export const guideTitle = ${j(a.title)};
@@ -212,12 +293,14 @@ export const relatedGuides: { title: string; href: string }[] = ${j(related, nul
 export const html = ${j(html)};
 `;
   writeFileSync(join(ROOT, "data", "guides", `${a.slug}.ts`), out, "utf-8");
-  console.log(`✓ ${a.slug.padEnd(42)} ${String(words).padStart(5)} words, ${readTime}`);
+  console.log(`+ ${a.slug.padEnd(58)} ${String(words).padStart(5)} words, ${readTime}, ${a.categorySlug}`);
 }
 
 console.log(`\nWrote ${articles.length} info guides.`);
-if (deadLinks.length) {
-  console.error(`! ${deadLinks.length} cross-link(s) point at a slug this site does not serve:`);
-  for (const d of deadLinks) console.error(`    ${d}`);
+if (unwrapped) console.log(`  ${unwrapped} cross-link(s) unwrapped to plain text (target not served here):`);
+for (const [s, n] of [...deadLinks.entries()].sort((x, y) => y[1] - x[1])) console.log(`    ${String(n).padStart(3)}x  ${s}`);
+if (droppedFigures) console.log(`  ${droppedFigures} figure(s) dropped, no local image copy`);
+if (problems.length) {
+  console.error(`\n! ${problems.length} problem(s):`);
+  for (const p of problems) console.error(`    ${p}`);
 }
-if (missingImages) console.error(`! ${missingImages} image(s) still point at the Pexels CDN, no local copy found`);

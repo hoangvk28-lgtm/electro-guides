@@ -1,0 +1,38 @@
+ElectroGuides Batch 6 - MANUAL RESEARCHED REWRITE - FINAL
+
+This package supersedes the earlier Batch 6 ZIP.
+
+Editorial approach
+- Re-opened and audited the earlier 30-article batch.
+- Removed the repeated framework that appeared across all articles.
+- Rewrote all 30 articles as topic-specific guides.
+- Added calculations, configuration examples, failure modes, troubleshooting, and ownership implications where they genuinely support the search intent.
+- Did NOT force every article to 3,000 words. The earlier attempt showed that doing so created filler/template overlap. This version prioritizes editorial density and distinct intent.
+
+Research
+Primary/technical references include sources from Shure, Audio-Technica, Yamaha, Dolby, Razer, Wooting, LG, USB-IF, Microsoft, Intel, Cisco, Synology, Seagate, Kingston, OpenWrt, Cloudflare, Aqara, ecobee, Schlage, Philips Hue, EPA, DOE, ECOVACS, and RTINGS where relevant.
+
+Final QA
+- Articles: 30
+- Total rendered words: 46,743
+- Minimum article length: 1,349
+- Median article length: 1,518
+- Maximum article length: 2,214
+- Exact duplicate paragraphs across the batch: 0
+- Exact duplicate long sentences across the batch: 0
+- Highest pairwise 8-word Jaccard overlap: 0.2963%
+- 8-word phrases appearing in 5 or more articles: 0
+- Em dash count: 0
+
+Internal linking
+Only confirmed ElectroGuides category hub URLs are included in the internal-link map. Individual live-guide URLs were not invented because they could not be reliably crawled/verified in this environment.
+
+Files
+- 30 HTML articles
+- 30 TXT article copies
+- SEO-metadata.csv
+- Content-summary.csv
+- Internal-link-map.csv
+- External-reference-map.csv
+- QA-report.json
+- READ-ME.txt

@@ -1,0 +1,124 @@
+
+<article>
+<h1>Power over Ethernet Explained: 802.3af, 802.3at, 802.3bt, PoE Budgets, Cable Loss, and Device Classes</h1>
+<p>Power over Ethernet allows one twisted-pair cable to carry both network data and DC power. It simplifies cameras, access points, phones, sensors, and other network devices because the power supply can be centralized at the switch. The important specifications are the PoE standard, power available at the switch port, power available at the powered device, and the total switch power budget.</p>
+
+<h2>PSE and PD</h2>
+<p>The device supplying power is called the Power Sourcing Equipment, or PSE. A PoE switch or injector is a PSE. The endpoint consuming power is the Powered Device, or PD.</p>
+<p>Standards-based PoE performs detection and classification before normal operating power is applied. This lets a PoE switch share a port safely with an ordinary non-PoE Ethernet device.</p>
+
+<h2>802.3af PoE</h2>
+<p>IEEE 802.3af is commonly called PoE or Type 1. Cisco documents a maximum PSE power of 15.4 W, with less power available at the PD after cable losses.</p>
+<p>This class is suitable for many basic IP phones, simple cameras, access-control devices, and low-power sensors.</p>
+
+<h2>802.3at PoE+</h2>
+<p>IEEE 802.3at, or PoE+, raises source power to 30 W. Cisco lists about 25.5 W maximum available at the powered device under the standard loss assumptions.</p>
+<p>PoE+ supports higher-performance access points, PTZ cameras, video phones, and other devices that exceed the original 802.3af envelope.</p>
+
+<h2>802.3bt PoE++</h2>
+<p>IEEE 802.3bt expands power delivery by using all four wire pairs. Cisco documents Type 3 up to 60 W at the PSE and Type 4 up to 90 W, with approximately 51 W and 71 W respectively available at the PD under standard maximum-loss conditions.</p>
+<p>This enables multi-radio access points, large PTZ cameras, displays, thin clients, lighting, and other higher-power network endpoints.</p>
+
+<h2>PSE power is not PD power</h2>
+<table>
+<thead><tr><th>Standard</th><th>Common name</th><th>Max at PSE</th><th>Approx. max at PD</th></tr></thead>
+<tbody>
+<tr><td>802.3af</td><td>PoE</td><td>15.4 W</td><td>12.95 W</td></tr>
+<tr><td>802.3at</td><td>PoE+</td><td>30 W</td><td>25.5 W</td></tr>
+<tr><td>802.3bt Type 3</td><td>PoE++</td><td>60 W</td><td>51 W</td></tr>
+<tr><td>802.3bt Type 4</td><td>4PPoE</td><td>90 W</td><td>about 71 W</td></tr>
+</tbody>
+</table>
+<p>The difference is not missing power inside the switch. It accounts for allowed cable loss between source and endpoint.</p>
+
+<h2>Total switch power budget</h2>
+<p>A PoE switch can advertise many high-power ports while sharing one finite power supply. A 16-port switch may support PoE+ on every port electrically but have only a 120 W PoE budget.</p>
+<p>If eight cameras each require 12 W and two access points each require 25 W, the planned load is 146 W. A 120 W switch cannot support that worst-case demand even though every individual device fits within PoE+.</p>
+
+<h2>Power classes</h2>
+<p>PoE classification communicates the power class of the PD so the switch can reserve capacity appropriately. More advanced negotiation can refine the allocated power through protocols such as LLDP on supported network equipment.</p>
+<p>Do not assume every PD continuously draws the maximum class value. Classification is partly a power-management envelope.</p>
+
+<h2>Cable resistance and voltage drop</h2>
+<p>Copper conductors have resistance. As current increases, cable voltage drop and heating increase. Longer cable, smaller conductors, higher ambient temperature, and large cable bundles increase the importance of thermal design.</p>
+<p>This is one reason solid-copper standards-compliant cabling matters for PoE. Copper-clad aluminum is a poor substitute for permanent powered Ethernet.</p>
+
+<h2>PoE and data speed are separate</h2>
+<p>PoE does not automatically make an Ethernet link faster or slower. A camera can use 100 Mbps data while receiving PoE+. A Wi-Fi 7 access point may need multigigabit Ethernet plus high-power 802.3bt.</p>
+<p>Plan both the data requirement and the power requirement for each endpoint.</p>
+
+<h2>Passive PoE is different</h2>
+<p>Some low-cost networking equipment uses passive PoE that applies a fixed voltage without IEEE detection. It should not be treated as interchangeable with 802.3af/at/bt.</p>
+<p>Connecting an incompatible passive injector can damage equipment. Match voltage, pinout, and vendor guidance exactly when passive PoE is involved.</p>
+
+<h2>PoE injectors</h2>
+<p>An injector adds power to an Ethernet link when the switch itself does not provide PoE. This is useful for one or two devices, but a rack with many injectors becomes harder to power, cool, label, and back up than one managed PoE switch.</p>
+<p>For a large camera or access-point installation, centralized switching is usually easier to maintain.</p>
+
+<h2>UPS design</h2>
+<p>One major advantage of PoE is centralized backup power. Put the PoE switch, router, and recorder on a UPS and many remote cameras or access points stay alive during a short outage without local batteries at every endpoint.</p>
+<p>Size the UPS from the switch's real AC input at the expected PoE load, not only from the switch's electronics draw with no powered devices.</p>
+
+<h2>Example power budget</h2>
+<p>Eight cameras at 12 W equal 96 W. Two access points at 25 W add 50 W. The planned PD load is 146 W. Add switch overhead and reserve. A 180-200 W PoE budget is more comfortable than a 150 W design that operates at the edge.</p>
+<p>If two cameras use IR heaters or PTZ motors that raise peak draw, include those peaks.</p>
+
+<h2>Common PoE mistakes</h2>
+<ul>
+<li>Looking only at per-port power and ignoring total switch budget.</li>
+<li>Assuming the PD receives the same maximum wattage the PSE outputs.</li>
+<li>Mixing passive PoE with standards-based PoE.</li>
+<li>Using poor-quality CCA cable for high-power PoE.</li>
+<li>Ignoring temperature and cable bundling.</li>
+<li>Forgetting to include PoE load when sizing UPS runtime.</li>
+</ul>
+
+
+<h2>Power-Budget Example</h2><p>Eight 12 W cameras consume 96 W and two 25 W access points add 50 W, for 146 W of PD demand before reserve. A 120 W PoE budget is insufficient even when every port individually supports PoE+.</p>
+
+<h2>PoE startup can exceed steady draw</h2>
+<p>PTZ motors, heaters, IR illuminators, radios, and boot processes can create a startup demand different from the device's quiet steady-state draw. A switch operating at 98 percent of its PoE budget can therefore behave unpredictably during simultaneous reboot after a power outage.</p>
+<p>Leave reserve instead of designing exactly to the arithmetic sum of typical wattage.</p>
+
+<h2>PoE and redundant power supplies</h2>
+<p>Some enterprise switches use redundant PSUs, but losing one supply can reduce the available PoE budget even while the switch itself keeps running. Review the power-budget behavior in the failure mode, not only with both supplies present.</p>
+<p>For critical cameras or access points, this can determine which ports remain powered after a PSU fault.</p>
+
+<h2>LLDP power negotiation</h2>
+<p>Compatible switches and powered devices can use LLDP to communicate detailed power needs beyond the initial hardware classification. This allows more efficient budget allocation on managed networks.</p>
+<p>When a high-power access point boots in a restricted mode, check whether the switch delivered the negotiated power class and whether LLDP power information is enabled.</p>
+
+
+<h2>PoE on multigigabit access points</h2>
+<p>A Wi-Fi 6E or Wi-Fi 7 access point can combine a 2.5/5/10GbE data link with PoE+ or 802.3bt power. Both requirements must be met. A gigabit PoE injector can power the AP while silently capping wired backhaul at 1GbE.</p>
+<p>When upgrading wireless infrastructure, check injector or switch data rate as well as wattage.</p>
+
+<h2>Midspan injectors and troubleshooting</h2>
+<p>If one device fails to power, temporarily connect it with a short known-good cable directly to the PSE. This separates cable loss from switch negotiation. An injector can also be used as a diagnostic tool when the switch's PoE port is suspect.</p>
+<p>Keep standards and voltage matched; do not substitute passive injectors during this test.</p>
+
+
+<h2>PoE fault reporting</h2>
+<p>Managed switches can report denied power, overcurrent, class mismatch, and total budget exhaustion. These logs are valuable when a camera repeatedly reboots or an AP starts in reduced-power mode.</p>
+<p>Check the switch event log before replacing the endpoint. A power-allocation failure can look exactly like a defective device.</p>
+
+<h2>Temperature derating</h2>
+<p>Some switches reduce available PoE capacity at high ambient temperature because the internal power supply and cabling generate more heat. Industrial and fanless models often publish temperature-dependent limits.</p>
+<p>A switch mounted in a sealed attic or cabinet should be sized for the hottest operating condition, not a cool-room bench test.</p>
+
+
+<h2>PoE port priority during power shortage</h2>
+<p>Managed switches can assign priority to PoE ports. If the total budget becomes insufficient, the switch can keep critical access points or security cameras powered while shedding lower-priority devices.</p>
+<p>For surveillance or voice networks, configure priorities before a PSU fault or overload occurs; default behavior may not preserve the devices you consider most important.</p>
+
+
+<h2>PoE budget during UPS operation</h2>
+<p>When a PoE switch is connected to a UPS, runtime depends heavily on powered-device load. A switch drawing 25 W by itself can exceed 150 W once cameras and access points are active. Measure or estimate the complete AC input under normal PoE load before choosing battery capacity.</p>
+<p>If outage runtime is important, lower-priority PoE ports can sometimes be disabled automatically or manually so critical cameras, phones, or access points remain online longer.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.cisco.com/c/en/us/td/docs/switches/lan/c9000/infra/poe/poe-configuration-guide/g-poe/c-poe.html" rel="nofollow noopener">Cisco PoE Configuration Guide</a></li>
+<li><a href="https://www.cisco.com/c/en/us/products/collateral/networking/industrial-switches/poe-ind-data-control-single-cable-so.html" rel="nofollow noopener">Cisco: PoE power at PSE and PD</a></li>
+</ul>
+</article>

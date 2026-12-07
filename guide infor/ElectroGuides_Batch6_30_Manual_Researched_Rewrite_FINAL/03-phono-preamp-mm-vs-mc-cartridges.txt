@@ -1,0 +1,106 @@
+
+<article>
+<h1>Phono Preamp Explained: Moving Magnet vs Moving Coil, Gain, Loading, RIAA EQ, and Cartridge Matching</h1>
+<p>A phono preamp has two jobs that a normal line input does not: it adds a large amount of gain to a tiny cartridge signal and applies RIAA playback equalization. That is why a turntable plugged directly into an AUX or CD input sounds extremely quiet and thin. The cartridge is not producing normal line level, and the tonal balance has not been restored.</p>
+<p>Matching a phono stage is mostly an electrical problem. Start with cartridge type and output voltage, then choose gain and input loading. After that, evaluate noise, overload headroom, grounding, and convenience features.</p>
+
+<h2>Why phono level is so small</h2>
+<p>A typical moving-magnet cartridge may output around 4 to 6 mV under the manufacturer's reference conditions. A low-output moving-coil cartridge may be below 0.5 mV. A modern DAC, streamer, or CD player can output around 2 V line level. The phono stage therefore needs tens of decibels of gain before the signal reaches the rest of the amplifier.</p>
+<p>The exact output rating depends on groove velocity and test frequency, so cartridge numbers are comparison points rather than constant voltage. Music peaks can be much larger than the nominal output, which is why overload margin matters.</p>
+
+<h2>RIAA equalization</h2>
+<p>Vinyl records are not cut with flat frequency response. During mastering, bass is reduced and treble is boosted according to the standardized RIAA curve. This helps control groove size and improves the signal-to-noise behavior of the medium.</p>
+<p>The phono preamp applies the inverse curve on playback: bass is restored and treble is reduced. A normal line input does not do this. If a turntable without a built-in phono stage is connected to AUX, the result is both too quiet and tonally wrong.</p>
+
+<h2>Moving magnet cartridges</h2>
+<p>In a moving-magnet design, the magnet moves with the stylus while the coils remain fixed. MM cartridges usually have higher output than low-output MC designs, and common phono inputs are designed around their impedance and capacitance needs.</p>
+<p>Audio-Technica's cartridge glossary notes that an MM input is specifically designed to handle the signal and appropriate input impedance of moving-magnet cartridges. A typical MM stage might provide around 35 to 45 dB of gain and an input resistance around 47 kΩ, though the cartridge manufacturer's recommendations are the authority.</p>
+
+<h2>Moving coil cartridges</h2>
+<p>A moving-coil cartridge attaches tiny coils to the moving stylus assembly. Low-output MC designs can have very small output voltage and much lower source impedance than MM cartridges. They therefore need more gain and different loading.</p>
+<p>Some phono stages provide selectable MM and MC modes. Others use a separate step-up transformer or head amplifier ahead of an MM stage. High-output MC cartridges are a separate category and may work into an MM input, so the words "moving coil" alone do not tell you which gain setting to use.</p>
+
+<h2>Gain: converting tiny voltage to usable line level</h2>
+<p>Voltage gain in decibels is calculated as 20 log10(Vout/Vin). A 5 mV MM cartridge amplified by 40 dB receives 100 times voltage gain, producing roughly 0.5 V at the reference level. A 0.4 mV MC cartridge with the same 40 dB gain would reach only about 40 mV, which is why low-output MC stages often provide 55 to 65 dB or more.</p>
+<p>More gain is not automatically better. Excessive gain can reduce headroom and overload the phono stage or the next line input during loud groove peaks. Insufficient gain forces the listener to turn the main amplifier much higher, which can make system noise more noticeable.</p>
+
+<h2>Gain example</h2>
+<table>
+<thead><tr><th>Cartridge output</th><th>Phono gain</th><th>Voltage multiplier</th><th>Approx. output at reference level</th></tr></thead>
+<tbody>
+<tr><td>5 mV</td><td>40 dB</td><td>100x</td><td>0.5 V</td></tr>
+<tr><td>5 mV</td><td>46 dB</td><td>about 200x</td><td>about 1.0 V</td></tr>
+<tr><td>0.4 mV</td><td>60 dB</td><td>1000x</td><td>0.4 V</td></tr>
+<tr><td>0.4 mV</td><td>66 dB</td><td>about 2000x</td><td>about 0.8 V</td></tr>
+</tbody>
+</table>
+<p>These are simplified reference calculations. Real music output varies, and the phono stage needs extra headroom above the nominal level.</p>
+
+<h2>Input resistance and cartridge loading</h2>
+<p>Moving-magnet cartridges are commonly specified for a high input resistance such as 47 kΩ. Low-output moving-coil cartridges often use much lower load values, and manufacturers may give a recommended range rather than one exact number.</p>
+<p>Loading can affect damping, output level, and high-frequency response. With MC cartridges, changing the resistive load can subtly alter tonal balance and behavior. Start with the cartridge maker's recommendation, then experiment only if the phono stage provides supported settings.</p>
+
+<h2>Capacitance matters especially for MM</h2>
+<p>Moving-magnet cartridges have substantial inductance. That inductance interacts with the capacitance of the tonearm cable, interconnect, and phono input to create an electrical resonance. Too much capacitance can shift or exaggerate high-frequency behavior.</p>
+<p>When a cartridge specifies a recommended capacitive load, include the cable as part of the total. A phono stage with 100 pF input capacitance connected through a 150 pF cable already presents roughly 250 pF before smaller stray effects are considered.</p>
+
+<h2>Noise and hum</h2>
+<p>Phono gain is high, so small amounts of electrical noise become obvious. Low-output MC stages are especially demanding because they amplify microvolt-level signals. Good circuit design, shielding, grounding, and cable routing matter more here than in many line-level components.</p>
+<p>A 50 or 60 Hz hum often points toward grounding or magnetic coupling rather than cartridge noise. Keep phono cables away from power transformers and AC adapters. Connect the turntable ground wire to the phono stage ground terminal when the turntable design requires it.</p>
+
+<h2>Ground loops and turntable grounding</h2>
+<p>Some turntables use a separate ground conductor between the tonearm/chassis and phono stage. If it is disconnected, hum may rise dramatically. If multiple ground paths are created through unusual equipment combinations, a loop can also occur.</p>
+<p>Troubleshoot hum methodically. Disconnect optional devices, use the shortest normal signal path, verify the cartridge leads, connect the intended ground wire, and move power supplies away from the low-level phono cable. Do not defeat protective mains earth to cure audio hum.</p>
+
+<h2>Overload margin</h2>
+<p>A cartridge rated at 5 mV can produce much larger transient output on loud records. A phono stage that provides enough average gain but clips on peaks will sound hard, compressed, or distorted. Good overload margin is therefore part of phono-stage quality.</p>
+<p>When comparing specifications, look for maximum input level at the selected gain or overload margin stated relative to the nominal cartridge signal. High gain settings usually reduce the maximum input voltage the stage can accept before clipping.</p>
+
+<h2>Built-in versus external phono stages</h2>
+<p>A turntable, integrated amplifier, receiver, or powered speaker may already include a phono stage. That can be perfectly adequate for a common MM cartridge. An external stage becomes useful when you need MC support, adjustable gain/loading, lower noise, better overload margin, or a specific system layout.</p>
+<p>Do not automatically bypass a built-in stage because an external box looks more serious. Level-match the comparison and listen for noise, tonal balance, overload behavior, and channel consistency. A different output level can create a false preference.</p>
+
+<h2>How to match a cartridge step by step</h2>
+<ol>
+<li>Identify the exact cartridge model and whether it is MM, high-output MC, or low-output MC.</li>
+<li>Find its nominal output voltage and recommended load resistance.</li>
+<li>For MM, check recommended capacitance and estimate cable plus phono-input capacitance.</li>
+<li>Select a gain that brings nominal output into a healthy line-level range without sacrificing peak headroom.</li>
+<li>Verify that the phono stage is quiet at the listening volume you actually use.</li>
+<li>Check grounding and cable placement before blaming the stage for hum.</li>
+</ol>
+
+<h2>Common troubleshooting cases</h2>
+<h3>Very quiet and thin sound</h3>
+<p>The turntable may be feeding a normal line input with no phono equalization. Confirm whether the turntable has a built-in preamp and whether its PHONO/LINE switch is set correctly.</p>
+<h3>Extremely loud or distorted sound</h3>
+<p>A turntable with its built-in preamp enabled may be feeding another phono input, causing double gain and double equalization. Use either the turntable's line output into AUX or its phono output into the phono stage, not both stages in series.</p>
+<h3>Hum that changes when touching the tonearm</h3>
+<p>Check the turntable ground connection, cartridge lead security, cable routing, and proximity to power transformers.</p>
+<h3>MC cartridge sounds weak on MM input</h3>
+<p>A low-output MC cartridge may need 20 dB or more additional gain and different input loading. Use a dedicated MC mode, head amp, or step-up transformer designed for that cartridge.</p>
+
+<h2>What to prioritize when buying</h2>
+<p>For MM users, prioritize low noise, correct 47 kΩ loading, sensible capacitance, and around 35 to 45 dB of clean gain unless the cartridge specifies otherwise. For low-output MC, look for adequate gain, adjustable resistive loading, low input noise, and strong overload margin.</p>
+<p>Convenience features such as a rumble filter, mono switch, balanced output, or multiple inputs can be useful, but they should come after correct electrical matching. The phono stage's first job is to amplify and equalize the cartridge accurately.</p>
+
+
+<h2>Gain-Matching Calculation</h2><p>A 5 mV MM cartridge with 40 dB of gain is multiplied by 100, producing roughly 0.5 V at the reference level. A 0.4 mV low-output MC cartridge at 60 dB is multiplied by 1000, producing roughly 0.4 V. Those two systems can feed a line stage at similar nominal level despite radically different cartridge output.</p>
+
+<h2>Step-up transformers for low-output moving coil</h2>
+<p>A step-up transformer can raise the tiny voltage from a low-output MC cartridge before it reaches an MM phono input. The transformer also transforms impedance, so cartridge loading depends on the transformer ratio and the MM input resistance. This is why choosing a transformer by gain alone can produce an unsuitable electrical load.</p>
+<p>For example, a 1:10 transformer multiplies voltage by roughly ten while reflecting the 47 kΩ MM input back to the cartridge at roughly 470 Ω in a simplified calculation. Cartridge manufacturer recommendations should guide the final match.</p>
+
+<h2>Subsonic rumble and warp filters</h2>
+<p>Turntables can produce very-low-frequency energy from record warps, bearing noise, footfall, and tonearm/cartridge resonance. That energy may be below audibility yet consume amplifier and woofer excursion. Some phono stages include a subsonic or rumble filter to reduce it.</p>
+<p>If woofers visibly pump on warped records, a well-designed low-frequency filter can protect headroom. Do not confuse this with a bass tone control; the filter should act mainly below the musical bass range.</p>
+
+<h2>Cartridge compliance and phono stage are separate matching problems</h2>
+<p>Electrical matching occurs between cartridge and phono input, while mechanical matching occurs between cartridge compliance and tonearm effective mass. A perfectly loaded cartridge can still have an unsuitable arm/cartridge resonance, and a mechanically excellent pairing can still sound wrong if capacitance or MC loading is far outside recommendation.</p>
+<p>Evaluate both layers when planning a cartridge upgrade rather than assuming a more expensive phono stage can fix mechanical mismatch.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://docs.audio-technica.com/eu/Cartridges_Glossary_EN.pdf" rel="nofollow noopener">Audio-Technica Cartridge Glossary</a></li>
+</ul>
+</article>
