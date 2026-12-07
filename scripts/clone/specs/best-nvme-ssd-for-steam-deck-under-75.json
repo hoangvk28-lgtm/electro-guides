@@ -1,0 +1,682 @@
+{
+  "guideSlug": "best-nvme-ssd-for-steam-deck-under-75",
+  "categorySlug": "networking-storage",
+  "lastUpdated": "2026-12-07",
+  "readTime": "15 min",
+  "mainKeyword": "nvme ssd for steam deck under 75",
+  "guideTitle": "Best NVMe SSD for Steam Deck Under $75 (2026)",
+  "metaTitle": "Best NVMe SSD for Steam Deck Under $75",
+  "metaDescription": "Six M.2 2230 NVMe SSDs for a Steam Deck under $75, where Gen 4 appears, what OEM warranties cover and what a USB enclosure does to a fast drive.",
+  "introParagraphs": [
+    "The next step up from the lowest cap brings the first Gen 4 drives in true 2230, and most of them arrive as OEM stock with a short seller term. That is a real option for a handheld, and it changes the question from how much room there is to how much a faster link is worth and who stands behind the drive. A Steam Deck uses less of a fast drive than any other machine in this price range.",
+    "The ones that print a speed also tell you something about the bus. A drive that claims 6,000 MB/s on a Gen 4 link will fall to the speed of the connector if you test it in a USB enclosure, and the maker of one pick says so. For a handheld the lesson is that the headline figure is a motherboard figure, and that terms matter more than speed once the drive is inside a sealed case.",
+    "This guide ranks six 2230 drives by generation, terms and what each prints, and it leaves the capacity-floor argument to the lower cap. The base Steam Deck guide covers the 2230 length rule. Our scores are editorial judgement and none of them is a lab result."
+  ],
+  "expertTake": "At this cap, take the Gen 4 drive that prints a speed and a three year term over an OEM pull that prints neither, and remember that a handheld cannot use most of the bandwidth. Check the length first, because 2242 drives and adapter cards crowd the results. If a drive is sold as OEM, read the seller's term, since it is not a maker's warranty.",
+  "products": [
+    {
+      "asin": "B0HJ7YPB4C",
+      "badge": "Best printed Gen 4 speed and three year term",
+      "name": "MAIWO MS870 256GB M.2 2230 NVMe SSD, PCIe 4.0 Gen 4x4, Up to 6000 MB/s",
+      "specs": [
+        "M.2 2230, PCIe Gen4x4, 256GB",
+        "6,000 MB/s read, 3,000 write burst",
+        "Single-sided, 3D NAND",
+        "3-year limited warranty"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, single-sided, M-key"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4x4, backward compatible to Gen3"
+        },
+        {
+          "label": "Capacity",
+          "value": "256GB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 6,000 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 3,000 MB/s burst"
+        },
+        {
+          "label": "Firmware",
+          "value": "S.M.A.R.T., TRIM, garbage collection, ECC"
+        },
+        {
+          "label": "Warranty",
+          "value": "3-year limited, free support"
+        }
+      ],
+      "description": "The MS870 is the only drive here that prints a Gen 4 speed, a build detail and a warranty together. MAIWO states 6,000 MB/s read, 3,000 MB/s burst write, a single-sided 2230 build with an M-key, backward compatibility down to Gen 3, and a three year limited warranty with free technical support. For a handheld that is the cleanest claim sheet at this cap.\n\nThe maker is candid about the limit that matters: those peak speeds need direct installation, and in a 10Gbps USB enclosure the drive is held to about 900 MB/s by the interface. That is a plain statement about a bus, and it tells a Deck owner that testing the drive in an enclosure before the swap will understate it. The burst write wording is also honest, since a 256GB drive's cache is small.\n\nNo NAND type beyond 3D NAND is printed, and no TBW figure appears, so the term has an unknown ceiling. Pass on it if you need more than 256GB, because it is the only size listed, and pick it first if you want the strongest written term and a Gen 4 drive that explains itself. It lists S.M.A.R.T., TRIM, garbage collection and ECC.",
+      "bestFor": "A Steam Deck owner who wants a printed Gen 4 speed and a three year term.",
+      "pros": [
+        "States 6,000 MB/s read and 3,000 MB/s burst write at 256GB",
+        "Three year limited warranty with free technical support is printed",
+        "Single-sided 2230 M-key build is stated for the handheld slot",
+        "Candid that a 10Gbps USB enclosure limits it to about 900 MB/s"
+      ],
+      "cons": [
+        "No TBW figure or NAND type beyond 3D NAND is printed for it",
+        "256GB is the only size listed, so a large library will outgrow it",
+        "The 3,000 MB/s write is a burst and no sustained figure is given"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJ7YPB4C?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41+AoZd75bL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DZ7PJBMX",
+      "badge": "Best two year term on an OEM Gen 4 256GB",
+      "name": "Oemgenuine Kioxi 256GB M.2 PCI-e NVME GEN4X4 SSD 30mm 2230 Form Factor M Key",
+      "specs": [
+        "M.2 2230, Gen4x4, 256GB",
+        "22 x 30 x 2.38 mm, M Key",
+        "Bulk packaging, drive only",
+        "2-year Oemgenuine warranty"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, 22 x 30 x 2.38 mm"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4x4 NVMe, M Key"
+        },
+        {
+          "label": "Capacity",
+          "value": "256GB"
+        },
+        {
+          "label": "Speeds",
+          "value": "Not printed"
+        },
+        {
+          "label": "Packaging",
+          "value": "Bulk, drive only"
+        },
+        {
+          "label": "Warranty",
+          "value": "2-year seller warranty"
+        }
+      ],
+      "description": "The Oemgenuine Kioxia is a Gen 4 x4 256GB drive sold in bulk packaging with a two year warranty from the seller, and the seller says almost nothing else about it. It prints the exact 22 by 30 by 2.38 millimetre size, an M key and the statement that it fits 2230 as is. No speed, NAND type, TBW or cache detail appears.\n\nA bare dimension sheet is still useful for a handheld, because it confirms the length and thickness that decide fit under the shield. The two year term is double the one year on the sibling Micron listing and shorter than the MAIWO's three. It comes from the reseller, and it is not Kioxia's own term.\n\nBulk packaging means no screws, cables or adapter, so the Deck owner supplies the screw. The drive is the right size and the right class, and it is ranked second because the term is real and the rest is unknown. Avoid it if you want a figure to judge it by, and take it if you want a Gen 4 Kioxia at 256GB with a two year cover. I would test it on the first night, with a long install of a large game, and I would keep the order record for the full two years.",
+      "bestFor": "A 256GB Deck replacement where a two year seller term is the main comfort.",
+      "pros": [
+        "Two year seller warranty is stated, longer than the Micron sibling",
+        "Prints the exact 22 x 30 x 2.38 mm size and the M key type",
+        "Gen4x4 link means a modern controller from a named maker",
+        "Same capacity as the MAIWO at a likely lower sticker cost"
+      ],
+      "cons": [
+        "No speed, NAND type, TBW or cache detail is printed anywhere",
+        "Bulk packaging includes no screws, cable or adapter at all",
+        "The warranty is the reseller's and not Kioxia's own hardware term"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0DZ7PJBMX?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41no8OnxQKL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H125X15W",
+      "badge": "Best Micron Gen 4 256GB at a one year term",
+      "name": "Oemgenuine OEM Micron 256GB M.2 PCI-e GEN4 NVME SSD 30mm 2230 Form Factor M Key Steam Deck",
+      "specs": [
+        "M.2 2230, PCIe Gen4, 256GB",
+        "22 x 30 x 2.38 mm, M Key",
+        "Names the Steam Deck",
+        "1-year Oemgenuine warranty"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, 22 x 30 x 2.38 mm"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4 NVMe, M Key"
+        },
+        {
+          "label": "Capacity",
+          "value": "256GB"
+        },
+        {
+          "label": "Speeds",
+          "value": "Not printed"
+        },
+        {
+          "label": "Packaging",
+          "value": "Bulk, drive only"
+        },
+        {
+          "label": "Warranty",
+          "value": "1-year seller warranty"
+        }
+      ],
+      "description": "The Oemgenuine Micron is the Kioxia's twin on a different NAND maker, and it names the Steam Deck in its title. It is a PCIe Gen 4 NVMe 256GB drive in true 2230 with an M key, and the seller offers a one year warranty. It prints the same 22 by 30 by 2.38 millimetre dimensions and the same absence of speeds.\n\nMicron is a good NAND name, and the text gives nothing to separate this drive from the Kioxia except the term and the brand. The shorter term, one year against two, is the reason it ranks below it. The sheet says any screws, cables or adapter are sold separately.\n\nThe Steam Deck in the title is the seller's compatibility claim, and the form factor is what supports it. I would pick the Kioxia for the longer term, and I would pick this one only if it is the cheaper of the two. Skip both if you want a printed speed, because they print none, and go to the MAIWO instead. A one year term on a handheld drive covers an early failure and little else.",
+      "bestFor": "A Deck owner who prefers Micron NAND and accepts a one year term.",
+      "pros": [
+        "Names the Steam Deck in the title and fits 2230 as is out of the bag",
+        "Prints the exact 22 x 30 x 2.38 mm size and the M key type too",
+        "PCIe Gen 4 link signals a modern controller on a named NAND brand",
+        "Same 256GB capacity as the faster picks in this guide at this cap"
+      ],
+      "cons": [
+        "One year seller warranty is the shortest written term here",
+        "No speed, TBW figure or cache detail is printed for this drive",
+        "Bulk packaging means screws and cables are sold separately"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H125X15W?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21TeEXhOauL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HKJWY5BN",
+      "badge": "Best printed Gen 3 figures with TLC from a named maker",
+      "name": "WD PC SN530 256GB NVMe SSD, M.2 2230 PCIe Gen3 x4, M-Key (OEM NEW)",
+      "specs": [
+        "M.2 2230, PCIe Gen3 x4, 256GB",
+        "2,400 MB/s read, 950 write",
+        "3D TLC NAND, NVMe 1.4",
+        "OEM new, one year seller term"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, M-Key"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen3 x4, NVMe 1.4"
+        },
+        {
+          "label": "Capacity",
+          "value": "256GB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 2,400 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 950 MB/s"
+        },
+        {
+          "label": "NAND",
+          "value": "3D TLC"
+        },
+        {
+          "label": "Supply",
+          "value": "OEM new, one year seller warranty"
+        }
+      ],
+      "description": "This is the same WD PC SN530 that sits in the cheaper cap guide under a different listing, and here it comes as OEM new, removed from brand-new systems and never used for data storage. It prints 2,400 MB/s read, 950 MB/s write, NVMe 1.4 and 3D TLC NAND, which is the best NAND statement among the 2230 picks apart from the MAIWO's 3D NAND. The one year term is from the seller.\n\nThe text calls it ideal for ultrabooks, business laptops, mini PCs and tablets, and does not name the Steam Deck, which is honest about its design. The drive is a client part built to a power budget, which suits a handheld in practice. At 950 MB/s write it is the slowest here, and installs take longer.\n\nNo TBW and no cache detail is printed. It is the pick for a buyer who wants a known maker, TLC and a figure to hold it to, and not the pick for anyone who wants Gen 4. It also gives up capacity to the 256GB ceiling. Between this and the cheaper cap's version, buy whichever lists the better term, since the drive is the same and the term is what you are really buying.",
+      "bestFor": "A Deck owner who wants TLC and printed figures from a known maker.",
+      "pros": [
+        "Names 3D TLC NAND, a better write floor than a QLC alternative",
+        "Prints 2,400 MB/s read, 950 MB/s write and NVMe 1.4 for 256GB",
+        "Client design built for ultrabooks suits a power-limited handheld",
+        "Described as new, removed from new systems and never used for data"
+      ],
+      "cons": [
+        "Only a one year seller warranty applies, not a retail maker term",
+        "950 MB/s write is the slowest write figure among the picks here",
+        "Does not name the Steam Deck, so fit rests on the 2230 length"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0HKJWY5BN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41XD8hHvddL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H1QCBS5R",
+      "badge": "Best stated low power and single-sided 128GB",
+      "name": "KINGDATA M.2 2230 SSD 128GB PCIe NVMe Gen 3.0X4 Internal Solid State Drive",
+      "specs": [
+        "M.2 2230, PCIe Gen3x4, 128GB",
+        "3D NAND, low power design",
+        "Single-sided build",
+        "Names Steam Deck and Surface"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, 30mm, single-sided"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe NVMe Gen3 x4"
+        },
+        {
+          "label": "Capacity",
+          "value": "128GB"
+        },
+        {
+          "label": "Speeds",
+          "value": "Not printed"
+        },
+        {
+          "label": "NAND",
+          "value": "3D NAND"
+        },
+        {
+          "label": "Power",
+          "value": "Low power consumption design"
+        },
+        {
+          "label": "Compatibility",
+          "value": "Steam Deck, Surface Pro 7+, 8, X, Laptop 3, 4, Go"
+        }
+      ],
+      "description": "The KINGDATA is the drive that lists the most specific compatibility: the Steam Deck and the Surface Pro 7+, 8 and X, the Surface Laptop 3 and 4, and the Surface Go. It states a 30 millimetre single-sided 2230 build, 3D NAND and a low power consumption design to extend battery life, which suits a handheld. It prints no speed figures at all.\n\nA drive with a precise device list is easier to trust for fit than a generic one, and the text adds a note to verify compatibility with M.2 2230 NVMe PCIe drives before purchase. The 128GB size is called essential space for the operating system and favourite games, and it is a cost-effective replacement or repair solution for OEM drives, which is the honest framing.\n\nNo warranty term, TBW or speed is printed, so it ranks fifth. It does not fit anyone who wants a game library, since 128GB holds a few titles, and it is a weak choice against the 256GB drives in this guide at a similar cap. As a repair drive for a Surface or a Deck with a failed original, it is a sensible part.",
+      "bestFor": "A repair drive for a Deck or Surface where fit and low power matter.",
+      "pros": [
+        "Lists the Steam Deck and several Surface models by name",
+        "States a single-sided 30mm 2230 build, which helps under the shield",
+        "Low power consumption design is stated to extend battery life",
+        "Advises verifying compatibility before purchase, which is candid"
+      ],
+      "cons": [
+        "No speed figures, warranty term or TBW are printed at all",
+        "128GB is a repair size and not a size for a game library",
+        "Half the capacity of the 256GB picks in this guide at this cap"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H1QCBS5R?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51DVjDjkPTL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H8X6LJLB",
+      "badge": "Best printed Gen 3 write speed at 128GB",
+      "name": "Dogfish M.2 2230 SSD 128GB NVMe PCIe Gen 3.0x4 Internal Solid State Drive",
+      "specs": [
+        "M.2 2230, PCIe Gen 3.0x4, 128GB",
+        "2,400 MB/s read, 1,800 write",
+        "3D NAND, TLC chips",
+        "Single-sided build"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, single-sided"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen 3.0x4 NVMe"
+        },
+        {
+          "label": "Capacity",
+          "value": "128GB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 2,400 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 1,800 MB/s"
+        },
+        {
+          "label": "NAND",
+          "value": "3D NAND, TLC chips"
+        },
+        {
+          "label": "Reliability",
+          "value": "ECC, temperature management"
+        }
+      ],
+      "description": "The Dogfish is the one pick that also appears in the lowest cap guide, and here it serves as the printed-speed option at 128GB. It states 2,400 MB/s read, 1,800 MB/s write, 3D NAND with TLC chips, ECC and a single-sided 2230 build. Among the Gen 3 drives here, its 1,800 MB/s write is the best printed.\n\nThe text also claims PS5 use for a Gen 3 drive, which fails Sony's Gen 4 requirement, and I would read it as an overreach. The other claims, low noise and heat, intelligent temperature management and reduced power, carry no figure. A 128GB drive suits a small library and a repair job.\n\nNo warranty or TBW is printed. It ranks last because the 256GB picks give twice the room and the MAIWO gives a term. Choose it only if a printed write speed at 128GB is the priority and the price is lowest. It is not a drive to build a library on.",
+      "bestFor": "A 128GB repair drive where a printed write speed is the priority.",
+      "pros": [
+        "Prints 2,400 MB/s read and 1,800 MB/s write for the 128GB size",
+        "States a single-sided 2230 build, useful under a handheld shield",
+        "Names 3D NAND with TLC chips and ECC error correction as well",
+        "Lists intelligent temperature management and low power claims"
+      ],
+      "cons": [
+        "128GB gives half the room of the 256GB picks in this guide",
+        "Claims PS5 use, which a Gen 3 drive cannot meet under Sony's rules",
+        "No warranty term or TBW figure is printed for the drive"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0H8X6LJLB?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51l+UCqM+UL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Gen 4 arrives, and what it is worth",
+      "explanation": "The MAIWO MS870, the Oemgenuine Kioxia and the Oemgenuine Micron are Gen 4 x4 in true 2230, and the WD PC SN530, KINGDATA and Dogfish are Gen 3. Only the MAIWO prints a speed for its link, 6,000 MB/s read, and that figure applies to a motherboard installation. A Steam Deck uses little of a Gen 4 drive's bandwidth, so the practical gain is faster installs and a more modern controller. If you are choosing between the MAIWO and the WD PC SN530, the three year term is the stronger reason than the speed. The Oemgenuine pair add Gen 4 without adding a printed figure, which is the opposite of what the MAIWO offers."
+    },
+    {
+      "criterion": "What a USB enclosure does to the figure",
+      "explanation": "The MAIWO says plainly that in a 10Gbps USB enclosure the drive is limited to about 900 MB/s, against 6,000 MB/s on a direct install. That matters for a handheld owner who tests or clones a new drive through an enclosure before the swap, because the test will understate it by a factor of six. The same limit applies to every other pick, and only the MAIWO states it. Trust a drive's printed speed only on a direct installation. A reviewer who clones through an enclosure and reports 900 MB/s has measured the cable and not the drive."
+    },
+    {
+      "criterion": "OEM new and the seller's term",
+      "explanation": "The WD PC SN530 is described as OEM new, removed from brand-new systems and never used for data storage, and the Oemgenuine Kioxia and Micron are OEM bulk stock. Their terms are one to two years from the seller, not a maker's retail warranty, and none comes with software or a box. The MAIWO's three year limited warranty with free technical support is the only maker-style term here. A seller's term is real but depends on the seller's answering. The Oemgenuine Kioxia's two years is the longest of the OEM terms, and the WD PC SN530's one year is the shortest."
+    },
+    {
+      "criterion": "Printed speeds against none",
+      "explanation": "The MAIWO, WD PC SN530 and Dogfish print speeds, and the two Oemgenuine drives and the KINGDATA print none. That is a big difference in what you can hold a drive to, even on a handheld. The Oemgenuine Kioxia and Micron are Gen 4, which implies a modern controller, and nothing predicts how fast they write. A Deck owner who installs large games should prefer a drive that states a write figure. The MAIWO's 3,000 MB/s burst and the Dogfish's 1,800 are the only two."
+    },
+    {
+      "criterion": "Single-sided and shield clearance",
+      "explanation": "The Deck's drive sits under a metal shield with almost no room, so the build matters. The MAIWO, the KINGDATA and the Dogfish state a single-sided 2230 design, and the OEM drives print the 2.38 millimetre thickness, which is the standard figure for a 2230 module. A drive that states its thickness or sides lets you check fit before you open the case. A drive that states neither is a small gamble. The WD PC SN530 is a client drive known for the 2230 size, and nothing further is printed for this OEM lot."
+    },
+    {
+      "criterion": "NAND and the post-cache floor",
+      "explanation": "The WD PC SN530 states 3D TLC and the Dogfish states TLC chips, while the MAIWO states 3D NAND and the others name nothing. TLC sets a better floor than QLC when the cache fills, and a 256GB drive's cache is small. For a handheld that installs a game in one long write, the NAND line is the best evidence available. No pick prints a post-cache rate. The 128GB Dogfish has the smallest cache and the earliest cliff."
+    },
+    {
+      "criterion": "Capacity at this cap",
+      "explanation": "Four of the six are 256GB, and the KINGDATA and Dogfish are 128GB. A Deck library of a few large titles fills 256GB, so for anything beyond a repair job the 128GB picks are a stopgap. If you need more room, the base guide's 1TB and 2TB drives are the answer. The Crucial P310 2TB and the TEAMGROUP MP44S there are the two that reach 2TB. At this cap, the MAIWO and the WD PC SN530 are the 256GB choices with printed figures."
+    },
+    {
+      "criterion": "Claims to discount",
+      "explanation": "The Dogfish says its Gen 3 drive suits the PS5, and Sony requires Gen 4 x4, so the claim fails. The KINGDATA claims low power with no wattage and the Dogfish claims low heat with no temperature. Where a claim has no figure or contradicts a published requirement, discount it. The MAIWO's statement about the USB limit is the opposite kind of claim, one that costs the maker something to say. That candour is part of why it ranks first."
+    },
+    {
+      "criterion": "Why the MAIWO leads",
+      "explanation": "The MAIWO MS870 is the one drive here that prints a Gen 4 speed, a single-sided build, a three year limited warranty, free technical support and a USB limit, which is more than every other pick combined. The Oemgenuine Kioxia and Micron print one dimension sheet each, the WD PC SN530 prints Gen 3 figures and the KINGDATA and Dogfish print less than that. A handheld buyer cannot test a drive before the swap, so the claim sheet is the only evidence available. On that basis the MAIWO's 256GB is the safest place to start, and the WD PC SN530 is the fallback."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Length and class",
+      "description": "We began with the 2230 length rule and removed adapter cards, a multi-port dock with an M.2 slot, a 2242 drive and a 64GB stand-in. The MAIWO MS870 and the Oemgenuine Kioxia passed most clearly. The Oemgenuine Micron and the KINGDATA also passed on printed 30mm or 2230 sizes."
+    },
+    {
+      "title": "Generation and printed speed",
+      "description": "We then compared what each prints. The MAIWO prints 6,000 MB/s on Gen 4, the WD PC SN530 and Dogfish print Gen 3 speeds, and the Oemgenuine drives print none. A drive that prints nothing was marked as unknown, not slow. The MAIWO's burst wording on write speed was credited as honest."
+    },
+    {
+      "title": "Terms and sourcing",
+      "description": "We compared written terms: three years limited on the MAIWO, two on the Oemgenuine Kioxia, one on the Oemgenuine Micron and the WD PC SN530, none on the other two. A maker's term outranked a seller's. The seller's term on the WD PC SN530 was read as one year, not a maker's warranty."
+    },
+    {
+      "title": "Claims discounted",
+      "description": "We discounted the Dogfish's PS5 line and the unsupported low heat and low power wording, and we credited the MAIWO's honest USB limit. Our scores are editorial judgement and not a bench result. The unsupported low heat claim on the Dogfish cost it a place behind the KINGDATA on honesty."
+    },
+    {
+      "title": "Who each pick fails",
+      "description": "Each pick fails someone: the Oemgenuine pair fail a buyer who wants a printed figure, the KINGDATA fails a library owner and the WD PC SN530 fails anyone who wants Gen 4. The MAIWO fails a buyer who wants more than 256GB, since it lists only that size."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Choose by what you want from the box",
+      "intro": "Terms and speed separate these drives.",
+      "table": {
+        "headers": [
+          "Your priority",
+          "What to look for",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Gen 4 with a printed term",
+            "Speed and warranty",
+            "MAIWO MS870 256GB M.2 2230 NVMe SSD"
+          ],
+          [
+            "Gen 4 OEM, longer term",
+            "Two years",
+            "Oemgenuine Kioxi 256GB M.2 PCI-e NVME GEN4X4 SSD"
+          ],
+          [
+            "Gen 4 OEM, Micron",
+            "One year",
+            "Oemgenuine OEM Micron 256GB M.2 PCI-e GEN4 NVME SSD"
+          ],
+          [
+            "TLC with printed figures",
+            "Gen 3, named maker",
+            "WD PC SN530 256GB NVMe SSD M.2 2230"
+          ]
+        ]
+      },
+      "note": "A handheld uses little of a Gen 4 link, so decide on terms and capacity first."
+    },
+    {
+      "subheading": "Terms in writing",
+      "intro": "What each pick prints.",
+      "cards": [
+        {
+          "label": "Three years",
+          "text": "MAIWO MS870 states a three year limited warranty."
+        },
+        {
+          "label": "Two years",
+          "text": "Oemgenuine Kioxi states a two year seller warranty."
+        },
+        {
+          "label": "One year",
+          "text": "Oemgenuine Micron and WD PC SN530 state one year."
+        },
+        {
+          "label": "Nothing",
+          "text": "KINGDATA and Dogfish print no term."
+        }
+      ]
+    },
+    {
+      "subheading": "Printed speeds",
+      "intro": "The figures for each size.",
+      "table": {
+        "headers": [
+          "Need",
+          "Stated figure",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Highest read",
+            "6,000 MB/s",
+            "MAIWO MS870 256GB M.2 2230 NVMe SSD"
+          ],
+          [
+            "Gen 3 write",
+            "1,800 MB/s at 128GB",
+            "Dogfish M.2 2230 SSD 128GB NVMe PCIe Gen 3.0x4"
+          ],
+          [
+            "Gen 3 read",
+            "2,400 MB/s",
+            "WD PC SN530 256GB NVMe SSD M.2 2230"
+          ],
+          [
+            "No speed",
+            "None printed",
+            "KINGDATA M.2 2230 SSD 128GB PCIe NVMe Gen 3.0X4"
+          ]
+        ]
+      },
+      "note": "Only the MAIWO says what a USB enclosure does to its speed."
+    },
+    {
+      "subheading": "Fit under the shield",
+      "intro": "What each says about the build.",
+      "cards": [
+        {
+          "label": "Single-sided",
+          "text": "MAIWO MS870 states a single-sided M-key build."
+        },
+        {
+          "label": "Single-sided",
+          "text": "KINGDATA states a single-sided 30mm design."
+        },
+        {
+          "label": "Thickness",
+          "text": "Oemgenuine Kioxi prints 2.38 mm thickness."
+        },
+        {
+          "label": "Unstated",
+          "text": "WD PC SN530 prints no sides or thickness."
+        }
+      ]
+    },
+    {
+      "subheading": "Capacity and cost of a mistake",
+      "intro": "Size is the other half.",
+      "table": {
+        "headers": [
+          "Size",
+          "What it holds",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "256GB, Gen 4",
+            "A few large titles",
+            "MAIWO MS870 256GB M.2 2230 NVMe SSD"
+          ],
+          [
+            "256GB, Gen 3",
+            "A few large titles",
+            "WD PC SN530 256GB NVMe SSD M.2 2230"
+          ],
+          [
+            "128GB",
+            "SteamOS and small games",
+            "Dogfish M.2 2230 SSD 128GB NVMe PCIe Gen 3.0x4"
+          ],
+          [
+            "128GB, low power",
+            "A repair drive",
+            "KINGDATA M.2 2230 SSD 128GB PCIe NVMe Gen 3.0X4"
+          ]
+        ]
+      },
+      "note": "If you need more room, the base guide's larger drives are the next step."
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "6,000 MB/s read",
+      "meaning": "The MAIWO MS870's Gen 4 sequential read.",
+      "watchFor": "It needs a direct installation, and a USB enclosure holds it to about 900 MB/s."
+    },
+    {
+      "spec": "3-year limited warranty",
+      "meaning": "MAIWO's stated term with free support.",
+      "watchFor": "It ends at a year count or a TBW figure, and no TBW is printed."
+    },
+    {
+      "spec": "OEM new",
+      "meaning": "A drive removed from new systems, as the WD PC SN530 states.",
+      "watchFor": "The term is the seller's, and there is no retail box or software."
+    },
+    {
+      "spec": "22 x 30 x 2.38 mm",
+      "meaning": "The size the Oemgenuine drives print.",
+      "watchFor": "2.38 mm is the module thickness, and it does not include a heatsink."
+    },
+    {
+      "spec": "Single-sided",
+      "meaning": "Chips on one face, as the MAIWO, KINGDATA and Dogfish state.",
+      "watchFor": "It matters under the shield, and OEM drives do not say it."
+    },
+    {
+      "spec": "3D TLC",
+      "meaning": "The WD PC SN530's NAND type.",
+      "watchFor": "It sets a better floor than QLC, though no post-cache figure is printed."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Install, then test directly",
+      "interval": "At install",
+      "why": "Test the MAIWO MS870 inside the Deck and not in a USB enclosure, since the enclosure holds it to about 900 MB/s."
+    },
+    {
+      "task": "Back up saves",
+      "interval": "Before the swap",
+      "why": "The swap wipes the Deck, so copy saves and settings before the Oemgenuine Kioxia goes in."
+    },
+    {
+      "task": "Keep the seller record",
+      "interval": "For the term",
+      "why": "The two year Oemgenuine term and the WD PC SN530's one year seller term need an order record."
+    },
+    {
+      "task": "Keep free space",
+      "interval": "Ongoing",
+      "why": "A 128GB Dogfish or KINGDATA drive fills quickly, so remove finished games."
+    },
+    {
+      "task": "Check battery life",
+      "interval": "After the swap",
+      "why": "A drive that draws more shortens play, so compare session length before and after fitting the MAIWO."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a Gen 4 drive worth it in a Steam Deck?",
+      "a": "Rarely. The handheld uses little of the bandwidth, so the MAIWO MS870's 6,000 MB/s read helps mostly with installs. The real reasons to choose it are the three year term and the printed single-sided build. A Gen 3 drive such as the WD PC SN530 loads games nearly as fast. The MAIWO is also the only one that states a single-sided M-key build."
+    },
+    {
+      "q": "Why does a USB enclosure slow my drive?",
+      "a": "The interface sets a ceiling below the drive's own speed. MAIWO says a 10Gbps USB enclosure limits its drive to about 900 MB/s. A test or clone through an enclosure therefore understates the drive. Install it in the Deck to see the real speed. Clone to the new drive through the Deck's own slot where you can."
+    },
+    {
+      "q": "What does OEM new mean on a Deck drive?",
+      "a": "It means the drive was removed from a brand-new system and never used for data storage, as the WD PC SN530 listing says. The warranty comes from the seller, one year here, and there is no box or software. It is a sourcing detail and not a defect. Keep the order record for any claim."
+    },
+    {
+      "q": "Which pick has the best warranty?",
+      "a": "The MAIWO MS870, with a three year limited warranty and free technical support. The Oemgenuine Kioxia states two years from the seller, and the Oemgenuine Micron and the WD PC SN530 state one. The KINGDATA and Dogfish print no term. Only the MAIWO names free technical support in its text."
+    },
+    {
+      "q": "Should I buy 128GB at this cap?",
+      "a": "Only for a repair or a spare. The KINGDATA and Dogfish hold SteamOS and a few games. The 256GB MAIWO or WD PC SN530 costs about the same at this cap and gives twice the room. A Deck library fills 128GB almost immediately. The Dogfish prints better speeds than the KINGDATA at the same size."
+    },
+    {
+      "q": "Can I put a 2242 drive in a Steam Deck?",
+      "a": "No. A 2242 drive is 42 millimetres long, and the Deck takes 2230. An OEM 256GB 2242 drive appears in the same results and was left out. Check the length in the title, and be wary of adapter cards and docks. The Western Digital SN530 and the MAIWO both print 2230 in their titles."
+    },
+    {
+      "q": "Are the Oemgenuine drives a gamble?",
+      "a": "A small one. They print the exact dimensions and a seller term and nothing else, so you cannot check speed or endurance. The Kioxia's two years is the better of the two. If you want a printed figure, take the MAIWO or the WD PC SN530. A model you can research is safer than one you cannot."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best NVMe SSD for Steam Deck",
+      "href": "/guide/best-nvme-ssd-for-steam-deck"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck Under $50",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-50"
+    },
+    {
+      "title": "Best NVMe SSD for Laptop Upgrade Under $75",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41+AoZd75bL._SL500_.jpg"
+}

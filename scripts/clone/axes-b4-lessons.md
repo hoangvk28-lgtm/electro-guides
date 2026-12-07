@@ -375,3 +375,56 @@ sheet before buying a pad rated to an upper bound. That is advice about the
 reader's machine, not a narration of where we got a figure, and the rules permit
 it explicitly. Do not "fix" a sentence like that. The ban is on telling the
 reader where WE found a number.
+
+---
+
+# Added by writer V, toaster ovens. Two of these are about COST, not quality.
+
+Writer V spent its whole context on 3 guides at **12 to 14 tool calls each**,
+against 5 to 7 for the writers before it, and it diagnosed why. Read these two
+before you open a single pool.
+
+## 1. Print a pool NARROW. A full pool view costs about 7,000 tokens.
+
+That one habit is the difference between 3 guides and 12. Never print a pool
+with all its features. Print asin, title and dimensions, then grep the features
+for only the terms your guide turns on:
+
+```
+python3 -c "import json;d=json.load(open('scripts/clone/work/<slug>.compact.json'));[print(i['asin'],i['title'][:60]) for i in d['items']]"
+```
+
+then grep features for something like `pizza|inch|qt|watt|timer|fan|db|cfm`.
+
+## 2. An ASIN must be in THAT slug's own pool
+
+`finish.mjs` rejects an ASIN that is not in the slug's `.compact.json`. Writer
+V's first pizza lineup used three ASINs that existed in sibling toaster-oven
+pools but not that one, and the rewrite cost it a whole article's budget. **List
+the slug's own ASINs before you choose a lineup**, not after.
+
+Pools in one cluster genuinely differ: the Breville BOV800XL, Midea Flexify and
+Panasonic Family Size sit in some toaster-oven pools and not in the 12-inch
+pizza pool, where the BOV845BSS appears instead with the same 13.5 x 11.5 x 5.5
+inch interior and a 13 inch pan in the box.
+
+## 3. A shared anchor product needs a different reason in every guide
+
+The Cuisinart TOA-55 anchors three of writer V's guides legitimately. Keep the
+shared-pick count at 3 or fewer for any PAIR of guides to stay under the
+`lineup-overlap` trigger of 4, and give each guide its own reason for the
+ranking, because each ranks it on a different axis.
+
+## 4. The portable closer turns up as a near-duplicate first
+
+Writer V's "a bigger oven draws more power, so check the circuit" closer landed
+as a 0.92 near-dupe pair across two guides. A sentence that is true, useful and
+names no product and no number fits any guide and belongs to none. It rewrote
+one around a named pick, which is the right fix. Re-run `near-dupe` after any
+such edit; writer V did not, and the coordinator's re-run confirmed 0.
+
+## 5. Plan the extension sentences in, do not bolt them on
+
+Its three first drafts landed at 3,780 to 3,850 gate words. What clears the
+floor from the start: **5 or more sentences in each `howWeEvaluated` and FAQ
+entry, each naming a pick and a figure, plus 2 extra `buyingCriteria`.**
