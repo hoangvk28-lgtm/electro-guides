@@ -496,3 +496,67 @@ the shared scratchpad. Put your helpers in your own subfolder.
 Writer S's first drafts landed 400 to 800 gate words under the floor on
 thin-record pools, worse than the usual shortfall, because there is simply less
 to say per product. Nine criteria up front is the remedy it recommends.
+
+---
+
+# THE `underCap` FLAG. Read this before you choose a single pick.
+
+**This is a coordinator failure, not a writer's.** Every cluster brief in this
+wave told writers to read the compact file and none of them named the one field
+that decides whether a capped guide is honest. Two writers asked about prices;
+writer W said plainly "I cannot verify any pick is actually under its cap,
+please confirm this is acceptable". It is not, and it was my omission.
+
+## The rule
+
+Every `scripts/clone/work/<slug>.compact.json` for a slug ending `-under-N`
+carries **`underCap`** on each item, and it is computed from the record's own
+real price against N. It is the only trustworthy signal.
+
+```
+underCap: true       the price is at or under the cap. ONLY these may be ranked.
+underCap: false      the price is over the cap. Never rank one.
+underCap: "unknown"  no price in the record. Treat as unrankable in a capped
+                     guide unless you have no alternative, and say so.
+```
+
+## `priceTier` is NOT a cap signal and reading it as one is the bug
+
+`priceTier` is `lower`, `mid` or `upper` **relative to that pool only**, and the
+pool was never price-filtered: it is just the keyword's search result. An
+"upper" item in a cheap pool can be under the cap, and a "lower" item in an
+expensive pool can be far over it. `priceTier` exists so a writer can say "the
+most affordable pick here" without printing a figure. That is all it is for.
+
+## What it cost when it was missed
+
+Writer O did not check prices and nine picks across six guides shipped over
+their caps, one at 276 per cent over. Writer W and writer S then did the same,
+and an audit found **41 over-cap picks across 11 more guides**. In the worst,
+`best-toaster-oven-for-12-inch-pizza-under-50`, all six picks were over a $50
+cap. None of those pools was thin: every one held 7 to 12 genuinely under-cap
+items, so the right picks were there and unused.
+
+A guide titled under $50 whose lineup is over $50 is wrong in the one way a
+reader checks immediately, and no gate on this project catches it. Run the audit
+yourself before you report a capped list as done:
+
+```
+node --input-type=module -e "
+import {readFileSync} from 'node:fs';
+const slug=process.argv[1];
+const s=JSON.parse(readFileSync('scripts/clone/specs/'+slug+'.json','utf8'));
+const d=JSON.parse(readFileSync('scripts/clone/work/'+slug+'.compact.json','utf8'));
+const f=new Map((d.items||d.products||[]).map(i=>[i.asin,i.underCap]));
+for(const p of s.products) console.log(p.rank, p.asin, f.get(p.asin));
+" <slug>
+```
+
+## A money figure in `relatedGuides` is NOT a violation
+
+A sibling guide's own title legitimately names its own cap, so a `relatedGuides`
+entry reading "Best Toaster Oven Under $75" is correct and must be left alone.
+A coordinator audit that did not exclude `relatedGuides` reported 28 guides with
+illegal money figures; excluding it, the real count across the whole wave is
+**zero**. That is section 4b's recorded `selfcheck` bug arriving again from the
+audit side. Check the prose, not the links.

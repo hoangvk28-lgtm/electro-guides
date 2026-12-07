@@ -58,6 +58,34 @@ for(const x of t){
 **No price may appear in the copy.** The cap figure is allowed because the slug
 names it; the product's price is not, and none of these numbers may be written.
 
+## 0b. 41 MORE OVER-CAP PICKS, in 11 guides. The wave's worst defect.
+
+The same failure as item 0, found again after two more clusters landed, and the
+cause is a coordinator omission: no cluster brief ever named the `underCap`
+field, so writers read `priceTier` instead, which is only a relative label
+inside a pool that was never price-filtered. Writer W asked outright whether
+unverified caps were acceptable. They are not.
+
+  toaster-oven, 7 guides, 27 over-cap picks   -> writer Y, running
+  nvme-ssd, 4 guides, 14 over-cap picks       -> `scripts/clone/list-b4-z.txt`
+
+```
+nvme-ssd-under-100                 100   B0GJSFFLXZ
+nvme-ssd-for-ps5-expansion-under-50 50   B0F25F243C B0CN9DRTCR B0DC8K6KQD
+                                         B0DN7JK8T4 B0DBR9RZLV B0CM8RVVG1   7 under-cap of 27
+nvme-ssd-for-ps5-expansion-under-75 75   B0BHJGV9WR B0H67RTS5D B0F43HC711
+                                         B0FGP7W3NJ B0DXDRZ2QN             8 under-cap of 28
+nvme-ssd-for-steam-deck-under-50    50   B0BCQ59XRF B09HY56CS4
+```
+
+No pool is thin: every one holds 7 to 12 genuinely under-cap items. The PS5
+caps are the hard ones, because Sony's own 5,500 MB/s recommendation and a
+required heatsink push the price up, so expect to say plainly which picks miss
+Sony's recommendation at that cap rather than pretending the cap buys it.
+
+The `underCap` rule is now written at the end of the lessons file and every
+later brief points at it first.
+
 ## 1. NVMe cluster, 40 template frames at threshold 4. BLOCKS REGISTRATION.
 
 Writer S wrote all 17 and cleared every other gate: cross-dupe 0, both
@@ -82,6 +110,19 @@ the construction has to change rather than the nouns. Do not use a script.
 
 Brittle guides to protect while rewriting, all within 50 words of the floor:
 steam-deck-under-75 at 4,217, under-75 at 4,225, under-150 at 4,231.
+
+## 1b. Toaster oven cluster, 14 frames at threshold 4.
+
+Writer W's sweep: 14 at 4, 4 at 5, 0 at 6 and above. Mostly shared product-fact
+phrasing rather than a mandated sentence, which is the acceptable residue class,
+but it is still over the bar. Named: "bake broil toast and keep warm" (5),
+"minute timer with stay on and" (5), two "stay on ... ready bell" windows (5
+each), "200f to 450f range" (4), "non stick back pan and wire" (4), "rack
+positions and a bake pan" (4). The fix is to rotate the Elite Gourmet,
+BLACK+DECKER and Hamilton Beach spec phrasing in one or two guides per frame.
+
+Eight of these guides sit within 50 words of the 4,200 floor, so protect the
+word count while rewriting.
 
 ## 2. Wired headphone cluster, 11 frames at exactly 4.
 
