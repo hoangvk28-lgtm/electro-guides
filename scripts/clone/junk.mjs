@@ -180,6 +180,71 @@ const NOT_A_PRODUCT = [
   // single cleanest junk phrase found on this site so far: the product states
   // that it is not the product. One hit in 96 electric blanket items.
   "non-heated", "non heated",
+
+  // ── Added wave 4, tested against the 1,597 kept titles of the corpus after
+  // the wave 4 fetch. Every phrase below matched accessories only and zero
+  // real products, corpus wide. Counts are hits at the time of adding.
+  //
+  // In-flight audio adapters. The wired headphone pools for the armrest-jack
+  // topics came back mostly adapters, because the keyword was adapter shaped.
+  // NOT the bare "airplane adapter": "ANC Travel Headphones with Airplane
+  // Adapter" is a real Avantree headphone. The noun must be present. 6 and 2.
+  "headphone adapter", "jack converter",
+  // A wireless audio dongle answering a wired headphone search. 1.
+  "bluetooth transmitter",
+  // Mop fluid sold by the gallon, including one Roborock branded bottle. A
+  // robot mop never titles itself a solution. 2.
+  "floor cleaning solution",
+  // Bare M.2 heatsinks, covers and coolers with no drive in the box. These are
+  // safe only because a real drive writes "with Heatsink" or "w/Heatsink"
+  // AFTER the word SSD: "Samsung 990 PRO w/Heatsink SSD 2TB" and "SSD for PS5
+  // with Heatsink" match none of these. 13, 3, 4 and 6.
+  "ssd heatsink", "m.2 heatsink", "heatsink cooler", "ssd cooler",
+  // A camera worn on the animal, answering a pet camera search. 2.
+  "collar camera",
+  // A coffee maker, a griddle and a toaster bolted together, returned by
+  // toaster oven searches. Four Nostalgia variants, zero real ovens. 4.
+  "breakfast station",
+  // A bare Breville pan, and a dedicated pizza machine. NOT the bare "pizza
+  // maker": "Hamilton Beach Countertop Toaster Oven & Pizza Maker" is a real
+  // toaster oven, and so are three of that phrase's five hits. 1 and 1.
+  "pizza pan", "pizza maker machine",
+  // Robot mop consumables. The broadening searches for brand diversity pulled
+  // in whole racks of these. NOT the bare "mop pad": its 24 hits include real
+  // iRobot Roomba Combo units. The directional "for" is what makes the phrase
+  // safe, which is the same shape as "replacement filter" against "HEPA
+  // filter". 12, 2, 2, 1, 3 and 1.
+  "mop pads for", "mop cloths for", "pad plate", "multi-surface solution",
+  "replacement parts", "accessories kit for",
+  // An electronic treat toy with no camera in it, answering a treat dispenser
+  // search. NOT the bare "pet feeder": an Arenti and two SKYMEE feeders carry
+  // a real 1080p camera and are legitimate candidates. 1.
+  "puzzle feeder",
+  // Under-desk cable trays that advertise hanging a surge protector. 2.
+  "cable management tray",
+  // An industrial camera memory card answering an NVMe search. 1.
+  "cfexpress",
+  //
+  // TESTED AND REJECTED this wave, because each matched real products. Kept
+  // here because the rejects are the more useful half of a phrase pass:
+  //   "ear pads"          the beyerdynamic DT 770 PRO, twice. A real
+  //                       headphone advertises its ear pads.
+  //   "crumb tray"        five real toaster ovens. Same shape.
+  //   "baking pan"        three real toaster ovens, plus one real Breville
+  //                       pan that now needs a different catch.
+  //   "pet feeder"        an Arenti cat feeder WITH a 2K camera, which is a
+  //                       legitimate candidate for the treat dispenser guides.
+  //   "ssd enclosure",    a real Avoety NVMe drive and two real docks.
+  //   "nvme enclosure"
+  //   "thermal pad"       matched no real product, but it names a thing a
+  //                       drive can ship with, which is the shape that has
+  //                       cost this project every time. The four heatsink
+  //                       phrases above cover the same items.
+  //   "male to 3.5mm      a clean connector spec, but every hit is already
+  //    female"            caught by "headphone adapter". Narrowest wins.
+  // Zero hits and so not added: "spin mop", "mop bucket", "mop pads for",
+  // "pizza stone", "oven rack", "m.2 adapter", "replacement ear",
+  // "headphone stand".
 ];
 
 // The real product, but from a different category than the guide. One list per
@@ -219,12 +284,65 @@ const WRONG_CATEGORY = {
   "surge-protector": [
     "air purifier", "air fryer", "blender", "robot vacuum", "coffee maker",
     "electric blanket", "video doorbell", "soundbar",
+    // Wave 4: the pools came back holding CyberPower and APC units that are a
+    // UPS with surge protection built in. They are a product class this site
+    // already ranks in 17 published ups-battery-backup guides, so ranking them
+    // here would both mis-sort the reader and collide with those lineups.
+    // Profile scoped and not global for exactly that reason: 50 and 25 hits
+    // corpus wide, and all but a handful sit in the ups-battery-backup pools
+    // where they ARE the product.
+    "ups battery backup", "uninterruptible power",
   ],
   // Same reasoning: a dock names laptops, monitors, keyboards and card readers
   // because that is what it connects. It is still not an audio product.
   "docking-station": [
     "soundbar", "wireless earbuds", "smart tv", "projector",
     "air purifier", "air fryer", "blender", "robot vacuum", "video doorbell",
+  ],
+
+  // ── Wave 4 profiles. All five predicted from this file before the fetch, by
+  // the thirty-second procedure at the top: write the class's full name, grep
+  // this file, any hit is the bug. ─────────────────────────────────────────
+  // A pair of wired headphones is sold to PC and laptop owners and its title
+  // says so: "Wired Headphones with Mic for PC Laptop Computer" is the house
+  // style of the whole class. The audio-video list rejects "laptop",
+  // "keyboard" and "computer mouse", which is the KVM bug exactly. What a
+  // headphone is never is an appliance or a network box. "smart tv" is NOT
+  // here: "Wired Headphones for Smart TV" is a real product.
+  "wired-headphones": [
+    "wifi router", "mesh system", "mesh wifi", "external hard drive",
+    "air purifier", "air fryer", "blender", "vacuum cleaner", "robot vacuum",
+    "video doorbell",
+  ],
+  // An NVMe drive is sold as a laptop and desktop upgrade and titles itself
+  // that way, and one of this wave's own topics is the laptop upgrade. The
+  // networking-storage list rejects "laptop" and "keyboard"; both are removed
+  // here. Storage terms were never rejected there, so nothing else changes.
+  "nvme-ssd": [
+    "soundbar", "wireless earbuds", "smart tv", "projector",
+    "air purifier", "air fryer", "blender", "robot vacuum", "computer mouse",
+  ],
+  // The home-appliances list, which is where a robot mop belongs and which
+  // does NOT reject "robot vacuum", plus the manual mops the pools returned.
+  // A Shark steam mop and an O-Cedar flat mop are real products and the wrong
+  // class: nothing drives itself. Profile scoped, because a future
+  // home-appliances wave may well rank a steam mop on purpose. 2, 1 and 1.
+  // A toaster oven is not a microwave, and the pools came back holding six
+  // Toshiba and Galanz countertop microwaves. "microwave" cannot be global:
+  // the Fosmon refrigerator surge protector lists the microwave it protects,
+  // which is a real product in the surge-protector pools. Profile scoped, so
+  // a later kitchen wave can still rank a microwave on purpose.
+  "toaster-oven": [
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "wifi router", "mesh wifi", "external hard drive",
+    "air purifier", "robot vacuum", "keyboard", "computer mouse",
+    "microwave",
+  ],
+  "robot-mop": [
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "wifi router", "mesh wifi", "external hard drive",
+    "air fryer", "blender", "coffee maker", "keyboard", "computer mouse",
+    "steam mop", "flat mop", "spray mop",
   ],
 
   "audio-video": [
@@ -297,6 +415,26 @@ const ACCESSORY_EXEMPT = {
   // A docking station is sold to laptop owners and its title says so, and it
   // legitimately names the ports and peripherals it adds.
   "docking-station": [],
+
+  // ── Wave 4 profiles. ───────────────────────────────────────────────────────
+  // A laptop cooling pad IS a laptop stand with fans in it, and the global
+  // "laptop stand" phrase would reject the ones that say so. Same shape as the
+  // surge protector against "power strip". The line a phrase CANNOT draw, and
+  // which the brief must therefore carry: a passive riser with no fan is not a
+  // cooling pad.
+  "laptop-cooling-pad": ["laptop stand", "desk pad", "monitor stand"],
+  // A robot mop exists for its WRONG_CATEGORY list, which it takes from
+  // home-appliances rather than smart-home. Nearly every real one titles
+  // itself "Robot Vacuum and Mop Combo", and smart-home rejects "robot
+  // vacuum" on purpose because robot vacuums live in home-appliances. Left
+  // alone this would have emptied all fourteen pools, which is the largest
+  // collision predicted on this site so far.
+  "robot-mop": [],
+  // Both exist for their own WRONG_CATEGORY lists above, not to exempt
+  // anything, but the key must be present or junkReason ignores the profile.
+  "wired-headphones": [],
+  "nvme-ssd": [],
+  "toaster-oven": [],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.
@@ -309,6 +447,13 @@ const PROFILE_CATEGORY = {
   "motion-sensor": "smart-home",
   "surge-protector": "networking-storage",
   "docking-station": "computers-laptops",
+  "laptop-cooling-pad": "computers-laptops",
+  // Not smart-home, which is where the guides are filed: smart-home rejects
+  // "robot vacuum" and every real robot mop names one.
+  "robot-mop": "home-appliances",
+  "wired-headphones": "audio-video",
+  "nvme-ssd": "networking-storage",
+  "toaster-oven": "kitchen-electronics",
 };
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
