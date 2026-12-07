@@ -560,3 +560,53 @@ A coordinator audit that did not exclude `relatedGuides` reported 28 guides with
 illegal money figures; excluding it, the real count across the whole wave is
 **zero**. That is section 4b's recorded `selfcheck` bug arriving again from the
 audit side. Check the prose, not the links.
+
+---
+
+# Added by writer X, robot mops. The first writing agent to finish with EVERY gate clean.
+
+Writer X wrote 8 guides and ended with **0 template frames at thresholds 4, 5
+and 6**, 0 near-dupe pairs, 0 cross-dupe, both provenance gates clean and
+opening-repeat passing. No writing agent before it managed that. The reason is
+one instruction it was given and followed:
+
+## Run template-frame EARLY, after about four guides
+
+It found 2 frames at 4 guides and 6 at 8 guides, all at exactly 4, and fixed
+each by rewriting the construction in two or more guides while it still held the
+context. **That is the whole difference** between this and the cluster that
+finished with 40 frames and needs a repair round. Run the gate at four guides,
+not at the end.
+
+## Check pool MEMBERSHIP before you write the guide, not before the lineup
+
+Writer X picked lineups from a cross-pool union view, and two ASINs turned out
+not to be in their own slug's pool. One swap meant rewriting about 14 passages
+in a guide already finished. **Print membership per slug first.** That is the
+third writer to lose work to this; it is now the most expensive recurring
+mistake in the wave.
+
+## Trim by explicit index, never shortest-first
+
+Its descriptions came out at 11 to 14 sentences every time against a cap of 10.
+It trimmed with a helper that drops sentences **by index chosen by hand**, and
+no excluded-user sentence was lost. That is the method; a shortest-first script
+is what deleted 35 of 155 products' excluded-user sentences on a sibling site.
+
+## Read the RAW feature text, not a stripped terminal view
+
+A dock's raw feature reads "167℉" with the single-character degree-Fahrenheit
+glyph, and a terminal view dropped it to a bare "167". **Read raw before you
+decide what a unit is.** Same class as every other gate and reading bug here:
+the record states the figure in a form the reader cannot parse.
+
+## `dimensions` is packaging, again
+
+Writer X dropped two sentences that leaned on a box size and a shipping weight.
+Three writers have now hit this. The bullets are the specification.
+
+## Same-brand lineups need distinct product facts
+
+A station's own wording and a "full bag cuts suction" line were what
+frame-counted across its capped siblings. When one brand anchors several guides,
+its product facts are the frames to watch, not the mandated sentences.

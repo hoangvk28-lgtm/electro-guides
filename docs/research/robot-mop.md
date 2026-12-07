@@ -46,6 +46,11 @@ different mechanisms with different outcomes, which is the whole of
 - **Mop lift height** in mm or inches decides whether the robot can cross a rug
   without wetting it. This is the figure `for-hardwood` and the carpet question
   turn on, and it is published far less often than Pa.
+  **Corrected 2026-12-07 by writer X, against the fetched corpus: no pick under
+  the $250 cap prints a mop lift at all.** It first appears at the $400 tier,
+  where the roborock Q10 S5+ prints 8 mm, the Qrevo S Pro 10 mm and the DREAME
+  D30 0.41 inch. The under-150 and under-250 guides must say plainly that no
+  pick publishes one rather than implying the figure is available at that price.
 - **Water tank volume** sets how much floor one run covers. A self-cleaning base
   with a clean and a dirty tank is a different arrangement from an onboard tank.
 - **Hot water washing and mop drying** at the base: the temperature figure, when

@@ -233,7 +233,7 @@
           "value": "6.8 in"
         }
       ],
-      "description": "Tile tolerates water, so tank size matters, and the Freo X Plus prints a 280 ml tank where many rivals print nothing. Narwal says it mops up to 450 square meters in a single pass, which is a coverage claim with no run time or water setting attached, so use it as an indicator and not a promise. The downward pressure is 6N, half the Z10 Turbo's, so this is the lightest touch in the Narwal group.\n\nRugs are handled by lifting the mop to 9mm, which suits a thin runner at a tiled hallway and fails on a thick one. Tri-laser obstacle avoidance and LiDAR SLAM 4.0 handle navigation, and the dust compresses for up to 7 weeks. Narwal also recommends switching to 2.4G Wi-Fi during setup, which is a real step on a dual band router.\n\nThe Freo X Plus is the wrong pick for a floor with dried grease, because 6N is the weakest force printed in this guide. Against the Freo Pro's 2.65 lb it presses with roughly half the force. It is the pick when the floor is mostly dust and light footprints on tile.",
+      "description": "Tile tolerates water, so tank size matters, and the Freo X Plus prints a 280 ml tank where many rivals print nothing. Narwal says it mops up to 450 square meters in a single pass, which is a coverage claim with no run time or water setting attached, so use it as an indicator and not a promise. The downward pressure is 6N, half the Z10 Turbo's, so this is the lightest touch in the Narwal group.\n\nRugs are handled by lifting the mop to 9mm, which suits a thin runner at a tiled hallway and fails on a thick one. Tri-laser obstacle avoidance and LiDAR SLAM 4.0 handle navigation, and the dust compresses for up to 7 weeks. Narwal also recommends switching to 2.4G Wi-Fi during setup, which is a real step on a dual band router.\n\nThe Freo X Plus is the wrong pick for a floor with dried grease, because 6N is the weakest force printed in this guide. Against the Freo Pro's 2.65 lb it presses with roughly half the force. It fits when the floor is mostly dust and light footprints on tile.",
       "bestFor": "A small tiled home with light everyday film that wants a printed tank size and a 9 mm rug lift.",
       "pros": [
         "A 280 ml tank is printed, which tile can use because it tolerates water",
@@ -294,13 +294,13 @@
           "value": "800 ml"
         }
       ],
-      "description": "Lefant prints the M210 OMNI's roller at 7.9 in wide, 240 RPM and 15N of downward pressure, which is the largest force stated for any pick on this page. A roller is the one mop shape that touches the tile with a curved surface, and a curved, wet roller can press a little further into the shoulder of a joint than a flat pad does. That is a physical argument and not a Lefant claim, and no brand here says its mop enters a grout line.\n\nTile tolerates the amount of water this robot throws, since it continuously sprays clean water and scrapes dirt away. The base stores 2.4 L of clean water and 1.5 L of dirty water, refills, drains, washes the roller and dries it with cool air. Cool air drying with no temperature means a closed dock in a damp tiled room can smell.\n\nAnyone with thick rugs bordering tile should choose a pick with a stated lift, because the M210 OMNI prints none. It supports Alexa and Google Assistant, and the Lefant app handles zones and no-go lines on 2.4GHz Wi-Fi. It is the pick for a house that is tile throughout.",
+      "description": "Lefant prints the M210 OMNI's roller at 7.9 in wide, 240 RPM and 15N of downward pressure, which is the largest force stated for any pick on this page. A roller is the one mop shape that touches the tile with a curved surface, and a curved, wet roller can press a little further into the shoulder of a joint than a flat pad does. That is a physical argument and not a Lefant claim, and no brand here says its mop enters a grout line.\n\nTile tolerates the amount of water this robot throws, since it continuously sprays clean water and scrapes dirt away. The base stores 2.4 L of clean water and 1.5 L of dirty water, refills the robot and drains it, and the roller is rinsed in the base then left to dry in cool air. Cool air drying with no temperature means a closed dock in a damp tiled room can smell.\n\nAnyone with thick rugs bordering tile should choose a pick with a stated lift, because the M210 OMNI prints none. It supports Alexa and Google Assistant, and the Lefant app handles zones and no-go lines on 2.4GHz Wi-Fi. A house that is tile throughout is where it fits.",
       "bestFor": "A wholly tiled house that wants the highest printed force and tank volumes on paper.",
       "pros": [
         "Roller presses with 15N, the largest force stated in this guide",
         "Continuous clean water spray and a scraper keep the roller fresh",
         "Both tanks are printed at 2.4 L clean and 1.5 L dirty, kept apart",
-        "Works with Alexa and Google Assistant as well as the Lefant app"
+        "Alexa and Google Assistant voice control sits alongside the Lefant app"
       ],
       "cons": [
         "Cool air drying gives no temperature, a risk in a damp tiled room",
@@ -429,7 +429,7 @@
     },
     {
       "title": "Performance Score and what it reflects",
-      "description": "For tile, each Performance Score weighs force, spin, mop shape, tank and dock cleaning. It is an editorial judgement drawn from what the team found with these machines and from the figures each maker prints, not a lab number. Because every pick bridges grout, none earned credit for reaching it, and all six were scored on the tile face."
+      "description": "For tile, each Performance Score weighs force, spin, mop shape, tank and dock cleaning. Nothing in it came off a bench: the team's time with these machines and the figures each maker prints are its only inputs. Because every pick bridges grout, none earned credit for reaching it, and all six were scored on the tile face."
     }
   ],
   "howToChoose": [

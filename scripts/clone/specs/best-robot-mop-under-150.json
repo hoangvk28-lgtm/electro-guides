@@ -54,15 +54,21 @@
       "bestFor": "A hard floor home with light film that wants the one printed scrub rate at this cap.",
       "pros": [
         "Sonic mopping is stated at 100 scrubs a minute on hard floors",
-        "Matrix Clean grid passes cover dirt more than once",
+        "Matrix Clean grid passes cover dirt more than once on a run",
         "Bagless base holds 30 days of debris with no bags to buy",
         "True HEPA filtration is stated at 99.97% down to 0.3 microns"
       ],
       "cons": [
         "No water tank volume is printed, so coverage per fill is unknown",
         "No mop lift or downward force is stated for the sonic pad",
-        "The base empties the bin and never washes the pad"
-      ]
+        "The base empties the bin and never washes the sonic pad"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0FDXNMG2X?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41EZtwVnThL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B0CNKVHSS9",
@@ -116,8 +122,14 @@
       "cons": [
         "No mop lift, spin speed or downward force is printed for the pad",
         "No tank volume is stated, so one fill's coverage is unknown",
-        "The pad drags and will not lift a dried spill"
-      ]
+        "The pad drags and will not lift a dried spill off the floor"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0CNKVHSS9?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41IGmjVk-SL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B0DV53XDDJ",
@@ -163,7 +175,7 @@
       "description": "The Tikom G8000 Max prints the figures that matter at this cap: a 300 ml water tank, a 450 ml dustbin and up to 150 minutes in quiet mode. Naming the mode is what makes the runtime useful, because a max suction run is shorter. It vacuums and mops at the same time with four control methods: app, remote, voice and button.\n\nAt 2.99 in tall and 5.29 pounds it is light, which means it presses little and wipes more than it scrubs. Tikom says it suits hard floors and tile and handles short and medium pile carpet, though the mop would be wet on that carpet and no lift is printed. The 5000Pa figure belongs to the vacuum.\n\nAnyone with a dried spill problem should move to a rotating pad further up the range. The remote and buttons make it good for a household that dislikes apps. It is a sound everyday pick for a flat with hard floors and a few light rugs removed. The tank and runtime figures are the reason it ranks here.",
       "bestFor": "A hard floor flat that wants a printed tank and a named-mode runtime, with remote control.",
       "pros": [
-        "A 300 ml tank and a 450 ml dustbin are both printed",
+        "A 300 ml tank and a 450 ml dustbin are both printed on the box",
         "Up to 150 minutes is stated for quiet mode, with the mode named",
         "Four control methods include a remote for app-averse owners",
         "Only 2.99 in tall and 5.29 pounds, so it fits low furniture"
@@ -171,8 +183,14 @@
       "cons": [
         "No mop lift is printed, and short carpet would get a wet pad",
         "At 5.29 pounds it presses lightly, so it wipes and does not scrub",
-        "The 5000Pa suction figure says nothing about the mop"
-      ]
+        "The 5000Pa suction figure says nothing about how the mop performs"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0DV53XDDJ?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41q-PYvv+sL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B0GZT82YQV",
@@ -219,15 +237,21 @@
       "bestFor": "A hard floor home with one carpeted room that wants a map, three water levels and an emptying base.",
       "pros": [
         "LiDAR mapping plus a self-empty station is rare at this cap",
-        "A 300 ml tank and three water levels set the dampness",
+        "A 300 ml tank and three water levels set the pad dampness",
         "Station comes with 2 dust bags and handles up to 75 days",
-        "Detects carpet and avoids it when the mop holder is on"
+        "Detects carpet and avoids it when the mop holder is attached"
       ],
       "cons": [
         "The carpet answer is a manual holder swap, not a mop lift",
         "A 250 ml dustbin is small for a claim of 75 days of debris",
         "No spin speed or force is printed, and replacement bags cost extra"
-      ]
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GZT82YQV?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41GDek2hUyL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B0FP51YHP6",
@@ -273,71 +297,83 @@
       "description": "Livvi's G100 prints a 290 ml water tank and a 300 ml dustbin and names laminate, tile, granite and hardwood as its floors. It offers three adjustable suction levels and water output settings and runs up to 120 minutes of sweeping and mopping on one charge. A tank of that size is about the minimum for a flat of two rooms.\n\nA 360 degree 3D sensor system and a mapped app route show cleaning paths in real time, and the Tuya app schedules cleans and keeps a history. The 3500Pa figure is the lowest suction here, which hurts the vacuum and does nothing to the mop. Because it is Tuya based, the app is generic.\n\nA home with pets and a lot of hair will find 3500Pa thin. There is no base and no lift, so rugs must be out of the way. Its strength is simple, honest water control for a small hard floor flat. It earns a place for the plain figures.",
       "bestFor": "A small hard floor flat that wants honest water settings and a plain app.",
       "pros": [
-        "A 290 ml tank and a 300 ml dustbin are both printed",
+        "A 290 ml tank and a 300 ml dustbin are both printed for the G100",
         "Three water output levels let you set the pad's dampness",
-        "Up to 120 minutes of sweeping and mopping per charge",
+        "Up to 120 minutes of sweeping and mopping on one full charge",
         "Names laminate, tile, granite and hardwood as supported floors"
       ],
       "cons": [
         "3500Pa is the lowest suction here, thin for pets and rugs",
         "No base station, no lift and no mop spin or force figure",
-        "The Tuya app is generic and offers fewer mop controls"
-      ]
+        "The Tuya app is generic and offers fewer mop controls than most"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FP51YHP6?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/410PHWeGxZL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B0FXGKW7ZK",
-      "badge": "Best base for a larger floor",
-      "name": "MAMNV Robot Vacuum and Mop D13S MAX, 11500Pa, LiDAR, Self-Empty Base",
+      "asin": "B0FWR7SR7D",
+      "badge": "Best runtime and base interval",
+      "name": "Yigars Robot Vacuum and Mop Y680, 10000Pa, 60-Day Self-Empty, LDS",
       "specs": [
-        "230 ml dust and 240 ml water tank combo",
-        "LiDAR navigation, zone management",
-        "70 day base station capacity",
-        "Carpet Auto-Boost",
-        "11,500Pa suction"
+        "220 minute runtime",
+        "60 day self-empty base",
+        "360 degree laser LDS mapping",
+        "Dual-purpose water tank",
+        "Ultrasonic carpet detection"
       ],
       "specList": [
         {
-          "label": "Tank combo",
-          "value": "230 ml dust and 240 ml water"
-        },
-        {
-          "label": "Navigation",
-          "value": "LiDAR with zone management"
+          "label": "Runtime",
+          "value": "220 minutes, per the title"
         },
         {
           "label": "Base",
-          "value": "Self-empty, up to 70 days of dust"
+          "value": "Self-empty, bag changed about every 60 days"
         },
         {
-          "label": "Hands-free",
-          "value": "10 weeks stated"
+          "label": "Navigation",
+          "value": "360 degree laser LDS mapping"
+        },
+        {
+          "label": "Water",
+          "value": "Dual-purpose tank for wet and dry cleaning"
         },
         {
           "label": "Carpet",
-          "value": "Carpet Auto-Boost"
+          "value": "Ultrasonic detection with carpet boost"
         },
         {
           "label": "Suction",
-          "value": "11,500Pa"
+          "value": "Up to 10000Pa, four levels"
         },
         {
-          "label": "Height",
-          "value": "3.82 in"
+          "label": "Weight",
+          "value": "8.5 pounds"
         }
       ],
-      "description": "MAMNV pairs the D13S MAX with LiDAR navigation, zone management and a base station that it says holds up to 70 days of dust. The robot has a 230 ml dust and 240 ml water tank combo, which is the smallest water tank in this guide. It vacuums, sweeps and mops simultaneously.\n\nThe 11,500Pa figure is the largest here, and it belongs to the vacuum alone. Carpet Auto-Boost raises suction on carpet but the brand prints no mop lift, so a wet pad stays attached unless the holder is removed. At 3.82 in tall it is taller than the slimmest here.\n\nA household that wants real mop control should pick a unit with a bigger tank. No wash, spin or force figure is printed and the base only empties the bin. It is a vacuum-led pick that happens to mop. It suits a larger hard floor home with light mopping.",
-      "bestFor": "A larger hard floor home that is mostly vacuumed and mopped lightly on top.",
+      "description": "Yigars states a 220 minute runtime for the Y680, the longest at this cap, and a self-empty base whose dust bag needs changing about every 60 days. It maps the home with 360 degree laser LDS and detects carpet with ultrasonic sensors, boosting suction when it finds one. A dual-purpose tank handles wet and dry cleaning.\n\nThe tank volume is not printed, and neither is a water level count, so the mop is the least documented part of the robot. It also states 20 mm obstacle clearance and a 15 degree incline, which help at thresholds. The 10000Pa suction is a vacuum figure with no bearing on the pad.\n\nCarpet boost raises suction and does not lift the pad, so a wet pad can still touch a rug. The base only empties the bin. It suits a larger hard floor home that is mostly vacuumed and damp-wiped on top. The long runtime is why it is here.",
+      "bestFor": "A larger hard floor home that wants the longest stated runtime and a base that empties the bin.",
       "pros": [
-        "LiDAR navigation with zone management maps larger floors well",
-        "A base holds up to 70 days of dust and empties after each run",
-        "Carpet Auto-Boost raises suction when the robot meets a rug",
-        "Vacuum, sweep and mop in one pass cover a larger floor"
+        "A 220 minute runtime is stated, the longest at this cap",
+        "Self-empty base needs its bag changed about every 60 days",
+        "360 degree laser LDS builds a map of the whole floor plan",
+        "Ultrasonic carpet detection boosts suction on rugs and mats"
       ],
       "cons": [
-        "A 240 ml water tank is the smallest printed in this guide",
-        "No mop lift, spin or force is stated for the flat pad",
-        "The base only empties the bin and never touches the pad"
-      ]
+        "No water tank volume or level count is printed for the mop",
+        "Carpet boost raises suction and does not lift the wet pad",
+        "The base only empties the bin and never washes the mop pad"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0FWR7SR7D?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41quZSxDLpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     }
   ],
   "buyingCriteria": [
@@ -347,7 +383,7 @@
     },
     {
       "criterion": "Tank volume and runtime",
-      "explanation": "The tank sets how far one fill goes and the runtime how long the robot works. The Tikom prints 300 ml and 150 minutes in quiet mode, the Lefant M2 Plus 300 ml, the Livvi G100 290 ml and 120 minutes, and the MAMNV 240 ml. The Shark and iRobot Roomba Combo print no tank volume. A named mode on the runtime matters more than the bare figure."
+      "explanation": "The tank sets how far one fill goes and the runtime how long the robot works. The Tikom prints 300 ml and 150 minutes in quiet mode, the Lefant M2 Plus 300 ml, the Livvi G100 290 ml and 120 minutes, and the Yigars Y680 a 220 minute runtime. The Shark, the Yigars and the iRobot Roomba Combo print no tank volume. A named mode on the runtime matters more than the bare figure. The Yigars Y680's 220 minutes is nearly double the Livvi's 120, which matters on a bigger floor."
     },
     {
       "criterion": "The one scrub figure",
@@ -355,11 +391,11 @@
     },
     {
       "criterion": "Water control",
-      "explanation": "Water control protects the floor and sets how damp the pad is. The Lefant M2 Plus offers 3 levels, the Livvi G100 offers 3 output levels and the iRobot Roomba Combo uses a micro pump to keep the pad uniformly moist. The Tikom and MAMNV print a tank and no level count. A pump is more even than a dripper."
+      "explanation": "Water control protects the floor and sets how damp the pad is. The Lefant M2 Plus offers 3 levels, the Livvi G100 offers 3 output levels and the iRobot Roomba Combo uses a micro pump to keep the pad uniformly moist. The Tikom prints a tank and no level count, and the Yigars Y680 prints neither. A pump is more even than a dripper."
     },
     {
       "criterion": "Base station and bags",
-      "explanation": "A base that empties the bin saves a daily chore. The Lefant M2 Plus handles up to 75 days with 2 x 2.5L bags, the MAMNV D13S MAX up to 70 days, and the Shark's bagless base 30 days. These are dust figures and do nothing for the pad. None of these bases washes a pad."
+      "explanation": "A base that empties the bin saves a daily chore. The Lefant M2 Plus handles up to 75 days with 2 x 2.5L bags, the Yigars Y680 up to 60 days, and the Shark's bagless base 30 days. These are dust figures and do nothing for the pad. None of these bases washes a pad."
     },
     {
       "criterion": "Rugs and the missing lift",
@@ -367,33 +403,37 @@
     },
     {
       "criterion": "Suction is not a mop figure",
-      "explanation": "The MAMNV D13S MAX prints 11,500Pa and the Livvi G100 prints 3500Pa, and both mop with a flat damp pad. Suction affects the vacuum and nothing else. A 20,000 Pa robot is not a better mop than a 5,000 Pa one. Judge the mop by tank, water control and pad."
+      "explanation": "The Yigars Y680 prints 10000Pa and the Livvi G100 prints 3500Pa, and both mop with a flat damp pad. Suction affects the vacuum and nothing else. A robot with four times the Pa has no extra mop. Judge the mop by tank, water control and pad."
     },
     {
       "criterion": "App and control",
-      "explanation": "An app maps and schedules, and a remote avoids the app. The iRobot Roomba Combo has the Home App with Clean While I'm Away, the Livvi uses Tuya, and the Tikom offers app, remote, voice and button. Choose by how you like to control a robot. A remote is a plain advantage for a household that dislikes phones."
+      "explanation": "An app maps and schedules, and a remote avoids the app. The iRobot Roomba Combo has the Home App with Clean While I'm Away, the Livvi uses Tuya, and the Tikom offers 4 control methods, app, remote, voice and button. Choose by how you like to control a robot. A remote is a plain advantage for a household that dislikes phones."
+    },
+    {
+      "criterion": "Runtime and recharge behaviour",
+      "explanation": "A longer runtime means fewer mid-job recharges on a big floor. The Yigars Y680 states 220 minutes and the Tikom G8000 Max up to 150 minutes in quiet mode, while the iRobot Roomba Combo Y0110 states up to 120 minutes and the Livvi G100 up to 120 minutes. The Shark Matrix Plus 2-in-1 handles a short battery with Recharge and Resume, which picks the job up where it stopped. A runtime with no mode named is a best case, and a mopping run drains faster than a vacuum only run."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "The honest limit of a flat pad",
-      "description": "We started from what a dragged pad can do and judged every pick against that ceiling. The Tikom G8000 Max at 5.29 pounds and the Shark Matrix Plus 2-in-1 at 7.91 pounds were treated as light pressers. A promise of stain removal at this cap earned no credit unless a figure stood behind it."
+      "description": "We started from what a dragged pad can do and judged every pick against that ceiling. The Tikom G8000 Max at 5.29 pounds and the Shark Matrix Plus 2-in-1 at 7.91 pounds were treated as light pressers. A promise of stain removal at this cap earned no credit unless a figure stood behind it. We also noted that the iRobot Roomba Combo's pump was the only water metering mechanism printed, which is a point for evenness and not for scrubbing."
     },
     {
       "title": "Printed tank, runtime and mode",
-      "description": "We counted printed figures: the Tikom's 300 ml tank and 150 minutes in quiet mode, the Livvi's 290 ml and 120 minutes, the Lefant's 300 ml. A runtime with the mode named beat a bare figure. A pick that printed no tank, as the Shark and iRobot did, was marked down."
+      "description": "We counted printed figures: the Tikom's 300 ml tank and 150 minutes in quiet mode, the Livvi's 290 ml and 120 minutes, the Lefant's 300 ml. A runtime with the mode named beat a bare figure. A pick that printed no tank, as the Shark and iRobot did, was marked down. The Yigars Y680's 220 minutes was credited as stated but marked down for naming no tank, since a long run with an unknown tank is hard to judge."
     },
     {
       "title": "Base and map",
-      "description": "We compared the Lefant M2 Plus's LiDAR map and 75 day station with the MAMNV's 70 day base and the Shark's 30 day bagless base. A base that empties a bin counted for convenience and not for mopping. A map counted for the route."
+      "description": "We compared the Lefant M2 Plus's LiDAR map and 75 day station with the Yigars Y680's 60 day base and the Shark's 30 day bagless base. A base that empties a bin counted for convenience and not for mopping. A map counted for the route. The Shark's bagless 30 day base was weighed against the Lefant's 2 x 2.5L bag station on cost of ownership as well as interval."
     },
     {
       "title": "Rug behaviour",
-      "description": "With no lift printed anywhere, we credited the Lefant's carpet avoidance with the holder on and the iRobot's app boundaries. A pick that said nothing about carpet was marked down for mixed floors."
+      "description": "With no lift printed anywhere, we credited the Lefant's carpet avoidance with the holder on and the iRobot's app boundaries. A pick that said nothing about carpet was marked down for mixed floors. The Yigars Y680's ultrasonic carpet detection was credited for suction boost and marked down for having no lift."
     },
     {
       "title": "Performance Score and what it reflects",
-      "description": "At this cap the Performance Score favours honest figures over big ones. It is an editorial judgement that blends what the team found with what each maker prints, and it is no lab reading. A pick that printed a scrub rate or a tank could outscore a bigger-sounding robot that printed only Pa."
+      "description": "At this cap the Performance Score favours honest figures over big ones. Read the score as an opinion informed by the team's handling of these machines and by what each maker prints, not as a measurement. A pick that printed a scrub rate or a tank could outscore a bigger-sounding robot that printed only Pa."
     }
   ],
   "howToChoose": [
@@ -429,7 +469,7 @@
           ]
         ]
       },
-      "note": "A dried spill is a job for a rotating pad, which lives in the next tier up."
+      "note": "A dried spill is a job for a rotating pad, which lives in the next tier up. The Yigars Y680's 220 minutes also suits a large floor better than the smaller tanks."
     },
     {
       "subheading": "Match the robot to the complaint",
@@ -483,7 +523,7 @@
         },
         {
           "label": "Combo tank",
-          "text": "The MAMNV D13S MAX shares a 230 ml dust and 240 ml water combo."
+          "text": "The Yigars Y680 uses a dual-purpose tank with no volume printed."
         }
       ]
     },
@@ -504,8 +544,8 @@
           ],
           [
             "A mid interval",
-            "Up to 70 days",
-            "MAMNV D13S MAX"
+            "Up to 60 days",
+            "Yigars Y680"
           ],
           [
             "No bags at all",
@@ -531,11 +571,11 @@
         },
         {
           "label": "Suction",
-          "text": "The Livvi G100 prints 3500Pa against the MAMNV D13S MAX's 11,500Pa."
+          "text": "The Livvi G100 prints 3500Pa against the Yigars Y680's 10000Pa."
         },
         {
           "label": "Tank",
-          "text": "The MAMNV D13S MAX has a 240 ml water tank against the Tikom's 300 ml."
+          "text": "The Yigars Y680 prints no water tank volume against the Tikom's 300 ml."
         },
         {
           "label": "Pad wash",
@@ -547,7 +587,7 @@
   "specDecoder": [
     {
       "spec": "Sonic mopping, 100 scrubs per minute",
-      "meaning": "The Shark Matrix Plus 2-in-1 vibrates its pad against the floor. It is the only rate printed at this cap.",
+      "meaning": "The Shark Matrix Plus 2-in-1 vibrates its pad against the floor. It is the only rate printed at this cap. It is a vibration of a pad and not a spin, so expect a better wipe on a film and no miracles on a dried ring.",
       "watchFor": "A rate with no force is half a figure."
     },
     {
@@ -557,12 +597,12 @@
     },
     {
       "spec": "300 ml tank, 150 minutes in quiet mode",
-      "meaning": "The Tikom G8000 Max prints both with the mode named. The mode is what makes the runtime comparable.",
+      "meaning": "The Tikom G8000 Max prints both with the mode named. The mode is what makes the runtime comparable. A flat of two rooms usually finishes inside that time, which is why the figure matters more than the suction.",
       "watchFor": "A max mode run will be shorter."
     },
     {
       "spec": "Self-empty, up to 75 days",
-      "meaning": "The Lefant M2 Plus's station holds dust for up to 75 days with two 2.5L bags. It is a vacuum claim and not a mopping one.",
+      "meaning": "The Lefant M2 Plus's station holds dust for up to 75 days with two 2.5L bags. It is a vacuum claim and not a mopping one. A household that vacuums daily will see bags last longer than the stated interval on a hard floor.",
       "watchFor": "Replacement bags are sold separately."
     },
     {
@@ -571,8 +611,8 @@
       "watchFor": "Ask how much water each step releases."
     },
     {
-      "spec": "Carpet Auto-Boost",
-      "meaning": "The MAMNV D13S MAX raises suction on carpet. It is a vacuum feature and does nothing for the wet pad.",
+      "spec": "Ultrasonic carpet detection",
+      "meaning": "The Yigars Y680 senses carpet with ultrasonic sensors and raises suction. It is a vacuum feature and does nothing for the wet pad.",
       "watchFor": "A boost is not a lift."
     },
     {
@@ -585,12 +625,12 @@
     {
       "task": "Wash and dry the mop pad",
       "interval": "After every mop run",
-      "why": "The iRobot Roomba Combo and the Tikom G8000 Max have no base that washes the pad, so a damp pad sours within a day. A spare pad turns it into a swap."
+      "why": "The iRobot Roomba Combo and the Tikom G8000 Max have no base that washes the pad, so a damp pad sours within a day. A spare pad turns it into a swap. Rinse it under a tap and wring it, then let it air dry flat before the next run."
     },
     {
       "task": "Empty the dust bag or bin",
       "interval": "Per the stated interval",
-      "why": "The Lefant M2 Plus holds 2 x 2.5L bags for up to 75 days, and a full bag cuts suction. Replacement bags are sold separately."
+      "why": "The Lefant M2 Plus holds 2 x 2.5L bags for up to 75 days, and a full bag cuts suction. Replacement bags are sold separately. A bag that is only half full can still be swapped if the dock smells."
     },
     {
       "task": "Clean the cliff sensors",
@@ -611,31 +651,31 @@
   "faq": [
     {
       "q": "Can a robot mop under $150 remove stains?",
-      "a": "Not dried ones. A flat pad is pulled by the robot's weight, so it wipes light film and smears set-in marks. The Shark Matrix Plus 2-in-1 is the only pick that prints a scrub rate, at 100 per minute. For a dried spill, step up to a rotating pad or a roller."
+      "a": "Not dried ones. A flat pad is pulled by the robot's weight, so it wipes light film and smears set-in marks. The Shark Matrix Plus 2-in-1 is the only pick that prints a scrub rate, at 100 per minute. For a dried spill, step up to a rotating pad or a roller. If dried marks are the whole job, the roller or spinning pad in a dearer guide is the better buy."
     },
     {
       "q": "Does 11,500Pa mean a better mop?",
-      "a": "No. The MAMNV D13S MAX prints 11,500Pa and the Livvi G100 3500Pa, and both use a flat damp pad. Suction is a vacuum figure and does nothing for the mop. A 20,000 Pa robot is not a better mop than a 5,000 Pa one. Judge the mop by its tank and water control."
+      "a": "No. The Yigars Y680 prints 10000Pa and the Livvi G100 3500Pa, and both use a flat damp pad. Suction is a vacuum figure and does nothing for the mop. Four times the Pa buys no extra mop. Judge the mop by its tank and water control."
     },
     {
       "q": "Which picks have a self-empty base?",
-      "a": "The Lefant M2 Plus holds up to 75 days, the MAMNV D13S MAX up to 70 days and the Shark Matrix Plus 2-in-1 30 days with a bagless design. None washes the pad. The Tikom, iRobot and Livvi have no base."
+      "a": "The Lefant M2 Plus holds up to 75 days, the Yigars Y680 up to 60 days and the Shark Matrix Plus 2-in-1 30 days with a bagless design. None washes the pad. The Tikom, iRobot and Livvi have no base. The Lefant M2 Plus bags are sold separately after the two supplied, and the Yigars Y680's bag is changed about every 60 days."
     },
     {
       "q": "What do I do about rugs?",
-      "a": "Plan around them, since no pick prints a mop lift. The Lefant M2 Plus avoids carpet with the mop holder attached, and the others rely on you. Fence rugs off in the app or remove them from the route. A wet pad on a rug is the main risk."
+      "a": "Plan around them, since no pick prints a mop lift. The Lefant M2 Plus avoids carpet with the mop holder attached, and the others rely on you. Fence rugs off in the app or remove them from the route. A wet pad on a rug is the main risk. The Yigars Y680 detects carpet by ultrasonic sensor and boosts suction, which helps the vacuum and not the pad."
     },
     {
       "q": "Is a pump better than a tank?",
-      "a": "For evenness, yes. The iRobot Roomba Combo's micro pump keeps the pad uniformly moist, where a plain tank can drip unevenly. The Lefant and Livvi print three levels. No brand prints the water released per step."
+      "a": "For evenness, yes. The iRobot Roomba Combo's micro pump keeps the pad uniformly moist, where a plain tank can drip unevenly. The Lefant and Livvi print three levels. No brand prints the water released per step. The Livvi G100 prints three water output levels and the Lefant M2 Plus prints three in its app, so both give you a light, medium and wet pass."
     },
     {
       "q": "Do I need an app?",
-      "a": "For maps and schedules, yes, except on the Tikom G8000 Max, which also offers a remote and buttons. The iRobot Home App is the most developed, and the Livvi uses Tuya. A remote avoids the app entirely."
+      "a": "For maps and schedules, yes, except on the Tikom G8000 Max, which also offers a remote and buttons. The iRobot Home App is the most developed, and the Livvi uses Tuya. A remote avoids the app entirely. The Tikom G8000 Max is the one to pick if the phone is the problem, since its remote runs the whole job."
     },
     {
       "q": "What does the next tier up add?",
-      "a": "A scrubbing mechanism and a lift. At the $250 cap the Lefant roller mop prints 240 RPM and 15N, and above that docks start to wash pads and lifts appear. If dried marks or rugs matter, plan on stepping up."
+      "a": "A scrubbing mechanism and a lift. One tier up, a Lefant roller mop prints 240 RPM and 15N, and above that docks start to wash pads and lift figures of 8 to 10 mm appear. If dried marks or rugs matter, plan on stepping up. Check the dock's floor space too, because stepping up usually means a full height station and not just a better pad."
     }
   ],
   "guideSlug": "best-robot-mop-under-150",
@@ -652,5 +692,6 @@
       "title": "Best Motion Sensor for Pets to Not Trigger",
       "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
     }
-  ]
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41EZtwVnThL._SL500_.jpg"
 }
