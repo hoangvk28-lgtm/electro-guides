@@ -195,61 +195,57 @@
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B0GJSFFLXZ",
-      "badge": "Best Gen 4 efficiency claim with a TBW trap at 500GB",
-      "name": "SANDISK Optimus 5100 500GB NVMe SSD, PCIe 4.0, M.2 2280, Up to 6,600MB/s",
+      "asin": "B0GX6QGV2G",
+      "badge": "Best printed write speed with TLC named",
+      "name": "Taimi 256GB NVMe SSD PCIe Gen3x4 M.2 2280 TME38MB256",
       "specs": [
-        "PCIe 4.0, 500GB, M.2 2280",
-        "6,600 MB/s read, 5,600 write",
-        "BiCS8 QLC, power efficient",
-        "1,200 TBW belongs to 4TB"
+        "PCIe Gen3x4, 256GB, M.2 2280",
+        "3,200 MB/s read, 2,700 write",
+        "3D TLC NAND",
+        "No TBW or term printed"
       ],
       "specList": [
         {
           "label": "Interface",
-          "value": "PCIe 4.0, M.2 2280"
+          "value": "PCIe Gen3x4, M.2 2280"
         },
         {
           "label": "Capacity",
-          "value": "500GB, range to 4TB"
-        },
-        {
-          "label": "NAND",
-          "value": "8th generation BiCS QLC 3D CBA"
+          "value": "256GB"
         },
         {
           "label": "Sequential read",
-          "value": "Up to 6,600 MB/s at 500GB"
+          "value": "Up to 3,200 MB/s"
         },
         {
           "label": "Sequential write",
-          "value": "Up to 5,600 MB/s at 500GB"
+          "value": "Up to 2,700 MB/s"
         },
         {
-          "label": "Endurance",
-          "value": "1,200 TBW on the 4TB model only"
+          "label": "NAND",
+          "value": "3D TLC"
         },
         {
-          "label": "Software",
-          "value": "SANDISK Dashboard"
+          "label": "Random",
+          "value": "Up to 600K IOPS read"
         }
       ],
-      "description": "The Optimus 5100 at 500GB is the best example of the TBW trap, because its text prints 1,200 TBW and the figure belongs to the 4TB model. At 500GB the drive prints no TBW of its own, and the 1,200 would be an overstatement by a large factor. It states 6,600 MB/s read and 5,600 MB/s write for this size, 8th generation BiCS QLC NAND and a power efficient design.\n\nQLC and a missing size-correct TBW are the two reasons it ranks fourth despite the best speed. The text also gives 7,100 MB/s read and 6,700 write, which belong to the 1TB and 2TB models and not to this one, which is a second capacity trap in the same paragraph. The Dashboard software handles health and firmware.\n\nPass if you want an endurance number you can use at this size, and consider it when speed and low power matter more than the durability arithmetic. For a laptop that mostly reads, it is a quick drive. I would not use its 1,200 TBW in any calculation about the 500GB model.",
-      "bestFor": "A read-heavy Gen 4 laptop where speed and low power outweigh a TBW.",
+      "description": "The Taimi 256GB is the fast writer of the Gen 3 group and the one that shows the cost of printing speeds without durability. Taimi prints 3,200 MB/s read and 2,700 MB/s write at this size, 3D TLC NAND, and a random read figure up to 600K IOPS. It fits any M.2 2280 PCIe Gen3 slot, and the six-times-faster-than-SATA line in its text is a slogan with no test behind it.\n\nWhat it does not print is the part this guide is about. There is no TBW, no warranty term and no controller in the text, so the 256GB buyer has speeds and a NAND type and nothing to divide. The speed figures are bursts and the rate after the cache fills is not stated.\n\nChoose it over the fanxiang S500 Pro only if you value the write figure above a stated endurance number. The Taimi 256GB with the OL suffix is the cooler sibling with a heatsink and a three year term, and it is slower. This is the wrong pick for anyone who wants a number to hold the maker to, and the right one for a secondary drive that will rarely fill.",
+      "bestFor": "A secondary Gen 3 drive where write speed matters more than a stated TBW.",
       "pros": [
-        "Prints 6,600 MB/s read and 5,600 MB/s write for the 500GB size",
-        "Names 8th generation BiCS QLC plainly, so the trade-off is honest",
-        "Power efficient design suits a laptop that runs on battery",
-        "SANDISK Dashboard covers health reports and firmware updates"
+        "Prints 3,200 MB/s read and 2,700 MB/s write for the 256GB size",
+        "Names 3D TLC NAND, which beats a drive that will not say which",
+        "Fits any M.2 2280 PCIe Gen3 slot in a desktop or a laptop upgrade",
+        "Random read is printed as up to 600K IOPS, which few rivals here state"
       ],
       "cons": [
-        "The 1,200 TBW printed belongs to the 4TB model, not this drive",
-        "QLC writes fall further than TLC once the SLC cache fills",
-        "No warranty term is printed for the 500GB model, only a speed table"
+        "No TBW is printed, so there is no endurance figure to rely on here",
+        "No warranty term is printed in the feature text for this drive at all",
+        "Speeds are cache bursts and the post-cache rate is not stated at all"
       ],
       "rank": 4,
-      "amazonUrl": "https://www.amazon.com/dp/B0GJSFFLXZ?tag=electroguides-amz-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/31vrQR7yqnL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0GX6QGV2G?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/319bVSoEviL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
@@ -378,11 +374,11 @@
     },
     {
       "criterion": "Turn TBW into rewrites",
-      "explanation": "A TBW figure only means something once you divide it by the capacity. The S500 Pro's 160 TBW over 256GB is about 625 rewrites, and the S501Q's 160 TBW over 512GB is about 312. The SANDISK Optimus 5100's 1,200 TBW over 4TB would be 300 rewrites, and over 500GB it would be 2,400, which is why its figure must not be borrowed. Rewrites let you compare drives of different sizes honestly, and a desktop that writes 20GB a day would need decades to reach any of them. At that rate the S501Q's 160 TBW lasts more than 20 years."
+      "explanation": "A TBW figure only means something once you divide it by the capacity. The fanxiang S500 Pro's 160 TBW over 256GB is about 625 rewrites, and the S501Q's 160 TBW over 512GB is about 312. A family maximum that belongs to a 4TB top size would look eight times kinder if it were borrowed for a 500GB sibling, which is why a figure must stay with its own capacity. Rewrites let you compare drives of different sizes honestly, and a desktop that writes 20GB a day would need decades to reach any of them. At that rate the S501Q's 160 TBW lasts more than 20 years."
     },
     {
       "criterion": "The family-maximum trap",
-      "explanation": "Several pages print a TBW that belongs to the largest model in a family. The SANDISK Optimus 5100 prints 1,200 TBW for its 4TB drive on every size's page, so the 500GB buyer sees a number that is not theirs. A small drive carries a small share of that, roughly in proportion to capacity. If a listing shows a TBW beside a capacity range, assume it is the top one, and look for a figure tied to your size. The fanxiang pair avoid the problem by naming the capacity in the sentence."
+      "explanation": "Several pages print a TBW that belongs to the largest model in a family, and the drive on sale carries a share of it in proportion to capacity. If a page shows a TBW beside a capacity range, assume it is the top one, and look for a figure tied to your size. The fanxiang pair avoid the problem by naming the capacity in the sentence. The Taimi 256GB, the G50 and the KingSpec avoid it by printing no TBW at all, which is less helpful but not misleading."
     },
     {
       "criterion": "Written terms and what they end at",
@@ -390,11 +386,11 @@
     },
     {
       "criterion": "NAND type and what it implies",
-      "explanation": "The fanxiang S500 Pro names TLC, the TEAMGROUP G50 names 3D TLC, the SANDISK Optimus 5100 names QLC, and the KingSpec lists TLC/QLC without choosing. QLC wears faster and writes slower than TLC, so a drive that will not choose is best assumed to be the weaker. For a durability argument, the NAND line is the support the TBW figure rests on. The S500 Pro is the only pick with both a TLC statement and a TBW at its own size. The fanxiang S501Q names only 3D NAND, which is why its TBW is less reassuring than it looks."
+      "explanation": "The fanxiang S500 Pro names TLC, the TEAMGROUP G50 names 3D TLC, the Taimi 256GB names 3D TLC, and the KingSpec lists TLC/QLC without choosing. QLC wears faster and writes slower than TLC, so a drive that will not choose is best assumed to be the weaker. For a durability argument, the NAND line is the support the TBW figure rests on. The S500 Pro is the only pick with both a TLC statement and a TBW at its own size. The fanxiang S501Q names only 3D NAND, which is why its TBW is less reassuring than it looks."
     },
     {
       "criterion": "Speed at the size, and what it hides",
-      "explanation": "The fanxiang S501Q reads at 3,000 MB/s and writes at 1,300 MB/s at 512GB, the G50 reads at 5,000 and writes at 2,500, and the Optimus 5100 reads at 6,600 and writes at 5,600 at 500GB. Faster drives are not more durable, and the Optimus has the best speed and the weakest endurance statement here. A speed figure is a burst figure from the SLC cache. The rate after the cache is left unstated by every maker here. A 160 TBW drive that slows to a few hundred MB/s on a long copy is still a durable drive."
+      "explanation": "The fanxiang S501Q reads at 3,000 MB/s and writes at 1,300 MB/s at 512GB, the G50 reads at 5,000 and writes at 2,500, and the Taimi 256GB reads at 3,200 and writes at 2,700. Faster drives are not more durable, and the Taimi has the best printed write figure and no endurance statement at all. A speed figure is a burst figure from the SLC cache. The rate after the cache is left unstated by every maker here. A 160 TBW drive that slows to a few hundred MB/s on a long copy is still a durable drive."
     },
     {
       "criterion": "Heat and the thin spreader",
@@ -402,7 +398,7 @@
     },
     {
       "criterion": "Generation and where each pick fits",
-      "explanation": "The S500 Pro, S501Q, KingSpec and Taimi are Gen 3, and the G50 and Optimus 5100 are Gen 4. Gen 3 is plenty for an office desktop or an older laptop and does not meet Sony's PCIe Gen4 x4 requirement for a PS5. The G50 and the Optimus are the two that could, and only with a heatsink Sony requires and neither includes. For most buyers at this cap, the TBW is the better reason to choose."
+      "explanation": "The S500 Pro, S501Q, KingSpec and both Taimi drives are Gen 3, and the G50 is the only Gen 4 pick. Gen 3 is plenty for an office desktop or an older laptop and does not meet Sony's PCIe Gen4 x4 requirement for a PS5. The G50 is the one that could, and it ships a thin graphene heat spreader, though TEAMGROUP does not say whether that satisfies Sony's cooling requirement and Sony does not certify any drive. For most buyers at this cap, the TBW is the better reason to choose."
     },
     {
       "criterion": "What is in the box",
@@ -410,21 +406,21 @@
     },
     {
       "criterion": "What the cap leaves out",
-      "explanation": "At this cap the larger drives that print both a TBW and a modern link are out of reach, so the table is a set of compromises. The fanxiang S500 Pro gives a TBW and TLC on Gen 3 at 256GB, the TEAMGROUP G50 gives Gen 4 and five years without a TBW, and the SANDISK Optimus 5100 gives the fastest speeds with the weakest endurance statement. A buyer who wants all three should look at the next caps, where 1TB drives print DRAM, TBW and terms together. Here, choose the compromise that matches the job."
+      "explanation": "At this cap the larger drives that print both a TBW and a modern link are out of reach, so the table is a set of compromises. The fanxiang S500 Pro gives a TBW and TLC on Gen 3 at 256GB, the TEAMGROUP G50 gives Gen 4 and five years without a TBW, and the Taimi 256GB gives the best printed write figure with no endurance statement at all. A buyer who wants all three should look at the next caps, where 1TB drives print DRAM, TBW and terms together. Here, choose the compromise that matches the job."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "TBW first",
-      "description": "We began with the one durability number, keeping every drive that prints a TBW at its own size. The fanxiang S500 Pro and S501Q printed one, the SANDISK Optimus 5100 printed another size's, and the other three printed none. The two fanxiang drives therefore led the shortlist before any other axis was applied."
+      "description": "We began with the one durability number, keeping every drive that prints a TBW at its own size. The fanxiang S500 Pro and S501Q printed one, and the other four printed none. The two fanxiang drives therefore led the shortlist before any other axis was applied."
     },
     {
       "title": "Rewrites arithmetic",
-      "description": "We then divided each TBW by its capacity: about 625 rewrites for the S500 Pro and about 312 for the S501Q. The SANDISK's 1,200 TBW was set aside as belonging to 4TB, and we did not carry it to the 500GB drive. The arithmetic put the S500 Pro ahead of the S501Q on durability per gigabyte."
+      "description": "We then divided each TBW by its capacity: about 625 rewrites for the S500 Pro and about 312 for the S501Q. A family maximum on a smaller drive's page would have been set aside and not carried to the drive on sale, and none of the six needed that treatment. The arithmetic put the S500 Pro ahead of the S501Q on durability per gigabyte."
     },
     {
       "title": "NAND and terms",
-      "description": "We compared the NAND statements and written terms. TLC on the S500 Pro and G50, QLC on the SANDISK and an undecided TLC/QLC on the KingSpec ranked in that order, and the G50's five years led the terms. The KingSpec's TLC/QLC line cost it the tie with the S500 Pro."
+      "description": "We compared the NAND statements and written terms. TLC on the S500 Pro, the G50 and the Taimi 256GB and an undecided TLC/QLC on the KingSpec ranked in that order, and the G50's five years led the terms. The KingSpec's TLC/QLC line cost it the tie with the S500 Pro."
     },
     {
       "title": "Speed and heat",
@@ -432,7 +428,7 @@
     },
     {
       "title": "Who each pick fails",
-      "description": "The buyer each pick fails differs: the S501Q fails a heavy writer, the SANDISK fails a buyer who wants a TBW at 500GB, and the KingSpec fails anyone who wants the NAND type named. The G50 fails the buyer who wants the TBW printed in the feature text."
+      "description": "The buyer each pick fails differs: the S501Q fails a heavy writer, the Taimi 256GB fails a buyer who wants any TBW or term printed, and the KingSpec fails anyone who wants the NAND type named. The G50 fails the buyer who wants the TBW printed in the feature text."
     }
   ],
   "howToChoose": [
@@ -462,9 +458,9 @@
             "TEAMGROUP T-Force G50 512GB SLC Caching"
           ],
           [
-            "Read-heavy Gen 4 laptop",
-            "Speed and efficiency",
-            "SANDISK Optimus 5100 500GB NVMe SSD"
+            "Fast writes on a Gen 3 desktop",
+            "Highest printed write",
+            "Taimi 256GB NVMe SSD PCIe Gen3x4 TME38MB256"
           ]
         ]
       },
@@ -483,8 +479,8 @@
           "text": "fanxiang S501Q prints up to 160 TBW at 512GB."
         },
         {
-          "label": "4TB only",
-          "text": "SANDISK Optimus 5100 prints 1,200 TBW for its 4TB model."
+          "label": "Speeds only",
+          "text": "Taimi 256GB prints 3,200 and 2,700 MB/s and no TBW."
         },
         {
           "label": "None",
@@ -539,8 +535,8 @@
           "text": "TEAMGROUP G50 names 3D TLC with SLC caching."
         },
         {
-          "label": "QLC",
-          "text": "SANDISK Optimus 5100 names 8th generation BiCS QLC."
+          "label": "3D TLC",
+          "text": "Taimi 256GB names 3D TLC NAND and prints speeds for its own size."
         },
         {
           "label": "Undecided",
@@ -559,9 +555,9 @@
         ],
         "rows": [
           [
-            "500GB, Gen 4",
-            "6,600 and 5,600 MB/s",
-            "SANDISK Optimus 5100 500GB NVMe SSD"
+            "256GB, Gen 3",
+            "3,200 and 2,700 MB/s",
+            "Taimi 256GB NVMe SSD PCIe Gen3x4 TME38MB256"
           ],
           [
             "512GB, Gen 4",
@@ -590,9 +586,9 @@
       "watchFor": "The same number on two sizes is two different promises, 625 and 312 rewrites."
     },
     {
-      "spec": "1,200 TBW",
-      "meaning": "SANDISK's figure for the largest Optimus 5100, 4TB.",
-      "watchFor": "It must not be applied to the 500GB drive."
+      "spec": "3,200 and 2,700 MB/s",
+      "meaning": "The Taimi 256GB's sequential read and write at its own size, printed for no other capacity.",
+      "watchFor": "Burst figures from cache, with no TBW or term to back them."
     },
     {
       "spec": "TLC/QLC",
@@ -652,12 +648,12 @@
       "a": "Because it belongs to a capacity. The S500 Pro prints 160 TBW at 256GB and the S501Q prints 160 TBW at 512GB, so the larger drive is rated for about half the rewrites per gigabyte. For a storage disk that is rarely rewritten, that is fine. For a heavy writer, take the smaller drive. The arithmetic is a plain division of the stated figures."
     },
     {
-      "q": "Can I use the SANDISK's 1,200 TBW?",
-      "a": "No. SANDISK prints 1,200 TBW for its 4TB model and the figure sits on the 500GB drive's page. The 500GB drive carries far less, and no size-correct figure is printed. Treat the number as belonging to the top of the family. The Optimus 5100 is a fine drive with an unhelpful number."
+      "q": "Can I borrow a TBW from a larger drive in the family?",
+      "a": "No. A TBW belongs to a capacity, and a figure printed for the top model says little about a smaller one. The fanxiang S500 Pro and S501Q print 160 TBW with their own sizes named, which is the standard to look for. If a page shows only a family maximum, treat your size as unrated."
     },
     {
       "q": "Is TLC better than QLC for durability?",
-      "a": "Generally yes. QLC stores four bits per cell and writes more slowly once the cache fills, and it usually carries lower endurance. The SANDISK Optimus 5100 states QLC, the fanxiang S500 Pro states TLC, and the KingSpec states TLC/QLC without choosing. Where a drive will not say, assume the weaker. The G50 and the S500 Pro are the TLC picks here."
+      "a": "Generally yes. QLC stores four bits per cell and writes more slowly once the cache fills, and it usually carries lower endurance. The fanxiang S500 Pro and the Taimi 256GB state TLC, and the KingSpec states TLC/QLC without choosing. Where a drive will not say, assume the weaker. The G50 and the S500 Pro are the TLC picks with the most complete statements here."
     },
     {
       "q": "Should I buy the five year G50 or the TBW-printing fanxiang?",
@@ -669,7 +665,7 @@
     },
     {
       "q": "Will these work in a PS5?",
-      "a": "The G50 and the SANDISK Optimus 5100 are Gen 4 and could meet Sony's PCIe Gen4 x4 rule, but neither includes the heatsink Sony requires. The other four are Gen 3 and do not qualify. A PS5 buyer should read the console guides, where drives arrive cooled. The G50 at 512GB would need a separate heatsink."
+      "a": "The G50 is the only Gen 4 pick and could meet Sony's PCIe Gen4 x4 rule. It ships a thin graphene heat spreader, but TEAMGROUP does not say whether that satisfies Sony's cooling requirement. The other five are Gen 3 and do not qualify. A PS5 buyer should read the console guides, where drives arrive cooled."
     }
   ],
   "relatedGuides": [

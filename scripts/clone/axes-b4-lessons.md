@@ -610,3 +610,52 @@ Three writers have now hit this. The bullets are the specification.
 A station's own wording and a "full bag cuts suction" line were what
 frame-counted across its capped siblings. When one brand anchors several guides,
 its product facts are the frames to watch, not the mandated sentences.
+
+---
+
+# Added by writer AC, the second cap repair. The count is not the lineup.
+
+Writer AC repaired 4 of its 7 guides and refused the other 3, correctly, with
+the evidence. Its first lesson is the sharpest correction a writer has made to a
+coordinator brief in this wave.
+
+## "The pool holds 7 to 13 under-cap items" was a COUNT, not a lineup
+
+My brief gave that figure as proof no pool was thin. Writer AC checked what
+those items actually were. In the NVMe pools most of the `underCap: true` items
+were **heatsink covers, screw kits, Xbox expansion cards, 2230-to-2280 adapters
+and Gen3 drives** that fail the guide's own class test.
+
+**Before you brief or accept a capped lineup, count the under-cap items that
+pass the guide's class test, not the raw `underCap: true` count.** The two
+figures can differ by everything: one pool had 7 under-cap items and 0 rankable
+drives.
+
+A later keyword retry grew those pools to 46 and 41 items and the rankable count
+stayed at zero, which is what turned a repair into a recorded skip.
+
+## A pool can be honestly empty of the product its slug names
+
+Sony requires PCIe Gen4 x4 and recommends 5,500 MB/s, and requires cooling
+rather than suggesting it. In this corpus that puts every qualifying drive above
+$75. No swap fixes that. **The answer is a re-search and then a skip, not a
+weaker pick**, and both PS5 caps plus the Steam Deck under-50 cap were skipped
+on exactly that evidence.
+
+## `selfcheck`'s five-pick floor can conflict with a thin capped pool
+
+`best-nvme-ssd-for-steam-deck-under-50` had four rankable 2230 drives against a
+floor of five. The floor is not the thing to relax: a Steam Deck ships with 64GB
+to 512GB, so a guide recommending a 64GB upgrade is bad advice whatever the gate
+says. **When the floor and the market disagree, the slug goes.**
+
+## Two smaller ones worth having
+
+- **In a rewrite, bullets are the recurring cost.** Write them at 70 or more
+  characters, not 62: a rewritten bullet shrinks as you tighten it.
+- **A "ships with" claim must come from the feature bullets.** The Amazon
+  features list often names only a crumb tray, so "ships a rack" needs the
+  bullet that says so.
+- Reusing one `howToChoose` note, `howWeEvaluated` filler or `bestFor` line
+  across sibling guides is what trips `cross-dupe`. Vary those at drafting time,
+  not after the gate complains.

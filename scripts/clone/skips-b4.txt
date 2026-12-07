@@ -13,3 +13,24 @@ best-laptop-cooling-pad-for-17-inch-laptops-under-20
 #   15.6-inch pad would recommend a pad that cannot hold the reader's laptop.
 #   The base guide best-laptop-cooling-pad-for-17-inch-laptops and the
 #   -under-30 cap both ship, so the family loses only its cheapest cap.
+best-nvme-ssd-for-ps5-expansion-under-50
+#   Zero rankable picks. Sony requires PCIe Gen4 x4 and recommends 5,500 MB/s,
+#   and in this data every Gen4 drive meeting that sits above the cap. After a
+#   keyword retry took the pool from 27 to 46 items, the 7 under-cap items are
+#   3 heatsink covers, a screw kit, an Xbox expansion card and two Gen3 drives
+#   (Taimi 256GB, fanxiang S501 128GB). Gen3 fails Sony's requirement outright.
+#   A thin market, not a thin pool: the base guide and the whole ps5-expansion
+#   argument ship in best-nvme-ssd-for-ps5-expansion.
+best-nvme-ssd-for-ps5-expansion-under-75
+#   Same reason. Pool grew 28 -> 41 on fresh Gen4 and heatsink keywords and
+#   still yields 0 rankable Gen4 drives under the cap: 4 covers or heatsinks,
+#   an Xbox card and two Gen3 Taimi drives. The WD_BLACK SN850P carries no
+#   price in the data, and the cheapest qualifying Gen4 1TB is $109.99.
+best-nvme-ssd-for-steam-deck-under-50
+#   Four rankable picks against a selfcheck floor of five. The only 2230 drives
+#   under the cap are a Foresee 64GB, a Dogfish 128GB, a GAMERKING 128GB and a
+#   GizPro Micron 256GB; the remaining under-cap items are 2230-to-2280 adapter
+#   cards and a "DIY modified 4TB" adapter, which are not drives. The WD SN530
+#   and Kioxia KBG40 are both over cap. Editorially this is the right outcome
+#   anyway: a Deck ships with 64GB to 512GB, so recommending a 64GB or 128GB
+#   upgrade is poor advice. The base guide and the -under-75 cap both ship.

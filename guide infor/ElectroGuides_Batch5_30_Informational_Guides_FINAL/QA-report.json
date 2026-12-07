@@ -1,0 +1,68 @@
+{
+  "articles": 30,
+  "total_words": 100044,
+  "min_words": 3229,
+  "max_words": 3480,
+  "all_at_least_3000": true,
+  "exact_duplicate_paragraphs": 0,
+  "exact_duplicate_long_sentences": 0,
+  "max_8word_jaccard_pair": {
+    "files": [
+      "13-wifi-6-vs-6e-vs-7-explained.html",
+      "14-wifi-channel-width-20-40-80-160-320mhz.html"
+    ],
+    "score": 0.027574829130332313
+  },
+  "8word_phrases_in_5_or_more_articles": 101,
+  "top_common_8grams": [
+    [
+      "requirement faq what should i verify first about",
+      30
+    ],
+    [
+      "question which limit appears first in the real",
+      10
+    ],
+    [
+      "to the complete workload electroguides groups the relevant",
+      10
+    ],
+    [
+      "which limit appears first in the real setup",
+      10
+    ],
+    [
+      "a failure confined to the second pass makes",
+      9
+    ],
+    [
+      "again near its demanding end a failure confined",
+      9
+    ],
+    [
+      "and again near its demanding end a failure",
+      9
+    ],
+    [
+      "demanding end a failure confined to the second",
+      9
+    ],
+    [
+      "end a failure confined to the second pass",
+      9
+    ],
+    [
+      "failure confined to the second pass makes the",
+      9
+    ],
+    [
+      "its demanding end a failure confined to the",
+      9
+    ],
+    [
+      "near its demanding end a failure confined to",
+      9
+    ]
+  ],
+  "em_dash_count": 0
+}

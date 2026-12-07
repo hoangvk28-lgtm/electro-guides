@@ -12,15 +12,15 @@
   "buyingCriteria": [
     {
       "criterion": "The pizza size a maker actually prints",
-      "explanation": "This is the one pizza figure in this tier and it is a small one. The Hamilton Beach Easy Reach 4 Slice, the Hamilton Beach 4 Slice Air Fryer Toaster Oven and the Commercial Chef 10L all state a 9 inch pizza, the Elite Gourmet ETO449X states an 8 inch pizza, and the OVENTE 8L states no pizza size at all. A 9 inch pie is a single-serve frozen pizza or a flatbread, and a 12 inch pie will not lie flat in any of them. Treat the stated size as a ceiling, and treat a slice count as the brand's own unit with no standard behind it."
+      "explanation": "This is the one pizza figure in this tier and it is a small one. The Hamilton Beach Easy Reach 4 Slice, the Hamilton Beach 4 Slice Air Fryer Toaster Oven and the Commercial Chef 10L all state a 9 inch pizza, the Elite Gourmet ETO449X states an 8 inch pizza, and the Elite Gourmet ETO236 states no pizza size at all. A 9 inch pie is a single-serve frozen pizza or a flatbread, and a 12 inch pie will not lie flat in any of them. Treat the stated size as a ceiling, and treat a slice count as the brand's own unit with no standard behind it."
     },
     {
       "criterion": "Temperature range and what a 450 degree ceiling bakes",
-      "explanation": "Four of the five top out at 450F, and the Commercial Chef 10L prints no temperature range at all. The Hamilton Beach pair and the Elite Gourmet ETO449X start at 200F, while the OVENTE 8L starts lower, at 150F, which helps with warming and proving but does nothing for a crust. At 450F a frozen pie bakes to the box time and browns the cheese, and none of these will char a crust the way a pizza stone in a hot oven does. Buy for a baked, golden result and you will not be disappointed."
+      "explanation": "Four of the five top out at 450F, and the Commercial Chef 10L prints no temperature range at all. The Hamilton Beach pair and both Elite Gourmet ovens start at 200F, so the floor is the same across the group and only the Commercial Chef leaves it unprinted. At 450F a frozen pie bakes to the box time and browns the cheese, and none of these will char a crust the way a pizza stone in a hot oven does. Buy for a baked, golden result and you will not be disappointed."
     },
     {
       "criterion": "Heater layout, which only one maker prints",
-      "explanation": "Pizza crisps from underneath, so where the elements sit matters. The Commercial Chef 10L states top and bottom heaters in its own title, and the Elite Gourmet ETO449X states dual quartz elements at 800 watts, which heat quickly. The Hamilton Beach Easy Reach 4 Slice and the OVENTE 8L do not say how their elements are laid out. Where a maker is silent on layout, assume a basic top and bottom pair and expect a softer base on a thick pie."
+      "explanation": "Pizza crisps from underneath, so where the elements sit matters. The Commercial Chef 10L states top and bottom heaters in its own title, and the Elite Gourmet ETO449X states dual quartz elements at 800 watts, which heat quickly. The Hamilton Beach Easy Reach 4 Slice and the Elite Gourmet ETO236 do not say how their elements are laid out. Where a maker is silent on layout, assume a basic top and bottom pair and expect a softer base on a thick pie."
     },
     {
       "criterion": "Fan or no fan",
@@ -28,11 +28,23 @@
     },
     {
       "criterion": "Timer length and the stay-on question",
-      "explanation": "The Hamilton Beach Easy Reach 4 Slice has a 30 minute timer with a Stay On setting, which covers a long bake, and the OVENTE 8L offers a 60 minute timer. The Elite Gourmet ETO449X and the Commercial Chef 10L are mechanical-timer ovens with a bell, and the ETO449X prints a 30 minute dial. A frozen pie needs well under 30 minutes, so the dial is not the limit for pizza. It matters only if the same oven also has to handle a roast or a slow bake."
+      "explanation": "The Hamilton Beach Easy Reach 4 Slice has a 30 minute timer with a Stay On setting, which covers a long bake, and the Elite Gourmet ETO236 stops at a 15 minute timer. The Elite Gourmet ETO449X and the Commercial Chef 10L are mechanical-timer ovens with a bell, and the ETO449X prints a 30 minute dial. A frozen pie needs well under 30 minutes, so the dial is not the limit for pizza. It matters only if the same oven also has to handle a roast or a slow bake, and a 15 minute dial is short for a frozen pie, which is why the ETO236 ranks last."
     },
     {
       "criterion": "Pan, rack and where the pie sits",
       "explanation": "A small oven forces a choice between baking on the pan and baking on the wire rack. The Hamilton Beach Easy Reach 4 Slice comes with a bake pan and an oven rack across 2 rack positions, and the Elite Gourmet ETO449X comes with a pan and a rack with two slide positions. On the rack the base sees more air and browns better, and on the pan a cheese drip stays off the element. For a thin pie use the rack, and for a loaded one use the pan."
+    },
+    {
+      "criterion": "What to do with a 12 inch pie anyway",
+      "explanation": "If you already own a twelve inch frozen pizza, the oven is not the only fix. A 9 inch oven such as the Hamilton Beach Easy Reach 4 Slice bakes a pie you build yourself on a 9 inch round of dough, and it reheats a cut slice well, two slices at a time. Cutting a 12 inch frozen pie to fit is a bad answer, because the toppings slide and the cheese drips onto the element. For a whole twelve inch pie, the right move is to spend one tier up on an oven that states twelve, and keep this tier for slices and personal pies."
+    },
+    {
+      "criterion": "Wattage, preheat and the shared circuit",
+      "explanation": "Wattage is the power an oven draws, not a grade for how well it bakes. The Commercial Chef 10L states 1,000 watts, the Elite Gourmet ETO449X states 800, and the Elite Gourmet ETO236 states 650, so the three differ by more than a third in draw. A higher draw preheats a small cavity faster, and a lower one sits more comfortably on a dorm or office circuit shared with a kettle. Preheat for ten minutes at the top setting whichever you pick, because a small cavity loses heat the moment you open the door."
+    },
+    {
+      "criterion": "Upkeep after a cheese drip",
+      "explanation": "A pizza is the messiest thing you will put in a toaster oven, and the cleanup decides how long it stays pleasant to use. The Hamilton Beach Easy Reach 4 Slice lets you remove the roll-top door and the crumb tray, and the Elite Gourmet ETO449X has a drop-down crumb tray that you empty from the front. Cheese that lands on a quartz or wire element burns and smokes on the next preheat, so catch it with the pan and not the rack when the pie is loaded. Wipe the cavity floor while it is warm and the job takes a minute."
     }
   ],
   "howWeEvaluated": [
@@ -51,6 +63,10 @@
     {
       "title": "Class check",
       "description": "We removed the dedicated pizza ovens, the Chefman Everything Maker, the G.a HOMEFAVOR and the Goplus among them, plus pop-up toasters and any oven above this cap. A lineup slot goes to a toaster oven that bakes a pie, and a flat plate pizza maker is a different purchase. That is why five picks appear here and not six."
+    },
+    {
+      "title": "Fit for the job at this cap",
+      "description": "We asked of each oven whether it does the job in the slug, which is bake a pizza, and we kept a field of five because a sixth would have been a pop-up toaster or a plate machine. Where an oven states no pizza size, such as the Elite Gourmet ETO236, we ranked it last and said why. The Performance Score here is editorial and reflects what each maker prints, so a silent oven loses points for the missing figure and not for an assumed fault."
     }
   ],
   "howToChoose": [
@@ -77,7 +93,7 @@
           ],
           [
             "A 12 inch pie",
-            "None of these. Step up a tier to an oven that states twelve inches"
+            "None of these. Step up a tier to an oven that states twelve inches, such as the Hamilton Beach Easy Reach 6 Slice"
           ]
         ]
       },
@@ -97,7 +113,7 @@
         },
         {
           "label": "Silent on layout",
-          "text": "The OVENTE 8L prints a temperature range and a timer but no element layout and no pizza size."
+          "text": "The Elite Gourmet ETO236 prints 650 watts and a temperature range but no element layout and no pizza size."
         }
       ]
     },
@@ -115,8 +131,8 @@
             "The Elite Gourmet ETO449X with its 30 minute dial"
           ],
           [
-            "Slow bakes and casseroles too",
-            "The OVENTE 8L with its 60 minute timer"
+            "Short toasting and snacks only",
+            "The Elite Gourmet ETO236 with its 15 minute timer"
           ],
           [
             "Long cooks you want to leave alone",
@@ -212,8 +228,16 @@
       "a": "For a thin frozen pie it crisps the edge, and for a wet or loaded pie it can dry the top. The Hamilton Beach 4 Slice Air Fryer Toaster Oven is the only fan oven in the group. Use the plain bake function for a loaded pie and the fan for reheating slices."
     },
     {
-      "q": "Why is the OVENTE 8L ranked last for pizza?",
-      "a": "OVENTE prints no pizza size, no element layout and a 150F to 450F range. It is a decent small oven with a 60 minute timer, but nothing it states points at a pie. Buy it for toast and small bakes, and test a pizza before you rely on it."
+      "q": "Why is the Elite Gourmet ETO236 ranked last for pizza?",
+      "a": "It is a two slice compact oven that prints no pizza size, no element layout and a 15 minute timer. Nothing it states points at a pie, so it sits here only because it is a real toaster oven with a door and a rack. Buy it for toast and small reheats, and test a pizza before you rely on it."
+    },
+    {
+      "q": "What is the difference between the two Hamilton Beach ovens here?",
+      "a": "Both state a 9 inch pizza, a 200F to 450F range and a 30 minute timer. The Easy Reach 4 Slice adds a roll-top door and a Stay On setting, and the 4 Slice Air Fryer Toaster Oven adds convection and a metal air fry basket. Choose the fan oven if you reheat slices and cook fries, and the plain oven if you want the simpler dials and the friendlier door."
+    },
+    {
+      "q": "Is a quartz element better for a pizza?",
+      "a": "Quartz heats quickly, which helps a small pie start browning sooner, and the Elite Gourmet ETO449X states dual quartz elements at 800 watts. The element type does not change how much heat the base gets, because that depends on the layout, which the maker does not publish. Preheat for about ten minutes as the maker advises, then check the base after the first pie."
     }
   ],
   "products": [
@@ -257,15 +281,21 @@
       "description": "The Easy Reach 4 Slice is the oven I would hand to someone with a nine inch pie and a short list of needs. Hamilton Beach states room for four slices of toast or a 9 inch pizza, and it keeps the claim modest rather than reaching for twelve. The roll-top door lifts up and out of the way, which keeps a hot door from blocking the counter or your forearm.\n\nFunctions are bake, broil and toast across a 200F to 450F range, with a 30 minute timer that includes a Stay On setting, a ready bell and auto shutoff. There are 2 rack positions, and the oven comes with a bake pan, an oven rack and a slide-out crumb tray. The door and the tray both come off for cleaning, which matters after a pie drips.\n\nNo fan is stated, so a pie browns from radiant heat and the base stays paler than a pizzeria crust. It weighs about 8.2 pounds, which is light enough to store on a shelf between uses. A 12 inch pie is the wrong buy for this oven, and the Easy Reach 6 Slice in the next tier is the sibling that states twelve.",
       "bestFor": "A cook with a 9 inch frozen pie who wants simple dials and a door that stays out of the way.",
       "pros": [
-        "States a 9 inch pizza, the largest claim at this cap",
-        "30 minute timer with Stay On handles a longer bake too",
+        "States a 9 inch pizza, the largest pie claim at this price cap",
+        "30 minute timer with Stay On setting also handles a longer bake",
         "Roll-top door and crumb tray both come off for cleaning",
-        "Pan, rack and 2 rack positions let you bake on either"
+        "Bake pan, oven rack and 2 rack positions let you bake on either"
       ],
       "cons": [
         "No fan is stated, so the base browns slower than a convection oven",
         "A 12 inch pie will not fit, and it prints no heater layout"
-      ]
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B07CP7JN79?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41qkq2MVwmL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B08CW95ZFR",
@@ -315,7 +345,13 @@
       "cons": [
         "A fan can dry the top of a loaded pie, so you switch it off",
         "30 minute timer has no stay-on setting, and no heater layout is printed"
-      ]
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B08CW95ZFR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41t6lakbDhL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B0B4NWFVYH",
@@ -359,13 +395,19 @@
       "pros": [
         "States top and bottom heaters, the only layout claim on a 9 inch oven",
         "Draws 1,000 watts, more than the 800 watt quartz ovens here",
-        "Includes a baking pan, a wire rack and a crumb tray",
+        "Includes a baking pan, a wire rack and a removable crumb tray",
         "Mechanical dials with an end signal, so there is no screen to fail"
       ],
       "cons": [
         "Prints no temperature range, so the first pie is a calibration run",
         "Weight and timer length are not clearly stated for this oven"
-      ]
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0B4NWFVYH?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31iFTmp2XxL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
       "asin": "B0GVVJRFQ4",
@@ -410,23 +452,29 @@
         "Dual quartz elements at 800 watts heat up quickly for a small pie",
         "Maker advises a 450F preheat of about 10 minutes before baking",
         "Two slide positions for the rack plus a drop-down crumb tray",
-        "About 5.3 pounds, the lightest oven in the group"
+        "About 5.3 pounds, the lightest of the ovens that state a pizza size"
       ],
       "cons": [
         "States only an 8 inch pizza, too small for most frozen pies",
         "30 minute dial and no fan limit it to short, simple bakes"
-      ]
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GVVJRFQ4?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41vQcPf4gkL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B0F7TGCRDB",
-      "badge": "Best long timer, no pizza claim",
-      "name": "OVENTE 8L Toaster Oven, Adjustable Temperature, 60-Min Timer TO2808B",
+      "asin": "B09XWG4LW5",
+      "badge": "Smallest and simplest",
+      "name": "Elite Gourmet ETO236 Compact 2-Slice Toaster Oven",
       "specs": [
         "No pizza size stated",
-        "150F to 450F",
-        "60 min timer",
-        "750W, 8L",
-        "1 year warranty"
+        "200F to 450F",
+        "15 min timer",
+        "650W",
+        "About 4.5 pounds"
       ],
       "specList": [
         {
@@ -435,37 +483,43 @@
         },
         {
           "label": "Temperature",
-          "value": "150F to 450F"
+          "value": "200F to 450F"
         },
         {
           "label": "Timer",
-          "value": "60 minutes with bell and auto shutoff"
+          "value": "15 minutes"
         },
         {
           "label": "Power",
-          "value": "750 watts"
+          "value": "650 watts"
         },
         {
           "label": "Capacity",
-          "value": "8L"
+          "value": "2 slices"
         },
         {
-          "label": "Warranty",
-          "value": "1 year limited"
+          "label": "Weight",
+          "value": "About 4.5 pounds"
         }
       ],
-      "description": "OVENTE does not state a pizza size, and that silence is the reason this oven ranks last for a pie. What it states is an 8L cavity, 750 watts, a range of 150F to 450F and a 60 minute timer with a bell and auto shut off. It sits here because it is a proper toaster oven with a door and a rack, and because its low end and long timer make it a better all-round small oven than its pizza credentials suggest.\n\nThe two dials control time and temperature, there are two adjustable rack positions, and it comes with a baking pan and a wire rack. A thermostat is built in, and OVENTE offers a one year limited warranty with US-based customer support. That warranty covers the hardware only, and there is no app or software to support.\n\nAt 750 watts it draws less than the 800 and 1,000 watt ovens that state a figure, which suits a weak dorm outlet and slows a preheat. Nothing printed says a 9 inch pie fits, so measure the cavity before you buy it for pizza. It is the wrong choice for anyone who wants a pie crisp, and the right one for toast, a long timer and reheating.",
-      "bestFor": "A buyer who wants a small oven with a long timer and will bake only the occasional small pie.",
+      "description": "Elite Gourmet prints no pizza size for the ETO236, and a two slice cavity tells you why. It is the smallest oven in this group, built for toast, a bagel and a small reheat, with a 650 watt element and a built-in thermostat that holds the set heat. It sits last here because it is a real toaster oven with a door and a rack, which is the entry bar for the lineup.\n\nThe dials cover a 200F to 450F range and a 15 minute timer, and the kit includes a non-stick back pan and a wire rack that slides in and out. The maker pitches it at toasting and warming for a quick snack or breakfast, which is the honest use. It does not state a bake time beyond the 15 minute dial, so a pie that needs longer means resetting it.\n\nAt about 4.5 pounds it is the lightest oven here and the easiest to store, and at 650 watts it draws less than the quartz and 1,000 watt ovens. A frozen pie of any real size is the wrong job for it, and so is a long bake, because the dial stops at 15 minutes. Buy it for a dorm shelf and toast, and take the Easy Reach 4 Slice for pizza.",
+      "bestFor": "A buyer who wants a very small oven for toast and reheats and will rarely bake a pie.",
       "pros": [
-        "60 minute timer is the longest in the group for slow bakes",
-        "150F to 450F range reaches lower than the rest for warming",
-        "One year limited warranty is stated by the maker",
-        "Two adjustable rack positions with a pan and a wire rack"
+        "Smallest footprint of the group and about 4.5 pounds to move",
+        "Includes a non-stick back pan and a wire rack that slides in and out",
+        "200F to 450F range with a built-in thermostat to hold the heat",
+        "650 watts is gentle on a shared dorm or office power circuit"
       ],
       "cons": [
-        "Prints no pizza size at all, so a pie fit is a guess",
-        "750 watts preheats slowly and prints no heater layout"
-      ]
+        "Prints no pizza size, so whether a pie fits is a pure guess",
+        "15 minute timer is short, and no heater layout is printed"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B09XWG4LW5?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41i+08VjY9L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
     }
   ],
   "guideSlug": "best-toaster-oven-for-12-inch-pizza-under-50",
@@ -485,5 +539,6 @@
       "title": "Best Toaster Ovens for a 12 Inch Pizza",
       "href": "/guide/best-toaster-oven-for-12-inch-pizza"
     }
-  ]
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41qkq2MVwmL._SL500_.jpg"
 }

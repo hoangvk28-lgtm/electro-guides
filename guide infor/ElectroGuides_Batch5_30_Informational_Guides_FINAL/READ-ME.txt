@@ -1,0 +1,25 @@
+ElectroGuides Batch 5 - 30 Informational Guides - FINAL
+
+Research scope:
+- Audio & Video: 6 articles
+- Computers & Displays: 6 articles
+- Networking & Storage: 8 articles
+- Smart Home: 5 articles
+- Home Appliances: 5 articles
+
+QA:
+- Articles: 30
+- Total rendered words: 100,044
+- Minimum article length: 3,229
+- Maximum article length: 3,480
+- All articles >= 3,000 words: True
+- Exact duplicate paragraphs: 0
+- Exact duplicate long sentences: 0
+- Highest pairwise 8-word Jaccard overlap: 2.7575%
+- 8-word phrases present in 5+ articles: 101
+- Em dash count: 0
+
+Notes:
+- External references prioritize primary/authoritative sources used in research, including HDMI LA, VESA DisplayPort, Intel, Synology, Seagate, CSA Matter, Thread Group, EPA and DOE, plus RTINGS testing methodology for audio topics.
+- Internal links include confirmed ElectroGuides category pages and planned sibling links within this batch. Sibling article links should be activated after the corresponding slug is published.
+- Image-sources.csv contains Pexels search/source suggestions; image binaries are not bundled.
