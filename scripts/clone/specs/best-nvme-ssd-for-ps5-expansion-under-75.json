@@ -1,0 +1,678 @@
+{
+  "guideSlug": "best-nvme-ssd-for-ps5-expansion-under-75",
+  "categorySlug": "networking-storage",
+  "lastUpdated": "2026-12-07",
+  "readTime": "15 min",
+  "mainKeyword": "nvme ssd for ps5 expansion under 75",
+  "guideTitle": "Best NVMe SSD for PS5 Expansion Under $75 (2026)",
+  "metaTitle": "Best NVMe SSD for PS5 Expansion Under $75",
+  "metaDescription": "Six 1TB NVMe SSDs for PS5 expansion under $75 that arrive with cooling, ranked by heatsink, bay fit, warranty and what a licensed or compatible claim covers.",
+  "introParagraphs": [
+    "One step up from the lowest cap changes the shape of the purchase. The drives here are a full terabyte, most clear Sony's read recommendation, and several arrive with a heatsink already fitted, which removes the part of a console upgrade that is easiest to get wrong. The question becomes whether the cooling that came in the box fits under the cover. That is the axis this guide owns.",
+    "Sony requires a heatsink or an equivalent cooling structure, and the total height of drive plus cooling is the limit that decides whether the bay cover closes. A thick block that cools well can be the one that will not fit, and a thin one can be the one that runs warm. Makers also use stronger words than compatible, such as licensed and approved, and those words deserve a careful read against Sony's own statement that it cannot guarantee any specific drive.",
+    "This guide ranks six terabyte drives by what cooling each brings, what the maker puts in writing about terms and what its console wording really covers. The base guide sets out Sony's requirements and the lower cap argues the read recommendation, so this page stays on the fitted heatsink and the wording. The scores are editorial judgement, and no bench number sits behind them."
+  ],
+  "expertTake": "At this cap I would buy a 1TB drive that arrives with its heatsink fitted and a written term, and I would measure the bay before trusting any heatsink height. A word like licensed or approved is the maker's statement, and Sony still says it cannot guarantee a specific drive, so keep the receipt and test the drive on day one. Past 7,000 MB/s read the console shows no difference.",
+  "products": [
+    {
+      "asin": "B0C48B3RGL",
+      "badge": "Best stated licence wording and fitted heatsink at 1TB",
+      "name": "WD_BLACK 1TB SN850P NVMe M.2 SSD Officially Licensed Storage Expansion for PS5, with heatsink",
+      "specs": [
+        "PCIe Gen4, 1TB, with heatsink",
+        "7,300 MB/s read",
+        "Maker states officially licensed",
+        "Range runs 1TB to 4TB"
+      ],
+      "specList": [
+        {
+          "label": "Interface",
+          "value": "PCIe Gen 4, M.2 2280"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB, range 1TB to 4TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,300 MB/s"
+        },
+        {
+          "label": "Cooling",
+          "value": "Heatsink included"
+        },
+        {
+          "label": "Console wording",
+          "value": "Maker states officially licensed for PS5"
+        },
+        {
+          "label": "Software",
+          "value": "Dashboard on the maker's site"
+        }
+      ],
+      "description": "The SN850P is the only drive here that goes further than compatible. WD_BLACK states it is officially licensed for PlayStation 5 and describes it as tested and approved storage, and it ships with a heatsink. That is the strongest wording in the guide, and I read it as the maker's statement about its own licence. Sony's published position is still that it cannot guarantee any specific drive, so the claim is a reason for confidence and not a certificate.\n\nThe read speed is 7,300 MB/s, stated as based on internal testing and varying with the host and capacity, which is an honest hedge. The range runs from 1TB to 4TB, and the text counts games at an average of 36GB, which makes the capacity talk concrete without being a promise. No write speed, TBW or warranty term appears for the 1TB drive.\n\nIt costs a little more attention than the others on the product side, since the wording points you to the maker's own site for console software compatibility. Pass if you want a stated write figure or a printed term. Take it first if the licence wording and a fitted heatsink reduce your worry about the fit, which for a household console they usually should.",
+      "bestFor": "A household PS5 where licence wording and a fitted heatsink ease the worry.",
+      "pros": [
+        "Maker states the drive is officially licensed for PlayStation 5",
+        "Heatsink is included, so Sony's cooling requirement is covered",
+        "7,300 MB/s read is stated with an honest testing caveat attached",
+        "Range from 1TB to 4TB sits inside Sony's 250GB to 4TB window"
+      ],
+      "cons": [
+        "No write speed, TBW or warranty term is printed for the 1TB drive",
+        "Licence wording is the maker's statement, and Sony certifies no drive",
+        "Compatibility details are sent to the maker's own site, not shown"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0C48B3RGL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31ZVcMalaZL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BHJGV9WR",
+      "badge": "Best stated efficiency and random IOPS with heatsink",
+      "name": "Samsung SSD 990 PRO with Heatsink 1TB, NVMe M.2, Up to 7,450MB/s",
+      "specs": [
+        "PCIe 4.0, 1TB, with heatsink",
+        "7,450 MB/s read, 6,900 write",
+        "1,400K and 1,550K random IOPS",
+        "Up to 50% better perf per watt"
+      ],
+      "specList": [
+        {
+          "label": "Interface",
+          "value": "PCIe 4.0 NVMe, M.2 2280"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,450 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 6,900 MB/s"
+        },
+        {
+          "label": "Random",
+          "value": "Up to 1,400K read, 1,550K write IOPS"
+        },
+        {
+          "label": "Thermal",
+          "value": "Nickel-coated controller, heatsink with RGB LED"
+        },
+        {
+          "label": "Efficiency",
+          "value": "Up to 50% better per watt than 980 PRO"
+        }
+      ],
+      "description": "The 990 PRO at 1TB is the benchmark drive of this cap, with the most complete figures. Samsung states 7,450 MB/s read, 6,900 MB/s write, up to 1,400K read and 1,550K write random IOPS, and up to 50 percent better performance per watt than the 980 PRO. It carries a nickel-coated controller that is stated to prevent performance drops from overheating, and the heatsink is fitted.\n\nThe heatsink also has an RGB LED, which a console tucked behind a cover never shows and which adds a part to the height budget. The text says it fits a PS5 and desktops or laptops meeting the PCI-SIG D8 standard, and that is Samsung's claim. Random figures are a maker's numbers with no test condition printed, and the 55 percent random gain is against the 980 PRO, not an absolute.\n\nNo TBW, warranty term or NAND type is printed. Skip it if you want the lowest cost, since it sits at the top of this cap's range, and take it if you want the most measured-looking claim sheet. A 1TB PS5 library on a Samsung drive that is fitted and cooled is the least complicated purchase here.",
+      "bestFor": "A PS5 owner who wants the fullest claim sheet and a fitted heatsink in one box.",
+      "pros": [
+        "States 7,450 MB/s read and 6,900 MB/s write for the 1TB drive",
+        "Random IOPS are printed at 1,400K read and 1,550K write",
+        "Nickel-coated controller is stated to prevent overheating drops",
+        "Heatsink is fitted, so the cooling requirement arrives in the box"
+      ],
+      "cons": [
+        "The heatsink includes an RGB LED that no console owner will ever see",
+        "No TBW, warranty term or NAND type is printed in the feature text",
+        "Random gains are against the 980 PRO, not a figure with a condition"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0BHJGV9WR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31iNrvsSA3L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H67RTS5D",
+      "badge": "Best stated TBW and warranty at 1TB",
+      "name": "SUNEAST 1TB SSD, PCIe 4.0 NVMe M.2 2280, 7000MB/s Read, HMB, SLC Cache, 750TBW",
+      "specs": [
+        "PCIe 4.0 NVMe, 1TB, M.2 2280",
+        "7,000 MB/s read, 6,000 write",
+        "HMB plus SLC cache",
+        "750 TBW, 5-year limited warranty"
+      ],
+      "specList": [
+        {
+          "label": "Interface",
+          "value": "PCIe 4.0 NVMe, M.2 2280"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,000 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 6,000 MB/s"
+        },
+        {
+          "label": "Random",
+          "value": "Up to 915K read, 462K write IOPS"
+        },
+        {
+          "label": "Endurance",
+          "value": "750 TBW, 5-year limited warranty"
+        },
+        {
+          "label": "Kit",
+          "value": "Installation tool kit"
+        }
+      ],
+      "description": "The SUNEAST is the one drive here that prints an endurance figure and a warranty together: 750 TBW and a five year limited warranty, whichever comes first. It also states 7,000 MB/s read, 6,000 MB/s write, 915K read and 462K write random IOPS, HMB with an SLC cache and an installation tool kit. For a buyer who thinks in years of ownership, that is the most useful paragraph in the guide.\n\nThe drive is described as designed for PS5 and gaming PC, and the text names no heatsink at all. That makes it the one pick that needs cooling added, and the bay height question is then entirely yours. The HMB line is qualified with on supported systems, which is candid about a dependence on the host.\n\nThe brand is less known than Samsung or WD_BLACK, and there is no NAND type in the text. Choose it when the stated 750 TBW matters more to you than a fitted heatsink, and avoid it if you want a single-purchase console drive. I would buy it with a low-profile heatsink and treat the pair as a package.",
+      "bestFor": "A long-term PS5 library where a printed TBW and warranty matter most.",
+      "pros": [
+        "States 750 TBW with a five year limited warranty, whichever comes first",
+        "Prints 915K read and 462K write random IOPS for the 1TB drive",
+        "Names HMB plus an SLC cache and includes an installation tool kit",
+        "7,000 MB/s read and 6,000 MB/s write are both printed for 1TB"
+      ],
+      "cons": [
+        "No heatsink is named, so Sony's cooling requirement is yours to meet",
+        "No NAND type is printed, so the post-cache floor is unknown",
+        "Lesser-known brand with unproven console firmware support"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H67RTS5D?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31L8EYzah9L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F43HC711",
+      "badge": "Best multi-layer heatsink and cache detail at 1TB",
+      "name": "Bestoss 1TB PCIe 4.0 NVMe M.2 2280 SSD with Heatsink, PS5 Storage, 7350MB/s",
+      "specs": [
+        "PCIe 4.0, 1TB, with heatsink",
+        "7,350 MB/s read, 6,200 write",
+        "HMB plus dynamic SLC cache",
+        "Dual-surface multi-layer heatsink"
+      ],
+      "specList": [
+        {
+          "label": "Interface",
+          "value": "PCIe 4.0 NVMe, M.2 2280"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "NAND",
+          "value": "3D TLC"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,350 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 6,200 MB/s"
+        },
+        {
+          "label": "Cache",
+          "value": "HMB plus dynamic SLC"
+        },
+        {
+          "label": "Cooling",
+          "value": "Dual-surface multi-layer heatsink"
+        }
+      ],
+      "description": "The Bestoss with heatsink gives the most cache detail among the fitted picks. It names 3D TLC, HMB with a dynamic SLC cache, 7,350 MB/s read and 6,200 MB/s write, and a dual-surface multi-layer heatsink that it says increases the dissipation area compared with a single-layer one. For a drive that arrives cooled, that is a coherent story.\n\nA multi-layer heatsink is thicker than a single plate, and the text gives no height. That is the figure to find before you buy, because Sony's limit is on the total, and the cover will not close on a drive that is too tall. The text also says the drive reaches maximum speed only through PCIe 4.0, noting that a USB enclosure usually limits the speed, which is true and useful.\n\nNo TBW and no warranty term is printed, which is the gap against the SUNEAST. It is not for a buyer who wants stated endurance, and it is a good fit for someone who wants TLC with a cooled drive in one box. A claim of a console fit without a height figure is a claim to test, so install it and close the cover before you delete the packaging.",
+      "bestFor": "A 1TB PS5 build that wants TLC, cache detail and a cooled drive in one box.",
+      "pros": [
+        "Names 3D TLC with HMB and a dynamic SLC cache in the same text",
+        "Dual-surface multi-layer heatsink is fitted for the cooling requirement",
+        "7,350 MB/s read and 6,200 MB/s write are printed for the 1TB drive",
+        "Notes that a USB enclosure will limit the speed, a useful honest detail"
+      ],
+      "cons": [
+        "No heatsink height is printed, so bay clearance is unconfirmed",
+        "No TBW figure or warranty term is stated for the 1TB drive",
+        "Little-known brand, so console firmware support is unproven"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0F43HC711?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41wZoibontL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FGP7W3NJ",
+      "badge": "Best kit with five year limited warranty at 1TB",
+      "name": "SIX NVME M.2 SSD PCIe 4.0-1TB m.2 2280 ssd, 7350MB/s, PS5 Storage with Heatsink",
+      "specs": [
+        "PCIe Gen4x4, 1TB, heatsink",
+        "7,350 MB/s read",
+        "5-year limited warranty",
+        "Screws, screwdriver, heatsink in kit"
+      ],
+      "specList": [
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4x4, M.2 2280"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,350 MB/s"
+        },
+        {
+          "label": "Write speed",
+          "value": "Not printed"
+        },
+        {
+          "label": "Kit",
+          "value": "Screws, screwdriver, heatsink"
+        },
+        {
+          "label": "Warranty",
+          "value": "5-year limited"
+        }
+      ],
+      "description": "The SIX X7400 states a five year limited warranty and supplies a kit with the drive: screws, a screwdriver and a heatsink. It reads at up to 7,350 MB/s on PCIe Gen 4 x4 and is described as ready for laptop, desktop or PS5 expansion. A kit that includes the tools is a small kindness for a first-time upgrader.\n\nThe text claims a 40 percent faster performance for heavy-duty applications without naming the baseline, so I would ignore it. No write speed, TBW, NAND type or cache detail is printed, which is the thinnest claim sheet in the guide. The warranty is the one piece of hard information, and it is a real one.\n\nIt ranks fifth because the others state more about the drive. Skip it if you want to know how it writes, and consider it if the five year term and an all-in-one kit matter to you. As with any drive that supplies its own heatsink, check the fitted height against the cover before you seal the console.",
+      "bestFor": "A first-time PS5 upgrader who wants a kit and a written five year term.",
+      "pros": [
+        "Five year limited warranty is stated in the feature text",
+        "Kit supplies screws, a screwdriver and a heatsink together",
+        "7,350 MB/s read on a PCIe Gen 4 x4 link clears Sony's bar",
+        "Described as ready for PS5 expansion, laptop or desktop use"
+      ],
+      "cons": [
+        "No write speed, TBW, NAND type or cache detail is printed",
+        "The 40 percent faster claim names no baseline and should be ignored",
+        "Heatsink is supplied in the kit and not fitted at the factory"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FGP7W3NJ?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41cDQOGwkBL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DXDRZ2QN",
+      "badge": "Best fitted heatsink at the lowest write figure",
+      "name": "fanxiang 1TB NVMe Internal Gaming SSD for PS5 with Heatsink, Up to 7000MB/s",
+      "specs": [
+        "PCIe Gen 4 x4, 1TB, NVMe 2.0",
+        "7,000 MB/s read, 3,900 write",
+        "Heatsink fitted",
+        "5-year service, lifetime support"
+      ],
+      "specList": [
+        {
+          "label": "Interface",
+          "value": "PCIe Gen 4 x4, NVMe 2.0"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,000 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 3,900 MB/s"
+        },
+        {
+          "label": "Cooling",
+          "value": "Heatsink with unique design"
+        },
+        {
+          "label": "Support",
+          "value": "5-year service"
+        }
+      ],
+      "description": "The fanxiang S880ER at 1TB arrives with a heatsink fitted and clears Sony's recommendation with 7,000 MB/s read. Its 3,900 MB/s write is the lowest in this guide by a wide margin, and that matters for installs and patches more than it does for loading. The text says it is compatible with PS5 and DirectStorage, which is fanxiang's own claim.\n\nThe heatsink is described as a unique design that helps reduce temperature, with no height and no material named. Five years of after-sales service and lifetime technical support are stated, which is a support promise and not a hardware warranty. No TBW, NAND type or cache detail is printed.\n\nIt is the cheapest way into a fitted heatsink here, in the sense that the claim sheet matches the others on read and loses on write. Avoid it if installs matter to you and the Samsung's 6,900 MB/s write is in reach. It suits a household that installs a game and plays it for months, which describes most console libraries, and a buyer who wants the heatsink done.",
+      "bestFor": "A console library installed once and played for months with cooling fitted.",
+      "pros": [
+        "Heatsink is fitted, so Sony's cooling requirement arrives in the box",
+        "7,000 MB/s read clears the 5,500 MB/s recommendation easily",
+        "States NVMe 2.0 and DirectStorage support for the 1TB drive",
+        "Five year service and lifetime technical support are stated"
+      ],
+      "cons": [
+        "3,900 MB/s write is the lowest write figure in this guide by far",
+        "Five years is service and not a stated hardware warranty term",
+        "No heatsink height, NAND type, TBW or cache detail is printed"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0DXDRZ2QN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41gaULqd9wL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Cooling that arrives fitted",
+      "explanation": "Sony requires a heatsink or equivalent cooling structure, and at this cap most drives arrive with one. The WD_BLACK SN850P, the Samsung 990 PRO, the Bestoss and the fanxiang S880ER are fitted, the SIX X7400 supplies a heatsink in its kit and the SUNEAST names none. A fitted heatsink removes a step you can get wrong, such as a pad left under its film. The base guide covers the 2TB Samsung and the Lexar NM790 with the same advantage. Choose a fitted drive unless you have a reason not to. The Samsung 990 PRO and the Bestoss are the two where the factory has already done the job."
+    },
+    {
+      "criterion": "Height is the real limit",
+      "explanation": "Sony's constraint is the total height of drive plus cooling, and the bay cover must still close. The Samsung 990 PRO carries an RGB LED heatsink, the Bestoss a dual-surface multi-layer one, and none of the six prints a height. A cooler block is not a better drive if it will not fit. I would measure the cover clearance, or fit the drive and close the cover before throwing the packaging away. The SUNEAST needs a separate low-profile part, which gives you the most control over height. The SIX X7400's kit heatsink sits in between, supplied but unfitted."
+    },
+    {
+      "criterion": "What licensed and approved really mean",
+      "explanation": "The WD_BLACK SN850P says officially licensed and tested and approved storage for PlayStation 5, which goes further than the compatible wording on the Samsung 990 PRO, the SUNEAST, the Bestoss and the fanxiang. All of these are the makers' statements. Sony states that it cannot guarantee any specific drive, so a licence word is a reason for confidence and does not replace testing the drive on day one. Do not read licensed as Sony-certified in either direction. The same drive without the word on the box would behave identically, and the word only tells you who the maker has dealt with."
+    },
+    {
+      "criterion": "Endurance and terms in writing",
+      "explanation": "The SUNEAST states 750 TBW with a five year limited warranty, whichever comes first, and the SIX X7400 states a five year limited warranty with no TBW. The fanxiang states five years of service, which is support and not a hardware term, and the SN850P, Samsung and Bestoss print no term for these models. A console drive is hard to forget about, so a written hardware term is worth more than a faster read. For a household console, the SUNEAST's 750 TBW is a figure you can plan around. At 50GB of new writes a day it lasts well beyond the five year term."
+    },
+    {
+      "criterion": "Write speed for installs and patches",
+      "explanation": "A console writes when it installs, patches or moves a game. The Samsung 990 PRO states 6,900 MB/s, the Bestoss 6,200 and the SUNEAST 6,000, while the fanxiang states 3,900 and the SN850P and SIX X7400 state none. A big patch takes noticeably longer on the fanxiang. No pick prints a post-cache write rate, and the SLC cache on a 1TB drive is large enough that a single install rarely finds the floor. The Samsung's 6,900 MB/s is therefore the number most likely to be felt on a fresh library."
+    },
+    {
+      "criterion": "Read speed beyond the bar",
+      "explanation": "Sony recommends 5,500 MB/s or faster and says exceeding it does not guarantee how a game behaves. Every pick clears it, from the fanxiang at 7,000 to the Samsung at 7,450. The 450 MB/s spread is invisible in a game. I would not choose on read speed at all at this cap, and I would choose on cooling, terms and write behaviour instead. The WD_BLACK SN850P at 7,300 MB/s read and the Bestoss at 7,350 read the same to a console."
+    },
+    {
+      "criterion": "NAND, HMB and the cache",
+      "explanation": "The Bestoss names 3D TLC with HMB and a dynamic SLC cache, the SUNEAST names HMB and an SLC cache, and the others name no cache detail. HMB borrows host memory for the address map and the SLC cache absorbs write bursts, which are different resources. A console is a fixed host, so whether it lends memory is not something these texts answer. SUNEAST says HMB works on supported systems, which is the candid version. The Bestoss states HMB without that caveat."
+    },
+    {
+      "criterion": "Capacity figures belong to a size",
+      "explanation": "The WD_BLACK text counts games for the 8TB model and the range runs to 4TB, and the Samsung 990 PRO range runs 1TB to 4TB with the figures here printed for 1TB. A figure for a larger drive does not carry to the 1TB one. At this cap every pick is 1TB, so the comparison is clean, and the games count is the buyer's own arithmetic at roughly 36GB per title. A 1TB drive then holds a few dozen titles before the console's own storage is touched."
+    },
+    {
+      "criterion": "Why 1TB is the right size to compare",
+      "explanation": "At this cap every pick is a full terabyte, which keeps the comparison honest, since a figure printed for 1TB is the figure for the drive you would buy. The Samsung 990 PRO range runs from 1TB to 4TB and the WD_BLACK SN850P from 1TB to 4TB, so both could be stepped up later if you outgrow the console storage. A terabyte holds a few dozen current titles, and a household with several players fills it in about a year. If that sounds like your console, the base guide's 2TB picks are worth the step, because a PS5 cannot take a second expansion drive."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Cooling brought in the box",
+      "description": "We began with whether each drive arrives cooled, since Sony requires cooling. Four drives ship fitted, the SIX supplies a heatsink in a kit and the SUNEAST names none. A fitted heatsink ranked above a supplied one. The WD_BLACK SN850P and the Samsung 990 PRO also state a licence or a PS5 fit, which was noted and not scored."
+    },
+    {
+      "title": "Terms and licence wording",
+      "description": "We then compared what each maker puts in writing. The SUNEAST prints 750 TBW and five years, the SIX five years, the WD_BLACK a licence statement and the others little. A hardware term ranked above a support promise. The WD_BLACK's licence wording was credited as a stronger statement than the others' compatibility lines and still treated as the maker's claim."
+    },
+    {
+      "title": "Write behaviour",
+      "description": "We compared the stated write figures, 6,900 MB/s on the Samsung against 3,900 on the fanxiang, and noted that no pick prints a post-cache rate. The Bestoss and the SUNEAST gained points for naming HMB and an SLC cache. The fanxiang's 3,900 MB/s write cost it the most points in this step."
+    },
+    {
+      "title": "Height and fit",
+      "description": "We checked for any printed heatsink height and found none. The ranking therefore does not reward a fit claim, and the advice to test the cover stands. Our scores are editorial and weigh these axes, not a bench result. The SIX X7400 and the SUNEAST were noted as the two where the buyer controls the heatsink."
+    },
+    {
+      "title": "Who each pick fails",
+      "description": "Each pick fails someone: the fanxiang fails a heavy installer, the SUNEAST fails a buyer who wants a one-box console drive and the Samsung fails a buyer who counts the cost. Those refusals separated drives that matched on read speed."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Pick by what you want from the box",
+      "intro": "All six clear 5,500 MB/s read, so decide on cooling and terms.",
+      "table": {
+        "headers": [
+          "Your priority",
+          "What to look for",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Licence wording, fitted heatsink",
+            "Maker says licensed",
+            "WD_BLACK 1TB SN850P NVMe M.2 SSD"
+          ],
+          [
+            "Fullest claim sheet",
+            "Efficiency and IOPS",
+            "Samsung SSD 990 PRO with Heatsink 1TB"
+          ],
+          [
+            "Endurance in writing",
+            "750 TBW, 5 years",
+            "SUNEAST 1TB SSD PCIe 4.0 NVMe M.2 2280"
+          ],
+          [
+            "TLC with cache detail",
+            "HMB plus dynamic SLC",
+            "Bestoss 1TB PCIe 4.0 NVMe M.2 2280 SSD with Heatsink"
+          ]
+        ]
+      },
+      "note": "Check the total height with the heatsink before you close the cover."
+    },
+    {
+      "subheading": "Cooling in each box",
+      "intro": "What each pick brings.",
+      "cards": [
+        {
+          "label": "Fitted RGB",
+          "text": "Samsung 990 PRO has a fitted heatsink with an RGB LED."
+        },
+        {
+          "label": "Multi-layer",
+          "text": "Bestoss has a dual-surface multi-layer heatsink fitted."
+        },
+        {
+          "label": "In the kit",
+          "text": "SIX X7400 supplies a heatsink with screws and a screwdriver."
+        },
+        {
+          "label": "None named",
+          "text": "SUNEAST names no heatsink in its text."
+        }
+      ]
+    },
+    {
+      "subheading": "Terms in writing",
+      "intro": "What each prints.",
+      "table": {
+        "headers": [
+          "Need",
+          "Stated figure",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "TBW and term",
+            "750 TBW, 5 years",
+            "SUNEAST 1TB SSD PCIe 4.0 NVMe M.2 2280"
+          ],
+          [
+            "Warranty only",
+            "5-year limited",
+            "SIX NVME M.2 SSD PCIe 4.0 1TB with Heatsink"
+          ],
+          [
+            "Service only",
+            "5-year service",
+            "fanxiang 1TB NVMe Internal Gaming SSD for PS5"
+          ],
+          [
+            "Licence wording",
+            "Officially licensed",
+            "WD_BLACK 1TB SN850P NVMe M.2 SSD"
+          ]
+        ]
+      },
+      "note": "Service is a promise of help and not a hardware warranty."
+    },
+    {
+      "subheading": "Write speed",
+      "intro": "The burst write for installs.",
+      "cards": [
+        {
+          "label": "Highest",
+          "text": "Samsung 990 PRO writes up to 6,900 MB/s at 1TB."
+        },
+        {
+          "label": "High",
+          "text": "Bestoss writes up to 6,200 MB/s at 1TB."
+        },
+        {
+          "label": "Mid",
+          "text": "SUNEAST writes up to 6,000 MB/s at 1TB."
+        },
+        {
+          "label": "Lowest",
+          "text": "fanxiang S880ER writes up to 3,900 MB/s at 1TB."
+        }
+      ]
+    },
+    {
+      "subheading": "Fit and fitting",
+      "intro": "What you do before sealing the console.",
+      "table": {
+        "headers": [
+          "Situation",
+          "What to do",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Tight cover",
+            "Measure total height",
+            "Bestoss 1TB PCIe 4.0 NVMe M.2 2280 SSD with Heatsink"
+          ],
+          [
+            "Want it done",
+            "Buy a fitted drive",
+            "Samsung SSD 990 PRO with Heatsink 1TB"
+          ],
+          [
+            "Want control of height",
+            "Add your own low-profile part",
+            "SUNEAST 1TB SSD PCIe 4.0 NVMe M.2 2280"
+          ],
+          [
+            "Fit it yourself",
+            "Use the supplied kit",
+            "SIX NVME M.2 SSD PCIe 4.0 1TB with Heatsink"
+          ]
+        ]
+      },
+      "note": "None of the six prints a heatsink height, so the first fit is the test."
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Officially licensed",
+      "meaning": "WD_BLACK's wording for the SN850P and PS5.",
+      "watchFor": "It is the maker's statement, and Sony says it cannot guarantee any specific drive."
+    },
+    {
+      "spec": "750 TBW",
+      "meaning": "The SUNEAST's stated endurance at 1TB.",
+      "watchFor": "The five year warranty ends at 750 TBW or five years, whichever comes first."
+    },
+    {
+      "spec": "1,400K/1,550K IOPS",
+      "meaning": "The Samsung 990 PRO's stated random read and write.",
+      "watchFor": "No test condition is printed, so these are maker figures."
+    },
+    {
+      "spec": "Dual-surface heatsink",
+      "meaning": "The Bestoss's multi-layer cooling design.",
+      "watchFor": "More surface area usually means more height, and no height is printed."
+    },
+    {
+      "spec": "HMB on supported systems",
+      "meaning": "The SUNEAST's wording about host memory.",
+      "watchFor": "It depends on the host lending memory, which a fixed console may or may not do."
+    },
+    {
+      "spec": "PCI-SIG D8",
+      "meaning": "A standard the Samsung text cites for desktops and laptops.",
+      "watchFor": "It is cited for the PC fit and does not describe the PS5 bay."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test the drive on day one",
+      "interval": "At install",
+      "why": "Install a large game on the WD_BLACK SN850P or the Bestoss and check the console's storage screen, because a licence claim is not a guarantee."
+    },
+    {
+      "task": "Peel the pad film",
+      "interval": "At install",
+      "why": "On the SIX X7400 kit heatsink, remove the protective film from the thermal pad before seating it."
+    },
+    {
+      "task": "Confirm the cover closes",
+      "interval": "Before discarding the box",
+      "why": "A Samsung 990 PRO or Bestoss heatsink that does not clear the cover means a return, so keep the packaging until it seats."
+    },
+    {
+      "task": "Keep free space",
+      "interval": "Ongoing",
+      "why": "A full 1TB drive has little SLC cache, so the fanxiang at 3,900 MB/s write slows the soonest. Delete installs you will not replay rather than letting the drive fill past nine tenths."
+    },
+    {
+      "task": "Keep the receipt",
+      "interval": "For the term",
+      "why": "The SUNEAST's five year, 750 TBW term and the SIX's five year limited term both need proof of purchase."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a licensed PS5 SSD safer than a compatible one?",
+      "a": "A little. WD_BLACK states the SN850P is officially licensed and approved for PS5, which is stronger wording than compatible. It is still the maker's statement, and Sony says it cannot guarantee any specific drive. I would test any drive on day one and keep the receipt, whichever word is on the box. The WD_BLACK SN850P is the one here that uses the stronger word."
+    },
+    {
+      "q": "Does the heatsink matter more than the read speed?",
+      "a": "Yes. Sony requires cooling and merely recommends 5,500 MB/s, and every pick here reads at 7,000 MB/s or more. A drive that arrives with its heatsink fitted, such as the Samsung 990 PRO, solves the stricter requirement. Read speed above the bar is invisible in games. The Bestoss and the fanxiang S880ER are the other two fitted choices."
+    },
+    {
+      "q": "Will the heatsink fit under the PS5 cover?",
+      "a": "Probably, though none of these prints a height. Sony's limit is the total height of drive and cooling, so the multi-layer Bestoss heatsink or the Samsung's RGB block is worth checking. Fit the drive and close the cover before you throw away the box. If it will not seat, return it. The WD_BLACK SN850P's maker points you to its own site for console compatibility, which is a further check worth making."
+    },
+    {
+      "q": "Which has the best written terms?",
+      "a": "The SUNEAST, with 750 TBW and a five year limited warranty, whichever comes first. The SIX X7400 states five years limited with no TBW. The fanxiang states five years of service, which is support and not a hardware term. The Samsung, WD_BLACK and Bestoss print no term for these models. A term ends at the year count or the TBW figure, whichever comes first."
+    },
+    {
+      "q": "Is the SUNEAST fine without a fitted heatsink?",
+      "a": "Only with one added. Sony requires cooling, and the SUNEAST text names none, so it needs a separate low-profile heatsink. That gives you control over height, and it costs an extra purchase. If you want one box, choose a fitted drive."
+    },
+    {
+      "q": "Why is the fanxiang's write speed so low?",
+      "a": "The S880ER states 3,900 MB/s write at 1TB against 6,900 on the Samsung. It will install and patch games more slowly, and it loads them at 7,000 MB/s read like the rest. For a library installed once and played for months, the gap rarely matters."
+    },
+    {
+      "q": "Do I need 1TB, or will less do?",
+      "a": "A console has one expansion slot, so buy the size you will need in two years. At roughly 36GB per title, 1TB holds a few dozen games. The lower cap's guide covers smaller drives and the base guide covers 2TB. At this cap, 1TB with a fitted heatsink is the sensible default. The SUNEAST and Bestoss are the two with the most written detail at this size."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best NVMe SSD for PS5 Expansion",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion"
+    },
+    {
+      "title": "Best NVMe SSD for PS5 Expansion Under $50",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion-under-50"
+    },
+    {
+      "title": "Best NVMe SSD for Gen 5 Boards",
+      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31ZVcMalaZL._SL500_.jpg"
+}

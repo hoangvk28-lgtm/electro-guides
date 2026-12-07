@@ -111,7 +111,7 @@
         }
       ],
       "description": "This is the one pad in the lineup that prints an airflow figure and a noise figure at all, and that alone makes it easier to judge than most. AICHESON says the 140mm fan moves 89 CFM at the top of a 300 to 2200 RPM range, and that noise can fall as low as 28 dBA. Neither number comes with a stated speed, so the 28 dBA is almost certainly the bottom of the range and the 89 CFM the top, which is the pairing a buyer has to hold in mind.\n\nThe foam base runs the full circle of the fan, which gives it a sealed feel against the chassis that open mesh pads cannot match. Eight tilt angles from 15 to 40 degrees is a wide range, and the 40 degree end is steeper than most people will type at, so it pays off when you want to prop the screen at eye level. The LCD and synchronised RGB are the part I would ignore, because lighting adds nothing to airflow.\n\nThe weakness is fan placement, since a single central fan helps only the laptops whose intake sits in the middle of the base. The AICHESON also publishes no weight, which matters for a pad this wide, and it needs a laptop that measures at least 15 inches to sit properly. A 14 inch machine would be better served by the Razer's smaller magnetic frame, and anyone who games with headphones off should plan on the 2200 RPM end being audible.",
-      "bestFor": "A 15 to 19 inch gaming laptop with a central underside intake.",
+      "bestFor": "A 15 to 19 inch gaming laptop whose intake sits centrally under the base.",
       "pros": [
         "Only pad in this lineup that prints both a CFM and a dBA figure",
         "Full-circle foam base closes the gap around the 140mm fan",
@@ -412,7 +412,7 @@
     },
     {
       "title": "Performance Score",
-      "description": "The Performance Score here is an editorial verdict, weighted toward seal, fan geometry and stated noise for a gaming chassis. It folds what the team made of each pad together with the figures a maker prints, and no bench produced it. A pad that publishes less loses points under that weighting."
+      "description": "Seal, fan geometry and stated noise carry the most weight in the score, because a gaming chassis punishes a pad that misses on any of them. The score is editorial, built from the team's hands-on read of each pad and the figures its maker prints, and no bench produced it. A pad that publishes less loses points under that weighting."
     }
   ],
   "howToChoose": [

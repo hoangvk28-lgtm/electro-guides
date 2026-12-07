@@ -54,7 +54,7 @@
           "value": "1.65 pounds"
         }
       ],
-      "description": "This is what a bus powered two fan pad looks like when the maker bothers to print the numbers: two 5.1 inch fans, a stated 5 to 15 dB, four height steps from 2.3 to 5.1 inches and an angle range of 9 to 28 degrees. The fans are big for the cap and run from a single USB port at 5 volts, so the pad draws what a port can give and does not need a brick. I rank it first because every number a buyer can check is stated, and that is rare at the lowest cap.\n\nA detachable non-slip baffle stops the laptop sliding on the steep top step, and the second USB port passes through to a mouse. At 1.65 pounds it is flat enough for a backpack. The 5 to 15 dB range is below the sound of an empty room, so I would not believe it as a measured result and I read it as a very quiet fan at its lowest setting.\n\nThe stated fit is 12 to 15.6 inches, so a 17.3 inch gaming laptop is not its buyer, and two fans cover only part of a larger base. It is the wrong choice for a user who wants a stated airflow figure, because no CFM or RPM is printed. A buyer with a hot gaming laptop should step up to a six fan pad in the pricier guides.",
+      "description": "This is what a bus powered two fan pad looks like when the maker bothers to print the numbers: two 5.1 inch fans, a stated 5 to 15 dB, four height steps from 2.3 to 5.1 inches and an angle range of 9 to 28 degrees. The fans are big for the cap and run from a single USB port at 5 volts, so the pad draws what a port can give and does not need a brick. I rank it first because every number a buyer can check is stated, and that is rare at the lowest cap.\n\nA detachable non-slip baffle stops the laptop sliding on the steep top step, and the second USB port passes through to a mouse. At 1.65 pounds it is flat enough for a backpack. The 5 to 15 dB range is below the sound of an empty room, so I would not believe it as a measured result and I read it as a very quiet fan at its lowest setting.\n\nNo CFM or RPM is printed anywhere, so a buyer chasing a stated airflow figure has nothing to compare, and that one gap is what would send me to a pricier pad. The stated fit is 12 to 15.6 inches, so a 17.3 inch gaming laptop is not its buyer, and two fans cover only part of a larger base. A buyer with a hot gaming laptop should step up to a six fan pad in the pricier guides.",
       "bestFor": "A 13 to 15.6 inch work laptop at a desk where stated heights matter.",
       "pros": [
         "States both a 2.3 to 5.1 inch height and a 9 to 28 degree angle",
@@ -114,7 +114,7 @@
           "value": "19 x 8.7 x 1.5 cm"
         }
       ],
-      "description": "MOPFOL is the one pick here that prints a power requirement, 5 volts at 150 milliamps, and that is what a bus powered two fan pad really draws: under one watt. It also states 28 CFM from two 7cm fans at 2100 RPM, an airflow figure with a speed beside it, which is better documented than pads costing more. The pad is a foldable four arm design that extends to hold 7 to 15 inch laptops on 16 anti-slip contacts.\n\nThat shape is the catch: it is a small pad that sits under part of the laptop and does not carry the whole base, so the fans reach only the middle intake. It folds to 19 by 8.7 by 1.5 centimetres, ideal for a bag. A 41 centimetre USB cable is short for a deep desk.\n\nIt is the wrong choice for a laptop with intakes at the edges, and for anyone who wants a tilt, since there are no heights stated. A 15.6 inch machine is past its range. I rank it second because the stated numbers are real, and a cooling pad that tells you its current draw has nothing to hide.",
+      "description": "MOPFOL is the one pick here that prints a power requirement, 5 volts at 150 milliamps, and that is what a bus powered two fan pad really draws: under one watt. It also states 28 CFM from two 7cm fans at 2100 RPM, an airflow figure with a speed beside it, which is better documented than pads costing more. The pad is a foldable four arm design that extends to hold 7 to 15 inch laptops on 16 anti-slip contacts.\n\nThat shape is the catch: it is a small pad that sits under part of the laptop and does not carry the whole base, so the fans reach only the middle intake. It folds to 19 by 8.7 by 1.5 centimetres, ideal for a bag. A 41 centimetre USB cable is short for a deep desk.\n\nEdge intakes are where it fails, because the small pad reaches only the middle of the base, and a tilt is not on offer since no heights are stated. A 15.6 inch machine is past its range. I rank it second because the stated numbers are real, and a cooling pad that tells you its current draw has nothing to hide.",
       "bestFor": "A thin 13 to 15 inch laptop that travels and has a central intake.",
       "pros": [
         "Prints its power requirement, 5 volts at 150 milliamps, a rare figure",
@@ -170,7 +170,7 @@
           "value": "Called virtually silent, no figure"
         }
       ],
-      "description": "The KYOLLY pairs two big fans with a rolling wheel that sets the speed smoothly, and that wheel is the thing a bus powered pad needs most. Five height settings, a metal mesh and built-in anti-slip baffles make it a tidy pad for a desk, and a soft blue LED shows the fans are running. Two additional USB ports give back what it takes.\n\nThe maker calls the fans virtually silent and gives no decibel figure, and with a wheel you do not need to trust the word, because you can find the quiet end by ear. No fan size, RPM, CFM or power figure is stated. A bus powered pad this slim is mostly a stand with a breeze.\n\nThe stated fit is up to 15.6 inches and the pad is slim and light, so it is the wrong choice for a big gaming laptop or any machine that needs real airflow. I rank it third because the wheel is a useful control and nothing else on it is documented. It is a good pad for a work laptop on a shared desk.",
+      "description": "The KYOLLY pairs two big fans with a rolling wheel that sets the speed smoothly, and that wheel is the thing a bus powered pad needs most. Five height settings, a metal mesh and built-in anti-slip baffles make it a tidy pad for a desk, and a soft blue LED shows the fans are running. Two additional USB ports give back what it takes.\n\nThe maker calls the fans virtually silent and gives no decibel figure, and with a wheel you do not need to trust the word, because you can find the quiet end by ear. No fan size, RPM, CFM or power figure is stated. A bus powered pad this slim is mostly a stand with a breeze.\n\nThe stated fit is up to 15.6 inches and the pad is slim and light, which suits an office laptop and gives a big gaming machine nothing it can use. I rank it third because the wheel is a useful control and nothing else on it is documented. It is a good pad for a work laptop on a shared desk.",
       "bestFor": "A 14 to 15.6 inch laptop on a shared desk where fan speed needs adjusting.",
       "pros": [
         "Rolling wheel sets the fans smoothly without fixed speed steps",
@@ -180,7 +180,7 @@
       ],
       "cons": [
         "Stated fit stops at 15.6 inches so larger laptops overhang it",
-        "No fan size, RPM, CFM or power figure is stated anywhere",
+        "Fan size, RPM, CFM and power draw are all left unpublished",
         "Virtually silent is claimed with no decibel figure behind it"
       ],
       "rank": 3,
@@ -230,7 +230,7 @@
           "value": "Hideable phone holder, blue LED"
         }
       ],
-      "description": "KeiBn is the plain two fan pad: two fans under a metal mesh, five heights, two baffles that stop the laptop sliding down or falling off, and a phone holder that hides on either side. Two USB ports sit on the back and a blue LED shows the fans are running. At 1.76 pounds it is heavier than the KYOLLY, and the baffles are a real strength.\n\nThe stated fit is 10 to 15.6 inches, wider at the small end than most. No fan size, RPM, CFM, angle range or noise figure is stated, so the two fans are a count and a layout. It does what a bus powered pad does and states nothing more about it.\n\nA laptop heavier than the pad is the wrong buyer, so a gaming machine is out of its depth. I rank it fourth because the baffles are the only specific thing on offer. It is a safe, plain buy if the KYOLLY's wheel is not needed.",
+      "description": "KeiBn is the plain two fan pad: two fans under a metal mesh, five heights, two baffles that stop the laptop sliding down or falling off, and a phone holder that hides on either side. Two USB ports sit on the back and a blue LED shows the fans are running. At 1.76 pounds it is heavier than the KYOLLY, and the baffles are a real strength.\n\nThe stated fit is 10 to 15.6 inches, wider at the small end than most. Fan size, RPM, CFM, angle range and noise all go unstated, so the two fans are a count and a layout. It does what a bus powered pad does and states nothing more about it.\n\nAt 1.76 pounds with two fans of unstated size, it is out of its depth under a gaming machine, which heats the base faster than two unknown fans can clear it. I rank it fourth because the baffles are the only specific thing on offer. It is a safe, plain buy if the KYOLLY's wheel is not needed.",
       "bestFor": "A 12 to 15.6 inch laptop where two baffles matter on a raised pad.",
       "pros": [
         "Two baffles stop the laptop sliding down or falling off",
@@ -239,7 +239,7 @@
         "Hideable phone holder works from either side of the pad"
       ],
       "cons": [
-        "No fan size, RPM, CFM or noise figure is stated for the two fans",
+        "Two fans of unknown size, speed and airflow with no noise number",
         "At 1.76 pounds it is a bit heavier than the slimmer KYOLLY",
         "Stated fit stops at 15.6 inches so a big laptop overhangs"
       ],
@@ -290,8 +290,8 @@
           "value": "1.35 pounds"
         }
       ],
-      "description": "ICE COOREL breaks the two fan pattern with one 160mm fan turning 1000 to 1400 RPM, which is the calmest layout in this guide for the money. The surface is aluminum alloy, there are seven heights, two baffles and two USB 2.0 ports, and the stated weight is about 1.35 pounds. It is the pad I would pick for a quiet desk with a central intake.\n\nA single fan covers the middle of the base and leaves the edges alone, so a laptop with corner intakes gets less from it. No CFM or power figure is printed, and the noise is described as not disturbing at maximum, with no decibel number. It states 12 to 15.6 inches.\n\nIt is the wrong choice for a 17.3 inch machine, for a laptop with edge intakes and for a buyer who wants a stated airflow. I rank it fifth because it states less than the four above it, and because a single fan is a gamble on a laptop whose intake you have not checked. It is a calm, light pad.",
-      "bestFor": "A 14 to 15.6 inch laptop with a central underside intake.",
+      "description": "ICE COOREL breaks the two fan pattern with one 160mm fan turning 1000 to 1400 RPM, which is the calmest layout in this guide for the money. The surface is aluminum alloy, there are seven heights, two baffles and two USB 2.0 ports, and the stated weight is about 1.35 pounds. It is the pad I would pick for a quiet desk with a central intake.\n\nA single fan covers the middle of the base and leaves the edges alone, so a laptop with corner intakes gets less from it. No CFM or power figure is printed, and the noise is described as not disturbing at maximum, with no decibel number. It states 12 to 15.6 inches.\n\nA 17.3 inch machine overhangs the 12 to 15.6 inch range, and a laptop with corner intakes gets little from one fan with no CFM printed. I rank it fifth because it states less than the four above it, and because a single fan is a gamble on a laptop whose intake you have not checked. It is a calm, light pad.",
+      "bestFor": "A 14 to 15.6 inch laptop that breathes through the middle of its base.",
       "pros": [
         "One slow 160mm fan at 1000 to 1400 RPM is the calmest layout here",
         "Aluminum alloy surface is rigid and spreads the laptop weight",
@@ -301,7 +301,7 @@
       "cons": [
         "One central fan does little for a laptop with corner intakes",
         "No CFM or power figure is stated and noise has no decibel number",
-        "Stated fit stops at 15.6 inches so a bigger laptop overhangs"
+        "Fit ends at 15.6 inches, so anything larger hangs over the edge"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B08TRGT9VZ?tag=electroguides-amz-20",
@@ -350,7 +350,7 @@
           "value": "Front anti-slip pads"
         }
       ],
-      "description": "AISUNKUTECH states a maximum noise of about 40 dB and gives a wheel switch for speed, which is the two pieces of information a quiet pad needs, and it is the only pick here with a stated noise ceiling that is believable. Three fans sit under stainless steel mesh in an ABS body, five heights come from a metal support bar, and front anti-slip pads hold the laptop. Two extra USB ports and an internal hub give back more than any other pad here.\n\nThe stated fit is laptops under 17 inches, which is a wider range than most here. No fan size, RPM, CFM or weight is stated. The family pitch in the maker's copy is long, and I would ignore all of it.\n\nIt ranks last because it states the least about the fans themselves, and a three fan layout with no figures is a count. It is the wrong choice for a 17.3 inch laptop and for a buyer who wants a stated airflow. It is a good pad for a family desk where a wheel and a noise ceiling help.",
+      "description": "AISUNKUTECH states a maximum noise of about 40 dB and gives a wheel switch for speed, which is the two pieces of information a quiet pad needs, and it is the only pick here with a stated noise ceiling that is believable. Three fans sit under stainless steel mesh in an ABS body, five heights come from a metal support bar, and front anti-slip pads hold the laptop. Two extra USB ports and an internal hub give back more than any other pad here.\n\nThe stated fit is laptops under 17 inches, which is a wider range than most here. No fan size, RPM, CFM or weight is stated. The family pitch in the maker's copy is long, and I would ignore all of it.\n\nIt ranks last because it states the least about the fans themselves, and a three fan layout with no figures is a count. It is the wrong choice for a 17.3 inch laptop, since the stated fit ends under 17 inches, and for anyone chasing a printed airflow figure. It is a good pad for a family desk where a wheel and a noise ceiling help.",
       "bestFor": "A family desk with a 15.6 inch laptop and a wheel for speed.",
       "pros": [
         "States a maximum noise of about 40 dB, a believable ceiling",
@@ -359,7 +359,7 @@
         "Front anti-slip pads and a metal bar hold the five heights"
       ],
       "cons": [
-        "No fan size, RPM, CFM or weight is stated for the three fans",
+        "Three fans with unstated size, RPM and CFM, and no weight given",
         "Stated fit is under 17 inches so a 17.3 inch laptop is out",
         "Maker copy is padded with family pitch and very little data"
       ],
@@ -424,7 +424,7 @@
     },
     {
       "title": "Performance Score",
-      "description": "The Performance Score here is an editorial verdict built on stated figures, fan size and credibility for a cheapest cap bus powered pad. Behind it are the team's own impressions and each maker's stated numbers, and nothing was run on a bench. A pad that states nothing cannot top it. The LIENS ranks first because it is the only one that states heights, angle and fan size together."
+      "description": "Credibility counts for as much as the numbers at the lowest cap, so the score is editorial and rewards stated figures and fan size on a bus powered pad. Behind it are the team's own impressions and each maker's stated numbers, and nothing was run on a bench. A pad that states nothing is left at the bottom. The LIENS ranks first because it is the only one that states heights, angle and fan size together."
     }
   ],
   "howToChoose": [
@@ -664,7 +664,7 @@
   "faq": [
     {
       "q": "What does bus powered mean for a cooling pad?",
-      "a": "It means the fans run from the laptop's USB port at 5 volts. MOPFOL states 150 milliamps, under one watt. That limits fan size and speed, which is why these pads are modest. A port that supplies half an amp is the usual floor, so the pad runs without help. If your laptop has a weak port, a powered hub is the safe way to run a bigger pad."
+      "a": "It means the fans run from the laptop's USB port at 5 volts. MOPFOL states 150 milliamps, under one watt. That limits fan size and speed, which is why these pads are modest. A port that supplies half an amp is the usual floor, so the pad runs without help. If your laptop has a weak port, a powered hub is the safe way to run a bigger pad. The LIENS's two 5.1 inch fans and stated 5 to 15 dB range are the figures I would check first, though a floor that low reads as optimistic."
     },
     {
       "q": "Is 28 CFM enough?",

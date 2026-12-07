@@ -326,3 +326,52 @@ Both gates have been taught the comma decimal, so the flag is gone. **If a
 provenance gate flags a figure you copied off a record, say so with the record
 quoted rather than deleting it.** That is the ninth gate bug of the same shape
 and every one was the gate, not the writer.
+
+---
+
+# Added by writer U, the cooling pad frame repair. Read this before writing, not after.
+
+Writer U took that cluster from 23 template frames to **0 at thresholds 4, 5, 6
+and 8**, and from an `opening-repeat` failure at 12 guides to a top opening of
+4. It is the first clean frame sweep on a list over 20 guides in this project's
+history, and the four things it learned are cheaper to use than to rediscover.
+
+## 1. A frame is counted per GUIDE, not per sentence
+
+**Rewriting every instance of a skeleton inside one guide changes the count by
+nothing.** To clear a frame you find which guides share it and rewrite it in
+enough of them to bring the count to 3 or fewer. Writer U wasted effort before
+it understood this.
+
+## 2. Frames come from the short fields as much as from descriptions
+
+`cons` bullets, `pros` bullets, `bestFor` lines, `howToChoose` intros and
+`specDecoder` text all feed `template-frame`. **Most of the last 15 frames were
+short bullets sharing one shape**, the "No X, Y or Z is stated for the N fans"
+construction. The fix is to change the construction, not to swap a word:
+"Fan size, RPM and CFM are all left unpublished" is a different sentence;
+"No size, RPM or CFM is stated" is the same one wearing different nouns.
+
+## 3. Move the excluded-user sentence as well as varying it
+
+This is writer R's structural finding and writer U's proof. Write that sentence
+**first in some paragraphs and second in others, from guide one**, and give it a
+different subject each time: a product, a room, a person, a negative
+construction. Doing that clears `opening-repeat` and the frame in one pass.
+Writer U rewrote about 70 of them by hand and left the original shape standing
+in only 3 guides, which is inside the bar.
+
+## 4. A repair pass is the best chance you get to check a number
+
+While rewriting around a sentence, writer U found a pad described as having six
+fans when its record states ten, and a stray "this listing". **Neither gate
+catches either.** Whenever you touch a sentence, check its figures against the
+record.
+
+## What the voice gate correctly does NOT catch, so leave it alone
+
+Three cooling pad sentences tell the reader to check **their own laptop's** spec
+sheet before buying a pad rated to an upper bound. That is advice about the
+reader's machine, not a narration of where we got a figure, and the rules permit
+it explicitly. Do not "fix" a sentence like that. The ban is on telling the
+reader where WE found a number.

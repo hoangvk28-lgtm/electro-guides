@@ -424,7 +424,7 @@
     },
     {
       "title": "Performance Score",
-      "description": "Scoring here is editorial and leans on surface depth, stated airflow and retention for a large chassis. It joins what the team made of each pad to what its maker prints, and it is not a lab result. A pad that omits its surface size or CFM loses ground under it. A pad that never states its surface or airflow cannot score well here."
+      "description": "Treat the number beside each pad as editorial judgement and not a measurement. Surface depth, stated airflow and retention for a large chassis drive it, and our hands-on impressions are set against whatever the maker prints. A pad that omits its surface size or CFM loses ground, and one that never states either cannot score well here. No lab sits behind any score on this page."
     }
   ],
   "howToChoose": [
