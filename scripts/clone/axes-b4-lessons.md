@@ -691,3 +691,60 @@ from the start**; they are the frames that survive every other repair.
 
 The Sirwu pet camera record prints a dollar figure in its own feature text.
 Never copy a record's price into copy, whatever the field it sits in.
+
+---
+
+# Added by writer AD, the toaster repair. The second clean frame sweep, and a correction to CLAUDE.md.
+
+Writer AD cleared 21 frames to 0 at thresholds 4, 5, 6 and 8 AND cleared three
+`lineup-overlap` pairs, on a 16-guide cluster. Four of its findings are new.
+
+## A frame is a 6-WORD WINDOW, and the headline count understates the work
+
+`template-frame` collapses overlapping windows, so "21 frames" was really **52
+windows across about 134 sentences in 14 guides**. The gate names a frame but
+never the sentences carrying it.
+
+**Writer AD wrote the tool that fixes this**, at
+`/tmp/claude-1000/s/773143827586/scratchpad/ad/tf.mjs`. It prints, per guide,
+the exact sentences carrying each shared window, plus a greedy hitting set
+showing which guides must be cleared. Use it or rewrite it before you start:
+hunting sentences by the headline phrase is what made this slow for everyone.
+The hitting set matters, because the first two guides cleared did most of the
+work.
+
+## A rewrite can MINT a new frame
+
+Writer AD's first replacement phrase, "a warm hold" for "keep warm", rebuilt a
+fresh shared window in two other guides. **Re-run the sweep after each guide,
+not once at the end.**
+
+## A pool can be too thin to swap within, and then the lineup shrinks
+
+The brief told writer AD to fix three overlap pairs by swapping picks. That was
+impossible: `small-kitchens-under-50` has only 6 on-class under-cap items, and 3
+of its 8 under-cap items are off-class pop-up toasters. So it **brute-forced
+every legal lineup across all three sibling pools at once** and took the
+cheapest fix, dropping one pick from each of two guides to five picks and
+rewriting both around the gap.
+
+Two rules out of that: **count ON-CLASS under-cap items per pool before
+promising a swap**, because off-class items inflate the raw count. And **solve
+the overlap constraint across all sibling pools together**, because fixing one
+pair by borrowing a sibling's pick re-creates another pair.
+
+## Dropping a product costs about 300 gate words plus every cross-reference
+
+Budget a replacement `buyingCriteria` in the same edit. And **grep for the
+removed product's model number, its weight AND its capacity figure in every
+field**: `howToChoose` table cells and cards are where the stragglers hide.
+
+## Two mechanical traps
+
+- **`finish.mjs` does not rebuild `data/guides/<slug>.ts` when selfcheck
+  fails.** Confirm every run prints ok, or you are reading stale output.
+- **`lineup-overlap.mjs` reads the built `.ts`, NOT the specs.** CLAUDE.md
+  section 4b says it reads the specs; that is wrong for this script, verified by
+  reading it. So it keeps reporting a stale pair until a `finish.mjs` succeeds.
+- **A replacement sentence that adds a full stop pushes a description past the
+  10-sentence cap. Join with a comma, not a period.**
