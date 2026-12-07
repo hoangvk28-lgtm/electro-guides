@@ -10,7 +10,7 @@
   "introParagraphs": [
     "A Steam Deck takes an M.2 2230 drive, and at the lowest cap that is a short, thin market. The drives that fit are small, 128GB or 256GB, several are pulled from new laptops and carry almost no printed detail, and the search results around them are crowded with adapter cards and docks that are not drives at all. A shorter list is the honest result.",
     "The question at this cap is how much room the Deck keeps. A game library fills 128GB almost at once, so the capacity floor matters more than any speed figure, and a handheld cannot use most of a drive's speed anyway. What separates the picks is which ones print a speed, a warranty or a build detail, and which ones leave you to assume.",
-    "This guide ranks five true 2230 drives, says why the field is thin, and keeps the argument to the cap. The base Steam Deck guide covers the 2230 length rule and the larger drives, so this page stays on the floor of the market. Our scores are editorial judgement of what each pick prints and leaves out, and no lab figure sits behind any of them."
+    "This guide ranks five true 2230 drives, says why the field is thin, and keeps the argument to the cap. The base Steam Deck guide covers the 2230 length rule and the larger drives, so this page stays on the floor of the market. Scoring is our judgement of what each pick prints and leaves out, and no lab figure sits behind any score."
   ],
   "expertTake": "Buy 256GB if the cap allows it, because 128GB is a boot disk and not a game library. Confirm the drive is true 2230 in the title, prefer one that prints a speed and a written term, and treat an OEM pull with no figures as a gamble on a part you cannot read about. A Gen 4 label on a handheld buys nothing visible, so do not pay extra for it.",
   "products": [
@@ -368,11 +368,11 @@
     },
     {
       "title": "Claims that fail",
-      "description": "We discounted the Dogfish's PS5 claim, which a Gen 3 drive cannot meet, and the GAMERKING's unsupported sustained bandwidth. Our scores are editorial judgement of this and not a bench result. That discount moved the Dogfish below the Western Digital SN530, even though its write figure is better."
+      "description": "We discounted the Dogfish's PS5 claim, which a Gen 3 drive cannot meet, and the GAMERKING's unsupported sustained bandwidth. Scoring here is judgement of this and not a bench result. That discount moved the Dogfish below the Western Digital SN530, even though its write figure is better."
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the 128GB drives fail a library owner, the GizPro fails a buyer who wants a written speed and the Kioxia fails anyone who wants a stated term. The SN530 fails a heavy installer, whose 950 MB/s write will feel slow."
+      "description": "Each of these drives disappoints someone: the 128GB drives fail a library owner, the GizPro fails a buyer who wants a written speed and the Kioxia fails anyone who wants a stated term. The SN530 fails a heavy installer, whose 950 MB/s write will feel slow."
     }
   ],
   "howToChoose": [

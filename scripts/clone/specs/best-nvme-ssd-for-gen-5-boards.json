@@ -7,7 +7,7 @@
   "introParagraphs": [
     "A Gen 5 NVMe drive is the fastest storage a consumer motherboard can take, and also the one most often bought for the wrong reason. The headline sequential figure is a burst number, it only appears when the board gives the drive a full PCIe 5.0 x4 link, and the drive then has to shed the heat that speed creates. Those three conditions decide whether the purchase pays off.",
     "The board matters more than the label on the box. A Gen 5 drive in a Gen 4 slot is backwards compatible and runs at Gen 4 speed, so a buyer on an older board pays Gen 5 money for Gen 4 results. A buyer on a recent board with an M.2 slot wired to the CPU gets the real thing, and still has to decide how to cool it, because a bare Gen 5 drive left to its own devices will slow itself to protect the controller.",
-    "This guide ranks six Gen 5 drives by what each maker puts in writing about speed, endurance, power and cooling, and it is blunt where a figure is missing. Performance Scores here are editorial: they weigh sequential speed against power and cooling detail, endurance figures and warranty, and none of them is a lab result."
+    "Six Gen 5 drives are ranked here by what each maker puts in writing about speed, endurance, power and cooling, and it is blunt where a figure is missing. Performance Scores here are editorial, built from speed, power, cooling, endurance and warranty detail, with no bench behind them."
   ],
   "expertTake": "For a Gen 5 board, buy for the figures that survive a long copy, not the one that wins the spec table. I would take a drive that states power draw or endurance over one that states only a larger read number, plan a heatsink as part of the purchase, and keep a Gen 4 drive in mind if your slot is not wired for Gen 5. Past about 10,000 MB/s on a sequential read, the games and tools most people run cannot tell the difference.",
   "products": [
@@ -51,7 +51,7 @@
           "value": "Maker points to a newer generation"
         }
       ],
-      "description": "The SN8100 is the one Gen 5 drive here whose maker talks about power, and that is why it ranks first. It states an average operating draw of 7.5W or under and says that is over 100 percent better efficiency than its own Gen 4 drive on the 1TB to 4TB models. In a Gen 5 slot with real airflow, a lower draw means less heat to shed, and heat is what ends a Gen 5 drive's burst speed.\n\nThe 14,900 MB/s read and 14,000 MB/s write figures are sequential, and the 14,000 write applies to the 2TB to 4TB models only, so do not carry it onto a 1TB sibling. Random performance is stated at over 2,300,000 IOPS on the same capacities. Those are the figures that justify the capacity premium, and the drive is built for exactly the board this guide is about.\n\nThe weaknesses are in what is missing. No TBW figure, no warranty term and no DRAM or cache detail appears for this model, and the maker's own listing says a newer generation, the SanDisk Optimus GX PRO 8100, has replaced it. It is the wrong buy for anyone who wants a printed endurance number to compare against the Predator GM9, and a Gen 4 slot will cap it at roughly the 7,100 MB/s the Optimus 5100 states for its own Gen 4 interface.",
+      "description": "The SN8100 is the one Gen 5 drive here whose maker talks about power, and that is why it ranks first. It states an average operating draw of 7.5W or under and says that is over 100 percent better efficiency than its own Gen 4 drive on the 1TB to 4TB models. In a Gen 5 slot with real airflow, a lower draw means less heat to shed, and heat is what ends a Gen 5 drive's burst speed.\n\nThe 14,900 MB/s read and 14,000 MB/s write figures are sequential, and the 14,000 write applies to the 2TB to 4TB models only, so do not carry it onto a 1TB sibling. Random performance is stated at over 2,300,000 IOPS on the same capacities. Those are the figures that justify the capacity premium, and the drive is built for exactly the board this guide is about.\n\nThe weaknesses are in what is missing. No TBW figure, no warranty term and no DRAM or cache detail appears for this model, and the maker's own listing says a newer generation, the SanDisk Optimus GX PRO 8100, has replaced it. Skip it if you want a printed endurance number to compare against the Predator GM9, and a Gen 4 slot will cap it at roughly the 7,100 MB/s the Optimus 5100 states for its own Gen 4 interface.",
       "bestFor": "A Gen 5 desktop with real airflow where power draw and heat matter.",
       "pros": [
         "States a 7.5W average operating draw, rare at this speed",
@@ -177,7 +177,7 @@
       ],
       "cons": [
         "8,500 MB/s write is the lowest of the true Gen 5 drives here",
-        "No TBW figure or warranty length is printed in the feature text",
+        "No TBW figure or warranty length appears for this drive at all",
         "A graphite foil label is thin cooling for a Gen 5 controller"
       ],
       "rank": 3,
@@ -347,7 +347,7 @@
           "value": "Graphene heatsink, 5nm controller"
         }
       ],
-      "description": "The OSCOO ON2000PRO ships with a graphene heatsink and a DRAM cache, which is the right instinct for a Gen 5 drive and the reason it makes this list. The feature text gives 13,000 MB/s read and 7,500 MB/s write, while the product title says up to 14,000, so I would hold it to the lower pair. A drive that cannot agree with itself on its own headline is one to check before you rely on it.\n\nThe random figures are the most generous printed here, 6000K read and 7000K write IOPS, and there is no test condition behind them, so they are claims and not measurements. The 5nm controller and intelligent thermal management are stated as the reason it runs cooler, and the heatsink adds real mass, which helps in an open case. It also lists NCQ, TRIM, SMART monitoring, AES-256 and LDPC error correction.\n\nNo TBW and no warranty length are printed, and the 7,500 MB/s write is the lowest in the guide, close to what a good Gen 4 drive does. The heatsink adds height, so check the clearance under a graphics card or a motherboard shield before you buy. It is the wrong drive for a laptop or a slim case and a poor fit for anyone who needs a documented endurance number.",
+      "description": "The OSCOO ON2000PRO ships with a graphene heatsink and a DRAM cache, which is the right instinct for a Gen 5 drive and the reason it makes this list. The feature text gives 13,000 MB/s read and 7,500 MB/s write, while the product title says up to 14,000, so I would hold it to the lower pair. A drive that cannot agree with itself on its own headline is one to check before you rely on it.\n\nThe random figures are the most generous printed here, 6000K read and 7000K write IOPS, and there is no test condition behind them, so they are claims and not measurements. The 5nm controller and intelligent thermal management are stated as the reason it runs cooler, and the heatsink adds real mass, which helps in an open case. It also lists NCQ, TRIM, SMART monitoring, AES-256 and LDPC error correction.\n\nNo TBW and no warranty length are printed, and the 7,500 MB/s write is the lowest in the guide, close to what a good Gen 4 drive does. The heatsink adds height, so check the clearance under a graphics card or a motherboard shield before you buy. A laptop or slim case cannot take its heatsink, and anyone who needs a documented endurance number will find none.",
       "bestFor": "An open-case desktop where a bundled graphene heatsink saves a purchase.",
       "pros": [
         "Ships with a graphene heatsink, so cooling is part of the price",
@@ -387,7 +387,7 @@
     },
     {
       "criterion": "DRAM, SLC cache and HMB are different things",
-      "explanation": "DRAM on the drive holds the address map and keeps random access quick, and the fanxiang and the OSCOO state it. The SLC cache is a separate resource: it takes writes in a fast single bit mode and then the drive falls to its native TLC rate when it fills, and the fanxiang is the only pick that states both. HMB borrows system memory for the map on a drive with no DRAM, and none of these picks mentions it. None of the six prints a post-cache write figure, so 14,000 MB/s of write on any of them is a burst and never a promise for a 200GB copy. Choose on the NAND type, which the fanxiang, SUNEAST, INLAND and OSCOO name as TLC while the SN8100 and the Predator GM9 name nothing."
+      "explanation": "DRAM on the drive holds the address map and keeps random access quick, and the fanxiang and the OSCOO state it. The SLC cache is a separate resource: it takes writes in a fast single bit mode and then the drive falls to its native TLC rate when it fills, and the fanxiang is the only pick that states both. HMB borrows system memory for the map on a drive with no DRAM, and none of these picks mentions it. Because the six give no figure for writing past the cache, 14,000 MB/s of write on any of them is a burst and never a promise for a 200GB copy. Choose on the NAND type, which the fanxiang, SUNEAST, INLAND and OSCOO name as TLC while the SN8100 and the Predator GM9 name nothing."
     },
     {
       "criterion": "Capacity changes the speed",
@@ -417,11 +417,11 @@
     },
     {
       "title": "Cache honesty",
-      "description": "We looked for DRAM, SLC cache and HMB statements and found that only the fanxiang and the OSCOO name a DRAM cache. No pick prints a post-cache write figure, so burst numbers were never credited as sustained ones. The Performance Score is an editorial score built on these axes and is not a lab result."
+      "description": "We looked for DRAM, SLC cache and HMB statements and found that only the fanxiang and the OSCOO name a DRAM cache. Since no pick states what happens past the cache, burst numbers were never credited as sustained ones. Our Performance Score is a judgement drawn from those four axes and carries no measurement."
     },
     {
       "title": "Who each pick turns away",
-      "description": "Each pick refuses someone: the OSCOO's heatsink turns away a laptop or slim case, the INLAND's 10,000 MB/s read turns away a buyer chasing a headline, and the SN8100's missing TBW turns away a work-drive buyer. That refusal separated drives that looked identical on speed."
+      "description": "Every pick turns someone away: the OSCOO's heatsink turns away a laptop or slim case, the INLAND's 10,000 MB/s read turns away a buyer chasing a headline, and the SN8100's missing TBW turns away a work-drive buyer. That refusal separated drives that looked identical on speed."
     }
   ],
   "howToChoose": [

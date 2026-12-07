@@ -58,7 +58,32 @@ for(const x of t){
 **No price may appear in the copy.** The cap figure is allowed because the slug
 names it; the product's price is not, and none of these numbers may be written.
 
-## 1. Wired headphone cluster, 11 frames at exactly 4.
+## 1. NVMe cluster, 40 template frames at threshold 4. BLOCKS REGISTRATION.
+
+Writer S wrote all 17 and cleared every other gate: cross-dupe 0, both
+provenance gates 0, opening-repeat passes at 6, lineup-overlap silent, 6
+near-dupe pairs all justified. Frames are the one failure, and it reported the
+sweep honestly, from 54 down to 40 after reworking about 110 sentences by hand:
+
+```
+@4  40 frames     @5  20     @6  9     @7  3     @8  1
+```
+
+They sit mostly in `pros` and `cons` bullets, `specDecoder` watchFor lines and
+the excluded-user sentence, and they are nearly all one family: the honest
+statement that a figure is not published. Survivors named by writer S:
+"and a five year limited warranty", "for a buyer who wants a", "type or cache
+detail is printed", "figure or warranty term is printed", "mb s write are
+printed for", "so the trade off is honest".
+
+The repair that worked on the cooling pads is the model: a frame is counted per
+GUIDE not per sentence, the short fields matter as much as the descriptions, and
+the construction has to change rather than the nouns. Do not use a script.
+
+Brittle guides to protect while rewriting, all within 50 words of the floor:
+steam-deck-under-75 at 4,217, under-75 at 4,225, under-150 at 4,231.
+
+## 2. Wired headphone cluster, 11 frames at exactly 4.
 
 The cluster is COMPLETE at 21 of 21. Writer O repaired writer I's 13 from 9
 frames to 0 at every threshold, by hand and with no noun-swap script, and both
@@ -76,7 +101,7 @@ Note that CLAUDE.md records this bar as never yet met on a list over 20 guides,
 and 0 at 5 on 21 guides is the best distribution this project has had at that
 size. Treat it as a tidy-up rather than a blocker, and take it after item 0.
 
-## 2. Surge protector cluster, 4 template frames.
+## 3. Surge protector cluster, 4 template frames.
 
 The cluster is complete at 11 of 11 and every other gate is clean. Writer K is
 past its context and cannot be resumed, so this needs a fresh agent with
@@ -104,7 +129,7 @@ subject per guide. Rewrite by hand, one instance at a time, never with a script.
 Word floors to respect while rewriting: home-theatre-under-30 sits at 4,312 and
 home-theatre-under-20 at 4,320, both within about 120 words of the 4,200 floor.
 
-## 3. Clusters not yet written
+## 4. Clusters not yet written
 
 | List | Count | Cluster | Notes |
 |---|---|---|---|
@@ -116,7 +141,7 @@ home-theatre-under-20 at 4,320, both within about 120 words of the 4,200 floor.
 Each is inside the ~25 ceiling and each is a whole cluster with its families
 intact, so any one of them is a complete job for one writer.
 
-## 4. Owed at registration, coordinator work
+## 5. Owed at registration, coordinator work
 
 - **`relink.mjs` over the whole wave.** Writer I's 13 guides and writer K's 7
   link to published guides from other clusters rather than to their own
@@ -156,7 +181,7 @@ A false positive that makes a writer delete a true figure is more expensive than
 a miss, because it converts a gap into a false statement.
 
 
-## 5. Coordinator false positives already cleared, so nobody chases them
+## 6. Coordinator false positives already cleared, so nobody chases them
 
 - **The banned-phrase grep.** A plain grep for "the record" over the specs
   reported 17 hits across 9 guides. Every one was **"the recording"** or

@@ -10,9 +10,9 @@
   "introParagraphs": [
     "At this cap the first real durability figure appears on the box. Terabytes written, or TBW, is the number of terabytes a drive is rated to take before its flash is considered worn, and a few makers at this price start to print it. It is the only endurance figure that means something to a buyer, and it is also the one that is easiest to misread, because it belongs to a capacity.",
     "A TBW figure turns a vague promise into arithmetic. Divide it by the drive's size and you have the number of full rewrites the maker is prepared to stand behind, and that number can be compared across drives that look the same on speed. It also exposes the common trick of printing a family maximum on a small drive's page, which makes a 256GB model look as durable as the 4TB one.",
-    "This guide ranks six drives by whether they print a TBW at their own size, what that figure works out to, and what else they state. It leaves the generation argument to the Gen 4 caps above and below. Scores are our editorial judgement of what each pick tells you, never a bench result."
+    "Six drives are ranked by whether they print a TBW at their own size, what that figure works out to, and what else they state. It leaves the generation argument to the Gen 4 caps above and below. Scores are our editorial judgement of what each pick tells you, never a bench result."
   ],
-  "expertTake": "Look for a TBW printed at the size you are buying, then divide it by the capacity to get rewrites. A drive that prints 160 TBW at 256GB is rated for 625 rewrites, and the same 160 at 512GB is rated for about 312, so the same number on two sizes is two different promises. If a page prints a TBW with a range of capacities beside it, assume it belongs to the largest size and ask for the figure at yours. At this cap the fanxiang S500 Pro is the cleanest buy, and the G50 is the one for a longer term.",
+  "expertTake": "Look for a TBW printed at the size you are buying, then divide it by the capacity to get rewrites. A figure of 160 TBW at 256GB means 625 rewrites, and the same 160 at 512GB is rated for about 312, so the same number on two sizes is two different promises. If a page prints a TBW with a range of capacities beside it, assume it belongs to the largest size and ask for the figure at yours. At this cap the fanxiang S500 Pro is the cleanest buy, and the G50 is the one for a longer term.",
   "products": [
     {
       "asin": "B0B55SWRCY",
@@ -54,7 +54,7 @@
           "value": "3-year quality assurance, screws and screwdriver"
         }
       ],
-      "description": "The S500 Pro is the drive in this guide that makes the TBW argument most cleanly. It prints up to 160 TBW at 256GB, names 3D NAND with TLC particles and SLC caching, and states up to 3,000 MB/s read with the honest note that real speed varies with the host, the test software and other factors. A three year quality assurance and an included screw kit complete a sheet that most cheap drives leave blank.\n\nDividing 160 TBW by 256GB gives about 625 full rewrites, which is the figure I would hold the drive to and a comfortable one for an office desktop. A graphite sticker spreads heat without adding thickness. No write speed is printed, so sustained copies are unknown, and the three year term is a quality assurance and not a named hardware warranty.\n\nThe maker also says the drive must be formatted before first use, which is the sort of practical note most listings skip. It is not a Gen 4 drive and not a console drive, and it is the wrong pick for anyone who wants capacity above 256GB at this cap. As a first TBW-bearing drive for a desktop or an older laptop, it is the clearest buy here.",
+      "description": "The S500 Pro is the drive in this guide that makes the TBW argument most cleanly. It prints up to 160 TBW at 256GB, names 3D NAND with TLC particles and SLC caching, and states up to 3,000 MB/s read with the honest note that real speed varies with the host, the test software and other factors. A three year quality assurance and an included screw kit complete a sheet that most cheap drives leave blank.\n\nDividing 160 TBW by 256GB gives about 625 full rewrites, which is the figure I would hold the drive to and a comfortable one for an office desktop. A graphite sticker spreads heat without adding thickness. No write speed is printed, so sustained copies are unknown, and the three year term is a quality assurance and not a named hardware warranty.\n\nThe maker also says the drive must be formatted before first use, which is the sort of practical note most listings skip. It is not a Gen 4 drive or a console drive, and anyone needing capacity above 256GB should look at the next cap. As a first TBW-bearing drive for a desktop or an older laptop, it is the clearest buy here.",
       "bestFor": "A desktop or older laptop that needs a size-correct TBW and a screw kit.",
       "pros": [
         "Prints up to 160 TBW at 256GB, a figure that works out to 625 rewrites",
@@ -174,11 +174,11 @@
           "value": "5-year limited, TBW terms on the maker's site"
         }
       ],
-      "description": "The G50 at 512GB is the Gen 4 pick and the only drive here whose warranty points to TBW terms on the maker's site. It states 3D TLC with SLC caching, an InnoGrit controller, an ultra-thin patented graphene heat spreader, 5,000 MB/s read, 2,500 MB/s write and a five year limited warranty. The text says the website prevails if its figures differ, which is a polite way of saying the page may be out of date.\n\nNo TBW is printed in the feature text, so the durability ceiling is something to look up on the maker's site before you rely on it. That is a weaker position than the fanxiang pair, which print a number, and a stronger one than the drives that print nothing. The 2,500 MB/s write at 512GB is a burst from a small cache.\n\nIt is a console-capable generation, and it prints no heatsink beyond the spreader, so check Sony's cooling requirement if you plan a PS5. As a general drive with a stated term and a modern link, it is the best buy here for a buyer who is willing to read the terms page. It fails the buyer who wants the number on the box.",
+      "description": "The G50 at 512GB is the Gen 4 pick and the only drive here whose warranty points to TBW terms on the maker's site. It states 3D TLC with SLC caching, an InnoGrit controller, an ultra-thin patented graphene heat spreader, 5,000 MB/s read, 2,500 MB/s write and a five year limited warranty. The text says the website prevails if its figures differ, which is a polite way of saying the page may be out of date.\n\nNo TBW figure is given on the page, so the durability ceiling is something to look up on the maker's site before you rely on it. That is a weaker position than the fanxiang pair, which print a number, and a stronger one than the drives that print nothing. The 2,500 MB/s write at 512GB is a burst from a small cache.\n\nIt is a console-capable generation, and it prints no heatsink beyond the spreader, so check Sony's cooling requirement if you plan a PS5. As a general drive with a stated term and a modern link, it is the best buy here for a buyer who is willing to read the terms page. It fails the buyer who wants the number on the box.",
       "bestFor": "A Gen 4 desktop or laptop drive where a five year term outweighs a printed TBW.",
       "pros": [
         "Names 3D TLC, SLC caching and an InnoGrit controller together",
-        "Five year limited warranty is printed in the feature text",
+        "The five year limited warranty is stated in plain terms",
         "Ultra-thin graphene spreader adds almost no thickness to the drive",
         "5,000 MB/s read and 2,500 MB/s write are printed at 512GB"
       ],
@@ -356,7 +356,7 @@
         "Prints read and write speeds for 128GB, 256GB and 512GB sizes",
         "Pre-installed copper and graphene heatsink is described as ultra-thin",
         "Lists LDPC ECC, wear leveling, TRIM and S.M.A.R.T. support",
-        "Three year limited warranty is printed in the feature text"
+        "A three year limited warranty is listed beside the speeds"
       ],
       "cons": [
         "Warranty is subject to TBW limits and no TBW is ever printed",
@@ -386,7 +386,7 @@
     },
     {
       "criterion": "Written terms and what they end at",
-      "explanation": "The TEAMGROUP G50 states a five year limited warranty, the KingSpec and the Taimi three years, and the fanxiang pair three years of assurance or service. A warranty ends at a year count or a TBW figure, whichever comes first, and the Taimi says outright that its term is subject to TBW limits while printing none. The TEAMGROUP points to terms on its website. Prefer a term that names its own ceiling, which here means the fanxiang S500 Pro with its printed 160 TBW over the Taimi's unnamed limit."
+      "explanation": "The TEAMGROUP G50 states a five year limited warranty, the KingSpec and the Taimi three years, and the fanxiang pair three years of assurance or service. The term runs out on whichever limit arrives first, years or terabytes, and the Taimi says outright that its term is subject to TBW limits while printing none. The TEAMGROUP points to terms on its website. Prefer a term that names its own ceiling, which here means the fanxiang S500 Pro with its printed 160 TBW over the Taimi's unnamed limit."
     },
     {
       "criterion": "NAND type and what it implies",
@@ -394,7 +394,7 @@
     },
     {
       "criterion": "Speed at the size, and what it hides",
-      "explanation": "The fanxiang S501Q reads at 3,000 MB/s and writes at 1,300 MB/s at 512GB, the G50 reads at 5,000 and writes at 2,500, and the Optimus 5100 reads at 6,600 and writes at 5,600 at 500GB. Faster drives are not more durable, and the Optimus has the best speed and the weakest endurance statement here. A speed figure is a burst figure from the SLC cache. None of these prints a post-cache rate. A 160 TBW drive that slows to a few hundred MB/s on a long copy is still a durable drive."
+      "explanation": "The fanxiang S501Q reads at 3,000 MB/s and writes at 1,300 MB/s at 512GB, the G50 reads at 5,000 and writes at 2,500, and the Optimus 5100 reads at 6,600 and writes at 5,600 at 500GB. Faster drives are not more durable, and the Optimus has the best speed and the weakest endurance statement here. A speed figure is a burst figure from the SLC cache. The rate after the cache is left unstated by every maker here. A 160 TBW drive that slows to a few hundred MB/s on a long copy is still a durable drive."
     },
     {
       "criterion": "Heat and the thin spreader",
@@ -432,7 +432,7 @@
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the S501Q fails a heavy writer, the SANDISK fails a buyer who wants a TBW at 500GB, and the KingSpec fails anyone who wants the NAND type named. The G50 fails the buyer who wants the TBW printed in the feature text."
+      "description": "The buyer each pick fails differs: the S501Q fails a heavy writer, the SANDISK fails a buyer who wants a TBW at 500GB, and the KingSpec fails anyone who wants the NAND type named. The G50 fails the buyer who wants the TBW printed in the feature text."
     }
   ],
   "howToChoose": [
@@ -524,7 +524,7 @@
           ]
         ]
       },
-      "note": "A warranty ends at a year count or a TBW figure, whichever comes first."
+      "note": "Cover lapses at the years limit or the TBW limit, whichever comes sooner."
     },
     {
       "subheading": "NAND named",
@@ -532,7 +532,7 @@
       "cards": [
         {
           "label": "TLC",
-          "text": "fanxiang S500 Pro names 3D NAND with TLC particles."
+          "text": "The S500 Pro from fanxiang lists TLC particles in its 3D NAND."
         },
         {
           "label": "3D TLC",
@@ -544,7 +544,7 @@
         },
         {
           "label": "Undecided",
-          "text": "KingSpec lists TLC/QLC and commits to neither."
+          "text": "The KingSpec text offers TLC or QLC and picks neither."
         }
       ]
     },
@@ -591,7 +591,7 @@
     },
     {
       "spec": "1,200 TBW",
-      "meaning": "The SANDISK Optimus 5100's figure for its 4TB model.",
+      "meaning": "SANDISK's figure for the largest Optimus 5100, 4TB.",
       "watchFor": "It must not be applied to the 500GB drive."
     },
     {

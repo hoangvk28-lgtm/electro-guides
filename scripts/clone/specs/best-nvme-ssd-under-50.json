@@ -174,7 +174,7 @@
           "value": "Not printed"
         }
       ],
-      "description": "The TME38MB256 prints the highest speeds at this cap, 3,200 MB/s read and 2,700 MB/s write on a Gen 3 link, with 3D TLC NAND and a 600K random read figure. Those are the numbers at the top of what a PCIe 3.0 x4 drive can do, and the text states a sixfold advantage over SATA. A TLC statement at 256GB is also more than most small drives give.\n\nThe random write figure is printed as 550 IOPS, which cannot be right for an NVMe drive and is surely a dropped K, so I would hold the drive to the read number only. A sibling listing from the same brand, with a heatsink, prints 2,300 MB/s read and 1,200 write for the same 256GB, which means the figures for this size are not settled. That disagreement is the reason it ranks third and not first.\n\nNo warranty, TBW or cache detail appears. It is the wrong pick for a buyer who wants any written term, and a good one for someone who values TLC and the printed speed. I would treat 3,200 MB/s as a ceiling and plan on much less once the cache is full.",
+      "description": "The TME38MB256 prints the highest speeds at this cap, 3,200 MB/s read and 2,700 MB/s write on a Gen 3 link, with 3D TLC NAND and a 600K random read figure. Those are the numbers at the top of what a PCIe 3.0 x4 drive can do, and the text states a sixfold advantage over SATA. A TLC statement at 256GB is also more than most small drives give.\n\nThe random write figure is printed as 550 IOPS, which cannot be right for an NVMe drive and is surely a dropped K, so I would hold the drive to the read number only. A sibling listing from the same brand, with a heatsink, prints 2,300 MB/s read and 1,200 write for the same 256GB, which means the figures for this size are not settled. That disagreement is the reason it ranks third and not first.\n\nNo warranty, TBW or cache detail appears. No written term is printed, though TLC and the printed speed are real strengths. I would treat 3,200 MB/s as a ceiling and plan on much less once the cache is full.",
       "bestFor": "A desktop where TLC and a high printed Gen 3 speed matter most.",
       "pros": [
         "Names 3D TLC NAND, the best NAND statement among the 256GB picks",
@@ -354,7 +354,7 @@
           "value": "Not printed"
         }
       ],
-      "description": "The S501 is the plainest drive here: 128GB, NVMe 1.3 on PCIe Gen 3 x4, 3D NAND, 1,100 MB/s read and 600 MB/s write, and a note that it is about five times a SATA III link. It names desktops and laptops with an M.2 interface and Windows 8, 10 and 11. That is a complete sheet for a cheap drive, and little more than that.\n\nThere is no warranty, no TBW and no NAND type beyond 3D NAND, and the claims of power efficiency and reduced delay carry no figures. It ranks last because the Patriot and the SUNEAST at the same size print terms and the S501 prints none. Its speeds are also the lowest in this guide.\n\nA buyer should choose it only if it is the cheapest drive that still shows the speed pair. It is the wrong choice for anyone who wants a promise on paper, and a fair one for a spare slot that will hold a few files. I would not buy it for a machine whose drive I cannot easily replace, and I would not trust its efficiency claims without a figure.",
+      "description": "The S501 is the plainest drive here: 128GB, NVMe 1.3 on PCIe Gen 3 x4, 3D NAND, 1,100 MB/s read and 600 MB/s write, and a note that it is about five times a SATA III link. It names desktops and laptops with an M.2 interface and Windows 8, 10 and 11. That is a complete sheet for a cheap drive, and little more than that.\n\nThere is no warranty, no TBW and no NAND type beyond 3D NAND, and the claims of power efficiency and reduced delay carry no figures. It ranks last because the Patriot and the SUNEAST at the same size print terms and the S501 prints none. Its speeds are also the lowest in this guide.\n\nA buyer should choose it only if it is the cheapest drive that still shows the speed pair. No promise on paper comes with it, and it fits a spare slot that will hold a few files. I would not buy it for a machine whose drive I cannot easily replace, and I would not trust its efficiency claims without a figure.",
       "bestFor": "A spare M.2 slot that will hold a few files and little else.",
       "pros": [
         "Prints both a read and a write speed for the 128GB drive",
@@ -386,7 +386,7 @@
     },
     {
       "criterion": "Written terms at the bottom of the market",
-      "explanation": "The INLAND TN320 states six years, the Timetec, SUNEAST and Patriot P300 state five, and the Taimi and fanxiang S501 state none. A warranty ends at a year count or a TBW figure, whichever comes first, and only the SUNEAST prints a TBW at its own size. In a cap this low, a written term is the cheapest sign that the maker expects the drive to last. A drive with no term is a drive with no promise, however good its speed."
+      "explanation": "The INLAND TN320 states six years, the Timetec, SUNEAST and Patriot P300 state five, and the Taimi and fanxiang S501 state none. Cover lapses at the first limit reached, and only the SUNEAST prints a TBW at its own size. In a cap this low, a written term is the cheapest sign that the maker expects the drive to last. A drive with no term is a drive with no promise, however good its speed."
     },
     {
       "criterion": "Endurance printed for the right size",
@@ -398,7 +398,7 @@
     },
     {
       "criterion": "NAND type and the cache",
-      "explanation": "The Taimi and the SUNEAST name TLC, the Timetec names SLC caching on 3D NAND, and the INLAND, Patriot and fanxiang name no type. A small drive's SLC cache is small, so a copy of 20GB finds the floor quickly, and TLC sets a better floor than QLC. None of these prints a post-cache write rate. For routine desktop use the cache is enough."
+      "explanation": "The Taimi and the SUNEAST name TLC, the Timetec names SLC caching on 3D NAND, and the INLAND, Patriot and fanxiang name no type. A small drive's SLC cache is small, so a copy of 20GB finds the floor quickly, and TLC sets a better floor than QLC. What these write at after the cache is unstated. For routine desktop use the cache is enough."
     },
     {
       "criterion": "Sleep states and low power",
@@ -436,7 +436,7 @@
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the 128GB drives fail a buyer who wants working space, the Taimi fails a buyer who wants a term and the INLAND fails a buyer who wants TBW at its size. The Patriot P300 fails a buyer who writes large files, since 600 MB/s is the lowest write here."
+      "description": "Each drive has a buyer it cannot serve: the 128GB drives fail a buyer who wants working space, the Taimi fails a buyer who wants a term and the INLAND fails a buyer who wants TBW at its size. The Patriot P300 fails a buyer who writes large files, since 600 MB/s is the lowest write here."
     }
   ],
   "howToChoose": [
@@ -584,7 +584,7 @@
           ]
         ]
       },
-      "note": "A 128GB drive shows about 119GB in Windows, so choose 256GB if you install programs."
+      "note": "Expect about 119GB of usable room on a 128GB drive, and take 256GB if you install programs."
     }
   ],
   "specDecoder": [
@@ -662,7 +662,7 @@
     },
     {
       "q": "Which has the best warranty?",
-      "a": "The INLAND TN320, with six years. The Timetec, SUNEAST and Patriot P300 state five years each. The Taimi and fanxiang S501 print none. A warranty ends at a year count or a TBW figure, whichever comes first, so a missing TBW leaves the ceiling unknown. Keep the receipt for the whole term."
+      "a": "The INLAND TN320, with six years. The Timetec, SUNEAST and Patriot P300 state five years each. The Taimi and fanxiang S501 print none. A missing TBW leaves the ceiling unknown, since cover lapses at the first limit reached. Keep the receipt for the whole term."
     },
     {
       "q": "Why not choose the fastest, the Taimi?",

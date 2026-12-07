@@ -170,7 +170,7 @@
           "value": "US technical support"
         }
       ],
-      "description": "The Silicon Power drive is the one that tells you the most about what can go wrong at install. It states 2,200 MB/s read and 1,600 MB/s write, and it warns that the slot needs an M key only, because the drive has no B notch and a B key on the connector will stop it going in. That is a real compatibility note, and it affects some older laptops and boards.\n\nThe maker also says its warranty terms depend on whether the warranty length or the TBW limit occurs first, and it names a US technical support team. The TBW and the length are not printed on this page, so the term is an unknown quantity inside a stated rule. A sibling 512GB listing from the same maker prints TBW 150, which does not apply to this size.\n\nIt prints no NAND type, cache detail or power state. It is the wrong pick for someone who wants a number, and a decent pick for a buyer who values a support route and a plain compatibility warning. Check your slot against the note before buying, and keep the order record.",
+      "description": "The Silicon Power drive is the one that tells you the most about what can go wrong at install. It states 2,200 MB/s read and 1,600 MB/s write, and it warns that the slot needs an M key only, because the drive has no B notch and a B key on the connector will stop it going in. That is a real compatibility note, and it affects some older laptops and boards.\n\nThe maker also says its warranty terms depend on whether the warranty length or the TBW limit occurs first, and it names a US technical support team. The TBW and the length are not printed on this page, so the term is an unknown quantity inside a stated rule. A sibling 512GB listing from the same maker prints TBW 150, which does not apply to this size.\n\nIt prints no NAND type, cache detail or power state. No number is printed, but a support route and a plain compatibility warning are worth having. Check your slot against the note before buying, and keep the order record.",
       "bestFor": "A desktop buyer who values a US support route and a clear slot warning.",
       "pros": [
         "Warns that the slot must be M-key only, which prevents a wasted order",
@@ -355,7 +355,7 @@
         "Makes no cooling or power claims that would need discounting"
       ],
       "cons": [
-        "No warranty term or TBW figure is printed in the feature text",
+        "No warranty term or TBW figure is given for this drive at all",
         "1,600 MB/s read is the lowest read among the 256GB picks",
         "No HMB, power state or temperature detail is given for it"
       ],
@@ -386,7 +386,7 @@
     },
     {
       "criterion": "TLC and the NAND question",
-      "explanation": "The fanxiang S500 Pro and the TEAMGROUP MP33 name TLC, the KingSpec lists TLC/QLC and the others name nothing. Where a maker will not name the flash, assume the weaker. At 256GB the SLC cache is small, so the NAND type sets how a long copy behaves once it fills. TLC gives a better floor than QLC, though no pick prints a post-cache rate. The TEAMGROUP MP33 at 1,000 MB/s write and the S500 Pro with its SLC cache are the two with the clearest flash statements among the 256GB picks."
+      "explanation": "The fanxiang S500 Pro and the TEAMGROUP MP33 name TLC, the KingSpec lists TLC/QLC and the others name nothing. Where a maker will not name the flash, assume the weaker. At 256GB the SLC cache is small, so the NAND type sets how a long copy behaves once it fills. TLC gives a better floor than QLC, though the floor itself is unstated. The TEAMGROUP MP33 at 1,000 MB/s write and the S500 Pro with its SLC cache are the two with the clearest flash statements among the 256GB picks."
     },
     {
       "criterion": "Capacity floor",
@@ -424,7 +424,7 @@
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the PM9B1 fails a Gen 3 laptop owner, the P300 fails a buyer who needs room and the MP33 fails anyone who wants a printed term. The Silicon Power fails a buyer with an older slot that has a B key."
+      "description": "Every drive here has a customer it loses: the PM9B1 fails a Gen 3 laptop owner, the P300 fails a buyer who needs room and the MP33 fails anyone who wants a printed term. The Silicon Power fails a buyer with an older slot that has a B key."
     }
   ],
   "howToChoose": [
@@ -524,7 +524,7 @@
       "cards": [
         {
           "label": "TLC",
-          "text": "fanxiang S500 Pro names 3D NAND with TLC particles."
+          "text": "fanxiang lists TLC particles in the S500 Pro's 3D NAND."
         },
         {
           "label": "TLC",
@@ -532,7 +532,7 @@
         },
         {
           "label": "Undecided",
-          "text": "KingSpec lists TLC/QLC and commits to neither."
+          "text": "KingSpec writes TLC/QLC and declines to pick one."
         },
         {
           "label": "Nothing",
@@ -599,12 +599,12 @@
     {
       "spec": "OEM new",
       "meaning": "A drive removed from new systems, as the Samsung PM9B1 states.",
-      "watchFor": "The term is the seller's, and there is no retail box or software."
+      "watchFor": "The cover comes from the reseller, and no retail packaging or tools come with it."
     },
     {
       "spec": "5-year warranty",
       "meaning": "The Patriot P300's stated term.",
-      "watchFor": "It ends at a year count or a TBW figure, whichever comes first."
+      "watchFor": "It lapses at the year limit or the TBW limit, whichever is reached first."
     }
   ],
   "maintenance": [
@@ -645,7 +645,7 @@
     },
     {
       "q": "Which has the best written terms?",
-      "a": "The Patriot P300, with five years, though only at 128GB. The KingSpec states three years with lifetime support and the fanxiang S500 Pro a three year assurance. The Samsung PM9B1 carries a one year seller term. A warranty ends at a year count or a TBW figure, whichever comes first. The fanxiang S500 Pro adds a printed TBW that the others lack."
+      "a": "The Patriot P300, with five years, though only at 128GB. The KingSpec states three years with lifetime support and the fanxiang S500 Pro a three year assurance. The Samsung PM9B1 carries a one year seller term. Each term has two ceilings, years and terabytes, and the lower one governs. The fanxiang S500 Pro adds a printed TBW that the others lack."
     },
     {
       "q": "Is 256GB enough?",

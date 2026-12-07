@@ -7,7 +7,7 @@
   "introParagraphs": [
     "A PlayStation 5 will take an M.2 NVMe drive in its expansion bay, and Sony publishes what that drive has to be. It must be PCIe Gen4 x4, between 250GB and 4TB, up to 2280 in length, and Sony recommends a sequential read of 5,500 MB/s or faster. It also requires a heatsink or an equivalent cooling structure, which is not optional, and the total height with that cooling is the constraint that actually bites.",
     "Sony does not certify any particular drive and states that it cannot guarantee that a given one works. Every drive that says compatible with PS5 is the maker's statement and not Sony's approval, so the practical job is to read the claim against the requirement. A drive that clears the 5,500 MB/s recommendation, ships with cooling already fitted and states a TLC or cache detail is a safer purchase than one with a long slogan.",
-    "This guide ranks six drives against those requirements and is blunt about what each maker prints and leaves out. The Performance Scores are editorial: they weigh the cooling approach, the read speed against Sony's recommendation, and the figures a buyer can check. None of them is a lab result or a Sony rating."
+    "The ranking sets six drives against those requirements and is blunt about what each maker prints and leaves out. The Performance Scores are editorial: they weigh the cooling approach, the read speed against Sony's recommendation, and the figures a buyer can check. They are neither test data nor anything Sony has rated."
   ],
   "expertTake": "Buy for the heatsink and the read figure, in that order. Sony requires cooling and recommends 5,500 MB/s read, so a drive that arrives with its heatsink fitted and states 7,000 MB/s or more is the safe shape of the purchase. Treat a PS5 compatibility line as the maker's claim, never as Sony's approval, and check the total height against your bay cover before you order. Past the recommendation, extra read speed is invisible in games.",
   "products": [
@@ -56,7 +56,7 @@
         "Range runs from 1TB to 4TB, inside Sony's 250GB to 4TB window"
       ],
       "cons": [
-        "No TBW, NAND type or warranty term is printed in the feature text",
+        "TBW, NAND type and warranty term are all missing for this drive",
         "Compatibility is Samsung's claim, since Sony approves no drive",
         "The 55 percent random gain is against the 980 PRO, not an absolute"
       ],
@@ -287,7 +287,7 @@
           "value": "5-year service"
         }
       ],
-      "description": "The S880R is the fanxiang that comes with an aluminum heatsink fitted, and it states 7,300 MB/s read, 5,200 MB/s write and 3D TLC NAND at 1TB. A fitted aluminum block meets the cooling requirement in the plain way Sony describes, and TLC sets a better post-cache floor than QLC would. It sits fifth because the write figure is lower than the Samsung, the Lexar and the Crucial.\n\nThe feature text says the drive is officially tested for PS5 storage expansion, and I would disregard it. Sony does not certify any drive and says it cannot guarantee any specific one, so this is the maker's own test and not an approval. Treat it as a compatibility claim to confirm at install. The five year term is described as service and lifetime technical support, which is a support promise rather than a stated hardware warranty.\n\nNo TBW figure, no cache or DRAM detail and no heatsink height are printed, so bay clearance is something to check before fitting the cover. It is the wrong drive for a buyer who wants a hard warranty term, and one I would not pick over the Lexar NM790 for cache detail. Its case is a fitted heatsink and TLC at a modest tier, and in a console where reads dominate, that is a perfectly sound shape.",
+      "description": "The S880R is the fanxiang that comes with an aluminum heatsink fitted, and it states 7,300 MB/s read, 5,200 MB/s write and 3D TLC NAND at 1TB. A fitted aluminum block meets the cooling requirement in the plain way Sony describes, and TLC sets a better post-cache floor than QLC would. It sits fifth because the write figure is lower than the Samsung, the Lexar and the Crucial.\n\nThe feature text says the drive is officially tested for PS5 storage expansion, and I would disregard it. Sony does not certify any drive and says it cannot guarantee any specific one, so this is the maker's own test and not an approval. Treat it as a compatibility claim to confirm at install. The five year term is described as service and lifetime technical support, which is a support promise rather than a stated hardware warranty.\n\nNo TBW figure, no cache or DRAM detail and no heatsink height are printed, so bay clearance is something to check before fitting the cover. A buyer who needs a hard warranty term should look at the Lexar NM790 instead, which also states its cache detail. Its case is a fitted heatsink and TLC at a modest tier, and in a console where reads dominate, that is a perfectly sound shape.",
       "bestFor": "A 1TB PS5 buyer who wants a fitted aluminum heatsink and TLC NAND.",
       "pros": [
         "Built-in aluminum heatsink is fitted, so cooling is done on arrival",
@@ -387,7 +387,7 @@
     },
     {
       "criterion": "NAND type and write behaviour",
-      "explanation": "A console copies large installs, and a drive writes into its SLC cache before falling to its native rate. The MOVE SPEED, the fanxiang S880R and the Fikwot FN955 name TLC, the Lexar names HMB 3.0 and dynamic SLC, and the Samsung and Crucial name neither. No pick prints a post-cache write figure. HMB and the SLC cache are different resources, one for the address map and one for bursts. Judge on the NAND type and the warranty when a figure is missing. A TLC drive such as the MOVE SPEED HB7450 at 6,500 MB/s write has a better floor than an unnamed NAND at the same burst."
+      "explanation": "A console copies large installs, and a drive writes into its SLC cache before falling to its native rate. The MOVE SPEED, the fanxiang S880R and the Fikwot FN955 name TLC, the Lexar names HMB 3.0 and dynamic SLC, and the Samsung and Crucial name neither. Writing past the cache is left unquantified by every maker here. HMB and the SLC cache are different resources, one for the address map and one for bursts. Judge on the NAND type and the warranty when a figure is missing. A TLC drive such as the MOVE SPEED HB7450 at 6,500 MB/s write has a better floor than an unnamed NAND at the same burst."
     },
     {
       "criterion": "Warranty and what support means",
@@ -417,11 +417,11 @@
     },
     {
       "title": "Claims we discounted",
-      "description": "We discounted the maker claims with no test behind them: fanxiang's officially tested line, MOVE SPEED's 10 degree cooling and Lexar's 40 percent power saving. The Performance Score is an editorial score that weighs cooling and requirements fit, not a lab result."
+      "description": "We discounted the maker claims with no test behind them: fanxiang's officially tested line, MOVE SPEED's 10 degree cooling and Lexar's 40 percent power saving. Our score leans on how well each drive meets Sony's cooling and speed rules on paper, and it never went through a bench."
     },
     {
       "title": "Who each pick turns away",
-      "description": "Each pick refuses someone: the MOVE SPEED turns away a buyer who will not fit a heat sink, the Fikwot's pad turns away anyone wanting metal cooling and the Samsung turns away a tight budget. Those refusals separated drives that matched on speed."
+      "description": "Each of these picks has a buyer it rejects: the MOVE SPEED turns away a buyer who will not fit a heat sink, the Fikwot's pad turns away anyone wanting metal cooling and the Samsung turns away a tight budget. Those refusals separated drives that matched on speed."
     }
   ],
   "howToChoose": [

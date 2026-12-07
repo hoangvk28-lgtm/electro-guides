@@ -7,7 +7,7 @@
   "introParagraphs": [
     "Sustained writes are where a cheap NVMe drive shows what it is. Every modern drive writes fast into a small region of NAND run in a single bit mode, called the SLC cache, and then falls to the native speed of its flash once that region fills. The drop is the cliff, and a drive that posts 6,000 MB/s on a box can fall below 1,000 MB/s on the second hour of a copy.",
     "DRAM is a different resource and solves a different problem. A DRAM chip on the drive holds the address map and keeps random access quick, and a drive without one either borrows a slice of the computer's memory, which is called HMB, or lives with slower lookups. Neither choice changes how fast the flash itself is written once the cache is gone, which is why a drive with DRAM can still hit the cliff and a drive without it can still hold a decent rate.",
-    "This guide ranks six drives for sustained writing where DRAM is not printed or is stated absent, and it is blunt about the one finding that matters. Almost no maker prints a post-cache write figure, so the usable evidence is the NAND type, TLC against QLC, plus whatever cache and HMB detail is stated. Performance Scores are editorial and weigh those details, not a lab result."
+    "The ranking covers six drives for sustained writing where DRAM is not printed or is stated absent, and it is blunt about the one finding that matters. Almost no maker prints a post-cache write figure, so the usable evidence is the NAND type, TLC against QLC, plus whatever cache and HMB detail is stated. Scores here are our reading of those details and nothing more measured than that."
   ],
   "expertTake": "Choose a drive by what it falls back to, not what it starts at. TLC falls to a better floor than QLC, a stated warranty or TBW gives a ceiling on abuse, and DRAM or HMB is a random access feature that does not rescue a long write. If you move 100GB or more at a time, buy TLC, leave a quarter of the drive empty, and treat every sequential write figure on a box as a burst number.",
   "products": [
@@ -115,7 +115,7 @@
       "bestFor": "Large project folders on a 2TB drive with a five year warranty.",
       "pros": [
         "States 3D TLC and SLC caching together in the same plain text",
-        "Five year limited warranty is printed in the feature text",
+        "A five year limited warranty is part of the terms it states",
         "2TB gives a larger cache region than a 1TB drive of the same type",
         "Ultra-thin graphene heat spreader fits under a board heatsink"
       ],
@@ -291,7 +291,7 @@
           "value": "5-year limited"
         }
       ],
-      "description": "The NV3 sits fifth because it tells you almost nothing about how it writes. It states 6,000 MB/s read and 4,000 MB/s write at 1TB, Acronis cloning software and a five year limited warranty, and it says nothing about the NAND type, the cache or whether there is DRAM or HMB. For a guide about what happens after the cache fills, silence is the weakness.\n\nThe five year warranty is the part that helps, because it is stated by name and covers manufacturing faults for a known brand. A buyer who has no evidence on the NAND can at least lean on the term. The 4,000 MB/s write is a burst figure like the others, and the real sustained rate is unknown.\n\nI would buy it for an ordinary workload and not for a copy job, since the feature text cannot defend it against the SSK's stated TLC and 600 TBW. It is the wrong drive for anyone who has to write 200GB at a stretch and wants evidence the floor is acceptable. For a general drive that you might use for photo libraries, backups that run overnight and games, the warranty and brand are a fair reason to choose it.",
+      "description": "The NV3 sits fifth because it tells you almost nothing about how it writes. It states 6,000 MB/s read and 4,000 MB/s write at 1TB, Acronis cloning software and a five year limited warranty, and it says nothing about the NAND type, the cache or whether there is DRAM or HMB. For a guide about what happens after the cache fills, silence is the weakness.\n\nThe five year warranty is the part that helps, because it is stated by name and covers manufacturing faults for a known brand. A buyer who has no evidence on the NAND can at least lean on the term. The 4,000 MB/s write is a burst figure like the others, and the real sustained rate is unknown.\n\nI would buy it for an ordinary workload and not for a copy job, since the feature text cannot defend it against the SSK's stated TLC and 600 TBW. If you must write 200GB at a stretch, you need evidence that the floor is acceptable, and the Kingston NV3 offers none. For a general drive that you might use for photo libraries, backups that run overnight and games, the warranty and brand are a fair reason to choose it.",
       "bestFor": "A general drive where a known brand's warranty matters more than cache detail.",
       "pros": [
         "Five year limited warranty is stated and comes from a known brand",
@@ -351,7 +351,7 @@
           "value": "SANDISK Dashboard"
         }
       ],
-      "description": "The Optimus 5100 is here as the honest warning. SANDISK states 8th generation BiCS QLC NAND plainly, along with 7,100 MB/s read and 6,700 MB/s write at 1TB, and QLC is the tell for a lower post-cache write rate than TLC. The drive is a good read-heavy library drive and it is the wrong drive for a sustained write job.\n\nThe 6,700 MB/s write is a burst out of the SLC cache, and once it fills a QLC drive falls to the native QLC rate, which is materially lower than TLC though the exact figure is not printed. The 1,200 TBW stated in the text belongs to the 4TB model and must not be read as this 1TB drive's endurance. No DRAM or HMB statement and no warranty term appear for this model.\n\nThe maker describes a power efficient design and downloadable Dashboard software for health reports and updates. It does not suit video editors, backup servers or anyone writing 100GB or more in one go, and it suits a buyer filling a library once and reading it for years. Compared with the SSK, you gain a bigger name and lose the TLC floor.",
+      "description": "The Optimus 5100 is here as the honest warning. SANDISK states 8th generation BiCS QLC NAND plainly, along with 7,100 MB/s read and 6,700 MB/s write at 1TB, and QLC is the tell for a lower post-cache write rate than TLC. That makes it a good read-heavy library drive and a bad sustained-write drive.\n\nThe 6,700 MB/s write is a burst out of the SLC cache, and once it fills a QLC drive falls to the native QLC rate, which is materially lower than TLC though the exact figure is not printed. The 1,200 TBW stated in the text belongs to the 4TB model and must not be read as this 1TB drive's endurance. No DRAM or HMB statement and no warranty term appear for this model.\n\nThe maker describes a power efficient design and downloadable Dashboard software for health reports and updates. It does not suit video editors, backup servers or anyone writing 100GB or more in one go, and it suits a buyer filling a library once and reading it for years. Compared with the SSK, you gain a bigger name and lose the TLC floor.",
       "bestFor": "A read-heavy library on a laptop or desktop with little heavy writing.",
       "pros": [
         "States 8th generation BiCS QLC plainly, so the trade-off is honest",
@@ -375,7 +375,7 @@
   "buyingCriteria": [
     {
       "criterion": "The SLC cliff is the real specification",
-      "explanation": "A drive writes into a fast SLC cache and then falls to the native rate of its flash, and that fall is the cliff. The SSK's 6,500 MB/s write, the TEAMGROUP G50's 4,500 and the Optimus 5100's 6,700 are all burst figures, and none of the six prints a post-cache number. A sequential write figure alone says how fast the drive starts and nothing about how long it holds. So judge the floor by the NAND type, and treat the headline as the best case for a short copy. A 100GB write is the sort of job that finds the cliff on a 1TB drive, and a 400GB one finds it on a 2TB drive like the G50."
+      "explanation": "A drive writes into a fast SLC cache and then falls to the native rate of its flash, and that fall is the cliff. The SSK's 6,500 MB/s write, the TEAMGROUP G50's 4,500 and the Optimus 5100's 6,700 are all burst figures, and the rate after the cache fills is stated for none of them. A sequential write figure alone says how fast the drive starts and nothing about how long it holds. So judge the floor by the NAND type, and treat the headline as the best case for a short copy. A 100GB write is the sort of job that finds the cliff on a 1TB drive, and a 400GB one finds it on a 2TB drive like the G50."
     },
     {
       "criterion": "TLC against QLC is the evidence you have",
@@ -409,7 +409,7 @@
   "howWeEvaluated": [
     {
       "title": "NAND type first",
-      "description": "We began with the one cue that predicts the post-cache write floor, the NAND type. The SSK, TEAMGROUP G50, FIKWOT FN955 and TRAIX AH660 name TLC, the SANDISK Optimus 5100 names QLC and the Kingston NV3 names nothing, and that order drove the ranking."
+      "description": "The first check was the one cue that predicts the post-cache write floor, the NAND type. The SSK, TEAMGROUP G50, FIKWOT FN955 and TRAIX AH660 name TLC, the SANDISK Optimus 5100 names QLC and the Kingston NV3 names nothing, and that order drove the ranking."
     },
     {
       "title": "Cache and memory statements",

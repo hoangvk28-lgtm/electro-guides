@@ -10,7 +10,7 @@
   "introParagraphs": [
     "One step up from the lowest cap changes the shape of the purchase. The drives here are a full terabyte, most clear Sony's read recommendation, and several arrive with a heatsink already fitted, which removes the part of a console upgrade that is easiest to get wrong. The question becomes whether the cooling that came in the box fits under the cover. That is the axis this guide owns.",
     "Sony requires a heatsink or an equivalent cooling structure, and the total height of drive plus cooling is the limit that decides whether the bay cover closes. A thick block that cools well can be the one that will not fit, and a thin one can be the one that runs warm. Makers also use stronger words than compatible, such as licensed and approved, and those words deserve a careful read against Sony's own statement that it cannot guarantee any specific drive.",
-    "This guide ranks six terabyte drives by what cooling each brings, what the maker puts in writing about terms and what its console wording really covers. The base guide sets out Sony's requirements and the lower cap argues the read recommendation, so this page stays on the fitted heatsink and the wording. The scores are editorial judgement, and no bench number sits behind them."
+    "The ranking sorts six terabyte drives by what cooling each brings, what the maker puts in writing about terms and what its console wording really covers. The base guide sets out Sony's requirements and the lower cap argues the read recommendation, so this page stays on the fitted heatsink and the wording. The scores are editorial judgement, and no bench number sits behind them."
   ],
   "expertTake": "At this cap I would buy a 1TB drive that arrives with its heatsink fitted and a written term, and I would measure the bay before trusting any heatsink height. A word like licensed or approved is the maker's statement, and Sony still says it cannot guarantee a specific drive, so keep the receipt and test the drive on day one. Past 7,000 MB/s read the console shows no difference.",
   "products": [
@@ -120,7 +120,7 @@
       ],
       "cons": [
         "The heatsink includes an RGB LED that no console owner will ever see",
-        "No TBW, warranty term or NAND type is printed in the feature text",
+        "TBW, warranty term and NAND type are all absent for this drive",
         "Random gains are against the 980 PRO, not a figure with a condition"
       ],
       "rank": 2,
@@ -230,7 +230,7 @@
           "value": "Dual-surface multi-layer heatsink"
         }
       ],
-      "description": "The Bestoss with heatsink gives the most cache detail among the fitted picks. It names 3D TLC, HMB with a dynamic SLC cache, 7,350 MB/s read and 6,200 MB/s write, and a dual-surface multi-layer heatsink that it says increases the dissipation area compared with a single-layer one. For a drive that arrives cooled, that is a coherent story.\n\nA multi-layer heatsink is thicker than a single plate, and the text gives no height. That is the figure to find before you buy, because Sony's limit is on the total, and the cover will not close on a drive that is too tall. The text also says the drive reaches maximum speed only through PCIe 4.0, noting that a USB enclosure usually limits the speed, which is true and useful.\n\nNo TBW and no warranty term is printed, which is the gap against the SUNEAST. It is not for a buyer who wants stated endurance, and it is a good fit for someone who wants TLC with a cooled drive in one box. A claim of a console fit without a height figure is a claim to test, so install it and close the cover before you delete the packaging.",
+      "description": "The Bestoss with heatsink gives the most cache detail among the fitted picks. It names 3D TLC, HMB with a dynamic SLC cache, 7,350 MB/s read and 6,200 MB/s write, and a dual-surface multi-layer heatsink that it says increases the dissipation area compared with a single-layer one. For a drive that arrives cooled, that is a coherent story.\n\nA multi-layer heatsink is thicker than a single plate, and the text gives no height. That is the figure to find before you buy, because Sony's limit is on the total, and the cover will not close on a drive that is too tall. The text also says the drive reaches maximum speed only through PCIe 4.0, noting that a USB enclosure usually limits the speed, which is true and useful.\n\nNo TBW and no warranty term is printed, which is the gap against the SUNEAST. Stated endurance is absent, though TLC with a cooled drive in one box is a fair offer. A claim of a console fit without a height figure is a claim to test, so install it and close the cover before you delete the packaging.",
       "bestFor": "A 1TB PS5 build that wants TLC, cache detail and a cooled drive in one box.",
       "pros": [
         "Names 3D TLC with HMB and a dynamic SLC cache in the same text",
@@ -382,7 +382,7 @@
     },
     {
       "criterion": "Write speed for installs and patches",
-      "explanation": "A console writes when it installs, patches or moves a game. The Samsung 990 PRO states 6,900 MB/s, the Bestoss 6,200 and the SUNEAST 6,000, while the fanxiang states 3,900 and the SN850P and SIX X7400 state none. A big patch takes noticeably longer on the fanxiang. No pick prints a post-cache write rate, and the SLC cache on a 1TB drive is large enough that a single install rarely finds the floor. The Samsung's 6,900 MB/s is therefore the number most likely to be felt on a fresh library."
+      "explanation": "A console writes when it installs, patches or moves a game. The Samsung 990 PRO states 6,900 MB/s, the Bestoss 6,200 and the SUNEAST 6,000, while the fanxiang states 3,900 and the SN850P and SIX X7400 state none. A big patch takes noticeably longer on the fanxiang. The rate after the cache is stated by none of them, and the SLC cache on a 1TB drive is large enough that a single install rarely finds the floor. The Samsung's 6,900 MB/s is therefore the number most likely to be felt on a fresh library."
     },
     {
       "criterion": "Read speed beyond the bar",
@@ -412,15 +412,15 @@
     },
     {
       "title": "Write behaviour",
-      "description": "We compared the stated write figures, 6,900 MB/s on the Samsung against 3,900 on the fanxiang, and noted that no pick prints a post-cache rate. The Bestoss and the SUNEAST gained points for naming HMB and an SLC cache. The fanxiang's 3,900 MB/s write cost it the most points in this step."
+      "description": "We compared the stated write figures, 6,900 MB/s on the Samsung against 3,900 on the fanxiang, and noted that the rate after the cache is unstated everywhere. The Bestoss and the SUNEAST gained points for naming HMB and an SLC cache. The fanxiang's 3,900 MB/s write cost it the most points in this step."
     },
     {
       "title": "Height and fit",
-      "description": "We checked for any printed heatsink height and found none. The ranking therefore does not reward a fit claim, and the advice to test the cover stands. Our scores are editorial and weigh these axes, not a bench result. The SIX X7400 and the SUNEAST were noted as the two where the buyer controls the heatsink."
+      "description": "We checked for any printed heatsink height and found none. The ranking therefore does not reward a fit claim, and the advice to test the cover stands. The scores weigh those axes by judgement and not by any bench result. The SIX X7400 and the SUNEAST were noted as the two where the buyer controls the heatsink."
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the fanxiang fails a heavy installer, the SUNEAST fails a buyer who wants a one-box console drive and the Samsung fails a buyer who counts the cost. Those refusals separated drives that matched on read speed."
+      "description": "No pick suits everyone, and the misfit differs: the fanxiang fails a heavy installer, the SUNEAST fails a buyer who wants a one-box console drive and the Samsung fails a buyer who counts the cost. Those refusals separated drives that matched on read speed."
     }
   ],
   "howToChoose": [
@@ -580,7 +580,7 @@
     {
       "spec": "750 TBW",
       "meaning": "The SUNEAST's stated endurance at 1TB.",
-      "watchFor": "The five year warranty ends at 750 TBW or five years, whichever comes first."
+      "watchFor": "The SUNEAST cover stops at 750 TBW or five years, whichever it reaches first."
     },
     {
       "spec": "1,400K/1,550K IOPS",
@@ -645,7 +645,7 @@
     },
     {
       "q": "Which has the best written terms?",
-      "a": "The SUNEAST, with 750 TBW and a five year limited warranty, whichever comes first. The SIX X7400 states five years limited with no TBW. The fanxiang states five years of service, which is support and not a hardware term. The Samsung, WD_BLACK and Bestoss print no term for these models. A term ends at the year count or the TBW figure, whichever comes first."
+      "a": "The SUNEAST, with 750 TBW and a five year limited warranty, whichever comes first. The SIX X7400 states five years limited with no TBW. The fanxiang states five years of service, which is support and not a hardware term. The Samsung, WD_BLACK and Bestoss print no term for these models. The SUNEAST's term lapses at five years or 750 TBW, and the SIX's lapses at five years."
     },
     {
       "q": "Is the SUNEAST fine without a fitted heatsink?",

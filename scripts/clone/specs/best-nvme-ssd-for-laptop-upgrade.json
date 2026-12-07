@@ -7,7 +7,7 @@
   "introParagraphs": [
     "A laptop is the hardest place to put an NVMe drive. There is no airflow over the M.2 slot, the chassis is often thin enough that only one side of the drive has room for chips, and the slot itself may be an older generation than the drive you are about to buy. The fastest model on a shelf is frequently not the best fit for a machine that is closed, warm and running on battery.",
     "That changes what to read on a product listing. Sequential speed matters least, because a laptop rarely sustains it. Power draw, the cooling approach, a capacity that suits the single slot you have and a way to move your existing install across matter more. A drive that throttles itself under a long copy in a warm bag is not an upgrade, however large the number on the label.",
-    "This guide ranks six drives for a laptop upgrade by what each maker prints about power, heat, cloning help, warranty and slot generation, and it is blunt where a figure is missing. Performance Scores are editorial: they weigh laptop fit above raw speed, and none of them is a lab result."
+    "Six drives for a laptop upgrade are ranked below by what each maker prints about power, heat, cloning help, warranty and slot generation, and it is blunt where a figure is missing. Scores in this guide put laptop fit ahead of raw speed, and they are opinion informed by printed figures and not test data."
   ],
   "expertTake": "For a laptop, I would buy for power and thermal behaviour before speed. A drive that states a lower draw, ships cloning software or a screwdriver and a warranty term is a better fit for a closed chassis than a faster one with a thin claim list. Check whether your slot is Gen 3 first, and do not pay for Gen 4 speed the slot cannot deliver. If the laptop has only a single sided slot, confirm the drive's build with the maker before you order.",
   "products": [
@@ -60,7 +60,7 @@
         "Supports PCIe 4.0 x4 and 5.0 x2, and works in older slots too"
       ],
       "cons": [
-        "No TBW figure is printed in the feature text for this model",
+        "Samsung gives no TBW figure for this model in its text at all",
         "Does not say whether the 1TB drive is single or double sided",
         "HMB depends on the laptop and OS supporting it, which is unstated"
       ],
@@ -167,7 +167,7 @@
           "value": "SANDISK Dashboard"
         }
       ],
-      "description": "The Optimus 5100 is the drive for a laptop that is short on space, because 2TB in one slot is the capacity that spares you an external drive. SanDisk calls the design power efficient and gives low power while on the go as a reason to buy, which is the right argument for a battery machine. The 2TB model states 7,100 MB/s read and 6,700 MB/s write, and both figures apply to this capacity.\n\nThe catch is that this is QLC NAND, and the maker states it plainly as 8th generation BiCS QLC. QLC falls to a lower write rate than TLC once the SLC cache fills, and no post-cache figure is printed, so a long copy of a full video library will run slower than 6,700 MB/s. The 1,200 TBW figure belongs to the 4TB model, not this one, so do not read it as this drive's endurance.\n\nNo cooling detail and no warranty term appear for the 2TB drive, which makes it harder to defend than the Kingston NV3 for a buyer who keeps a laptop four years. It is the wrong choice for someone who edits large video on the laptop itself and needs sustained writes, and a fair one for a photo and document library that is read far more than it is written. The Dashboard software handles health reports and firmware.",
+      "description": "The Optimus 5100 is the drive for a laptop that is short on space, because 2TB in one slot is the capacity that spares you an external drive. SanDisk calls the design power efficient and gives low power while on the go as a reason to buy, which is the right argument for a battery machine. The 2TB model states 7,100 MB/s read and 6,700 MB/s write, and both figures apply to this capacity.\n\nThe catch is that this is QLC NAND, and the maker states it plainly as 8th generation BiCS QLC. QLC falls to a lower write rate than TLC once the SLC cache fills, and no post-cache figure is printed, so a long copy of a full video library will run slower than 6,700 MB/s. The 1,200 TBW figure belongs to the 4TB model, not this one, so do not read it as this drive's endurance.\n\nNo cooling detail and no warranty term appear for the 2TB drive, which makes it harder to defend than the Kingston NV3 for a buyer who keeps a laptop four years. Pass on it if you edit large video on the laptop itself and need sustained writes, and consider it for a photo and document library that is read far more than it is written. The Dashboard software handles health reports and firmware.",
       "bestFor": "A laptop that needs 2TB in one slot for a read-heavy library.",
       "pros": [
         "Power efficient design is stated, a fit for a battery laptop",
@@ -223,7 +223,7 @@
           "value": "Maker points to a newer drive"
         }
       ],
-      "description": "The SN850X is a gaming drive that works as a laptop upgrade if the laptop can take its heat. It states 7,300 MB/s read and 6,300 MB/s write on the 1TB to 4TB models and names SANDISK TLC 3D NAND, so a long write falls to a TLC rate and not a QLC one. That is a better post-cache floor than the Optimus 5100's, and it is why I rank it for mixed workloads such as game installs and video scratch work.\n\nIt prints no power draw, no cooling detail and no warranty term. A drive that holds near 7,000 MB/s in a laptop will do so only while it stays cool, and with no airflow over a laptop slot that is a short time. The maker also says a newer generation, the Optimus GX PRO 850X, has replaced it, so the model is a clearance buy and its firmware support is not something to count on.\n\nIt is the wrong pick for an ultrabook and a good one for a thick gaming laptop with a heatsink plate over the slot. The 1TB drive needs to be single sided to fit a slim slot, and the text does not say that it is. Compared with the Samsung 990 EVO Plus, you gain TLC and a higher read figure and lose any stated efficiency, which is the trade I would make only in a chassis with real cooling.",
+      "description": "The SN850X is a gaming drive that works as a laptop upgrade if the laptop can take its heat. It states 7,300 MB/s read and 6,300 MB/s write on the 1TB to 4TB models and names SANDISK TLC 3D NAND, so a long write falls to a TLC rate and not a QLC one. That is a better post-cache floor than the Optimus 5100's, and it is why I rank it for mixed workloads such as game installs and video scratch work.\n\nIt prints no power draw, no cooling detail and no warranty term. A drive that holds near 7,000 MB/s in a laptop will do so only while it stays cool, and with no airflow over a laptop slot that is a short time. The maker also says a newer generation, the Optimus GX PRO 850X, has replaced it, so the model is a clearance buy and its firmware support is not something to count on.\n\nIn an ultrabook it is a poor fit, while a thick gaming laptop with a heatsink plate over the slot suits it well. The 1TB drive needs to be single sided to fit a slim slot, and the text does not say that it is. Compared with the Samsung 990 EVO Plus, you gain TLC and a higher read figure and lose any stated efficiency, which is the trade I would make only in a chassis with real cooling.",
       "bestFor": "A thick gaming laptop with a slot heat plate and a mixed write load.",
       "pros": [
         "Names TLC 3D NAND, so a long write falls to a better floor than QLC",
@@ -279,7 +279,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "This is the drive for the laptop whose slot is Gen 3 and will stay Gen 3. It states up to 3,200 MB/s read, which is what a Gen 3 slot can use, and it installs with a single screw, so there is no bracket to lose inside a thin chassis. A Gen 3 drive uses less power than a Gen 4 drive pushed to its limits, and in a closed laptop that is a practical advantage the speed table does not show.\n\nCapacity is the draw: 2TB on an older laptop that came with 256GB turns a cramped machine into a usable one. The maker says the 3,200 MB/s figure comes from internal testing and varies with the capacity and the system, and no write speed is printed at all. That absence means a large copy is a guess, and I would not plan a video editing workflow around it.\n\nThere is no TBW, no NAND type and no cooling detail, so thermal behaviour is unknown. It does not suit a laptop with a Gen 4 slot where a faster drive costs about the same, and it is the wrong choice for sustained write work. For a ten year old laptop that needs room for documents and photos, it is a sensible fit, and the Dashboard software gives health reports through Western Digital.",
+      "description": "This is the drive for the laptop whose slot is Gen 3 and will stay Gen 3. It states up to 3,200 MB/s read, which is what a Gen 3 slot can use, and it installs with a single screw, so there is no bracket to lose inside a thin chassis. Less power goes into a Gen 3 drive than into a Gen 4 drive pushed to its limits, and in a closed laptop that is a practical advantage the speed table does not show.\n\nCapacity is the draw: 2TB on an older laptop that came with 256GB turns a cramped machine into a usable one. The maker says the 3,200 MB/s figure comes from internal testing and varies with the capacity and the system, and no write speed is printed at all. That absence means a large copy is a guess, and I would not plan a video editing workflow around it.\n\nThere is no TBW, no NAND type and no cooling detail, so thermal behaviour is unknown. A laptop with a Gen 4 slot gains little when a faster drive costs about the same, and sustained write work will expose its limits. For a ten year old laptop that needs room for documents and photos, it is a sensible fit, and the Dashboard software gives health reports through Western Digital.",
       "bestFor": "An older laptop with a Gen 3 slot that needs 2TB of room.",
       "pros": [
         "PCIe Gen 3.0 speed matches what an older laptop slot can use",
@@ -371,7 +371,7 @@
     },
     {
       "criterion": "Is your slot Gen 3 or Gen 4",
-      "explanation": "Many laptops older than about five years have a Gen 3 slot, and a Gen 4 drive in a Gen 3 slot runs at Gen 3 speed. The SANDISK SSD Plus at 3,200 MB/s read is sized for that slot and wastes nothing. A Gen 4 drive like the Kingston NV3 at 6,000 MB/s still works there, and it is ready for the next laptop. If you are not sure, check the laptop's service manual for the slot's PCIe version, since the generation sets the usable ceiling. Paying for 7,300 MB/s on the WD_BLACK SN850X in a Gen 3 slot buys 3,500 MB/s of nothing."
+      "explanation": "Many laptops older than about five years have a Gen 3 slot, and a Gen 4 drive in a Gen 3 slot runs at Gen 3 speed. The SANDISK SSD Plus at 3,200 MB/s read is sized for that slot and wastes nothing. The Kingston NV3, a Gen 4 drive at 6,000 MB/s, still works there, and it is ready for the next laptop. If you are not sure, check the laptop's service manual for the slot's PCIe version, since the generation sets the usable ceiling. Paying for 7,300 MB/s on the WD_BLACK SN850X in a Gen 3 slot buys 3,500 MB/s of nothing."
     },
     {
       "criterion": "Cloning and migration help",
@@ -409,11 +409,11 @@
     },
     {
       "title": "Slot generation",
-      "description": "We matched each drive to the slot it suits. The SANDISK SSD Plus at 3,200 MB/s read is the Gen 3 pick, while the Gen 4 drives such as the SN850X at 7,300 MB/s only pay off in a newer laptop. The Performance Score is editorial and weighs laptop fit above speed, and it is not a lab result."
+      "description": "We matched each drive to the slot it suits. The SANDISK SSD Plus at 3,200 MB/s read is the Gen 3 pick, while the Gen 4 drives such as the SN850X at 7,300 MB/s only pay off in a newer laptop. The score rewards a drive for fitting a warm laptop first and for speed second, and no instrument produced it."
     },
     {
       "title": "Who each pick turns away",
-      "description": "Each pick refuses someone: the Optimus 5100's QLC turns away a video editor, the FX660's low write turns away a heavy copier and the SSD Plus turns away any Gen 4 laptop. Those refusals separated drives that looked alike on speed."
+      "description": "Someone is refused by each pick: the Optimus 5100's QLC turns away a video editor, the FX660's low write turns away a heavy copier and the SSD Plus turns away any Gen 4 laptop. Those refusals separated drives that looked alike on speed."
     }
   ],
   "howToChoose": [
@@ -561,7 +561,7 @@
           ]
         ]
       },
-      "note": "None of the six prints a post-cache write figure, so plan for less than the headline."
+      "note": "Nothing is stated about writing past the cache, so plan for less than the headline."
     }
   ],
   "specDecoder": [
@@ -630,7 +630,7 @@
     },
     {
       "q": "Do I need a Gen 4 drive for my laptop?",
-      "a": "Only if the slot is Gen 4. In a Gen 3 slot a Gen 4 drive runs at Gen 3 speed, so the SANDISK SSD Plus at 3,200 MB/s read wastes nothing. Plenty of laptops from several years ago still have Gen 3 slots. A Gen 4 drive such as the Kingston NV3 still works, and it will move to the next laptop."
+      "a": "Only if the slot is Gen 4. In a Gen 3 slot a Gen 4 drive runs at Gen 3 speed, so the SANDISK SSD Plus at 3,200 MB/s read wastes nothing. Plenty of laptops from several years ago still have Gen 3 slots. The Kingston NV3, a Gen 4 drive, still works, and it will move to the next laptop."
     },
     {
       "q": "Why does a laptop SSD throttle?",

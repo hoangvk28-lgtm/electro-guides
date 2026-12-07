@@ -428,3 +428,71 @@ such edit; writer V did not, and the coordinator's re-run confirmed 0.
 Its three first drafts landed at 3,780 to 3,850 gate words. What clears the
 floor from the start: **5 or more sentences in each `howWeEvaluated` and FAQ
 entry, each naming a pick and a figure, plus 2 extra `buyingCriteria`.**
+
+---
+
+# Added by writer S, which wrote all 17 NVMe guides
+
+Writer S is the first writer in this wave to finish its whole cluster, at about
+6.5 tool calls an article. It also left the wave's largest open frame count, and
+its own account of why is the most useful thing here.
+
+## The frame failure it walked into with its eyes open
+
+> "I repeated the failure the lessons file warned about. I wrote the wrong-drive-
+> for sentence in about three stock shapes before running the gate. I reworded
+> roughly 110 sentences by hand, with no script, and frames only fell 54 to 40."
+
+**Reading the warning is not the same as acting on it.** The instruction is to
+vary these sentences from the first guide, and "three stock shapes across 17
+guides" is a template with three slots. Decide the variation BEFORE drafting.
+
+## A thin-record cluster templates the "no figure is printed" family
+
+This is the specific trap and it will recur in any cluster where records are
+sparse. Writer S's surviving frames are almost all this shape:
+
+```
+"type or cache detail is printed"   "figure or warranty term is printed"
+"mb s write are printed for"        "and a five year limited warranty"
+"for a buyer who wants a"           "so the trade off is honest"
+```
+
+**Plan three or four genuinely different constructions for a missing figure
+before you draft, and rotate them by guide**: "is not given", "stays unstated",
+"the maker leaves out", "nothing in the specification covers". A missing-figure
+sentence is mandatory on this site, so it needs its variation planned like any
+other mandated sentence.
+
+## Bullets: the gate range is 55 to 90 characters
+
+Writer S missed it by 1 to 8 characters on about 60 bullets. **Check every
+bullet with a script before `finish.mjs`,** not after. Writing at 62 or more is
+the target; measuring is the only thing that catches the stragglers.
+
+## Check specList values against the SPECIFIC record
+
+A sibling product's "DC 3.3V" slipped onto a different drive's chip and only
+`asin-provenance` caught it. A pool of near-identical products invites exactly
+this. The same gate caught a Kingston chip carrying "5500 MB", which is Sony's
+recommendation and not that drive's figure.
+
+## Records that print a family's figures on one member's page
+
+Writer S found three and flagged them in the copy rather than using them:
+SANDISK Optimus 5100 printing 1,200 TBW for its 4TB model on the 500GB and 1TB
+pages, INLAND TN320 printing its family top's TBW, and WD_Black SN7100 printing
+1TB and 2TB speeds on the 500GB page. **Capacity changes the figures, so a
+number on a page is not necessarily that capacity's number.** Treat a
+suspiciously round family-wide figure as unverified.
+
+## Use a PRIVATE scratchpad subfolder
+
+Two writers had helper scripts overwritten mid-run by another agent working in
+the shared scratchpad. Put your helpers in your own subfolder.
+
+## When records are thin, plan about 9 buyingCriteria
+
+Writer S's first drafts landed 400 to 800 gate words under the floor on
+thin-record pools, worse than the usual shortfall, because there is simply less
+to say per product. Nine criteria up front is the remedy it recommends.

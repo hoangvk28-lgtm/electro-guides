@@ -10,7 +10,7 @@
   "introParagraphs": [
     "The next step up from the lowest cap brings the first Gen 4 drives in true 2230, and most of them arrive as OEM stock with a short seller term. That is a real option for a handheld, and it changes the question from how much room there is to how much a faster link is worth and who stands behind the drive. A Steam Deck uses less of a fast drive than any other machine in this price range.",
     "The ones that print a speed also tell you something about the bus. A drive that claims 6,000 MB/s on a Gen 4 link will fall to the speed of the connector if you test it in a USB enclosure, and the maker of one pick says so. For a handheld the lesson is that the headline figure is a motherboard figure, and that terms matter more than speed once the drive is inside a sealed case.",
-    "This guide ranks six 2230 drives by generation, terms and what each prints, and it leaves the capacity-floor argument to the lower cap. The base Steam Deck guide covers the 2230 length rule. Our scores are editorial judgement and none of them is a lab result."
+    "The list ranks six 2230 drives by generation, terms and what each prints, and it leaves the capacity-floor argument to the lower cap. The base Steam Deck guide covers the 2230 length rule. Our scores are an editorial reading of the figures and carry no test data."
   ],
   "expertTake": "At this cap, take the Gen 4 drive that prints a speed and a three year term over an OEM pull that prints neither, and remember that a handheld cannot use most of the bandwidth. Check the length first, because 2242 drives and adapter cards crowd the results. If a drive is sold as OEM, read the seller's term, since it is not a maker's warranty.",
   "products": [
@@ -226,7 +226,7 @@
           "value": "OEM new, one year seller warranty"
         }
       ],
-      "description": "This is the same WD PC SN530 that sits in the cheaper cap guide under a different listing, and here it comes as OEM new, removed from brand-new systems and never used for data storage. It prints 2,400 MB/s read, 950 MB/s write, NVMe 1.4 and 3D TLC NAND, which is the best NAND statement among the 2230 picks apart from the MAIWO's 3D NAND. The one year term is from the seller.\n\nThe text calls it ideal for ultrabooks, business laptops, mini PCs and tablets, and does not name the Steam Deck, which is honest about its design. The drive is a client part built to a power budget, which suits a handheld in practice. At 950 MB/s write it is the slowest here, and installs take longer.\n\nNo TBW and no cache detail is printed. It is the pick for a buyer who wants a known maker, TLC and a figure to hold it to, and not the pick for anyone who wants Gen 4. It also gives up capacity to the 256GB ceiling. Between this and the cheaper cap's version, buy whichever lists the better term, since the drive is the same and the term is what you are really buying.",
+      "description": "This is the same WD PC SN530 that sits in the cheaper cap guide under a different listing, and here it comes as OEM new, removed from brand-new systems and never used for data storage. It prints 2,400 MB/s read, 950 MB/s write, NVMe 1.4 and 3D TLC NAND, which is the best NAND statement among the 2230 picks apart from the MAIWO's 3D NAND. The one year term is from the seller.\n\nThe text calls it ideal for ultrabooks, business laptops, mini PCs and tablets, and does not name the Steam Deck, which is honest about its design. The drive is a client part built to a power budget, which suits a handheld in practice. At 950 MB/s write it is the slowest here, and installs take longer.\n\nNo TBW and no cache detail is printed. It suits a Deck owner who wants a known maker, TLC and a figure to hold it to, and it offers nothing to a Gen 4 seeker. It also gives up capacity to the 256GB ceiling. Between this and the cheaper cap's version, buy whichever lists the better term, since the drive is the same and the term is what you are really buying.",
       "bestFor": "A Deck owner who wants TLC and printed figures from a known maker.",
       "pros": [
         "Names 3D TLC NAND, a better write floor than a QLC alternative",
@@ -390,7 +390,7 @@
     },
     {
       "criterion": "NAND and the post-cache floor",
-      "explanation": "The WD PC SN530 states 3D TLC and the Dogfish states TLC chips, while the MAIWO states 3D NAND and the others name nothing. TLC sets a better floor than QLC when the cache fills, and a 256GB drive's cache is small. For a handheld that installs a game in one long write, the NAND line is the best evidence available. No pick prints a post-cache rate. The 128GB Dogfish has the smallest cache and the earliest cliff."
+      "explanation": "The WD PC SN530 states 3D TLC and the Dogfish states TLC chips, while the MAIWO states 3D NAND and the others name nothing. TLC sets a better floor than QLC when the cache fills, and a 256GB drive's cache is small. For a handheld that installs a game in one long write, the NAND line is the best evidence available. None of the six states a rate after the cache fills. The 128GB Dogfish has the smallest cache and the earliest cliff."
     },
     {
       "criterion": "Capacity at this cap",
@@ -424,7 +424,7 @@
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the Oemgenuine pair fail a buyer who wants a printed figure, the KINGDATA fails a library owner and the WD PC SN530 fails anyone who wants Gen 4. The MAIWO fails a buyer who wants more than 256GB, since it lists only that size."
+      "description": "There is a buyer each pick turns away: the Oemgenuine pair fail a buyer who wants a printed figure, the KINGDATA fails a library owner and the WD PC SN530 fails anyone who wants Gen 4. The MAIWO fails a buyer who wants more than 256GB, since it lists only that size."
     }
   ],
   "howToChoose": [
@@ -584,7 +584,7 @@
     {
       "spec": "3-year limited warranty",
       "meaning": "MAIWO's stated term with free support.",
-      "watchFor": "It ends at a year count or a TBW figure, and no TBW is printed."
+      "watchFor": "It lapses at a year limit or a TBW limit, and no TBW is printed."
     },
     {
       "spec": "OEM new",

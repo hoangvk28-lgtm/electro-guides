@@ -254,7 +254,7 @@
       "specs": [
         "PCIe 4.0 x4, 500GB, M.2 2280",
         "5,000 MB/s read, 3,000 write",
-        "Below Sony's 5,500 MB/s",
+        "Under Sony's read bar",
         "Acronis cloning, 5-year warranty"
       ],
       "specList": [
@@ -379,7 +379,7 @@
     },
     {
       "criterion": "Write speed for installs",
-      "explanation": "A console writes when it installs or patches a game, and the write figure sets how long that takes. The ADATA Legend 860 states 5,000 MB/s and the Crucial P310 5,000, while the Lexar NQ780 states 2,500 and the Kingston NV3 3,000. The fanxiang prints none. A faster burst helps a big install, though a 500GB cache runs out, and no pick prints a post-cache rate. Reads decide how games load and writes decide how installs feel. For a library you install once, the Lexar's 2,500 MB/s is a smaller penalty than it sounds. The fanxiang's silence on writes is the reason it ranks last among the 1TB choices."
+      "explanation": "A console writes when it installs or patches a game, and the write figure sets how long that takes. The ADATA Legend 860 states 5,000 MB/s and the Crucial P310 5,000, while the Lexar NQ780 states 2,500 and the Kingston NV3 3,000. The fanxiang prints none. A faster burst helps a big install, though a 500GB cache runs out, and none of the six gives the rate after the cache. Reads decide how games load and writes decide how installs feel. For a library you install once, the Lexar's 2,500 MB/s is a smaller penalty than it sounds. The fanxiang's silence on writes is the reason it ranks last among the 1TB choices."
     },
     {
       "criterion": "NAND and cache honesty",
@@ -413,11 +413,11 @@
     },
     {
       "title": "Capacity and figures",
-      "description": "We matched each figure to its capacity, discarding the WD_Black's 1TB and 2TB write speed for the 500GB drive. Our scores are editorial and weigh how little each pick gives up at the cap, not a bench test. The Lexar's 2,500 MB/s write and the ADATA's 5,000 were read as figures for 1TB and 500GB respectively."
+      "description": "We matched each figure to its capacity, discarding the WD_Black's 1TB and 2TB write speed for the 500GB drive. The scores weigh how little each pick gives up at the cap, by judgement and not by bench test. The Lexar's 2,500 MB/s write and the ADATA's 5,000 were read as figures for 1TB and 500GB respectively."
     },
     {
       "title": "Who each pick fails",
-      "description": "Each pick fails someone: the ADATA fails a large-library owner, the Kingston fails a buyer who wants every Sony figure, and the Crucial fails anyone who wants a console-ready box. That separated drives that matched on read speed. The WD_Black fails a buyer who wants a current model, since the maker has replaced it."
+      "description": "Every pick lets a different buyer down: the ADATA fails a large-library owner, the Kingston fails a buyer who wants every Sony figure, and the Crucial fails anyone who wants a console-ready box. That separated drives that matched on read speed. The WD_Black fails a buyer who wants a current model, since the maker has replaced it."
     }
   ],
   "howToChoose": [
@@ -571,7 +571,7 @@
   "specDecoder": [
     {
       "spec": "5,500 MB/s",
-      "meaning": "Sony's recommended sequential read for an expansion drive.",
+      "meaning": "The sequential read Sony recommends for an expansion drive, as a floor and not a certification.",
       "watchFor": "It is a recommendation, and the Kingston NV3 and fanxiang S690Q fall below it."
     },
     {
@@ -650,7 +650,7 @@
     },
     {
       "q": "Which has the best warranty?",
-      "a": "The Lexar NQ780 and the Kingston NV3 each state five year limited warranties. The fanxiang S690Q states five years of service and support, which is not a hardware warranty. The ADATA, Crucial and WD_Black print no term for these models. A term ends at a year count or a TBW figure, whichever comes first. Only the Lexar and the Kingston print the term in plain hardware words."
+      "a": "The Lexar NQ780 and the Kingston NV3 each state five year limited warranties. The fanxiang S690Q states five years of service and support, which is not a hardware warranty. The ADATA, Crucial and WD_Black print no term for these models. Cover ends at the end of the years or at the TBW ceiling, whichever is reached first. Only the Lexar and the Kingston print the term in plain hardware words."
     },
     {
       "q": "Why does the WD_Black SN7100 list two sets of speeds?",

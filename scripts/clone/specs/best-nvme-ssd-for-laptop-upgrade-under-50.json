@@ -7,7 +7,7 @@
   "introParagraphs": [
     "At the lowest cap, a laptop upgrade is a capacity problem before it is a speed problem. The drives that fit the cap are small, usually 128GB or 256GB, and a small drive has to hold an operating system, its updates and whatever the owner actually uses. The speed table on the box matters far less than how much room is left after the install. The practical question is how much of the drive is left once the laptop is set up, and the answer differs by a factor of two between 128GB and 256GB.",
     "Small drives also behave differently from large ones. A 128GB drive has less flash to spread writes over, a smaller cache and a smaller endurance rating, and its sequential figures are usually lower than the same model at 512GB. The headline number on a listing often belongs to a bigger sibling, so reading the figure for the capacity you are buying is the first job.",
-    "This guide ranks six drives under this cap by what the maker prints for that capacity, and it is blunt about where a figure belongs to a different size. The full laptop questions of thermals, slot generation and cloning are argued in the base guide, so this page stays on capacity and endurance. Performance Scores are editorial and none of them is a lab result."
+    "Six drives under this cap are ranked by what the maker prints for that capacity, and it is blunt about where a figure belongs to a different size. The full laptop questions of thermals, slot generation and cloning are argued in the base guide, so this page stays on capacity and endurance. Scores here are an editorial call on capacity and endurance, with no benchmark run behind them."
   ],
   "expertTake": "Under $50, buy the largest capacity that fits the cap and read the TBW and speed printed for that exact size. A 256GB drive with a stated warranty is a better upgrade than a 128GB drive with a faster headline, because Windows and its updates will use much of 128GB. Treat any figure that mentions a range of capacities as the best case of the family, and leave a fifth of the drive free. The INLAND TN320 is the pick I would start from, and the Acclamator is the one to take if the TBW matters more than the term.",
   "products": [
@@ -231,7 +231,7 @@
           "value": "3-year limited, subject to TBW"
         }
       ],
-      "description": "The Taimi OL is the unusual drive at this cap: it ships with a pre-installed copper and graphene heatsink that the text calls ultra-thin, and it prints speeds for each capacity in the family. For 256GB it states 2,300 MB/s read and 1,200 MB/s write, and it lists 512GB at 3,500 and 1,300 and 128GB at 1,600 and 1,000, which is the right way to publish a range.\n\nThe heatsink is the point to check on a laptop, because any added height can stop a bottom cover closing. The text says it will not interfere with motherboard covers, and no thickness is printed. A 3 year limited warranty is stated subject to TBW limits, and no TBW figure is given, so the term has an unknown ceiling.\n\nIt does not suit a buyer who wants a TBW at 256GB, and it is the wrong drive for a very thin laptop where the heatsink is a risk. For a laptop with a little spare height where the owner wants some thermal margin and a 256GB drive, it is a reasonable pick. I rank it fourth because its endurance is the least defined of the group, even though its speed table is the most honest.",
+      "description": "The Taimi OL is the unusual drive at this cap: it ships with a pre-installed copper and graphene heatsink that the text calls ultra-thin, and it prints speeds for each capacity in the family. For 256GB it states 2,300 MB/s read and 1,200 MB/s write, and it lists 512GB at 3,500 and 1,300 and 128GB at 1,600 and 1,000, which is the right way to publish a range.\n\nThe heatsink is the point to check on a laptop, because any added height can stop a bottom cover closing. The text says it will not interfere with motherboard covers, and no thickness is printed. A 3 year limited warranty is stated subject to TBW limits, and no TBW figure is given, so the term has an unknown ceiling.\n\nA buyer who wants a TBW at 256GB gets none here, and a very thin laptop cannot afford the heatsink risk. For a laptop with a little spare height where the owner wants some thermal margin and a 256GB drive, it is a reasonable pick. I rank it fourth because its endurance is the least defined of the group, even though its speed table is the most honest.",
       "bestFor": "A 256GB laptop upgrade with a little spare bay height for a thin heatsink.",
       "pros": [
         "Prints read and write speeds for each capacity in the family",
@@ -343,7 +343,7 @@
           "value": "SMART, TRIM"
         }
       ],
-      "description": "The HUADISK is a 128GB Gen 3 TLC drive with graphene layers, and it comes last because its text disagrees with itself. The title says up to 1,800 MB/s and the feature text says 1,900, so I would hold it to the lower one. It names 3D NAND TLC, SMART monitoring and TRIM.\n\nHUADISK says the graphene cuts the drive's temperature by up to 10 degrees Celsius, and there is no test condition behind that figure, so ignore it. A small Gen 3 drive draws little power and rarely runs hot in a laptop, which is the better reason it is fine. The drive prints no write speed, TBW figure or warranty term at all.\n\nThe maker also mentions Windows 7 with a note that NVMe drives need additional drivers, which is a reminder to check an older laptop's firmware before buying any of these. It does not suit a buyer who wants a stated endurance or term, and it is the wrong drive for anyone who wants a clean spec. For an older laptop that needs a cheap boot drive, it is acceptable, and the SUNEAST 128GB is better in every printed respect.",
+      "description": "The HUADISK is a 128GB Gen 3 TLC drive with graphene layers, and it comes last because its text disagrees with itself. The title says up to 1,800 MB/s and the feature text says 1,900, so I would hold it to the lower one. It names 3D NAND TLC, SMART monitoring and TRIM.\n\nHUADISK says the graphene cuts the drive's temperature by up to 10 degrees Celsius, and there is no test condition behind that figure, so ignore it. A small Gen 3 drive draws little power and rarely runs hot in a laptop, which is the better reason it is fine. The drive prints no write speed, TBW figure or warranty term at all.\n\nThe maker also mentions Windows 7 with a note that NVMe drives need additional drivers, which is a reminder to check an older laptop's firmware before buying any of these. No stated endurance or term comes with it, so the sheet is too clean to trust. For an older laptop that needs a cheap boot drive, it is acceptable, and the SUNEAST 128GB is better in every printed respect.",
       "bestFor": "An older laptop that needs the cheapest boot drive that still names TLC.",
       "pros": [
         "Names 3D NAND TLC on a 128GB Gen 3 drive, a basic honest claim",
@@ -375,7 +375,7 @@
     },
     {
       "criterion": "Warranty length at a low price",
-      "explanation": "A long warranty is the cheapest durability signal at this cap. The INLAND states six years, the SUNEAST five, the Taimi three subject to TBW, and the Acclamator, Fikwot and HUADISK print none. A warranty ends at a year count or a TBW figure, whichever comes first. A six year term on a drive you will replace in four is the kind of margin a school or office laptop benefits from. Prefer a stated term over a faster headline. The Taimi's three years subject to TBW is the weakest of the stated terms because the TBW is never printed, and the INLAND's six years is the strongest."
+      "explanation": "A long warranty is the cheapest durability signal at this cap. The INLAND states six years, the SUNEAST five, the Taimi three subject to TBW, and the Acclamator, Fikwot and HUADISK print none. Any term here ends when the years run out or the TBW is reached, whichever happens first. A six year term on a drive you will replace in four is the kind of margin a school or office laptop benefits from. Prefer a stated term over a faster headline. The Taimi's three years subject to TBW is the weakest of the stated terms because the TBW is never printed, and the INLAND's six years is the strongest."
     },
     {
       "criterion": "Speed printed for the size",
@@ -413,7 +413,7 @@
     },
     {
       "title": "Internal consistency",
-      "description": "We discounted listings that contradict themselves, including the HUADISK's read speed and one SUNEAST 256GB listing. The Performance Score is an editorial score that weighs capacity and endurance at the cap and is not a lab result."
+      "description": "We discounted listings that contradict themselves, including the HUADISK's read speed and one SUNEAST 256GB listing. Capacity and endurance at the cap drive the score, which is a reasoned ranking and not a measurement."
     },
     {
       "title": "Who each pick turns away",
@@ -453,7 +453,7 @@
           ]
         ]
       },
-      "note": "A 128GB drive shows about 119GB in Windows, so choose 256GB if you install programs."
+      "note": "Windows reports roughly 119GB on a 128GB drive, so take 256GB if programs will live on it."
     },
     {
       "subheading": "Endurance for the exact size",
@@ -509,7 +509,7 @@
           ]
         ]
       },
-      "note": "A warranty ends at a year count or a TBW figure, whichever comes first."
+      "note": "Any term here ends when the years run out or the TBW is reached, whichever happens first."
     },
     {
       "subheading": "Speed at the size",
@@ -572,7 +572,7 @@
     {
       "spec": "6-year warranty",
       "meaning": "INLAND's stated term on the TN320.",
-      "watchFor": "It ends at a year count or a TBW figure, whichever comes first, and no TBW is printed for 256GB."
+      "watchFor": "Cover stops at the year limit or the TBW limit, and no TBW is printed for 256GB."
     },
     {
       "spec": "150 TBW",

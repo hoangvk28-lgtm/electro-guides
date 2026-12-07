@@ -6,8 +6,8 @@
   "metaDescription": "Six 256GB NVMe SSDs for a laptop upgrade under $75, including two Gen 4 OEM drives, and what OEM new, a one year seller term and a Gen 3 slot really mean.",
   "introParagraphs": [
     "A little more room under the cap changes what is on offer. The drives are still small, but a few of them step up from Gen 3 to Gen 4, and some arrive as OEM drives pulled from new machines instead of in retail boxes. That is a real option for a laptop, and it comes with terms a retail drive does not have.",
-    "The decision is no longer only about capacity. It is about whether your laptop's slot can use a Gen 4 drive at all, whether an OEM warranty from a seller is acceptable, and whether a Gen 3 retail drive with a manufacturer term is the safer buy. A Gen 4 drive in a Gen 3 slot runs at Gen 3, which turns a faster label into an ordinary drive.",
-    "This guide ranks six 256GB drives under this cap by what each maker or seller prints and is blunt about the OEM caveats. The base laptop guide argues thermals and cloning, and the cheaper cap argues capacity and endurance, so this page stays on slot generation and OEM terms. Scores here are our own judgement of slot fit and terms, never a bench figure."
+    "The decision is no longer only about capacity. It is about whether your laptop's slot can use a Gen 4 drive at all, whether an OEM warranty from a seller is acceptable, and whether a Gen 3 retail drive with a manufacturer term is the safer buy. Put in a Gen 3 slot, a Gen 4 drive runs at Gen 3, which turns a faster label into an ordinary drive.",
+    "The ranking sorts six 256GB drives under this cap by what each maker or seller prints and is blunt about the OEM caveats. The base laptop guide argues thermals and cloning, and the cheaper cap argues capacity and endurance, so this page stays on slot generation and OEM terms. Scores here are our own judgement of slot fit and terms, never a bench figure."
   ],
   "expertTake": "Check the slot generation before you pay for Gen 4, because a Gen 4 drive in a Gen 3 laptop is a Gen 3 drive with a bigger number on the box. Under $75, a retail Gen 3 drive with a three year manufacturer warranty is the safer default, and an OEM Samsung with a one year seller term is the better drive for a laptop you know has a Gen 4 slot. Treat OEM as a sourcing detail, not a defect, and read the term. The Bestoss is the safe default, and the PM9C1b is the speed pick.",
   "products": [
@@ -107,7 +107,7 @@
           "value": "3-year limited, lifetime support"
         }
       ],
-      "description": "The Bestoss is the safe retail choice, and it gives the most useful detail on a Gen 3 laptop drive: 3D TLC, HMB, a dynamic SLC cache, 2,200 MB/s read and 1,000 MB/s write, and a three year limited warranty with lifetime technical support. It also includes LDPC error correction and calls itself low power with zero noise. For a Gen 3 laptop, it is the drive that explains itself.\n\nThe maker is candid about the slot. It notes that peak performance needs a native PCIe 3.0 slot and that an external USB enclosure may cap the speed, and it states plainly that the drive is not compatible with PS5. HMB depends on the laptop and operating system to lend memory, and the text does not say whether the drive works without it.\n\nNo TBW figure is printed, and the 1,000 MB/s write is a burst figure from a small SLC cache. It is the wrong choice for a buyer who wants Gen 4 speed, and a poor one for anyone who wants a named, long-established brand. For a laptop with a Gen 3 slot that needs a dependable retail drive with a stated term, it is the one I would buy before the faster OEM drives, because a three year term from the maker beats a one year term from a reseller on a drive I intend to keep.",
+      "description": "The Bestoss is the safe retail choice, and it gives the most useful detail on a Gen 3 laptop drive: 3D TLC, HMB, a dynamic SLC cache, 2,200 MB/s read and 1,000 MB/s write, and a three year limited warranty with lifetime technical support. It also includes LDPC error correction and calls itself low power with zero noise. For a Gen 3 laptop, it is the drive that explains itself.\n\nThe maker is candid about the slot. It notes that peak performance needs a native PCIe 3.0 slot and that an external USB enclosure may cap the speed, and it states plainly that the drive is not compatible with PS5. HMB depends on the laptop and operating system to lend memory, and the text does not say whether the drive works without it.\n\nNo TBW figure is printed, and the 1,000 MB/s write is a burst figure from a small SLC cache. Gen 4 speed is not on offer, and neither is a long-established brand name. For a laptop with a Gen 3 slot that needs a dependable retail drive with a stated term, it is the one I would buy before the faster OEM drives, because a three year term from the maker beats a one year term from a reseller on a drive I intend to keep.",
       "bestFor": "A Gen 3 laptop that needs a retail drive with a stated three year term.",
       "pros": [
         "Names 3D TLC, HMB and dynamic SLC cache in the same plain text",
@@ -223,7 +223,7 @@
           "value": "Metal copper foil, intelligent temperature control"
         }
       ],
-      "description": "The AVOETY is a Gen 3 retail drive that tells you it uses TLC Good Die flash, SLC cache and HMB, with 2,000 MB/s read and 1,000 MB/s write. It adds LDPC error correction, intelligent temperature control and a metal copper foil layer for heat, and says it is more durable than QLC. For a laptop, a copper foil layer adds almost no thickness.\n\nThe maker states a displayed-capacity note, correctly explaining that Windows counts in binary units so a 256GB drive shows less than its label. It also says the drive is for PCIe 3.0 sockets and not for PS5 or PS4, and that it can go in an enclosure. No TBW figure and no warranty term are printed, which is the weakness against the Bestoss.\n\nIt does not suit a buyer who needs a stated term, and it is the wrong drive for a Gen 4 laptop where a faster pick is available at a similar cap. For a Gen 3 laptop where thin cooling and a TLC statement matter and a warranty is secondary, it is a fair choice. I place it fourth because the Bestoss states everything it does and adds a term.",
+      "description": "The AVOETY is a Gen 3 retail drive that tells you it uses TLC Good Die flash, SLC cache and HMB, with 2,000 MB/s read and 1,000 MB/s write. It adds LDPC error correction, intelligent temperature control and a metal copper foil layer for heat, and says it is more durable than QLC. For a laptop, a copper foil layer adds almost no thickness.\n\nThe maker states a displayed-capacity note, correctly explaining that Windows counts in binary units so a 256GB drive shows less than its label. It also says the drive is for PCIe 3.0 sockets and not for PS5 or PS4, and that it can go in an enclosure. No TBW figure and no warranty term are printed, which is the weakness against the Bestoss.\n\nWithout a stated term it asks for trust, and a Gen 4 laptop has a faster pick available at a similar cap. For a Gen 3 laptop where thin cooling and a TLC statement matter and a warranty is secondary, it is a fair choice. I place it fourth because the Bestoss states everything it does and adds a term.",
       "bestFor": "A Gen 3 laptop where thin copper foil and a TLC statement matter.",
       "pros": [
         "Names TLC Good Die flash and says it is more durable than QLC",
@@ -283,7 +283,7 @@
           "value": "Intel and AMD, desktop and notebook"
         }
       ],
-      "description": "The MP33 is the plain, known-name option, and it states less than the Bestoss while coming from a longer-established memory brand. TEAMGROUP lists 1,600 MB/s read and 1,000 MB/s write at 256GB, 3D TLC, SLC caching and NVMe 1.3, and says transfer performance is about five times SATA III. It supports both Intel and AMD platforms and notebooks.\n\nThe drive is slower than the 2,000 to 2,200 MB/s Gen 3 picks above, and in a laptop that gap rarely shows. No warranty term, TBW or power detail is printed in the text I would use here, so I would not assume the longer terms the brand offers elsewhere. It is a modest drive without cooling claims, which in a laptop is a mild plus because it implies a low draw.\n\nIt does not suit a buyer who wants the most speed, and it is the wrong drive for a Gen 4 laptop. It also lacks any statement about HMB or temperature control. For a family laptop where a familiar memory brand and TLC matter more than a sticker, it is a reasonable buy, and I rank it fifth only because it prints the least among the retail picks.",
+      "description": "The MP33 is the plain, known-name option, and it states less than the Bestoss while coming from a longer-established memory brand. TEAMGROUP lists 1,600 MB/s read and 1,000 MB/s write at 256GB, 3D TLC, SLC caching and NVMe 1.3, and says transfer performance is about five times SATA III. It supports both Intel and AMD platforms and notebooks.\n\nThe drive is slower than the 2,000 to 2,200 MB/s Gen 3 picks above, and in a laptop that gap rarely shows. No warranty term, TBW or power detail is printed in the text I would use here, so I would not assume the longer terms the brand offers elsewhere. It is a modest drive without cooling claims, which in a laptop is a mild plus because it implies a low draw.\n\nIt gives up the most speed of the retail picks, and a Gen 4 laptop will outgrow it. It also lacks any statement about HMB or temperature control. For a family laptop where a familiar memory brand and TLC matter more than a sticker, it is a reasonable buy, and I rank it fifth only because it prints the least among the retail picks.",
       "bestFor": "A family laptop where a familiar memory brand and TLC matter most.",
       "pros": [
         "States 3D TLC and SLC caching on a PCIe Gen3x4 NVMe 1.3 drive",
@@ -292,7 +292,7 @@
         "No cooling claims to discount, and a calm low-power Gen 3 link"
       ],
       "cons": [
-        "No warranty term or TBW figure is printed in the feature text",
+        "No warranty term or TBW figure is stated for the drive here",
         "1,600 MB/s read is the slowest read among the retail picks here",
         "No HMB or temperature control statement is given for the drive"
       ],
@@ -339,7 +339,7 @@
           "value": "SMART, TRIM"
         }
       ],
-      "description": "The HUADISK 256GB is a Gen 3 TLC drive with 2,200 MB/s read, graphene layers and SMART and TRIM support, and it sits last because it prints the least. HUADISK says the graphene cuts temperature by up to 10 degrees Celsius, and no test condition is printed, so I would ignore the figure. It does say the drive is for desktops and laptops and notes that Windows 7 needs NVMe drivers added.\n\nNo write speed, TBW, warranty or cache detail appears for this capacity, which makes it hard to rank against the Bestoss and the AVOETY. A Gen 3 TLC drive at this size is fine for an office laptop, and the graphene layer adds no height. The consistent read speed between its title and text is a small plus compared with its 128GB sibling.\n\nIt is the wrong drive for a buyer who wants any stated term, and a poor pick when the Bestoss states a warranty at a similar speed. For a very cheap laptop refresh where the reader accepts printed gaps, it will do the job. I would not choose it over the TEAMGROUP MP33 unless the 2,200 MB/s read matters more than a familiar name.",
+      "description": "The HUADISK 256GB is a Gen 3 TLC drive with 2,200 MB/s read, graphene layers and SMART and TRIM support, and it sits last because it prints the least. HUADISK says the graphene cuts temperature by up to 10 degrees Celsius, and no test condition is printed, so I would ignore the figure. It does say the drive is for desktops and laptops and notes that Windows 7 needs NVMe drivers added.\n\nNo write speed, TBW, warranty or cache detail appears for this capacity, which makes it hard to rank against the Bestoss and the AVOETY. A Gen 3 TLC drive at this size is fine for an office laptop, and the graphene layer adds no height. The consistent read speed between its title and text is a small plus compared with its 128GB sibling.\n\nNo stated term comes with it, and the Bestoss states a warranty at a similar speed. For a very cheap laptop refresh where the reader accepts printed gaps, it will do the job. I would not choose it over the TEAMGROUP MP33 unless the 2,200 MB/s read matters more than a familiar name.",
       "bestFor": "A very cheap laptop refresh where printed gaps are acceptable.",
       "pros": [
         "2,200 MB/s read is the joint highest among the Gen 3 retail picks",
@@ -363,7 +363,7 @@
   "buyingCriteria": [
     {
       "criterion": "Slot generation before price",
-      "explanation": "A Gen 4 drive in a Gen 3 slot runs at Gen 3 speed, so the Samsung PM9C1b's 6,200 MB/s read is wasted in an older laptop. Check the slot in the laptop's service manual before paying for the Gen 4 link. The Bestoss at 2,200 MB/s read and the AVOETY at 2,000 are sized to a Gen 3 slot and lose nothing. Laptops from a few years back often carry Gen 3 slots, and a Gen 3 retail drive with a stated term is the safer buy for them. If you are unsure, the Gen 3 pick costs less to be wrong about, and the Bestoss is the one I would buy blind."
+      "explanation": "In a Gen 3 slot a Gen 4 drive runs at Gen 3 speed, so the Samsung PM9C1b's 6,200 MB/s read is wasted in an older laptop. Check the slot in the laptop's service manual before paying for the Gen 4 link. The Bestoss at 2,200 MB/s read and the AVOETY at 2,000 are sized to a Gen 3 slot and lose nothing. Laptops from a few years back often carry Gen 3 slots, and a Gen 3 retail drive with a stated term is the safer buy for them. If you are unsure, the Gen 3 pick costs less to be wrong about, and the Bestoss is the one I would buy blind."
     },
     {
       "criterion": "What OEM new means",
@@ -371,7 +371,7 @@
     },
     {
       "criterion": "Warranty comparison under the cap",
-      "explanation": "Terms vary widely here. The Bestoss states three years plus lifetime support, the two Samsung OEM drives state one year from the seller, and the AVOETY, TEAMGROUP MP33 and HUADISK state none. A warranty covers manufacturing faults and ends at a year count or a TBW figure, whichever comes first, and no TBW is printed for any of the six. If you will keep the laptop three years, the Bestoss is the only pick whose term covers it. The two Samsung drives are covered for a third of that."
+      "explanation": "Terms vary widely here. The Bestoss states three years plus lifetime support, the two Samsung OEM drives state one year from the seller, and the AVOETY, TEAMGROUP MP33 and HUADISK state none. A warranty covers manufacturing faults and lapses when the years or the written terabytes run out, and no TBW is printed for any of the six. If you will keep the laptop three years, the Bestoss is the only pick whose term covers it. The two Samsung drives are covered for a third of that."
     },
     {
       "criterion": "Read speed against what a laptop needs",
@@ -397,7 +397,7 @@
   "howWeEvaluated": [
     {
       "title": "Slot generation first",
-      "description": "We began with the link, since a Gen 4 drive in a Gen 3 slot loses its premium. The Samsung PM9C1b at 6,200 MB/s and the PM9B1 at 3,300 are Gen 4, and the Bestoss, AVOETY, TEAMGROUP MP33 and HUADISK are Gen 3. We did not credit Gen 4 speed to a drive whose buyer may own a Gen 3 slot."
+      "description": "The first filter was the link, since a Gen 4 drive in a Gen 3 slot loses its premium. The Samsung PM9C1b at 6,200 MB/s and the PM9B1 at 3,300 are Gen 4, and the Bestoss, AVOETY, TEAMGROUP MP33 and HUADISK are Gen 3. We did not credit Gen 4 speed to a drive whose buyer may own a Gen 3 slot."
     },
     {
       "title": "Terms and sourcing",
@@ -405,7 +405,7 @@
     },
     {
       "title": "NAND and cache statements",
-      "description": "We read the NAND and cache lines. The AVOETY names TLC Good Die with SLC and HMB, the Bestoss names 3D TLC with HMB and dynamic SLC, and the Samsung OEM drives name none. The Performance Score is an editorial score weighing slot fit and terms and is not a lab result."
+      "description": "We read the NAND and cache lines. The AVOETY names TLC Good Die with SLC and HMB, the Bestoss names 3D TLC with HMB and dynamic SLC, and the Samsung OEM drives name none. Slot fit and written terms drive our score, which no bench produced."
     },
     {
       "title": "Off-class results removed",
@@ -642,7 +642,7 @@
     },
     {
       "q": "Which drive has the best warranty?",
-      "a": "The Bestoss, with three years and lifetime support from its maker. The Samsung PM9C1b and PM9B1 carry one year from the seller, and the AVOETY, TEAMGROUP MP33 and HUADISK print none. A warranty ends at a year count or a TBW figure, whichever comes first, and none of these prints a TBW. Keep the order record for any OEM claim."
+      "a": "The Bestoss, with three years and lifetime support from its maker. The Samsung PM9C1b and PM9B1 carry one year from the seller, and the AVOETY, TEAMGROUP MP33 and HUADISK print none. Coverage lapses on whichever limit is hit first, years or terabytes, and none of these prints the terabytes. Keep the order record for any OEM claim."
     },
     {
       "q": "Can I use these drives in a PS5?",
