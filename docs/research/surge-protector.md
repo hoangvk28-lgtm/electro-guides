@@ -68,3 +68,49 @@ Written 2026-12-04 for wave 3. Terse facts for writers. Nothing invented.
 - They treat joules as a per-event figure rather than a lifetime budget.
 - They never mention that a dead protector still passes power.
 - They count USB ports without the shared wattage.
+
+---
+
+## Addendum, 2026-12-07, wave 4
+
+Wave 4 adds 11 topics to this cluster. Two of them, `for-home-theatre-under-20`
+and `for-home-theatre-under-30`, are capped siblings of the PUBLISHED
+`best-surge-protector-for-home-theatre`. Read that guide before writing them and
+do not repeat its argument; the caps are about what survives the cap.
+
+### New filtering, and what it leaves you
+
+The `surge-protector` profile now also rejects "ups battery backup" and
+"uninterruptible power". The pools came back holding CyberPower and APC units
+that are a UPS with surge protection built in, and this site already ranks those
+in 17 published `ups-battery-backup` guides. Two were filtered. What remains for
+you to judge by hand:
+
+- **A plain power strip with no joule figure is not a surge protector.** The
+  filter cannot draw this line, because a surge protector IS a power strip. The
+  test is still a joule rating.
+- **An outlet extender or wall tap that states surge protection is legitimate**
+  and is the natural answer for `with-flat-plug` and `wall-mounted`. Three are in
+  the pools. A plain outlet concealer or cord-hider is not.
+- Under-desk cable trays were filtered; they advertise hanging a protector.
+
+### The new topics' own content gaps
+
+- **Clamping voltage, which almost no competing page mentions.** Under UL 1449
+  this is published as the Voltage Protection Rating. Lower is better; the
+  lowest common rating is 330V and ratings step 330, 400, 500, 600. A high
+  let-through voltage can pass damaging voltage long before the joule rating
+  becomes relevant, so a big joule number with a 500V or unstated VPR is a
+  weaker buy than it looks. Where a record publishes a clamping figure, lead
+  with it; where it publishes only joules, say what is missing in our own voice.
+- **`for-outdoor-use` needs a different claim entirely.** The relevant
+  specification is an enclosure rating, and do not name an IP figure or a
+  weather rating unless the record states the specific one. A protector sold for
+  a patio with no stated rating is an indoor unit in a damp place; say so.
+- **`for-gaming-setups`** is about total connected load and wide-spaced outlets
+  for console bricks, plus USB-C PD wattage where published. RGB lighting is in
+  most of these records and is not a specification.
+- **`with-flat-plug`** is about depth behind furniture: the plug profile and the
+  cord exit direction, which is a real measurement competing pages skip.
+- At the 20 and 30 dollar caps, say plainly which picks publish no joule figure
+  at all, because at those caps several do not.

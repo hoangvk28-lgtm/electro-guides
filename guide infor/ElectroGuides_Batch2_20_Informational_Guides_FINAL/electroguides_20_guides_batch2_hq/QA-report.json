@@ -1,0 +1,207 @@
+{
+  "batch": "ElectroGuides informational guides Batch 2",
+  "article_count": 20,
+  "total_word_count": 61310,
+  "min_word_count": 3011,
+  "max_word_count": 3224,
+  "articles_below_3000": [],
+  "image_placements_total": 60,
+  "images_per_article_min": 3,
+  "cross_article_exact_duplicate_paragraphs": 0,
+  "cross_article_exact_duplicate_long_sentences": 0,
+  "max_pairwise_8word_ngram_jaccard": {
+    "article_a": "08-monitor-color-gamut-srgb-adobe-rgb-dci-p3-delta-e.html",
+    "article_b": "10-gaming-mouse-polling-rate-dpi-1000-4000-8000hz.html",
+    "score": 0.0006504065040650406,
+    "percent": 0.065041
+  },
+  "all_articles_no_emdash": true,
+  "articles": {
+    "01-projector-contrast-ratio-native-dynamic-ansi.html": {
+      "word_count": 3069,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "02-laser-vs-led-vs-lamp-projector-light-source.html": {
+      "word_count": 3019,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "03-oled-vs-mini-led-vs-qled-tv.html": {
+      "word_count": 3083,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "04-hdr10-vs-hdr10plus-vs-dolby-vision-vs-hlg.html": {
+      "word_count": 3011,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 6,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "05-headphone-driver-types-dynamic-planar-balanced-armature.html": {
+      "word_count": 3015,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "06-laptop-tdp-tgp-cpu-gpu-power-limits.html": {
+      "word_count": 3029,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "07-ssd-dram-vs-hmb-vs-dramless.html": {
+      "word_count": 3012,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "08-monitor-color-gamut-srgb-adobe-rgb-dci-p3-delta-e.html": {
+      "word_count": 3072,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 6,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "09-mechanical-keyboard-switches-linear-tactile-clicky.html": {
+      "word_count": 3078,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "10-gaming-mouse-polling-rate-dpi-1000-4000-8000hz.html": {
+      "word_count": 3107,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "11-2-5gbe-vs-10gbe-home-network.html": {
+      "word_count": 3065,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "12-cmr-vs-smr-hard-drives-nas.html": {
+      "word_count": 3224,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "13-poe-poe-plus-poe-plus-plus-802-3af-at-bt.html": {
+      "word_count": 3205,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "14-security-camera-night-vision-ir-color-aperture-sensor-wdr.html": {
+      "word_count": 3033,
+      "images": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "15-smart-plug-power-ratings-15a-1800w-inrush.html": {
+      "word_count": 3029,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "16-air-fryer-capacity-quarts-liters-basket-area.html": {
+      "word_count": 3061,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "17-air-fryer-wattage-heating-speed-circuit-load.html": {
+      "word_count": 3032,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "18-conical-vs-flat-burr-coffee-grinders.html": {
+      "word_count": 3096,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "19-espresso-machine-pressure-9-bar-15-bar-20-bar.html": {
+      "word_count": 3042,
+      "images": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    },
+    "20-blender-watts-vs-horsepower-motor-power.html": {
+      "word_count": 3028,
+      "images": 3,
+      "internal_links": 1,
+      "external_links": 5,
+      "emdash_count": 0,
+      "within_duplicate_paragraphs": 0,
+      "within_duplicate_long_sentences": 0
+    }
+  },
+  "notes": [
+    "Word counts are computed after stripping HTML tags.",
+    "Long-sentence duplicate check uses sentences of 12+ words inside paragraph text.",
+    "8-word n-gram Jaccard is a within-batch corpus-overlap diagnostic, not an internet-wide plagiarism score.",
+    "Images are source-linked/hotlinked and not bundled as binary files."
+  ]
+}

@@ -1,0 +1,201 @@
+{
+  "article_count": 20,
+  "total_word_count": 61965,
+  "min_word_count": 3024,
+  "max_word_count": 3252,
+  "articles_below_3000": [],
+  "figures_per_article": {
+    "01-ansi-vs-iso-vs-led-lumens-projector-brightness.html": 3,
+    "02-projector-throw-ratio-screen-size-distance.html": 3,
+    "03-hdmi-21-bandwidth-40-vs-48-gbps-4k-120.html": 3,
+    "04-hdmi-earc-vs-arc-vs-optical.html": 3,
+    "05-bluetooth-audio-codecs-sbc-aac-aptx-ldac-lc3.html": 3,
+    "06-monitor-refresh-rate-vs-response-time-vs-input-lag.html": 3,
+    "07-displayhdr-hdr400-hdr600-hdr1000-true-black.html": 3,
+    "08-usb-c-vs-thunderbolt-vs-usb4.html": 3,
+    "09-laptop-battery-health-cycle-count-capacity.html": 3,
+    "10-pcie-4-vs-pcie-5-nvme-ssd.html": 3,
+    "11-wifi-6-vs-6e-vs-7.html": 3,
+    "12-mesh-wifi-backhaul-wired-vs-wireless.html": 3,
+    "13-nas-raid-vs-backup-3-2-1.html": 3,
+    "14-matter-vs-thread-vs-wifi-vs-zigbee.html": 3,
+    "15-video-doorbell-local-storage-vs-cloud.html": 3,
+    "16-security-camera-resolution-bitrate-frame-rate.html": 3,
+    "17-air-purifier-cadr-room-size-ach.html": 3,
+    "18-hepa-vs-merv-vs-activated-carbon.html": 3,
+    "19-dehumidifier-capacity-pints-room-size-ief.html": 3,
+    "20-robot-vacuum-suction-pa-airflow-navigation.html": 3
+  },
+  "exact_duplicate_paragraphs_cross_article": 0,
+  "exact_duplicate_long_sentences_cross_article": 0,
+  "duplicate_long_sentences_within_article": 0,
+  "em_dash_total": 0,
+  "max_8_word_ngram_jaccard": 0.0006548788474132286,
+  "max_8_word_ngram_shared_count": 4,
+  "max_overlap_pair": [
+    "17-air-purifier-cadr-room-size-ach.html",
+    "18-hepa-vs-merv-vs-activated-carbon.html"
+  ],
+  "articles": [
+    {
+      "file": "01-ansi-vs-iso-vs-led-lumens-projector-brightness.html",
+      "word_count": 3116,
+      "figures": 3,
+      "internal_links": 5,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "02-projector-throw-ratio-screen-size-distance.html",
+      "word_count": 3024,
+      "figures": 3,
+      "internal_links": 5,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "03-hdmi-21-bandwidth-40-vs-48-gbps-4k-120.html",
+      "word_count": 3089,
+      "figures": 3,
+      "internal_links": 4,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "04-hdmi-earc-vs-arc-vs-optical.html",
+      "word_count": 3056,
+      "figures": 3,
+      "internal_links": 5,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "05-bluetooth-audio-codecs-sbc-aac-aptx-ldac-lc3.html",
+      "word_count": 3073,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "06-monitor-refresh-rate-vs-response-time-vs-input-lag.html",
+      "word_count": 3094,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "07-displayhdr-hdr400-hdr600-hdr1000-true-black.html",
+      "word_count": 3058,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "08-usb-c-vs-thunderbolt-vs-usb4.html",
+      "word_count": 3142,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "09-laptop-battery-health-cycle-count-capacity.html",
+      "word_count": 3055,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "10-pcie-4-vs-pcie-5-nvme-ssd.html",
+      "word_count": 3070,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "11-wifi-6-vs-6e-vs-7.html",
+      "word_count": 3086,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "12-mesh-wifi-backhaul-wired-vs-wireless.html",
+      "word_count": 3252,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 4,
+      "emdash": 0
+    },
+    {
+      "file": "13-nas-raid-vs-backup-3-2-1.html",
+      "word_count": 3169,
+      "figures": 3,
+      "internal_links": 1,
+      "external_links": 4,
+      "emdash": 0
+    },
+    {
+      "file": "14-matter-vs-thread-vs-wifi-vs-zigbee.html",
+      "word_count": 3088,
+      "figures": 3,
+      "internal_links": 1,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "15-video-doorbell-local-storage-vs-cloud.html",
+      "word_count": 3109,
+      "figures": 3,
+      "internal_links": 4,
+      "external_links": 4,
+      "emdash": 0
+    },
+    {
+      "file": "16-security-camera-resolution-bitrate-frame-rate.html",
+      "word_count": 3145,
+      "figures": 3,
+      "internal_links": 2,
+      "external_links": 6,
+      "emdash": 0
+    },
+    {
+      "file": "17-air-purifier-cadr-room-size-ach.html",
+      "word_count": 3070,
+      "figures": 3,
+      "internal_links": 1,
+      "external_links": 5,
+      "emdash": 0
+    },
+    {
+      "file": "18-hepa-vs-merv-vs-activated-carbon.html",
+      "word_count": 3071,
+      "figures": 3,
+      "internal_links": 1,
+      "external_links": 4,
+      "emdash": 0
+    },
+    {
+      "file": "19-dehumidifier-capacity-pints-room-size-ief.html",
+      "word_count": 3062,
+      "figures": 3,
+      "internal_links": 1,
+      "external_links": 4,
+      "emdash": 0
+    },
+    {
+      "file": "20-robot-vacuum-suction-pa-airflow-navigation.html",
+      "word_count": 3136,
+      "figures": 3,
+      "internal_links": 3,
+      "external_links": 5,
+      "emdash": 0
+    }
+  ]
+}

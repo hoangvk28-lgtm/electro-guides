@@ -1,0 +1,27 @@
+ELECTROGUIDES - 20 INFORMATIONAL SUPPORT GUIDES
+
+Deliverables
+- 20 HTML files: WordPress-ready article source.
+- 20 TXT files: same HTML source for easy copy/paste.
+- SEO-metadata.csv: title, slug, primary keyword, meta description and word count.
+- Image-sources.csv: real Unsplash photo URLs, alt text and source pages.
+- Internal-link-map.csv: internal links to ElectroGuides categories and relevant existing guides.
+- External-reference-map.csv: authoritative research/reference links included in the articles.
+- Content-gap-summary.csv: article inventory by cluster.
+- QA-report.json: word-count and duplication checks.
+
+Editorial approach
+- Built around ElectroGuides' spec-driven positioning: decode specifications, explain bottlenecks, connect numbers to daily use and identify who actually benefits.
+- Every article is 3,000+ rendered words.
+- No exact duplicate body paragraphs or long sentences across the 20 articles.
+- No repeated long sentence within an article in the QA pass.
+- Three real-photo illustrations per article.
+- No em dash characters.
+- Internal links prioritize the existing ElectroGuides category pages and the current guide URLs supplied by the site owner.
+- External references prioritize standards organizations, official technical documentation and public authorities where relevant.
+
+Publishing notes
+1. Download chosen Unsplash photos and upload them to the site's own Media Library before publication. Replace hotlinked image src URLs.
+2. Review any standards/specification details again if publication is delayed significantly, because current standards and product ecosystems can evolve.
+3. Preview tables and figures on mobile.
+4. Do not treat outbound reference links as backlinks. Backlinks require links from third-party sites to ElectroGuides.

@@ -1,0 +1,31 @@
+ElectroGuides - 20 Informational Guides - Batch 2 FINAL
+
+Package:
+- 20 HTML articles
+- 20 TXT source-body files
+- SEO-metadata.csv
+- Image-sources.csv
+- Internal-link-map.csv
+- External-reference-map.csv
+- Content-gap-summary.csv
+- QA-report.json
+- READ-ME.txt
+
+QA:
+- 20/20 articles >= 3,000 words
+- Total words: 61,310
+- Range: 3,011–3,224 words
+- 60 image placements, 3/article
+- Exact duplicate paragraphs across articles: 0
+- Exact duplicate long sentences across articles: 0
+- Highest pairwise 8-word n-gram Jaccard: 0.0650%
+- No em dash characters in article text
+
+Editorial:
+The batch follows ElectroGuides' spec-decoding model. Articles explain what a headline specification actually measures, the hidden bottlenecks/test conditions, real-world consequences, and a buyer checklist.
+
+Images:
+HTML uses remote image source URLs with attribution/source pages. For production, download approved source images and re-upload them to the ElectroGuides media library, then replace remote src values.
+
+Links:
+Internal URLs should be checked against production slugs before publishing. External references are research/outbound citations, not backlinks acquired from third parties.
