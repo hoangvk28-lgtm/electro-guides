@@ -72,58 +72,58 @@
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B00HVLUQW8",
-      "badge": "Best known tuning",
-      "name": "Audio-Technica ATH-M30x Studio Monitor Headphones",
+      "asin": "B00NJ2M33I",
+      "badge": "Best pocket sized closed pair",
+      "name": "Sony MDR-ZX110 Wired On-Ear Headphones",
       "specs": [
-        "Closed back, over ear",
-        "40 mm drivers",
-        "Collapsible frame",
-        "Single side cable exit",
-        "Screw-on 1/4 in adapter"
+        "Closed back, on ear",
+        "12 Hz to 22 kHz response",
+        "3.94 ft cord, 3.5 mm plug",
+        "Swiveling cups",
+        "1.38 in neodymium drivers"
       ],
       "specList": [
         {
           "label": "Design",
-          "value": "Closed back, circumaural"
+          "value": "Closed back, on ear, swiveling cups"
         },
         {
           "label": "Driver",
-          "value": "40 mm, copper clad aluminum voice coils"
+          "value": "1.38 in neodymium dynamic"
         },
         {
-          "label": "Tuning",
-          "value": "Enhanced detail, mid-range definition"
+          "label": "Frequency range",
+          "value": "12 Hz to 22 kHz, no tolerance"
         },
         {
-          "label": "Cable exit",
-          "value": "Single side"
+          "label": "Cable",
+          "value": "3.94 ft, L-shaped 3.5 mm plug"
         },
         {
-          "label": "Included",
-          "value": "Screw-on adapter, carrying pouch"
+          "label": "Mic",
+          "value": "None"
         },
         {
           "label": "Weight",
-          "value": "0.49 lb"
+          "value": "0.3 lb"
         }
       ],
-      "description": "The M30x is the safest tuning at this cap because Audio-Technica builds it as a monitor and says it is tuned for mid-range definition, the band where a mix is decided. The 40 mm drivers use copper clad aluminum voice coils, which is a construction detail and not a flatness claim, and the closed circumaural cups seal in sound for tracking. It weighs 0.49 pounds, so a three hour session is comfortable.\n\nThe single side cable exit keeps the lead out of a mixing desk, and the cups collapse for a bag. A screw-on 1/4 inch adapter and a pouch are included, and the adapter is a threaded fit and not a loose snap-on, which matters if you plug into an interface daily. No frequency range, impedance or sensitivity is printed in the text I would trust, so the mid-range note is the only tuning information you get.\n\nThe cap shows in the fixed cable and in that missing paper trail, and nobody should read the word monitor as a measurement. A mixer who wants a printed load should look at the Turnstile, and one who wants a longer lead should look at the OneOdio A71D at 2.2 metres. Buy it for tracking and for a mix you will check twice.",
-      "bestFor": "A tracker and first-time mixer who wants a monitor-tuned closed back pair with a screw-on adapter.",
+      "description": "The ZX110 is the pair to reach for when the job is a quick check on a laptop, because Sony prints a 12 Hz to 22 kHz range and builds closed cups that seal in sound. The 1.38 inch neodymium drivers sit in swiveling cups that fold for a bag, and at about 0.3 pounds it is the lightest pair in the lineup by a wide margin. It is an on-ear design, so the pads press on the ear and not around it, which is the trade for the weight.\n\nThe range is wide and carries no tolerance window, so it tells you what the drivers can reproduce and not how flat they are, which is the same caution the Turnstile needs. Sony describes deep bass and a rich midrange, and I would read that as a warm tuning that thins your mixes everywhere else. The plug is a 3.5 mm one only, so an interface jack means buying an adapter.\n\nThe cord is 3.94 feet, which reaches a laptop and falls well short of an interface across a desk. Nothing says the cord detaches, so a snag ends the pair, and there is no mic. A mixer who needs a long lead should take the USB C pair, one who needs a printed load should take the Turnstile, and anyone tracking vocals for an hour at a time will find on-ear pads tiring and should look at the TASCAM.",
+      "bestFor": "A mixer who wants the lightest closed pair for quick laptop checks and rough balance.",
       "pros": [
-        "Tuned for mid-range definition, which is the band where a mix is decided",
-        "Screw-on 1/4 in adapter stays put in an interface headphone jack",
-        "Single side cable exit keeps the lead out of the way on a desk",
-        "0.49 lb weight stays comfortable over a three hour tracking session"
+        "Prints a 12 Hz to 22 kHz range, which most of this cap leaves blank",
+        "Closed cups seal in sound, which keeps a click track off the microphone",
+        "At about 0.3 lb it is the lightest pair here for a long session",
+        "Swiveling cups fold away, so it travels in a laptop bag with ease"
       ],
       "cons": [
-        "No frequency range, impedance or sensitivity is printed for it",
-        "Fixed cable is the first part to fail on a daily plug in",
-        "Monitor is a label on the box and not a measure of flatness"
+        "On-ear pads press on the ear itself and tire it over a long session",
+        "The 3.94 ft cord is too short to reach an interface across a desk",
+        "A 3.5 mm plug only, so an interface jack needs a bought adapter"
       ],
       "rank": 2,
-      "amazonUrl": "https://www.amazon.com/dp/B00HVLUQW8?tag=electroguides-amz-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41EDeh-wXKL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B00NJ2M33I?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/3120VK8yGAL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
@@ -165,7 +165,7 @@
           "value": "Not printed"
         }
       ],
-      "description": "The TH-02 is the sensible first pair and also the clearest picture of the cap, because it prints nothing a mixer needs. No frequency range, no impedance and no sensitivity is given, only a description of rich bass response and crisp highs. That is a tuning note and it tells you the pair leans warm, which means your mixes will come out light on low end when you move to speakers.\n\nThe cups are closed back and fold flat, the headband is padded and stitched, and the adapter that takes the plug from 3.5 mm to 6.3 mm snaps on. That snap-on fit is the weak point, because a loose adapter that stays in a jack while the plug walks out is a classic way to lose a channel mid-take. A pair this plain is easy to rate too high, so judge it on the missing figures and not on the studio name.\n\nThe cap shows in every missing figure and in the snap-on adapter, which is why the ATH-M30x with its screw-on fit ranks higher for a daily interface. A tracker who wants a quiet closed pair and nothing else will be fine with it. A mixer who wants a number to reason with should buy the Turnstile instead.",
+      "description": "The TH-02 is the sensible first pair and also the clearest picture of the cap, because it prints nothing a mixer needs. No frequency range, no impedance and no sensitivity is given, only a description of rich bass response and crisp highs. That is a tuning note and it tells you the pair leans warm, which means your mixes will come out light on low end when you move to speakers.\n\nThe cups are closed back and fold flat, the headband is padded and stitched, and the adapter that takes the plug from 3.5 mm to 6.3 mm snaps on. That snap-on fit is the weak point, because a loose adapter that stays in a jack while the plug walks out is a classic way to lose a channel mid-take. A pair this plain is easy to rate too high, so judge it on the missing figures and not on the studio name.\n\nThe cap shows in every missing figure and in the snap-on adapter, which is why the USB C pair with its own 6.35 mm cable suits a daily interface better. A tracker who wants a quiet closed pair and nothing else will be fine with it. A mixer who wants a number to reason with should buy the Turnstile instead.",
       "bestFor": "A first-time recordist who wants a plain closed back foldable pair and will check mixes elsewhere.",
       "pros": [
         "Closed back cups fold flat for a bag or a drawer under the desk",
@@ -186,115 +186,115 @@
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B0FB3QKRXJ",
-      "badge": "Best long lead",
-      "name": "OneOdio A71D Wired Over-Ear Studio Headphones",
+      "asin": "B0H1C8F7VT",
+      "badge": "Best detachable long lead",
+      "name": "USB C Over Ear Studio Headphones, Detachable Cables",
       "specs": [
-        "Over ear, foldable",
-        "40 mm drivers",
-        "2.2 m (7.2 ft) cable",
-        "3.5mm and 6.35mm plugs",
-        "90 degree swivel cups"
+        "Over ear, 50 mm drivers",
+        "Detachable 2.4 m 6.35 mm cable",
+        "1.5 m 3.5 mm cable included",
+        "USB-C cable with inline mic",
+        "About 230 g"
       ],
       "specList": [
         {
           "label": "Design",
-          "value": "Over ear, foldable"
+          "value": "Over ear, foldable, protein leather and memory foam"
         },
         {
           "label": "Driver",
-          "value": "40 mm"
+          "value": "50 mm dynamic"
         },
         {
-          "label": "Cable",
-          "value": "2.2 m (7.2 ft)"
-        },
-        {
-          "label": "Plugs",
-          "value": "3.5mm and 6.35mm"
+          "label": "Cables",
+          "value": "2.4 m 6.35 mm, 1.5 m 3.5 mm, 1.2 m USB-C with inline mic"
         },
         {
           "label": "Monitoring",
-          "value": "Single-sided, 90 degree swivel cups"
+          "value": "Single-ear, cups rotate 90 degrees and flip 180"
         },
         {
           "label": "Weight",
-          "value": "0.75 lb"
+          "value": "About 230 g"
+        },
+        {
+          "label": "Frequency range",
+          "value": "Not printed"
         }
       ],
-      "description": "The A71D wins on reach, because a 2.2 metre cable lets you track a vocal from a chair without moving the interface, and the 90 degree swivelling cups allow single-sided monitoring, which is how most DJs and some vocalists work. It carries both a 3.5 mm and a 6.35 mm plug, and at 0.75 pounds it is heavier than the monitors above but still wearable for an evening. The foldable frame fits a laptop bag.\n\nThe maker describes studio grade sound and hi-res labelling, and neither tells you anything about flatness. No frequency range, no impedance and no sensitivity is printed, so treat the tuning as an unknown with a bass bias, which is the OneOdio house sound. The cable is not stated as detachable, so the long lead is also a long thing to snag.\n\nThe cap shows in the lack of any printed figures and in the open question of the cable. A mixer who wants closed back isolation should look at the ATH-M30x, and one who needs paper numbers should take the Turnstile. For a vocal or guitar tracking session from a chair, this is the pair I would reach for.",
-      "bestFor": "A home tracker who works from a chair and needs a 2.2 metre cable and swivel cups.",
+      "description": "The USB C pair wins the long lead slot because its 2.4 metre cable ends in a 6.35 mm plug and detaches, which makes it the only lead in this lineup you can replace and the only one that reaches an interface across a desk without an adapter. A 1.5 metre 3.5 mm cable and a 1.2 metre USB-C audio cable with an inline mic and controls come in the box, so one pair serves an interface, a laptop and a phone. The cups rotate 90 degrees and flip 180 for single-ear monitoring.\n\nThe 50 mm drivers are described as punchy bass, balanced mids and precise treble, with a high-resolution label, and none of that is a measurement, because no frequency range, impedance or sensitivity is printed. The stated weight is about 230 grams, lighter than the AOC and well under the Turnstile, with protein leather and memory foam on the cushions. A foldable frame packs it flat, and a detachable lead is what keeps a cheap pair usable once the first cable fails.\n\nThe maker tells you to confirm the correct cable and connection before use, which is an honest warning that the three leads are not interchangeable. The product name carries no brand, so there is no named support channel and no warranty term to rely on. The Turnstile is the answer if a printed range matters more than a detachable lead, and the AOC is the one to buy when a second listener sits beside you.",
+      "bestFor": "A home tracker who works from a chair and wants a detachable 2.4 metre lead.",
       "pros": [
-        "2.2 m cable reaches from a chair back to the audio interface",
-        "90 degree swivel cups allow single-sided monitoring while tracking",
-        "Comes with both 3.5mm and 6.35mm plugs, so any jack is covered",
-        "Foldable frame fits a laptop bag and weighs 0.75 lb on the head"
+        "Detachable 2.4 m 6.35 mm lead reaches an interface from a chair",
+        "Three cables in the box cover an interface, a laptop and a phone",
+        "Cups rotate 90 degrees and flip 180 for single-ear monitoring",
+        "About 230 g keeps it light enough for a long tracking session"
       ],
       "cons": [
-        "No frequency range, impedance or sensitivity is printed",
-        "Hi-res and studio grade labels say nothing about flatness",
-        "Cable is not stated as detachable, so the long lead can snag"
+        "No frequency range, impedance or sensitivity is printed at all",
+        "No brand in the product name, so there is no support channel to name",
+        "The high-resolution label says nothing about flatness or accuracy"
       ],
       "rank": 4,
-      "amazonUrl": "https://www.amazon.com/dp/B0FB3QKRXJ?tag=electroguides-amz-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41A6JyOV5qL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0H1C8F7VT?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41eKTKJNiLL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B09D3MFSGJ",
+      "asin": "B0H7X4TTDR",
       "badge": "Best for a shared session",
-      "name": "OneOdio A71 Hi-Res Wired Over-Ear Studio Headphones",
+      "name": "AOC Wired Headphones with 3.5mm and 6.35mm Jack",
       "specs": [
-        "Over ear, foldable",
-        "40 mm drivers",
-        "Coiled cord, 6.6 to 9.8 ft",
-        "Share audio port",
-        "3.5mm and 6.35mm plugs"
+        "Over ear, 50 mm neodymium drivers",
+        "Built-in share audio port",
+        "3.5mm and 6.35mm cables included",
+        "90 degree swiveling cups",
+        "260 g (9.1 oz)"
       ],
       "specList": [
         {
           "label": "Design",
-          "value": "Over ear, foldable"
+          "value": "Over ear, protein leather and memory foam"
         },
         {
           "label": "Driver",
-          "value": "40 mm"
-        },
-        {
-          "label": "Cord",
-          "value": "Coiled, 6.6 to 9.8 ft stretched"
+          "value": "50 mm neodymium"
         },
         {
           "label": "Sharing",
-          "value": "Built in share audio port"
+          "value": "Built in audio share port"
         },
         {
           "label": "Plugs",
-          "value": "3.5mm and 6.35mm"
+          "value": "3.5mm and 6.35mm, both cables included"
+        },
+        {
+          "label": "Monitoring",
+          "value": "90 degree swiveling cups"
         },
         {
           "label": "Weight",
-          "value": "0.83 lb"
+          "value": "260 g (9.1 oz)"
         }
       ],
-      "description": "The A71 is the pair for a producer with a second set of ears in the room, because the built-in share port lets a bandmate plug in without a splitter. A coiled cord that stretches from 6.6 to 9.8 feet gives you reach without a drag line across the floor, and the plugs cover 3.5 mm and 6.35 mm. At 0.83 pounds it is heavier than the A71D by about a tenth of a pound.\n\nA share port is a convenience and a risk, since a loose second plug can interrupt the first listener, and it adds a connector that can fail on a pair you cannot repair. The 40 mm drivers carry the same hi-res label as the A71D, which is a marketing term with no measurement behind it. No frequency range or impedance is printed, so the tuning is an unknown with a bass lean.\n\nThe cap shows in the weight and in the absence of any printed load, and a long coiled lead is a poor fit on a tight desk. A solo mixer who does not share should take the lighter A71D. A mixer who wants closed back and a stated tuning should take the ATH-M30x. For two people in a small room, it is the cheaper answer.",
+      "description": "The AOC is the pair for a producer with a second set of ears in the room, because the built-in share port lets a bandmate plug in without a splitter. Both a 3.5 mm and a 6.35 mm cable ship in the box, and the 90 degree swiveling cups allow single-ear monitoring. At 260 grams it is far lighter than the Turnstile and about 30 grams heavier than the USB C pair.\n\nA share port is a convenience and a risk, since a loose second plug can interrupt the first listener and it adds one more connector to a pair you cannot repair. AOC describes punchy bass, natural mids and passive noise isolation, none of it with a figure, and no frequency range, impedance or sensitivity is printed. Zero-latency co-listening is simply what a wire does and is not a feature that improves a mix.\n\nThe cable lengths are not stated, which matters for a pair that has to reach an interface and a bandmate at once. Nothing printed says either cable detaches at the cup, so assume a snag ends the pair. A solo mixer who does not share should take the lighter USB C pair, and a mixer who wants a printed range should take the Turnstile.",
       "bestFor": "A producer who mixes with a bandmate and needs a built-in share port.",
       "pros": [
-        "Built-in share port lets a bandmate listen without a splitter",
-        "Coiled cord stretches from 6.6 to 9.8 ft, which gives real reach",
-        "Comes with both 3.5mm and 6.35mm plugs, so any jack is covered",
-        "Foldable frame packs away flat between one session and the next"
+        "Built-in share port lets a bandmate listen in without any splitter",
+        "Both a 3.5 mm and a 6.35 mm cable ship in the box, so any jack works",
+        "90 degree swiveling cups allow single-ear monitoring while tracking",
+        "At 260 grams it stays wearable through a long tracking session"
       ],
       "cons": [
-        "At 0.83 lb it is heavy for a long mixing session on one head",
         "Share port is another connector that can fail on a pair you cannot fix",
-        "No frequency range or impedance is printed anywhere for this pair"
+        "No frequency range or impedance is printed anywhere for this pair",
+        "Cable lengths are not stated, so reach to an interface is a guess"
       ],
       "rank": 5,
-      "amazonUrl": "https://www.amazon.com/dp/B09D3MFSGJ?tag=electroguides-amz-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41MDNJ9NfKL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0H7X4TTDR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41rFBLPh5JL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
@@ -336,7 +336,7 @@
           "value": "Not printed"
         }
       ],
-      "description": "The New Bee is the lightest of the larger studio pairs, at about 210 grams, and for a session that runs past two hours that weight is the reason to consider it. The 50 mm drivers, the 90 degree swivelling cups and the dual plug design are all aimed at tracking, and the gold plated 3.5 mm and 6.35 mm plugs come on one lead. The over ear cups are described as giving passive noise reduction, which is a claim with no figure.\n\nThe maker pitches the pair for mixing and mastering with high fidelity, and nothing printed supports that. No frequency range, impedance or sensitivity is given, so the large driver is only a size. The dual plug design is convenient, but it is a fixed lead and not a detachable one, and a broken plug ends the pair.\n\nThe cap shows in the missing numbers and in the fixed lead. A mixer who wants a number to reason with should take the Turnstile, and one who wants a known brand should take the ATH-M30x. For a light pair on a long tracking day, it earns its place.",
+      "description": "The New Bee is the lightest of the larger studio pairs, at about 210 grams, and for a session that runs past two hours that weight is the reason to consider it. The 50 mm drivers, the 90 degree swivelling cups and the dual plug design are all aimed at tracking, and the gold plated 3.5 mm and 6.35 mm plugs come on one lead. The over ear cups are described as giving passive noise reduction, which is a claim with no figure.\n\nThe maker pitches the pair for mixing and mastering with high fidelity, and nothing printed supports that. No frequency range, impedance or sensitivity is given, so the large driver is only a size. The dual plug design is convenient, but it is a fixed lead and not a detachable one, and a broken plug ends the pair.\n\nThe cap shows in the missing numbers and in the fixed lead. A mixer who wants a number to reason with should take the Turnstile, and one who wants a known brand should take the Sony MDR-ZX110. For a light pair on a long tracking day, it earns its place.",
       "bestFor": "A long-session tracker who wants the lightest larger studio pair at the cap.",
       "pros": [
         "About 210 g stays comfortable well past the second hour",
@@ -360,11 +360,11 @@
   "buyingCriteria": [
     {
       "criterion": "A printed range with a window",
-      "explanation": "A frequency range is the least a mixer should expect, and a window around it, such as plus or minus three decibels, is what makes it a measurement. The Turnstile TAPH100 prints 18 Hz to 22 kHz and gives no window, so it is better than nothing and not yet proof of flatness. The ATH-M30x, TASCAM TH-02 and both OneOdio pairs print no range at all. The buyer's mistake is to read a wide range as a flat one. Prefer the pair that prints more, and then verify by ear against a track you know. A printed range is a starting point that costs nothing, and a missing one is a reason to be careful."
+      "explanation": "A frequency range is the least a mixer should expect, and a window around it, such as plus or minus three decibels, is what makes it a measurement. The Turnstile TAPH100 prints 18 Hz to 22 kHz and the Sony MDR-ZX110 prints 12 Hz to 22 kHz, and neither gives a window, so both are better than nothing and neither is proof of flatness. The TASCAM TH-02, the USB C pair, the AOC and the New Bee print no range at all. The buyer's mistake is to read a wide range as a flat one. Prefer the pair that prints more, and then verify by ear against a track you know. A printed range is a starting point that costs nothing, and a missing one is a reason to be careful."
     },
     {
       "criterion": "The bass lift at a low cap",
-      "explanation": "Most capped studio pairs are tuned with a bass lift, because a bigger low end sells in a shop and feels premium on a short audition. The TASCAM TH-02 says rich bass response and the OneOdio pair talks about deep bass, and both are telling you what they will do to a mix. A lifted low end makes you pull the bass out of your mix, and the result sounds thin on speakers. The fix is not to avoid a bass tuned pair but to know it and cross check. Use a reference track you know well, and play it on the Turnstile, the OneOdio A71D and a phone speaker in turn. The difference between the first two tells you which one lifts the bass."
+      "explanation": "Most capped studio pairs are tuned with a bass lift, because a bigger low end sells in a shop and feels premium on a short audition. The TASCAM TH-02 says rich bass response and the Sony MDR-ZX110 promises deep bass, and both are telling you what they will do to a mix. A lifted low end makes you pull the bass out of your mix, and the result sounds thin on speakers. The fix is not to avoid a bass tuned pair but to know it and cross check. Use a reference track you know well, and play it on the Turnstile, the Sony and a phone speaker in turn. The difference between the first two tells you which one lifts the bass."
     },
     {
       "criterion": "Impedance and what your source can drive",
@@ -372,29 +372,29 @@
     },
     {
       "criterion": "Closed back for tracking",
-      "explanation": "A mixer who tracks vocals needs a closed back, because an open back leaks into the microphone. The ATH-M30x, TASCAM TH-02, Turnstile and OneOdio pairs are closed or closed in practice, and the Turnstile says so in its text. Closed back costs you some stage width, which is the compromise the main guide describes. Put the pair on, start a take and listen for the click track on the microphone. If it leaks, move the pair."
+      "explanation": "A mixer who tracks vocals needs a closed back, because an open back leaks into the microphone. The Sony MDR-ZX110, TASCAM TH-02 and Turnstile all describe closed cups, and the AOC claims passive noise isolation without a figure. Closed back costs you some stage width, which is the compromise the main guide describes. Put the pair on, start a take and listen for the click track on the microphone. If it leaks, move the pair."
     },
     {
       "criterion": "Weight and the second hour",
-      "explanation": "Weight decides how long a pair is usable, and the lineup runs from about 210 grams on the New Bee to 1.2 pounds on the Turnstile. The ATH-M30x at 0.49 pounds is the sweet spot for a long evening. A heavy pair on a thin headband turns a mixing session into a pressure point by hour two. Choose by session length and not by the biggest driver number. A three hour evening on the New Bee feels different from the same evening on the 1.2 pound Turnstile, and nothing on the box says so."
+      "explanation": "Weight decides how long a pair is usable, and the lineup runs from about 0.3 pounds on the Sony to 1.2 pounds on the Turnstile. The USB C pair at about 230 grams and the AOC at 260 grams are the sweet spot for a long evening. A heavy pair on a thin headband turns a mixing session into a pressure point by hour two. Choose by session length and not by the biggest driver number. A three hour evening on the New Bee feels different from the same evening on the 1.2 pound Turnstile, and nothing on the box says so."
     },
     {
       "criterion": "Plug fit and the adapter",
-      "explanation": "A mixing pair meets a 6.35 mm interface jack daily. The ATH-M30x has a screw-on adapter and the TASCAM TH-02 a snap-on one, and the snap-on version can stay in the jack while the plug walks out. The OneOdio pairs and the New Bee include both plugs, which avoids the adapter entirely. A loose adapter is the quiet way to lose a channel on a take. Prefer a fit you can tighten, or two plugs."
+      "explanation": "A mixing pair meets a 6.35 mm interface jack daily. The TASCAM TH-02 uses a snap-on adapter that can stay in the jack while the plug walks out, and the Sony prints a 3.5 mm plug only, so an interface jack means buying one. The USB C pair ships a separate 2.4 metre 6.35 mm cable, and the AOC and the New Bee carry both plugs, which avoids the adapter entirely. A loose adapter is the quiet way to lose a channel on a take. Prefer a fit you can tighten, or two plugs."
     },
     {
       "criterion": "Cable length and snagging",
-      "explanation": "A long cable is a convenience and a snag. The OneOdio A71D has 2.2 metres, the A71 stretches from 6.6 to 9.8 feet and the others state no length. A coiled lead looks tidy and pulls on a desk. The cap means none of these cables are detachable, so a snag ends the pair. Wind the lead loosely and unplug before you stand. A coiled lead on the OneOdio A71 pulls a pair off a desk faster than a straight one does."
+      "explanation": "A long cable is a convenience and a snag. The USB C pair has a detachable 2.4 metre cable, the Sony has a 3.94 foot cord, and the AOC and the others state no length. On everything but the USB C pair nothing says the lead detaches, so a snag ends the pair. Wind the lead loosely and unplug before you stand. A cable you can replace is worth more on a cheap pair than another few grams off the headband."
     },
     {
       "criterion": "Sharing and the second listener",
-      "explanation": "A share port helps when a bandmate or a client sits beside you, and the OneOdio A71 includes one. It costs a connector on a pair you cannot repair, and a second plug can drop the first listener's channel. If you mix alone, skip it. If you share, test the port with both pairs before a session, because a port that works with one second pair may drop a channel with another."
+      "explanation": "A share port helps when a bandmate or a client sits beside you, and the AOC includes one. It costs a connector on a pair you cannot repair, and a second plug can drop the first listener's channel. If you mix alone, skip it. If you share, test the port with both pairs before a session, because a port that works with one second pair may drop a channel with another."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "Honesty before sparkle",
-      "description": "We ranked the lineup on how little each pair would mislead a mixer, not on how it sounds on a first listen. A printed range and a printed load counted, a bass lift counted against, and a marketing label such as hi-res or studio grade counted for nothing. The Turnstile and the ATH-M30x led because they say the most. Where a figure was missing we said so."
+      "description": "We ranked the lineup on how little each pair would mislead a mixer, not on how it sounds on a first listen. A printed range and a printed load counted, a bass lift counted against, and a marketing label such as hi-res or studio grade counted for nothing. The Turnstile and the Sony MDR-ZX110 led because they print a range. Where a figure was missing we said so."
     },
     {
       "title": "Tracking and mixing as separate jobs",
@@ -406,11 +406,11 @@
     },
     {
       "title": "Plug and lead as a failure point",
-      "description": "A fixed lead on a pair with a loose adapter fails first. We marked the ATH-M30x screw-on adapter above the TASCAM snap-on fit, and the OneOdio dual plug leads above both. The 2.2 metre A71D lead and the 9.8 foot A71 cord were weighed against snagging."
+      "description": "A fixed lead on a pair with a loose adapter fails first. We marked the TASCAM snap-on adapter down against the separate 6.35 mm cable on the USB C pair and the dual plugs on the AOC. The USB C pair's detachable 2.4 metre lead and the Sony's 3.94 foot cord were weighed against snagging."
     },
     {
       "title": "Who each pick fails",
-      "description": "Finally we asked who regrets each choice. The Turnstile suits no one with a thin neck, the TASCAM no mixer who needs a number, the OneOdio A71 no solo mixer in a tight room, and the New Bee no one who needs a printed figure."
+      "description": "Finally we asked who regrets each choice. The Turnstile suits no one with a thin neck, the TASCAM no mixer who needs a number, the AOC no solo mixer in a tight room, and the New Bee no one who needs a printed figure."
     }
   ],
   "howToChoose": [
@@ -426,8 +426,8 @@
         "rows": [
           [
             "Tracking vocals",
-            "Closed cups and a quiet lead",
-            "Audio-Technica ATH-M30x"
+            "Closed cups that seal in sound",
+            "Sony MDR-ZX110"
           ],
           [
             "Rough balance on a laptop",
@@ -442,7 +442,7 @@
           [
             "A shared session",
             "A built-in share port",
-            "OneOdio A71"
+            "AOC Wired Headphones"
           ]
         ]
       },
@@ -466,7 +466,7 @@
           [
             "One channel drops mid take",
             "A loose adapter walks out of the jack",
-            "Audio-Technica ATH-M30x"
+            "USB C Over Ear Studio Headphones"
           ],
           [
             "My head hurts after two hours",
@@ -476,7 +476,7 @@
           [
             "I cannot reach the interface",
             "The lead is short",
-            "OneOdio A71D"
+            "USB C Over Ear Studio Headphones"
           ]
         ]
       },
@@ -496,7 +496,7 @@
         },
         {
           "label": "Label only",
-          "text": "The OneOdio A71D carries a hi-res label that measures nothing."
+          "text": "The USB C Over Ear Studio Headphones carry a high-resolution label that measures nothing."
         },
         {
           "label": "Tuning note",
@@ -515,19 +515,19 @@
         ],
         "rows": [
           [
-            "Screw-on adapter",
-            "Stays in the interface jack",
-            "Audio-Technica ATH-M30x"
+            "Separate 6.35 mm cable",
+            "No adapter to lose and a 2.4 m reach",
+            "USB C Over Ear Studio Headphones"
           ],
           [
-            "Both plugs on a lead",
-            "No adapter to lose",
-            "OneOdio A71D"
+            "3.5 mm plug only",
+            "Needs an adapter for an interface",
+            "Sony MDR-ZX110"
           ],
           [
-            "Coiled, 6.6 to 9.8 ft",
-            "Reach with a drag risk",
-            "OneOdio A71"
+            "Both cables and a share port",
+            "Reach for two listeners",
+            "AOC Wired Headphones"
           ],
           [
             "Snap-on adapter",
@@ -536,7 +536,7 @@
           ]
         ]
       },
-      "note": "None of these leads is detachable, so wind each loosely."
+      "note": "Only the USB C pair's leads come off, so wind each of the others loosely."
     },
     {
       "subheading": "What you give up at this cap",
@@ -544,7 +544,7 @@
       "cards": [
         {
           "label": "A flat reference",
-          "text": "No pair claims one, and the Audio-Technica ATH-M30x only says tuned for mid-range detail."
+          "text": "No pair claims one, and the Sony MDR-ZX110 only promises deep bass and a rich midrange."
         },
         {
           "label": "A tolerance window",
@@ -552,11 +552,11 @@
         },
         {
           "label": "A detachable lead",
-          "text": "The New Bee Studio Headphones has a fixed lead, so a broken plug ends the pair."
+          "text": "Only the USB C Over Ear Studio Headphones has a detachable lead, and the New Bee Studio Headphones has a fixed one, so a broken plug ends that pair."
         },
         {
           "label": "A printed load",
-          "text": "The OneOdio A71 and A71D print no ohm figure at all."
+          "text": "The Sony MDR-ZX110 and the AOC Wired Headphones print no ohm figure at all."
         }
       ]
     }
@@ -573,9 +573,9 @@
       "watchFor": "A load quoted alone, when sensitivity decides how loud it plays."
     },
     {
-      "spec": "Hi-res",
-      "meaning": "The OneOdio A71 and A71D carry the label. It describes a logo programme and not a measurement of flatness.",
-      "watchFor": "Hi-res used as a proxy for studio accuracy."
+      "spec": "High-resolution label",
+      "meaning": "The USB C pair carries the label. It describes marketing and not a measurement of flatness.",
+      "watchFor": "A high-resolution label used as a proxy for studio accuracy."
     },
     {
       "spec": "50 mm drivers",
@@ -584,12 +584,12 @@
     },
     {
       "spec": "Single-sided monitoring",
-      "meaning": "The OneOdio and New Bee 90 degree cups let you keep one ear free. It helps tracking and is not a mix feature.",
+      "meaning": "The AOC, USB C and New Bee cups swivel or rotate to leave one ear free. It helps tracking and is not a mix feature.",
       "watchFor": "Swivel cups that loosen with age."
     },
     {
-      "spec": "Screw-on adapter",
-      "meaning": "The ATH-M30x includes a threaded adapter that stays in a 6.35 mm jack. It is more secure than a snap-on fit.",
+      "spec": "Separate 6.35 mm cable",
+      "meaning": "The USB C pair ships a 2.4 m cable ending in a 6.35 mm plug beside a 1.5 m 3.5 mm cable. There is no adapter to lose.",
       "watchFor": "A snap-on adapter described as a secure fit."
     },
     {
@@ -607,7 +607,7 @@
     {
       "task": "Wind the lead loosely",
       "interval": "After each session",
-      "why": "The OneOdio A71D 2.2 metre lead and the A71 coiled cord kink when wrapped tight round the cups."
+      "why": "The USB C 2.4 metre cable and the Sony 3.94 foot cord kink when wrapped tight round the cups."
     },
     {
       "task": "Wipe the ear pads",
@@ -622,17 +622,17 @@
     {
       "task": "Test the share port",
       "interval": "Before a shared session",
-      "why": "The OneOdio A71 share port can drop the first listener's channel when a second plug is loose, so test both pairs."
+      "why": "The AOC share port can drop the first listener's channel when a second plug is loose, so test both pairs."
     }
   ],
   "faq": [
     {
       "q": "Can I mix on a pair at this cap?",
-      "a": "You can balance a rough mix, but you cannot trust it for a final. No pair here claims a flat response, and most lift the bass, so your low end will come out thin elsewhere. Check every mix on a phone speaker and on a second pair. Treat the headphones as a tracking tool first, and use the Audio-Technica ATH-M30x or the Turnstile TAPH100 for it. The point of a capped pair is to hear a take clearly, not to sign off a master."
+      "a": "You can balance a rough mix, but you cannot trust it for a final. No pair here claims a flat response, and most lift the bass, so your low end will come out thin elsewhere. Check every mix on a phone speaker and on a second pair. Treat the headphones as a tracking tool first, and use the Sony MDR-ZX110 or the Turnstile TAPH100 for it. The point of a capped pair is to hear a take clearly, not to sign off a master."
     },
     {
       "q": "Is a bigger driver better for mixing?",
-      "a": "No. The New Bee and the Turnstile have 50 mm drivers and the ATH-M30x has 40 mm, and none of those sizes tells you how flat the response is. A larger driver can push more bass and does not make a pair more accurate. Judge by the printed range and the tuning note, and remember that only the Turnstile TAPH100 prints a range at all. A 50 mm driver on a pair with no printed range is a size and nothing more."
+      "a": "No. The New Bee, the Turnstile, the USB C pair and the AOC have 50 mm drivers and the Sony MDR-ZX110 has 1.38 inch ones, and none of those sizes tells you how flat the response is. A larger driver can push more bass and does not make a pair more accurate. Judge by the printed range and the tuning note, and remember that only the Turnstile TAPH100 and the Sony print a range at all. A 50 mm driver on a pair with no printed range is a size and nothing more."
     },
     {
       "q": "Do I need an amplifier?",
@@ -640,11 +640,11 @@
     },
     {
       "q": "Should I buy closed back or open back for mixing?",
-      "a": "At this cap, closed back. An open back at this price does not exist in this lineup, and a closed back is the only type that works for tracking without leaking into a microphone. The main mixing guide explains why open back helps a final check. For now, buy closed and cross check. A closed pair such as the ATH-M30x or the TASCAM TH-02 will not leak into a live microphone, and that matters more than stage width at this cap."
+      "a": "At this cap, closed back. An open back at this price does not exist in this lineup, and a closed back is the only type that works for tracking without leaking into a microphone. The main mixing guide explains why open back helps a final check. For now, buy closed and cross check. A closed pair such as the Sony MDR-ZX110 or the TASCAM TH-02 will not leak into a live microphone, and that matters more than stage width at this cap."
     },
     {
-      "q": "What does the hi-res label mean?",
-      "a": "On the OneOdio pairs it is a logo programme label and not a measurement. It does not tell you the response is flat or that the pair resolves more detail. Ignore it when you rank pairs. Read the printed range and load instead. The Turnstile TAPH100 is the only pair here that gives you both, and even that range has no tolerance window."
+      "q": "What does the high-resolution label mean?",
+      "a": "On the USB C pair it is a marketing label and not a measurement. It does not tell you the response is flat or that the pair resolves more detail. Ignore it when you rank pairs. Read the printed range and load instead. The Turnstile TAPH100 is the only pair here that gives you both, and even that range has no tolerance window."
     },
     {
       "q": "How do I stop my mixes sounding thin?",
@@ -652,7 +652,7 @@
     },
     {
       "q": "Is a cable that cannot detach a problem?",
-      "a": "It is the first failure on a daily plug in. None of these pairs has a detachable lead, so a snag or a broken plug ends the pair. Unplug before you stand, and keep slack between the jack and the desk edge. A coiled lead on the OneOdio A71 pulls a pair off a desk faster than a straight one does. The step up to a detachable pair is the next cap, and the next guide in this family covers it. Until then, treat the lead as the consumable part of a pair such as the New Bee."
+      "a": "It is the first failure on a daily plug in. Only the USB C pair has a detachable lead, so on the others a snag or a broken plug ends the pair. Unplug before you stand, and keep slack between the jack and the desk edge. The step up to a detachable pair on every model is the next cap, and the next guide in this family covers it. Until then, treat the lead as the consumable part of a pair such as the New Bee."
     }
   ],
   "relatedGuides": [

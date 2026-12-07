@@ -15,9 +15,9 @@
   "expertTake": "Name your source before you name a pair. A laptop, a phone or a basic interface drives a 48 ohm or a 40 ohm class pair without help, and a 250 ohm pair wants a headphone amp or a real interface. Then choose open or closed by the room: open for quiet critical listening alone, closed for tracking or a shared space. Buy replaceable parts when you can, because pads and cables wear out long before drivers do.",
   "products": [
     {
-      "asin": "B0F4DBP55P",
+      "asin": "B0HH93RL5J",
       "badge": "Best easy to drive reference",
-      "name": "beyerdynamic DT 990 Pro X 48 Ohm Open-Back Studio Headphones",
+      "name": "beyerdynamic DT 990 Pro X LB 48 Ohm Open-Back Studio Headphones",
       "specs": [
         "Open back, over ear",
         "48 ohm drive",
@@ -40,7 +40,7 @@
         },
         {
           "label": "Cable",
-          "value": "Detachable 3 m mini-XLR with 1/4 in adapter"
+          "value": "Detachable 3 m mini-XLR to 3.5mm, 1/4 in adapter"
         },
         {
           "label": "Drive note",
@@ -65,8 +65,8 @@
         "At 0.64 lb it presses on the head through a long session"
       ],
       "rank": 1,
-      "amazonUrl": "https://www.amazon.com/dp/B0F4DBP55P?tag=electroguides-amz-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41ZCrfMk+jL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0HH93RL5J?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41FoGfOaANL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"

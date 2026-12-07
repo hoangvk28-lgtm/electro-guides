@@ -1,0 +1,686 @@
+{
+  "guideSlug": "best-nvme-ssd-for-steam-deck",
+  "mainKeyword": "nvme ssd for steam deck",
+  "guideTitle": "Best NVMe SSD for Steam Deck (2026)",
+  "metaTitle": "Best NVMe SSD for Steam Deck",
+  "metaDescription": "Six M.2 2230 NVMe SSDs for the Steam Deck and ROG Ally, because a standard 2280 drive will not fit, ranked by power, cooling, endurance and capacity.",
+  "introParagraphs": [
+    "The Steam Deck and the ROG Ally take an M.2 2230 drive, not the 2280 length that almost every NVMe SSD uses. A 2280 drive does not fit, however good it is, and most buying pages bury that fact under a speed table. The 2230 market is small, which is why this guide ranks six drives and says plainly that the field is thin.",
+    "A handheld changes what to read on a listing. Battery life matters more than a sequential figure, because a drive that draws less power gives more play time. Heat matters because the chassis is small and sealed, and thickness matters because the drive sits under a shield with very little room. Capacity is the other half, since a handheld has a single slot and a full game library fills 512GB quickly.",
+    "The ranking here weighs size and fit first, then power and cooling claims, endurance and the figures a maker will actually stand behind. Performance Scores are editorial. They combine what the makers print with how a handheld uses a drive, and none of them is a lab result."
+  ],
+  "expertTake": "Buy the form factor first and the speed last. Confirm the drive is true M.2 2230, then pick on power draw, a stated cooling layer and capacity. A handheld reads a game library far more than it writes one, so a 5,000 MB/s Gen 4 drive is plenty and a 7,100 MB/s one is a bonus. I would choose a drive that states low power and a Micron or named NAND over one that only states a big read number, and I would measure the shield clearance before ordering anything with a heatsink.",
+  "products": [
+    {
+      "asin": "B0D61SDZD2",
+      "badge": "Best stated low power at 2TB",
+      "name": "Crucial P310 2TB M.2 2230 SSD, PCIe Gen4 NVMe, 7,100 MB/s",
+      "specs": [
+        "M.2 2230, PCIe Gen4, 2TB",
+        "7,100 MB/s read, 6,000 write",
+        "Low power draw for handhelds",
+        "Micron G8 NAND, thermal control"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4 NVMe"
+        },
+        {
+          "label": "Capacity",
+          "value": "2TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 7,100 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 6,000 MB/s"
+        },
+        {
+          "label": "NAND",
+          "value": "Micron G8"
+        },
+        {
+          "label": "Power",
+          "value": "Low power draw, no figure printed"
+        }
+      ],
+      "description": "The 2TB P310 is the 2230 drive I would put in a Steam Deck first, because it combines the largest capacity here with a stated low power design for handheld battery life. Crucial lists the Steam Deck, the ROG Ally, the MSI Claw, the Microsoft Surface and select Dell laptops as compatible, so the fit claim is specific rather than generic. It states 7,100 MB/s read and 6,000 MB/s write at 2TB, built on Micron G8 NAND with thermal control.\n\nThe speed is far more than a handheld can use, since a handheld's CPU and games rarely expose that gap, and I would not pay for the headline. What matters is the low power draw, which Crucial states without a wattage, and the 2TB capacity, which spares you from carrying a microSD card. A game library of 2TB is the size at which a handheld stops being a constant exercise in deleting installs.\n\nIt prints no TBW figure, no warranty term and no cache detail, so durability cannot be compared with the Fikwot's 320TBW. It does not suit a buyer on a tight budget, since 2TB is the pricey end of the 2230 market, and a 1TB sibling would serve a lighter library. For a Deck that stays in service for years, it is the natural choice.",
+      "bestFor": "A Steam Deck owner who wants the most capacity and low stated power.",
+      "pros": [
+        "Stated low power draw suits a handheld's battery, no wattage printed",
+        "2TB in true M.2 2230 spares the owner a microSD card or a dock",
+        "Names Steam Deck, ROG Ally and MSI Claw as compatible devices",
+        "Micron G8 NAND is named, a better signal than generic 3D NAND"
+      ],
+      "cons": [
+        "No TBW figure, warranty term or cache detail is printed",
+        "7,100 MB/s read is more than the handheld's slot can use",
+        "2TB capacity is the costly end of the 2230 range, where choice is thin"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0D61SDZD2?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41TlO01590L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D16ZQC3P",
+      "badge": "Best stated HMB and graphene spreader at 1TB",
+      "name": "Acer MA200 M.2 2230 SSD NVMe 1TB, PCIe Gen 4, 5200 MB/s",
+      "specs": [
+        "M.2 2230, PCIe Gen4 x4, 1TB",
+        "5,200 MB/s read, 4,700 write",
+        "HMB plus SLC cache",
+        "Low-power controller, graphene spreader"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, 22.0 x 30.0 mm"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4 x4, NVMe 1.4"
+        },
+        {
+          "label": "Capacity",
+          "value": "512GB and 1TB lines"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 5,200 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 4,700 MB/s"
+        },
+        {
+          "label": "Cache",
+          "value": "HMB plus SLC cache"
+        },
+        {
+          "label": "Cooling",
+          "value": "Graphene heat spreader"
+        }
+      ],
+      "description": "The MA200 is the 2230 drive that explains itself best. Acer names the 22.0 by 30.0 millimetre size, PCIe Gen4 x4 on NVMe 1.4, a low-power controller and HMB with an SLC cache, which together say how the drive behaves when the cache fills. Read speed is 5,200 MB/s and write is 4,700 MB/s on the 1TB drive, a strong write figure for the size.\n\nThe graphene heat spreader is thin, and it is the right shape for a handheld because it adds no height under the Deck's shield. HMB borrows the host's memory for the address map, so it works only where the device supports it, and Acer does not say whether the Steam Deck does. The cache design is useful to know, though no post-cache figure is printed for it.\n\nCapacity comes in 512GB and 1TB, so there is no 2TB option, and a collector with a large library will outgrow it. No TBW or warranty term appears in the feature text, which is a gap against the Fikwot. It is the wrong pick for someone who needs 2TB, and the right one for a Deck owner who values a stated cache design and a bigger write figure than the other 5,000 MB/s class drives.",
+      "bestFor": "A Steam Deck or ROG Ally owner who wants stated cache design at 1TB.",
+      "pros": [
+        "Names HMB plus SLC cache, so the cache design is explained",
+        "4,700 MB/s write is the second highest write at 1TB in this guide",
+        "Graphene spreader adds no height under the handheld's shield",
+        "States the 22.0 by 30.0 mm size and a low-power controller"
+      ],
+      "cons": [
+        "Tops out at 1TB, so a large game library will outgrow it",
+        "No TBW figure or warranty term appears in the feature text",
+        "HMB depends on host support, which the text does not confirm"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0D16ZQC3P?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31kCswFi4KL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BVLNGPYB",
+      "badge": "Best 2TB drive with a stated SLC cache",
+      "name": "TEAMGROUP MP44S SSD 2TB SLC Cache Gen 4x4 M.2 2230 PCIe 4.0 NVMe",
+      "specs": [
+        "M.2 2230, PCIe Gen 4x4, 2TB",
+        "5,000 MB/s read, 3,500 write",
+        "SLC cache stated",
+        "Graphene label, Gen3 compatible"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230, 22x30mm"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen 4x4, Gen3 compatible"
+        },
+        {
+          "label": "Capacity",
+          "value": "2TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 5,000 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 3,500 MB/s"
+        },
+        {
+          "label": "Cache",
+          "value": "SLC cache"
+        },
+        {
+          "label": "Cooling",
+          "value": "Graphene heat label"
+        }
+      ],
+      "description": "The MP44S is the 2TB alternative to the Crucial, and it states a 22 by 30 millimetre size, an SLC cache and a graphene label for heat. It lists 5,000 MB/s read and 3,500 MB/s write at 2TB, and it is described as a top choice for a Steam Deck capacity upgrade on lightweight devices. TEAMGROUP also says the Gen 4 drive stays compatible with a Gen 3 interface.\n\nThat last point matters for a handheld that may not run a full Gen 4 link, since the drive then works at the slower speed instead of failing. A 3,500 MB/s write at 2TB is lower than the Crucial's 6,000, and for a library that is installed once and read repeatedly the gap is not felt. Heat is handled by a thin graphene label, which suits the sealed chassis.\n\nIt prints no TBW figure, no warranty term, no NAND type and no power draw, so it is hard to defend against the Fikwot's stated 320TBW and the Crucial's low power claim. It does not suit a buyer who wants a documented endurance or a battery argument, and it does not suit a heavy writer, because the cache detail is only a name. For a plain, large drive that costs less than the 2TB Crucial, it is a fair pick.",
+      "bestFor": "A Steam Deck library that needs 2TB and a stated SLC cache.",
+      "pros": [
+        "2TB capacity in true M.2 2230 is stated and a rare size",
+        "Names an SLC cache, which explains how bursts are handled",
+        "Gen 3 compatibility is stated, useful for a slower handheld link",
+        "Graphene label adds heat spreading without adding thickness"
+      ],
+      "cons": [
+        "3,500 MB/s write is lower than the Crucial P310 at the same size",
+        "No TBW figure, NAND type, warranty or power draw is printed",
+        "No DRAM or HMB statement, so mapping behaviour is unknown"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0BVLNGPYB?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41zM9cHcu7L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C5YS3QY4",
+      "badge": "Best single-sided QLC drive with cloning software",
+      "name": "SABRENT Rocket Q4 2230 NVMe SSD 2TB, PCIe Gen4, DRAM-less QLC",
+      "specs": [
+        "M.2 2230, PCIe Gen4, 2TB",
+        "5GB/s read, 800K IOPS",
+        "DRAM-less QLC, HMB, single-sided",
+        "Acronis cloning download"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "True M.2 2230, single-sided"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4, Phison E21T"
+        },
+        {
+          "label": "Capacity",
+          "value": "2TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 5 GB/s"
+        },
+        {
+          "label": "Random",
+          "value": "Up to 800K IOPS"
+        },
+        {
+          "label": "NAND",
+          "value": "QLC, DRAM-less with HMB"
+        },
+        {
+          "label": "Software",
+          "value": "Acronis cloning download"
+        }
+      ],
+      "description": "The Rocket Q4 is the one 2230 drive here that states it is single-sided, and for a handheld with a shield over the slot that is the detail that decides fit. SABRENT also names the Phison E21T controller, a DRAM-less design with HMB, and QLC flash, so it is clear about what you are buying. It states up to 5GB/s read and 800K IOPS at 2TB.\n\nQLC and a DRAM-less layout are both honest compromises. QLC falls to a lower write rate than TLC once the cache fills, and HMB depends on the handheld and its operating system to lend memory, so the drive is the weakest of the six for heavy writing. A Steam Deck that mostly reads a game library does not care much, and the draw is low power and a cool chassis, which the maker mentions.\n\nSABRENT says the ROG Ally needs an adapter, which is an unusual statement and one to check against the Ally you own, because the Ally is normally a 2230 machine. Nothing about write speed, TBW or a warranty term appears in its text. It is the wrong pick for a buyer who installs and deletes games daily and wants write endurance, and an acceptable one for a Deck that holds a big, mostly static library.",
+      "bestFor": "A Steam Deck with a mostly static library that needs 2TB and a clean fit.",
+      "pros": [
+        "States a true single-sided M.2 2230 build, the detail that decides fit",
+        "Names the Phison E21T controller, QLC and HMB plainly in the text",
+        "800K IOPS random is a stated figure that few 2230 drives print",
+        "Acronis cloning software is offered for moving an existing install"
+      ],
+      "cons": [
+        "QLC and DRAM-less design mean the weakest sustained writes here",
+        "Says the ROG Ally needs an adapter, which should be verified",
+        "No write speed, TBW figure or warranty term is printed at all"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0C5YS3QY4?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41QldUwQDlL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DBPTR3G3",
+      "badge": "Best stated TBW and warranty in 2230",
+      "name": "Fikwot FX953 M.2 2230 SSD 1TB NVMe for Steam Deck, PCIe Gen 4x4",
+      "specs": [
+        "M.2 2230, PCIe Gen 4x4, 1TB",
+        "5,000 MB/s read, 3,100 write",
+        "320 TBW, 5-year limited warranty",
+        "Graphite heat sticker"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen 4x4"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 5,000 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 3,100 MB/s"
+        },
+        {
+          "label": "Endurance",
+          "value": "320 TBW"
+        },
+        {
+          "label": "Warranty",
+          "value": "Limited, up to 5 years"
+        }
+      ],
+      "description": "The FX953 is the only 2230 drive here that prints an endurance figure, 320 TBW at 1TB, together with a limited warranty of up to five years. For a handheld that you intend to keep and refill, that is the figure that lets you plan, and it is why this drive ranks fifth despite a modest speed. It states 5,000 MB/s read and 3,100 MB/s write, and it lists the Steam Deck, the ROG Ally and the Surface Pro as compatible.\n\nHeat is handled by a graphite sticker described as an ultra-thin heat sink, which keeps the height low. The wording of the warranty is the one to read carefully, since it says up to five years or 320TBW, meaning whichever comes first, and the 320TBW is the number that runs out first for a heavy writer. A 3,100 MB/s write is the lowest in the Gen 4 group here.\n\nNo NAND type, cache detail or power figure is printed, so I cannot say how it behaves after its cache fills or how it affects battery life. It is the wrong drive for a buyer who wants the biggest capacity, since it stops at 1TB in this listing, and a good one for someone who wants a printed endurance and warranty number. I would choose it over the Acer when durability matters more than cache detail.",
+      "bestFor": "A Steam Deck buyer who wants a printed TBW and warranty term.",
+      "pros": [
+        "States 320 TBW, the only endurance figure among the 2230 picks",
+        "Limited warranty of up to five years is printed with the TBW cap",
+        "Graphite sticker is ultra-thin, so height stays low under the shield",
+        "Lists Steam Deck, ROG Ally and Surface Pro as compatible"
+      ],
+      "cons": [
+        "3,100 MB/s write is the lowest write speed in the Gen 4 group",
+        "No NAND type, cache detail or power draw is stated for it",
+        "Warranty ends at 320TBW or five years, whichever comes first"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0DBPTR3G3?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/412b-NRtF5L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FH4QHSVR",
+      "badge": "Best stated random IOPS and heatsink at 1TB",
+      "name": "OSCOO ON1000T 1TB M.2 2230 NVMe Gen4x4 SSD, Graphene Heatsink",
+      "specs": [
+        "M.2 2230, PCIe Gen4x4, 1TB",
+        "5,200 MB/s read, 4,800 write",
+        "Up to 300K IOPS",
+        "Graphene heatsink, AES-256"
+      ],
+      "specList": [
+        {
+          "label": "Form factor",
+          "value": "M.2 2230"
+        },
+        {
+          "label": "Interface",
+          "value": "PCIe Gen4x4 NVMe"
+        },
+        {
+          "label": "Capacity",
+          "value": "1TB"
+        },
+        {
+          "label": "Sequential read",
+          "value": "Up to 5,200 MB/s"
+        },
+        {
+          "label": "Sequential write",
+          "value": "Up to 4,800 MB/s"
+        },
+        {
+          "label": "Random",
+          "value": "Up to 300K IOPS"
+        },
+        {
+          "label": "Cooling",
+          "value": "Graphene heatsink"
+        }
+      ],
+      "description": "The ON1000T pairs a 5,200 MB/s read and a 4,800 MB/s write with up to 300K IOPS, and it lists LDPC ECC, AES-256, TRIM, S.M.A.R.T. and global wear leveling. That is the longest feature list in the 2230 group, and the write speed is the highest at 1TB here, just ahead of the Acer. It states a graphene heatsink in the title and graphene thermal solution, which is the part to verify before you buy.\n\nOn a handheld the shield over the drive leaves almost no room, so a heatsink of any real thickness can stop the cover closing. The text gives no height for the graphene layer and does not say whether it is a thin film or a block, so I would treat it as a film at best and check the dimensions on the page before ordering. It also runs on Windows, macOS and Linux, which is a plus for SteamOS users.\n\nNo TBW, no warranty term, no NAND type and no cache detail are printed, which weakens the case against the Fikwot. It is the wrong drive for a buyer who wants to be sure of the fit without measuring, and for anyone who wants a documented endurance figure. It suits a Deck owner who values a long feature list and a high write speed at 1TB and is willing to confirm the thickness.",
+      "bestFor": "A 1TB handheld upgrade where write speed and a feature list matter.",
+      "pros": [
+        "4,800 MB/s write at 1TB is among the highest in the 2230 group",
+        "States up to 300K IOPS, a random figure few 2230 drives give",
+        "Lists LDPC ECC, AES-256, TRIM, S.M.A.R.T. and wear leveling",
+        "Runs on Windows, macOS and Linux, which includes SteamOS"
+      ],
+      "cons": [
+        "Heatsink height is not printed, and the shield leaves little room",
+        "No TBW, warranty term or NAND type is stated for the drive",
+        "No cache or HMB detail is given for sustained large writes"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0FH4QHSVR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/611R66mmozL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "M.2 2230, not 2280",
+      "explanation": "The Steam Deck and ROG Ally take M.2 2230, 22 by 30 millimetres, and a 2280 drive does not fit. Every pick here is 2230, and the Acer MA200 prints the exact 22.0 by 30.0 mm size. Search results for a Steam Deck are full of 2280 drives with a Steam Deck label, so confirm the length in the title before you add anything to a cart. A drive that fits only with an adapter, as SABRENT says of the ROG Ally, is a different purchase from one that fits as is. If the product name says 2280 anywhere, it is the wrong drive."
+    },
+    {
+      "criterion": "Power draw and battery life",
+      "explanation": "A handheld runs on a battery, so a drive that draws less power gives more play time. The Crucial P310 states a design engineered for low power draw to extend battery life on handhelds, the Acer MA200 states a low-power controller and the SABRENT Rocket Q4 states low power through HMB. None prints a wattage. A drive that states nothing about power, like the TEAMGROUP MP44S, leaves you guessing. The effect on a Deck is small but real across a long trip, which is why I rank a stated low power design above a faster read figure."
+    },
+    {
+      "criterion": "Thickness and the shield",
+      "explanation": "The Steam Deck's drive sits under a metal shield with almost no clearance, and a heatsink of any thickness can stop it closing. The SABRENT Rocket Q4 states single-sided, which is the detail that decides fit, and the Acer MA200, the TEAMGROUP MP44S and the Fikwot FX953 use thin graphene or graphite labels. The OSCOO ON1000T lists a graphene heatsink with no height. Read the dimensions on the page before ordering any 2230 drive that mentions a heatsink. A single-sided drive with a label is the safest shape."
+    },
+    {
+      "criterion": "Capacity for a single slot",
+      "explanation": "A handheld has one slot, and a game library grows fast. The Crucial P310 and the TEAMGROUP MP44S and SABRENT Rocket Q4 offer 2TB in true 2230, while the Acer MA200, the Fikwot FX953 and the OSCOO ON1000T stop at 1TB. 2230 is a thin market and 2TB models are scarce, which is why this guide has only three. If your library is over 700GB, buy 2TB, because moving games on and off a 1TB drive in a handheld is a chore you will do weekly. The Crucial P310 is the one to buy first at that size, and the TEAMGROUP MP44S is the alternative."
+    },
+    {
+      "criterion": "Write behaviour on a handheld",
+      "explanation": "A Steam Deck reads a library far more than it writes one, so the sustained write figure matters less here than on a desktop. The Acer MA200 states HMB plus an SLC cache, the TEAMGROUP MP44S an SLC cache, and the SABRENT Rocket Q4 QLC and DRAM-less HMB. A QLC drive writes slowest once its cache fills, so it is the weakest at installing a large game. None of the six prints a post-cache figure. For a Deck that reinstalls often, choose the Acer at 4,700 MB/s write or the Crucial at 6,000, and leave the QLC SABRENT for a static library."
+    },
+    {
+      "criterion": "Endurance and warranty",
+      "explanation": "The Fikwot FX953 is the only pick that states endurance, 320 TBW, with a limited warranty of up to five years. The Crucial P310, Acer MA200, TEAMGROUP MP44S, SABRENT Rocket Q4 and OSCOO ON1000T print neither. A handheld is rarely written to as hard as a desktop, so the missing figures are less worrying than the same gap on a Gen 5 drive. A warranty is a hardware promise and does not cover SteamOS or a software issue, so do not read one for the other."
+    },
+    {
+      "criterion": "Gen 4 speed the handheld cannot use",
+      "explanation": "Gen 4 figures look impressive, 7,100 MB/s on the Crucial P310 against 5,000 on the TEAMGROUP MP44S, but a handheld's slot and CPU limit what a game gets from them. TEAMGROUP states Gen 3 compatibility for exactly this case. The real benefit is that a Gen 4 drive is more efficient for the same work and has headroom. Do not choose a 2230 drive on a read figure above 5,000 MB/s, because the handheld will not show you the difference. The OSCOO ON1000T at 5,200 MB/s read and the Acer MA200 at the same figure are already past that line."
+    },
+    {
+      "criterion": "Compatible device lists",
+      "explanation": "Several makers list the devices a drive works with: the Crucial P310 names the Steam Deck, ROG Ally, MSI Claw and select Dell laptops, the Fikwot FX953 names the Steam Deck, ROG Ally and Surface Pro. That is a maker's claim about fit and not an approval from Valve or ASUS. If your device is not on the list, check the form factor and the key type yourself. A drive with a precise device list is a safer buy than a generic one."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Form factor first",
+      "description": "We began with the length and removed every 2280 drive, including the Samsung PM991a whose title says 2230 and whose bullet says 2280, and the Micron 2400 whose text gives a 22 by 42 mm size. A drive whose own text contradicts its length was not trusted. The Acer MA200 and the SABRENT Rocket Q4 gave the clearest size statements."
+    },
+    {
+      "title": "Power and heat claims",
+      "description": "We read each power and cooling claim. The Crucial P310 and the Acer MA200 state low power, the TEAMGROUP MP44S, the Acer and the Fikwot use thin labels and the OSCOO lists a heatsink with no height. A thin label ranked above a heatsink of unknown height, because a drive that will not close the shield is useless at any speed. The Acer MA200 and the Fikwot FX953 gained most from that rule."
+    },
+    {
+      "title": "Capacity and endurance",
+      "description": "We compared the sizes and the one endurance figure. Three drives reach 2TB, the Fikwot states 320 TBW and the other five state none. Missing figures were scored as gaps, not as zero. The Crucial P310 at 2TB and the TEAMGROUP MP44S at 2TB both lost points for printing no TBW against the Fikwot's 320."
+    },
+    {
+      "title": "Cache and NAND",
+      "description": "We checked for HMB, SLC cache and NAND type. The SABRENT is DRAM-less QLC, the Crucial names Micron G8 and the Acer names HMB plus SLC. The Performance Score is an editorial score that weighs fit first and is not a lab result."
+    },
+    {
+      "title": "Who each pick turns away",
+      "description": "Each pick refuses someone: the SABRENT's QLC turns away a heavy installer, the Fikwot's 1TB ceiling turns away a big library and the OSCOO's unmeasured heatsink turns away an owner who will not check clearances."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Match the drive to the handheld",
+      "intro": "All six are true 2230, so decide on capacity and power.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What to look for",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Big library, 2TB",
+            "Largest capacity",
+            "Crucial P310 2TB M.2 2230 SSD"
+          ],
+          [
+            "1TB, cache detail",
+            "HMB plus SLC",
+            "Acer MA200 M.2 2230 SSD NVMe 1TB"
+          ],
+          [
+            "Static library, tight fit",
+            "Single-sided",
+            "SABRENT Rocket Q4 2230 NVMe SSD 2TB"
+          ],
+          [
+            "Keep it for years",
+            "Printed TBW",
+            "Fikwot FX953 M.2 2230 SSD 1TB NVMe"
+          ]
+        ]
+      },
+      "note": "A drive whose title says 2280 anywhere will not fit a Steam Deck or a ROG Ally."
+    },
+    {
+      "subheading": "Heat and thickness",
+      "intro": "What each maker states under the shield.",
+      "cards": [
+        {
+          "label": "Single-sided",
+          "text": "SABRENT Rocket Q4 states a single-sided 2230 build."
+        },
+        {
+          "label": "Graphene",
+          "text": "Acer MA200 uses a graphene heat spreader."
+        },
+        {
+          "label": "Label",
+          "text": "TEAMGROUP MP44S uses a graphene label."
+        },
+        {
+          "label": "Heatsink",
+          "text": "OSCOO ON1000T lists a graphene heatsink with no height."
+        }
+      ]
+    },
+    {
+      "subheading": "Capacity options",
+      "intro": "2230 drives at 2TB are scarce.",
+      "table": {
+        "headers": [
+          "Capacity",
+          "Stated size",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "2TB, fastest",
+            "7,100 MB/s read",
+            "Crucial P310 2TB M.2 2230 SSD"
+          ],
+          [
+            "2TB, cache stated",
+            "SLC cache",
+            "TEAMGROUP MP44S SSD 2TB SLC Cache"
+          ],
+          [
+            "2TB, QLC",
+            "DRAM-less",
+            "SABRENT Rocket Q4 2230 NVMe SSD 2TB"
+          ],
+          [
+            "1TB, highest write",
+            "4,800 MB/s write",
+            "OSCOO ON1000T 1TB M.2 2230 NVMe SSD"
+          ]
+        ]
+      },
+      "note": "Three of the six reach 2TB, and every other 2230 drive in this market is smaller."
+    },
+    {
+      "subheading": "Power and battery",
+      "intro": "What each says about draw.",
+      "cards": [
+        {
+          "label": "Low power",
+          "text": "Crucial P310 states low power draw for handhelds."
+        },
+        {
+          "label": "Controller",
+          "text": "Acer MA200 states a low-power controller."
+        },
+        {
+          "label": "HMB",
+          "text": "SABRENT Rocket Q4 states low power through HMB."
+        },
+        {
+          "label": "Silent",
+          "text": "TEAMGROUP MP44S prints nothing about power."
+        }
+      ]
+    },
+    {
+      "subheading": "Durability on paper",
+      "intro": "The only printed endurance is one drive's.",
+      "table": {
+        "headers": [
+          "Need",
+          "Stated figure",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Printed TBW",
+            "320 TBW",
+            "Fikwot FX953 M.2 2230 SSD 1TB NVMe"
+          ],
+          [
+            "Printed warranty",
+            "Up to 5 years",
+            "Fikwot FX953 M.2 2230 SSD 1TB NVMe"
+          ],
+          [
+            "Stated NAND",
+            "Micron G8",
+            "Crucial P310 2TB M.2 2230 SSD"
+          ],
+          [
+            "Nothing printed",
+            "None",
+            "OSCOO ON1000T 1TB M.2 2230 NVMe SSD"
+          ]
+        ]
+      },
+      "note": "Five of the six print no endurance figure, which is a gap and not a zero."
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "M.2 2230",
+      "meaning": "22 by 30 millimetres, the size the Steam Deck and ROG Ally take.",
+      "watchFor": "A 2280 drive is longer and does not fit, whatever its label says."
+    },
+    {
+      "spec": "Single-sided",
+      "meaning": "Chips on one face only, as SABRENT states for the Rocket Q4.",
+      "watchFor": "It is the detail that decides fit under a shield with little clearance."
+    },
+    {
+      "spec": "HMB plus SLC cache",
+      "meaning": "The Acer MA200's memory and cache design.",
+      "watchFor": "HMB borrows host memory and the SLC cache absorbs bursts, so they are different resources."
+    },
+    {
+      "spec": "320 TBW",
+      "meaning": "The Fikwot FX953's stated endurance at 1TB.",
+      "watchFor": "The warranty ends at 320TBW or five years, whichever comes first."
+    },
+    {
+      "spec": "QLC, DRAM-less",
+      "meaning": "The SABRENT Rocket Q4's NAND and layout.",
+      "watchFor": "Once the cache is full the write rate drops, and the maker gives no figure for it."
+    },
+    {
+      "spec": "300K IOPS",
+      "meaning": "The OSCOO ON1000T's stated random performance.",
+      "watchFor": "No queue depth or condition is printed, so it is a claim and not a result."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the fit before sealing",
+      "interval": "At install",
+      "why": "Close the shield over the Acer MA200 or the SABRENT Rocket Q4 gently, and if it will not seat, the drive is too thick for that device."
+    },
+    {
+      "task": "Keep a game backup",
+      "interval": "Monthly",
+      "why": "Steam keeps your library recoverable, but saves and settings are worth copying, since a drive with no printed TBW such as the Crucial P310 gives little warning."
+    },
+    {
+      "task": "Watch free space",
+      "interval": "Ongoing",
+      "why": "A full drive leaves little SLC cache, so the QLC SABRENT Rocket Q4 slows soonest when packed."
+    },
+    {
+      "task": "Check battery drain",
+      "interval": "After the swap",
+      "why": "A drive that draws more shortens play, so compare battery life before and after fitting the Crucial or the TEAMGROUP."
+    },
+    {
+      "task": "Reinstall carefully after a swap",
+      "interval": "Once",
+      "why": "A new drive needs SteamOS installed or restored, so keep the recovery image ready before you open the case."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will a normal 2280 NVMe drive fit a Steam Deck?",
+      "a": "No. The Steam Deck and the ROG Ally take M.2 2230, which is 22 by 30 millimetres, and a 2280 drive is much longer. Every drive in this guide is true 2230, and the Acer MA200 prints the exact size. Check the length in the title before you buy, because many listings use the Steam Deck name loosely. The Fikwot FX953 and the TEAMGROUP MP44S both print 2230 in the name, which is the right habit."
+    },
+    {
+      "q": "Is 2TB worth it in a Steam Deck?",
+      "a": "If your library is large, yes. The Crucial P310, the TEAMGROUP MP44S and the SABRENT Rocket Q4 are the only 2TB drives in true 2230 here. A handheld has one slot, so capacity is the one thing you cannot add later. A 1TB drive like the Acer MA200 is plenty for a smaller library, and it states a bigger write figure than the TEAMGROUP at 2TB."
+    },
+    {
+      "q": "Does faster SSD speed improve Steam Deck games?",
+      "a": "Barely. The handheld's slot and CPU limit what a game can draw from the drive, so a 7,100 MB/s Crucial P310 loads a game in about the same time as a 5,000 MB/s TEAMGROUP MP44S. Pay for capacity, low power and fit instead. Speed above 5,000 MB/s read is headroom you will not see, and the Fikwot FX953 at exactly 5,000 is proof enough."
+    },
+    {
+      "q": "Do these drives need a heatsink in a handheld?",
+      "a": "No. A handheld's shield leaves almost no room, so thin graphene or graphite labels such as the Acer MA200's are the sensible shape. The OSCOO ON1000T lists a graphene heatsink with no height, so check the dimensions. A thick heatsink can stop the cover closing, which is a worse outcome than a warm drive. The SABRENT Rocket Q4 states single-sided, which is the safest answer to that problem."
+    },
+    {
+      "q": "Is QLC fine for a Steam Deck?",
+      "a": "For a mostly static library, yes. The SABRENT Rocket Q4 is DRAM-less QLC with HMB, so writes fall once its cache fills, which matters when you install a large game. The Deck reads far more than it writes. If you reinstall often, choose a TLC or named NAND such as the Crucial's Micron G8. The SABRENT's 5GB/s read is fine for a library that is written once."
+    },
+    {
+      "q": "Does the ROG Ally take these drives?",
+      "a": "Yes, the ROG Ally takes M.2 2230 like the Steam Deck, and the Crucial P310 and the Fikwot FX953 both list it. SABRENT says the Ally needs an adapter, which is an unusual claim, so check your own Ally's slot before you rely on either statement. A maker's device list is a claim and not an approval from ASUS."
+    },
+    {
+      "q": "Why are 2230 drives scarce and different in price?",
+      "a": "The 2230 market is small, mostly Crucial, Acer, TEAMGROUP and OSCOO, so there are few competing models. A smaller market means fewer options at 2TB and a premium for them. Only three of the six here reach 2TB, and none of those three prints an endurance figure. Compare the endurance and warranty terms the maker prints, since the Fikwot FX953 states 320 TBW and the others do not."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best NVMe SSD for PS5 Expansion",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion"
+    },
+    {
+      "title": "Best NVMe SSD for Laptop Upgrade",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+    },
+    {
+      "title": "Best NVMe SSD for Gen 5 Boards",
+      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
+    }
+  ],
+  "categorySlug": "networking-storage",
+  "lastUpdated": "2026-12-07",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/41TlO01590L._SL500_.jpg"
+}

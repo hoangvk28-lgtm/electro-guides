@@ -9,10 +9,10 @@
   "readTime": "15 min",
   "introParagraphs": [
     "A home theatre protector at $30 is a different animal from the rack-mount units priced well above it. The published guide on this site argues for protecting every door a surge can use: the mains plug, the aerial or cable line, and the network cable. At this cap you have to choose which of those doors you can afford to guard, and the choice is more interesting than it looks.",
-    "Most strips in the price band guard the mains plug alone, and they do it with a joule figure that is sometimes large and sometimes tiny. A few add a coax or phone connection, and one adds Ethernet as well. Those additions matter because a surge on a cable or aerial line reaches a television without ever crossing the mains plug, and they are usually the first thing a lower cap drops.",
+    "Most strips in the price band guard the mains plug alone, and they do it with a joule figure that is sometimes large and sometimes tiny. One adds a coax and phone connection, and the rest leave the cable lines open. Those additions matter because a surge on a cable or aerial line reaches a television without ever crossing the mains plug, and they are usually the first thing a lower cap drops.",
     "This page ranks the $30 group by what survives the cap: how many doors are guarded, how large the joule budget is, and how the strip reports its own state. A power strip that publishes no joule figure at all was left out, because a switch bank with the word surge on the box is not a protector. What remains is a short, honest field with clear trade-offs."
   ],
-  "expertTake": "Count the cables that enter your stand first. If a cable box or router sits there, you want line protection, and the CyberPower and Eaton are the only picks that offer it. If only mains power arrives, buy the largest explained joule budget with a stated promise. Cord length and plug shape come last, but they decide whether the strip fits.",
+  "expertTake": "Count the cables that enter your stand first. If a cable box or router sits there, you want line protection, and the CyberPower is the only pick that offers it. If only mains power arrives, buy the largest explained joule budget with a stated promise. Cord length and plug shape come last, but they decide whether the strip fits.",
   "products": [
     {
       "asin": "B0H1383K5K",
@@ -59,7 +59,7 @@
           "value": "Limited lifetime plus connected equipment guarantee"
         }
       ],
-      "description": "The CyberPower HT812TC is the reason a $30 home theatre guide is worth writing at all, because it puts both a 4350 joule budget and a coax and phone line into a strip at this cap. A surge on the aerial or cable feed can reach a television without ever crossing the mains plug, and this is the cheapest strip in the pool that guards that door. It has eight outlets with four of them wide spaced, so a receiver and a streaming box sit beside a bulky adapter without a fight; the LED status indicators and the integrated breaker mean it can report on itself.\n\nThe filtering claim needs a careful reading. CyberPower says the strip has a built-in EMI and RFI noise filter for cleaner audio and video, and prints no decibel figure, so the filtering is a feature and not a measured rating. The cord is 6 feet with a right angle plug, which is short for a stand across a room and fine for one beside the wall; it does not protect an Ethernet line, which is the gap to remember if a network cable runs to the same stand.\n\nNext to the Eaton, the CyberPower has about three times the joules, 4350 against 1440, and gives up Ethernet protection and the rotating outlets. A limited lifetime warranty and a connected equipment guarantee back it, and I read both as promises with conditions. It is the wrong choice for a stand more than six feet from a socket, and for a tight shelf, since the body is 11 inches long and weighs 2 pounds.",
+      "description": "The CyberPower HT812TC is the reason a $30 home theatre guide is worth writing at all, because it puts both a 4350 joule budget and a coax and phone line into a strip at this cap. A surge on the aerial or cable feed can reach a television without ever crossing the mains plug, and this is the cheapest strip in the pool that guards that door. It has eight outlets with four of them wide spaced, so a receiver and a streaming box sit beside a bulky adapter without a fight; the LED status indicators and the integrated breaker mean it can report on itself.\n\nThe filtering claim needs a careful reading. CyberPower says the strip has a built-in EMI and RFI noise filter for cleaner audio and video, and prints no decibel figure, so the filtering is a feature and not a measured rating. The cord is 6 feet with a right angle plug, which is short for a stand across a room and fine for one beside the wall; it does not protect an Ethernet line, which is the gap to remember if a network cable runs to the same stand.\n\nNext to the Addtam, the CyberPower has 4350 joules against 2700 and guards a coax and phone line, and it gives up two outlets and the USB ports for that. A limited lifetime warranty and a connected equipment guarantee back it, and I read both as promises with conditions. It is the wrong choice for a stand more than six feet from a socket, and for a tight shelf, since the body is 11 inches long and weighs 2 pounds.",
       "bestFor": "A TV stand with a cable or satellite box where the aerial line needs protecting as well as the mains.",
       "pros": [
         "4350 joules is the largest budget in this group by a wide margin",
@@ -79,65 +79,62 @@
       "shortCtaLabel": "Check price"
     },
     {
-      "asin": "B00D600HJU",
-      "badge": "Best for Ethernet and rotating outlets",
-      "name": "Eaton Tripp Lite TLP606RNET Home Theater Surge Protector, 1440J",
+      "asin": "B0BJTPZ3SV",
+      "badge": "Best for many plugs and USB charging",
+      "name": "Addtam 10-Outlet Surge Protector Power Strip, 2700J, 6 FT",
       "specs": [
-        "1440 joules, 6 rotating outlets",
-        "Coax, phone and Ethernet",
-        "EMI and RFI filtering",
-        "Diagnostic LEDs",
-        "6 ft cord, flat plug"
+        "2700 joules, 10 AC outlets",
+        "2 outlets spaced 2 inches apart",
+        "4 USB ports, 2 of them USB-C",
+        "6 ft cord, 1875 W, 15 A",
+        "Mountable, on/off switch"
       ],
       "specList": [
         {
           "label": "Surge rating",
-          "value": "1440 joules"
+          "value": "2700 joules minimum, TVS, MOV and GDT circuit"
         },
         {
           "label": "AC outlets",
-          "value": "6, 2 fixed and 4 rotating"
+          "value": "10, 2 of them spaced 2 inches apart"
         },
         {
-          "label": "Coax",
-          "value": "One line, 2.2 GHz gold connectors"
+          "label": "USB",
+          "value": "4 ports, USB-C 3 A max, USB-A 2.4 A max"
         },
         {
-          "label": "Phone and Ethernet",
-          "value": "One line, 100BaseT high speed"
-        },
-        {
-          "label": "Filtering",
-          "value": "EMI and RFI line noise"
-        },
-        {
-          "label": "Indicators",
-          "value": "Diagnostic LEDs for protection and grounding"
+          "label": "Rating",
+          "value": "1875 W, 15 A"
         },
         {
           "label": "Cord",
-          "value": "6 feet, flat plug"
+          "value": "6 feet, heavy duty"
         },
         {
-          "label": "Warranty",
-          "value": "Lifetime, with connected equipment insurance"
+          "label": "Safety",
+          "value": "ETL safety certified, no standard number named"
+        },
+        {
+          "label": "Mounting",
+          "value": "Mountable, with an overload switch"
         }
       ],
-      "description": "The Eaton Tripp Lite TLP606RNET is the only strip in the pool that guards all the doors a modest theatre has, with a coaxial line, a phone line and a 100BaseT Ethernet line each protected. That makes it the pick for a stand with a cable box and a network cable, where the other strips leave a door open. Diagnostic LEDs report the protection and the grounding status, which is two lights for two different faults, and I rate that more highly than a larger joule number; the outlets are six, two fixed and four rotating, so a chunky adapter can swing out of the way.\n\nThe 1440 joule budget is the middle of the field, and the Ethernet line is 100BaseT, which is fast Ethernet and not gigabit, so the Eaton may limit a gigabit connection that runs through it. It filters EMI and RFI line noise, with no decibel figure; the cord is 6 feet with a flat plug. The brand backs it with a lifetime warranty and a connected equipment insurance, and I treat both as promises rather than ratings.\n\nAgainst the CyberPower it trades 2910 joules for Ethernet protection and rotating outlets, which is the central choice at this cap. It is the wrong buy for a gigabit network feed through the strip, since 100BaseT will cap the link, and a poor buy for a stand with a console and a big television where the joules matter more than the cable lines. At 2.2 pounds it is a bulky strip, and it needs a shelf with room.",
-      "bestFor": "A stand with a cable box and a network cable where every cable should be guarded.",
+      "description": "The Addtam is the pick for a stand that has outgrown a six outlet strip, because it puts ten AC outlets and a 2700 joule budget on one 6 foot cord. Two of the outlets sit 2 inches apart, which is wider than the usual spacing, so a receiver brick or a soundbar adapter fits without blocking its neighbour. Four USB ports, two of them USB-C, charge a remote or a controller from the same strip.\n\nAddtam describes a three level circuit built from a TVS, an MOV and a GDT, and the 2700 joule figure is stated as a minimum energy absorbing capacity, which is a plainer statement than a bare up to number. The strip is rated 1875 W at 15 A, and with ten outlets and four USB ports that limit is the real ceiling, since a receiver, a console and a large television can approach it on one cord. It is called ETL safety certified with a UL certified cord and no standard number follows either, so I read both as lab marks and no more.\n\nNo coax, phone or Ethernet line is protected, so a cable box on the same stand has a door open that the CyberPower closes, and no indicator light or shutdown behaviour is named, so a spent unit gives no warning. Addtam states no warranty term or equipment promise, so the ECHOGEAR's five year promise is the better answer where a named term matters. For a stand with many plugs and a USB charging need it is the pick, and a buyer who needs line protection should take the CyberPower.",
+      "bestFor": "A stand with many plugs and a need for USB charging, fed by a single mains cord.",
       "pros": [
-        "Guards coax, phone and a 100BaseT Ethernet line on one strip",
-        "Diagnostic LEDs separate a protection fault from a ground fault",
-        "Four rotating outlets swing bulky adapters out of the way",
-        "Lifetime warranty and equipment insurance back a small budget"
+        "2700 joule minimum rating is the third largest budget in this lineup",
+        "Ten AC outlets cover a receiver, console, television and streamers",
+        "Two wide spaced outlets, 2 inches apart, take bulky power bricks",
+        "Four USB ports, two of them USB-C, charge remotes and controllers"
       ],
       "cons": [
-        "100BaseT Ethernet protection will cap a gigabit link run through it",
-        "1440 joules is a modest budget against the CyberPower's 4350"
+        "No coax, phone or Ethernet line is protected for a cable box feed",
+        "No indicator light or shutdown behaviour is named, so wear is silent",
+        "No warranty term or connected equipment promise is stated at all"
       ],
       "rank": 2,
-      "amazonUrl": "https://www.amazon.com/dp/B00D600HJU?tag=electroguides-amz-20",
-      "imageUrl": "https://m.media-amazon.com/images/I/41VYKTvNfDL._SL500_.jpg",
+      "amazonUrl": "https://www.amazon.com/dp/B0BJTPZ3SV?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31SYf-QI0HL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
       "shortCtaLabel": "Check price"
@@ -187,7 +184,7 @@
           "value": "Wall mountable, slim body"
         }
       ],
-      "description": "The ECHOGEAR ShockBlocker is the strip for a stand where the equipment is worth more than the strip, because it puts a 3420 joule budget and a five year connected equipment warranty in one slim body. Eight outlets, three of them with extra space, take a receiver and a few bulky bricks, and the safety covers keep the unused sockets shut. It is slim enough to hide behind or under furniture, and it can be mounted to a wall.\n\nThe maker says it is UL certified and names no standard number, so I read that as a lab mark and no more. It says the strip filters harmful signals out of the power supply, with no figure and no named filtering stage. No indicator light and no shutdown behaviour appear in its copy, which means a spent unit gives no warning, and no data line is protected.\n\nAgainst the CyberPower it has about 900 fewer joules, no coax or phone protection and no light, and its slim shape and a named five year promise are what it offers in exchange. It is a strong pick for a stand fed by a single mains plug and a streamer, and a weak one for a cable box that needs line protection. I would not use it where the strip must report its own state, and the Eaton is the better answer there.",
+      "description": "The ECHOGEAR ShockBlocker is the strip for a stand where the equipment is worth more than the strip, because it puts a 3420 joule budget and a five year connected equipment warranty in one slim body. Eight outlets, three of them with extra space, take a receiver and a few bulky bricks, and the safety covers keep the unused sockets shut. It is slim enough to hide behind or under furniture, and it can be mounted to a wall.\n\nThe maker says it is UL certified and names no standard number, so I read that as a lab mark and no more. It says the strip filters harmful signals out of the power supply, with no figure and no named filtering stage. No indicator light and no shutdown behaviour appear in its copy, which means a spent unit gives no warning, and no data line is protected.\n\nAgainst the CyberPower it has about 900 fewer joules, no coax or phone protection and no light, and its slim shape and a named five year promise are what it offers in exchange. It is a strong pick for a stand fed by a single mains plug and a streamer, and a weak one for a cable box that needs line protection. I would not use it where the strip must report its own state, and the Philips is the better answer there.",
       "bestFor": "A stand with a streamer, soundbar and console where the equipment promise is a deciding factor.",
       "pros": [
         "3420 joules is the second largest budget in this whole group",
@@ -251,7 +248,7 @@
           "value": "Limited lifetime replacement and equipment policy"
         }
       ],
-      "description": "The Philips is what you buy when the stand is across the room from the socket and the budget is the cap. A 10 foot flat plug cord reaches where a six foot cord cannot, and the maker says it cuts power automatically when the protection components expire, which is a behaviour rare enough to count as a feature. The up to 1080 joule figure is a ceiling, and that is its weakness next to the CyberPower's 4350.\n\nIt carries a 500 V VPR from line to neutral, which is a let-through figure and a number the Eaton and ECHOGEAR do not print. Six grounded outlets are enough for a television, a soundbar and a box, and they are not spaced for large bricks. The breaker covers overload and the replacement plan is limited lifetime with a connected equipment policy.\n\nAgainst the ECHOGEAR it has a third of the joules and a longer cord, and it protects no data line. It is the better stand strip when distance is the problem and the worse one when the stand holds a console and a large television. It suits a living room with one socket on the far wall, and it is a poor choice for a cable box that needs coax protection, where the Eaton or the CyberPower is a better fit.",
+      "description": "The Philips is what you buy when the stand is across the room from the socket and the budget is the cap. A 10 foot flat plug cord reaches where a six foot cord cannot, and the maker says it cuts power automatically when the protection components expire, which is a behaviour rare enough to count as a feature. The up to 1080 joule figure is a ceiling, and that is its weakness next to the CyberPower's 4350.\n\nIt carries a 500 V VPR from line to neutral, which is a let-through figure and a number the Addtam and ECHOGEAR do not print. Six grounded outlets are enough for a television, a soundbar and a box, and they are not spaced for large bricks. The breaker covers overload and the replacement plan is limited lifetime with a connected equipment policy.\n\nAgainst the ECHOGEAR it has a third of the joules and a longer cord, and it protects no data line. It is the better stand strip when distance is the problem and the worse one when the stand holds a console and a large television. It suits a living room with one socket on the far wall, and it is a poor choice for a cable box that needs coax protection, where the CyberPower is a better fit.",
       "bestFor": "A living room stand ten feet from the only socket, where reach decides the buy.",
       "pros": [
         "10 foot flat plug cord crosses a living room without an extension",
@@ -402,41 +399,41 @@
   "buyingCriteria": [
     {
       "criterion": "Which doors are guarded",
-      "explanation": "A surge can arrive on the aerial, the phone line or the network cable and reach a television without touching the mains plug. The CyberPower guards coax and phone, the Eaton guards coax, phone and a 100BaseT Ethernet line, and the other four guard the mains alone. The common mistake is protecting the plug and leaving the cable box exposed. If a coax run reaches your stand, the line protection is worth more than extra joules. The ECHOGEAR leaves every cable door open, and that is the real gap between it and the Eaton at the same cap."
+      "explanation": "A surge can arrive on the aerial, the phone line or the network cable and reach a television without touching the mains plug. The CyberPower guards coax and phone, and the other five guard the mains alone, with no Ethernet protection anywhere in the lineup. The common mistake is protecting the plug and leaving the cable box exposed. If a coax run reaches your stand, the line protection is worth more than extra joules. The ECHOGEAR leaves every cable door open, and that is the real gap between it and the CyberPower at the same cap."
     },
     {
       "criterion": "Joules as a lifetime budget",
-      "explanation": "A joule rating is the total energy a strip absorbs over its life, and every surge spends a little. The CyberPower's 4350 is the largest here, the ECHOGEAR's 3420 next, then the Eaton's 1440, the Philips's up to 1080, the Belkin's 720 and the BN-LINK's 600. A console, a receiver and a large television spend the budget faster than a small set. The mistake is reading a bigger number as a better strip when it comes with no light to report on it. Put another way, the CyberPower's 4350 is about seven times the BN-LINK's 600, and a console and a receiver on one stand will show that gap in a few years."
+      "explanation": "A joule rating is the total energy a strip absorbs over its life, and every surge spends a little. The CyberPower's 4350 is the largest here, the ECHOGEAR's 3420 next, then the Addtam's 2700, the Philips's up to 1080, the Belkin's 720 and the BN-LINK's 600. A console, a receiver and a large television spend the budget faster than a small set. The mistake is reading a bigger number as a better strip when it comes with no light to report on it. Put another way, the CyberPower's 4350 is about seven times the BN-LINK's 600, and a console and a receiver on one stand will show that gap in a few years."
     },
     {
-      "criterion": "Ethernet speed on a protected line",
-      "explanation": "The Eaton's Ethernet protection is rated 100BaseT, which is fast Ethernet at 100 megabits and not gigabit. A gigabit link routed through it can be limited to that speed or fail to negotiate properly. If your streamer or console runs on a gigabit wired link, route the cable around the strip, or accept the cap. The mistake is assuming that any Ethernet pass-through is a free addition."
+      "criterion": "USB ports on a theatre strip",
+      "explanation": "Only the Addtam carries USB ports, four of them, with two USB-C ports stated at 3 A maximum and the USB-A ports at 2.4 A maximum. A port that charges a remote or a controller saves a wall adapter on the stand. The catch is that the ports draw from the same 1875 W and 15 A budget as ten AC outlets, and they add heat to a tight shelf. Choose them if the stand holds controllers, and skip them if the shelf is already warm. The mistake is assuming a USB-C port charges a laptop, when the strip states a current and no wattage."
     },
     {
       "criterion": "Reporting and shutdown",
-      "explanation": "The CyberPower has LED status indicators, the Eaton has diagnostic LEDs for protection and grounding, and the Philips cuts power automatically when its protection components expire. The ECHOGEAR, Belkin and BN-LINK name no light and no shutdown. A strip that cannot say it is spent keeps passing power. Choose a strip that reports, or replace the silent one on a schedule. A dark LED on the Eaton or the CyberPower is the signal to replace the strip rather than reset it."
+      "explanation": "The CyberPower has LED status indicators and the Philips cuts power automatically when its protection components expire. The ECHOGEAR, Addtam, Belkin and BN-LINK name no light and no shutdown. A strip that cannot say it is spent keeps passing power. Choose a strip that reports, or replace the silent one on a schedule. A dark LED on the CyberPower is the signal to replace the strip rather than reset it."
     },
     {
       "criterion": "Equipment promises and what they are",
-      "explanation": "The ECHOGEAR states a five year connected equipment warranty, the Eaton a lifetime warranty with insurance, the CyberPower a limited lifetime warranty and a guarantee, and the BN-LINK only 12 months. A promise like this has conditions and is no measure of protection. I weigh it as a sign of the maker's confidence and read the terms before relying on it. The mistake is taking a large headline promise for a spec. The ECHOGEAR's five years is a countable window, and the Eaton's lifetime wording has no end date to count."
+      "explanation": "The ECHOGEAR states a five year connected equipment warranty, the CyberPower a limited lifetime warranty and a guarantee, the Philips a limited lifetime replacement policy and the BN-LINK only 12 months, while the Addtam states no term at all. A promise like this has conditions and is no measure of protection. I weigh it as a sign of the maker's confidence and read the terms before relying on it. The mistake is taking a large headline promise for a spec. The ECHOGEAR's five years is a countable window, and the CyberPower's lifetime wording has no end date to count."
     },
     {
       "criterion": "Cord, plug and spacing",
-      "explanation": "The Philips has 10 feet, the Belkin 8, the CyberPower and Eaton 6 and the BN-LINK 4. The Belkin and Eaton rotate plugs or outlets, and the BN-LINK and Philips use flat plugs. A stand across a room from the socket needs the Philips or Belkin, and a stand beside it can use any. Measure first, since a strip that cannot reach is a strip you will extend. The Eaton's 2.2 pounds and 6.1 inch depth also change where it will sit, since a stand shelf must hold it."
+      "explanation": "The Philips has 10 feet, the Belkin 8, the CyberPower and Addtam 6 and the BN-LINK 4. The Belkin rotates its plug, and the BN-LINK and Philips use flat plugs. A stand across a room from the socket needs the Philips or Belkin, and a stand beside it can use any. Measure first, since a strip that cannot reach is a strip you will extend. The Addtam's ten outlets also give it a long body, so check the shelf is deep and wide enough before you buy."
     },
     {
       "criterion": "Cable box and router placement",
-      "explanation": "Where the cable box and router sit decides whether line protection is even useful. If the coax enters at a wall plate several feet from the stand, a surge can reach the box before the cable passes through the CyberPower or Eaton connectors, which only protect the run beyond the strip. The tidy answer is to put the strip close to the wall plate, so the 6 foot cord on either unit reaches the plate and not the far side of the stand. The mistake is protecting a cable at its far end while a long unprotected run sits behind the wall."
+      "explanation": "Where the cable box and router sit decides whether line protection is even useful. If the coax enters at a wall plate several feet from the stand, a surge can reach the box before the cable passes through the CyberPower's connectors, which only protect the run beyond the strip. The tidy answer is to put the strip close to the wall plate, so the 6 foot cord on the CyberPower reaches the plate and not the far side of the stand. The mistake is protecting a cable at its far end while a long unprotected run sits behind the wall."
     },
     {
       "criterion": "Total load on a stand",
-      "explanation": "Every strip here is rated 15 amps at 125 volts, which is 1875 watts, and a stand with a console, a receiver and a large television seldom approaches it. The trouble is a space heater or a vacuum cleaner plugged into the same strip, which will trip a breaker long before the joule figure matters. The ECHOGEAR's eight outlets and the CyberPower's eight make it easy to overfill. List the devices on your stand and keep the total well under the strip's limit, and leave heaters on the wall."
+      "explanation": "Every strip here is rated 15 amps, which is a ceiling of 1800 to 1875 watts, and a stand with a console, a receiver and a large television seldom approaches it. The trouble is a space heater or a vacuum cleaner plugged into the same strip, which will trip a breaker long before the joule figure matters. The Addtam's ten outlets make it the easiest to overfill, with the ECHOGEAR's eight and the CyberPower's eight close behind. List the devices on your stand and keep the total well under the strip's limit, and leave heaters on the wall."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "Doors first",
-      "description": "We began by counting which cables each strip guards, because that is the one feature the cap puts at risk. CyberPower's coax and phone and Eaton's coax, phone and Ethernet scored well above the four mains-only strips. A strip that protects the mains only was not marked down for lacking cable ports, because the cap does not buy them everywhere."
+      "description": "We began by counting which cables each strip guards, because that is the one feature the cap puts at risk. CyberPower's coax and phone line scored well above the five mains-only strips. A strip that protects the mains only was not marked down for lacking cable ports, because the cap does not buy them everywhere."
     },
     {
       "title": "Joule budgets with context",
@@ -444,7 +441,7 @@
     },
     {
       "title": "Reporting and promise",
-      "description": "We checked what each strip says about its own state and what the maker promises. The Eaton's two LEDs and the Philips shutdown scored, and promises were treated as signs of confidence and not as ratings."
+      "description": "We checked what each strip says about its own state and what the maker promises. The CyberPower's status lights and the Philips shutdown scored, and promises were treated as signs of confidence and not as ratings."
     },
     {
       "title": "Fit for a stand",
@@ -467,9 +464,9 @@
         ],
         "rows": [
           [
-            "A cable box and a network cable",
-            "Coax, phone and Ethernet protection",
-            "Eaton Tripp Lite TLP606RNET Home Theater Surge Protector"
+            "Many plugs and a USB charger",
+            "Ten outlets and USB ports",
+            "Addtam 10-Outlet Surge Protector Power Strip"
           ],
           [
             "A cable box and a console",
@@ -507,8 +504,8 @@
           ],
           [
             "You cannot see if it still works",
-            "No light is named",
-            "Eaton Tripp Lite TLP606RNET Home Theater Surge Protector"
+            "Most strips name no light",
+            "CyberPower HT812TC Home Theater Surge Protector"
           ],
           [
             "Small children reach the sockets",
@@ -530,7 +527,7 @@
       "cards": [
         {
           "label": "Line protection",
-          "text": "The CyberPower and Eaton guard cable lines, and the other four leave them open."
+          "text": "The CyberPower guards cable lines, and the other five leave them open."
         },
         {
           "label": "Joules",
@@ -542,7 +539,7 @@
         },
         {
           "label": "Reporting",
-          "text": "The Eaton's two LEDs and the Philips shutdown are the clearest signals."
+          "text": "The CyberPower's status lights and the Philips shutdown are the clearest signals."
         }
       ]
     },
@@ -586,19 +583,19 @@
       "cards": [
         {
           "label": "Decibel filtering",
-          "text": "The CyberPower, Eaton and ECHOGEAR name filtering and print no decibel figure."
+          "text": "The CyberPower and ECHOGEAR name filtering and print no decibel figure."
         },
         {
-          "label": "Gigabit Ethernet",
-          "text": "The Eaton's Ethernet line is 100BaseT, so a gigabit link will not pass cleanly."
+          "label": "USB power",
+          "text": "The Addtam's USB-C ports state 3 A as a maximum and no wattage, so charging a laptop from them is a guess."
         },
         {
           "label": "Rack form",
-          "text": "The CyberPower, Eaton, ECHOGEAR, Philips, Belkin and BN-LINK are all strips, so a rack-mount unit is out of reach."
+          "text": "The CyberPower, Addtam, ECHOGEAR, Philips, Belkin and BN-LINK are all strips, so a rack-mount unit is out of reach."
         },
         {
           "label": "Clamping figure",
-          "text": "Only the Philips prints a 500 V VPR, and the CyberPower, Eaton, ECHOGEAR, Belkin and BN-LINK leave it out."
+          "text": "Only the Philips prints a 500 V VPR, and the CyberPower, Addtam, ECHOGEAR, Belkin and BN-LINK leave it out."
         }
       ]
     }
@@ -610,23 +607,23 @@
       "watchFor": "A joule figure with no light to read it."
     },
     {
-      "spec": "Coax 2.2 GHz gold connectors",
-      "meaning": "The Eaton's coax line is rated to 2.2 GHz, enough for cable and satellite feeds.",
-      "watchFor": "A coax port that adds a barrel connector and a signal loss."
+      "spec": "Wide spaced outlets",
+      "meaning": "The Addtam spaces two outlets 2 inches apart against the 1.5 to 1.8 inches of a standard strip. That is room for a bulky adapter on those two and not on the other eight.",
+      "watchFor": "Wide spacing claimed for every outlet when only two have it."
     },
     {
-      "spec": "100BaseT Ethernet protection",
-      "meaning": "The Eaton protects an Ethernet line at fast Ethernet speed, 100 megabits.",
-      "watchFor": "A gigabit link run through it."
+      "spec": "USB-C 3 A maximum",
+      "meaning": "The Addtam's two USB-C ports state 3 A as a maximum and its USB-A ports 2.4 A. That suits a remote, a controller or a phone, and the strip states no wattage for a laptop.",
+      "watchFor": "A USB-C port assumed to carry laptop power."
     },
     {
       "spec": "EMI and RFI filtering",
-      "meaning": "The CyberPower, Eaton and ECHOGEAR claim noise filtering with no decibel figure.",
+      "meaning": "The CyberPower and ECHOGEAR claim noise filtering with no decibel figure.",
       "watchFor": "A filtering claim with no attenuation figure."
     },
     {
       "spec": "Connected equipment warranty",
-      "meaning": "The ECHOGEAR's five year promise and the Eaton's insurance are brand promises with conditions.",
+      "meaning": "The ECHOGEAR's five year promise and the CyberPower's equipment guarantee are brand promises with conditions.",
       "watchFor": "A large headline sum and unclear claim terms."
     },
     {
@@ -644,22 +641,22 @@
     {
       "task": "Read the LEDs",
       "interval": "Monthly",
-      "why": "The Eaton's two diagnostic LEDs and the CyberPower's status lights are the only sign the 1440 or 4350 joules remain."
+      "why": "The CyberPower's status lights are the only sign the 4350 joules remain, and a dark one means replace the strip."
     },
     {
       "task": "Check coax connectors",
       "interval": "Yearly",
-      "why": "The CyberPower and Eaton coax connectors loosen with moving the stand, and a loose barrel degrades the signal."
+      "why": "The CyberPower coax connectors loosen with moving the stand, and a loose barrel degrades the signal."
     },
     {
       "task": "Test the ground",
       "interval": "When moving house",
-      "why": "The Eaton's grounding LED will show a miswired socket that would leave the strip unable to divert a surge."
+      "why": "A miswired socket would leave the strip unable to divert a surge, and a cheap outlet tester is the check for the Addtam or the Philips."
     },
     {
       "task": "Retire a silent strip",
       "interval": "Every 3 to 5 years",
-      "why": "The ECHOGEAR and Belkin name no light, so a calendar is their only warning."
+      "why": "The ECHOGEAR, Addtam and Belkin name no light, so a calendar is their only warning."
     },
     {
       "task": "Keep cords clear of the stand's feet",
@@ -670,11 +667,11 @@
   "faq": [
     {
       "q": "Is it worth paying for coax protection?",
-      "a": "Yes, if a cable or satellite feed reaches the stand. A surge on the coax line can reach the television without crossing the mains plug, and the CyberPower and Eaton are the two picks here that guard it. If only a streamer is plugged in, the money is better spent on joules."
+      "a": "Yes, if a cable or satellite feed reaches the stand. A surge on the coax line can reach the television without crossing the mains plug, and the CyberPower is the one pick here that guards it. If only a streamer is plugged in, the money is better spent on joules."
     },
     {
-      "q": "Will the Eaton slow my network?",
-      "a": "It can. Its Ethernet line is rated 100BaseT, which is 100 megabits, and a gigabit link run through it may be held to that speed. Route a gigabit cable around the strip, or use the Eaton for a console that only needs 100 megabits."
+      "q": "Do the USB ports on the Addtam charge a laptop?",
+      "a": "Not reliably. Addtam states 3 A as a maximum on its USB-C ports and 2.4 A on USB-A, and prints no wattage, so treat the ports as remote, controller and phone chargers. They also draw from the same 1875 W and 15 A budget as the ten AC outlets."
     },
     {
       "q": "Is the ECHOGEAR's five year warranty a rating?",
@@ -685,8 +682,8 @@
       "a": "Rack-mount units, a printed filtering decibel figure and full line protection on the strips with the biggest budgets. The published home theatre guide on this site covers those. A switch strip with no joule figure was also left out, since it is not a protector."
     },
     {
-      "q": "Should I buy 4350 joules or 1440 with Ethernet?",
-      "a": "If your stand has a network cable and a cable box, the Eaton guards both and the CyberPower guards only the coax and phone. If your stand has a console and a large television, the CyberPower's extra joules last longer. Pick the one that matches the cables you own."
+      "q": "Should I buy 4350 joules or 2700 with ten outlets?",
+      "a": "If your stand has a cable box, the CyberPower guards the coax and phone line and the Addtam guards neither. If your stand has many plugs and a USB charging need, the Addtam's ten outlets and 2700 joules go further. Pick the one that matches the cables and plugs you own."
     },
     {
       "q": "Why is the BN-LINK ranked last?",
@@ -694,7 +691,7 @@
     },
     {
       "q": "Does a surge protector improve picture quality?",
-      "a": "Not in any way you can measure from the claims here. The CyberPower, Eaton and ECHOGEAR name EMI and RFI filtering and print no decibel figure, so the filtering is a feature and not a rating. Hum on an amplifier is where filtering shows up, and a modern television rarely cares."
+      "a": "Not in any way you can measure from the claims here. The CyberPower and ECHOGEAR name EMI and RFI filtering and print no decibel figure, so the filtering is a feature and not a rating. Hum on an amplifier is where filtering shows up, and a modern television rarely cares."
     }
   ],
   "relatedGuides": [
