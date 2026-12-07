@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Container } from "@/components/layout/Container";
 import { AuthorAvatar } from "@/components/ui/AuthorAvatar";
 import { AtAGlance } from "@/components/product/AtAGlance";
+import { productAnchor as anchorOf } from "@/lib/product-anchor";
 import { SpecComparisonTable, specComparisonColumns } from "@/components/guide/SpecComparisonTable";
 import { MobileProductCTA } from "@/components/guide/MobileProductCTA";
 import { getRelatedGuides } from "@/lib/related-guides";
@@ -115,7 +116,7 @@ function SectionTitle({ kicker, title, sub, id }: { kicker: string; title: strin
 
 function ProductSection({ product }: { product: RichGuideProduct }) {
   return (
-    <section id={product.id} className="mb-12 scroll-mt-24">
+    <section id={anchorOf(product)} className="mb-12 scroll-mt-24">
       <article className="rounded-card border border-border bg-surface overflow-hidden shadow-card">
         <header className="flex items-center gap-4 px-5 py-4 bg-brand text-white">
           <span className="font-display text-3xl font-bold text-cta leading-none tabular-nums">{String(product.rank).padStart(2, "0")}</span>
@@ -248,7 +249,7 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
     "@type": "ItemList",
     name: guideTitle,
     numberOfItems: products.length,
-    itemListElement: products.map((p) => ({ "@type": "ListItem", position: p.rank, name: p.name, url: `${SITE_URL}/guide/${slug}#${p.id}` })),
+    itemListElement: products.map((p) => ({ "@type": "ListItem", position: p.rank, name: p.name, url: `${SITE_URL}/guide/${slug}#${anchorOf(p)}` })),
   };
 
   return (
@@ -312,7 +313,7 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
                   affiliateUrl: product.amazonUrl,
                   pros: product.pros.map((text) => ({ text })),
                   cons: product.cons.map((text) => ({ text, severity: "minor" as const })),
-                  anchorId: product.id,
+                  anchorId: anchorOf(product),
                 }))}
               />
             </section>
@@ -344,7 +345,7 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
 
             <div id="reviews" className="scroll-mt-24">
               <SectionTitle kicker="Detailed reviews" title={`The ${products.length} best ${productNounPlural.toLowerCase()}, explained`} />
-              {products.map((product) => <ProductSection key={product.id} product={product} />)}
+              {products.map((product) => <ProductSection key={anchorOf(product)} product={product} />)}
             </div>
 
             {specDecoder.length > 0 && (
@@ -469,10 +470,10 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
               <h2 className="text-white text-2xl mb-5">The short version</h2>
               <ul className="space-y-3">
                 {products.map((p) => (
-                  <li key={p.id} className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-3 last:border-0">
+                  <li key={anchorOf(p)} className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-white/10 pb-3 last:border-0">
                     <div>
                       <p className="mf-spec uppercase text-white/50">{p.badge}</p>
-                      <a href={`#${p.id}`} className="text-white font-semibold hover:text-cta">{p.name}</a>
+                      <a href={`#${anchorOf(p)}`} className="text-white font-semibold hover:text-cta">{p.name}</a>
                     </div>
                     <BuyButton href={p.amazonUrl} label={p.shortCtaLabel ?? "Check price"} compact />
                   </li>
@@ -536,7 +537,7 @@ export function RichGuidePage({ slug, guide }: { slug: string; guide: RichGuideM
           </aside>
         </div>
       </Container>
-      <MobileProductCTA items={products.map((p) => ({ id: p.id, name: p.name, amazonUrl: p.amazonUrl }))} />
+      <MobileProductCTA items={products.map((p) => ({ id: anchorOf(p), name: p.name, amazonUrl: p.amazonUrl }))} />
     </>
   );
 }

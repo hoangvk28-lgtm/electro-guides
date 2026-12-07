@@ -1,7 +1,11 @@
 import Image from "next/image";
+import { productAnchor } from "@/lib/product-anchor";
 
 interface Row {
   id: string;
+  // The anchor is derived from rank, because every guide the clone pipeline
+  // builds ships products with an empty id. See lib/product-anchor.ts.
+  rank: number;
   badge: string;
   name: string;
   imageUrl: string;
@@ -55,9 +59,9 @@ export function SpecComparisonTable({ products }: { products: Row[] }) {
           </thead>
           <tbody className="divide-y divide-border">
             {products.map((p) => (
-              <tr key={p.id} className="align-top hover:bg-bg/60">
+              <tr key={productAnchor(p)} className="align-top hover:bg-bg/60">
                 <th scope="row" className="px-4 py-3 text-left font-normal">
-                  <a href={`#${p.id}`} className="group flex items-center gap-3 min-w-[200px]">
+                  <a href={`#${productAnchor(p)}`} className="group flex items-center gap-3 min-w-[200px]">
                     <span className="shrink-0 w-12 h-12 rounded bg-white border border-border flex items-center justify-center overflow-hidden">
                       <Image src={p.imageUrl} alt={p.name} width={48} height={48} className="object-contain w-full h-full p-0.5" unoptimized />
                     </span>
