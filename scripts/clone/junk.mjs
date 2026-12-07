@@ -313,6 +313,15 @@ const WRONG_CATEGORY = {
     "wifi router", "mesh system", "mesh wifi", "external hard drive",
     "air purifier", "air fryer", "blender", "vacuum cleaner", "robot vacuum",
     "video doorbell",
+    // Added after writer I reported that the under-200 pool held no wired
+    // studio headphone: the pool was largely WIRELESS. This list had no
+    // wireless term at all, which was a gap in the original profile. These are
+    // real products and are junk only in a WIRED headphone pool, so they are
+    // profile scoped and a later ANC or Bluetooth wave can rank them.
+    // TESTED AND REJECTED as too broad: "bluetooth 5" (39 hits, mostly real
+    // projectors and AV receivers) and "playtime" (20 hits across receivers).
+    "bluetooth headphones", "wireless headphones", "wireless over ear",
+    "wireless earbuds", "bone conduction", "active noise cancelling headphones",
   ],
   // An NVMe drive is sold as a laptop and desktop upgrade and titles itself
   // that way, and one of this wave's own topics is the laptop upgrade. The

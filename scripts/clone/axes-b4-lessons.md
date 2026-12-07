@@ -87,3 +87,124 @@ the guide, when you need the detail:
 So the bare `under-20 / -30 / -50` caps and the family caps must find their own
 angles. Clamping voltage is taken; which picks publish no joule figure at all,
 what a spent protector does, and the protection indicator are not.
+
+---
+
+# Added by writer K, which wrote 7 surge protector slugs
+
+Writer K confirmed writer J's context finding and added the following. Where it
+contradicts writer J, writer K is later and measured more cases.
+
+## The draft still lands short, and the fix is NOT a longer description
+
+Writer K's seven first drafts came in at 3,584 to 4,790 gate words, so four of
+seven were below the 4,200 floor again even after reading writer J's warning.
+Its measured conclusion, which is more precise than writer J's:
+
+- **A 9-sentence description comes out around 230 words.** You cannot close a
+  400-word gap inside the descriptions without breaking the sentence cap.
+- **Raise every OTHER section instead.** What reliably worked: **2 extra
+  `buyingCriteria` entries at about 110 words each, one more sentence on each
+  existing criterion, and a 7th FAQ entry.**
+- **Write each description as exactly 3 paragraphs of 3 sentences.**
+  Four-sentence paragraphs produced an 11 or 12 sentence count against the cap
+  of 10 on every single draft. Three by three never failed.
+
+## More gate traps
+
+- **A `howToChoose` card must name a pick.** A card that states a category fact
+  with no product name in its text fails the gate. Writer J said the brand must
+  be in the row text; writer K confirms it for cards too.
+- **An ASIN whose title carries no brand cannot borrow one from a nearby item.**
+  Writer K wrote "Addtam 10-in-1" for B0GG8YKX5K, whose own title names no
+  brand, while the real Addtam strips are different ASINs. It caught this by
+  re-reading. **Check that every product name you write matches its own ASIN.**
+- **When you write a count, check it against the pool.** Writer K wrote "four of
+  the six print ETL" wrongly once. A sentence like that is a claim about the
+  lineup and the gates do not check it.
+- **Frames appear at exactly 4 on the excluded-user sentence.** Writer K had to
+  rewrite three: two were "wrong buy for" and "wrong choice for" variants. Vary
+  the KIND of that sentence from the first guide, not after the gate complains.
+- `opening-repeat` caught "It does not suit" opening 5 descriptions, against a
+  limit of 6. That is the excluded-user sentence migrating to the front of the
+  paragraph. Vary where it sits as well as how it reads.
+
+## Equipment warranty figures are everywhere in these records
+
+Writer K found dollar sums on most surge protector records: $200,000, $300,000,
+$350,000, $150,000, $15,000, $20,000 and $25k. **Never write any of them.**
+Write "a connected equipment warranty" and stop. This is the compliance trap
+most likely to reach a published page in this wave.
+
+## The off-class pick rule has no exception, and writer K found the edge
+
+Writer K ranked B0DCBG714D last in `gaming-setups-under-20`, a 10 ft strip with
+no joule rating and mismatched printed ratings, and flagged it in the copy as an
+extension cord with an overload switch. It then said plainly that this deviates
+from the rule and offered to drop it for five picks.
+
+**The rule has no exception: a lineup slot goes to a product that does the thing
+in the slug, or the lineup is shorter.** Labelling an off-class pick honestly
+does not discharge the problem, because a reader scanning six picks reads six
+recommendations. This is the third time on this project that a writer has filled
+a slot with a real product from the wrong class and believed the label was the
+fix. Five picks plus an intro sentence saying why the field is thin is the
+correct answer every time.
+
+## Review your own near-duplicates before you report
+
+Writer K left 2 near-dupe pairs at 0.92 unreviewed and said so, which is honest
+and still leaves the job undone. The coordinator cannot judge them as cheaply as
+you can, because you hold the context for both guides. **Open each pair, decide
+whether it is a standard's scope or a product fact two capped siblings
+legitimately share, and say which in your report.**
+
+---
+
+# Added by writer I, which wrote 13 wired headphone slugs
+
+## It templated the mandated sentences, caught itself, and still left 9 frames
+
+Writer I is the clearest demonstration on this site that **a rule which
+mandates a sentence invites a skeleton for it.** It templated the Performance
+Score disclosure, the excluded-user sentence (40 instances of one shape) and the
+`howWeEvaluated` closer, then repaired all 40 by hand, correctly refusing to use
+a noun-swap script. Its frame count still only fell from 14 to 9 at threshold 4,
+against a bar of 3, because a hand-written replacement reused across guides is
+still a shared skeleton.
+
+The lesson is about WHEN, not how: **vary the kind of these four sentences from
+the first guide you write, not after a gate names them.** The four that
+templated, with the window the gate caught:
+
+- the excluded-user sentence, "and a buyer who wants a", 6 guides
+- the wear point, "and a dirty contact is the", 6 guides
+- the warranty line, "covers manufacturing faults and not a", 6 guides
+- the comparison, "and against the it gives up", 5 guides
+- the comfort note, "press on the ears and tire", 5 guides
+
+Rotate the grammatical subject, the clause order and the sentence count, and
+anchor each to a product and a figure from THAT guide.
+
+## Word budget, a third measurement
+
+Writer I: first drafts 3,774 to 4,350 gate words, and **8 of 13 failed the
+4,200 floor.** Three writers have now undershot. Its own additions:
+- **Draft every pros and cons bullet at 62 characters or more**, not 60.
+- **Count description sentences with a script before you run finish.mjs.**
+- **Add one number-bearing sentence to each `buyingCriteria` entry.**
+
+## Records that contradict themselves are a reason to drop, not to guess
+
+Writer I dropped a Philips SHP9500CY whose feature bullets were wireless on-ear
+text contradicting its own title, and refused to use any of its figures. Writer
+K dropped a Philips unit for the same reason. **Two writers independently hit a
+contaminated Philips record.** When a record's bullets describe a different
+product from its title, drop it and say so in your report.
+
+## relatedGuides cannot point at siblings that are not registered yet
+
+Writer I's 13 guides link to published audio and computer guides rather than to
+their own siblings, because the siblings did not exist when it wrote them. That
+is correct behaviour and the coordinator re-points them with `relink.mjs` at
+registration. Do not invent a link to a slug that is not in `data/guides/`.
