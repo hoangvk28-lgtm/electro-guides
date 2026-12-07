@@ -1,1 +1,1544 @@
-{}
+[
+ {
+  "slug": "best-4k-projector-for-daylight-viewing",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-4k-projector-for-low-ceilings",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-4k-projector-for-short-throw-setups",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-4k-projector-for-gaming-with-low-input-lag",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-4k-projector-for-120-inch-screens",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-4k-projector-with-lens-shift",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-av-receiver-for-5-1-setups",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-av-receiver-for-4k-120hz-passthrough",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-av-receiver-for-two-zone-audio",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-av-receiver-for-atmos-in-a-small-room",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-av-receiver-with-phono-input",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-av-receiver-for-difficult-speaker-loads",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-for-apartments-without-existing-wiring",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-for-packages-on-the-porch",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-with-head-to-toe-view",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-for-homes-without-a-chime",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-with-existing-wiring",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-video-doorbell",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-battery-video-doorbell",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-without-subscription",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-without-wifi",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-video-doorbell-with-local-storage",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-4k-projector-under-500",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-4k-projector-under-1000",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 1000
+ },
+ {
+  "slug": "best-4k-projector-under-1500",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 1500
+ },
+ {
+  "slug": "best-av-receiver-under-300",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 300
+ },
+ {
+  "slug": "best-av-receiver-under-500",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-av-receiver-under-800",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 800
+ },
+ {
+  "slug": "best-video-doorbell-under-50",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-video-doorbell-under-75",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-video-doorbell-under-100",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-video-doorbell-under-150",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-4k-projector-for-daylight-viewing-under-500",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-4k-projector-for-daylight-viewing-under-1000",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 1000
+ },
+ {
+  "slug": "best-av-receiver-for-5-1-setups-under-300",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 300
+ },
+ {
+  "slug": "best-av-receiver-for-5-1-setups-under-500",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-video-doorbell-for-apartments-without-existing-wiring-under-50",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-video-doorbell-for-apartments-without-existing-wiring-under-75",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-4k-projector-for-low-ceilings-under-500",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-4k-projector-for-low-ceilings-under-1000",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 1000
+ },
+ {
+  "slug": "best-av-receiver-for-4k-120hz-passthrough-under-300",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 300
+ },
+ {
+  "slug": "best-av-receiver-for-4k-120hz-passthrough-under-500",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-video-doorbell-for-packages-on-the-porch-under-50",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-video-doorbell-for-packages-on-the-porch-under-75",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-4k-projector-for-short-throw-setups-under-500",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-4k-projector-for-short-throw-setups-under-1000",
+  "cluster": "4k-projector",
+  "category": "audio-video",
+  "priceCap": 1000
+ },
+ {
+  "slug": "best-av-receiver-for-two-zone-audio-under-300",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 300
+ },
+ {
+  "slug": "best-av-receiver-for-two-zone-audio-under-500",
+  "cluster": "av-receiver",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-video-doorbell-with-head-to-toe-view-under-50",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-video-doorbell-with-head-to-toe-view-under-75",
+  "cluster": "video-doorbell",
+  "category": "smart-home",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-portable-projector-for-camping",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-for-bright-rooms",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-for-ceiling-projection-in-bedroom",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-for-backyard-movie-nights",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-for-short-throw-distances",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-with-built-in-battery",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-with-netflix-built-in",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-for-iphone-mirroring",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-docking-station-for-dual-4k-monitors",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-docking-station-for-ethernet-and-power-in-one-cable",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-docking-station-that-does-not-overheat",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-kvm-switch-for-two-computers-one-monitor",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-kvm-switch-for-dual-monitors",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-kvm-switch-for-4k-60hz",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-kvm-switch-for-mac-and-pc-together",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-kvm-switch-with-usb-peripheral-sharing",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-motion-sensor-for-hallway-lights",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-motion-sensor-for-garage",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-motion-sensor-for-pets-to-not-trigger",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-motion-sensor-for-zigbee-networks",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-motion-sensor-that-runs-on-batteries-for-a-year",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-portable-projector-under-100",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-portable-projector-under-200",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-portable-projector-under-300",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 300
+ },
+ {
+  "slug": "best-portable-projector-under-500",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 500
+ },
+ {
+  "slug": "best-kvm-switch-under-30",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-kvm-switch-under-50",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-kvm-switch-under-100",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-kvm-switch-under-200",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-motion-sensor-under-20",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-motion-sensor-under-30",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-motion-sensor-under-50",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-portable-projector-for-camping-under-100",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-portable-projector-for-camping-under-200",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-kvm-switch-for-two-computers-one-monitor-under-30",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-kvm-switch-for-two-computers-one-monitor-under-50",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-motion-sensor-for-hallway-lights-under-20",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-motion-sensor-for-hallway-lights-under-30",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-portable-projector-for-bright-rooms-under-100",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-portable-projector-for-bright-rooms-under-200",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-kvm-switch-for-dual-monitors-under-30",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-kvm-switch-for-dual-monitors-under-50",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-motion-sensor-for-garage-under-20",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-motion-sensor-for-garage-under-30",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-portable-projector-for-ceiling-projection-in-bedroom-under-100",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-portable-projector-for-ceiling-projection-in-bedroom-under-200",
+  "cluster": "portable-projector",
+  "category": "audio-video",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-kvm-switch-for-4k-60hz-under-30",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-kvm-switch-for-4k-60hz-under-50",
+  "cluster": "kvm-switch",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-motion-sensor-for-pets-to-not-trigger-under-20",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-motion-sensor-for-pets-to-not-trigger-under-30",
+  "cluster": "motion-sensor",
+  "category": "smart-home",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-docking-station-for-macbook-pro",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-docking-station-for-dell-laptops",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-docking-station-for-thunderbolt-4",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-usb-c-docking-station",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-for-home-office",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-for-gaming-pc",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-for-wifi-router-and-modem",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-for-nas",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-for-sump-pumps",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-with-pure-sine-wave-output",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-ups-battery-backup-with-replaceable-batteries",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-surge-protector-for-home-theatre",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-surge-protector-for-behind-a-desk",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-surge-protector-with-usb-c-ports",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-electric-blanket-for-couples-with-dual-controls",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": null
+ },
+ {
+  "slug": "best-electric-blanket-for-queen-beds",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": null
+ },
+ {
+  "slug": "best-electric-blanket-for-recliners",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": null
+ },
+ {
+  "slug": "best-electric-blanket-with-low-emf",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": null
+ },
+ {
+  "slug": "best-electric-blanket-that-is-machine-washable",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": null
+ },
+ {
+  "slug": "best-docking-station-under-50",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-docking-station-under-100",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-docking-station-under-150",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-docking-station-under-250",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 250
+ },
+ {
+  "slug": "best-ups-battery-backup-under-50",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-ups-battery-backup-under-100",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-ups-battery-backup-under-200",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-ups-battery-backup-under-300",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 300
+ },
+ {
+  "slug": "best-electric-blanket-under-40",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 40
+ },
+ {
+  "slug": "best-electric-blanket-under-60",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 60
+ },
+ {
+  "slug": "best-electric-blanket-under-100",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-docking-station-for-macbook-pro-under-50",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-docking-station-for-macbook-pro-under-100",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-ups-battery-backup-for-home-office-under-50",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-ups-battery-backup-for-home-office-under-100",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-electric-blanket-for-couples-with-dual-controls-under-40",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 40
+ },
+ {
+  "slug": "best-electric-blanket-for-couples-with-dual-controls-under-60",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 60
+ },
+ {
+  "slug": "best-docking-station-for-dual-4k-monitors-under-50",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-docking-station-for-dual-4k-monitors-under-100",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-ups-battery-backup-for-gaming-pc-under-50",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-ups-battery-backup-for-gaming-pc-under-100",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-electric-blanket-for-queen-beds-under-40",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 40
+ },
+ {
+  "slug": "best-electric-blanket-for-queen-beds-under-60",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 60
+ },
+ {
+  "slug": "best-docking-station-for-dell-laptops-under-50",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-docking-station-for-dell-laptops-under-100",
+  "cluster": "docking-station",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-ups-battery-backup-for-wifi-router-and-modem-under-50",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-ups-battery-backup-for-wifi-router-and-modem-under-100",
+  "cluster": "ups-battery-backup",
+  "category": "computers-laptops",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-surge-protector-for-behind-a-desk-under-20",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-surge-protector-for-behind-a-desk-under-30",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-electric-blanket-for-recliners-under-40",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 40
+ },
+ {
+  "slug": "best-electric-blanket-for-recliners-under-60",
+  "cluster": "electric-blanket",
+  "category": "home-appliances",
+  "priceCap": 60
+ },
+ {
+  "slug": "best-wired-headphones-for-airplane-armrest-jacks",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-for-nintendo-switch",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-with-inline-mic",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-for-mixing-at-home",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-for-high-impedance-sources",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-for-kids",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-with-detachable-cable",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-closed-back-wired-headphones",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-open-back-wired-headphones",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": null
+ },
+ {
+  "slug": "best-surge-protector-for-gaming-setups",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-surge-protector-with-flat-plug",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-surge-protector-for-outdoor-use",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wall-mounted-surge-protector",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-toaster-oven-for-small-kitchens",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": null
+ },
+ {
+  "slug": "best-toaster-oven-for-toast-and-bake-together",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": null
+ },
+ {
+  "slug": "best-toaster-oven-for-12-inch-pizza",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": null
+ },
+ {
+  "slug": "best-toaster-oven-for-dorm-rooms",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": null
+ },
+ {
+  "slug": "best-toaster-oven-with-convection",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": null
+ },
+ {
+  "slug": "best-countertop-toaster-oven",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": null
+ },
+ {
+  "slug": "best-wired-headphones-under-30",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-wired-headphones-under-50",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-wired-headphones-under-100",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-wired-headphones-under-200",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-surge-protector-under-20",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-surge-protector-under-30",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-surge-protector-under-50",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-toaster-oven-under-50",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-toaster-oven-under-75",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-toaster-oven-under-100",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-toaster-oven-under-200",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 200
+ },
+ {
+  "slug": "best-wired-headphones-for-airplane-armrest-jacks-under-30",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-wired-headphones-for-airplane-armrest-jacks-under-50",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-surge-protector-for-home-theatre-under-20",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-surge-protector-for-home-theatre-under-30",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-toaster-oven-for-small-kitchens-under-50",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-toaster-oven-for-small-kitchens-under-75",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-wired-headphones-for-nintendo-switch-under-30",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-wired-headphones-for-nintendo-switch-under-50",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-surge-protector-for-gaming-setups-under-20",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-surge-protector-for-gaming-setups-under-30",
+  "cluster": "surge-protector",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-toaster-oven-for-toast-and-bake-together-under-50",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-toaster-oven-for-toast-and-bake-together-under-75",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-wired-headphones-with-inline-mic-under-30",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-wired-headphones-with-inline-mic-under-50",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-toaster-oven-for-12-inch-pizza-under-50",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-toaster-oven-for-12-inch-pizza-under-75",
+  "cluster": "toaster-oven",
+  "category": "kitchen-electronics",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-wired-headphones-for-mixing-at-home-under-30",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-wired-headphones-for-mixing-at-home-under-50",
+  "cluster": "wired-headphones",
+  "category": "audio-video",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-gaming-laptops",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-17-inch-laptops",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-lap-use",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-quiet-operation",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-laptop-cooling-pad-with-adjustable-height",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": null
+ },
+ {
+  "slug": "best-nvme-ssd-for-ps5-expansion",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-nvme-ssd-for-steam-deck",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-nvme-ssd-for-laptop-upgrade",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-nvme-ssd-for-sustained-writes-without-a-dram-cache",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-nvme-ssd-for-gen-5-boards",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-nvme-ssd-that-runs-cool-without-a-heatsink",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": null
+ },
+ {
+  "slug": "best-robot-mop-for-tile-floors",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-robot-mop-for-sticky-kitchen-floors",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-robot-mop-for-hardwood",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-robot-mop-with-self-cleaning-base",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-robot-mop-that-scrubs-rather-than-drags",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-laptop-cooling-pad-under-20",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-laptop-cooling-pad-under-30",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-laptop-cooling-pad-under-50",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-nvme-ssd-under-50",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-nvme-ssd-under-75",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-nvme-ssd-under-100",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-nvme-ssd-under-150",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-nvme-ssd-under-250",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 250
+ },
+ {
+  "slug": "best-robot-mop-under-150",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-robot-mop-under-250",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 250
+ },
+ {
+  "slug": "best-robot-mop-under-400",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 400
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-gaming-laptops-under-20",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-gaming-laptops-under-30",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-nvme-ssd-for-ps5-expansion-under-50",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-nvme-ssd-for-ps5-expansion-under-75",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-robot-mop-for-tile-floors-under-150",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-robot-mop-for-tile-floors-under-250",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 250
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-17-inch-laptops-under-20",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-17-inch-laptops-under-30",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-nvme-ssd-for-steam-deck-under-50",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-nvme-ssd-for-steam-deck-under-75",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-robot-mop-for-sticky-kitchen-floors-under-150",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-robot-mop-for-sticky-kitchen-floors-under-250",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 250
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-lap-use-under-20",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 20
+ },
+ {
+  "slug": "best-laptop-cooling-pad-for-lap-use-under-30",
+  "cluster": "laptop-cooling-pad",
+  "category": "computers-laptops",
+  "priceCap": 30
+ },
+ {
+  "slug": "best-nvme-ssd-for-laptop-upgrade-under-50",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-nvme-ssd-for-laptop-upgrade-under-75",
+  "cluster": "nvme-ssd",
+  "category": "networking-storage",
+  "priceCap": 75
+ },
+ {
+  "slug": "best-robot-mop-for-hardwood-under-150",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-robot-mop-for-hardwood-under-250",
+  "cluster": "robot-mop",
+  "category": "smart-home",
+  "priceCap": 250
+ },
+ {
+  "slug": "best-pet-camera-with-treat-dispenser",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-pet-camera-for-dogs-with-separation-anxiety",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-pet-camera-for-cats",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-pet-camera-with-two-way-audio",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-pet-camera-without-subscription",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": null
+ },
+ {
+  "slug": "best-pet-camera-under-50",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-pet-camera-under-100",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-pet-camera-under-150",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 150
+ },
+ {
+  "slug": "best-pet-camera-with-treat-dispenser-under-50",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-pet-camera-with-treat-dispenser-under-100",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-pet-camera-for-dogs-with-separation-anxiety-under-50",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-pet-camera-for-dogs-with-separation-anxiety-under-100",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 100
+ },
+ {
+  "slug": "best-pet-camera-for-cats-under-50",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 50
+ },
+ {
+  "slug": "best-pet-camera-for-cats-under-100",
+  "cluster": "pet-camera",
+  "category": "smart-home",
+  "priceCap": 100
+ }
+]

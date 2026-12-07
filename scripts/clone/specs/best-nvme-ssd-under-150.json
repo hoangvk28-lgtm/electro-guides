@@ -9,8 +9,8 @@
   "metaDescription": "Six NVMe SSDs under $150 where capacity changes write speed: 1TB against 500GB and 512GB, with printed TBW, terms and why a 2TB drive is not on the list.",
   "introParagraphs": [
     "The usual advice at this price is to buy 2TB, and the honest answer is that a 2TB drive does not sit comfortably under this cap in the field we can read. What does appear is 1TB, and a handful of 500GB and 512GB drives from the same families, which makes the cap a good place to see what capacity does to speed. The same model at two sizes is two different drives on the write side. That is the single most useful fact for a buyer at this cap.",
-    "A flash drive writes by spreading data across its NAND chips, and a smaller drive has fewer chips and usually a smaller cache. That is why a family's headline write figure belongs to a size, and why the 500GB drive of a family is often slower than the 1TB. The practical consequence is that the capacity you buy sets how long a big copy stays fast.",
-    "This guide ranks six drives by what each prints for its own capacity, shows the size effect where a maker prints both, and says plainly that no 2TB drive appears. The Gen 5 and sustained-write guides argue the extremes, and the lower caps argue small drives. We score each pick on how well it uses its size, which is judgement and not data."
+    "A flash drive writes by spreading data across its NAND chips, and a smaller drive has fewer chips and usually a smaller cache. A family's headline write figure belongs to a size for this reason, and the 500GB drive of a family is often slower than the 1TB. The practical consequence is that the capacity you buy sets how long a big copy stays fast.",
+    "The six drives here are placed by what each prints for its own capacity, shows the size effect where a maker prints both, and says plainly that no 2TB drive appears. The Gen 5 and sustained-write guides argue the extremes, and the lower caps argue small drives. We score each pick on how well it uses its size, which is judgement and not data."
   ],
   "expertTake": "At this cap buy the largest size that fits, because capacity is both room and write speed. A 1TB drive that prints a TBW and a five year term is a better buy than a faster 500GB drive with a family figure on its page. Read the speed printed for your size, since the 500GB and 1TB of one model are not the same drive. If you need 2TB, expect to step up a cap. The SUNEAST 1TB is the drive I would start from.",
   "products": [
@@ -666,16 +666,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD Under $100",
-      "href": "/guide/best-nvme-ssd-under-100"
+      "title": "Best NVMe SSD for Steam Deck",
+      "href": "/guide/best-nvme-ssd-for-steam-deck"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
     },
     {
       "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
       "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
     },
     {
-      "title": "Best NVMe SSD for Gen 5 Boards",
-      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
+      "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
+      "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
+    },
+    {
+      "title": "Best NVMe SSD Under $100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best NVMe SSD Under $250",
+      "href": "/guide/best-nvme-ssd-under-250"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31L8EYzah9L._SL500_.jpg"

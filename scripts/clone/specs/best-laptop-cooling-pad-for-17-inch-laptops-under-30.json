@@ -346,7 +346,7 @@
           "value": "Lifetime support, registration required"
         }
       ],
-      "description": "The TECKNET puts three 110mm fans at a slow 1200 RPM under a pad with rubber pads on both the surface and the base, and that pairing makes it the quietest layout I can describe from stated figures in this guide. It states 12 to 17 inches, two heights and a dedicated fan switch, and one USB port powers the pad while the other passes through. Lifetime support is stated with registration required.\n\nIt sits last because its stated limit of 17 inches leaves a 17.3 inch laptop hanging, and because three 110mm fans cover a smaller part of a big laptop's base than a six fan layout does. No surface material is stated, so the stiffness question this guide asks cannot be answered for it, and no CFM or noise figure is printed. I read lifetime support as a service promise, not a hardware warranty.\n\nReal cooling capacity for a hot machine is the thing this pad cannot supply, and a heavy gaming laptop will outwork three 110mm fans. Good for a quiet desk and a thin 17 inch work laptop. A buyer with a hot 17.3 inch machine should look at the ENHANCE, which states 85 CFM.",
+      "description": "The TECKNET puts three 110mm fans at a slow 1200 RPM under a pad with rubber pads on both the surface and the base, and that pairing makes it the quietest layout I can describe from stated figures in this guide. It states 12 to 17 inches, two heights and a dedicated fan switch, and one USB port powers the pad while the other passes through. Lifetime support is stated with registration required.\n\nIt sits last because its stated limit of 17 inches leaves a 17.3 inch laptop hanging, and because three 110mm fans cover a smaller part of a big laptop's base than a six fan layout does. No surface material is stated, so the stiffness question this guide asks cannot be answered for it, and no CFM or noise figure is printed. I read lifetime support as a service promise, not a hardware warranty.\n\nReal cooling capacity for a hot machine is the thing this pad cannot supply, and a heavy gaming laptop will outwork three 110mm fans. Good for a quiet desk and a thin 17 inch work laptop. A hot 17.3 inch machine is the ENHANCE's territory, and it states 85 CFM.",
       "bestFor": "A thin 17 inch work laptop on a quiet desk.",
       "pros": [
         "Three 110mm fans at a slow 1200 RPM are the calmest layout here",
@@ -378,7 +378,7 @@
     },
     {
       "criterion": "Stated airflow, with a speed attached",
-      "explanation": "The ENHANCE prints 85 CFM at up to 2500 RPM, which is the one airflow figure in this lineup that comes with a speed. The S035 states two RPM ranges and no CFM, and the Amazon Basics, LIANGSTAR and havit state none. CFM with no test condition is a ceiling, and I treat the ENHANCE's as a ceiling at 2500 RPM, not as a measured result. A buyer who wants to know whether a pad moves enough air for a hot 17.3 inch gaming laptop has one figure to read, and it is the ENHANCE's. The LIANGSTAR's three or six fan switch is an airflow control with no figure behind it, and I would use it as a coarse dial."
+      "explanation": "The ENHANCE prints 85 CFM at up to 2500 RPM, which is the one airflow figure in this lineup that comes with a speed. The S035 states two RPM ranges and no CFM, and the Amazon Basics, LIANGSTAR and havit state none. CFM with no test condition is a ceiling, and I treat the ENHANCE's as a ceiling at 2500 RPM, not as a measured result. To know whether a pad moves enough air for a hot 17.3 inch gaming laptop, you have one figure to read, and it is the ENHANCE's. The LIANGSTAR's three or six fan switch is an airflow control with no figure behind it, and I would use it as a coarse dial."
     },
     {
       "criterion": "Fan layout under a deep chassis",
@@ -398,7 +398,7 @@
     },
     {
       "criterion": "Noise, where a figure exists",
-      "explanation": "None of the six states a decibel figure. The S035's two RPM ranges and the TECKNET's 1200 RPM are the nearest clues, and the ENHANCE's 2500 RPM is the loudest ceiling. Judge noise by fan size and speed, and treat quiet as an unproven word. The ENHANCE's six fans at 2500 RPM are the likeliest source of sound, so a quiet bedroom is not its home. The TECKNET's 1200 RPM trio is the one I would expect to fade into a room."
+      "explanation": "A decibel figure is stated by no pad in the lineup. The S035's two RPM ranges and the TECKNET's 1200 RPM are the nearest clues, and the ENHANCE's 2500 RPM is the loudest ceiling. Judge noise by fan size and speed, and treat quiet as an unproven word. The ENHANCE's six fans at 2500 RPM are the likeliest source of sound, so a quiet bedroom is not its home. The TECKNET's 1200 RPM trio is the one I would expect to fade into a room."
     }
   ],
   "howWeEvaluated": [
@@ -690,28 +690,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Laptop Cooling Pad for Gaming Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops"
-    },
-    {
-      "title": "Best Laptop Cooling Pad for 17 Inch Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-17-inch-laptops"
-    },
-    {
       "title": "Best Laptop Cooling Pad for Quiet Operation",
       "href": "/guide/best-laptop-cooling-pad-for-quiet-operation"
     },
     {
-      "title": "Best Docking Stations Under 100",
-      "href": "/guide/best-docking-station-under-100"
+      "title": "Best Laptop Cooling Pad Under $20",
+      "href": "/guide/best-laptop-cooling-pad-under-20"
     },
     {
-      "title": "Best Docking Station for MacBook Pro",
-      "href": "/guide/best-docking-station-for-macbook-pro"
+      "title": "Best Laptop Cooling Pad Under $30",
+      "href": "/guide/best-laptop-cooling-pad-under-30"
     },
     {
-      "title": "Best Docking Station for Dell Laptops",
-      "href": "/guide/best-docking-station-for-dell-laptops"
+      "title": "Best Laptop Cooling Pad Under $50",
+      "href": "/guide/best-laptop-cooling-pad-under-50"
+    },
+    {
+      "title": "Best Laptop Cooling Pad with Adjustable Height",
+      "href": "/guide/best-laptop-cooling-pad-with-adjustable-height"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for 17 Inch Laptops",
+      "href": "/guide/best-laptop-cooling-pad-for-17-inch-laptops"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41CLpIyGqqL._SL500_.jpg"

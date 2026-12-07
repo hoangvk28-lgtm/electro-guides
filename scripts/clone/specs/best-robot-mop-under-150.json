@@ -399,7 +399,7 @@
     },
     {
       "criterion": "Rugs and the missing lift",
-      "explanation": "No pick at this cap prints a mop lift. The Lefant M2 Plus avoids carpet when the mop holder is attached and boosts suction when it is removed, and the Tikom needs you to manage carpet. A wet pad on a rug is the main risk, so plan boundaries in the app or remove rugs. The cap that follows is where lift figures begin to appear."
+      "explanation": "A mop lift is printed by no pick at this cap. The Lefant M2 Plus avoids carpet when the mop holder is attached and boosts suction when it is removed, and the Tikom needs you to manage carpet. A wet pad on a rug is the main risk, so plan boundaries in the app or remove rugs. The cap that follows is where lift figures begin to appear."
     },
     {
       "criterion": "Suction is not a mop figure",
@@ -433,7 +433,7 @@
     },
     {
       "title": "Performance Score and what it reflects",
-      "description": "At this cap the Performance Score favours honest figures over big ones. Read the score as an opinion informed by the team's handling of these machines and by what each maker prints, not as a measurement. A pick that printed a scrub rate or a tank could outscore a bigger-sounding robot that printed only Pa."
+      "description": "The Performance Score favours honest figures over big ones at this cap. Read the score as an opinion informed by the team's handling of these machines and by what each maker prints, not as a measurement. A pick that printed a scrub rate or a tank could outscore a bigger-sounding robot that printed only Pa."
     }
   ],
   "howToChoose": [
@@ -685,12 +685,28 @@
   "readTime": "16 min",
   "relatedGuides": [
     {
-      "title": "Best Battery Video Doorbell",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Robot Mops for Hardwood Floors",
+      "href": "/guide/best-robot-mop-for-hardwood"
     },
     {
-      "title": "Best Motion Sensor for Pets to Not Trigger",
-      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+      "title": "Best Robot Mop for Hardwood Under $150",
+      "href": "/guide/best-robot-mop-for-hardwood-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
+    },
+    {
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41EZtwVnThL._SL500_.jpg"

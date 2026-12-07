@@ -231,7 +231,7 @@
           "value": "3-year limited, subject to TBW"
         }
       ],
-      "description": "The Taimi OL is the unusual drive at this cap: it ships with a pre-installed copper and graphene heatsink that the text calls ultra-thin, and it prints speeds for each capacity in the family. For 256GB it states 2,300 MB/s read and 1,200 MB/s write, and it lists 512GB at 3,500 and 1,300 and 128GB at 1,600 and 1,000, which is the right way to publish a range.\n\nThe heatsink is the point to check on a laptop, because any added height can stop a bottom cover closing. The text says it will not interfere with motherboard covers, and no thickness is printed. A 3 year limited warranty is stated subject to TBW limits, and no TBW figure is given, so the term has an unknown ceiling.\n\nA buyer who wants a TBW at 256GB gets none here, and a very thin laptop cannot afford the heatsink risk. For a laptop with a little spare height where the owner wants some thermal margin and a 256GB drive, it is a reasonable pick. I rank it fourth because its endurance is the least defined of the group, even though its speed table is the most honest.",
+      "description": "The Taimi OL is the unusual drive at this cap: it ships with a pre-installed copper and graphene heatsink that the text calls ultra-thin, and it prints speeds for each capacity in the family. For 256GB it states 2,300 MB/s read and 1,200 MB/s write, and it lists 512GB at 3,500 and 1,300 and 128GB at 1,600 and 1,000, which is the right way to publish a range.\n\nThe heatsink is the point to check on a laptop, because any added height can stop a bottom cover closing. The text says it will not interfere with motherboard covers, and no thickness is printed. A 3 year limited warranty is stated subject to TBW limits, and no TBW figure is given, so the term has an unknown ceiling.\n\nNo TBW is published at 256GB, and a very thin laptop cannot afford the heatsink risk. For a laptop with a little spare height where the owner wants some thermal margin and a 256GB drive, it is a reasonable pick. I rank it fourth because its endurance is the least defined of the group, even though its speed table is the most honest.",
       "bestFor": "A 256GB laptop upgrade with a little spare bay height for a thin heatsink.",
       "pros": [
         "Prints read and write speeds for each capacity in the family",
@@ -383,7 +383,7 @@
     },
     {
       "criterion": "Sleep states and laptop battery",
-      "explanation": "Laptop battery life depends on how well a drive drops into low power states. Only the INLAND TN320 names APST, ASPM and L1.2, the standard sleep modes, and the Acclamator and Fikwot FX520 state low power without naming a state. A drive that cannot sleep drains the battery faster. At this cap the INLAND is the one that gives the evidence. If the laptop is a travel machine, that detail beats 200 MB/s of read speed. The Acclamator and the Fikwot FX520 may sleep as well, but neither says which states it supports."
+      "explanation": "Laptop battery life depends on how well a drive drops into low power states. Only the INLAND TN320 names APST, ASPM and L1.2, the standard sleep modes, and the Acclamator and Fikwot FX520 state low power without naming a state. A drive that cannot sleep drains the battery faster. The INLAND is the one that gives the evidence at this cap. If the laptop is a travel machine, that detail beats 200 MB/s of read speed. The Acclamator and the Fikwot FX520 may sleep as well, but neither says which states it supports."
     },
     {
       "criterion": "Heatsinks and bay height",
@@ -659,16 +659,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD for Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
     },
     {
       "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
       "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
     },
     {
-      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
-      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+      "title": "Best NVMe SSD Under $100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best NVMe SSD Under $150",
+      "href": "/guide/best-nvme-ssd-under-150"
+    },
+    {
+      "title": "Best NVMe SSD Under $250",
+      "href": "/guide/best-nvme-ssd-under-250"
+    },
+    {
+      "title": "Best NVMe SSD Under $50",
+      "href": "/guide/best-nvme-ssd-under-50"
     }
   ],
   "categorySlug": "networking-storage",

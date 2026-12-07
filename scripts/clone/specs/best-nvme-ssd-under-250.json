@@ -110,7 +110,7 @@
           "value": "5-year limited"
         }
       ],
-      "description": "The SIX X7400 gives the clearest written term among the fast drives: a five year limited warranty, with a kit that includes screws, a screwdriver and a heatsink. It prints 7,350 MB/s read on PCIe Gen 4 x4 and describes itself as ready for laptop, desktop or PS5 expansion. In a field where most makers print nothing about their terms, that is a real offer.\n\nIt prints no write speed, no TBW, no DRAM statement and no NAND type, which makes it the thinnest sheet in the guide beyond the term. The text also claims a 40 percent performance gain for heavy-duty applications without naming a baseline, and I would ignore it. A heatsink in the kit is useful for a desktop and a console, and it adds height that a laptop bay may not have.\n\nThe five years and the kit are why it ranks second. No sustained-write figure is printed, though a term and cooling in one box is a real offer. If you want a printed speed pair, the Samsung gives you one and the SIX gives you the warranty.",
+      "description": "The SIX X7400 gives the clearest written term among the fast drives: a five year limited warranty, with a kit that includes screws, a screwdriver and a heatsink. It prints 7,350 MB/s read on PCIe Gen 4 x4 and describes itself as ready for laptop, desktop or PS5 expansion. In a field where most makers print nothing about their terms, that is a real offer.\n\nIt prints no write speed, no TBW, no DRAM statement and no NAND type, which makes it the thinnest sheet in the guide beyond the term. The text also claims a 40 percent performance gain for heavy-duty applications without naming a baseline, and I would ignore it. A heatsink in the kit is useful for a desktop and a console, and it adds height that a laptop bay may not have.\n\nThe five years and the kit are why it ranks second. No sustained-write figure is printed, though a term and cooling in one box is a real offer. The Samsung gives you a printed speed pair and the SIX gives you the warranty.",
       "bestFor": "A desktop or console buyer who wants a five year term and a heatsink kit.",
       "pros": [
         "The five year limited warranty is spelled out in the text",
@@ -286,7 +286,7 @@
           "value": "SANDISK Dashboard"
         }
       ],
-      "description": "The Optimus 5100 at 1TB is the only drive here with a TBW printed anywhere on its page, and the figure belongs to the 4TB model, which is why this guide cannot use it. SANDISK prints 7,100 MB/s read and 6,700 MB/s write for the 1TB drive, a power efficient design and 8th generation BiCS QLC NAND. A buyer who reads 1,200 TBW off the page is reading the wrong drive.\n\nQLC is the cost of the efficiency and the price, since it falls to a lower write rate than TLC once the cache fills. No DRAM statement and no warranty term appear for the 1TB model. The Dashboard software offers health reporting and firmware updates.\n\nThe drive is an honest QLC read-heavy choice, and its sheet is the most candid about the NAND among the fast drives. It is not the pick for a buyer who writes large files, and it is the wrong one for anyone who wants an endurance number at 1TB. I rank it fifth because the SN7100 states a better flash, and the Optimus remains the better value if the sticker price is lower.",
+      "description": "The Optimus 5100 at 1TB is the only drive here with a TBW printed anywhere on its page, and the figure belongs to the 4TB model, which is why this guide cannot use it. SANDISK prints 7,100 MB/s read and 6,700 MB/s write for the 1TB drive, a power efficient design and 8th generation BiCS QLC NAND. A buyer who reads 1,200 TBW off the page is reading the wrong drive.\n\nQLC is the cost of the efficiency and the price, since it falls to a lower write rate than TLC once the cache fills. No DRAM statement and no warranty term appear for the 1TB model. The Dashboard software offers health reporting and firmware updates.\n\nThe drive is an honest QLC read-heavy choice, and its sheet is the most candid about the NAND among the fast drives. For large file writes it is not the pick, and it is the wrong one for anyone who wants an endurance number at 1TB. I rank it fifth because the SN7100 states a better flash, and the Optimus remains the better value if the sticker price is lower.",
       "bestFor": "A read-heavy laptop or desktop where a plain QLC statement is acceptable.",
       "pros": [
         "Names 8th generation BiCS QLC plainly, so the trade-off is honest",
@@ -641,7 +641,7 @@
   "faq": [
     {
       "q": "Do any of these drives have DRAM?",
-      "a": "None of the six states it. A DRAM chip holds the address map and helps random access, and a page that does not mention it should be treated as unproven. A high price is not evidence. The Samsung 990 prints strong random IOPS, which hints at a capable controller and does not settle the question. The SUNEAST in the cheaper guide is silent on it too."
+      "a": "No drive in this lineup states it. A DRAM chip holds the address map and helps random access, and a page that does not mention it should be treated as unproven. A high price is not evidence. The Samsung 990 prints strong random IOPS, which hints at a capable controller and does not settle the question. The SUNEAST in the cheaper guide is silent on it too."
     },
     {
       "q": "Which drive prints a TBW?",
@@ -657,7 +657,7 @@
     },
     {
       "q": "Is the replaced WD_Black SN7100 still a good buy?",
-      "a": "It can be. The maker says the SANDISK Optimus GX 7100 replaced it, which signals stock and support risk and not a performance fault. Its TLC statement is the best in the field. I would buy it only if the price reflects the replacement. The Samsung 990 is the current alternative."
+      "a": "It can be. SanDisk says the Optimus GX 7100 replaced it, which signals stock and support risk and not a performance fault. Its TLC statement is the best in the field. I would buy it only if the price reflects the replacement. The Samsung 990 is the current alternative."
     },
     {
       "q": "Can I use these in a PS5?",
@@ -670,16 +670,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD Under $150",
-      "href": "/guide/best-nvme-ssd-under-150"
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
     },
     {
       "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
       "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
     },
     {
-      "title": "Best NVMe SSD for Gen 5 Boards",
-      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
+      "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
+      "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
+    },
+    {
+      "title": "Best NVMe SSD Under $100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best NVMe SSD Under $150",
+      "href": "/guide/best-nvme-ssd-under-150"
+    },
+    {
+      "title": "Best NVMe SSD Under $50",
+      "href": "/guide/best-nvme-ssd-under-50"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31ESoREJ2aL._SL500_.jpg"

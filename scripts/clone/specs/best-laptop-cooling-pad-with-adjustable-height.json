@@ -10,7 +10,7 @@
   "introParagraphs": [
     "Ergonomic is the most overused word on a cooling pad's box, and it is almost never a specification. A pad that lifts your laptop two inches at the back and one that lifts it five are both called ergonomic, and what you need to know is how many positions it has and where they start and stop.",
     "Height matters on a cooling pad for two reasons that pull in different directions. A steeper tilt lifts the keyboard toward your wrists and opens a gap under the laptop for air, and a flatter tilt keeps the wrist straighter and the pad steadier.",
-    "This guide ranks six pads on the number of steps, the angle range where one is stated, and what stops a laptop sliding on the top step, and it is clear about which pads publish nothing beyond a count."
+    "The ranking of six pads rests on the number of steps, the angle range where one is stated, and what stops a laptop sliding on the top step, and it is clear about which pads publish nothing beyond a count."
   ],
   "expertTake": "Look for a stated angle range before you count steps, because eight positions that differ by a degree are worth less than four that span a real range. Then check what stops the laptop sliding on the top step and match the stated size range to your chassis with a margin. Fans and lights come last, and a pad that tells you only that it is ergonomic has told you nothing.",
   "products": [
@@ -568,7 +568,7 @@
     {
       "spec": "9 to 28 degrees",
       "meaning": "The LIENS's stated angle range across its four steps.",
-      "watchFor": "It is the only angle range printed in this guide."
+      "watchFor": "No other angle range is printed in this guide."
     },
     {
       "spec": "2.3 to 5.1 inches",
@@ -655,28 +655,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Laptop Cooling Pad for Gaming Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops"
+      "title": "Best Laptop Cooling Pad for Gaming Laptops Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops-under-30"
     },
     {
-      "title": "Best Laptop Cooling Pad for 17 Inch Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-17-inch-laptops"
+      "title": "Best Laptop Cooling Pad for Lap Use",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for Lap Use Under $20",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-20"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for Lap Use Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-30"
     },
     {
       "title": "Best Laptop Cooling Pad for Quiet Operation",
       "href": "/guide/best-laptop-cooling-pad-for-quiet-operation"
     },
     {
-      "title": "Best Docking Stations Under 100",
-      "href": "/guide/best-docking-station-under-100"
-    },
-    {
-      "title": "Best Docking Station for MacBook Pro",
-      "href": "/guide/best-docking-station-for-macbook-pro"
-    },
-    {
-      "title": "Best Docking Station for Dell Laptops",
-      "href": "/guide/best-docking-station-for-dell-laptops"
+      "title": "Best Laptop Cooling Pad Under $20",
+      "href": "/guide/best-laptop-cooling-pad-under-20"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41bJENsXGEL._SL500_.jpg"

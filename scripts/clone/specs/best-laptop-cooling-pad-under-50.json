@@ -230,7 +230,7 @@
           "value": "2.56 pounds"
         }
       ],
-      "description": "Kootek is the pass through pick: a dual USB hub returns the ports the pad takes, and the pad states fan sizes and lets you run one fan, four or all five. A 4.72 inch fan and four 2.76 inch fans with six heights and two front stoppers make it a complete desk pad. It is the one with the clearest answer for a laptop short of ports.\n\nKootek warns that the cable should plug into a 5V 1A adapter, because a weak port can leave the fans stalled or slow, and the USB to USB cable needs an adapter on a USB-C laptop. No CFM is stated. At 2.56 pounds it adds noticeable weight to a bag.\n\nThe 17 inch limit leaves a 17.3 inch laptop hanging, and nothing is stated for a metal build or an airflow figure. I rank it fourth because its materials are not stated. It is a good value for the hub.",
+      "description": "Kootek is the pass through pick: a dual USB hub returns the ports the pad takes, and the pad states fan sizes and lets you run one fan, four or all five. A 4.72 inch fan and four 2.76 inch fans with six heights and two front stoppers make it a complete desk pad. Its answer for a laptop short of ports is the clearest here.\n\nKootek warns that the cable should plug into a 5V 1A adapter, because a weak port can leave the fans stalled or slow, and the USB to USB cable needs an adapter on a USB-C laptop. No CFM is stated. At 2.56 pounds it adds noticeable weight to a bag.\n\nThe 17 inch limit leaves a 17.3 inch laptop hanging, and nothing is stated for a metal build or an airflow figure. I rank it fourth because its materials are not stated. It is a good value for the hub.",
       "bestFor": "A 15 to 17 inch laptop with few ports that wants a hub on the pad.",
       "pros": [
         "Dual USB hub returns the ports that the pad itself takes up",
@@ -394,7 +394,7 @@
     },
     {
       "criterion": "Noise figures that can be believed",
-      "explanation": "The AICHESON RGB states a 28 dBA floor and TECKNET states under 35 dB, and the others use adjectives. TECKNET's 3600 RPM fans make a 35 dB ceiling hard to believe, since small fans at that speed are rarely quiet, and the AICHESON's single large fan makes its figure more plausible. Neither names a fan speed beside the figure, so both are ceilings. I would hear the AICHESON at 1000 RPM before trusting the floor. None of the six states a measured noise reading at a named fan speed, so every figure is a ceiling or a floor. I would treat the AICHESON's 28 dBA as the best case and its 2200 RPM top as the case that decides whether it stays in a shared room."
+      "explanation": "The AICHESON RGB states a 28 dBA floor and TECKNET states under 35 dB, and the others use adjectives. TECKNET's 3600 RPM fans make a 35 dB ceiling hard to believe, since small fans at that speed are rarely quiet, and the AICHESON's single large fan makes its figure more plausible. Neither names a fan speed beside the figure, so both are ceilings. I would hear the AICHESON at 1000 RPM before trusting the floor. Noise is never stated as a measured reading at a named fan speed, so every figure is a ceiling or a floor. I would treat the AICHESON's 28 dBA as the best case and its 2200 RPM top as the case that decides whether it stays in a shared room."
     },
     {
       "criterion": "What the top cap buys",
@@ -689,28 +689,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Laptop Cooling Pad for Gaming Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops"
+      "title": "Best Laptop Cooling Pad for Lap Use Under $20",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-20"
     },
     {
-      "title": "Best Laptop Cooling Pad for 17 Inch Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-17-inch-laptops"
+      "title": "Best Laptop Cooling Pad for Lap Use Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-30"
     },
     {
       "title": "Best Laptop Cooling Pad for Quiet Operation",
       "href": "/guide/best-laptop-cooling-pad-for-quiet-operation"
     },
     {
-      "title": "Best Docking Stations Under 50",
-      "href": "/guide/best-docking-station-under-50"
+      "title": "Best Laptop Cooling Pad Under $20",
+      "href": "/guide/best-laptop-cooling-pad-under-20"
     },
     {
-      "title": "Best USB-C Docking Station",
-      "href": "/guide/best-usb-c-docking-station"
+      "title": "Best Laptop Cooling Pad Under $30",
+      "href": "/guide/best-laptop-cooling-pad-under-30"
     },
     {
-      "title": "Best Docking Station That Does Not Overheat",
-      "href": "/guide/best-docking-station-that-does-not-overheat"
+      "title": "Best Laptop Cooling Pad with Adjustable Height",
+      "href": "/guide/best-laptop-cooling-pad-with-adjustable-height"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/51ytG7vkn4L._SL500_.jpg"

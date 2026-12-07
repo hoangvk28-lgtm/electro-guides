@@ -6,7 +6,7 @@
   "introParagraphs": [
     "Once a toaster oven has a respectable timer, the next question is how it browns bread. That sounds like a small point, but it separates a machine that turns out a golden slice every morning from one that scorches the first batch and underdoes the second. Toast browns through close radiant heat from the top and bottom elements, so everything depends on how those elements are driven and whether anything tells the oven what the cavity temperature is when the bread goes in.",
     "At this tier you can sometimes buy an answer rather than hope for one. One oven prints a dedicated shade selector and a separate slot for bread, one names an even-toast feature for a single cavity, and the cheaper ones leave everything to the dial and your eye. Those are different ways of solving the same problem, and a buyer who knows which one a model uses can predict how it will behave on a busy morning.",
-    "I rank the six on the browning method and then on what each gives up, because a shade control is not free. It tends to arrive with a bigger body or a smaller oven cavity. Where a maker prints the method we say so, and where it does not we say that too, since a guess about an element layout is the kind of invented detail a reader would act on."
+    "I rank the six on the browning method and then on what each gives up, because a shade control is not free. It tends to arrive with a bigger body or a smaller oven cavity. If the method is printed we say so, and if it is not we say that too, since a guess about an element layout is the kind of invented detail a reader would act on."
   ],
   "expertTake": "Ask how the oven decides when toast is done. A printed shade selector is the best answer, a separate slot is the second, a named even-toast feature in a single cavity is the third, and a plain dial is the fourth. The Hamilton Beach 2-in-1 is the only oven here with a slot and five shades, so it leads. If the product says nothing about browning, assume a plain dial and plan to pull the second batch early. Toast and bake are two jobs, and the oven you want has a printed answer to each: a 60 minute dial on the Hamilton Beach 2-in-1 and the Elite Gourmet ETO147M is the bake answer, and a 30 minute dial is the toast-only answer.",
   "buyingCriteria": [
@@ -36,7 +36,7 @@
     },
     {
       "criterion": "What the cap leaves out",
-      "explanation": "None of these ovens prints a digital display, and only the Hamilton Beach 2-in-1 and the Elite Gourmet ETO147M print a long timer. The Hamilton Beach Easy Reach 4 Slice prints a roll-top door, 200 to 450F, and 2 rack positions, and the Hamilton Beach Toaster Oven and Pizza Maker prints a 9 inch pizza and a 30 minute dial. Neither names a shade control. A plain dial is a sound choice for anyone who toasts occasionally, and wasteful for anyone who toasts every morning. For the second group, the shade control on the Hamilton Beach 2-in-1 is the feature worth paying for."
+      "explanation": "None of these ovens prints a digital display, and only the Hamilton Beach 2-in-1 and the Elite Gourmet ETO147M print a long timer. Hamilton Beach's Easy Reach 4 Slice prints a roll-top door, 200 to 450F, and 2 rack positions, and the Hamilton Beach Toaster Oven and Pizza Maker prints a 9 inch pizza and a 30 minute dial. Neither names a shade control. A plain dial is a sound choice for anyone who toasts occasionally, and wasteful for anyone who toasts every morning. For the second group, the shade control on the Hamilton Beach 2-in-1 is the feature worth paying for."
     },
     {
       "criterion": "Body size and counter cost",
@@ -97,7 +97,7 @@
         },
         {
           "label": "30 minutes",
-          "text": "The Hamilton Beach Easy Reach 4 Slice and the Toaster Oven and Pizza Maker stop there, with stay on."
+          "text": "Both the Hamilton Beach Easy Reach 4 Slice and the Toaster Oven and Pizza Maker stop there, with stay on."
         }
       ]
     },
@@ -120,7 +120,7 @@
           ],
           [
             "Three or four, with a 9 inch pizza",
-            "The Hamilton Beach Easy Reach 4 Slice"
+            "Hamilton Beach Easy Reach 4 Slice"
           ]
         ]
       },
@@ -543,12 +543,28 @@
   "readTime": "16 min",
   "relatedGuides": [
     {
-      "title": "Best Countertop Toaster Ovens",
-      "href": "/guide/best-countertop-toaster-oven"
+      "title": "Best Toaster Ovens Under $200",
+      "href": "/guide/best-toaster-oven-under-200"
+    },
+    {
+      "title": "Best Toaster Ovens Under $50",
+      "href": "/guide/best-toaster-oven-under-50"
+    },
+    {
+      "title": "Best Toaster Ovens Under $75",
+      "href": "/guide/best-toaster-oven-under-75"
     },
     {
       "title": "Best Toaster Ovens With Convection",
       "href": "/guide/best-toaster-oven-with-convection"
+    },
+    {
+      "title": "Best Countertop Toaster Ovens",
+      "href": "/guide/best-countertop-toaster-oven"
+    },
+    {
+      "title": "Best Toaster Ovens for a 12 Inch Pizza",
+      "href": "/guide/best-toaster-oven-for-12-inch-pizza"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41j9beurdlL._SL500_.jpg"

@@ -123,7 +123,7 @@
           "value": "Integrated cord wrap"
         }
       ],
-      "description": "The HHSOET is the outdoor strip that gives you both halves, a stated IPX6 rating and a stated 2700 joules. That makes it the only pick here where the enclosure and the surge budget are both on paper, and it is why I would send a shed, a workshop and a garage to it before the others. It has six AC outlets, a 6 ft cord of 16 AWG wire and a rear drainage port.\n\nThe drainage port is a clue to how it is meant to live. Water that gets in is supposed to run out the back when the strip is laid flat, and the maker says to lay it flat for long outdoor stays, which means a wall-mounted strip should be fitted so the port is not blocked. The 12A output rating is below the 13A of the Qiyuan and iwister, so a power tool and a heater together will find the ceiling sooner.\n\nIt has no USB and no master switch, which are the two things the Qiyuan has, and the plain yellow outlets are a colour choice with no electrical meaning. The 2700 joules beats the MELAUDI's 1800 by half again, though neither says what clamping voltage sits behind it. Anyone who needs to charge phones on the patio should look at the Qiyuan, and someone running a large pump should check its draw against 12A first.",
+      "description": "The HHSOET is the outdoor strip that gives you both halves, a stated IPX6 rating and a stated 2700 joules. The enclosure and the surge budget are both on paper only here, and that is why I would send a shed, a workshop and a garage to it before the others. It has six AC outlets, a 6 ft cord of 16 AWG wire and a rear drainage port.\n\nThe drainage port is a clue to how it is meant to live. Water that gets in is supposed to run out the back when the strip is laid flat, and the maker says to lay it flat for long outdoor stays, which means a wall-mounted strip should be fitted so the port is not blocked. The 12A output rating is below the 13A of the Qiyuan and iwister, so a power tool and a heater together will find the ceiling sooner.\n\nIt has no USB and no master switch, which are the two things the Qiyuan has, and the plain yellow outlets are a colour choice with no electrical meaning. The 2700 joules beats the MELAUDI's 1800 by half again, though neither says what clamping voltage sits behind it. Anyone who needs to charge phones on the patio should look at the Qiyuan, and someone running a large pump should check its draw against 12A first.",
       "bestFor": "A shed, garage or workshop where the strip needs a stated water rating and a stated joule budget together.",
       "pros": [
         "Publishes both a 2700 joule budget and an IPX6 water rating",
@@ -379,7 +379,7 @@
           "value": "0.7625 pounds"
         }
       ],
-      "description": "The three-outlet iwister is the small one for a string of lights and a speaker. It states IPX6, has rear drainage holes and a patented shock mechanism that supplies power only when a standard US plug is fully inserted, which is a good feature for a garden with children. The cord is 5 ft of 16 AWG SJT wire, the jacket type made for outdoor work.\n\nIt names built-in surge protection and gives no joules, the same gap as its larger sibling. That means it filters everyday fluctuations and gives no way to judge how long it lasts, so it is suited to lights and a radio and not to a laptop or a pump you cannot replace. The MELAUDI has three sockets and states 1800 joules, which is the better buy if you care about the number.\n\nThere is no USB and no switch, and the strip weighs only 0.7625 pounds so it is easy to hang. A 45 degree plug keeps the other wall socket free. It is the wrong pick for anything that needs a deep surge budget, and anyone running more than three devices should step up to the Qiyuan or the eight-outlet iwister.",
+      "description": "The three-outlet iwister is the small one for a string of lights and a speaker. It states IPX6, has rear drainage holes and a patented shock mechanism that supplies power only when a standard US plug is fully inserted, which is a good feature for a garden with children. The cord is 5 ft of 16 AWG SJT wire, the jacket type made for outdoor work.\n\nIt names built-in surge protection and gives no joules, the same gap as its larger sibling. That means it filters everyday fluctuations and gives no way to judge how long it lasts, so it is suited to lights and a radio and not to a laptop or a pump you cannot replace. The MELAUDI has three sockets and states 1800 joules, which is the better buy if you care about the number.\n\nThere is no USB and no switch, and the strip weighs only 0.7625 pounds so it is easy to hang. A 45 degree plug keeps the other wall socket free. Anything that needs a deep surge budget is too much for it, and anyone running more than three devices should step up to the Qiyuan or the eight-outlet iwister.",
       "bestFor": "A short run of string lights and a speaker on a porch or deck that needs a small, sealed strip.",
       "pros": [
         "IPX6 with rear drainage holes handles rain and sprinkler spray",
@@ -691,20 +691,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Surge Protectors for Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk"
+      "title": "Best Surge Protectors Under $50",
+      "href": "/guide/best-surge-protector-under-50"
     },
     {
-      "title": "Best Surge Protectors for Home Theatre",
-      "href": "/guide/best-surge-protector-for-home-theatre"
+      "title": "Best Surge Protectors With a Flat Plug",
+      "href": "/guide/best-surge-protector-with-flat-plug"
     },
     {
       "title": "Best Surge Protectors With USB-C Ports",
       "href": "/guide/best-surge-protector-with-usb-c-ports"
     },
     {
-      "title": "Best Surge Protectors Under 30 Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk-under-30"
+      "title": "Best Wall Mounted Surge Protectors",
+      "href": "/guide/best-wall-mounted-surge-protector"
+    },
+    {
+      "title": "Best Surge Protectors for Behind a Desk",
+      "href": "/guide/best-surge-protector-for-behind-a-desk"
+    },
+    {
+      "title": "Best Surge Protectors for Behind a Desk Under $20",
+      "href": "/guide/best-surge-protector-for-behind-a-desk-under-20"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41by4E3zbML._SL500_.jpg"

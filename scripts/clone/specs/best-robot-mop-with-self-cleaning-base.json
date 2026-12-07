@@ -233,7 +233,7 @@
           "value": "20,000 Pa HyperForce"
         }
       ],
-      "description": "The Qrevo 2 Pro does more for a mixed floor plan than for a pure hard floor home. Its dock empties dust, refills the water tank, washes the mop at 149°F and dries it with 113°F warm air, and the robot can lift the mop module up to 15 mm or remove the mop altogether before vacuuming carpets. That combination of a hot wash and a rug-aware mop is why it ranks next to the S Pro.\n\nThe 149°F wash is cooler than the S Pro's 167°F, so a buyer who judges a base on wash temperature should take the S Pro. In exchange, the 2 Pro lifts 15 mm where the S Pro lifts 10 mm, and it will take the mop off completely on carpet. Rugs are where a wet pad does most damage, and a home with a hallway runner and a rug under the dining table gains more from the lift than from the extra 18 degrees of wash.\n\nRoborock also says the 20,000 Pa suction is HyperForce, but that is the vacuum, and the pad is another matter. Tank volumes are not printed, which is a miss when the Lefant prints both. This is the one for a house that is half rugs.",
+      "description": "The Qrevo 2 Pro does more for a mixed floor plan than for a pure hard floor home. Its dock empties dust, refills the water tank, washes the mop at 149°F and dries it with 113°F warm air, and the robot can lift the mop module up to 15 mm or remove the mop altogether before vacuuming carpets. That combination of a hot wash and a rug-aware mop is why it ranks next to the S Pro.\n\nThe 149°F wash is cooler than the S Pro's 167°F, so a buyer who judges a base on wash temperature should take the S Pro. In exchange, the 2 Pro lifts 15 mm where the S Pro lifts 10 mm, and it will take the mop off completely on carpet. Rugs are where a wet pad does most damage, and a home with a hallway runner and a rug under the dining table gains more from the lift than from the extra 18 degrees of wash.\n\nRoborock also says the 20,000 Pa suction is HyperForce, but that is the vacuum, and the pad is another matter. Tank volumes are not printed, which is a miss when the Lefant prints both. Pick this for a house that is half rugs.",
       "bestFor": "A mixed floor home with rugs where a hot wash and a lifting or detaching mop both matter.",
       "pros": [
         "Mop lifts up to 15 mm or comes off, which suits rugs best here",
@@ -676,12 +676,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mops That Scrub, Not Drag",
-      "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
     },
     {
-      "title": "Best Battery Video Doorbell",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
+    },
+    {
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $150",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $250",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
     }
   ],
   "guideSlug": "best-robot-mop-with-self-cleaning-base",

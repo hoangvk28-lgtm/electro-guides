@@ -51,7 +51,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "The HD 280 Pro is the pair I would point most readers toward, because the most useful thing an impedance article can tell you is that you probably do not need a hard to drive headphone. It is a closed back studio design that Sennheiser has built for monitoring and fieldwork, which means it is meant to run from the ordinary headphone output on an interface or a recorder. That makes it a safe baseline for judging every other pick in this guide.\n\nThe maker prints no impedance or sensitivity here, and that is the honest limit of what I can tell you about its load. What is printed is the isolation, up to 32 dB, and a coiled cable that stretches from 3.3 to 9.8 feet. Against the FIFINE HD8 it gives up a detachable cable and gains replaceable pads, a replaceable headband pad and a replaceable cord, which is a kind of serviceability the FIFINE does not describe.\n\nBecause no ohm figure is printed, do not assume it is easy to drive on a phone, and check the box or the maker before you rely on it. The sealed cup narrows the stage, so a listener chasing width should look elsewhere, and a reader who already owns a high ohm studio pair gains nothing by swapping. Its firm clamp is also worth a try on in a shop before you commit to it.",
+      "description": "The HD 280 Pro is the pair I would point most readers toward, because the most useful thing an impedance article can tell you is that you probably do not need a hard to drive headphone. It is a closed back studio design that Sennheiser has built for monitoring and fieldwork, which means it is meant to run from the ordinary headphone output on an interface or a recorder. It works as a safe baseline for judging every other pick in this guide.\n\nThe maker prints no impedance or sensitivity here, and that is the honest limit of what I can tell you about its load. What is printed is the isolation, up to 32 dB, and a coiled cable that stretches from 3.3 to 9.8 feet. Against the FIFINE HD8 it gives up a detachable cable and gains replaceable pads, a replaceable headband pad and a replaceable cord, which is a kind of serviceability the FIFINE does not describe.\n\nBecause no ohm figure is printed, do not assume it is easy to drive on a phone, and check the box or the maker before you rely on it. The sealed cup narrows the stage, so a listener chasing width should look elsewhere, and a reader who already owns a high ohm studio pair gains nothing by swapping. Its firm clamp is also worth a try on in a shop before you commit to it.",
       "bestFor": "A reader who wants a studio pair that suits ordinary headphone outputs and a stated isolation figure.",
       "pros": [
         "States up to 32 dB attenuation, so the seal is a number and not a claim",
@@ -352,7 +352,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "Only this pair in the guide says outright that it needs an amplifier. The drivers are described as high impedance and the copy says they require compatible amplification, which is the honest warning a buyer ought to read. It is an open back circumaural design with a 3.5mm jack, and the white housing is the only styling cue. That makes it the closest match here to the phrase in the guide title.\n\nThe weakness is that no ohm figure, sensitivity or frequency range is printed anywhere, so high impedance is an adjective with nothing behind it. A 250 ohm pair and a 600 ohm pair are different purchases, and a reader cannot tell which this is. Against the FIFINE HD8 it gains an open stage and a warning label, and gives up a printed range, two cables and a known brand.\n\nI would not buy it for a phone or a bare laptop jack, where it would run quiet, and I would not buy it for a shared room either, since the open back leaks. It is a pair for a patient listener with an amplifier already on the desk, who is willing to test and return. A person who wants a known load should pick a maker that prints it, and a person who wants to be sure of build quality should buy the Sennheiser.",
+      "description": "Only this pair in the guide says outright that it needs an amplifier. The drivers are described as high impedance and the copy says they require compatible amplification, which is the honest warning a buyer ought to read. It is an open back circumaural design with a 3.5mm jack, and the white housing is the only styling cue. It is the closest match here to the phrase in the guide title.\n\nThe weakness is that no ohm figure, sensitivity or frequency range is printed anywhere, so high impedance is an adjective with nothing behind it. A 250 ohm pair and a 600 ohm pair are different purchases, and a reader cannot tell which this is. Against the FIFINE HD8 it gains an open stage and a warning label, and gives up a printed range, two cables and a known brand.\n\nI would not buy it for a phone or a bare laptop jack, where it would run quiet, and I would not buy it for a shared room either, since the open back leaks. It is a pair for a patient listener with an amplifier already on the desk, who is willing to test and return. A person who wants a known load should pick a maker that prints it, and a person who wants to be sure of build quality should buy the Sennheiser.",
       "bestFor": "A listener with a dedicated amplifier who wants an open back and accepts an unlabelled load.",
       "pros": [
         "States high impedance drivers and says an amplifier is required",
@@ -376,7 +376,7 @@
   "buyingCriteria": [
     {
       "criterion": "Impedance as a load, not a grade",
-      "explanation": "Ohms describe how hard a pair is to drive and nothing about how good it sounds. The beyerdynamic DT 770 Pro is sold at 32, 80 and 250 ohms, and the 80 ohm version is the usual sensible choice for an interface. Among these six, only the White Open Back pair says its drivers need amplification, and none prints an ohm figure. The mistake is buying the biggest number. A pair that your source cannot drive sounds quiet and flat, and that is a mismatch and not a quality verdict. The OneOdio A71D lists mixers, amplifiers and guitars as sources, yet prints no load, so a printed figure on any pair is worth more than a long list of sources."
+      "explanation": "Ohms describe how hard a pair is to drive and nothing about how good it sounds. The beyerdynamic DT 770 Pro is sold at 32, 80 and 250 ohms, and the 80 ohm version is the usual sensible choice for an interface. Among these six, only the White Open Back pair says its drivers need amplification, and none prints an ohm figure. Buying the biggest number is the mistake. A pair that your source cannot drive sounds quiet and flat, and that is a mismatch and not a quality verdict. The OneOdio A71D lists mixers, amplifiers and guitars as sources, yet prints no load, so a printed figure on any pair is worth more than a long list of sources."
     },
     {
       "criterion": "Sensitivity is the other half",
@@ -665,28 +665,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best AV Receivers for Difficult Speaker Loads",
-      "href": "/guide/best-av-receiver-for-difficult-speaker-loads"
+      "title": "Best Wired Headphones for Airplane Armrest Jacks Under $50",
+      "href": "/guide/best-wired-headphones-for-airplane-armrest-jacks-under-50"
     },
     {
-      "title": "Best AV Receivers with Phono Input",
-      "href": "/guide/best-av-receiver-with-phono-input"
+      "title": "Best Wired Headphones for Kids",
+      "href": "/guide/best-wired-headphones-for-kids"
     },
     {
-      "title": "Best AV Receivers for Two Zone Audio",
-      "href": "/guide/best-av-receiver-for-two-zone-audio"
+      "title": "Best Wired Headphones for Mixing at Home",
+      "href": "/guide/best-wired-headphones-for-mixing-at-home"
     },
     {
-      "title": "Best AV Receivers Under $300",
-      "href": "/guide/best-av-receiver-under-300"
+      "title": "Best Wired Headphones for Mixing at Home Under $30",
+      "href": "/guide/best-wired-headphones-for-mixing-at-home-under-30"
     },
     {
-      "title": "Best Surge Protectors for Home Theatre",
-      "href": "/guide/best-surge-protector-for-home-theatre"
+      "title": "Best Wired Headphones for Mixing at Home Under $50",
+      "href": "/guide/best-wired-headphones-for-mixing-at-home-under-50"
     },
     {
-      "title": "Best UPS Battery Backup for NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "Best Wired Headphones for Nintendo Switch",
+      "href": "/guide/best-wired-headphones-for-nintendo-switch"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41YfJ4j7gkL._SL500_.jpg"

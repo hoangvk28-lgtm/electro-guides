@@ -299,7 +299,7 @@
           "value": "Wood, marble and tile"
         }
       ],
-      "description": "This is a different kind of purchase from the other four, and I would not mix it up with them: it is a mop-only robot with no vacuum function, so it needs the floor swept first. It runs wet and dry cloths, sprays water and fills from a quick-fill bottle, and the 10000rpm in its title is the motor speed and not the speed of the pad, which is a number that tells you nothing about scrubbing. For a bathroom, a hall or a kitchen that you sweep daily, the mop-only form is honest and light.\n\nIt runs about 60 minutes from a 1200mAh battery after roughly 4 hours of USB charging, and it states coverage of up to 645.83 sq ft per cycle for dust, hair and light stains only. That covers a tiled apartment floor once, not twice. Noise is about 60dB, which is on the louder side for a mop that does not vacuum.\n\nIt does not suit a home with crumbs or pet hair on the tile, because there is nothing to lift them and the pad will smear what it meets. The 4 hour recharge also means one run a day, and a household that wants the robot to start itself on a schedule should look at the Tikom. Treat the light stains wording literally: a dried spill will move, not lift.",
+      "description": "This is a different kind of purchase from the other four, and I would not mix it up with them: it is a mop-only robot with no vacuum function, so it needs the floor swept first. It runs wet and dry cloths, sprays water and fills from a quick-fill bottle, and the 10000rpm in its title is the motor speed and not the speed of the pad, which is a number that tells you nothing about scrubbing. For a bathroom, a hall or a kitchen that you sweep daily, the mop-only form is honest and light.\n\nIt runs about 60 minutes from a 1200mAh battery after roughly 4 hours of USB charging, and it states coverage of up to 645.83 sq ft per cycle for dust, hair and light stains only. That covers a tiled apartment floor once, not twice. Noise is about 60dB, which is on the louder side for a mop that does not vacuum.\n\nA home with crumbs or pet hair on the tile gets little from it, because there is nothing to lift them and the pad will smear what it meets. The 4 hour recharge also means one run a day, and a household that wants the robot to start itself on a schedule should look at the Tikom. Treat the light stains wording literally: a dried spill will move, not lift.",
       "bestFor": "A small tiled bathroom or hall that is swept first and wants a light wet and dry mop.",
       "pros": [
         "Mop-only design costs less to run and has no dustbin to empty",
@@ -357,7 +357,7 @@
   "howWeEvaluated": [
     {
       "title": "What the pad actually does",
-      "description": "Every pick was read first for what its text says about the mop itself: rotation, pressure, tank or nothing. The EMUKOEP is the only one that describes a rotating, pressurized wiper, and it is a claim without a figure. The rest are flat damp pads, and we scored them on tank and water levels instead. That is why a pick with a clear tank figure outranks one with a stronger adjective."
+      "description": "Every pick was read first for what its text says about the mop itself: rotation, pressure, tank or nothing. The EMUKOEP is the only one that describes a rotating, pressurized wiper, and it is a claim without a figure. The rest are flat damp pads, and we scored them on tank and water levels instead. A pick with a clear tank figure therefore outranks one with a stronger adjective."
     },
     {
       "title": "Tank, water levels and runtime",
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "No bench produced the score: it is the team's weighting of tank, runtime and water stages against the maker's own printed figures. Tank and runtime carry the most weight, then water stages and the mop action described. That is why the Tikom leads and why the EMUKOEP sits third despite the one claim of rotation. The mini mop lands last because it has no suction, a one hour battery and a four hour recharge."
+      "description": "No bench produced the score: it is the team's weighting of tank, runtime and water stages against the maker's own printed figures. Tank and runtime carry the most weight, then water stages and the mop action described. The Tikom leads and the EMUKOEP sits third despite the one claim of rotation, for that reason. The mini mop lands last because it has no suction, a one hour battery and a four hour recharge."
     }
   ],
   "howToChoose": [
@@ -451,7 +451,7 @@
       "cards": [
         {
           "label": "A combo for a family kitchen",
-          "text": "The Tikom vacuums and mops in one pass, which is what a tiled kitchen with crumbs needs."
+          "text": "The Tikom vacuums and mops in a single pass, which is what a tiled kitchen with crumbs needs."
         },
         {
           "label": "A mapped combo",
@@ -620,28 +620,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mop for Tile Floors",
+      "title": "Best Robot Mops for Tile Floors",
       "href": "/guide/best-robot-mop-for-tile-floors"
     },
     {
-      "title": "Best Robot Mop Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Robot Mop for Tile Floors Under $250",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
     },
     {
-      "title": "Best Robot Mop That Scrubs Rather Than Drags",
+      "title": "Best Robot Mops That Scrub, Not Drag",
       "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
     },
     {
-      "title": "Best Robot Mop Under $250",
+      "title": "Best Robot Mops Under $150",
+      "href": "/guide/best-robot-mop-under-150"
+    },
+    {
+      "title": "Best Robot Mops Under $250",
       "href": "/guide/best-robot-mop-under-250"
     },
     {
-      "title": "Best Robot Mop for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
-    },
-    {
-      "title": "Best Robot Mop With a Self-Cleaning Base",
-      "href": "/guide/best-robot-mop-with-self-cleaning-base"
+      "title": "Best Robot Mops Under $400",
+      "href": "/guide/best-robot-mop-under-400"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41q-PYvv+sL._SL500_.jpg"

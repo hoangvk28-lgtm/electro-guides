@@ -116,7 +116,7 @@
           "value": "3.5 inches"
         }
       ],
-      "description": "The Braava Jet m6 is the pick for a kitchen where the mess has a location. A precision jet spray lays water onto the spill ahead of the pad, which softens a dried drip before the pad reaches it, and iRobot says the robot tackles sticky messes and kitchen grease. It maps the home with vSLAM, so you can send it to the spot in front of the sink or under the table and leave it alone.\n\nIt is a mop only, with no suction, and works with two pad types: an electrostatic one for sweeping dry and a wicking one for wet mopping. iRobot does not state a pad speed, a pad pressure or a tank volume, so the mop is a flat pad pushed along behind a jet and not a scrubber. If the robot runs low it recharges and resumes, and Keep Out Zones protect a pet bowl.\n\nIt does not suit a floor with dried sugar that needs scrubbing, because nothing in its text describes rotation. An owner who wants to pair it with a Roomba can use Imprint Link, but that is a second purchase. The pad is also not rinsed mid-run, and a sticky kitchen will load it before the cycle ends.",
+      "description": "The Braava Jet m6 is the pick for a kitchen where the mess has a location. A precision jet spray lays water onto the spill ahead of the pad, which softens a dried drip before the pad reaches it, and iRobot says the robot tackles sticky messes and kitchen grease. It maps the home with vSLAM, so you can send it to the spot in front of the sink or under the table and leave it alone.\n\nIt is a mop only, with no suction, and works with two pad types: an electrostatic one for sweeping dry and a wicking one for wet mopping. iRobot does not state a pad speed, a pad pressure or a tank volume, so the mop is a flat pad pushed along behind a jet and not a scrubber. If the robot runs low it recharges and resumes, and Keep Out Zones protect a pet bowl.\n\nA floor with dried sugar that needs scrubbing is poorly served, because nothing in its text describes rotation. An owner who wants to pair it with a Roomba can use Imprint Link, but that is a second purchase. The pad is also not rinsed mid-run, and a sticky kitchen will load it before the cycle ends.",
       "bestFor": "A kitchen with spills in known places that wants a mapped, targeted wet mop with no vacuum.",
       "pros": [
         "Precision Jet Spray softens a dried spill before the pad arrives",
@@ -299,7 +299,7 @@
           "value": "9.84 by 9.84 inches, 2.56 inches high"
         }
       ],
-      "description": "FALUSHAN is a small round mopping disc that spins a wiping pad, and it is included because it is the other pick here that describes a rotating mop. The text calls it a hand-like wiping design with a high-speed rotating disc and a 360 degree wipe, which is the right mechanism for a sticky patch. The 10,000rpm figure is a motor speed and not the speed of the pad, so I would not read it as scrubbing power.\n\nIt works with wet or dry wipes, takes water through the top cover and starts with one switch, so there is no app, map or schedule at all. Charging takes about 4 hours over USB for about 60 minutes of running, and it claims up to about 645.83 sq ft per pass. Those are brand figures with no test conditions, and the mop pressure is not stated.\n\nIt is a mop with nothing else, so crumbs and hair must be swept first, and it cannot find its way back to a dock. A big open kitchen needs a longer battery, and a sticky floor will load the single wipe quickly. A small kitchen that you wipe lightly each night is the use case.",
+      "description": "FALUSHAN is a small round mopping disc that spins a wiping pad, and it is included because it is the other pick here that describes a rotating mop. The text calls it a hand-like wiping design with a high-speed rotating disc and a 360 degree wipe, which is the right mechanism for a sticky patch. The 10,000rpm figure is a motor speed and not the speed of the pad, so I would not read it as scrubbing power.\n\nIt works with wet or dry wipes, takes water through the top cover and starts with one switch, so there is no app, map or schedule at all. Charging takes about 4 hours over USB for about 60 minutes of running, and it claims up to about 645.83 sq ft per pass. Those are brand figures with no test conditions, and the mop pressure is not stated.\n\nIt is a mop with nothing else, so crumbs and hair have to be swept first, and it cannot find its way back to a dock. A big open kitchen needs a longer battery, and a sticky floor will load the single wipe quickly. A small kitchen that you wipe lightly each night is the use case.",
       "bestFor": "A small kitchen that needs a light nightly wipe with a rotating disc, swept first, with no app.",
       "pros": [
         "A rotating wiping disc describes the one mechanism that lifts a patch",
@@ -357,7 +357,7 @@
   "howWeEvaluated": [
     {
       "title": "Does the pad move against the floor",
-      "description": "The first test for a sticky floor is whether the pad rotates and presses. The EVERYBOT's discs do, with a stated 3.2 pound weight, and the FALUSHAN describes a rotating disc with no force. The Braava m6, the Q7 L5 and the ROPVACNIC are flat pads, and we ranked them below on that. That is why a flat pad with a big pascal figure sits below a spinning disc with none."
+      "description": "The first test for a sticky floor is whether the pad rotates and presses. The EVERYBOT's discs do, with a stated 3.2 pound weight, and the FALUSHAN describes a rotating disc with no force. The Braava m6, the Q7 L5 and the ROPVACNIC are flat pads, and we ranked them below on that. Because of this, a flat pad with a big pascal figure sits below a spinning disc with none."
     },
     {
       "title": "How the water gets to the spill",
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "We scored on pad action and water delivery, judging each against what its brand prints, so the number is an opinion with reasons attached. Pad action carries the most weight, then water delivery and spot targeting, and pascals carry none. That is why the EVERYBOT leads and the ROPVACNIC sits fourth despite the biggest suction number. The FALUSHAN sits fifth for its lack of any app, map or stated pad force."
+      "description": "We scored on pad action and water delivery, judging each against what its brand prints, so the number is an opinion with reasons attached. Pad action carries the most weight, then water delivery and spot targeting, and pascals carry none. For that reason the EVERYBOT leads and the ROPVACNIC sits fourth despite the biggest suction number. The FALUSHAN sits fifth for its lack of any app, map or stated pad force."
     }
   ],
   "howToChoose": [
@@ -620,28 +620,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mop for Sticky Kitchen Floors",
-      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
-    },
-    {
-      "title": "Best Robot Mop That Scrubs Rather Than Drags",
-      "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
-    },
-    {
-      "title": "Best Robot Mop Under $250",
+      "title": "Best Robot Mops Under $250",
       "href": "/guide/best-robot-mop-under-250"
     },
     {
-      "title": "Best Robot Mop for Tile Floors Under $250",
-      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
+      "title": "Best Robot Mops Under $400",
+      "href": "/guide/best-robot-mop-under-400"
     },
     {
-      "title": "Best Robot Mop With a Self-Cleaning Base",
+      "title": "Best Robot Mops With a Self-Cleaning Base",
       "href": "/guide/best-robot-mop-with-self-cleaning-base"
     },
     {
-      "title": "Best Robot Mop Under $400",
-      "href": "/guide/best-robot-mop-under-400"
+      "title": "Best Robot Mops for Hardwood Floors",
+      "href": "/guide/best-robot-mop-for-hardwood"
+    },
+    {
+      "title": "Best Robot Mop for Hardwood Under $150",
+      "href": "/guide/best-robot-mop-for-hardwood-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41Vpo-ApVjL._SL500_.jpg"

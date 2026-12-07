@@ -10,7 +10,7 @@
   "introParagraphs": [
     "A gaming laptop is the hardest thing to cool with a cheap pad. It draws its air through grilles on the base, it runs hot, and the pads that help most are the sealed ones with foam and a turbofan, which sit well above the lowest cap.",
     "At the cheapest cap you lose the seal, and what is left is a fan under a mesh. That changes how to shop, because the questions are how much air the pad claims to move, how finely you can set it and whether it fits the machine.",
-    "This guide ranks six pads at this cap on those three things and says plainly which cooling claims have nothing behind them."
+    "Six pads at this cap are weighed on those three things, and the page says plainly which cooling claims have nothing behind them."
   ],
   "expertTake": "Look for a stated airflow figure and a finely adjustable fan, then check the stated size covers your machine with a margin. A thermoelectric or 360 degree claim with no figure is marketing. If your laptop breathes through a single underside grille, the seal the cap leaves out is worth more than any count of fans.",
   "products": [
@@ -114,7 +114,7 @@
           "value": "Foldable phone holder"
         }
       ],
-      "description": "WEKEFON gives the finest control at this cap, a scroll wheel through 100 speed levels with an LCD reading out the real time fan speed, and a stated fit of 12 to 21 inches that covers the biggest gaming laptops sold. Two large turbo fans do the airflow, and non-slip baffles and pads hold the laptop at five heights. That is a real control surface for a laptop that wants the fans quiet at idle and loud in a match.\n\nThe brand also says graphene thermoelectric coolers work in synergy with the fans and give 360 degree cooling, and that is the one claim I would dispute: a thermoelectric element pulls extra current from the USB port and moves heat to a hot side that still needs the fans, and no temperature figure is attached. I would buy the pad for the fans and the 100 step wheel and treat the TEC as marketing. It also ships a 1 metre USB-A to USB-C cable.\n\nNo CFM, RPM or noise figure is stated, so the fan layout is a two fan pad of unknown size and the speed levels are a scale with no unit. Ten light modes come with it, which is a cost to anyone who dislikes RGB, and a stated airflow figure is exactly what it lacks, so the six fan AICHESON is the answer there. A laptop with two ports should note that a TEC and an LCD draw more than a plain fan.",
+      "description": "WEKEFON gives the finest control at this cap, a scroll wheel through 100 speed levels with an LCD reading out the real time fan speed, and a stated fit of 12 to 21 inches that covers the biggest gaming laptops sold. Two large turbo fans do the airflow, and non-slip baffles and pads hold the laptop at five heights. The control surface is real for a laptop that wants the fans quiet at idle and loud in a match.\n\nThe brand also says graphene thermoelectric coolers work in synergy with the fans and give 360 degree cooling, and that is the one claim I would dispute: a thermoelectric element pulls extra current from the USB port and moves heat to a hot side that still needs the fans, and no temperature figure is attached. I would buy the pad for the fans and the 100 step wheel and treat the TEC as marketing. It also ships a 1 metre USB-A to USB-C cable.\n\nNo CFM, RPM or noise figure is stated, so the fan layout is a two fan pad of unknown size and the speed levels are a scale with no unit. Ten light modes come with it, which is a cost to anyone who dislikes RGB, and a stated airflow figure is exactly what it lacks, so the six fan AICHESON is the answer there. A laptop with two ports should note that a TEC and an LCD draw more than a plain fan.",
       "bestFor": "A large 17 to 21 inch gaming laptop where fine fan control matters.",
       "pros": [
         "A scroll wheel runs 100 speed levels with a live LCD readout",
@@ -294,7 +294,7 @@
           "value": "Hideable phone holder"
         }
       ],
-      "description": "The AIMIUZI five fan pad is a 15.6 inch gaming laptop's answer at the lowest cost: five fans over a metal plate, a retractable non-slip baffle and five heights, at 1.39 pounds. The retractable baffle is a practical idea because it folds away flat when you want the pad level. Two USB ports avoid taking one of the laptop's own, and a free cable and hideable phone holder are included.\n\nThe maker says the five fans give 360 degree dynamic cooling even under heavy load, and I would not trust that phrase without a CFM or temperature figure. No RPM, CFM or noise figure is stated, and the quiet claim carries no decibel number. It is a competent, light pad for a laptop that does not run especially hot.\n\nThe stated fit stops at 15.6 inches, so a 17.3 inch gaming laptop would overhang it, and anyone after a stated airflow figure should look higher in this guide. I put it fifth because it states the least. It is the cheapest sensible way to put air under a 15.6 inch laptop.",
+      "description": "The AIMIUZI five fan pad is a 15.6 inch gaming laptop's answer at the lowest cost: five fans over a metal plate, a retractable non-slip baffle and five heights, at 1.39 pounds. The retractable baffle is a practical idea because it folds away flat when you want the pad level. Two USB ports avoid taking one of the laptop's own, and a free cable and hideable phone holder are included.\n\nThe five fans are said to give 360 degree dynamic cooling even under heavy load, and I would not trust that phrase without a CFM or temperature figure. No RPM, CFM or noise figure is stated, and the quiet claim carries no decibel number. It is a competent, light pad for a laptop that does not run especially hot.\n\nThe stated fit stops at 15.6 inches, so a 17.3 inch gaming laptop would overhang it, and anyone after a stated airflow figure should look higher in this guide. I put it fifth because it states the least. It is the cheapest sensible way to put air under a 15.6 inch laptop.",
       "bestFor": "A 15.6 inch gaming laptop that runs warm but not hot.",
       "pros": [
         "Metal plate and five fans at 1.39 pounds carry well in a bag",
@@ -390,7 +390,7 @@
     },
     {
       "criterion": "What the cap gives up, a seal",
-      "explanation": "No pick here states a foam seal or a pressure chamber, which is what the gaming guide's top picks have. That is the trade at this cap, and it means the pad moves air near the intake rather than forcing it into it. If your laptop breathes through a single grille, a seal is worth more than any fan count here. A buyer who wants to know what the seal is worth should read the gaming guide, where the sealed Razer and llano V12 Ultra picks are ranked for pinning air against a grille, which is the job the 51 CFM AICHESON cannot do. The only grip at this cap is a baffle or a holder, and none of the six pushes air into a grille. Think of the cap as buying a stand with fans, not a cooling system."
+      "explanation": "No pick here states a foam seal or a pressure chamber, which is what the gaming guide's top picks have. That is the trade at this cap, and it means the pad moves air near the intake rather than forcing it into it. If your laptop breathes through a single grille, a seal is worth more than any fan count here. To learn what the seal is worth, read the gaming guide, where the sealed Razer and llano V12 Ultra picks are ranked for pinning air against a grille, which is the job the 51 CFM AICHESON cannot do. The only grip at this cap is a baffle or a holder, and none of the six pushes air into a grille. Think of the cap as buying a stand with fans, not a cooling system."
     },
     {
       "criterion": "Fit for a gaming chassis",
@@ -669,11 +669,11 @@
   "faq": [
     {
       "q": "Do I need a seal on a gaming laptop pad?",
-      "a": "A seal helps, because it pins air against a grille. No pick at this cap states one, so the pad moves air near the intake instead. If your laptop has a single grille, step up to the main gaming guide's sealed picks. Alignment is the thing that decides a pad's worth for a gaming laptop, and the gaming guide owns that argument. At this cap the cheapest honest advice is to buy the pad whose fans you can control."
+      "a": "A seal helps, because it pins air against a grille. No pick at this cap states one, so the pad moves air near the intake instead. If your laptop has a single grille, step up to the main gaming guide's sealed picks. Alignment is the thing that decides a pad's worth for a gaming laptop, and the gaming guide owns that argument. The cheapest honest advice at this cap is to buy the pad whose fans you can control."
     },
     {
       "q": "Is a thermoelectric pad better?",
-      "a": "The brand says so and offers no temperature figure. A thermoelectric element moves heat to a hot side that still needs the fans, and it draws more current. WEKEFON's value is in its 100 level wheel, not the TEC. A buyer who wants the 100 level wheel and ignores the TEC claim gets the best control at this cap."
+      "a": "The brand says so and offers no temperature figure. A thermoelectric element moves heat to a hot side that still needs the fans, and it draws more current. WEKEFON's value is in its 100 level wheel, not the TEC. The 100 level wheel is the draw here, and a buyer who ignores the TEC claim gets the best control at this cap."
     },
     {
       "q": "What does 51 CFM mean?",
@@ -685,7 +685,7 @@
     },
     {
       "q": "Will it fit a 17.3 inch gaming laptop?",
-      "a": "WEKEFON, the six fan AICHESON, the AA3 and KYOLLY state 17.3 inches or more. The AIMIUZI and LIANGSTAR stop at 15.6. A 17.3 inch laptop on a 15.6 inch pad loses its fan alignment."
+      "a": "WEKEFON, the six fan AICHESON, the AA3 and KYOLLY state 17.3 inches or more. The AIMIUZI and LIANGSTAR stop at 15.6. On a 15.6 inch pad, a 17.3 inch laptop loses its fan alignment."
     },
     {
       "q": "Do gaming laptops exhaust downwards?",
@@ -698,28 +698,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Laptop Cooling Pad for Gaming Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops"
+      "title": "Best Laptop Cooling Pad for Gaming Laptops Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops-under-30"
     },
     {
-      "title": "Best Laptop Cooling Pad for 17 Inch Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-17-inch-laptops"
+      "title": "Best Laptop Cooling Pad for Lap Use",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for Lap Use Under $20",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-20"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for Lap Use Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-30"
     },
     {
       "title": "Best Laptop Cooling Pad for Quiet Operation",
       "href": "/guide/best-laptop-cooling-pad-for-quiet-operation"
     },
     {
-      "title": "Best Docking Stations Under 50",
-      "href": "/guide/best-docking-station-under-50"
-    },
-    {
-      "title": "Best USB-C Docking Station",
-      "href": "/guide/best-usb-c-docking-station"
-    },
-    {
-      "title": "Best Docking Station That Does Not Overheat",
-      "href": "/guide/best-docking-station-that-does-not-overheat"
+      "title": "Best Laptop Cooling Pad Under $20",
+      "href": "/guide/best-laptop-cooling-pad-under-20"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/51yQEclZzoL._SL500_.jpg"

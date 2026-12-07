@@ -287,7 +287,7 @@
           "value": "5-year service"
         }
       ],
-      "description": "The S880R is the fanxiang that comes with an aluminum heatsink fitted, and it states 7,300 MB/s read, 5,200 MB/s write and 3D TLC NAND at 1TB. A fitted aluminum block meets the cooling requirement in the plain way Sony describes, and TLC sets a better post-cache floor than QLC would. It sits fifth because the write figure is lower than the Samsung, the Lexar and the Crucial.\n\nThe drive is advertised as officially tested for PS5 storage expansion, and I would disregard that. Sony does not certify any drive and says it cannot guarantee any specific one, so this is the maker's own test and not an approval. Treat it as a compatibility claim to confirm at install. The five year term is described as service and lifetime technical support, which is a support promise rather than a stated hardware warranty.\n\nNo TBW figure, no cache or DRAM detail and no heatsink height are printed, so bay clearance is something to check before fitting the cover. A buyer who needs a hard warranty term should look at the Lexar NM790 instead, which also states its cache detail. Its case is a fitted heatsink and TLC at a modest tier, and in a console where reads dominate, that is a perfectly sound shape.",
+      "description": "The S880R is the fanxiang that comes with an aluminum heatsink fitted, and it states 7,300 MB/s read, 5,200 MB/s write and 3D TLC NAND at 1TB. A fitted aluminum block meets the cooling requirement in the plain way Sony describes, and TLC sets a better post-cache floor than QLC would. It sits fifth because the write figure is lower than the Samsung, the Lexar and the Crucial.\n\nThe drive is advertised as officially tested for PS5 storage expansion, and I would disregard that. Sony does not certify any drive and says it cannot guarantee any specific one, so this is the maker's own test and not an approval. The compatibility claim is one to confirm at install. The five year term is described as service and lifetime technical support, which is a support promise rather than a stated hardware warranty.\n\nNo TBW figure, no cache or DRAM detail and no heatsink height are printed, so bay clearance is something to check before fitting the cover. A buyer who needs a hard warranty term should look at the Lexar NM790 instead, which also states its cache detail. Its case is a fitted heatsink and TLC at a modest tier, and in a console where reads dominate, that is a perfectly sound shape.",
       "bestFor": "A 1TB PS5 buyer who wants a fitted aluminum heatsink and TLC NAND.",
       "pros": [
         "Built-in aluminum heatsink is fitted, so cooling is done on arrival",
@@ -663,16 +663,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD for Gen 5 Boards",
-      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
-    },
-    {
       "title": "Best NVMe SSD for Laptop Upgrade",
       "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
     },
     {
-      "title": "Best Docking Station for Dual 4K Monitors",
-      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+      "title": "Best NVMe SSD for Laptop Upgrade Under $50",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-50"
+    },
+    {
+      "title": "Best NVMe SSD for Laptop Upgrade Under $75",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck",
+      "href": "/guide/best-nvme-ssd-for-steam-deck"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
     }
   ],
   "categorySlug": "networking-storage",

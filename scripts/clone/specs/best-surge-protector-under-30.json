@@ -191,7 +191,7 @@
           "value": "1.31 pounds"
         }
       ],
-      "description": "The Anker 351 is the one pick here with a USB-C port that can really charge a phone quickly, at 20W, and the only one whose USB limits are written plainly. That 20W is the USB-C port alone; Anker says the total across all three USB ports tops out at 15W, which means a second device plugged in pulls the first one down. It is the right trade for one person charging one phone at the desk, and the wrong one for a household filling three phones overnight; the strip also carries 2100 joules and 12 outlets with extra space for bulky plugs.\n\nAnker splits its promise into two parts, and I like that it does. The hardware warranty is 18 months, and the connected equipment warranty is described as lifetime, which is a separate promise with conditions attached. The safety copy names an 8-point system and a TUV listing, but no standard number follows, so I read it as a lab saying it looked, not as UL 1449; no indicator light is named either.\n\nAgainst the Philips, which has 3500 joules and no USB, the Anker gives up about 1,400 joules in exchange for USB-C charging, and I think a desk is a better home for it than a media cabinet. At 5 feet the cord is shorter than the Philips and the SUPERDANNY, and the body at 9.6 inches is a compact slab. It is not for anyone who wants a laptop charged from the strip, because 20W will not run most laptops, and it is not for a heavy gaming rig, where the larger budgets above make more sense.",
+      "description": "The Anker 351 is the one pick here with a USB-C port that can really charge a phone quickly, at 20W, and the only one whose USB limits are written plainly. That 20W is the USB-C port alone; Anker says the total across all three USB ports tops out at 15W, which means a second device plugged in pulls the first one down. It is the right trade for one person charging one phone at the desk, and a poor fit for a household filling three phones overnight; the strip also carries 2100 joules and 12 outlets with extra space for bulky plugs.\n\nAnker splits its promise into two parts, and I like that it does. The hardware warranty is 18 months, and the connected equipment warranty is described as lifetime, which is a separate promise with conditions attached. The safety copy names an 8-point system and a TUV listing, but no standard number follows, so I read it as a lab saying it looked, not as UL 1449; no indicator light is named either.\n\nAgainst the Philips, which has 3500 joules and no USB, the Anker gives up about 1,400 joules in exchange for USB-C charging, and I think a desk is a better home for it than a media cabinet. At 5 feet the cord is shorter than the Philips and the SUPERDANNY, and the body at 9.6 inches is a compact slab. It is not for anyone who wants a laptop charged from the strip, because 20W will not run most laptops, and it is not for a heavy gaming rig, where the larger budgets above make more sense.",
       "bestFor": "A desk where a phone needs a quick 20W top-up and a dozen outlets feed monitors and bricks.",
       "pros": [
         "20W USB-C port tops up a phone quickly from a desk strip",
@@ -383,7 +383,7 @@
           "value": "None stated"
         }
       ],
-      "description": "The QINLIANF carries the largest joule figure in the group, 4100, and unlike the biggest figure in the cheaper guide it comes with a Protected light, so a spent unit can be spotted. That makes it the strongest answer if the question is how much absorption can $30 buy with a warning attached. It also has 24 outlets and a 6 foot flat plug cord, which is a long slab by any measure.\n\nThat size is the catch. Twenty-four outlets spread 4100 joules across a very large number of plugs, and a bar that big needs a wall, a rack or a bench rather than a desk drawer. The USB side is capped at 3A on the USB-C ports, and the maker says they do not do 9 to 22 volts, so laptops are out; the 12 month warranty is the same short window as the Nuetsa, and no equipment promise is named.\n\nAgainst the SUPERDANNY it has nearly twice the joules and a light, and it loses on warranty, where 1000 days beats 12 months. Next to the Philips at 3500 joules it adds a light and USB but gives up the circuit breaker promise and the replacement plan. Anyone buying one strip for a modest desk will be paying for outlets they will not use, so the Nuetsa is the better choice there; buy this one for a workshop wall or a studio where the number of devices is the problem.",
+      "description": "The QINLIANF carries the largest joule figure in the group, 4100, and unlike the biggest figure in the cheaper guide it comes with a Protected light, so a spent unit can be spotted. The question is how much absorption $30 can buy with a warning attached, and this is the strongest answer. It also has 24 outlets and a 6 foot flat plug cord, which is a long slab by any measure.\n\nThat size is the catch. Twenty-four outlets spread 4100 joules across a very large number of plugs, and a bar that big needs a wall, a rack or a bench rather than a desk drawer. The USB side is capped at 3A on the USB-C ports, and the maker says they do not do 9 to 22 volts, so laptops are out; the 12 month warranty is the same short window as the Nuetsa, and no equipment promise is named.\n\nAgainst the SUPERDANNY it has nearly twice the joules and a light, and it loses on warranty, where 1000 days beats 12 months. Next to the Philips at 3500 joules it adds a light and USB but gives up the circuit breaker promise and the replacement plan. Anyone buying one strip for a modest desk will be paying for outlets they will not use, so the Nuetsa is the better choice there; buy this one for a workshop wall or a studio where the number of devices is the problem.",
       "bestFor": "A workshop or studio wall where 24 outlets and a spent-unit light are both needed.",
       "pros": [
         "4100 joules is the largest budget here and it has a light with it",
@@ -414,7 +414,7 @@
     },
     {
       "criterion": "The joule budget and its limits",
-      "explanation": "Joules are the lifetime energy budget, and the QINLIANF's 4100 is more than four times the Eaton's 900. A bigger budget outlasts a smaller one on the same circuit, but the figure is only half a spec. The Philips at 3500 joules and the Anker at 2100 sit in the middle of the range. The mistake is buying the largest number without a light. A strip whose budget is gone passes power with no protection, and only an indicator tells you so."
+      "explanation": "Joules are the lifetime energy budget, and the QINLIANF's 4100 is more than four times the Eaton's 900. A bigger budget outlasts a smaller one on the same circuit, but the figure is only half a spec. The Philips at 3500 joules and the Anker at 2100 sit in the middle of the range. Buying the largest number without a light is the mistake. A strip whose budget is gone passes power with no protection, and only an indicator tells you so."
     },
     {
       "criterion": "Indicator light or breaker behaviour",
@@ -691,24 +691,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Surge Protectors Under 20",
+      "title": "Best Surge Protectors for Outdoor Use",
+      "href": "/guide/best-surge-protector-for-outdoor-use"
+    },
+    {
+      "title": "Best Surge Protectors Under $20",
       "href": "/guide/best-surge-protector-under-20"
     },
     {
-      "title": "Best Surge Protectors Under 30 Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk-under-30"
+      "title": "Best Surge Protectors Under $50",
+      "href": "/guide/best-surge-protector-under-50"
     },
     {
-      "title": "Best Surge Protectors for Home Theatre",
-      "href": "/guide/best-surge-protector-for-home-theatre"
+      "title": "Best Surge Protectors With a Flat Plug",
+      "href": "/guide/best-surge-protector-with-flat-plug"
     },
     {
       "title": "Best Surge Protectors With USB-C Ports",
       "href": "/guide/best-surge-protector-with-usb-c-ports"
     },
     {
-      "title": "Best Surge Protectors With a Flat Plug",
-      "href": "/guide/best-surge-protector-with-flat-plug"
+      "title": "Best Wall Mounted Surge Protectors",
+      "href": "/guide/best-wall-mounted-surge-protector"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31aaewOvy4L._SL500_.jpg"

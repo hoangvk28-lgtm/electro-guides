@@ -5,7 +5,7 @@
   "metaTitle": "Best NVMe SSD for Laptop Upgrade Under $75",
   "metaDescription": "Six 256GB NVMe SSDs for a laptop upgrade under $75, including two Gen 4 OEM drives, and what OEM new, a one year seller term and a Gen 3 slot really mean.",
   "introParagraphs": [
-    "A little more room under the cap changes what is on offer. The drives are still small, but a few of them step up from Gen 3 to Gen 4, and some arrive as OEM drives pulled from new machines instead of in retail boxes. That is a real option for a laptop, and it comes with terms a retail drive does not have.",
+    "A little more room under the cap changes what is on offer. The drives are still small, but a few of them step up from Gen 3 to Gen 4, and some arrive as OEM drives pulled from new machines instead of in retail boxes. It counts as a real option for a laptop, and it comes with terms a retail drive does not have.",
     "The decision is no longer only about capacity. It is about whether your laptop's slot can use a Gen 4 drive at all, whether an OEM warranty from a seller is acceptable, and whether a Gen 3 retail drive with a manufacturer term is the safer buy. Put in a Gen 3 slot, a Gen 4 drive runs at Gen 3, which turns a faster label into an ordinary drive.",
     "The ranking sorts six 256GB drives under this cap by what each maker or seller prints and is blunt about the OEM caveats. The base laptop guide argues thermals and cloning, and the cheaper cap argues capacity and endurance, so this page stays on slot generation and OEM terms. Scores here are our own judgement of slot fit and terms, never a bench figure."
   ],
@@ -391,7 +391,7 @@
     },
     {
       "criterion": "Heat and bay height",
-      "explanation": "A small drive on a Gen 3 link draws little and seldom needs a heatsink. The AVOETY's copper foil and the HUADISK's graphene add no thickness, and the Samsung OEM drives are bare. Gen 4 speed raises the draw, so the PM9C1b in a sealed laptop is the one to watch. None of the six prints a wattage or a temperature. If the laptop already runs warm, the lower speed of the PM9B1 is an argument for it. A bare OEM drive also leaves the cover as the only barrier between the drive and the chassis."
+      "explanation": "A small drive on a Gen 3 link draws little and seldom needs a heatsink. The AVOETY's copper foil and the HUADISK's graphene add no thickness, and the Samsung OEM drives are bare. Gen 4 speed raises the draw, so the PM9C1b in a sealed laptop is the one to watch. Nobody in this lineup prints a wattage or a temperature. If the laptop already runs warm, the lower speed of the PM9B1 is an argument for it. A bare OEM drive also leaves the cover as the only barrier between the drive and the chassis."
     }
   ],
   "howWeEvaluated": [
@@ -561,7 +561,7 @@
           ]
         ]
       },
-      "note": "None of the six prints a wattage or temperature, so the first long copy is the test."
+      "note": "With no wattage or temperature printed by any of them, the first long copy is the test."
     }
   ],
   "specDecoder": [
@@ -655,16 +655,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD for Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
-    },
-    {
-      "title": "Best NVMe SSD for Laptop Upgrade Under $50",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-50"
-    },
-    {
       "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
       "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
+    },
+    {
+      "title": "Best NVMe SSD Under $100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best NVMe SSD Under $150",
+      "href": "/guide/best-nvme-ssd-under-150"
+    },
+    {
+      "title": "Best NVMe SSD Under $250",
+      "href": "/guide/best-nvme-ssd-under-250"
+    },
+    {
+      "title": "Best NVMe SSD Under $50",
+      "href": "/guide/best-nvme-ssd-under-50"
+    },
+    {
+      "title": "Best NVMe SSD Under $75",
+      "href": "/guide/best-nvme-ssd-under-75"
     }
   ],
   "categorySlug": "networking-storage",

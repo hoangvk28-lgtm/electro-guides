@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "What follows is opinion with reasons: our reading of each camera set against what its maker prints. The weighting favours a reward, then a free alert, then the coverage of a pan. That is why the Cypcat and the TKENPRO outrank a better recording camera such as the Kasa, and why the PETLIBRO ends last despite the smartest AI. The Kasa lands fourth for recording but would rank higher in a guide about evidence, and the PETLIBRO would rank higher in a multi-pet guide."
+      "description": "What follows is opinion with reasons: our reading of each camera set against what its maker prints. The weighting favours a reward, then a free alert, then the coverage of a pan. The Cypcat and the TKENPRO therefore outrank a better recording camera such as the Kasa, and the PETLIBRO ends last despite the smartest AI. The Kasa lands fourth for recording but would rank higher in a guide about evidence, and the PETLIBRO would rank higher in a multi-pet guide."
     }
   ],
   "howToChoose": [
@@ -620,6 +620,10 @@
   ],
   "relatedGuides": [
     {
+      "title": "Best Pet Camera for Cats Under $50",
+      "href": "/guide/best-pet-camera-for-cats-under-50"
+    },
+    {
       "title": "Best Pet Camera for Dogs With Separation Anxiety",
       "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety"
     },
@@ -628,20 +632,16 @@
       "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety-under-50"
     },
     {
-      "title": "Best Pet Camera With a Treat Dispenser",
-      "href": "/guide/best-pet-camera-with-treat-dispenser"
-    },
-    {
-      "title": "Best Pet Camera Without a Subscription",
-      "href": "/guide/best-pet-camera-without-subscription"
-    },
-    {
-      "title": "Best Pet Camera With Two-Way Audio",
-      "href": "/guide/best-pet-camera-with-two-way-audio"
-    },
-    {
       "title": "Best Pet Camera Under $100",
       "href": "/guide/best-pet-camera-under-100"
+    },
+    {
+      "title": "Best Pet Camera Under $150",
+      "href": "/guide/best-pet-camera-under-150"
+    },
+    {
+      "title": "Best Pet Camera Under $50",
+      "href": "/guide/best-pet-camera-under-50"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41H6xvBIgKL._SL500_.jpg"

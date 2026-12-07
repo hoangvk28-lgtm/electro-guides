@@ -689,3 +689,169 @@ one entry`. It reproduced twice, cleared with the registry reverted, and then
 **passed at the same 233 entries** after bisecting up from 45. It was not the
 content and not the registry size. If it reappears, bisect before believing it,
 and do not read a font error as a symptom of guide count.
+
+## Wave 4 (2026-12-07)
+
+**101 guides registered, 6 skipped with reasons, 107 topics planned.** Taken
+from the plan's waves 4 and 5 whole plus wave 6's pet-camera cluster, every
+cluster boundary and every capped family intact.
+
+| cluster | shipped | skipped |
+|---|---|---|
+| wired-headphones | 21 | 0 |
+| nvme-ssd | 14 | 3 |
+| toaster-oven | 16 | 0 |
+| laptop-cooling-pad | 13 | 1 |
+| surge-protector | 11 | 0 |
+| robot-mop | 13 | 1 |
+| pet-camera | 13 | 1 |
+
+### Stage A saved 19 of 107 pools before a token was spent
+
+Five of the seven clusters carried a predicted junk collision, all five found
+from `junk.mjs` before the fetch by the section 4c procedure. Measured against
+what would really have happened, with no profile and the topic's own
+`categorySlug`:
+
+```
+1,596 candidates. Kept without the fix 1,079, with it 1,530.
+19 of 107 pools under the 4-item floor without it, 2 with it.
+```
+
+- **robot mop** is a "Robot Vacuum and Mop Combo" and smart-home rejects
+  `robot vacuum` on purpose. 9 of 14 pools would have died.
+- **surge protector** is a power strip, and the plan files carry no
+  `junkProfile`, so wave 3's bug was queued to repeat exactly. 6 of 11.
+- **nvme ssd** is sold as a laptop upgrade and networking-storage rejects
+  `laptop`. 4 of 17, including the topic named for the laptop.
+- **wired headphones** title themselves "for PC Laptop". 101 items.
+- **laptop cooling pad** IS a laptop stand with fans, and an unknown profile
+  falls through to the audio-video default, which rejects `laptop` too.
+
+Both survivors were the keyword rather than the market, and both were rescued
+by a product-shaped retry: `sustained-writes-without-a-dram-cache` 0 to 28 on
+"dramless nvme ssd", `scrubs-rather-than-drags` 0 to 23 on "spinning mop robot".
+
+Four clusters had fewer distinct products than lineup slots, which forces
+`lineup-overlap` failures no swap can fix. Broadened with rotating brand and
+attribute keywords: toaster-oven 57 to 100, laptop-cooling-pad 47 to 85,
+robot-mop 79 to 117, pet-camera 68 to 117 distinct products.
+
+```
+phrase changes   waves 1-3 corpus: 2,799 candidates, 0 verdicts changed
+                 wave 4: 932 verdicts changed, each checked by hand
+```
+
+Ten phrases were tested and REJECTED because they matched real products, and
+that list is in `junk.mjs`: "ear pads" hit the beyerdynamic DT 770 PRO,
+"crumb tray" and "baking pan" hit real toaster ovens, "slice toaster" hit 12
+mostly-real ovens, "pizza maker" hit a real Hamilton Beach oven, "mop pad" hit
+real Roomba Combos, "pet feeder" hit a real camera-plus-feeder.
+
+### The defect that cost three repair rounds was mine
+
+No cluster brief named the **`underCap`** flag, so writers read `priceTier`,
+which is only a relative label inside a pool that was never price-filtered.
+**50 over-cap picks shipped across 17 guides**, one at 276 per cent over its
+cap, and in the worst case all six picks in a guide titled "under $50" were
+over $50. No pool was thin: each held 7 to 13 under-cap items.
+
+A writer then corrected the correction. The raw `underCap` count is not a
+lineup: in the NVMe pools most under-cap items were heatsink covers, screw
+kits, Xbox cards, adapters and Gen3 drives. One pool had 7 under-cap items and
+**0 rankable drives**. That turned three slugs into skips rather than repairs.
+
+The audit now prints nothing across all 101 guides, and `underCap` is a
+standing section at the top of the lessons file.
+
+### Template frames must be measured over the WAVE's list
+
+Four cluster repairs each took their own cluster to 0 frames and all four were
+honest. Measured over the wave's 101-guide list, the same wave carried **62
+frames at threshold 4**, with single windows on 13 and 12 guides. Every cluster
+held 3 or fewer instances; the frames are CROSS-CLUSTER, because every writer
+read the same brief and reached for the same sentence for the same mandated
+thought. A per-cluster run is a progress check and not the gate.
+
+All seven worst were mandated sentences, not product facts, and two of them
+were one thought in two shapes on 14 guides between them.
+
+`scripts/clone/frame-locate.mjs` is new and is why this was tractable: it names
+the sentences carrying each shared window plus a greedy hitting set, where
+`template-frame` names only the frame. A frame is a 6-word WINDOW and the gate
+collapses overlapping ones, so "21 frames" was really 52 windows across 134
+sentences.
+
+`opening-repeat` is a separate gate that the frame work reshuffles. It failed at
+20 guides on one prose opening and needed its own pass.
+
+### "feature text" was the THIRD synonym for one banned construction
+
+Found by a frame-repair writer reading sentences, not by the gate. **48
+occurrences across 22 guides**, reaching back into two guides published in
+waves 1 to 3. The sequence is now on record three times: "the listing" was
+banned, writers were handed "the record" and shipped 456 of it, the gate
+learned "the record", writers reached for "feature text". `selfcheck.mjs` now
+also matches feature text, feature bullet, product listing, in the features,
+its own listing and the maker's listing, and deliberately NOT a bare
+"features". **Expect a fourth.**
+
+### Both provenance gates learned the European comma decimal
+
+A writer was flagged on a 17.3 inch figure and pushed back with the record
+quoted. It was right: the KLIM Wind record prints "17,3 18 and 19 inches", so
+the gate read 17 and 3 as separate numbers. Ninth gate bug of the only shape a
+gate bug has ever had here, and the first to be caught by a writer's pushback.
+
+### Research files are hypotheses, and four writers falsified one
+
+- `robot-mop.md` claimed mop lift appears at the $250 tier. No pick under that
+  cap publishes one; it first appears at $400.
+- The same file called the 10000rpm mini mops scrubbers. **10000rpm is a MOTOR
+  speed and no pad speed is printed**, which is the same error as ranking mops
+  by Pa.
+- TKENPRO's cloud is not wholly paid: 7 days free, 30 day history is the
+  upgrade. A subscription claim needs reading per SKU.
+- An Elelink record does state 2.4GHz only, where a half-finished spec said no
+  band was given.
+
+### Final gate results, 101 guides
+
+```
+cross-dupe, wave          0
+cross-dupe, whole set     0 over all 244 specs
+near-dupe                 0 pairs, 17,519 sentences compared
+asin-provenance           0 of 591 products
+numeric-provenance        0 fabricated PRODUCT figures
+template-frame            ok at thresholds 4, 5, 6 and 8
+opening-repeat            6 and 6, both sections pass, limit 6
+lineup-overlap            0 pairs sharing 4+, across 244 guides
+price-cap audit           0 picks over cap
+voice gate, wave 4        0 on every pattern including the widened ban
+em and en dashes          0
+full-width brackets       0
+typecheck                 clean
+lint                      clean, 15 pre-existing warnings
+build                     Compiled successfully, Finished TypeScript, 101/101 pages
+affiliate tag             58,624 links on electroguides-amz-20, 0 on the old tag
+```
+
+### One accepted residue
+
+`best-wired-headphones-for-nintendo-switch-under-50` ranks the Turtle Beach
+Airlite Fit third of six, and its record carries **no price at all**, so
+`underCap` is "unknown" rather than false. A re-fetch confirmed the field is
+genuinely empty upstream. It is a real, on-topic Switch headset and it is not
+known to be over the cap; the standard enforced across all three repair rounds
+is that nothing KNOWN to be over cap ships. Removing it would mean rewriting 43
+mentions to drop a legitimate product because Amazon omitted a field. Recorded
+here rather than fixed.
+
+### Costs
+
+14 writer and repair agents, never more than two at once. Throughput ran 3 to
+17 guides per agent and the spread was explained: the agents that printed pools
+narrow and ran `template-frame` every four guides got through two to three
+times as many as those that printed full pools and gated at the end. Seven
+writers independently measured the first draft landing UNDER the 4,200 floor;
+the conversion is that a gate word count is about 0.72 of a naive count.

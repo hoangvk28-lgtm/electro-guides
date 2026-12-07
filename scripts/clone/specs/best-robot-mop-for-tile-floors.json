@@ -5,7 +5,7 @@
   "introParagraphs": [
     "Tile is the floor that forgives a robot mop most, and that forgiveness hides the real problem. Glazed tile shrugs off water, so a wet pad is never the risk it is on wood. The weakness is geometry: grout lines sit below the face of the tile, and a flat pad passes over them like a bridge over a ditch.",
     "That single fact shapes how to buy. A pad cannot reach into a grout line, so what you can ask of it is to loosen the film on the tile face and at the shoulders of the joint, and to carry that film away rather than smear it into the recess. Pressure and rotation do the loosening. A large, clean contact patch and a base that washes it do the carrying. Suction helps with dust beforehand and does nothing for the mop.",
-    "This guide ranks robots for tile on pressure, spin, mop shape and how the base cleans the pad. Tile also tolerates generous water, so tank size and run coverage matter more here than on any other floor. Where a maker prints a force or a spin speed we quote it, and where it prints none we say so. No pick in the group claims to scrub inside a grout line, and we do not pretend otherwise."
+    "This guide ranks robots for tile on pressure, spin, mop shape and how the base cleans the pad. Tile also tolerates generous water, so tank size and run coverage matter more here than on any other floor. A printed force or spin speed is quoted as printed, and a missing one is named as missing. No pick in the group claims to scrub inside a grout line, and we do not pretend otherwise."
   ],
   "expertTake": "Treat grout as a hand job and buy for the tile face. Look for printed pressure and spin first: the Narwal Freo Z10 Turbo prints 180 RPM and 12 N, the Lefant M210 OMNI prints 240 RPM and 15N for a roller, and the Narwal Freo Pro prints 2.65 lb of downward pressure. Then check how the dock cleans the mop, since a loaded pad redeposits grime into the joints. Ignore suction numbers. Tile tolerates water, so tank size matters more here than on wood.",
   "products": [
@@ -111,7 +111,7 @@
           "value": "3.74 in"
         }
       ],
-      "description": "The Freo 20 replaces the pad with a track, and Narwal says heated water powers a 14,630 mm track mop that self-cleans continuously as it scrubs. That belt design is the only mop in this guide that touches the floor with a wide moving band, and Narwal says the larger surface keeps strong downward pressure while breaking down kitchen grease and dried coffee. No pressure figure and no speed are printed, so the mechanism is described and not measured.\n\nOn a big tiled floor the advantage is coverage and a surface that is rinsed as it goes. The track extends up to 1.9 in outward along edges to reach baseboards and under cabinets, and the robot stands 3.74 in tall. The dock washes at up to 212F, dries at 140F, and the dust side empties 0.63 gal. Two cameras recognise over 300 objects, so a charging cable on the tile does not tangle the track.\n\nI would not buy the Freo 20 for a small tiled flat, because the track and the dock only pay off across a large area. Narwal's rolling belt is its own claim, and there is no independent figure behind the idea that it beats a spinning pad.",
+      "description": "The Freo 20 replaces the pad with a track, and Narwal says heated water powers a 14,630 mm track mop that self-cleans continuously as it scrubs. That belt design is the only mop in this guide that touches the floor with a wide moving band, and Narwal says the larger surface keeps strong downward pressure while breaking down kitchen grease and dried coffee. No pressure figure and no speed are printed, so the mechanism is described and not measured.\n\nOn a big tiled floor the advantage is coverage and a surface that is rinsed as it goes. The track extends up to 1.9 in outward along edges to reach baseboards and under cabinets, and the robot stands 3.74 in tall. The dock washes at up to 212F, dries at 140F, and the dust side empties 0.63 gal. Two cameras recognise over 300 objects, so a charging cable on the tile does not tangle the track.\n\nThe Freo 20 is a poor buy for a small tiled flat, because the track and the dock only pay off across a large area. Narwal's rolling belt is its own claim, and there is no independent figure behind the idea that it beats a spinning pad.",
       "bestFor": "A large single-level tiled home that values a continuously self-cleaning belt over a printed force.",
       "pros": [
         "A 14,630 mm heated-water track keeps rinsing itself while it scrubs",
@@ -355,7 +355,7 @@
           "value": "LiDAR avoids objects of 3 cm and up"
         }
       ],
-      "description": "Eufy's C28 uses a 28 cm roller with 24 water ports turning at 270 RPM, and a scraper moves dirt into a separate tank so the roller keeps meeting the tile clean. The roller is the widest single contact in this guide, which makes a long tiled hall quick work. No downward force is printed, so the roller's pressure is not comparable with the Narwal or Lefant figures.\n\nThe station washes the mop, dries it with 50°C air, collects wastewater and empties the dust bag, and eufy says most upkeep happens for up to 75 days. The robot lifts the mop 10.8 mm on short carpet and avoids objects of 3 cm and up with LiDAR. It brings a hair claim as well, with long strands up to 30 cm said not to wrap.\n\nAn open plan home with thick rugs beside tile should treat the 10.8 mm as the limit, since nothing is stated for deep pile. Anyone who wants a printed force should buy the Lefant or the Narwal Freo Pro instead. The C28 is the speed pick, and the scraper is what keeps it honest on a greasy tiled kitchen.",
+      "description": "Eufy's C28 uses a 28 cm roller with 24 water ports turning at 270 RPM, and a scraper moves dirt into a separate tank so the roller keeps meeting the tile clean. The roller is the widest single contact in this guide, which makes a long tiled hall quick work. No downward force is printed, so the roller's pressure is not comparable with the Narwal or Lefant figures.\n\nThe station washes the mop, dries it with 50°C air, collects wastewater and empties the dust bag, and eufy says most upkeep happens for up to 75 days. The robot lifts the mop 10.8 mm on short carpet and avoids objects of 3 cm and up with LiDAR. It brings a hair claim as well, with long strands up to 30 cm said not to wrap.\n\nAn open plan home with thick rugs beside tile should treat the 10.8 mm as the limit, since nothing is stated for deep pile. For a printed force, buy the Lefant or the Narwal Freo Pro instead. The C28 is the speed pick, and the scraper is what keeps it honest on a greasy tiled kitchen.",
       "bestFor": "A tiled home with long runs of floor and pets that wants a fast, self-cleaning roller.",
       "pros": [
         "A 28 cm roller turns at 270 RPM, the fastest speed printed here",
@@ -583,7 +583,7 @@
   "specDecoder": [
     {
       "spec": "180 RPM, 12 N",
-      "meaning": "The Narwal Freo Z10 Turbo's mops spin at 180 RPM and press with 12 N. That is a real force and a speed in the category band, and it is what clears a film from the tile face.",
+      "meaning": "The Narwal Freo Z10 Turbo's mops spin at 180 RPM and press with 12 N. Both the force and the speed sit in the category band, and together they clear a film from the tile face.",
       "watchFor": "Check that both numbers are printed, since one alone says little."
     },
     {
@@ -681,12 +681,28 @@
   "readTime": "16 min",
   "relatedGuides": [
     {
-      "title": "Best Battery Video Doorbell",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Robot Mops With a Self-Cleaning Base",
+      "href": "/guide/best-robot-mop-with-self-cleaning-base"
     },
     {
-      "title": "Best Motion Sensor for Pets to Not Trigger",
-      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+      "title": "Best Robot Mops for Hardwood Floors",
+      "href": "/guide/best-robot-mop-for-hardwood"
+    },
+    {
+      "title": "Best Robot Mop for Hardwood Under $150",
+      "href": "/guide/best-robot-mop-for-hardwood-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
+    },
+    {
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31cEhv67DHL._SL500_.jpg"

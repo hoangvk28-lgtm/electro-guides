@@ -5,7 +5,7 @@
   "introParagraphs": [
     "The step from a bargain robot mop to a mid-priced one is where the product stops being a gadget and starts being a household appliance. Below this line you mostly get a small tank and a damp cloth. Above it you begin to get mapping that remembers your rooms, an app that lets you control water output, and sometimes a base that empties the dust bin for you.",
     "That shift is easy to miss, because the cheaper and dearer machines share the same words on the box. Every one is a vacuum and mop combo, every one has a number for suction, and almost none prints a figure that tells you how the mop treats the floor. The useful questions at this tier are narrower: does the robot map, can you set water output, does a base take over the bin, and is the mop a pad or a roller.",
-    "This guide ranks mops at the $250 cap on those questions. We use suction only for the vacuum half and never to rank a mop. One thing this cap does not yet buy is a published mop lift height, so a home with rugs should keep reading and weigh the next tier. Where a maker prints a figure for tank, force or spin we quote it, and where it prints nothing we say so."
+    "This guide ranks mops at the $250 cap on those questions. We use suction only for the vacuum half and never to rank a mop. One thing this cap does not yet buy is a published mop lift height, so a home with rugs should keep reading and weigh the next tier. Tank, force and spin figures are quoted whenever they exist, and a gap is called out as a gap."
   ],
   "expertTake": "At this cap, buy the mechanism you can name. The Lefant roller mop prints a 240 RPM roller with 15N of force and a base with 2.4 L and 1.5 L tanks, which is more than any pad robot here prints. Then look for a map and an app, since the roborock Q7 L5 and Q7 M5+ both save floor plans and offer three water levels. A mop lift is the one thing that does not appear at this cap, so keep rugs out of the route.",
   "products": [
@@ -172,7 +172,7 @@
           "value": "10.24 in packaged"
         }
       ],
-      "description": "The Q7 M5+ adds a self-emptying dock to the Q7 formula, and roborock says the bag lasts 7 to 9 weeks. That is a dust bag claim about the vacuuming, under assumptions it does not state, and it is not a mopping claim. The mop is a pad that vacuums and mops in one pass, with three water flow settings and PreciSense LiDAR for mapping.\n\nWhat the dock does not do is wash the pad, so the base takes care of crumbs and leaves the cloth to you. A robot that empties itself but mops with a dragged pad suits a household that mostly vacuums and wants a damp finish on top. Roborock prints no spin speed, force or mop lift for this unit.\n\nA household that wants a scrubbing mop should choose the Lefant roller above it, because this one is a vacuum first. The dock is a standing appliance and needs wall space and a socket, and a rented flat may not have either. It is the right pick for pet hair with a damp wipe.",
+      "description": "The Q7 M5+ adds a self-emptying dock to the Q7 formula, and roborock says the bag lasts 7 to 9 weeks. That is a dust bag claim about the vacuuming, under assumptions it does not state, and it is not a mopping claim. The mop is a pad that vacuums and mops in one pass, with three water flow settings and PreciSense LiDAR for mapping.\n\nWhat the dock does not do is wash the pad, so the base takes care of crumbs and leaves the cloth to you. A robot that empties itself but mops with a dragged pad suits a household that mostly vacuums and wants a damp finish on top. Roborock prints no spin speed, force or mop lift for this unit.\n\nFor a scrubbing mop, choose the Lefant roller above it, because this one is a vacuum first. The dock is a standing appliance and needs wall space and a socket, and a rented flat may not have either. It is the right pick for pet hair with a damp wipe.",
       "bestFor": "A pet household that mostly vacuums and wants a damp finish and a bag that lasts weeks.",
       "pros": [
         "Self-empty dock lasts up to 7 to 9 weeks between bag changes",
@@ -399,7 +399,7 @@
     },
     {
       "criterion": "Rugs and the missing lift",
-      "explanation": "No pick at this cap prints a mop lift height. The roborock Q7 L5 has a removable pad, the Tikom asks you to remove the holder or set a no-go zone, and the EVERYBOT cannot be used on a rug at all. A household with rugs should plan to move them or draw boundaries in the app. The next tier up is where lift figures start to appear. Because the DREAME D20 Air Plus and the Tikom print no lift either, a rug in the route is a gamble on all four combos."
+      "explanation": "No mop lift height is printed at this cap. The roborock Q7 L5 has a removable pad, the Tikom asks you to remove the holder or set a no-go zone, and the EVERYBOT cannot be used on a rug at all. A household with rugs should plan to move them or draw boundaries in the app. The next tier up is where lift figures start to appear. Because the DREAME D20 Air Plus and the Tikom print no lift either, a rug in the route is a gamble on all four combos."
     },
     {
       "criterion": "Suction is not the mop figure",
@@ -429,7 +429,7 @@
     },
     {
       "title": "Performance Score and what it reflects",
-      "description": "At this cap the Performance Score leans on mechanism, water control and the dock. No instrument produced the number, which blends the team's experience of these machines with what each brand states about its robot. A pick that printed a force or spin could outscore a better-sounding robot that said nothing."
+      "description": "Mechanism, water control and the dock carry the Performance Score at this cap. No instrument produced the number, which blends the team's experience of these machines with what each brand states about its robot. A pick that printed a force or spin could outscore a better-sounding robot that said nothing."
     }
   ],
   "howToChoose": [
@@ -676,12 +676,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mops That Scrub, Not Drag",
-      "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
+      "title": "Best Robot Mop for Hardwood Under $150",
+      "href": "/guide/best-robot-mop-for-hardwood-under-150"
     },
     {
-      "title": "Best Robot Mop with a Self-Cleaning Base",
-      "href": "/guide/best-robot-mop-with-self-cleaning-base"
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
+    },
+    {
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $150",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-150"
     }
   ],
   "guideSlug": "best-robot-mop-under-250",

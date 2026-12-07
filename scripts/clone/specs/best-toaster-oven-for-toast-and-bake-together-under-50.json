@@ -16,7 +16,7 @@
     },
     {
       "criterion": "Stay on is not on offer in this lineup",
-      "explanation": "A stay on setting lifts the 30 minute limit, and none of the five ovens here prints one. The Hamilton Beach Easy Reach 4 Slice does print it, and it sits in our broader guide at this cap, where a long bake is the exception and not the rule. Without it, the only route past 30 minutes is a dial that runs longer, which is the OVENTE 8L. The catch with stay on elsewhere is that it keeps heating until someone switches it off, so a separate timer is mandatory. Here the question never arises, which makes the dial length the whole decision."
+      "explanation": "A stay on setting lifts the 30 minute limit, and none of the five ovens here prints one. Hamilton Beach's Easy Reach 4 Slice does print it, and it sits in our broader guide at this cap, where a long bake is the exception and not the rule. Without it, the only route past 30 minutes is a dial that runs longer, which is the OVENTE 8L. The catch with stay on elsewhere is that it keeps heating until someone switches it off, so a separate timer is mandatory. Here the question never arises, which makes the dial length the whole decision."
     },
     {
       "criterion": "A real 60 minute dial",
@@ -212,7 +212,7 @@
     },
     {
       "q": "Does any oven here have a stay on setting?",
-      "a": "No. Stay on keeps the oven heating until you switch it off, and none of the five prints it. The Hamilton Beach Easy Reach 4 Slice does, and it is covered in our broader guide at this cap. Without stay on, the dial length is the limit, so a bake past half an hour needs the OVENTE."
+      "a": "No. Stay on keeps the oven heating until you switch it off, and none of the five prints it. The Easy Reach 4 Slice from Hamilton Beach does, and it is covered in our broader guide at this cap. Without stay on, the dial length is the limit, so a bake past half an hour needs the OVENTE."
     },
     {
       "q": "Does the Hamilton Beach air fryer combo suit a long bake?",
@@ -523,12 +523,28 @@
   "readTime": "16 min",
   "relatedGuides": [
     {
-      "title": "Best Countertop Toaster Ovens",
-      "href": "/guide/best-countertop-toaster-oven"
+      "title": "Best Toaster Ovens Under $100",
+      "href": "/guide/best-toaster-oven-under-100"
+    },
+    {
+      "title": "Best Toaster Ovens Under $200",
+      "href": "/guide/best-toaster-oven-under-200"
+    },
+    {
+      "title": "Best Toaster Ovens Under $50",
+      "href": "/guide/best-toaster-oven-under-50"
+    },
+    {
+      "title": "Best Toaster Ovens Under $75",
+      "href": "/guide/best-toaster-oven-under-75"
     },
     {
       "title": "Best Toaster Ovens With Convection",
       "href": "/guide/best-toaster-oven-with-convection"
+    },
+    {
+      "title": "Best Countertop Toaster Ovens",
+      "href": "/guide/best-countertop-toaster-oven"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/417yRtrC0hL._SL500_.jpg"

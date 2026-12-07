@@ -382,7 +382,7 @@
     },
     {
       "criterion": "Stated airflow, the rarest figure",
-      "explanation": "MOPFOL states 28 CFM with 2100 RPM beside it, and no other pick at this cap states an airflow figure. A figure with a speed attached is checkable, and 28 CFM from two small fans is a modest and believable number. Pads that claim whisper quiet and powerful cooling without a number are asking you to trust an adjective. If you want a number to compare against a six fan pad's 51 CFM at a higher cap, 28 CFM is the baseline for two small fans. The LIENS's two 5.1 inch fans would be expected to move more air than two 7cm fans, though no CFM is printed to say so. It is why I rank MOPFOL second despite a size limit of 15 inches."
+      "explanation": "MOPFOL states 28 CFM with 2100 RPM beside it, and no other pick at this cap states an airflow figure. A figure with a speed attached is checkable, and 28 CFM from two small fans is a modest and believable number. Pads that claim whisper quiet and powerful cooling without a number are asking you to trust an adjective. 28 CFM is the baseline for two small fans, and it is the number to compare against a six fan pad's 51 CFM at a higher cap. The LIENS's two 5.1 inch fans would be expected to move more air than two 7cm fans, though no CFM is printed to say so. It is why I rank MOPFOL second despite a size limit of 15 inches."
     },
     {
       "criterion": "Noise claims, and which are believable",
@@ -424,7 +424,7 @@
     },
     {
       "title": "Performance Score",
-      "description": "Credibility counts for as much as the numbers at the lowest cap, so the score is editorial and rewards stated figures and fan size on a bus powered pad. Behind it are the team's own impressions and each maker's stated numbers, and nothing was run on a bench. A pad that states nothing is left at the bottom. The LIENS ranks first because it is the only one that states heights, angle and fan size together."
+      "description": "Credibility counts for as much as the numbers at the lowest cap, so the score is editorial and rewards stated figures and fan size on a bus powered pad. Behind it are the team's own impressions and each maker's stated numbers, and nothing was run on a bench. Stating nothing leaves a pad at the bottom. The LIENS ranks first because it is the only one that states heights, angle and fan size together."
     }
   ],
   "howToChoose": [
@@ -460,7 +460,7 @@
           ]
         ]
       },
-      "note": "At this cap the stated numbers are the quality signal. A pad that tells you its numbers is easier to trust than one that tells you only its fan count."
+      "note": "Stated numbers are the quality signal at this cap. A pad that tells you its numbers is easier to trust than one that tells you only its fan count."
     },
     {
       "subheading": "Noise",
@@ -631,7 +631,7 @@
     {
       "spec": "9 to 28 degrees",
       "meaning": "LIENS's stated angle range.",
-      "watchFor": "It is the only angle range at this cap."
+      "watchFor": "Only one pad at this cap prints an angle range."
     }
   ],
   "maintenance": [
@@ -693,28 +693,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Laptop Cooling Pad for Gaming Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops"
+      "title": "Best Laptop Cooling Pad for Gaming Laptops Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-gaming-laptops-under-30"
     },
     {
-      "title": "Best Laptop Cooling Pad for 17 Inch Laptops",
-      "href": "/guide/best-laptop-cooling-pad-for-17-inch-laptops"
+      "title": "Best Laptop Cooling Pad for Lap Use",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for Lap Use Under $20",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-20"
+    },
+    {
+      "title": "Best Laptop Cooling Pad for Lap Use Under $30",
+      "href": "/guide/best-laptop-cooling-pad-for-lap-use-under-30"
     },
     {
       "title": "Best Laptop Cooling Pad for Quiet Operation",
       "href": "/guide/best-laptop-cooling-pad-for-quiet-operation"
     },
     {
-      "title": "Best Docking Stations Under 50",
-      "href": "/guide/best-docking-station-under-50"
-    },
-    {
-      "title": "Best USB-C Docking Station",
-      "href": "/guide/best-usb-c-docking-station"
-    },
-    {
-      "title": "Best Docking Station That Does Not Overheat",
-      "href": "/guide/best-docking-station-that-does-not-overheat"
+      "title": "Best Laptop Cooling Pad Under $30",
+      "href": "/guide/best-laptop-cooling-pad-under-30"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41bJENsXGEL._SL500_.jpg"

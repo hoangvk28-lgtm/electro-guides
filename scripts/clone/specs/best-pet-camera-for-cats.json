@@ -65,7 +65,7 @@
       ],
       "cons": [
         "Nanny AI alerts and Calm My Pet sit behind a paid plan after 14 days",
-        "Only 2.4GHz wi-fi is supported and the USB adapter is not boxed",
+        "Joins 2.4GHz wi-fi only, and the USB adapter is not boxed",
         "The head turns on command and does not follow the cat itself"
       ],
       "rank": 1,
@@ -177,7 +177,7 @@
           "value": "HOME V, QR code setup"
         }
       ],
-      "description": "Where a cat is concerned, the clever idea in the VIRTAVO is the second lens, because a wide angle lens keeps the whole room in view while a pan and tilt lens follows the cat, and the HOME V app shows and records both. That fixes the weakness of a single moving head, which looks away from a doorway the moment it chases the cat. It is a design aimed at a restless or multi-cat room.\n\nAlerts cover motion and sound, with 8 infrared LEDs for night vision and a built-in microphone and speaker for talking to the cat. Storage is a card up to 256GB for continuous recording or encrypted cloud for event clips, and VIRTAVO titles the camera as needing no subscription. No wi-fi band is named, no night vision range is given, and no pan or tilt angle is printed, so the coverage claims are layout claims and not measurements.\n\nA household that wants a bark or meow alert tuned by species should choose the Furbo or the PETLIBRO, because this camera's alerts are generic motion and sound. It is also a less familiar name, so a stalled app update leaves a camera with no obvious fallback. High up on a shelf the wide lens sees most, and a cat that sleeps on the floor sees the pan lens do all the work.",
+      "description": "Where a cat is concerned, the clever idea in the VIRTAVO is the second lens, because a wide angle lens keeps the whole room in view while a pan and tilt lens follows the cat, and the HOME V app shows and records both. That fixes the weakness of a single moving head, which looks away from a doorway the moment it chases the cat. It is a design aimed at a restless or multi-cat room.\n\nAlerts cover motion and sound, with 8 infrared LEDs for night vision and a built-in microphone and speaker for talking to the cat. Storage is a card up to 256GB for continuous recording or encrypted cloud for event clips, and VIRTAVO titles the camera as needing no subscription. No wi-fi band is named, no night vision range is given, and no pan or tilt angle is printed, so the coverage claims are layout claims and not measurements.\n\nA bark or meow alert tuned by species is the Furbo's or the PETLIBRO's job, because this camera's alerts are generic motion and sound. It is also a less familiar name, so a stalled app update leaves a camera with no obvious fallback. High up on a shelf the wide lens sees most, and a cat that sleeps on the floor sees the pan lens do all the work.",
       "bestFor": "A multi-cat home or an open plan room where a single moving head would keep losing half the space.",
       "pros": [
         "A wide lens and a tracking lens together keep both room and cat",
@@ -685,16 +685,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Pet Camera Without a Subscription",
-      "href": "/guide/best-pet-camera-without-subscription"
+      "title": "Best Pet Camera Under $150",
+      "href": "/guide/best-pet-camera-under-150"
+    },
+    {
+      "title": "Best Pet Camera Under $50",
+      "href": "/guide/best-pet-camera-under-50"
+    },
+    {
+      "title": "Best Pet Camera With a Treat Dispenser",
+      "href": "/guide/best-pet-camera-with-treat-dispenser"
+    },
+    {
+      "title": "Best Pet Camera With a Treat Dispenser Under $100",
+      "href": "/guide/best-pet-camera-with-treat-dispenser-under-100"
     },
     {
       "title": "Best Pet Camera With Two-Way Audio",
       "href": "/guide/best-pet-camera-with-two-way-audio"
     },
     {
-      "title": "Best Pet Camera for Dogs With Separation Anxiety",
-      "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety"
+      "title": "Best Pet Camera Without a Subscription",
+      "href": "/guide/best-pet-camera-without-subscription"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31HwHmvF8AL._SL500_.jpg"

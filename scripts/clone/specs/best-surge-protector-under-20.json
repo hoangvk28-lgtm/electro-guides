@@ -406,7 +406,7 @@
     },
     {
       "criterion": "Indicator light or shutoff",
-      "explanation": "A protector is a consumable, and the metal oxide parts inside degrade silently with every one of the surges it takes. Once the budget is gone after perhaps a handful of large events the strip keeps passing power with nothing behind it, so a protection light is the only way to know. Four of the six picks name a light. The Nuetsa, the Amazon Basics, the HANYCONY and the TESSAN all name a light, while the LeZone names none. A light that is dark means replace the strip immediately. The common mistake is assuming a strip that still powers things is still protecting them, when a dark light is the only sign it is not."
+      "explanation": "A protector is a consumable, and the metal oxide parts inside degrade silently with every one of the surges it takes. Once the budget is gone after perhaps a handful of large events the strip keeps passing power with nothing behind it, so a protection light is the only way to know. A light is named by four of the six picks. The Nuetsa, the Amazon Basics, the HANYCONY and the TESSAN all name a light, while the LeZone names none. A light that is dark means replace the strip immediately. The common mistake is assuming a strip that still powers things is still protecting them, when a dark light is the only sign it is not."
     },
     {
       "criterion": "Cord, plug shape and spacing",
@@ -687,24 +687,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Surge Protectors Under 30 Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk-under-30"
+      "title": "Best Surge Protectors for Home Theatre Under $30",
+      "href": "/guide/best-surge-protector-for-home-theatre-under-30"
     },
     {
-      "title": "Best Surge Protectors for Behind a Desk Under 20",
-      "href": "/guide/best-surge-protector-for-behind-a-desk-under-20"
+      "title": "Best Surge Protectors for Outdoor Use",
+      "href": "/guide/best-surge-protector-for-outdoor-use"
     },
     {
-      "title": "Best Surge Protectors With USB-C Ports",
-      "href": "/guide/best-surge-protector-with-usb-c-ports"
+      "title": "Best Surge Protectors Under $30",
+      "href": "/guide/best-surge-protector-under-30"
+    },
+    {
+      "title": "Best Surge Protectors Under $50",
+      "href": "/guide/best-surge-protector-under-50"
     },
     {
       "title": "Best Surge Protectors With a Flat Plug",
       "href": "/guide/best-surge-protector-with-flat-plug"
     },
     {
-      "title": "Best Wall Mounted Surge Protectors",
-      "href": "/guide/best-wall-mounted-surge-protector"
+      "title": "Best Surge Protectors With USB-C Ports",
+      "href": "/guide/best-surge-protector-with-usb-c-ports"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41J41Z-k38L._SL500_.jpg"

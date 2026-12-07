@@ -51,7 +51,7 @@
           "value": "240 TBW, 2 million hours MTBF"
         }
       ],
-      "description": "Only this drive in the guide backs its cool claim with wattage. It states 1.03W under active use and 0.53W at idle at its stated draw, a graphene heat spreader, a Realtek RS5766 controller and 3D TLC NAND. A drive that draws about one watt has little heat to shed, which is the honest reason it can run without a heatsink block, and the maker adds a fanless description.\n\nSpeeds are 3,000 MB/s read and 2,000 MB/s write at 512GB, which is Gen 3 territory and several times what a SATA drive does. It carries a stated 240 TBW and 2 million hours MTBF, and the text says that endurance is double the 256GB model, which is a useful reminder that capacity changes the figure. No temperature reading is printed, so the claim is reasoning from power and not a measurement.\n\nA gamer on a Gen 4 console or an editor pushing long sustained writes should skip it, since Gen 3 and a 512GB cache both cap what it can do. Anyone who wants a recognisable brand name or a stated warranty term gets neither here, so look elsewhere. For an ultrabook, a mini PC or an office desktop where the drive is a boot disk, it is the clearest cool-running case here.",
+      "description": "Only this drive in the guide backs its cool claim with wattage. It states 1.03W under active use and 0.53W at idle at its stated draw, a graphene heat spreader, a Realtek RS5766 controller and 3D TLC NAND. A drive that draws about one watt has little heat to shed, which is the honest reason it can run without a heatsink block, and the maker adds a fanless description.\n\nSpeeds are 3,000 MB/s read and 2,000 MB/s write at 512GB, which is Gen 3 territory and several times what a SATA drive does. It carries a stated 240 TBW and 2 million hours MTBF, and the text says that endurance is double the 256GB model, which is a useful reminder that capacity changes the figure. No temperature reading is printed, so the claim is reasoning from power and not a measurement.\n\nA gamer on a Gen 4 console or an editor pushing long sustained writes should skip it, since Gen 3 and a 512GB cache both cap what it can do. A recognisable brand name or a stated warranty term is absent here, so look elsewhere. For an ultrabook, a mini PC or an office desktop where the drive is a boot disk, it is the clearest cool-running case here.",
       "bestFor": "An ultrabook or office machine where a boot drive should draw almost nothing.",
       "pros": [
         "States 1.03W active and 0.53W idle, rare power figures for a drive",
@@ -580,7 +580,7 @@
     {
       "spec": "1.03W active, 0.53W idle",
       "meaning": "The XINHUIZHEN's stated active power draw.",
-      "watchFor": "It is the only wattage printed here, and it describes the 256GB and 512GB lines in the same text."
+      "watchFor": "Nothing else prints a wattage here, and this one describes the 256GB and 512GB lines in the same text."
     },
     {
       "spec": "Graphene spreader",
@@ -667,16 +667,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD for Gen 5 Boards",
-      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
-    },
-    {
-      "title": "Best NVMe SSD for Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
     },
     {
       "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
       "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+    },
+    {
+      "title": "Best NVMe SSD Under $100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best NVMe SSD Under $150",
+      "href": "/guide/best-nvme-ssd-under-150"
+    },
+    {
+      "title": "Best NVMe SSD Under $250",
+      "href": "/guide/best-nvme-ssd-under-250"
+    },
+    {
+      "title": "Best NVMe SSD Under $50",
+      "href": "/guide/best-nvme-ssd-under-50"
     }
   ],
   "categorySlug": "networking-storage",

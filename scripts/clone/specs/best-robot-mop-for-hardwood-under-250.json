@@ -238,7 +238,7 @@
           "value": "Volume not stated"
         }
       ],
-      "description": "VONKO is the pick for a house with wooden floors on several levels, because it saves LiDAR maps for up to 5 floors and lets you customise rooms and no-go areas on each. A 180 minute runtime is the longest stated here, which means one pass on a large wooden floor without stopping to recharge on wet boards. The 60 day station handles the dustbin, and the app schedules rooms and adjusts suction and water.\n\nIt prints 15000Pa, a vacuum figure that is useless for judging the mop, and says nothing of the water tank size, number of water levels or pad action. That makes it the thinnest of the five on the figures a wood owner needs, and I would run it on the lowest water until I had watched a patch dry. No carpet or mop lift claim is made.\n\nThe flat pad cannot scrub, and a home with a single wooden floor gains nothing from multi-floor mapping. I would choose the Tikom for rugs and the ILIFE for a stated tank, and the VONKO only when the stairs matter. The base interval is also shorter than the ILIFE's.",
+      "description": "VONKO is the pick for a house with wooden floors on several levels, because it saves LiDAR maps for up to 5 floors and lets you customise rooms and no-go areas on each. A 180 minute runtime is the longest stated here, which means one pass on a large wooden floor without stopping to recharge on wet boards. The 60 day station handles the dustbin, and the app schedules rooms and adjusts suction and water.\n\nIt prints 15000Pa, a vacuum figure that is useless for judging the mop, and says nothing of the water tank size, number of water levels or pad action. It is the thinnest of the five on the figures a wood owner needs, and I would run it on the lowest water until I had watched a patch dry. No carpet or mop lift claim is made.\n\nThe flat pad cannot scrub, and a home with a single wooden floor gains nothing from multi-floor mapping. I would choose the Tikom for rugs and the ILIFE for a stated tank, and the VONKO only when the stairs matter. The base interval is also shorter than the ILIFE's.",
       "bestFor": "A house with wooden floors on several levels that wants saved maps for each and a long run.",
       "pros": [
         "LiDAR maps are saved for up to 5 floors, one per level of wood",
@@ -299,7 +299,7 @@
           "value": "Volume not stated"
         }
       ],
-      "description": "This Roborock is the conservative choice for a wooden floor, because its app is mature and its no-go zones and spot cleans are listed outright. Three water flow settings let you choose a lower flow for wood, and LiDAR gives an optimised path that does not cross the same board twice. The dock empties the dustbin for 7 to 9 weeks under stated assumptions.\n\nSuction is 10000Pa and the text leans on carpet and pet hair, so it is tuned for mixed floors. No tank volume is printed, and the mop is a flat pad with no stated rotation or lift. For a wood floor with rugs, a no-go zone drawn around each rug is the protection, and a robot with no carpet detection claim needs one.\n\nIt is a worse choice than the Tikom for a rug-heavy home because it states no no-mop zones, and a worse choice than the ILIFE for a wood owner who wants a stated tank. Treat it as a safe middle for a mixed home. Its runtime is also not printed.",
+      "description": "This Roborock is the conservative choice for a wooden floor, because its app is mature and its no-go zones and spot cleans are listed outright. Three water flow settings let you choose a lower flow for wood, and LiDAR gives an optimised path that does not cross the same board twice. The dock empties the dustbin for 7 to 9 weeks under stated assumptions.\n\nSuction is 10000Pa and the text leans on carpet and pet hair, so it is tuned for mixed floors. No tank volume is printed, and the pad is flat with no stated rotation or lift. For a wood floor with rugs, a no-go zone drawn around each rug is the protection, and a robot with no carpet detection claim needs one.\n\nIt is a worse choice than the Tikom for a rug-heavy home because it states no no-mop zones, and a worse choice than the ILIFE for a wood owner who wants a stated tank. Its role is a safe middle for a mixed home. Its runtime is also not printed.",
       "bestFor": "A mixed wooden and carpeted home that wants a mature app and drawn no-go zones around rugs.",
       "pros": [
         "LiDAR mapping and drawn no-go zones fence off each rug on wood",
@@ -620,28 +620,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mop for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
     },
     {
-      "title": "Best Robot Mop for Hardwood Under $150",
-      "href": "/guide/best-robot-mop-for-hardwood-under-150"
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
     },
     {
-      "title": "Best Robot Mop Under $250",
-      "href": "/guide/best-robot-mop-under-250"
+      "title": "Best Robot Mop for Tile Floors Under $150",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-150"
     },
     {
-      "title": "Best Robot Mop With a Self-Cleaning Base",
-      "href": "/guide/best-robot-mop-with-self-cleaning-base"
+      "title": "Best Robot Mop for Tile Floors Under $250",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
     },
     {
-      "title": "Best Robot Mop That Scrubs Rather Than Drags",
+      "title": "Best Robot Mops That Scrub, Not Drag",
       "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
     },
     {
-      "title": "Best Robot Mop Under $400",
-      "href": "/guide/best-robot-mop-under-400"
+      "title": "Best Robot Mops Under $150",
+      "href": "/guide/best-robot-mop-under-150"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41gtlCuBkQL._SL500_.jpg"

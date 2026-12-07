@@ -8,7 +8,7 @@
   "metaTitle": "Best NVMe SSD for Steam Deck Under $75",
   "metaDescription": "Six M.2 2230 NVMe SSDs for a Steam Deck under $75, where Gen 4 appears, what OEM warranties cover and what a USB enclosure does to a fast drive.",
   "introParagraphs": [
-    "The next step up from the lowest cap brings the first Gen 4 drives in true 2230, and most of them arrive as OEM stock with a short seller term. That is a real option for a handheld, and it changes the question from how much room there is to how much a faster link is worth and who stands behind the drive. A Steam Deck uses less of a fast drive than any other machine in this price range.",
+    "The next step up from the lowest cap brings the first Gen 4 drives in true 2230, and most of them arrive as OEM stock with a short seller term. It is a real option for a handheld, and it changes the question from how much room there is to how much a faster link is worth and who stands behind the drive. A Steam Deck uses less of a fast drive than any other machine in this price range.",
     "The ones that print a speed also tell you something about the bus. A drive that claims 6,000 MB/s on a Gen 4 link will fall to the speed of the connector if you test it in a USB enclosure, and the maker of one pick says so. For a handheld the lesson is that the headline figure is a motherboard figure, and that terms matter more than speed once the drive is inside a sealed case.",
     "The list ranks six 2230 drives by generation, terms and what each prints, and it leaves the capacity-floor argument to the lower cap. The base Steam Deck guide covers the 2230 length rule. Our scores are an editorial reading of the figures and carry no test data."
   ],
@@ -390,7 +390,7 @@
     },
     {
       "criterion": "NAND and the post-cache floor",
-      "explanation": "The WD PC SN530 states 3D TLC and the Dogfish states TLC chips, while the MAIWO states 3D NAND and the others name nothing. TLC sets a better floor than QLC when the cache fills, and a 256GB drive's cache is small. For a handheld that installs a game in one long write, the NAND line is the best evidence available. None of the six states a rate after the cache fills. The 128GB Dogfish has the smallest cache and the earliest cliff."
+      "explanation": "The WD PC SN530 states 3D TLC and the Dogfish states TLC chips, while the MAIWO states 3D NAND and the others name nothing. TLC sets a better floor than QLC when the cache fills, and a 256GB drive's cache is small. For a handheld that installs a game in one long write, the NAND line is the best evidence available. Not one of the six states a rate after the cache fills. The 128GB Dogfish has the smallest cache and the earliest cliff."
     },
     {
       "criterion": "Capacity at this cap",
@@ -661,17 +661,33 @@
     },
     {
       "q": "Are the Oemgenuine drives a gamble?",
-      "a": "A small one. They print the exact dimensions and a seller term and nothing else, so you cannot check speed or endurance. The Kioxia's two years is the better of the two. If you want a printed figure, take the MAIWO or the WD PC SN530. A model you can research is safer than one you cannot."
+      "a": "A small one. They print the exact dimensions and a seller term and nothing else, so you cannot check speed or endurance. The Kioxia's two years is the better of the two. Take the MAIWO or the WD PC SN530 for a printed figure. A model you can research is safer than one you cannot."
     }
   ],
   "relatedGuides": [
+    {
+      "title": "Best NVMe SSD for Laptop Upgrade Under $50",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-50"
+    },
+    {
+      "title": "Best NVMe SSD for Laptop Upgrade Under $75",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for PS5 Expansion",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion"
+    },
     {
       "title": "Best NVMe SSD for Steam Deck",
       "href": "/guide/best-nvme-ssd-for-steam-deck"
     },
     {
-      "title": "Best NVMe SSD for Laptop Upgrade Under $75",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+    },
+    {
+      "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
+      "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41+AoZd75bL._SL500_.jpg"

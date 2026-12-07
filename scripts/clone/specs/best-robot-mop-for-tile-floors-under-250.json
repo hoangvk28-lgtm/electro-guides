@@ -238,7 +238,7 @@
           "value": "Volume not stated"
         }
       ],
-      "description": "This is the Roborock model that sits beside the Q7 M5+ in the same tier, and for tile the two are nearly interchangeable. It maps with LiDAR, empties itself into a dock that Roborock says lasts 7 to 9 weeks, and mops with three water flow settings and a flat pad. Voice assistants and the Roborock app control it, and no-go zones and spot cleans are listed.\n\nSuction is 10000Pa and the text leans on carpet and pet hair, which tells you which job it was designed for. No water tank volume is stated and no pad rotation or pressure either, so I rank it on the dock and the map alone. In a tiled home it will leave the same grey grout lines as the Q7 M5+ and for the same reason.\n\nI would treat it as a second opinion on the Q7 M5+ and choose by which one is in stock. A household that wants a scrubbing pad should not buy either, and a buyer with a small tiled flat gains little from a dock. Nothing printed says how much floor one charge covers, so a large tiled home is a leap of faith.",
+      "description": "This is the Roborock model that sits beside the Q7 M5+ in the same tier, and for tile the two are nearly interchangeable. It maps with LiDAR, empties itself into a dock that Roborock says lasts 7 to 9 weeks, and mops with three water flow settings and a flat pad. Voice assistants and the Roborock app control it, and no-go zones and spot cleans are listed.\n\nSuction is 10000Pa and the text leans on carpet and pet hair, which tells you which job it was designed for. No water tank volume is stated and no pad rotation or pressure either, so I rank it on the dock and the map alone. In a tiled home it will leave the same grey grout lines as the Q7 M5+ and for the same reason.\n\nIt works as a second opinion on the Q7 M5+, so choose by which one is in stock. Neither is the right buy for a scrubbing pad, and a buyer with a small tiled flat gains little from a dock. Nothing printed says how much floor one charge covers, so a large tiled home is a leap of faith.",
       "bestFor": "A tiled home on a LiDAR map with a dock, where the 10000Pa Roborock option is the one in stock.",
       "pros": [
         "LiDAR mapping and optimised paths cover a tiled floor evenly",
@@ -299,7 +299,7 @@
           "value": "3.6 inches"
         }
       ],
-      "description": "Kilgone is the one that joins both Wi-Fi bands and states a runtime of up to 150 minutes, which are the two figures the Roborocks leave out. An auto empty base holds up to 13 weeks of debris between visits, three water levels match tile, hardwood or laminate, and the app lets you mark off-limits areas and send it to one room. At 3.6 inches it fits under most sofas.\n\nThe weakness is what it does not describe. No navigation type is named, so I cannot tell you whether it is LiDAR, a camera or a gyroscope, and none of those should be assumed. No tank volume, pad speed or pressure is printed, so the mop is a flat pad on the same terms as the Roborocks.\n\nIt makes sense for a tiled home on a 5GHz router that wants a dock and a long battery, and for nothing else. Anyone who wants a proven map should take the Roborock, and a household that wants a scrubbing pad should buy the EVERYBOT. No support window is printed for Kilgone, so I would not assume one.",
+      "description": "Kilgone is the one that joins both Wi-Fi bands and states a runtime of up to 150 minutes, which are the two figures the Roborocks leave out. An auto empty base holds up to 13 weeks of debris between visits, three water levels match tile, hardwood or laminate, and the app lets you mark off-limits areas and send it to one room. At 3.6 inches it fits under most sofas.\n\nThe weakness is what it does not describe. No navigation type is named, so I cannot tell you whether it is LiDAR, a camera or a gyroscope, and none of those should be assumed. No tank volume, pad speed or pressure is printed, so the mop is a flat pad on the same terms as the Roborocks.\n\nIt makes sense for a tiled home on a 5GHz router that wants a dock and a long battery, and for nothing else. The Roborock is the one for a proven map, and the EVERYBOT is the buy for a scrubbing pad. No support window is printed for Kilgone, so I would not assume one.",
       "bestFor": "A tiled home on a dual band router that wants a dock and a stated 150 minute runtime.",
       "pros": [
         "Dual band 2.4GHz and 5GHz Wi-Fi pairs easily with a modern router",
@@ -599,7 +599,7 @@
     },
     {
       "q": "Do these robots protect rugs from a wet pad?",
-      "a": "Only by routing. No pick here prints a mop lift height, which first appears at higher tiers. The Q7 L5 and the Q7 M5+ have No-Go Zones on a LiDAR map, and the Kilgone has off-limits areas in its app. The EVERYBOT has no map, so keep it in a room with no rug. A wet pad on a rug is a manageable risk if you draw the line. Draw the line before the first run."
+      "a": "Only by routing. No pick here prints a mop lift height, which first appears at higher tiers. The Q7 L5 and the Q7 M5+ have No-Go Zones on a LiDAR map, and the Kilgone has off-limits areas in its app. The EVERYBOT has no map, so keep it in a room with no rug. A wet pad crossing a rug is a manageable risk if you draw the line. Draw the line before the first run."
     },
     {
       "q": "Does a self-empty dock mean a cleaner mop?",
@@ -620,28 +620,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mop for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
-    },
-    {
       "title": "Best Robot Mop for Tile Floors Under $150",
       "href": "/guide/best-robot-mop-for-tile-floors-under-150"
     },
     {
-      "title": "Best Robot Mop That Scrubs Rather Than Drags",
+      "title": "Best Robot Mops That Scrub, Not Drag",
       "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
     },
     {
-      "title": "Best Robot Mop Under $250",
+      "title": "Best Robot Mops Under $150",
+      "href": "/guide/best-robot-mop-under-150"
+    },
+    {
+      "title": "Best Robot Mops Under $250",
       "href": "/guide/best-robot-mop-under-250"
     },
     {
-      "title": "Best Robot Mop With a Self-Cleaning Base",
-      "href": "/guide/best-robot-mop-with-self-cleaning-base"
+      "title": "Best Robot Mops Under $400",
+      "href": "/guide/best-robot-mop-under-400"
     },
     {
-      "title": "Best Robot Mop Under $400",
-      "href": "/guide/best-robot-mop-under-400"
+      "title": "Best Robot Mops With a Self-Cleaning Base",
+      "href": "/guide/best-robot-mop-with-self-cleaning-base"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41Vpo-ApVjL._SL500_.jpg"

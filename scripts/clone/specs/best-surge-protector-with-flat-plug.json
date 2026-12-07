@@ -59,7 +59,7 @@
           "value": "18 months, with a connected equipment guarantee"
         }
       ],
-      "description": "The Anker is the flat plug strip I would send to a nightstand or the back of a TV stand, because it pairs a small body with a real joule budget. At 2000 joules it holds more than the TROND and NUTICT, and the 45 degree plug leaves the lower socket of a duplex free. The body is described as about the size of a smartphone, with three-sided outlets so bulky plugs do not collide.\n\nThe USB side is where it needs reading. Total USB output is shared across all three ports with a maximum of 15W, yet the USB-C port is described as a 20W port, so those two figures cannot both be available at once. Treat it as a phone charger and do not plan a laptop on it. The 5 ft cord is slim, which suits a bedroom, and the Nuetsa and GE both give 6 ft if the wall is far.\n\nAnker gives an 18-month warranty and a connected equipment guarantee, which is a brand promise with conditions, not a standard. No clamping voltage is published, so the joule figure is the budget to judge it on. The strip is the wrong pick for a desk with a lot of heavy bricks, since three-sided outlets still crowd, and anyone who wants a protected indicator light should buy the Nuetsa or the GE.",
+      "description": "The Anker is the flat plug strip I would send to a nightstand or the back of a TV stand, because it pairs a small body with a real joule budget. At 2000 joules it holds more than the TROND and NUTICT, and the 45 degree plug leaves the lower socket of a duplex free. The body is described as about the size of a smartphone, with three-sided outlets so bulky plugs do not collide.\n\nThe USB side is where it needs reading. Total USB output is shared across all three ports with a maximum of 15W, yet the USB-C port is described as a 20W port, so those two figures cannot both be available at once. Plan it for phones, and do not put a laptop on it. The 5 ft cord is slim, which suits a bedroom, and the Nuetsa and GE both give 6 ft if the wall is far.\n\nAnker gives an 18-month warranty and a connected equipment guarantee, which is a brand promise with conditions, not a standard. No clamping voltage is published, so the joule figure is the budget to judge it on. The strip is the wrong pick for a desk with a lot of heavy bricks, since three-sided outlets still crowd, and anyone who wants a protected indicator light should buy the Nuetsa or the GE.",
       "bestFor": "A nightstand, a sofa end or a TV stand where depth is tight and a few phones charge.",
       "pros": [
         "2000 joules is the largest budget among the slimmest strips here",
@@ -628,7 +628,7 @@
     },
     {
       "spec": "Protected light",
-      "meaning": "The Nuetsa and GE name an indicator that shows protection is working. It is the only warning a spent protector gives.",
+      "meaning": "The Nuetsa and GE name an indicator that shows protection is working. A spent protector gives no other warning.",
       "watchFor": "A light sitting behind furniture where nobody sees it."
     }
   ],
@@ -691,20 +691,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Surge Protectors for Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk"
+      "title": "Best Surge Protectors Under $20",
+      "href": "/guide/best-surge-protector-under-20"
     },
     {
-      "title": "Best Surge Protectors for Home Theatre",
-      "href": "/guide/best-surge-protector-for-home-theatre"
+      "title": "Best Surge Protectors Under $30",
+      "href": "/guide/best-surge-protector-under-30"
+    },
+    {
+      "title": "Best Surge Protectors Under $50",
+      "href": "/guide/best-surge-protector-under-50"
     },
     {
       "title": "Best Surge Protectors With USB-C Ports",
       "href": "/guide/best-surge-protector-with-usb-c-ports"
     },
     {
-      "title": "Best Surge Protectors Under 20 Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk-under-20"
+      "title": "Best Wall Mounted Surge Protectors",
+      "href": "/guide/best-wall-mounted-surge-protector"
+    },
+    {
+      "title": "Best Surge Protectors for Behind a Desk",
+      "href": "/guide/best-surge-protector-for-behind-a-desk"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31+9526RvLL._SL500_.jpg"

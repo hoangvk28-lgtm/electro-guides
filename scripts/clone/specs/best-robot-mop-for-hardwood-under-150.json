@@ -55,7 +55,7 @@
           "value": "140 minutes"
         }
       ],
-      "description": "The Lefant M2 Plus is the only capped pick that describes what it does near a rug, and on a wood floor that is the behaviour I care about most. With the mop holder attached it detects carpet and avoids it, keeping it dry, and with the holder removed it raises suction to maximum for a deeper vacuum. That is not a mop lift figure, and none is printed, but it is the nearest protection this tier offers.\n\nA 300ml tank feeds a three-level water flow you can set by room in the app, so the dining room boards can run drier than a hall. A 360 degree LiDAR scan with a dToF sensor builds the map, and a 75 day self-empty station handles the dustbin, though the sealed bags are sold separately. Runtime is stated at 140 minutes.\n\nIt will not dry a floor for you, and the app lets you leave the water higher than wood likes, so the discipline is yours. A household that wants a washable pad rinsed in the base should look at a higher tier. Anyone on a 5GHz-only router is covered, since it joins both bands.",
+      "description": "The Lefant M2 Plus is the only capped pick that describes what it does near a rug, and on a wood floor that is the behaviour I care about most. With the mop holder attached it detects carpet and avoids it, keeping it dry, and with the holder removed it raises suction to maximum for a deeper vacuum. That is not a mop lift figure, and none is printed, but it is the nearest protection this tier offers.\n\nA 300ml tank feeds a three-level water flow you can set by room in the app, so the dining room boards can run drier than a hall. A 360 degree LiDAR scan with a dToF sensor builds the map, and a 75 day self-empty station handles the dustbin, though the sealed bags are sold separately. Runtime is stated at 140 minutes.\n\nIt will not dry a floor for you, and the app lets you leave the water higher than wood likes, so the discipline is yours. A washable pad rinsed in the base lives at a higher tier. Anyone on a 5GHz-only router is covered, since it joins both bands.",
       "bestFor": "A wooden home with rugs where a wet pad must be kept away from carpet automatically.",
       "pros": [
         "Carpet detection keeps the mop away from rugs while the holder is on",
@@ -116,7 +116,7 @@
           "value": "Washable, two in the box"
         }
       ],
-      "description": "The MAMNV is the pick for a house with wood on more than one floor, because its LiDAR builds multi-floor maps and lets you draw No-Go Zones around a rug, a pet bowl or a fragile spot. Mapping does not change how wet the floor is, but it lets you stop the robot entering a room where you do not want a pad at all. A washable pad and two in the box means you can swap a dry one in.\n\nIt claims 11,500Pa and 160 minutes of runtime, and the 90 day station handles the dustbin. The suction figure is a vacuum number that has no bearing on a wood floor's finish, and the carpet auto-boost raises suction on carpet without saying whether the pad lifts. No water tank volume is printed, which is the figure I most wanted for wood.\n\nIt is the wrong choice for a buyer who wants a stated tank, because the description names a two in one tank without a size. A household with thin, old boards should start on the lowest flow and draw a no-go zone first. The carpet claim here is about suction and not about a mop lift.",
+      "description": "The MAMNV is the pick for a house with wood on more than one floor, because its LiDAR builds multi-floor maps and lets you draw No-Go Zones around a rug, a pet bowl or a fragile spot. Mapping does not change how wet the floor is, but it lets you stop the robot entering a room where you do not want a pad at all. A washable pad and two in the box means you can swap a dry one in.\n\nIt claims 11,500Pa and 160 minutes of runtime, and the 90 day station handles the dustbin. The suction figure is a vacuum number that has no bearing on a wood floor's finish, and the carpet auto-boost raises suction on carpet without saying whether the pad lifts. No water tank volume is printed, which is the figure I most wanted for wood.\n\nIt lacks a stated tank, which makes it the wrong choice for sizing a run, because the description names a two in one tank without a size. A household with thin, old boards should start on the lowest flow and draw a no-go zone first. The carpet claim here is about suction and not about a mop lift.",
       "bestFor": "A multi-floor home with wooden stairs and rugs, where No-Go Zones are the protection.",
       "pros": [
         "LiDAR maps up to several floors and lets you save No-Go Zones",
@@ -238,7 +238,7 @@
           "value": "Hardwood, tile, linoleum and low-pile carpet"
         }
       ],
-      "description": "SereneLife prints the tank in ounces and calls it electric, which means a pump meters the water and not gravity, and for wood a metered flow is the safer design. The 8.4 oz tank converts to roughly 250ml, a smaller figure than the Lefant's 300ml and about as small as this lineup goes, so one run covers less floor. Hardwood is named first among the floors it suits.\n\nSuction is 2000Pa, the lowest here, which is a vacuum number and no reason to rank it last, and the 13.5 oz dustbin is large for the figure. A 4400mAh battery and four cleaning modes sit behind an app. No runtime in minutes is stated, no navigation system is named and no water levels are printed, so I cannot tell you how well it covers a floor.\n\nIt is the plainest pick in the lineup and the wrong one for a large wooden floor, because the small tank and unknown runtime leave you guessing. A small wooden apartment that you wipe lightly is the use. Do not buy it for a rug-heavy home, since nothing about carpet is stated.",
+      "description": "SereneLife prints the tank in ounces and calls it electric, which means a pump meters the water and not gravity, and for wood a metered flow is the safer design. The 8.4 oz tank converts to roughly 250ml, a smaller figure than the Lefant's 300ml and about as small as this lineup goes, so one run covers less floor. Hardwood is named first among the floors it suits.\n\nSuction is 2000Pa, the lowest here, which is a vacuum number and no reason to rank it last, and the 13.5 oz dustbin is large for the figure. A 4400mAh battery and four cleaning modes sit behind an app. No runtime in minutes is stated, no navigation system is named and no water levels are printed, so how well it covers a floor is unknown.\n\nIt is the plainest pick in the lineup and the wrong one for a large wooden floor, because the small tank and unknown runtime leave you guessing. A small wooden apartment that you wipe lightly is the use. Do not buy it for a rug-heavy home, since nothing about carpet is stated.",
       "bestFor": "A small wooden apartment where a metered electric tank and a modest battery are enough.",
       "pros": [
         "An electric 8.4 oz tank meters water better than a gravity drip",
@@ -620,28 +620,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Robot Mop for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
     },
     {
-      "title": "Best Robot Mop Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
     },
     {
       "title": "Best Robot Mop for Tile Floors Under $150",
       "href": "/guide/best-robot-mop-for-tile-floors-under-150"
     },
     {
-      "title": "Best Robot Mop That Scrubs Rather Than Drags",
+      "title": "Best Robot Mop for Tile Floors Under $250",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops That Scrub, Not Drag",
       "href": "/guide/best-robot-mop-that-scrubs-rather-than-drags"
-    },
-    {
-      "title": "Best Robot Mop With a Self-Cleaning Base",
-      "href": "/guide/best-robot-mop-with-self-cleaning-base"
-    },
-    {
-      "title": "Best Robot Mop Under $250",
-      "href": "/guide/best-robot-mop-under-250"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41GDek2hUyL._SL500_.jpg"

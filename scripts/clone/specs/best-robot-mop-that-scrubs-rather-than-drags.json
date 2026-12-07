@@ -5,7 +5,7 @@
   "introParagraphs": [
     "Most pages that rank robot mops treat the mop as a checkbox and the suction number as the headline. That ordering is backwards for anyone with a dried spill on the floor. Suction is a vacuuming figure. It tells you how hard the machine pulls air through the dust bin, and it says nothing about whether a pad can lift a coffee ring that has set for a day.",
     "Mopping comes in four mechanisms, and they behave very differently. A flat static pad is dragged across the floor by the weight of the robot and the push of its wheels. A pad that spins adds rotation and a measurable downward force. A pad that vibrates sits between those two, and a roller pulls water through a rotating cylinder against a scraper. Which one a robot uses decides how it treats a sticky patch.",
-    "This guide ranks robots by how they scrub, and it is the page the rest of our robot mop coverage points back to for the mechanism. Some picks vacuum as well, and one only mops. Where a maker prints a spin speed or a force, we quote it. Where the figure is missing, we say so and judge the mechanism on what is described. Rotation speed and pressure are the numbers to chase, and a floor tolerates only so much of either."
+    "This guide ranks robots by how they scrub, and it is the page the rest of our robot mop coverage points back to for the mechanism. Some picks vacuum as well, and one only mops. When a spin speed or a force is printed, we quote it. Where the figure is missing, we say so and judge the mechanism on what is described. Rotation speed and pressure are the numbers to chase, and a floor tolerates only so much of either."
   ],
   "expertTake": "Decide first whether you want a vacuum at all, because a mop only robot such as the EVERYBOT is a different purchase from a combo. Then look for a spin speed or a downward force in the maker's own words: the roborock prints both, the eufy prints a roller speed, and the Roomba prints only a relative pressure mode. Ignore the suction number completely for this job. Last, check the mop lift, since a scrubbing pad that cannot clear a rug will wet it.",
   "products": [
@@ -352,7 +352,7 @@
         }
       ],
       "description": "Sonic mopping is Shark's term for a pad that vibrates against the floor rather than spinning or sitting still. Shark does not print a vibration frequency or a downward force, so the mechanism is real but its strength is not quantified, and the claim should be read as a description rather than a result.\n\nThe robot vacuums and mops at the same time, and Matrix Clean makes multiple passes over dirt in a grid pattern, which helps with dried marks even without a published pad force. The base is bagless and holds up to 30 days of debris, so there are no bags to buy. True HEPA filtration is stated at 99.97 percent down to 0.3 microns, but that is an air filter figure and says nothing about the pad.\n\nSeveral details a mop buyer wants are missing. Pad clearance goes unmentioned, no tank volume is given, and the base does not wash the pad, so you remove and launder it yourself. A home with thick rugs should treat the missing lift as a reason to pick the Roomba or the Dreame instead. A kitchen with dried juice will be better served by a spinning pad, though a vibrating one beats a static drag for light film.",
-      "bestFor": "A buyer who wants a vibrating pad on a vacuum combo and will wash the pad by hand.",
+      "bestFor": "A vibrating pad on a vacuum combo, with the pad washed by hand.",
       "pros": [
         "Sonic mopping vibrates the pad, which sits above a static drag",
         "Matrix Clean makes multiple grid passes over dirt it detects",
@@ -672,12 +672,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Battery Video Doorbell",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
     },
     {
-      "title": "Best Motion Sensor for Pets to Not Trigger",
-      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $150",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $250",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops Under $150",
+      "href": "/guide/best-robot-mop-under-150"
     }
   ],
   "guideSlug": "best-robot-mop-that-scrubs-rather-than-drags",

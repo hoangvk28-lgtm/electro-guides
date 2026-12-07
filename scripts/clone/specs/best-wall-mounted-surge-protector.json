@@ -379,7 +379,7 @@
           "value": "Fits a duplex outlet directly"
         }
       ],
-      "description": "The QINLIANF is the tap with the widest outlet gap in this group, 2.1 inches against the standard 1.5. That spacing is why it ranks: a console brick or a chunky adapter sits beside another plug with no pushing, so nothing levers on the wall socket. It has five AC outlets, a protected indicator light and 1680 joules, which equals the Belkin.\n\nThe USB ports are a USB-C at 3A maximum and USB-A ports at 2.4A each, with no combined wattage published, so I would not count on all four at full speed together. The extender is meant to fit a duplex outlet directly, and the body is 5.46 by 3.77 inches, so it covers more wall than the GE. It has five outlets, not six, so a rack of equipment will outgrow it.\n\nThere is no joule advantage over the CyberPower CSP6WSUC at 2400, and no swivel, so spacing is the only thing it does better. A buyer with a worn receptacle should choose the GE for its lower weight. For a games console, a router and a pair of speakers on a wall it is a sound pick, and for a lamp and a phone charger it is overkill.",
+      "description": "The QINLIANF is the tap with the widest outlet gap in this group, 2.1 inches against the standard 1.5. That spacing is why it ranks: a console brick or a chunky adapter sits beside another plug with no pushing, so nothing levers on the wall socket. It has five AC outlets, a protected indicator light and 1680 joules, which equals the Belkin.\n\nThe USB ports are a USB-C at 3A maximum and USB-A ports at 2.4A each, with no combined wattage published, so I would not count on all four at full speed together. The extender is meant to fit a duplex outlet directly, and the body is 5.46 by 3.77 inches, so it covers more wall than the GE. It has five outlets, not six, so a rack of equipment will outgrow it.\n\nThere is no joule advantage over the CyberPower CSP6WSUC at 2400, and no swivel, so spacing is the only thing it does better. For a worn receptacle, choose the GE for its lower weight. For a games console, a router and a pair of speakers on a wall it is a sound pick, and for a lamp and a phone charger it is overkill.",
       "bestFor": "A console or media corner where fat adapters need space and a light confirms protection.",
       "pros": [
         "2.1 inch outlet spacing seats bulky bricks without forcing them",
@@ -691,19 +691,27 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Surge Protectors for Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk"
+      "title": "Best Surge Protectors Under $50",
+      "href": "/guide/best-surge-protector-under-50"
     },
     {
-      "title": "Best Surge Protectors for Home Theatre",
-      "href": "/guide/best-surge-protector-for-home-theatre"
+      "title": "Best Surge Protectors With a Flat Plug",
+      "href": "/guide/best-surge-protector-with-flat-plug"
     },
     {
       "title": "Best Surge Protectors With USB-C Ports",
       "href": "/guide/best-surge-protector-with-usb-c-ports"
     },
     {
-      "title": "Best Surge Protectors Under 30 Behind a Desk",
+      "title": "Best Surge Protectors for Behind a Desk",
+      "href": "/guide/best-surge-protector-for-behind-a-desk"
+    },
+    {
+      "title": "Best Surge Protectors for Behind a Desk Under $20",
+      "href": "/guide/best-surge-protector-for-behind-a-desk-under-20"
+    },
+    {
+      "title": "Best Surge Protectors for Behind a Desk Under $30",
       "href": "/guide/best-surge-protector-for-behind-a-desk-under-30"
     }
   ],

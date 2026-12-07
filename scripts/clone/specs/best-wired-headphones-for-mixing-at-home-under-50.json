@@ -51,7 +51,7 @@
           "value": "1 year"
         }
       ],
-      "description": "StreamEye prints the three numbers a mixer needs to judge a load: 32 ohm, 95 dB/mW sensitivity and a 15 Hz to 25 kHz response. A 32 ohm pair at 95 dB/mW is easy to drive from a laptop or an interface with no headphone amp, which is exactly the answer for most home studios. With no tolerance window printed, the range describes reach and does not promise flatness.\n\nThe 50 mm drivers sit in closed cups that, per the maker, block outside noise and prevent audio bleed, which matters for tracking beside a live microphone. A 3.5 mm cable and a 1/4 inch adapter are included, along with a bag, and a one year warranty is stated. The adapter is a separate piece, so the plug can walk out of a jack that the cable does not.\n\nThe fixed cable is the cost: a snag ends the whole pair, and no weight is printed, so a long session is a guess. If you want a lead that unplugs, the FIFINE is the answer, and if you want a lighter frame at about 230 grams, the USB C pair is. When the first question is what your interface must supply, this is the pair that answers it on the box.",
+      "description": "StreamEye prints the three numbers a mixer needs to judge a load: 32 ohm, 95 dB/mW sensitivity and a 15 Hz to 25 kHz response. A 32 ohm pair at 95 dB/mW is easy to drive from a laptop or an interface with no headphone amp, which is exactly the answer for most home studios. With no tolerance window printed, the range describes reach and does not promise flatness.\n\nThe 50 mm drivers sit in closed cups that, per the maker, block outside noise and prevent audio bleed, which matters for tracking beside a live microphone. A 3.5 mm cable and a 1/4 inch adapter are included, along with a bag, and a one year warranty is stated. The adapter is a separate piece, so the plug can walk out of a jack that the cable does not.\n\nThe fixed cable is the cost: a snag ends the whole pair, and no weight is printed, so a long session is a guess. The FIFINE is the answer for a lead that unplugs, and the USB C pair is the one for a lighter frame at about 230 grams. When the first question is what your interface must supply, this is the pair that answers it on the box.",
       "bestFor": "A home mixer whose interface has no headphone amp and who wants the load printed.",
       "pros": [
         "Prints 32 ohm and 95 dB/mW, so the load is answered on the box",
@@ -398,7 +398,7 @@
   "howWeEvaluated": [
     {
       "title": "Load before label",
-      "description": "We ranked the lineup on whether the buyer can learn what the pair asks of an interface. The StreamEye with 32 ohm and 95 dB/mW led, then the PreSonus HD5 with 32 ohm and a printed range, and the pairs with no printed load followed. A hi-res or studio label counted for nothing. That is why a plain pair outranks a flashier one."
+      "description": "We ranked the lineup on whether the buyer can learn what the pair asks of an interface. The StreamEye with 32 ohm and 95 dB/mW led, then the PreSonus HD5 with 32 ohm and a printed range, and the pairs with no printed load followed. A hi-res or studio label counted for nothing. So a plain pair outranks a flashier one."
     },
     {
       "title": "Cable as a repair question",
@@ -656,33 +656,33 @@
     },
     {
       "q": "Is a one year warranty meaningful?",
-      "a": "A little. The StreamEye states one year, which is more than most pairs here say. Manufacturing faults are what a warranty covers, not a snapped cable, so it does not replace a detachable lead. Treat it as a tie-breaker between two otherwise equal pairs, such as the StreamEye and the PreSonus HD5. If a lead snaps in month fourteen, no warranty will help, so the detachable pair is the safer buy."
+      "a": "A little. The StreamEye states one year, which is more than most pairs here say. Manufacturing faults are what a warranty covers, not a snapped cable, so it does not replace a detachable lead. Use it as a tie-breaker between two otherwise equal pairs, such as the StreamEye and the PreSonus HD5. If a lead snaps in month fourteen, no warranty will help, so the detachable pair is the safer buy."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Best Portable Projectors Under $100",
-      "href": "/guide/best-portable-projector-under-100"
+      "title": "Best Wired Headphones for Mixing at Home",
+      "href": "/guide/best-wired-headphones-for-mixing-at-home"
     },
     {
-      "title": "Best Surge Protectors for Behind a Desk Under $30",
-      "href": "/guide/best-surge-protector-for-behind-a-desk-under-30"
+      "title": "Best Wired Headphones for Mixing at Home Under $30",
+      "href": "/guide/best-wired-headphones-for-mixing-at-home-under-30"
     },
     {
-      "title": "Best KVM Switches Under $30",
-      "href": "/guide/best-kvm-switch-under-30"
+      "title": "Best Wired Headphones for Nintendo Switch",
+      "href": "/guide/best-wired-headphones-for-nintendo-switch"
     },
     {
-      "title": "Best Motion Sensors Under $30",
-      "href": "/guide/best-motion-sensor-under-30"
+      "title": "Best Wired Headphones for Nintendo Switch Under $30",
+      "href": "/guide/best-wired-headphones-for-nintendo-switch-under-30"
     },
     {
-      "title": "Best UPS Battery Backup Under $50",
-      "href": "/guide/best-ups-battery-backup-under-50"
+      "title": "Best Wired Headphones for Nintendo Switch Under $50",
+      "href": "/guide/best-wired-headphones-for-nintendo-switch-under-50"
     },
     {
-      "title": "Best Video Doorbell Under $50",
-      "href": "/guide/best-video-doorbell-under-50"
+      "title": "Best Wired Headphones Under $100",
+      "href": "/guide/best-wired-headphones-under-100"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/411ajk7RgdL._SL500_.jpg"

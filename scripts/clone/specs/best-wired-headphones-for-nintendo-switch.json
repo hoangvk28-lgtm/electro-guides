@@ -109,7 +109,7 @@
         }
       ],
       "description": "The PDP Airlite is the headset that tells you which other devices it works with, and that list is why it is the best fit for a household with a Switch, a phone and a laptop. PDP says the set is officially licensed for the Switch, Switch OLED and Lite, and also works with smartphones, Windows PC, Mac, tablets, iPad and VR devices. That matters because the chat on many Switch games lives on the phone, so one headset must serve both.\n\nThe 40mm drivers, the flexible mic with flip to mute and the on-ear volume control are the practical features. PDP calls the mic noise cancelling, which describes a voice focused pickup and not any active cancelling, so I would ignore the word; against the Turtle Beach it gains a longer list of compatible devices and gives up a specific bi-directional mic description. Against the Logitech it gives up memory foam and a stated weight.\n\nThe foam cushions are soft and warm, and they will wear. No weight figure, driver impedance or warranty is printed, so those are gaps to weigh against the PowerA's stated 2 year term. The mic is not described as detachable. A player who wants the quietest cup should look elsewhere, and anyone planning to use it for competitive PC voice work will outgrow it quickly.",
-      "bestFor": "A household with a Switch, a phone and a laptop that wants one headset for all three.",
+      "bestFor": "One headset for a Switch, a phone and a laptop in the same household.",
       "pros": [
         "Lists smartphones, PC, Mac, iPad and VR as working devices",
         "On-ear volume control and flip to mute mic for mid game use",
@@ -230,7 +230,7 @@
           "value": "Discord Certified, per Logitech"
         }
       ],
-      "description": "The G335 is the most comfortable pair in the lineup for a long session, because it states its weight at 240 grams and uses a suspension headband with memory foam pads and sports mesh. A volume roller sits on the ear cup and the mic flips up to mute, which is the control layout this console needs. Logitech lists the Switch and Switch 2 among its platforms through the 3.5mm connection.\n\nLogitech says the headset is Discord Certified, which is a statement about voice quality on that app, and it matters here only because you may chat over a phone or a PC. The 40 millimeter neodymium drivers give clear stereo and the headset is cross platform, so it serves a PS5 or a PC as easily as the Switch. Against the PowerA it gains memory foam and a stated weight and gives up the detachable boom.\n\nThe washable elastic headband and the mesh are a comfort feature that also wears: a band that stretches loosens after a year. No warranty term is printed here, so the PowerA wins on support. A boom that does not detach makes it awkward to wear outdoors. It is a poor choice for a child with a small head, and it does not do anything special on the Switch that the cheaper licensed headsets cannot.",
+      "description": "The G335 is the most comfortable pair in the lineup for a long session, because it states its weight at 240 grams and uses a suspension headband with memory foam pads and sports mesh. A volume roller sits on the ear cup and the mic flips up to mute, which is the control layout this console needs. Logitech lists the Switch and Switch 2 among its platforms through the 3.5mm connection.\n\nLogitech says the headset is Discord Certified, which is a statement about voice quality on that app, and it matters here only because you may chat over a phone or a PC. The 40 millimeter neodymium drivers give clear stereo and the headset is cross platform, so it serves a PS5 or a PC as easily as the Switch. Against the PowerA it gains memory foam and a stated weight and gives up the detachable boom.\n\nThe washable elastic headband and the mesh are a comfort feature that also wears: a band that stretches loosens after a year. No warranty term is printed here, so the PowerA wins on support. A boom that does not detach makes it awkward to wear outdoors. A child with a small head is badly served by it, and it does not do anything special on the Switch that the cheaper licensed headsets cannot.",
       "bestFor": "Long sessions across a console, a PC and a phone where comfort and weight are the priority.",
       "pros": [
         "States a 240 g weight with a suspension band for a long session",
@@ -380,7 +380,7 @@
     },
     {
       "criterion": "Volume control on the cup",
-      "explanation": "You will reach for the volume mid game, and the console menu is a poor place to do it. The Turtle Beach, the PDP and the Logitech put volume on the ear cup and the PowerA offers a slider and a mute button. A roller or slider you can find by touch beats a button under a thumb. A pair with no cup control forces you to pause. Three of the six put the control on the cup, which is a half of the lineup, and the Turtle Beach and the PDP also add a flip mute."
+      "explanation": "You will reach for the volume mid game, and the console menu is a poor place to do it. The Turtle Beach, the PDP and the Logitech put volume on the ear cup and the PowerA offers a slider and a mute button. A roller or slider you can find by touch beats a button under a thumb. No cup control forces you to pause. Three of the six put the control on the cup, which is a half of the lineup, and the Turtle Beach and the PDP also add a flip mute."
     },
     {
       "criterion": "Weight and long wear",
@@ -464,7 +464,7 @@
             "PDP Airlite Wired Gaming Headset"
           ],
           [
-            "My ears hurt after two hours",
+            "Ears ache after two hours",
             "A heavy or thin padded frame",
             "Logitech G335 Wired Gaming Headset"
           ],
@@ -657,28 +657,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Portable Projectors Under $100",
-      "href": "/guide/best-portable-projector-under-100"
+      "title": "Best Open Back Wired Headphones",
+      "href": "/guide/best-open-back-wired-headphones"
     },
     {
-      "title": "Best Portable Projectors with Netflix Built In",
-      "href": "/guide/best-portable-projector-with-netflix-built-in"
+      "title": "Best Wired Headphones for Airplane Armrest Jacks",
+      "href": "/guide/best-wired-headphones-for-airplane-armrest-jacks"
     },
     {
-      "title": "Best KVM Switches with USB Peripheral Sharing",
-      "href": "/guide/best-kvm-switch-with-usb-peripheral-sharing"
+      "title": "Best Wired Headphones for Airplane Armrest Jacks Under $30",
+      "href": "/guide/best-wired-headphones-for-airplane-armrest-jacks-under-30"
     },
     {
-      "title": "Best USB C Docking Station",
-      "href": "/guide/best-usb-c-docking-station"
+      "title": "Best Wired Headphones for Airplane Armrest Jacks Under $50",
+      "href": "/guide/best-wired-headphones-for-airplane-armrest-jacks-under-50"
     },
     {
-      "title": "Best Docking Station for Dell Laptops",
-      "href": "/guide/best-docking-station-for-dell-laptops"
+      "title": "Best Wired Headphones for High Impedance Sources",
+      "href": "/guide/best-wired-headphones-for-high-impedance-sources"
     },
     {
-      "title": "Best AV Receivers Under $300",
-      "href": "/guide/best-av-receiver-under-300"
+      "title": "Best Wired Headphones for Kids",
+      "href": "/guide/best-wired-headphones-for-kids"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31qut+O14HL._SL500_.jpg"

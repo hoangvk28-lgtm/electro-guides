@@ -5,7 +5,7 @@
   "introParagraphs": [
     "A kitchen floor asks more of a robot mop than any other room. Syrup, cooking oil and dried juice set into a film that a damp wipe merely smears, and the first pass often turns a small spill into a large tacky patch. The right machine breaks that film loose and carries it away, rather than moving it around the room.",
     "Two physical things do that work, and neither is suction. Rotation moves the pad or roller across the soil many times a second, and downward pressure keeps it in contact while it does. The third requirement is a way to get the dirt off the mop before it is put back down, either with a roller that rinses as it turns or a base that washes the pad. Without that, a sticky floor is simply redistributed.",
-    "This guide ranks robots on those three things, in that order. Where a maker prints a spin speed or a force, we quote it, and where it prints nothing we say so and judge the mechanism. Our mechanism guide, the one on scrubbing rather than dragging, covers how a flat pad differs from a spinning one, so we only cite it here. The suction figure on a combo is a vacuum number and plays no part in this ranking."
+    "This guide ranks robots on those three things, in that order. We quote a spin speed or a force when one is printed, and when nothing is printed we say so and judge the mechanism. Our mechanism guide, the one on scrubbing rather than dragging, covers how a flat pad differs from a spinning one, so we only cite it here. The suction figure on a combo is a vacuum number and plays no part in this ranking."
   ],
   "expertTake": "Put rotation and force first and ignore Pa. The DREAME X60 Max Ultra Complete prints 230 RPM and 15N, the Lefant M210 OMNI prints 240 RPM and 15N for a roller, and the DREAME D30 Ultra CE says its mops spin fast but prints no figure. Then ask how dirt leaves the mop: a roller that rinses continuously, or a dock that washes at temperature. No pad robot here is stated to return to wash mid-run, which is worth knowing before you buy.",
   "products": [
@@ -111,7 +111,7 @@
           "value": "Vacuum and mop combo"
         }
       ],
-      "description": "Dreame says the D30 Ultra CE's mops turn at high speed and scrub against a washboard in the dock, which captures and filters dirt, hair and debris from the pad. The washboard has 20 spray nozzles and a drainage design that cuts leftover moisture, so each kitchen run starts with a rinsed pad. No spin speed and no downward force are printed, so the rotation is described and not measured.\n\nSticky floors still suit the idea, because a pad that is scraped and rinsed at the dock comes back to the floor clean even if it is not rinsed mid-run. The robot lifts its mops up to 0.41 in over carpet, which protects a rug beside the cooker. Dust disposal is stated at up to 100 days into a 3.2L bag, a vacuuming claim and not a mopping one.\n\nA kitchen with a dried, set-in layer of syrup is better served by a pick with a printed force, because this one leaves you to trust the mechanism. The dust box is 300 ml and the app handles zones, rooms and skip areas. Choose it for a household that wants a washboard-rinsed pad and a long dust interval.",
+      "description": "Dreame says the D30 Ultra CE's mops turn at high speed and scrub against a washboard in the dock, which captures and filters dirt, hair and debris from the pad. The washboard has 20 spray nozzles and a drainage design that cuts leftover moisture, so each kitchen run starts with a rinsed pad. No spin speed and no downward force are printed, so the rotation is described and not measured.\n\nSticky floors still suit the idea, because a pad that is scraped and rinsed at the dock comes back to the floor clean even if it is not rinsed mid-run. The robot lifts its mops up to 0.41 in over carpet, which protects a rug beside the cooker. Dust disposal is stated at up to 100 days into a 3.2L bag, a vacuuming claim and not a mopping one.\n\nA kitchen with a dried, set-in layer of syrup is better served by a pick with a printed force, because this one leaves you to trust the mechanism. The dust box is 300 ml and the app handles zones, rooms and skip areas. Choose it when you want a washboard-rinsed pad and a long dust interval.",
       "bestFor": "A kitchen that opens onto carpet and wants a washboard-rinsed spinning mop with a long dust interval.",
       "pros": [
         "Mops spin at high speed and scrub against a washboard with 20 nozzles",
@@ -681,12 +681,28 @@
   "readTime": "16 min",
   "relatedGuides": [
     {
-      "title": "Best Battery Video Doorbell",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Robot Mops for Hardwood Floors",
+      "href": "/guide/best-robot-mop-for-hardwood"
     },
     {
-      "title": "Best Motion Sensor for Pets to Not Trigger",
-      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+      "title": "Best Robot Mop for Hardwood Under $150",
+      "href": "/guide/best-robot-mop-for-hardwood-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
+    },
+    {
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $150",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-150"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41osxsIxjQL._SL500_.jpg"

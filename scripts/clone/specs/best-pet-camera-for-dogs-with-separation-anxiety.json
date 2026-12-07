@@ -126,7 +126,7 @@
       ],
       "cons": [
         "The smarter Nanny alerts and Calm My Pet sit behind a paid plan",
-        "Only 2.4GHz wi-fi is supported and the USB adapter is not boxed",
+        "Wi-fi is 2.4GHz only, and the USB adapter is not boxed with it",
         "No toss distance is printed, so reach across a room is unknown"
       ],
       "rank": 2,
@@ -299,7 +299,7 @@
           "value": "Core camera features continue"
         }
       ],
-      "description": "This is the same Furbo hardware as the Core version with a Furbo Nanny plan bundled for the first 6 months, which makes it the cleanest way to find out whether premium alerts change how you handle an anxious dog. Premium smart alerts, auto tracking and cloud recording start working from the first day, and Furbo says plainly that an active plan is required for them. The plan renews automatically unless you cancel, and cancelling leaves the core camera features running, so the worst case is a camera that behaves like the Core model.\n\nFurbo's own text suggests tossing treats to ease separation anxiety and lists video recaps and activity tracking that can be shared with a vet. A treat dispenser invites a dog to bark for a reward, so an owner who uses this camera for anxiety should reward calm moments and not bark itself, and the plan's alerts help only if you read them that way. The same wi-fi rule applies as on the Core model: 2.4GHz only, and the USB adapter is not in the box.\n\nAnyone who decides in advance never to pay should buy the Core camera and avoid renewal friction. A household with two Furbo cameras should know that an extra camera is added to an existing plan at an extra monthly charge. The bundle looks like a gift, and a gift that renews itself is worth setting a calendar reminder for.",
+      "description": "This is the same Furbo hardware as the Core version with a Furbo Nanny plan bundled for the first 6 months, which makes it the cleanest way to find out whether premium alerts change how you handle an anxious dog. Premium smart alerts, auto tracking and cloud recording start working from the first day, and Furbo says plainly that an active plan is required for them. The plan renews automatically unless you cancel, and cancelling leaves the core camera features running, so the worst case is a camera that behaves like the Core model.\n\nFurbo's own text suggests tossing treats to ease separation anxiety and lists video recaps and activity tracking that can be shared with a vet. A treat dispenser invites a dog to bark for a reward, so an owner who uses this camera for anxiety should reward calm moments and not bark itself, and the plan's alerts help only if you read them that way. The same wi-fi rule applies as on the Core model: 2.4GHz only, and the USB adapter ships separately.\n\nAnyone who decides in advance never to pay should buy the Core camera and avoid renewal friction. A household with two Furbo cameras should know that an extra camera is added to an existing plan at an extra monthly charge. The bundle looks like a gift, and a gift that renews itself is worth setting a calendar reminder for.",
       "bestFor": "An owner who wants to try premium bark and activity alerts for half a year before deciding whether the plan earns its renewal.",
       "pros": [
         "Six months of premium alerts and cloud video start on day one",
@@ -612,7 +612,7 @@
     },
     {
       "spec": "355 degree pan",
-      "meaning": "On the TKENPRO this is a motorised rotation that the maker rounds to a 360 degree view. It is not a 360 degree lens.",
+      "meaning": "On the TKENPRO this is a motorised rotation that the maker rounds to a 360 degree view. The lens does not cover 360 degrees.",
       "watchFor": "A head that turns only on command and may miss the first minute."
     },
     {
@@ -685,12 +685,24 @@
   ],
   "relatedGuides": [
     {
+      "title": "Best Pet Camera Under $100",
+      "href": "/guide/best-pet-camera-under-100"
+    },
+    {
+      "title": "Best Pet Camera Under $150",
+      "href": "/guide/best-pet-camera-under-150"
+    },
+    {
+      "title": "Best Pet Camera Under $50",
+      "href": "/guide/best-pet-camera-under-50"
+    },
+    {
       "title": "Best Pet Camera With a Treat Dispenser",
       "href": "/guide/best-pet-camera-with-treat-dispenser"
     },
     {
-      "title": "Best Pet Camera Without a Subscription",
-      "href": "/guide/best-pet-camera-without-subscription"
+      "title": "Best Pet Camera With a Treat Dispenser Under $100",
+      "href": "/guide/best-pet-camera-with-treat-dispenser-under-100"
     },
     {
       "title": "Best Pet Camera With Two-Way Audio",

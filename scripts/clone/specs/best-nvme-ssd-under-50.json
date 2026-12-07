@@ -406,7 +406,7 @@
     },
     {
       "criterion": "What is not in the box",
-      "explanation": "The Timetec says cables, screws and brackets are not included, and most budget drives behave the same, so a mounting screw from the motherboard or laptop is on you. A drive with a heatsink is not on this list because the cap leaves no room for it. A box with only a drive is normal at this price, and the Timetec is the one that says it plainly. The INLAND TN320 and the SUNEAST 128GB do not mention accessories at all, so assume none are included. A tiny screw is the part most often missing, and a board's own screw usually fits a 2280 drive."
+      "explanation": "The Timetec says cables, screws and brackets are not included, and most budget drives behave the same, so a mounting screw from the motherboard or laptop is on you. A drive with a heatsink is not on this list because the cap leaves no room for it. A box with only a drive is normal at this price, and Timetec is the brand that says it plainly. The INLAND TN320 and the SUNEAST 128GB do not mention accessories at all, so assume none are included. A tiny screw is the part most often missing, and a board's own screw usually fits a 2280 drive."
     },
     {
       "criterion": "Who should not buy at this cap",
@@ -683,12 +683,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD for Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
-    },
-    {
       "title": "Best NVMe SSD for Laptop Upgrade Under $50",
       "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-50"
+    },
+    {
+      "title": "Best NVMe SSD for Laptop Upgrade Under $75",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for PS5 Expansion",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck",
+      "href": "/guide/best-nvme-ssd-for-steam-deck"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41O6RgXyx5L._SL500_.jpg"

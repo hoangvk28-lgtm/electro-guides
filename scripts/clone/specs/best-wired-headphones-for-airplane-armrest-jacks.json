@@ -380,7 +380,7 @@
     },
     {
       "criterion": "Printed range and sensitivity",
-      "explanation": "A seat screen is a modest source, so sensitivity matters. The Koss KPH7 prints 91 dB SPL and an 80 to 18,000 Hz response, and the Sony prints 12 Hz to 22 kHz with no sensitivity. A pair with no printed sensitivity is a gamble on a quiet seat. Choose the pair with a number and test it on the plane at the lowest comfortable level. Neither the LORELEI X8 nor the Botesty prints a sensitivity, so both are a small gamble on a quiet seat screen."
+      "explanation": "A seat screen is a modest source, so sensitivity matters. The Koss KPH7 prints 91 dB SPL and an 80 to 18,000 Hz response, and the Sony prints 12 Hz to 22 kHz with no sensitivity. Without a printed sensitivity, a pair is a gamble on a quiet seat. Choose the pair with a number and test it on the plane at the lowest comfortable level. Neither the LORELEI X8 nor the Botesty prints a sensitivity, so both are a small gamble on a quiet seat screen."
     },
     {
       "criterion": "A volume limit for a child",
@@ -460,7 +460,7 @@
             "Sony MDR-ZX110 On Ear Headphones"
           ],
           [
-            "My ears hurt after two hours",
+            "Ears ache after two hours",
             "On ear pads press on the ear",
             "KVIDIO Wired Over Ear Headphones with Mic"
           ],
@@ -653,28 +653,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Portable Projectors Under $100",
-      "href": "/guide/best-portable-projector-under-100"
+      "title": "Best Closed Back Wired Headphones",
+      "href": "/guide/best-closed-back-wired-headphones"
     },
     {
-      "title": "Best Portable Projectors for Camping",
-      "href": "/guide/best-portable-projector-for-camping"
+      "title": "Best Open Back Wired Headphones",
+      "href": "/guide/best-open-back-wired-headphones"
     },
     {
-      "title": "Best USB C Docking Station",
-      "href": "/guide/best-usb-c-docking-station"
+      "title": "Best Wired Headphones for Airplane Armrest Jacks Under $30",
+      "href": "/guide/best-wired-headphones-for-airplane-armrest-jacks-under-30"
     },
     {
-      "title": "Best Surge Protectors for Behind a Desk",
-      "href": "/guide/best-surge-protector-for-behind-a-desk"
+      "title": "Best Wired Headphones for Airplane Armrest Jacks Under $50",
+      "href": "/guide/best-wired-headphones-for-airplane-armrest-jacks-under-50"
     },
     {
-      "title": "Best UPS Battery Backup Under $50",
-      "href": "/guide/best-ups-battery-backup-under-50"
+      "title": "Best Wired Headphones for High Impedance Sources",
+      "href": "/guide/best-wired-headphones-for-high-impedance-sources"
     },
     {
-      "title": "Best AV Receivers Under $300",
-      "href": "/guide/best-av-receiver-under-300"
+      "title": "Best Wired Headphones for Kids",
+      "href": "/guide/best-wired-headphones-for-kids"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/3120VK8yGAL._SL500_.jpg"

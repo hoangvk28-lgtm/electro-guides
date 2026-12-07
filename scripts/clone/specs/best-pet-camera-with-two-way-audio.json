@@ -112,7 +112,7 @@
         }
       ],
       "description": "The Tapo C210 is the camera I would put in front of anyone who asks for a talking pan camera and nothing exotic, because it pairs 2-way audio with a siren and a 360 degree by 114 degree pan and tilt head. That head is a motor, not a 360 degree lens, so the camera turns to follow the pet and the speaker is pointed at it when you call. TP-Link prints no speaker loudness and no delay figure, so the first call from outside your own network is the real test.\n\nRecording is where it beats the Blink: a microSD card of up to 512GB stores clips at no cost, and Tapo Care cloud is the optional extra. Push alerts cover motion, a person and a baby crying, with smart detection meant to tell a pet from a person, and TP-Link says the baby monitoring carries no additional fee. Night vision reaches 30ft on infrared, the same distance Petcube quotes, and two phones can watch the same feed.\n\nA flat that has pushed every device onto 5GHz will not get this one online, because 2.4GHz is required and there is no band choice to make. That is a bigger problem than it sounds in a crowded block, and the CIAJIE is the only camera in this guide that offers both bands. The siren also needs thought, since a nervous dog does not benefit from a piercing alarm and a neighbour hears it through a thin wall.",
-      "bestFor": "A household that wants pan, talk and card recording from one inexpensive camera on a 2.4GHz network.",
+      "bestFor": "Pan, talk and card recording from one inexpensive camera on a 2.4GHz network.",
       "pros": [
         "Pans 360 degrees and tilts 114 degrees to keep a roaming pet framed",
         "Card recording up to 512GB needs no plan and no monthly fee",
@@ -172,7 +172,7 @@
           "value": "Bluetooth assisted"
         }
       ],
-      "description": "The Wyze Indoor Cam Pan is the one that makes the case for the speaker as a tool, because Wyze pairs clear 2-way audio with a loud siren and gives the example of telling a cat off the counter from another time zone. The siren is the second step when the voice is ignored, and in a flat it is something to use sparingly because neighbours will hear it. A dog that is already frightened is the wrong audience for it, so I would treat it as a security feature and keep the voice for the pet.\n\nThe head pans 360 degrees and tilts 103 degrees, with 4 custom waypoints it can patrol on a loop, and the video is 2K. Recording runs 24/7 to a microSD card of up to 512GB with no cloud subscription needed for local storage, while extra AI alerts are the paid layer on top. Wyze names 2.4GHz networks and Bluetooth assisted setup, which gets the camera online fast but rules out a router that shows only 5GHz.\n\nPrivacy mode rotates the lens to point straight down, which is a physical block and not a software toggle, and it is the feature that makes this one easier to live with in a bedroom. Wyze prints no speaker loudness and no delay, so the siren volume is the only audio figure you will not be able to look up. A household that wants a quiet device with no alarm at all should look at the Blink Mini 2K+, because the siren cannot be removed from the hardware.",
+      "description": "The Wyze Indoor Cam Pan is the one that makes the case for the speaker as a tool, because Wyze pairs clear 2-way audio with a loud siren and gives the example of telling a cat off the counter from another time zone. The siren is the second step when the voice is ignored, and in a flat it is something to use sparingly because neighbours will hear it. A dog that is already frightened is the wrong audience for it, so I would treat it as a security feature and keep the voice for the pet.\n\nThe head pans 360 degrees and tilts 103 degrees, with 4 custom waypoints it can patrol on a loop, and the video is 2K. Recording runs 24/7 to a microSD card of up to 512GB with no cloud subscription needed for local storage, while extra AI alerts are the paid layer on top. Wyze names 2.4GHz networks and Bluetooth assisted setup, which gets the camera online fast but rules out a router that shows only 5GHz.\n\nPrivacy mode rotates the lens to point straight down, which is a physical block and not a software toggle, and it is the feature that makes this one easier to live with in a bedroom. Wyze prints no speaker loudness and no delay, so the siren volume is the only audio figure you will not be able to look up. The Blink Mini 2K+ is the answer for a quiet device with no alarm at all, because the siren cannot be removed from the hardware.",
       "bestFor": "A cat owner who needs a voice that can escalate to a siren, and who has a 2.4GHz network.",
       "pros": [
         "Two-way audio is backed by a loud siren for when a voice fails",
@@ -234,10 +234,10 @@
         }
       ],
       "description": "Elelink suits a buyer who wants the audio hardware described plainly and the footage kept on a card. The camera carries a noise-canceling microphone and speaker, so you hear the room and talk back from the phone, and it is the same promise Blink makes with fewer accessories around it. Nothing about loudness or delay is printed, which is the common gap across this whole class of camera.\n\nVideo is 2K at 3MP, with night vision up to 25ft from 6 infrared LEDs at 850nm, which is shorter than the 30ft that Tapo and Petcube quote. Continuous recording runs to a microSD card of up to 256GB that you supply, and a cloud option comes with a 30-day trial. Motion alerts are included, while the people and pet recognition the app advertises needs an optional AI subscription, so the voice and the card work with no plan and the smarter filtering does not.\n\nElelink states 2.4GHz only and says 5GHz is not supported, so a flat with a single merged band will need the router set to hand it the right one. It is also an unfamiliar name, which makes the app and its update history a bet on a camera that will sit on a shelf for years. Anyone who cares about a recognisable brand behind the firmware should buy the Tapo or the Wyze, and a household that wants a pan head will find this one fixed.",
-      "bestFor": "A buyer who wants a card recording camera with a plainly described mic and speaker and does not need a famous name.",
+      "bestFor": "A card recording camera with a plainly described mic and speaker, for someone who does not need a famous name.",
       "pros": [
         "A noise-canceling microphone and speaker are described outright",
-        "Continuous 24/7 recording to a card of up to 256GB is supported",
+        "Continuous 24/7 recording is supported on cards up to 256GB",
         "2K at 3MP gives a sharper picture than the 1080p cameras here",
         "Echo Show and Google Home displays can pull up the live view"
       ],
@@ -399,7 +399,7 @@
     },
     {
       "criterion": "Where footage lives beside the voice",
-      "explanation": "A clip shows what the pet did after you spoke, and that needs somewhere to keep it. The Tapo C210 and the Wyze Indoor Cam Pan take a card of up to 512GB, Elelink takes up to 256GB, and the Blink and the Petcube Cam keep clips only behind a paid plan, with Petcube Care offering 90 days. The CIAJIE states no storage at all. A card gives you recording with no plan and loses everything if the camera is stolen, while cloud survives theft and costs a plan every month. Most of these name a maximum card size and none names a minimum speed class."
+      "explanation": "A clip shows what the pet did after you spoke, and that needs somewhere to keep it. The Tapo C210 and the Wyze Indoor Cam Pan take cards up to 512GB, Elelink takes up to 256GB, and the Blink and the Petcube Cam keep clips only behind a paid plan, with Petcube Care offering 90 days. The CIAJIE states no storage at all. A card gives you recording with no plan and loses everything if the camera is stolen, while cloud survives theft and costs a plan every month. Most of these name a maximum card size and none names a minimum speed class."
     },
     {
       "criterion": "Pan, tilt and keeping the pet in frame",
@@ -685,12 +685,28 @@
   "readTime": "17 min",
   "relatedGuides": [
     {
-      "title": "Best Pet Camera Without a Subscription",
-      "href": "/guide/best-pet-camera-without-subscription"
+      "title": "Best Pet Camera Under $150",
+      "href": "/guide/best-pet-camera-under-150"
+    },
+    {
+      "title": "Best Pet Camera Under $50",
+      "href": "/guide/best-pet-camera-under-50"
     },
     {
       "title": "Best Pet Camera With a Treat Dispenser",
       "href": "/guide/best-pet-camera-with-treat-dispenser"
+    },
+    {
+      "title": "Best Pet Camera With a Treat Dispenser Under $100",
+      "href": "/guide/best-pet-camera-with-treat-dispenser-under-100"
+    },
+    {
+      "title": "Best Pet Camera Without a Subscription",
+      "href": "/guide/best-pet-camera-without-subscription"
+    },
+    {
+      "title": "Best Pet Camera for Cats",
+      "href": "/guide/best-pet-camera-for-cats"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31i+Sw+aZyL._SL500_.jpg"

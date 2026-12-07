@@ -117,7 +117,7 @@
         }
       ],
       "description": "The GNCC lets you choose between the two storage models in the app, and the way it frames them is honest: alert clips go to an SD card or a 30 day cloud trial, and continuous 24/7 recording is available only on the card. So the card is where the full record lives and the cloud is where the alert clips survive a theft. No other pick here names the trade directly, which is useful for a household that wants both.\n\nRotation is 355 degrees horizontally and 90 degrees vertically, which is enough for a floor to table sweep and short of a shelf above head height. Video is 2K with 2-way audio through a built-in microphone and speaker, and Alexa or Google Assistant can put the live view on a display. Up to 3 devices can share the feed, and the card ceiling is not printed, so confirm it before you buy a large one.\n\nA cat that lives on high shelves needs more vertical range than 90 degrees, and the Tapo pair is the better fit. The cloud is a trial and not a free tier, which means the clip history you enjoyed for a month turns into a monthly bill unless you drop to the card. The GNCC name is also unfamiliar, so how long its app keeps being updated is uncertain.",
-      "bestFor": "A buyer who wants the card as the main store and the cloud as a short term backup for alert clips.",
+      "bestFor": "The card as the main store, with the cloud as a short term backup for alert clips.",
       "pros": [
         "Names both storage routes, with 24/7 recording on the card",
         "2-way audio with a built-in microphone and speaker is described",
@@ -178,7 +178,7 @@
         }
       ],
       "description": "Cinnado is the budget card and siren camera, and its storage story is the most modest in the guide: continuous recording on a card of up to 128GB, with an optional cloud route that records 10 second clips on motion. A 128GB card is a quarter of what the Tapo takes, so it holds fewer days, and a 10 second clip tells you a dog is up but not what the dog did next. That is the practical limit of the cheap cloud route, and the card is the only way to see the whole afternoon.\n\nThe camera pans and tilts to give 360 degree coverage, with 2K video and a built-in microphone and speaker for 2-way audio. A siren is built in, which is a fair security feature and a poor one for a frightened pet, and multiple users can be created for the household. The text names 2.4GHz and no tilt angle, no night vision range and no field of view, so those are gaps.\n\nWeeks of continuous footage point to the Tapo C211 pack and its 512GB cards. It is also a poor pick for a cat owner who wants high shelf coverage, since no tilt figure is printed. The Cinnado name is little known, so the app's update history is the thing I would worry about for a camera left running for years.",
-      "bestFor": "A buyer who wants a card, a siren and 2-way audio and will accept a smaller card and a thinner spec.",
+      "bestFor": "A card, a siren and 2-way audio, accepting a smaller card and a thinner spec.",
       "pros": [
         "Continuous recording runs to a card, with no plan needed to start",
         "Pan, tilt and 2-way audio are listed at 2K video quality",
@@ -361,7 +361,7 @@
         }
       ],
       "description": "Anona is the one that offers both routes at full strength, a card up to 512GB for free recording and Anona Cloud as an encrypted paid alternative, and that mix is what a storage guide should reward. The cloud is described as encrypted with AES-128, which is the only cloud security detail any pick here gives, and the card route keeps everything at home. A 4K stream is a large file, so a card fills quickly and the cloud plan carries a heavier load than a 1080p camera would.\n\nThe head pans 360 degrees and tilts 110 degrees with auto tracking, and Wi-Fi 6 across 2.4GHz and 5GHz is the best radio here. AI detection lists pets, people and baby crying, and notifications reach the phone. I could not find a claim of 2-way audio in the text, and no night vision range is printed, so those are gaps for a pet owner who wants to talk.\n\nA household with a weak router will find a 4K stream stutters, and a 1080p Tapo is the calmer choice there. Anyone who wants to speak to the dog should confirm the speaker before buying, since the Arlo or the Blink name it outright. The Anona name is less established than the Tapo name, so the app is the part to test first.",
-      "bestFor": "A buyer who wants both a free card route and an encrypted cloud route in a 4K camera on a strong network.",
+      "bestFor": "Both a free card route and an encrypted cloud route in a 4K camera on a strong network.",
       "pros": [
         "Offers a free card up to 512GB and a paid cloud as alternatives",
         "Cloud storage is described as encrypted with AES-128 by Anona",
@@ -689,12 +689,24 @@
       "href": "/guide/best-pet-camera-without-subscription"
     },
     {
-      "title": "Best Pet Camera Under $100",
-      "href": "/guide/best-pet-camera-under-100"
+      "title": "Best Pet Camera for Cats",
+      "href": "/guide/best-pet-camera-for-cats"
     },
     {
-      "title": "Best Pet Camera Under $50",
-      "href": "/guide/best-pet-camera-under-50"
+      "title": "Best Pet Camera for Cats Under $100",
+      "href": "/guide/best-pet-camera-for-cats-under-100"
+    },
+    {
+      "title": "Best Pet Camera for Cats Under $50",
+      "href": "/guide/best-pet-camera-for-cats-under-50"
+    },
+    {
+      "title": "Best Pet Camera for Dogs With Separation Anxiety",
+      "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety"
+    },
+    {
+      "title": "Best Pet Camera for Dogs With Separation Anxiety Under $100",
+      "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety-under-100"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41NtPjJl-DL._SL500_.jpg"

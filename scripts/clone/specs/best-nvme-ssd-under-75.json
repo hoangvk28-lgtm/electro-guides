@@ -10,7 +10,7 @@
   "introParagraphs": [
     "A common assumption is that a little more money buys a Gen 4 drive. At this cap it mostly does not. The field is still Gen 3, and the one Gen 4 drive that appears is an OEM part sold with a seller's warranty and no figures beyond its read speed. Gen 4 is the exception here, and a buyer should know that before paying for it.",
     "That changes the sensible question. If the drive is almost certainly Gen 3, then what decides the purchase is the capacity, the written terms, the endurance figure where one is printed and the slot the drive needs. A few of these drives are particular about the slot, and one maker says outright that a slot with a second key notch will not take its drive.",
-    "This guide ranks six 256GB or 128GB drives by those facts, and says where the cap stops. The lower cap argues capacity and terms, the next one up argues TBW, and the laptop and console guides argue their own slots. Scores here are editorial, set against what each pick states and never a bench result. Two guides above and below this one argue the neighbouring caps."
+    "Six 256GB or 128GB drives are ordered by those facts, and says where the cap stops. The lower cap argues capacity and terms, the next one up argues TBW, and the laptop and console guides argue their own slots. Scores here are editorial, set against what each pick states and never a bench result. Two guides above and below this one argue the neighbouring caps."
   ],
   "expertTake": "Do not pay extra for Gen 4 at this cap unless you have confirmed the slot and accept an OEM seller's one year term. A Gen 3 drive with a printed TBW and a three year assurance is the better buy for most desktops and laptops. Read the slot requirement on any drive, because a missing key notch can stop one from fitting. The fanxiang S500 Pro is the drive I would start from.",
   "products": [
@@ -666,16 +666,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD Under $50",
-      "href": "/guide/best-nvme-ssd-under-50"
-    },
-    {
-      "title": "Best NVMe SSD Under $100",
-      "href": "/guide/best-nvme-ssd-under-100"
-    },
-    {
       "title": "Best NVMe SSD for Laptop Upgrade Under $75",
       "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for PS5 Expansion",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck",
+      "href": "/guide/best-nvme-ssd-for-steam-deck"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
+    },
+    {
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+    },
+    {
+      "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
+      "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41HPgt+diML._SL500_.jpg"

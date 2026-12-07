@@ -55,11 +55,11 @@
           "value": "Sound and light alarm"
         }
       ],
-      "description": "The Tapo C200 is the pick I would hand to anyone whose cat lives above floor level. A 360 degree pan with a 114 degree tilt lets the head look up a cat tree and down at a basket, which a fixed lens at one angle cannot do. That range is what I would pay the cap for before any resolution upgrade, because a cat you cannot find on camera is a cat you cannot check on.\n\nIt records continuously to a microSD card of up to 512GB, the largest ceiling in this lineup, and Tapo says the point is to avoid monthly cloud fees. The card is sold separately, so budget for it, and 40ft of infrared night vision is more than a room needs. Against the Kasa EC70 it is the better choice for a wide living room and the plainer one for features, and against the Cinnado it gives up a siren.\n\nThe restraint here is that motion detection is generic. Tapo states no pet-sized threshold, so a cat on a sill may or may not trip an alert, and a household with a roaming dog or a busy window should expect false alarms. The camera also joins 2.4GHz only, so a flat where that band is saturated will be better served by a dual band model such as the Techage.",
+      "description": "The Tapo C200 is the pick I would hand to anyone whose cat lives above floor level. A 360 degree pan with a 114 degree tilt lets the head look up a cat tree and down at a basket, which a fixed lens at one angle cannot do. That range is what I would pay the cap for before any resolution upgrade, because a cat you cannot find on camera is a cat you cannot check on.\n\nIt records continuously to a microSD card as large as 512GB, the largest ceiling in this lineup, and Tapo says the point is to avoid monthly cloud fees. The card is sold separately, so budget for it, and 40ft of infrared night vision is more than a room needs. Against the Kasa EC70 it is the better choice for a wide living room and the plainer one for features, and against the Cinnado it gives up a siren.\n\nThe restraint here is that motion detection is generic. Tapo states no pet-sized threshold, so a cat on a sill may or may not trip an alert, and a household with a roaming dog or a busy window should expect false alarms. The camera also joins 2.4GHz only, so a flat where that band is saturated will be better served by a dual band model such as the Techage.",
       "bestFor": "A cat that moves between floor, tree and sill, in a room that needs a head that can look up.",
       "pros": [
         "A 360 degree pan and 114 degree tilt can look up a cat tree",
-        "A card of up to 512GB replaces a cloud plan for recordings",
+        "A 512GB card replaces a cloud plan for stored recordings",
         "40ft of infrared night vision is plenty for a bedroom or lounge",
         "Sound and light alarm and two-way audio come in the box"
       ],
@@ -116,7 +116,7 @@
           "value": "2.4GHz required"
         }
       ],
-      "description": "Kasa gives the EC70 something the Tapo does not, a patrol mode. It sweeps the head across the room on a schedule and sends an alert when it sees motion or hears a sound, which suits a cat that curls up in one of several spots and rarely moves. That makes it a better pick for a flat with a few cat spots than a camera you have to point by hand each morning.\n\nStorage is the same story as the Tapo: a card up to 256GB records with no monthly fee, and the card is sold separately. The optional Kasa Care plan adds cloud history, and no cat-specific alert is described, so the sound alert is a generic noise trigger. At the lower end of the field it is the camera I would choose after the Tapo for coverage per cost.\n\nIt is also the plainest in the lineup on night vision and resolution, at 30ft and 1080p against the Cinnado's 2K. Wi-Fi is 2.4GHz only, and Kasa states that explicitly. A cat owner with a congested router, or one who wants colour night footage, should look at the Techage instead.",
+      "description": "Kasa gives the EC70 something the Tapo does not, a patrol mode. It sweeps the head across the room on a schedule and sends an alert when it sees motion or hears a sound, which suits a cat that curls up in one of several spots and rarely moves. For a flat with a few cat spots it is a better pick than a camera you have to point by hand each morning.\n\nStorage is the same story as the Tapo: a card up to 256GB records with no monthly fee, and the card is sold separately. The optional Kasa Care plan adds cloud history, and no cat-specific alert is described, so the sound alert is a generic noise trigger. At the lower end of the field it is the camera I would choose after the Tapo for coverage per cost.\n\nIt is also the plainest in the lineup on night vision and resolution, at 30ft and 1080p against the Cinnado's 2K. Wi-Fi is 2.4GHz only, and Kasa states that explicitly. A cat owner with a congested router, or one who wants colour night footage, should look at the Techage instead.",
       "bestFor": "A flat where the cat sleeps in several spots and a patrol sweep beats pointing the head by hand.",
       "pros": [
         "Patrol mode sweeps the head across the room on a schedule",
@@ -299,7 +299,7 @@
           "value": "Must stay plugged in"
         }
       ],
-      "description": "Techage sells two cameras in one pack, and for a cat that is a better answer to coverage than one panning head. A lens in the living room and another over the bed gives two fixed angles that never turn away from the cat at the wrong moment. It is the one pick here that joins both 2.4GHz and 5GHz, which matters in an apartment block.\n\nVideo is 2304 x 1296 with colour night vision, so you see a cat's coat colour in the dark instead of a grey wash. Both cameras support continuous local recording to an SD card of up to 128GB each, with the card not included, and Techage offers cloud storage for the AI features. The IP65 rating is for dust and water and is a bonus for a catio or a garage, though no heat or cold range is stated.\n\nNo pan or tilt is stated, so each camera is a fixed lens, and the pack is the wrong buy for a cat that roams a large open space where one view is never enough. The unit must be plugged in at all times, and it is not a battery camera. Anyone who wants a single panning camera for one big room should buy the Tapo C200 instead.",
+      "description": "Techage sells two cameras in one pack, and for a cat that is a better answer to coverage than one panning head. A lens in the living room and another over the bed gives two fixed angles that never turn away from the cat at the wrong moment. Only this pick joins both 2.4GHz and 5GHz, which matters in an apartment block.\n\nVideo is 2304 x 1296 with colour night vision, so you see a cat's coat colour in the dark instead of a grey wash. Both cameras support continuous local recording to an SD card of up to 128GB each, with the card not included, and Techage offers cloud storage for the AI features. The IP65 rating is for dust and water and is a bonus for a catio or a garage, though no heat or cold range is stated.\n\nNo pan or tilt is stated, so each camera is a fixed lens, and the pack is the wrong buy for a cat that roams a large open space where one view is never enough. The unit must be plugged in at all times, and it is not a battery camera. Anyone who wants a single panning camera for one big room should buy the Tapo C200 instead.",
       "bestFor": "A two-room flat on a dual band router where two fixed angles beat one moving head.",
       "pros": [
         "Two cameras in the pack give two angles on a cat's whole day",
@@ -335,7 +335,7 @@
     },
     {
       "criterion": "A card against a cloud plan",
-      "explanation": "Cloud history is where cheap cameras collect a plan. The Tapo C200 accepts a card of up to 512GB, the Kasa EC70 up to 256GB, and the Cinnado and the Techage up to 128GB. All four state continuous local recording with no monthly fee, and the card is sold separately in every case. The woomo names local storage without a card size. A card is not protection against theft, but it keeps a week of cat footage with no account. That ceiling difference of 512GB against 128GB is a factor of 4 in how many days of cat footage sit on the camera."
+      "explanation": "Cloud history is where cheap cameras collect a plan. The Tapo C200 accepts cards up to 512GB, the Kasa EC70 up to 256GB, and the Cinnado and the Techage up to 128GB. All four state continuous local recording with no monthly fee, and the card is sold separately in every case. The woomo names local storage without a card size. A card is not protection against theft, but it keeps a week of cat footage with no account. That ceiling difference of 512GB against 128GB is a factor of 4 in how many days of cat footage sit on the camera."
     },
     {
       "criterion": "Wi-Fi band",
@@ -357,7 +357,7 @@
   "howWeEvaluated": [
     {
       "title": "Coverage first, then everything else",
-      "description": "For a cat the first question is whether the camera can find the animal, so we ranked pan and tilt range above resolution. The Tapo C200's 360 degree pan and 114 degree tilt set the benchmark, and a fixed lens was marked down unless a second camera came with it. That is why the Techage pair ranks as a coverage answer and not a resolution one. The Kasa EC70's patrol sweep was credited as a coverage feature for a cat with several spots."
+      "description": "For a cat the first question is whether the camera can find the animal, so we ranked pan and tilt range above resolution. The Tapo C200's 360 degree pan and 114 degree tilt set the benchmark, and a fixed lens was marked down unless a second camera came with it. So the Techage pair ranks as a coverage answer and not a resolution one. The Kasa EC70's patrol sweep was credited as a coverage feature for a cat with several spots."
     },
     {
       "title": "Alerts for a small animal",
@@ -620,24 +620,24 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Pet Camera for Cats",
-      "href": "/guide/best-pet-camera-for-cats"
+      "title": "Best Pet Camera for Dogs With Separation Anxiety Under $100",
+      "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety-under-100"
     },
     {
-      "title": "Best Pet Camera Under $50",
-      "href": "/guide/best-pet-camera-under-50"
+      "title": "Best Pet Camera for Dogs With Separation Anxiety Under $50",
+      "href": "/guide/best-pet-camera-for-dogs-with-separation-anxiety-under-50"
     },
     {
       "title": "Best Pet Camera Under $100",
       "href": "/guide/best-pet-camera-under-100"
     },
     {
-      "title": "Best Pet Camera Without a Subscription",
-      "href": "/guide/best-pet-camera-without-subscription"
+      "title": "Best Pet Camera Under $150",
+      "href": "/guide/best-pet-camera-under-150"
     },
     {
-      "title": "Best Pet Camera With Two-Way Audio",
-      "href": "/guide/best-pet-camera-with-two-way-audio"
+      "title": "Best Pet Camera Under $50",
+      "href": "/guide/best-pet-camera-under-50"
     },
     {
       "title": "Best Pet Camera With a Treat Dispenser",

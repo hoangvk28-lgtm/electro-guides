@@ -351,7 +351,7 @@
           "value": "SANDISK Dashboard"
         }
       ],
-      "description": "The Optimus 5100 is here as the honest warning. SANDISK states 8th generation BiCS QLC NAND plainly, along with 7,100 MB/s read and 6,700 MB/s write at 1TB, and QLC is the tell for a lower post-cache write rate than TLC. That makes it a good read-heavy library drive and a bad sustained-write drive.\n\nThe 6,700 MB/s write is a burst out of the SLC cache, and once it fills a QLC drive falls to the native QLC rate, which is materially lower than TLC though the exact figure is not printed. The 1,200 TBW stated in the text belongs to the 4TB model and must not be read as this 1TB drive's endurance. No DRAM or HMB statement and no warranty term appear for this model.\n\nThe maker describes a power efficient design and downloadable Dashboard software for health reports and updates. It does not suit video editors, backup servers or anyone writing 100GB or more in one go, and it suits a buyer filling a library once and reading it for years. Compared with the SSK, you gain a bigger name and lose the TLC floor.",
+      "description": "The Optimus 5100 is here as the honest warning. SANDISK states 8th generation BiCS QLC NAND plainly, along with 7,100 MB/s read and 6,700 MB/s write at 1TB, and QLC is the tell for a lower post-cache write rate than TLC. That makes it a good read-heavy library drive and a bad sustained-write drive.\n\nThe 6,700 MB/s write is a burst out of the SLC cache, and once it fills a QLC drive falls to the native QLC rate, which is materially lower than TLC though the exact figure is not printed. The 1,200 TBW stated in the text belongs to the 4TB model and must not be read as this 1TB drive's endurance. No DRAM or HMB statement and no warranty term appear for this model.\n\nThe maker describes a power efficient design and downloadable Dashboard software for health reports and updates. Video editors, backup servers and anyone writing 100GB or more in one go are the wrong audience, and it suits a buyer filling a library once and reading it for years. Compared with the SSK, you gain a bigger name and lose the TLC floor.",
       "bestFor": "A read-heavy library on a laptop or desktop with little heavy writing.",
       "pros": [
         "States 8th generation BiCS QLC plainly, so the trade-off is honest",
@@ -667,16 +667,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD for Gen 5 Boards",
-      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
-    },
-    {
-      "title": "Best NVMe SSD for Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+      "title": "Best NVMe SSD for PS5 Expansion",
+      "href": "/guide/best-nvme-ssd-for-ps5-expansion"
     },
     {
       "title": "Best NVMe SSD for Steam Deck",
       "href": "/guide/best-nvme-ssd-for-steam-deck"
+    },
+    {
+      "title": "Best NVMe SSD for Steam Deck Under $75",
+      "href": "/guide/best-nvme-ssd-for-steam-deck-under-75"
+    },
+    {
+      "title": "Best NVMe SSD That Runs Cool Without a Heatsink",
+      "href": "/guide/best-nvme-ssd-that-runs-cool-without-a-heatsink"
+    },
+    {
+      "title": "Best NVMe SSD Under $100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best NVMe SSD Under $150",
+      "href": "/guide/best-nvme-ssd-under-150"
     }
   ],
   "categorySlug": "networking-storage",

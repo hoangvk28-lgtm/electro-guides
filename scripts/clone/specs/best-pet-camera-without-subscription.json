@@ -50,8 +50,8 @@
           "value": "HomeKit, Alexa, Google Assistant"
         }
       ],
-      "description": "The E30 is the camera for anyone who wants every feature switched on and no bill. Eufy states that the human, pet, audio and crying detection runs on the camera itself, which is the reason alerts do not sit behind a plan: the work is done before anything reaches a server. Two-way audio, tracking and the spotlight all work out of the box.\n\nThe tradeoff is where the footage lives. Recording goes to an SD card you buy separately, so a camera that is taken from the shelf takes the evidence with it, and the card size limit is not stated. Eufy also says optional cloud storage and some premium features may need a plan, which means the cloud is a convenience you can leave off rather than a toll. HomeKit is supported, but only up to 1080p, so the 4K stream is an app experience.\n\nA household that wants clips stored off site, or that sets cameras up for a relative who will never open an app, should look at a cloud-first brand instead. The wi-fi band is not stated, so check your router before assuming 5GHz. For a dog or cat owner who simply wants to see and talk to the animal, the tracking is the feature that earns the place, because it follows a pet across the room without a hand on the screen.",
-      "bestFor": "An owner who wants AI alerts and tracking with no ongoing fee and is happy to buy an SD card.",
+      "description": "The E30 is the camera for anyone who wants every feature switched on and no bill. Eufy states that the human, pet, audio and crying detection runs on the camera itself, which is the reason alerts do not sit behind a plan: the work is done before anything reaches a server. Two-way audio, tracking and the spotlight all work out of the box.\n\nThe tradeoff is where the footage lives. Recording goes to an SD card you buy separately, so a camera that is taken from the shelf takes the evidence with it, and the card size limit is not stated. Eufy also says optional cloud storage and some premium features may need a plan, which means the cloud is a convenience you can leave off rather than a toll. HomeKit is supported, but only up to 1080p, so the 4K stream is an app experience.\n\nClips stored off site, or cameras set up for a relative who will never open an app, belong with a cloud-first brand instead. The wi-fi band is not stated, so check your router before assuming 5GHz. For a dog or cat owner who simply wants to see and talk to the animal, the tracking is the feature that earns the place, because it follows a pet across the room without a hand on the screen.",
+      "bestFor": "AI alerts and tracking with no ongoing fee, for an owner happy to buy an SD card.",
       "pros": [
         "Detection of people, pets, sound and crying runs on the camera",
         "Pan, tilt and automatic tracking follow a pet across the room",
@@ -588,7 +588,7 @@
     },
     {
       "spec": "360 degree pan, 114 degree tilt",
-      "meaning": "This is the Tapo C210's motorised range and it describes a rotating head. It is not a 360 degree lens, so the camera cannot see directly behind its own base. Tilt matters for pets on furniture.",
+      "meaning": "This is the Tapo C210's motorised range and it describes a rotating head. The lens is not 360 degrees, so the camera cannot see directly behind its own base. Tilt matters for pets on furniture.",
       "watchFor": "A camera mounted on a high shelf, where a limited downward tilt shrinks the floor it can see."
     },
     {
@@ -656,12 +656,28 @@
   "readTime": "17 min",
   "relatedGuides": [
     {
-      "title": "Best Motion Sensor for Pets to Not Trigger",
-      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+      "title": "Best Pet Camera Under $50",
+      "href": "/guide/best-pet-camera-under-50"
     },
     {
-      "title": "Best Video Doorbell Under $100",
-      "href": "/guide/best-video-doorbell-under-100"
+      "title": "Best Pet Camera With a Treat Dispenser",
+      "href": "/guide/best-pet-camera-with-treat-dispenser"
+    },
+    {
+      "title": "Best Pet Camera With a Treat Dispenser Under $100",
+      "href": "/guide/best-pet-camera-with-treat-dispenser-under-100"
+    },
+    {
+      "title": "Best Pet Camera With Two-Way Audio",
+      "href": "/guide/best-pet-camera-with-two-way-audio"
+    },
+    {
+      "title": "Best Pet Camera for Cats",
+      "href": "/guide/best-pet-camera-for-cats"
+    },
+    {
+      "title": "Best Pet Camera for Cats Under $100",
+      "href": "/guide/best-pet-camera-for-cats-under-100"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/318882GePyL._SL500_.jpg"

@@ -112,7 +112,7 @@
         }
       ],
       "description": "Shark's base does something the others at this cap do not: it refills the robot's own water tank, and Shark says that lasts up to 30 days. It also empties debris into a 60 day bin and washes and dries the mopping pad after every clean. That completes the loop of empty, refill, wash and dry.\n\nThe mop is sonic, a pad vibrating against the floor, and StainDetect makes multiple passes over dirtier areas. While mopping the pad extends up to an inch for edge to edge cleaning and sits above carpets so wet messes stay off them. Navigation uses 3D sensors and 360 LiDAR, and the SharkClean app handles schedules.\n\nIf your carpets are thick, the missing lift figure is a reason to check the box before buying. The two odor neutralizer cartridges and three pads included are consumables to reorder. It suits a household that wants the tank refilled for it.",
-      "bestFor": "A household that wants a base that refills the tank as well as emptying and washing.",
+      "bestFor": "A base that refills the tank as well as emptying and washing.",
       "pros": [
         "Base refills the tank for up to 30 days and empties a 60 day bin",
         "Washes and dries the pad after every clean without being asked",
@@ -172,7 +172,7 @@
           "value": "10,000Pa"
         }
       ],
-      "description": "The Q10 S5+ prints a vibration figure, and that makes it the sonic pick with numbers: roborock says its dual-zone sonic vibration scrubs up to 3000 times per minute. That figure is the brand's own and says nothing about pressure, but it is more than Shark prints. The pad lifts up to 8 mm on carpets and the app lets you pick mopping modes and levels.\n\nThe dock empties the bin into a 2.7 L bag that roborock says lasts up to 70 days. It does not wash the pad, so the base is a bin station and not a pad station. LiDAR builds multi-level maps and the robot works with Alexa and Google Home.\n\nA household that wants a hands-free mop should look at the Qrevo S Pro, since this dock leaves the pad to you. Eight millimetres is also the smallest printed lift at the cap, so thick rugs need fencing. Several storeys and light mopping are where it earns its place.",
+      "description": "The Q10 S5+ prints a vibration figure, and that makes it the sonic pick with numbers: roborock says its dual-zone sonic vibration scrubs up to 3000 times per minute. That figure is the brand's own and says nothing about pressure, but it is more than Shark prints. The pad lifts up to 8 mm on carpets and the app lets you pick mopping modes and levels.\n\nThe dock empties the bin into a 2.7 L bag that roborock says lasts up to 70 days. It does not wash the pad, so the base is a bin station and not a pad station. LiDAR builds multi-level maps and the robot works with Alexa and Google Home.\n\nHands-free mopping is the Qrevo S Pro's job, since this dock leaves the pad to you. Eight millimetres is also the smallest printed lift at the cap, so thick rugs need fencing. Several storeys and light mopping are where it earns its place.",
       "bestFor": "A multi-storey home that mostly vacuums, mops lightly and wants a printed vibration rate.",
       "pros": [
         "Dual-zone sonic vibration is printed at up to 3000 times a minute",
@@ -403,7 +403,7 @@
     },
     {
       "criterion": "Scrub mechanism",
-      "explanation": "At this cap the mop is either vibrating, spinning or dragging. The Q10 S5+ prints up to 3000 vibrations a minute, the Shark has sonic mopping with no rate, the D30 Ultra CE spins at an unstated speed, and the Qrevo S Pro uses a dual mop system with no speed. A printed rate beats an adjective. None prints a force."
+      "explanation": "Every mop at this cap is either vibrating, spinning or dragging. The Q10 S5+ prints up to 3000 vibrations a minute, the Shark has sonic mopping with no rate, the D30 Ultra CE spins at an unstated speed, and the Qrevo S Pro uses a dual mop system with no speed. A printed rate beats an adjective. None prints a force."
     },
     {
       "criterion": "Noise during the cycle",
@@ -421,7 +421,7 @@
     },
     {
       "title": "Mop lift and rugs",
-      "description": "A dock is only as good as the robot's rug behaviour. We compared the DREAME D30 Ultra CE's 0.41 in, the roborock Qrevo S Pro's 10 mm and the roborock Q10 S5+'s 8 mm. The Shark keeps its pad above carpets with no figure, and the D20 pair print none. The Shark PowerDetect's pad that sits above carpets was credited for intent and marked down for the missing figure, since a reader cannot check an adjective."
+      "description": "A dock earns its place only through the robot's rug behaviour. We compared the DREAME D30 Ultra CE's 0.41 in, the roborock Qrevo S Pro's 10 mm and the roborock Q10 S5+'s 8 mm. The Shark keeps its pad above carpets with no figure, and the D20 pair print none. The Shark PowerDetect's pad that sits above carpets was credited for intent and marked down for the missing figure, since a reader cannot check an adjective."
     },
     {
       "title": "Printed figures over adjectives",
@@ -685,12 +685,28 @@
   "readTime": "16 min",
   "relatedGuides": [
     {
-      "title": "Best Battery Video Doorbell",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Robot Mop for Hardwood Under $250",
+      "href": "/guide/best-robot-mop-for-hardwood-under-250"
     },
     {
-      "title": "Best Motion Sensor for Pets to Not Trigger",
-      "href": "/guide/best-motion-sensor-for-pets-to-not-trigger"
+      "title": "Best Robot Mops for Sticky Kitchen Floors",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors"
+    },
+    {
+      "title": "Robot Mop for Sticky Kitchen Floors Under $250",
+      "href": "/guide/best-robot-mop-for-sticky-kitchen-floors-under-250"
+    },
+    {
+      "title": "Best Robot Mops for Tile Floors",
+      "href": "/guide/best-robot-mop-for-tile-floors"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $150",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-150"
+    },
+    {
+      "title": "Best Robot Mop for Tile Floors Under $250",
+      "href": "/guide/best-robot-mop-for-tile-floors-under-250"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31PFXfMl-uL._SL500_.jpg"
