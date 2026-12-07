@@ -599,7 +599,7 @@
     {
       "spec": "TLC",
       "meaning": "The Bestoss's and G50's NAND type.",
-      "watchFor": "It sets a better post-cache floor than QLC, though no figure is printed."
+      "watchFor": "TLC gives it a firmer floor once the cache is spent than QLC would, though the rate itself goes unquoted."
     },
     {
       "spec": "M-key only",

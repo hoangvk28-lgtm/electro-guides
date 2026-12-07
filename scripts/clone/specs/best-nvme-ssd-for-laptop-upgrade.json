@@ -51,7 +51,7 @@
           "value": "Samsung Magician"
         }
       ],
-      "description": "The 990 EVO Plus is the drive I would reach for in a closed laptop, and the reason is in its controller, not its speed. Samsung describes a nickel-coated controller that uses less power for similar performance, and less power is less heat in a chassis where there is nowhere to send it. The 1TB model states 7,150 MB/s read and 6,300 MB/s write, which a laptop slot will rarely reach, so the efficiency is the actual purchase.\n\nIt uses HMB, which borrows a slice of the laptop's own memory for its address map instead of carrying DRAM, and Intelligent TurboWrite 2.0 for its write cache. Those are two different resources, one for random access and one for bursts, and no post-cache write figure is printed for either. The drive supports PCIe 4.0 x4 and PCIe 5.0 x2, so it fits a modern laptop slot at full speed and still works in an older Gen 3 slot at a lower one.\n\nIt is a poor choice for a buyer who wants a printed TBW figure in the feature text, since none appears, and a worse one for anyone whose laptop will not take a double sided drive, because the text does not say how the 1TB model is built. The Magician software handles firmware updates and health monitoring, which matters more on a sealed laptop than on a desktop you open every month. For a thin machine that runs warm, it is the safest pick here.",
+      "description": "The 990 EVO Plus is the drive I would reach for in a closed laptop, and the reason is in its controller, not its speed. Samsung describes a nickel-coated controller that uses less power for similar performance, and less power is less heat in a chassis where there is nowhere to send it. The 1TB model states 7,150 MB/s read and 6,300 MB/s write, which a laptop slot will rarely reach, so the efficiency is the actual purchase.\n\nIt uses HMB, which borrows a slice of the laptop's own memory for its address map instead of carrying DRAM, and Intelligent TurboWrite 2.0 for its write cache. Those are two different resources, one for random access and one for bursts, and no post-cache write figure is printed for either. The drive supports PCIe 4.0 x4 and PCIe 5.0 x2, so it fits a modern laptop slot at full speed and still works in an older Gen 3 slot at a lower one.\n\nAnyone wanting a TBW figure gets none in the feature text, and it is a worse choice still for a laptop that will not take a double sided drive, because the text does not say how the 1TB model is built. The Magician software handles firmware updates and health monitoring, which matters more on a sealed laptop than on a desktop you open every month. For a thin machine that runs warm, it is the safest pick here.",
       "bestFor": "A thin laptop that runs warm and needs low power more than speed.",
       "pros": [
         "Nickel-coated controller is stated to use less power at similar speed",
@@ -167,7 +167,7 @@
           "value": "SANDISK Dashboard"
         }
       ],
-      "description": "The Optimus 5100 is the drive for a laptop that is short on space, because 2TB in one slot is the capacity that spares you an external drive. SanDisk calls the design power efficient and gives low power while on the go as a reason to buy, which is the right argument for a battery machine. The 2TB model states 7,100 MB/s read and 6,700 MB/s write, and both figures apply to this capacity.\n\nThe catch is that this is QLC NAND, and the maker states it plainly as 8th generation BiCS QLC. QLC falls to a lower write rate than TLC once the SLC cache fills, and no post-cache figure is printed, so a long copy of a full video library will run slower than 6,700 MB/s. The 1,200 TBW figure belongs to the 4TB model, not this one, so do not read it as this drive's endurance.\n\nNo cooling detail and no warranty term appear for the 2TB drive, which makes it harder to defend than the Kingston NV3 for a buyer who keeps a laptop four years. Pass on it if you edit large video on the laptop itself and need sustained writes, and consider it for a photo and document library that is read far more than it is written. The Dashboard software handles health reports and firmware.",
+      "description": "The Optimus 5100 is the drive for a laptop that is short on space, because 2TB in one slot is the capacity that spares you an external drive. SanDisk calls the design power efficient and gives low power while on the go as a reason to buy, which is the right argument for a battery machine. The 2TB model states 7,100 MB/s read and 6,700 MB/s write, and both figures apply to this capacity.\n\nThe catch is that this is QLC NAND, and the maker states it plainly as 8th generation BiCS QLC. QLC falls to a lower write rate than TLC once the SLC cache fills, and the post-cache rate is never quoted, so a long copy of a full video library will run slower than 6,700 MB/s. The 1,200 TBW figure belongs to the 4TB model, not this one, so do not read it as this drive's endurance.\n\nNo cooling detail and no warranty term appear for the 2TB drive, which makes it harder to defend than the Kingston NV3 for a buyer who keeps a laptop four years. Pass on it if you edit large video on the laptop itself and need sustained writes, and consider it for a photo and document library that is read far more than it is written. The Dashboard software handles health reports and firmware.",
       "bestFor": "A laptop that needs 2TB in one slot for a read-heavy library.",
       "pros": [
         "Power efficient design is stated, a fit for a battery laptop",
@@ -288,7 +288,7 @@
         "Dashboard software provides health reports from Western Digital"
       ],
       "cons": [
-        "No write speed is printed, so large copies cannot be judged",
+        "Write speed is never quoted, so large copies cannot be judged",
         "No TBW, NAND type or cooling detail appears for this drive",
         "Gen 3 speed wastes a Gen 4 slot, where a faster drive costs similar"
       ],
@@ -348,7 +348,7 @@
         "Five year warranty is stated, though it needs registration"
       ],
       "cons": [
-        "2,900 MB/s write is lower than the Gen 4 rivals in this guide",
+        "Its 2,900 MB/s write trails every Gen 4 rival in this guide",
         "No TBW figure, NAND type or warranty detail beyond registration",
         "Unproven brand, so firmware updates and support are harder to judge"
       ],
@@ -578,7 +578,7 @@
     {
       "spec": "QLC",
       "meaning": "Four bits per cell, the NAND type in the Optimus 5100.",
-      "watchFor": "Writes fall to a lower rate once the cache fills, and no post-cache figure is printed."
+      "watchFor": "Writes fall to a lower rate once the cache fills, and the post-cache rate stays unquoted."
     },
     {
       "spec": "Acronis cloning software",
@@ -638,7 +638,7 @@
     },
     {
       "q": "Is QLC fine for a laptop?",
-      "a": "For a library that is read more than written, yes. The Optimus 5100 states QLC and a power efficient design, and 2TB. Writes fall once the cache fills, and no post-cache figure is printed. If you edit video on the laptop or copy 100GB at a time, take a TLC drive such as the WD_BLACK SN850X."
+      "a": "For a library that is read more than written, yes. The Optimus 5100 states QLC and a power efficient design, and 2TB. Writes fall once the cache fills, and the post-cache rate is not given anywhere. If you edit video on the laptop or copy 100GB at a time, take a TLC drive such as the WD_BLACK SN850X."
     },
     {
       "q": "How do I move my Windows install across?",

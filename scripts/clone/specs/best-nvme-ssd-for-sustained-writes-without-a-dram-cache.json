@@ -51,7 +51,7 @@
           "value": "Rated 600 TBW"
         }
       ],
-      "description": "The SSK is the clearest example in this guide of a drive that says what it is. It states TLC 3D NAND, a DRAM-less design, a graphene heatsink and 600 TBW, which together tell you the floor it falls to when the cache is gone and how much abuse it is rated for. It lists 7,000 MB/s read and 6,500 MB/s write at 1TB, and it is the best match to the question this guide asks.\n\nThe 6,500 MB/s write is a burst figure and no post-cache number is printed, which is true of every drive here. TLC sets a higher floor than the QLC drives below it, though how much higher is not stated. DRAM-less means the drive must either borrow host memory through HMB or live with slower address lookups, and the text does not say which, so random performance under load is an open question.\n\nA 600 TBW rating at 1TB is a usable endurance figure, and the text carries no warranty term, so I would not assume one. It is the wrong choice for a buyer who wants a database or a virtual machine host, where DRAM's random access benefit shows, and a poor one for anyone who does not want to verify a little known brand. For long file copies on a desktop with decent airflow, it is the strongest argument for TLC without DRAM.",
+      "description": "The SSK is the clearest example in this guide of a drive that says what it is. It states TLC 3D NAND, a DRAM-less design, a graphene heatsink and 600 TBW, which together tell you the floor it falls to when the cache is gone and how much abuse it is rated for. It lists 7,000 MB/s read and 6,500 MB/s write at 1TB, and it is the best match to the question this guide asks.\n\nThe 6,500 MB/s write is a burst figure and no post-cache number is printed, which is true of every drive here. TLC sets a higher floor than the QLC drives below it, though how much higher is not stated. DRAM-less means the drive must either borrow host memory through HMB or live with slower address lookups, and the text does not say which, so random performance under load is an open question.\n\nA 600 TBW rating at 1TB is a usable endurance figure, and the text carries no warranty term, so I would not assume one. Database work and virtual machine hosting, where DRAM's random access benefit shows, are better served elsewhere, and so is anyone unwilling to vet a little known brand. For long file copies on a desktop with decent airflow, it is the strongest argument for TLC without DRAM.",
       "bestFor": "Long file copies where TLC and a printed TBW matter more than DRAM.",
       "pros": [
         "States TLC 3D NAND, so the post-cache floor is not the QLC one",
@@ -111,7 +111,7 @@
           "value": "5-year limited"
         }
       ],
-      "description": "The G50 is a modest drive with the right priorities. It states 3D TLC, SLC caching, an InnoGrit controller, an ultra-thin graphene heat spreader and a five year limited warranty, and it lists 5,000 MB/s read and 4,500 MB/s write at 2TB. The speeds are lower than the SSK's, and for sustained writing a lower figure on a larger drive is not a drawback.\n\nA 2TB drive has more NAND to write across and a bigger cache region than a 1TB one, so the burst lasts longer before the cliff. TEAMGROUP does not print the cache size or a post-cache figure, and it makes no DRAM statement, so I would treat the drive as DRAM-free and judge it on TLC and the warranty. The graphene spreader is ultra-thin, which keeps it usable in a case with a motherboard heatsink.\n\nThe warranty is a limited five years and the text points to the website for conditions, so read the TBW terms before relying on it. No TBW number appears in the feature text, which is a gap against the SSK. It is the wrong drive for a buyer who needs top sequential speed, and a good one for someone moving large project folders onto a 2TB drive who values a bigger cache and a longer warranty.",
+      "description": "The G50 is a modest drive with the right priorities. It states 3D TLC, SLC caching, an InnoGrit controller, an ultra-thin graphene heat spreader and limited cover of five years, and it lists 5,000 MB/s read and 4,500 MB/s write at 2TB. The speeds are lower than the SSK's, and for sustained writing a lower figure on a larger drive is not a drawback.\n\nA 2TB drive has more NAND to write across and a bigger cache region than a 1TB one, so the burst lasts longer before the cliff. TEAMGROUP does not print the cache size or a post-cache figure, and it makes no DRAM statement, so I would treat the drive as DRAM-free and judge it on TLC and the warranty. The graphene spreader is ultra-thin, which keeps it usable in a case with a motherboard heatsink.\n\nThe warranty is a limited five years and the text points to the website for conditions, so read the TBW terms before relying on it. No TBW number appears in the feature text, which is a gap against the SSK. Top sequential speed is not what it sells, so chase that elsewhere; large project folders landing on a 2TB drive are its job, with a bigger cache and a longer warranty behind it.",
       "bestFor": "Large project folders on a 2TB drive with a five year warranty.",
       "pros": [
         "States 3D TLC and SLC caching together in the same plain text",
@@ -171,7 +171,7 @@
           "value": "5-year after-sales service"
         }
       ],
-      "description": "The FN955 at 2TB is the drive that mentions over-provisioning, which is the part of the story most relevant to sustained writes. Over-provisioning reserves spare flash that the drive uses to keep write rates steadier, and the text names it along with wear leveling, dynamic SLC caching and 3D TLC. It lists a 7,300 MB/s read at 2TB.\n\nNo write figure is printed for the 2TB drive, and I would not carry the 5,200 MB/s write that Fikwot states for its 1TB sibling across to this one. A dynamic SLC cache grows and shrinks with how full the drive is, so a half empty 2TB drive holds a bigger burst than a nearly full one. That is a general property of dynamic caching, and no cache size is printed here.\n\nThe maker also states that PS5 needs effective cooling and that peak speeds need a compatible Gen 4 host, which is more candid than most. It states five years of after-sales service and technical support, not a hardware warranty, and no TBW. It is the wrong drive for anyone who wants a stated write speed or endurance number, and a sensible one for a buyer who values dynamic caching and a TLC floor at 2TB.",
+      "description": "The FN955 at 2TB is the drive that mentions over-provisioning, which is the part of the story most relevant to sustained writes. Over-provisioning reserves spare flash that the drive uses to keep write rates steadier, and the text names it along with wear leveling, dynamic SLC caching and 3D TLC. It lists a 7,300 MB/s read at 2TB.\n\nNo write figure is printed for the 2TB drive, and I would not carry the 5,200 MB/s write that Fikwot states for its 1TB sibling across to this one. A dynamic SLC cache grows and shrinks with how full the drive is, so a half empty 2TB drive holds a bigger burst than a nearly full one. That is a general property of dynamic caching, and no cache size is printed here.\n\nThe maker also states that PS5 needs effective cooling and that peak speeds need a compatible Gen 4 host, which is more candid than most. It states five years of after-sales service and technical support, not a hardware warranty, and no TBW. Skip it if a stated write speed or endurance number matters to you; take it for dynamic caching and a TLC floor at 2TB.",
       "bestFor": "A half-full 2TB drive where a dynamic SLC cache has room to work.",
       "pros": [
         "Names over-provisioning and wear leveling, which help steady writes",
@@ -182,7 +182,7 @@
       "cons": [
         "No write speed is printed for the 2TB drive in the feature text",
         "Five year after-sales service is not a stated hardware warranty",
-        "No TBW figure is printed, so endurance cannot be compared"
+        "TBW goes unstated, so endurance cannot be compared with rivals"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0C9DPWRZ3?tag=electroguides-amz-20",
@@ -231,7 +231,7 @@
           "value": "Single-sided"
         }
       ],
-      "description": "The AH660 is the drive in this guide that states HMB by name, and it states DRAM-less, 3D TLC and a single-sided build. It lists 5,000 MB/s read and 3,800 MB/s write at 512GB, and it describes itself as an OEM client design for pre-built laptop upgrades. For the question of how a DRAM-less drive keeps up, it gives the clearest answer, since HMB is the stated substitute.\n\nBut HMB is not the SLC cache, and it does not help a long write. It helps address lookups, and the host has to lend the memory, which depends on the operating system and the controller supporting it. At 512GB the SLC cache region is small, so the cliff arrives sooner than on the 2TB drives here, and no post-cache figure is printed.\n\nThe low power draw is stated without a number, and no TBW or warranty term appears. It is the wrong choice for anyone writing large files regularly, because a small drive fills its cache fast, and a good one for a laptop or office machine where DRAM-less low power is the point. I would use it as a boot and document drive and keep sustained work on a larger one.",
+      "description": "The AH660 is the drive in this guide that states HMB by name, and it states DRAM-less, 3D TLC and a single-sided build. It lists 5,000 MB/s read and 3,800 MB/s write at 512GB, and it describes itself as an OEM client design for pre-built laptop upgrades. For the question of how a DRAM-less drive keeps up, it gives the clearest answer, since HMB is the stated substitute.\n\nBut HMB is not the SLC cache, and it does not help a long write. It helps address lookups, and the host has to lend the memory, which depends on the operating system and the controller supporting it. At 512GB the SLC cache region is small, so the cliff arrives sooner than on the 2TB drives here, and nothing is quoted for speed once the cache is spent.\n\nThe low power draw is stated without a number, and no TBW or warranty term appears. It is the wrong choice for anyone writing large files regularly, because a small drive fills its cache fast, and a good one for a laptop or office machine where DRAM-less low power is the point. I would use it as a boot and document drive and keep sustained work on a larger one.",
       "bestFor": "A boot drive where HMB and low power matter more than long writes.",
       "pros": [
         "States HMB by name, so the DRAM-less trade-off is explained",
@@ -291,7 +291,7 @@
           "value": "5-year limited"
         }
       ],
-      "description": "The NV3 sits fifth because it tells you almost nothing about how it writes. It states 6,000 MB/s read and 4,000 MB/s write at 1TB, Acronis cloning software and a five year limited warranty, and it says nothing about the NAND type, the cache or whether there is DRAM or HMB. For a guide about what happens after the cache fills, silence is the weakness.\n\nThe five year warranty is the part that helps, because it is stated by name and covers manufacturing faults for a known brand. A buyer who has no evidence on the NAND can at least lean on the term. The 4,000 MB/s write is a burst figure like the others, and the real sustained rate is unknown.\n\nI would buy it for an ordinary workload and not for a copy job, since the feature text cannot defend it against the SSK's stated TLC and 600 TBW. If you must write 200GB at a stretch, you need evidence that the floor is acceptable, and the Kingston NV3 offers none. For a general drive that you might use for photo libraries, backups that run overnight and games, the warranty and brand are a fair reason to choose it.",
+      "description": "The NV3 sits fifth because it tells you almost nothing about how it writes. It states 6,000 MB/s read and 4,000 MB/s write at 1TB, Acronis cloning software and a limited warranty of five years, and it is silent about the NAND type, the cache or whether there is DRAM or HMB. For a guide about what happens after the cache fills, silence is the weakness.\n\nThe five year warranty is the part that helps, because it is stated by name and covers manufacturing faults for a known brand. A buyer who has no evidence on the NAND can at least lean on the term. The 4,000 MB/s write is a burst figure like the others, and the real sustained rate is unknown.\n\nI would buy it for an ordinary workload and not for a copy job, since the feature text cannot defend it against the SSK's stated TLC and 600 TBW. If you must write 200GB at a stretch, you need evidence that the floor is acceptable, and the Kingston NV3 offers none. For a general drive that you might use for photo libraries, backups that run overnight and games, the warranty and brand are a fair reason to choose it.",
       "bestFor": "A general drive where a known brand's warranty matters more than cache detail.",
       "pros": [
         "Five year limited warranty is stated and comes from a known brand",
@@ -302,7 +302,7 @@
       "cons": [
         "No NAND type, so the post-cache floor cannot be predicted at all",
         "No cache, DRAM or HMB detail is printed for this drive at all",
-        "No TBW figure is printed, so endurance has no number behind it"
+        "TBW is left out, so endurance has no number behind it at all"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0DBR3DZWG?tag=electroguides-amz-20",
@@ -355,7 +355,7 @@
       "bestFor": "A read-heavy library on a laptop or desktop with little heavy writing.",
       "pros": [
         "States 8th generation BiCS QLC plainly, so the trade-off is honest",
-        "7,100 MB/s read and 6,700 MB/s write are printed at 1TB",
+        "Quotes 7,100 MB/s read and 6,700 MB/s write at the 1TB size",
         "Power efficient design suits a laptop or a low power build",
         "SANDISK Dashboard covers health reports and firmware updates"
       ],
@@ -395,7 +395,7 @@
     },
     {
       "criterion": "Endurance figures and warranties",
-      "explanation": "Only the SSK prints a usable TBW at its own capacity, 600 at 1TB, and the SANDISK's 1,200 belongs to its 4TB model. The TEAMGROUP G50 and the Kingston NV3 print a five year limited warranty, the FIKWOT prints service and not a warranty, and the TRAIX prints neither. A warranty covers faults and usually ends at a TBW or a year count, whichever comes first. A sustained writer wears a drive faster, so the missing numbers matter more here than on a read-heavy drive."
+      "explanation": "Only the SSK prints a usable TBW at its own capacity, 600 at 1TB, and the SANDISK's 1,200 belongs to its 4TB model. The TEAMGROUP G50 and the Kingston NV3 each give a limited warranty of five years, the FIKWOT prints service and not a warranty, and the TRAIX prints neither. A warranty covers faults and usually ends at a TBW or a year count, whichever comes first. A sustained writer wears a drive faster, so the missing numbers matter more here than on a read-heavy drive."
     },
     {
       "criterion": "Heat during a long write",

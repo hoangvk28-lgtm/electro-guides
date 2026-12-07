@@ -748,3 +748,46 @@ field**: `howToChoose` table cells and cards are where the stragglers hide.
   reading it. So it keeps reporting a stale pair until a `finish.mjs` succeeds.
 - **A replacement sentence that adds a full stop pushes a description past the
   10-sentence cap. Join with a comma, not a period.**
+
+---
+
+# MEASURE FRAMES OVER THE WAVE'S LIST, NOT PER CLUSTER. This cost three repair rounds.
+
+Three cluster repairs took their own clusters to 0 frames at every threshold and
+reported it honestly. Measured over the WAVE's 94-guide list, the same wave had
+**62 frames at threshold 4**, with single windows on 13 and 12 guides.
+
+Both measurements were correct. Each cluster held 3 or fewer instances of a
+window, which passes. **The frames are CROSS-CLUSTER**, because every writer
+read the same brief and reached for the same sentence for the same mandated
+thought, and per-cluster measurement cannot see that by construction.
+
+The seven worst were all mandated sentences, not product facts:
+
+```
+x13  "it is the wrong choice for"        the excluded-user sentence
+x12  "should look at the or the"         the buy-this-instead sentence
+x8   "i would hand to someone who"       the first-person recommendation
+x8   "is only as good as the"            the dependency caveat
+x8   "is the one pick here that"         the sole-pick claim
+x7   "claim with no figure behind it"    the unsupported-claim sentence
+x6   "is the only pick here that"        the SAME sole-pick claim, reworded
+```
+
+Note the last pair: one thought in two shapes on 14 guides between them.
+Rewriting one into the other raises the other's count. **When you plan
+replacement shapes, write the assignment down per guide first**, or two writers
+and two clusters converge on the same new shape and you have moved the frame
+rather than removed it.
+
+Two standing rules out of this:
+
+- **The gate to run before registering is `template-frame` over the WAVE's own
+  list**, which is what CLAUDE.md actually asks for. A per-cluster run is a
+  useful progress check and is not the gate.
+- **A sentence this project MANDATES is a frame generator at wave scale.** The
+  excluded-user sentence, the alternative-pick sentence, the missing-figure
+  sentence and the Performance Score disclosure are required on every guide, so
+  every writer writes them, so they template across clusters even when no
+  cluster fails. The variation has to be planned across the wave, in the brief,
+  before any writer drafts.

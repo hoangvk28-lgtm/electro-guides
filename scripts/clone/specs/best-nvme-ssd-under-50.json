@@ -120,7 +120,7 @@
         "Six year warranty is the longest term printed for a drive at this cap",
         "States a 2.0 million hour MTBF and L1.2 sleep state support",
         "Quotes 1500G shock resistance, a figure few budget drives print",
-        "2,000 MB/s read and 1,600 MB/s write are printed for 256GB"
+        "Rated at 2,000 MB/s read and 1,600 MB/s write for 256GB"
       ],
       "cons": [
         "The 1,200 TBW belongs to the family top, not this 256GB drive",
@@ -303,7 +303,7 @@
         "Low power design is stated for a small desktop or older laptop"
       ],
       "cons": [
-        "600 MB/s write is the lowest write speed among the six picks",
+        "At 600 MB/s its write speed is the slowest of the six picks",
         "No NAND type, TBW or wattage is printed behind the design claim",
         "128GB shows less than that in Windows, so space is tight"
       ],
@@ -363,7 +363,7 @@
         "Lists Windows 8, 10 and 11 support in its feature text list"
       ],
       "cons": [
-        "No warranty term or TBW figure is printed anywhere in the text",
+        "Neither a warranty term nor a TBW figure appears anywhere in its text",
         "1,100 MB/s read is the lowest read figure among the six picks",
         "The efficiency claims carry no figure, so they cannot be checked"
       ],
@@ -689,10 +689,6 @@
     {
       "title": "Best NVMe SSD for Laptop Upgrade Under $50",
       "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-50"
-    },
-    {
-      "title": "Best NVMe SSD for PS5 Expansion Under $50",
-      "href": "/guide/best-nvme-ssd-for-ps5-expansion-under-50"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41O6RgXyx5L._SL500_.jpg"
