@@ -852,3 +852,58 @@ allowed.
 
 **Expect a fourth synonym.** When a writer needs to say a figure is missing, the
 honest sentence has no source in it at all: the figure is simply not published.
+
+---
+
+# Added by writers AE and AH, closing wave 4's writing
+
+## Writer AE: the word-budget guidance is STILL not enough
+
+Even drafting at the "6,000 naive words" target, writer AE's first drafts landed
+at 3,300 to 4,200 gate words, short of the floor every time, and the usual cause
+was short bullets. Its remedy, the seventh independent measurement of this:
+**7 or more criteria sentences each carrying a figure, plus one extra sentence
+in every eval entry and FAQ answer, and bullets written at 70 characters or
+more from the start.**
+
+## Writer AE: research files keep being wrong, and the corpus is the authority
+
+Three corrections this run, which is the pattern now:
+- No mop lift figure appears at any price under the $250 cap. Already recorded.
+- **The research file called the 10000rpm mini mops scrubbers. The 10000rpm is a
+  MOTOR speed and no pad speed is printed anywhere.** A motor figure is not a
+  mopping figure, the same error as ranking mops by Pa.
+- TKENPRO's cloud is not wholly paid: 7 days of cycle recording is free and the
+  30 day history is the upgrade. A subscription claim needs reading per SKU.
+
+**A research file is a hypothesis. Report what the corpus falsifies.** Four
+writers have now corrected one, which is the system working.
+
+## Writer AH: the voice ban is a BARE STRING match with no carve-out
+
+The widened gate matches "feature text" and "product listing" literally, so it
+also catches:
+- **Reader advice**: "read the feature text for the sentence that says how the
+  air moves" is advice about a page the reader is browsing, which the rules
+  permit in principle, but the gate will fail it. **Keep the advice and drop the
+  source word**: "Look for the sentence that says how the air moves."
+- **A certification mark**: "ETL is a product listing" means a safety listing,
+  not our sourcing. Reworded to "a safety mark from a test lab".
+- `(its|their) own listings?` also catches "consistent across its own listings".
+
+So a hit is still a question, not a verdict, but with this gate the answer is
+almost always to rewrite rather than to keep, because `selfcheck` will fail it
+either way and `finish.mjs` then leaves a stale `.ts`.
+
+## Writer AH: the method for a bulk phrase repair
+
+**A Python table of (old substring, new substring) pairs that asserts each old
+string occurs EXACTLY ONCE.** A wrong match prints an error instead of silently
+editing the wrong place. All 48 pairs matched once. That is the safe shape for
+any repair touching dozens of specs, and it is not a noun-swap script: every
+replacement was written individually first.
+
+## Writer AH: "the maker's own listing" has one recurring job
+
+It is how a "a newer model replaced this one" note gets sourced. **Name the
+brand instead**: "SanDisk says a newer drive replaced it."

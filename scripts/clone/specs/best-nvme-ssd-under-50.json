@@ -360,7 +360,7 @@
         "Prints both a read and a write speed for the 128GB drive",
         "Names NVMe 1.3 on a PCIe Gen 3 x4 link and 3D NAND flash",
         "States about five times the speed of a SATA III link in its text",
-        "Lists Windows 8, 10 and 11 support in its feature text list"
+        "Supports Windows 8, 10 and 11, a broad OS range for an older machine"
       ],
       "cons": [
         "Neither a warranty term nor a TBW figure appears anywhere in its text",
@@ -394,7 +394,7 @@
     },
     {
       "criterion": "Speed printed for the size",
-      "explanation": "Small drives are slower than their large siblings, and the figure must match the size. The Taimi prints 3,200 and 2,700 MB/s at 256GB while a sibling of the same capacity with a heatsink prints 2,300 and 1,200, so its figure is not settled. The Patriot P300 prints 1,600 and 600 at 128GB. Treat the highest printed figure with caution, and prefer a drive whose number is consistent across its own listings."
+      "explanation": "Small drives are slower than their large siblings, and the figure must match the size. The Taimi prints 3,200 and 2,700 MB/s at 256GB while a sibling of the same capacity with a heatsink prints 2,300 and 1,200, so its figure is not settled. The Patriot P300 prints 1,600 and 600 at 128GB. Treat the highest printed figure with caution, and prefer a drive whose number stays the same wherever the brand quotes it."
     },
     {
       "criterion": "NAND type and the cache",

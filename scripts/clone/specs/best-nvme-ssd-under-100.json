@@ -240,7 +240,7 @@
       ],
       "cons": [
         "No TBW is printed, so there is no endurance figure to rely on here",
-        "No warranty term is printed in the feature text for this drive at all",
+        "This drive carries no stated warranty term, a real gap at this level",
         "Speeds are cache bursts and the post-cache rate is not stated at all"
       ],
       "rank": 4,
@@ -428,7 +428,7 @@
     },
     {
       "title": "Who each pick fails",
-      "description": "The buyer each pick fails differs: the S501Q fails a heavy writer, the Taimi 256GB fails a buyer who wants any TBW or term printed, and the KingSpec fails anyone who wants the NAND type named. The G50 fails the buyer who wants the TBW printed in the feature text."
+      "description": "The buyer each pick fails differs: the S501Q fails a heavy writer, the Taimi 256GB fails a buyer who wants any TBW or term printed, and the KingSpec fails anyone who wants the NAND type named. The G50 fails the buyer who needs a TBW rating before buying."
     }
   ],
   "howToChoose": [
@@ -598,7 +598,7 @@
     {
       "spec": "5-year limited warranty",
       "meaning": "The TEAMGROUP G50's term.",
-      "watchFor": "TBW terms sit on the maker's site and not in the feature text."
+      "watchFor": "Look for a TBW term in the maker's datasheet, since retail copy rarely carries it."
     },
     {
       "spec": "Subject to TBW limits",

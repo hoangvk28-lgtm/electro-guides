@@ -51,7 +51,7 @@
           "value": "Maker points to a newer generation"
         }
       ],
-      "description": "The SN8100 is the one Gen 5 drive here whose maker talks about power, and that is why it ranks first. It states an average operating draw of 7.5W or under and says that is over 100 percent better efficiency than its own Gen 4 drive on the 1TB to 4TB models. In a Gen 5 slot with real airflow, a lower draw means less heat to shed, and heat is what ends a Gen 5 drive's burst speed.\n\nThe 14,900 MB/s read and 14,000 MB/s write figures are sequential, and the 14,000 write applies to the 2TB to 4TB models only, so do not carry it onto a 1TB sibling. Random performance is stated at over 2,300,000 IOPS on the same capacities. Those are the figures that justify the capacity premium, and the drive is built for exactly the board this guide is about.\n\nThe weaknesses are in what is missing. No TBW figure, no warranty term and no DRAM or cache detail appears for this model, and the maker's own listing says a newer generation, the SanDisk Optimus GX PRO 8100, has replaced it. Skip it if you want a printed endurance number to compare against the Predator GM9, and a Gen 4 slot will cap it at roughly the 7,100 MB/s the Optimus 5100 states for its own Gen 4 interface.",
+      "description": "The SN8100 is the one Gen 5 drive here whose maker talks about power, and that is why it ranks first. It states an average operating draw of 7.5W or under and says that is over 100 percent better efficiency than its own Gen 4 drive on the 1TB to 4TB models. In a Gen 5 slot with real airflow, a lower draw means less heat to shed, and heat is what ends a Gen 5 drive's burst speed.\n\nThe 14,900 MB/s read and 14,000 MB/s write figures are sequential, and the 14,000 write applies to the 2TB to 4TB models only, so do not carry it onto a 1TB sibling. Random performance is stated at over 2,300,000 IOPS on the same capacities. Those are the figures that justify the capacity premium, and the drive is built for exactly the board this guide is about.\n\nThe weaknesses are in what is missing. No TBW figure, no warranty term and no DRAM or cache detail appears for this model, and SanDisk has moved on to a newer generation, the Optimus GX PRO 8100, which replaces it. Skip it if you want a printed endurance number to compare against the Predator GM9, and a Gen 4 slot will cap it at roughly the 7,100 MB/s the Optimus 5100 states for its own Gen 4 interface.",
       "bestFor": "A Gen 5 desktop with real airflow where power draw and heat matter.",
       "pros": [
         "States a 7.5W average operating draw, rare at this speed",
@@ -232,7 +232,7 @@
       "pros": [
         "States up to 1,900 TBW, the highest endurance figure in this guide",
         "Names 3D TLC NAND, so post-cache writes avoid the QLC floor",
-        "Five year limited warranty is stated in the feature text",
+        "Carries a written five year limited warranty with a clear term attached",
         "12,800 MB/s write at 2TB stays close to the WD_Black SN8100"
       ],
       "cons": [
@@ -347,7 +347,7 @@
           "value": "Graphene heatsink, 5nm controller"
         }
       ],
-      "description": "The OSCOO ON2000PRO ships with a graphene heatsink and a DRAM cache, which is the right instinct for a Gen 5 drive and the reason it makes this list. The feature text gives 13,000 MB/s read and 7,500 MB/s write, while the product title says up to 14,000, so I would hold it to the lower pair. A drive that cannot agree with itself on its own headline is one to check before you rely on it.\n\nThe random figures are the most generous printed here, 6000K read and 7000K write IOPS, and there is no test condition behind them, so they are claims and not measurements. The 5nm controller and intelligent thermal management are stated as the reason it runs cooler, and the heatsink adds real mass, which helps in an open case. It also lists NCQ, TRIM, SMART monitoring, AES-256 and LDPC error correction.\n\nNo TBW and no warranty length are printed, and the 7,500 MB/s write is the lowest in the guide, close to what a good Gen 4 drive does. The heatsink adds height, so check the clearance under a graphics card or a motherboard shield before you buy. A laptop or slim case cannot take its heatsink, and anyone who needs a documented endurance number will find none.",
+      "description": "The OSCOO ON2000PRO ships with a graphene heatsink and a DRAM cache, which is the right instinct for a Gen 5 drive and the reason it makes this list. OSCOO contradicts itself, quoting 13,000 MB/s read and 7,500 MB/s write in one place and up to 14,000 in the title, so I would hold it to the lower pair. A drive that cannot agree with itself on its own headline is one to check before you rely on it.\n\nThe random figures are the most generous printed here, 6000K read and 7000K write IOPS, and there is no test condition behind them, so they are claims and not measurements. The 5nm controller and intelligent thermal management are stated as the reason it runs cooler, and the heatsink adds real mass, which helps in an open case. It also lists NCQ, TRIM, SMART monitoring, AES-256 and LDPC error correction.\n\nNo TBW and no warranty length are printed, and the 7,500 MB/s write is the lowest in the guide, close to what a good Gen 4 drive does. The heatsink adds height, so check the clearance under a graphics card or a motherboard shield before you buy. A laptop or slim case cannot take its heatsink, and anyone who needs a documented endurance number will find none.",
       "bestFor": "An open-case desktop where a bundled graphene heatsink saves a purchase.",
       "pros": [
         "Ships with a graphene heatsink, so cooling is part of the price",
@@ -654,7 +654,7 @@
     },
     {
       "q": "Does the WD_Black SN8100 still make sense if it has been replaced?",
-      "a": "It can, as long as it is in stock and you read the figures. The maker's own listing says a newer drive, the SanDisk Optimus GX PRO 8100, replaced it, which signals a clearance risk rather than a performance problem. The 7.5W average power and 14,000 MB/s write at 2TB are still strong. Buy it if the capacity and the price suit, and check the warranty term at purchase, since none is printed."
+      "a": "It can, as long as it is in stock and you read the figures. SanDisk says a newer drive, the Optimus GX PRO 8100, replaced it, which signals a clearance risk rather than a performance problem. The 7.5W average power and 14,000 MB/s write at 2TB are still strong. Buy it if the capacity and the price suit, and check the warranty term at purchase, since none is printed."
     },
     {
       "q": "How do I know my board's M.2 slot is Gen 5?",

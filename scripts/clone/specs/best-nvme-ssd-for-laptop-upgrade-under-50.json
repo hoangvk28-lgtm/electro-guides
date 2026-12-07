@@ -176,7 +176,7 @@
       "pros": [
         "Prints 80 TBW at its own 128GB capacity, a size-correct figure",
         "Names 3D TLC NAND, so writes avoid the QLC floor after the cache",
-        "Five year warranty is stated in the feature text, a real term",
+        "Five year warranty comes spelled out, which makes it a real term",
         "1,200 MB/s read and 950 MB/s write are both printed for 128GB"
       ],
       "cons": [
@@ -237,7 +237,7 @@
         "Prints read and write speeds for each capacity in the family",
         "Pre-installed copper and graphene heatsink is stated as ultra-thin",
         "S.M.A.R.T., TRIM, wear leveling and LDPC ECC are all listed support",
-        "Limited warranty of three years is named in the features"
+        "Names a three year limited warranty, short but at least written down"
       ],
       "cons": [
         "Warranty is subject to TBW limits and no TBW figure is printed",
@@ -343,7 +343,7 @@
           "value": "SMART, TRIM"
         }
       ],
-      "description": "The HUADISK is a 128GB Gen 3 TLC drive with graphene layers, and it comes last because its text disagrees with itself. The title says up to 1,800 MB/s and the feature text says 1,900, so I would hold it to the lower one. It names 3D NAND TLC, SMART monitoring and TRIM.\n\nHUADISK says the graphene cuts the drive's temperature by up to 10 degrees Celsius, and there is no test condition behind that figure, so ignore it. A small Gen 3 drive draws little power and rarely runs hot in a laptop, which is the better reason it is fine. The drive prints no write speed, TBW figure or warranty term at all.\n\nThe maker also mentions Windows 7 with a note that NVMe drives need additional drivers, which is a reminder to check an older laptop's firmware before buying any of these. No stated endurance or term comes with it, so the sheet is too clean to trust. For an older laptop that needs a cheap boot drive, it is acceptable, and the SUNEAST 128GB is better in every printed respect.",
+      "description": "The HUADISK is a 128GB Gen 3 TLC drive with graphene layers, and it comes last because its speed claim disagrees with itself. HUADISK quotes up to 1,800 MB/s in the title and 1,900 elsewhere, so I would hold it to the lower one. It names 3D NAND TLC, SMART monitoring and TRIM.\n\nHUADISK says the graphene cuts the drive's temperature by up to 10 degrees Celsius, and there is no test condition behind that figure, so ignore it. A small Gen 3 drive draws little power and rarely runs hot in a laptop, which is the better reason it is fine. The drive prints no write speed, TBW figure or warranty term at all.\n\nThe maker also mentions Windows 7 with a note that NVMe drives need additional drivers, which is a reminder to check an older laptop's firmware before buying any of these. No stated endurance or term comes with it, so the sheet is too clean to trust. For an older laptop that needs a cheap boot drive, it is acceptable, and the SUNEAST 128GB is better in every printed respect.",
       "bestFor": "An older laptop that needs the cheapest boot drive that still names TLC.",
       "pros": [
         "Names 3D NAND TLC on a 128GB Gen 3 drive, a basic honest claim",

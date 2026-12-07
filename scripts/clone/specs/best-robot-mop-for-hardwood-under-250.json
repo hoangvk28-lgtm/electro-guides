@@ -10,7 +10,7 @@
   "introParagraphs": [
     "Hardwood buyers at a higher cap meet a new problem: more choice about how much water reaches the floor. Below this tier the machines are mostly the same damp pad on a tank. At this tier one pick sprays fresh water continuously and recovers it, while the others are mapped combos that can be told which rooms to leave dry. Both approaches are valid and they fail in opposite ways.",
     "A wet roller that recovers its own wastewater is the most thorough way to clean a hard floor, and the most worrying one for a wooden floor, because a continuous spray means water is always arriving. A mapped combo with a damp pad does the reverse. It leaves less water but cannot lift a stain. Choosing between them is the real decision here, and it depends on how old and how well sealed your boards are.",
-    "No pick at this tier publishes a mop lift height, so none can promise to hold its pad clear of a rug by itself. Protection comes from maps, no-mop zones and from taking the mop off. This guide ranks the capped field on how water is delivered and recovered, what each says about carpet, and what its base does about a wet cloth, and it leaves suction figures where they belong."
+    "No pick at this tier publishes a mop lift height, so none can promise to hold its pad clear of a rug by itself. Protection comes from maps, no-mop zones and from taking the mop off. Water delivery and recovery lead the order below, followed by carpet behaviour and what each base does about a wet cloth."
   ],
   "expertTake": "Decide how old and how sealed your boards are. A modern, well sealed floor can take the Lefant's wet roller, which recovers wastewater and dries the roller in its base. An older or thinner finish is safer with a mapped combo on a low water setting and a no-mop zone around every rug. Nobody at this cap should rely on a lift figure, because none is printed.",
   "products": [
@@ -121,13 +121,13 @@
       "pros": [
         "No-mop zones keep the pad off a rug while the robot still vacuums",
         "Saved LiDAR maps let you set a different water level per room",
-        "A 3L bag and 90 day base remove daily dustbin chores",
+        "A 3L bag and a 90 day base remove the daily dustbin chore",
         "It recharges and resumes, so a wet run finishes in one go"
       ],
       "cons": [
         "No tank volume is printed, so water per run is unknown for wood",
         "A flat pad with no stated rotation will not lift a dried stain",
-        "Removing the mop holder on carpet is left to the owner"
+        "Removing the mop holder before carpet is left to the owner"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0FKH1RW65?tag=electroguides-amz-20",
@@ -182,7 +182,7 @@
       "pros": [
         "A stated 200ml tank keeps water modest, which suits boards",
         "Up to 150 minutes in gentle mode covers a floor in one run",
-        "A 280 day station with 5 bags removes dustbin chores",
+        "A 280 day station with 5 bags removes the dustbin chore",
         "LiDAR, virtual walls and per-room water levels are in the app"
       ],
       "cons": [
@@ -303,8 +303,8 @@
       "bestFor": "A mixed wooden and carpeted home that wants a mature app and drawn no-go zones around rugs.",
       "pros": [
         "LiDAR mapping and drawn no-go zones fence off each rug on wood",
-        "Three water flow settings let wood sit on the lowest",
-        "A dock empties the dustbin for 7 to 9 weeks at a time",
+        "Three water flow settings let a wooden floor sit on the lowest",
+        "A dock empties the dustbin for 7 to 9 weeks at a stretch",
         "Voice assistants and the app start a run with no remote"
       ],
       "cons": [
@@ -323,57 +323,57 @@
   "buyingCriteria": [
     {
       "criterion": "Continuous spray against a damp pad",
-      "explanation": "A damp pad carries a fixed amount of water and dries as it travels. A roller that sprays continuously, like the Lefant M210's, keeps delivering water and relies on recovery to take it back. On wood that distinction is the whole risk: the recovery is only as good as the squeegee and the seal on the floor. The brand gives no flow rate, so I would use it on a sealed floor and run the first week watching the seams. A damp pad on the Tikom or ILIFE can never leave more than its tank holds."
+      "explanation": "A damp pad carries a fixed amount of water and dries as it travels. A roller that sprays continuously, like the Lefant M210's, keeps delivering water and relies on recovery to take it back. On wood that distinction is the whole risk: the recovery is only as good as the squeegee and the seal on the floor. The brand gives no flow rate, so I would use it on a sealed floor and run the first week watching the seams. A damp pad on the Tikom or ILIFE can never leave more than its tank holds. The Lefant's 15N is a figure a flat pad never publishes, and the 2.4L base tank is what keeps a long run supplied."
     },
     {
       "criterion": "What no mop lift means for boards",
-      "explanation": "No pick at this tier prints a mop lift, and 8mm and 10mm first appear on higher-tier robots. Rugs on a wooden floor are therefore protected by software. The Tikom L8000 Plus offers no-mop zones, the Lefant and the ILIFE offer no-go zones and virtual barriers, and the VONKO and the Roborock offer no-go areas on saved maps. A pad that touches a rug wicks water into the pile, so draw every line before you start."
+      "explanation": "No pick at this tier prints a mop lift, and 8mm and 10mm first appear on higher-tier robots. Rugs on a wooden floor are therefore protected by software. The Tikom L8000 Plus offers no-mop zones, the Lefant and the ILIFE offer no-go zones and virtual barriers, and the VONKO and the Roborock offer no-go areas on saved maps. A pad that touches a rug wicks water into the pile, so draw every line before you start. Only the Tikom's no-mop zone lets the robot keep vacuuming the rug while the pad stays off it, which suits a wooden hall with a runner."
     },
     {
       "criterion": "Base behaviour and a damp cloth",
-      "explanation": "A wet cloth that sits on boards is the second great risk. Only the Lefant's base washes the roller and dries it with cool air, which stops the cloth souring and stops water sitting on one spot. The other four docks empty a dustbin and leave the pad to you, at 60 to 280 days of debris. A base that dries a pad matters more for wood than one that holds a bigger bag, and that is the real value of the Lefant."
+      "explanation": "A wet cloth that sits on boards is the second great risk. Only the Lefant's base washes the roller and dries it with cool air, which stops the cloth souring and stops water sitting on one spot. The other four docks empty a dustbin and leave the pad to you, at 60 to 280 days of debris. A base that dries a pad matters more for wood than one that holds a bigger bag, and that is the real value of the Lefant. The Roborock dock states 7 to 9 weeks, the VONKO 60 days and the ILIFE 280 days, and none of those says a word about the pad."
     },
     {
       "criterion": "Stated tank and runtime",
-      "explanation": "The ILIFE prints a 200ml tank and 150 minutes in gentle mode, the VONKO 180 minutes, and the Lefant a 2.4L clean tank in its base. The Tikom, Roborock and VONKO print no tank volume. On wood a small, stated tank is a mild safeguard, and a long runtime avoids a recharge halfway through a wet pass. Check both, and treat a missing figure as a reason to start on the lowest setting."
+      "explanation": "The ILIFE prints a 200ml tank and 150 minutes in gentle mode, the VONKO 180 minutes, and the Lefant a 2.4L clean tank in its base. The Tikom, Roborock and VONKO print no tank volume. On wood a small, stated tank is a mild safeguard, and a long runtime avoids a recharge halfway through a wet pass. Check both, and treat a missing figure as a reason to start on the lowest setting. The Lefant's 800ml dustbin and 2.4L clean tank give it the longest gap between chores, though its runtime is not printed."
     },
     {
       "criterion": "Rotation and pressure on boards",
-      "explanation": "Scrubbing is a benefit on a stained floor and a risk on a delicate one. The Lefant's roller turns at 240 RPM with 15N of downward pressure, the only stated pad action here, and the other four are flat pads with no figure. A modern, sealed floor takes a roller. An old waxed one is safer with a flat pad that cannot scuff the finish, so rotation is a reason to choose a pick and also a reason to avoid it."
+      "explanation": "Scrubbing is a benefit on a stained floor and a risk on a delicate one. The Lefant's roller turns at 240 RPM with 15N of downward pressure, the only stated pad action here, and the other four are flat pads with no figure. A modern, sealed floor takes a roller. An old waxed one is safer with a flat pad that cannot scuff the finish, so rotation is a reason to choose a pick and also a reason to avoid it. That stated 15N is firm for a floor finish, which is why the roller belongs on a sealed floor and not an old waxed one."
     },
     {
       "criterion": "Maps, zones and water per room",
-      "explanation": "A saved LiDAR map lets you give the kitchen a higher flow than the dining room. The ILIFE sets water per room, the Tikom picks rooms and areas and changes water, and the VONKO saves 5 floors. The Lefant uses ToF navigation, which is a different sensor from LiDAR, and the Roborock lists no-go zones. Per-room water is the feature that most reduces the chance of a wet board, because it lets you keep the lowest flow where it counts."
+      "explanation": "A saved LiDAR map lets you give the kitchen a higher flow than the dining room. The ILIFE sets water per room, the Tikom picks rooms and areas and changes water, and the VONKO saves 5 floors. The Lefant uses ToF navigation, which is a different sensor from LiDAR, and the Roborock lists no-go zones. Per-room water is the feature that most reduces the chance of a wet board, because it lets you keep the lowest flow where it counts. The VONKO's five saved floors suit a house where every level is wood and needs its own rules."
     },
     {
       "criterion": "Wi-Fi and app support",
-      "explanation": "The Lefant and the ILIFE state that they pair on 2.4GHz only, and the Roborock and Tikom describe app control without naming a band. A wooden-floor owner who relies on the app to draw a no-mop zone needs the app to work, so test the pairing before you commit. A robot that will not connect is one that runs with default maps and no zones, which on boards is the unsafe default."
+      "explanation": "The Lefant and the ILIFE state that they pair on 2.4GHz only, and the Roborock and Tikom describe app control without naming a band. A wooden-floor owner who relies on the app to draw a no-mop zone needs the app to work, so test the pairing before you commit. A robot that will not connect is one that runs with default maps and no zones, which on boards is the unsafe default. The Tikom and Roborock texts name no band, so confirm on the box before you buy for a 5GHz-only network."
     },
     {
       "criterion": "Suction as a vacuum figure only",
-      "explanation": "The Lefant prints 20,000Pa, the VONKO 15000Pa, the Roborock 10000Pa, the ILIFE 10,000Pa and the Tikom 6000Pa. None of those describes how a wooden floor is left. A strong vacuum helps by clearing grit before the pad scratches, so some suction is worth having. Ranking these for wood by pascals would put the Lefant first for the wrong reason and the Tikom last."
+      "explanation": "The Lefant prints 20,000Pa, the VONKO 15000Pa, the Roborock 10000Pa, the ILIFE 10,000Pa and the Tikom 6000Pa. None of those describes how a wooden floor is left. A strong vacuum helps by clearing grit before the pad scratches, so some suction is worth having. Ranking these for wood by pascals would put the Lefant first for the wrong reason and the Tikom last. The Tikom's 6000Pa maximum is the lowest of the five and still plenty for sweeping grit off boards."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "How water arrives and leaves",
-      "description": "For wood the first question is whether water is metered or continuous. The Lefant sprays continuously and recovers it, the others use a damp pad on a tank, and only the ILIFE prints a tank volume of 200ml for a combo. We ranked how water is controlled ahead of how hard the pad works."
+      "description": "For wood the first question is whether water is metered or continuous. The Lefant sprays continuously and recovers it, the others use a damp pad on a tank, and only the ILIFE prints a tank volume of 200ml for a combo. We ranked how water is controlled ahead of how hard the pad works. The ILIFE's 200ml tank is the one stated figure that works as a safeguard."
     },
     {
       "title": "What protects the rugs",
-      "description": "No pick prints a mop lift. We recorded each pick's software protection instead: the Tikom's no-mop zones, the no-go zones on the Lefant, ILIFE, VONKO and Roborock, and the maps behind them. A pick with a map and a mop-specific zone ranked above one with a map alone."
+      "description": "No pick prints a mop lift. We recorded each pick's software protection instead: the Tikom's no-mop zones, the no-go zones on the Lefant, ILIFE, VONKO and Roborock, and the maps behind them. A pick with a map and a mop-specific zone ranked above one with a map alone. The Lefant, ILIFE, VONKO and Roborock all offer lines on a map, which is the minimum for a rugged floor plan."
     },
     {
       "title": "What the base does to the pad",
-      "description": "A wet cloth sitting on boards is a risk, so the base mattered. The Lefant's washes and dries its roller, and the Tikom, ILIFE, VONKO and Roborock bases empty a dustbin only. We credited the Lefant for that and said so in its description."
+      "description": "A wet cloth sitting on boards is a risk, so the base mattered. The Lefant's washes and dries its roller, and the Tikom, ILIFE, VONKO and Roborock bases empty a dustbin only. We credited the Lefant for that and said so in its description. The Lefant's cool-air drying is the one feature that treats the cloth as a risk to the floor."
     },
     {
       "title": "Stated figures against silence",
-      "description": "A missing tank volume or runtime is a reason to start on the lowest setting, so we counted what each pick prints. The ILIFE prints a tank and runtime, the VONKO a runtime, and the Roborock neither. That decided close calls."
+      "description": "A missing tank volume or runtime is a reason to start on the lowest setting, so we counted what each pick prints. The ILIFE prints a tank and runtime, the VONKO a runtime, and the Roborock neither. That decided close calls. The ILIFE and Tikom earned their order from a stated tank or a stated bag figure."
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial judgement drawn from the team's reading of each robot and what its maker prints, and it is not a bench result. Water handling and rug protection carry the most weight, then the base and stated figures. The Lefant leads on the first two, and the Roborock sits last for printing the fewest."
+      "description": "The score is our judgement of water handling and rug protection against printed figures, never a reading from a test rig. Water handling and rug protection carry the most weight, then the base and stated figures. The Lefant leads on the first two, and the Roborock sits last for printing the fewest. The VONKO ranks fourth on its saved maps and runtime despite printing no tank."
     }
   ],
   "howToChoose": [
@@ -591,31 +591,31 @@
   "faq": [
     {
       "q": "What is the best robot mop for hardwood under $250?",
-      "a": "The Lefant M210 Omni for a modern, well sealed floor, because it recovers its wastewater, washes its roller and dries it in the base. The Tikom L8000 Plus is the safer choice for a home with many rugs, since it states no-mop zones. The ILIFE A30 Pro suits a small flat that wants a stated 200ml tank. None prints a mop lift."
+      "a": "The Lefant M210 Omni for a modern, well sealed floor, because it recovers its wastewater, washes its roller and dries it in the base. The Tikom L8000 Plus is the safer choice for a home with many rugs, since it states no-mop zones. The ILIFE A30 Pro suits a small flat that wants a stated 200ml tank. None prints a mop lift. Keep a spare pad for the combos."
     },
     {
       "q": "Is a wet roller safe on hardwood?",
-      "a": "It depends on the floor. The Lefant sprays clean water continuously and recovers it, with a 2.4L clean tank and a 1.5L wastewater tank in its base, but no flow rate is printed. On a modern, sealed floor that is usually fine. On an old, waxed or thin finish I would choose a flat pad on a low setting."
+      "a": "It depends on the floor. The Lefant sprays clean water continuously and recovers it, with a 2.4L clean tank and a 1.5L wastewater tank in its base, but no flow rate is printed. On a modern, sealed floor that is usually fine. On an old, waxed or thin finish I would choose a flat pad on a low setting. Watch the seams for the first fortnight."
     },
     {
       "q": "How do I keep a wet pad off my rugs?",
-      "a": "By software. No pick prints a mop lift. The Tikom has no-mop zones, the Lefant and ILIFE have no-go zones and virtual barriers, and the VONKO and Roborock have no-go areas on their maps. Draw the line before the first run, and keep a door closed if you can."
+      "a": "By software. No pick prints a mop lift. The Tikom has no-mop zones, the Lefant and ILIFE have no-go zones and virtual barriers, and the VONKO and Roborock have no-go areas on their maps. Draw the line before the first run, and keep a door closed if you can. Test the zone with a dry pad first."
     },
     {
       "q": "Does more suction help hardwood?",
-      "a": "Only to clear grit before the pad scratches the floor. The Lefant's 20,000Pa and the Tikom's 6000Pa differ by more than a factor of 3, and neither says anything about water on boards. Rank a hardwood mop by how water is delivered and how rugs are protected."
+      "a": "Only to clear grit before the pad scratches the floor. The Lefant's 20,000Pa and the Tikom's 6000Pa differ by more than a factor of 3, and neither says anything about water on boards. Rank a hardwood mop by how water is delivered and how rugs are protected. A grit sweep is what suction buys."
     },
     {
       "q": "What does a base that washes the pad do for wood?",
-      "a": "It removes the damp, sour cloth that sits on the floor between runs. The Lefant's base washes the roller and dries it with cool air. The other four bases empty a dustbin and leave the pad to you. For a wooden floor that is the most valuable thing a base can do."
+      "a": "It removes the damp, sour cloth that sits on the floor between runs. The Lefant's base washes the roller and dries it with cool air. The other four bases empty a dustbin and leave the pad to you. For a wooden floor that is the most valuable thing a base can do. The Lefant dries the roller with cool air afterwards."
     },
     {
       "q": "Which Wi-Fi band do these need?",
-      "a": "The Lefant and the ILIFE app pair on 2.4GHz only. The Tikom, VONKO and Roborock describe app control without naming a band, so check the box. A robot that will not pair runs with no zones, which on wood is the unsafe default."
+      "a": "The Lefant and the ILIFE app pair on 2.4GHz only. The Tikom, VONKO and Roborock describe app control without naming a band, so check the box. A robot that will not pair runs with no zones, which on wood is the unsafe default. Pair the robot before you draw zones."
     },
     {
       "q": "Why only five picks?",
-      "a": "Because the capped pool holds cleaning solutions, replacement tanks and vacuum-only robots that cannot mop. A vacuum-only unit cannot do the job in the slug, so none is ranked. Five real mopping robots with the missing figures named is the honest list."
+      "a": "Cleaning liquids and vacuum-only units crowd this pool. Because the capped pool holds cleaning solutions, replacement tanks and vacuum-only robots that cannot mop. A vacuum-only unit cannot do the job in the slug, so none is ranked. Five real mopping robots with the missing figures named is the honest list. The thin pool says more about the cap than about the picks."
     }
   ],
   "relatedGuides": [

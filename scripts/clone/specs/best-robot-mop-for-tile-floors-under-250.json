@@ -10,7 +10,7 @@
   "introParagraphs": [
     "Moving a tile floor robot up a price tier changes the choice rather than raising the quality. At the lower cap the field is mostly flat damp pads with a tank. One step up, two different kinds of machine become available, and a buyer has to pick between them. One is a small mop-only robot that spins its pads and has no dock. The other is a full-size combo with a mapping sensor and a base that empties the dustbin for weeks.",
     "For tile that is a real fork. Grout sits below the floor plane, so only a pad that rotates and presses has a chance of dipping into it, and the docked combos do not offer that. What they offer is a mapped route, scheduled runs and a bin you forget about. A spinning mop offers the opposite: a better pad action and nothing else, so someone has to sweep the floor first and carry the robot around.",
-    "Neither choice reaches a mop lift figure at this cap, which matters for a tiled hall that meets a rug. This guide ranks the capped field by what each pick does about the pad, what its dock or lack of one costs in routine, and what it states about water. Pascals are recorded and not used to rank, because a vacuum figure does not describe a mop."
+    "Neither choice reaches a mop lift figure at this cap, which matters for a tiled hall that meets a rug. The order below follows the pad, then the routine a dock does or does not save, then what each pick says about water. Pascals are recorded and not used to rank, because a vacuum figure does not describe a mop."
   ],
   "expertTake": "Decide whether you value the pad or the routine. If grout and dried marks are the problem, the EVERYBOT's spinning mops are the only scrubbing action here, and you sweep first. If you want a tiled home cleaned on a schedule with no emptying, take a docked Roborock and accept a flat pad. No pick here publishes a mop lift, so keep rugs out of the route either way.",
   "products": [
@@ -55,7 +55,7 @@
           "value": "3.5 inches"
         }
       ],
-      "description": "The EVERYBOT is the pick for a household that cares about the mop and nothing else. Two spinning mop discs scrub with the pressure of the robot's own 3.2 pound weight and the friction of the rotation, which the brand describes as similar to hand wiping, and that is a mechanism a flat pad lacks. It has no wheels and moves on its spinning discs, a design that reads oddly until you watch it creep along a skirting board.\n\nA 210ml tank with an electronic pump gives 4 water levels from the remote, and the whole unit stands 3.5 inches tall and runs at 42dB. No rotation speed is stated, so I cannot tell you how hard it scrubs. It has no suction at all, which means grit and crumbs must be swept first or the discs will drag them across the tile.\n\nThis is not a robot for a household that wants a map, a schedule or an app, because it takes its instructions from a remote controller. It is also the wrong buy for a big floor, since a 210ml tank is the smallest at this tier and no runtime is printed. A tiled bathroom, hall or galley kitchen that you sweep daily is exactly what it is for.",
+      "description": "The EVERYBOT is the pick for a household that cares about the mop and nothing else. Two spinning mop discs scrub with the pressure of the robot's own 3.2 pound weight and the friction of the rotation, which the brand describes as similar to hand wiping, and that is a mechanism a flat pad lacks. It has no wheels and moves on its spinning discs, a design that reads oddly until you watch it creep along a skirting board.\n\nA 210ml tank with an electronic pump gives 4 water levels from the remote, and the whole unit stands 3.5 inches tall and runs at 42dB. No rotation speed is stated, which leaves its scrubbing force unmeasured. It has no suction at all, which means grit and crumbs must be swept first or the discs will drag them across the tile.\n\nThis is not a robot for a household that wants a map, a schedule or an app, because it takes its instructions from a remote controller. It is also the wrong buy for a big floor, since a 210ml tank is the smallest at this tier and no runtime is printed. A tiled bathroom, hall or galley kitchen that you sweep daily is exactly what it is for.",
       "bestFor": "A small tiled bathroom, hall or galley kitchen that is swept first and needs real scrubbing.",
       "pros": [
         "Dual spinning mop discs scrub with the robot's own 3.2 pound weight",
@@ -187,7 +187,7 @@
       ],
       "cons": [
         "No tank volume is stated, so the area per fill is unknown",
-        "Only 2.4GHz Wi-Fi is supported, so the router needs a setting change",
+        "Pairing works on 2.4GHz alone, so the router needs a setting change",
         "A flat pad with no stated rotation will skip the grout lines"
       ],
       "rank": 3,
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is an editorial judgement drawing on the team's reading of each robot and what its maker prints, and it is not a bench result. Pad action and stated water carry the most weight, then the dock and the mapping. The EVERYBOT tops the order for tile for that reason, and the Kilgone sits last on its unnamed navigation. The two Roborock docks tie in our reading, so the Q7 M5+ ranks above the other on its stated 3 water flows."
+      "description": "Read the score as a ranking of trade-offs, pad action against dock convenience, and not as a measured result. Pad action and stated water carry the most weight, then the dock and the mapping. The EVERYBOT tops the order for tile for that reason, and the Kilgone sits last on its unnamed navigation. The two Roborock docks tie in our reading, so the Q7 M5+ ranks above the other on its stated 3 water flows."
     }
   ],
   "howToChoose": [
@@ -615,7 +615,7 @@
     },
     {
       "q": "Why only five picks?",
-      "a": "Because the capped pool holds too few real robot mops that state anything useful. Several candidates were a hand-held wet and dry vacuum, a manual push sweeper and spare pads, which are not robots. The second Roborock is close to the Q7 M5+ and is ranked as a second option. Five real robots is more honest than a padded six. Higher tiers add lift heights and hot water bases."
+      "a": "Few real robot mops state anything useful at this cap. Because the capped pool holds too few real robot mops that state anything useful. Several candidates were a hand-held wet and dry vacuum, a manual push sweeper and spare pads, which are not robots. The second Roborock is close to the Q7 M5+ and is ranked as a second option. Five real robots is more honest than a padded six. Higher tiers add lift heights and hot water bases."
     }
   ],
   "relatedGuides": [

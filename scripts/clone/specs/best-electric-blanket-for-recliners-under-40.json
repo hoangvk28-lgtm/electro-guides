@@ -618,7 +618,7 @@
     },
     {
       "spec": "ETL and FCC",
-      "meaning": "BEARKISS names both: ETL tests the product and FCC governs radio emissions. ETL is a product listing and FCC a rule for radio emissions.",
+      "meaning": "BEARKISS names both: ETL tests the product and FCC governs radio emissions. ETL is a safety mark from a test lab and FCC a rule for radio emissions.",
       "watchFor": "FCC is not a health claim."
     },
     {

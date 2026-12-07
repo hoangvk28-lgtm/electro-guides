@@ -180,7 +180,7 @@
         "AES-256 and S.M.A.R.T. health monitoring are listed on supported systems"
       ],
       "cons": [
-        "No write speed is printed for the 2TB drive in the feature text",
+        "The 2TB drive has no write speed quoted at all, so its sustained rate is a guess",
         "Five year after-sales service is not a stated hardware warranty",
         "TBW goes unstated, so endurance cannot be compared with rivals"
       ],

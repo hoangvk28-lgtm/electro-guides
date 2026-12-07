@@ -10,7 +10,7 @@
   "introParagraphs": [
     "A cat is a small, quiet and fast subject, and a cheap camera rarely matches it. The animal spends its day on a shelf, under a bed or behind a curtain, and the camera's job is to find it, not to wait for it to wander into view. That makes coverage the first question for a cat, well ahead of resolution, and coverage is exactly what a tight budget rations.",
     "What a lower cap really forces is a choice between two ways of seeing the room. One is a camera that moves, with a motorised head that pans and tilts to follow the cat. The other is a fixed lens that sees one wide angle and relies on you to mount it well. Neither is wrong, and the mistake is buying a fixed lens and expecting it to follow.",
-    "Food is no help here, because a cat ignores a thrown treat, so a dispenser would be wasted money at this price. The useful extras are a memory card slot that replaces a cloud plan, dual band Wi-Fi in a busy building and an alert that fires on something much smaller than a dog. This guide ranks the capped field on those points."
+    "Food is no help here, because a cat ignores a thrown treat, so a dispenser would be wasted money at this price. The useful extras are a memory card slot that replaces a cloud plan, dual band Wi-Fi in a busy building and an alert that fires on something much smaller than a dog. Everything below is ordered by those points."
   ],
   "expertTake": "Pick the head first. A motorised pan and tilt finds a cat that has moved, and a fixed lens only helps if you mount it above the cat's eye line in the right corner. Then confirm a memory card slot, since cloud storage is the part a plan takes. Ignore any alert that is not described as pet or sound sensitive, and test it on the cat itself.",
   "products": [
@@ -65,7 +65,7 @@
       ],
       "cons": [
         "Motion alerts are generic, with no pet-sized threshold stated",
-        "Only 2.4GHz Wi-Fi is supported, so a congested band can stall it",
+        "Pairing works on 2.4GHz alone, so a congested band can stall it",
         "The microSD card is not in the box, so recording costs extra"
       ],
       "rank": 1,
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is a judgement and not a bench result, blending our reading of each camera with what its maker prints. It weights the head's reach first, then storage with no plan and Wi-Fi band. The Tapo leads on that arithmetic, and the Techage pack rises or falls with how many rooms your cat uses. The Cinnado's siren and the woomo's fixed lens cost them places that a better picture could not win back."
+      "description": "Think of the score as an argument about coverage rather than a measurement, with head reach counting first and storage second. It weights the head's reach first, then storage with no plan and Wi-Fi band. The Tapo leads on that arithmetic, and the Techage pack rises or falls with how many rooms your cat uses. The Cinnado's siren and the woomo's fixed lens cost them places that a better picture could not win back."
     }
   ],
   "howToChoose": [

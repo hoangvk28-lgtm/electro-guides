@@ -10,7 +10,7 @@
   "introParagraphs": [
     "A sticky kitchen floor is the hardest job for a robot mop, because the dirt is not loose. Dried juice, cooking oil and spilled syrup bond to the floor, and a pad has to soften them and then lift them off. Softening needs water in the right place. Lifting needs a pad that moves against the floor with some weight behind it, which a damp cloth pulled along behind a robot does not supply.",
     "Price caps decide which of those parts you get. At this tier there is no base that rinses the pad mid-run, which means every robot here carries its own dirt around on one cloth until the end of the cycle. A pad that is dirty on the first pass is dirtier on the tenth, and a sticky floor shows that as a film. So the useful question is how each pick manages a pad it cannot wash.",
-    "Suction does not enter into it. A vacuum figure describes a bin, and a kitchen floor is sticky because of what is stuck to it, not because of what is lying on it. This guide ranks the capped field on whether the pad rotates, whether the robot can target a spill with water, and what each does about a cloth it cannot rinse."
+    "Suction does not enter into it. A vacuum figure describes a bin, and a kitchen floor is sticky because of what is stuck to it, not because of what is lying on it. Rotation comes first below, then whether water can be aimed at a spill, then how each pick copes with a cloth it cannot rinse."
   ],
   "expertTake": "For dried stickiness, buy rotation and a pad you can swap. The EVERYBOT's spinning discs are the only scrubbing action here, and the Braava m6 sprays water ahead of its pad to soften a spill. Combos with a flat pad will wipe fresh spills and smear dried ones. Keep a spare cloth for every robot, because none of them rinses its pad mid-run. Treat the ROPVACNIC and the FALUSHAN as light-duty picks for a kitchen that is wiped, not scrubbed.",
   "products": [
@@ -238,7 +238,7 @@
           "value": "None"
         }
       ],
-      "description": "The ROPVACNIC is here for its water control, since a sticky floor needs more water than a dusty one and four stages gives you a way to ask for it. Setting the wettest stage softens a dried splash, while the dry stage keeps it from flooding a floor next to a cooker. The tank is described as large, but no volume is printed, so I cannot tell you how many square metres a fill covers.\n\nThe mopping is described as electronically controlled and no pad speed or pressure is stated, so it is a flat pad and not a scrubber. Suction is 5200Pa across three levels, and dual side brushes handle hair before the pad meets it. Alexa and Google Assistant voice control are supported, which suits a kitchen where your hands are full.\n\nIt will not shift dried stickiness. A household with a toddler and a daily juice routine would be better served by the EVERYBOT, and a buyer who wants a mapped route should buy the Roborock. The pad is also not rinsed during a run, so the wettest stage will carry dirt along as well as water.",
+      "description": "The ROPVACNIC is here for its water control, since a sticky floor needs more water than a dusty one and four stages gives you a way to ask for it. Setting the wettest stage softens a dried splash, while the dry stage keeps it from flooding a floor next to a cooker. The tank is described as large, but no volume is printed, which leaves the floor area per fill unknown.\n\nThe mopping is described as electronically controlled and no pad speed or pressure is stated, so it is a flat pad and not a scrubber. Suction is 5200Pa across three levels, and dual side brushes handle hair before the pad meets it. Alexa and Google Assistant voice control are supported, which suits a kitchen where your hands are full.\n\nIt will not shift dried stickiness. A household with a toddler and a daily juice routine would be better served by the EVERYBOT, and a buyer who wants a mapped route should buy the Roborock. The pad is also not rinsed during a run, so the wettest stage will carry dirt along as well as water.",
       "bestFor": "A kitchen where the stickiness is fresh and you want to step the water up or down by room.",
       "pros": [
         "Four water stages let you step the flow up for a sticky patch",
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "Scoring is editorial, built from the team's reading of each robot and what its maker prints, and it is not a lab result. Pad action carries the most weight, then water delivery and spot targeting, and pascals carry none. That is why the EVERYBOT leads and the ROPVACNIC sits fourth despite the biggest suction number. The FALUSHAN sits fifth for its lack of any app, map or stated pad force."
+      "description": "We scored on pad action and water delivery, judging each against what its brand prints, so the number is an opinion with reasons attached. Pad action carries the most weight, then water delivery and spot targeting, and pascals carry none. That is why the EVERYBOT leads and the ROPVACNIC sits fourth despite the biggest suction number. The FALUSHAN sits fifth for its lack of any app, map or stated pad force."
     }
   ],
   "howToChoose": [
@@ -615,7 +615,7 @@
     },
     {
       "q": "Why only five picks?",
-      "a": "Because the capped pool holds few robots that state anything about their mopping. The rest were spare pads, a cordless wet and dry vacuum and a manual mop, which are not robots. Five real robots, with the thin records said plainly, is more honest than a longer list. The thin records are a limit of the market at this cap."
+      "a": "Thin records limit this cap to five real robots. Because the capped pool holds few robots that state anything about their mopping. The rest were spare pads, a cordless wet and dry vacuum and a manual mop, which are not robots. Five real robots, with the thin records said plainly, is more honest than a longer list. The thin records are a limit of the market at this cap."
     }
   ],
   "relatedGuides": [

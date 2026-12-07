@@ -6,7 +6,7 @@
   "metaDescription": "Six NVMe SSDs for upgrading a laptop, ranked by power draw, cloning help, thermals in a chassis with no airflow and the Gen 3 slot trap many laptops hide.",
   "introParagraphs": [
     "A laptop is the hardest place to put an NVMe drive. There is no airflow over the M.2 slot, the chassis is often thin enough that only one side of the drive has room for chips, and the slot itself may be an older generation than the drive you are about to buy. The fastest model on a shelf is frequently not the best fit for a machine that is closed, warm and running on battery.",
-    "That changes what to read on a product listing. Sequential speed matters least, because a laptop rarely sustains it. Power draw, the cooling approach, a capacity that suits the single slot you have and a way to move your existing install across matter more. A drive that throttles itself under a long copy in a warm bag is not an upgrade, however large the number on the label.",
+    "That changes what to read before you order. Sequential speed matters least, because a laptop rarely sustains it. Power draw, the cooling approach, a capacity that suits the single slot you have and a way to move your existing install across matter more. A drive that throttles itself under a long copy in a warm bag is not an upgrade, however large the number on the label.",
     "Six drives for a laptop upgrade are ranked below by what each maker prints about power, heat, cloning help, warranty and slot generation, and it is blunt where a figure is missing. Scores in this guide put laptop fit ahead of raw speed, and they are opinion informed by printed figures and not test data."
   ],
   "expertTake": "For a laptop, I would buy for power and thermal behaviour before speed. A drive that states a lower draw, ships cloning software or a screwdriver and a warranty term is a better fit for a closed chassis than a faster one with a thin claim list. Check whether your slot is Gen 3 first, and do not pay for Gen 4 speed the slot cannot deliver. If the laptop has only a single sided slot, confirm the drive's build with the maker before you order.",
@@ -51,7 +51,7 @@
           "value": "Samsung Magician"
         }
       ],
-      "description": "The 990 EVO Plus is the drive I would reach for in a closed laptop, and the reason is in its controller, not its speed. Samsung describes a nickel-coated controller that uses less power for similar performance, and less power is less heat in a chassis where there is nowhere to send it. The 1TB model states 7,150 MB/s read and 6,300 MB/s write, which a laptop slot will rarely reach, so the efficiency is the actual purchase.\n\nIt uses HMB, which borrows a slice of the laptop's own memory for its address map instead of carrying DRAM, and Intelligent TurboWrite 2.0 for its write cache. Those are two different resources, one for random access and one for bursts, and no post-cache write figure is printed for either. The drive supports PCIe 4.0 x4 and PCIe 5.0 x2, so it fits a modern laptop slot at full speed and still works in an older Gen 3 slot at a lower one.\n\nAnyone wanting a TBW figure gets none in the feature text, and it is a worse choice still for a laptop that will not take a double sided drive, because the text does not say how the 1TB model is built. The Magician software handles firmware updates and health monitoring, which matters more on a sealed laptop than on a desktop you open every month. For a thin machine that runs warm, it is the safest pick here.",
+      "description": "The 990 EVO Plus is the drive I would reach for in a closed laptop, and the reason is in its controller, not its speed. Samsung describes a nickel-coated controller that uses less power for similar performance, and less power is less heat in a chassis where there is nowhere to send it. The 1TB model states 7,150 MB/s read and 6,300 MB/s write, which a laptop slot will rarely reach, so the efficiency is the actual purchase.\n\nIt uses HMB, which borrows a slice of the laptop's own memory for its address map instead of carrying DRAM, and Intelligent TurboWrite 2.0 for its write cache. Those are two different resources, one for random access and one for bursts, and no post-cache write figure is printed for either. The drive supports PCIe 4.0 x4 and PCIe 5.0 x2, so it fits a modern laptop slot at full speed and still works in an older Gen 3 slot at a lower one.\n\nSamsung publishes no TBW figure for this model, so anyone wanting one has to look elsewhere, and it is a worse choice still for a laptop that will not take a double sided drive, because how the 1TB model is built goes unstated. The Magician software handles firmware updates and health monitoring, which matters more on a sealed laptop than on a desktop you open every month. For a thin machine that runs warm, it is the safest pick here.",
       "bestFor": "A thin laptop that runs warm and needs low power more than speed.",
       "pros": [
         "Nickel-coated controller is stated to use less power at similar speed",
@@ -387,7 +387,7 @@
     },
     {
       "criterion": "Warranty versus support window",
-      "explanation": "A drive warranty is a promise about hardware faults, and a software support window is a different promise about firmware and tools. Kingston states five years on the NV3, the Fikwot states five years on registration, and the Samsung and SANDISK state a warranty term nowhere in their feature text. None of the six prints how long its Magician or Dashboard tool will be updated. A laptop is hard to open again, so a drive that fails in year four means a repeat of the whole job. Prefer the stated five years of the NV3 when you plan to keep the machine."
+      "explanation": "A drive warranty is a promise about hardware faults, and a software support window is a different promise about firmware and tools. Kingston states five years on the NV3, the Fikwot states five years on registration, and the Samsung and SANDISK leave the warranty term out altogether. None of the six prints how long its Magician or Dashboard tool will be updated. A laptop is hard to open again, so a drive that fails in year four means a repeat of the whole job. Prefer the stated five years of the NV3 when you plan to keep the machine."
     },
     {
       "criterion": "Heatsink versions to avoid",
@@ -405,7 +405,7 @@
     },
     {
       "title": "Migration and warranty",
-      "description": "We checked for cloning help, software and warranty terms. The Kingston's Acronis clone tool and five year warranty were the strongest. The SANDISK SSD Plus and the SN850X state no term in their feature text, and that gap was scored against them."
+      "description": "We checked for cloning help, software and warranty terms. The Kingston's Acronis clone tool and five year warranty were the strongest. The SANDISK SSD Plus and the SN850X name no term at all, and that gap was scored against them."
     },
     {
       "title": "Slot generation",

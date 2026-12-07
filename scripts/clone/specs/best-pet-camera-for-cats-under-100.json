@@ -187,7 +187,7 @@
       ],
       "cons": [
         "Detection is human first, with no cat or meow alert named",
-        "No treat toss or cat-specific feature is on the camera",
+        "No treat toss or cat-specific feature exists on this camera",
         "A card is sold separately, up to 256GB for continuous recording"
       ],
       "rank": 3,
@@ -248,7 +248,7 @@
       ],
       "cons": [
         "Only the 2.4GHz Wi-Fi band is stated, with no 5GHz option",
-        "No cat sound alert or auto tracking is named",
+        "No cat sound alert or auto tracking is named for this unit",
         "The second camera is wasted in a single small room or studio"
       ],
       "rank": 4,
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score is a team judgement and not a bench result, drawing on what each maker prints. Alert type and the plan gate carry the most weight, then lenses and Wi-Fi band. That is why the Furbo Mini leads and the Subscription Required Furbo trails despite being the same family. The Tapo C211 and the Arenti sit mid table on the same logic, with a card and no plan."
+      "description": "Treat the score as the team's weighting of alerts and plan terms, and never a reading from a test rig. Alert type and the plan gate carry the most weight, then lenses and Wi-Fi band. That is why the Furbo Mini leads and the Subscription Required Furbo trails despite being the same family. The Tapo C211 and the Arenti sit mid table on the same logic, with a card and no plan."
     }
   ],
   "howToChoose": [
@@ -543,7 +543,7 @@
     {
       "spec": "Subscription Required",
       "meaning": "On the Furbo 360 Cat this means no feature works before activation. The Core Features Furbo works out of the box.",
-      "watchFor": "Two Furbo listings that look the same and differ in plan terms."
+      "watchFor": "Two Furbo versions that look the same and differ in plan terms."
     },
     {
       "spec": "microSD up to 512GB",

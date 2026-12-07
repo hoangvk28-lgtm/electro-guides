@@ -40,7 +40,7 @@
     },
     {
       "criterion": "Wattage on a shared circuit",
-      "explanation": "Every full-size oven here draws a lot. The Nuwave Bravo, the Nuwave Bravo XL Pro, the Breville BOV650XL and the Cuisinart TOB-40 all print 1,800 watts, which is a whole 15 amp circuit, while the Panasonic and Ninja Flip print no wattage in their feature text. A kettle or a microwave on the same circuit will trip the breaker, so check which sockets share a run before you plug in."
+      "explanation": "Every full-size oven here draws a lot. The Nuwave Bravo, the Nuwave Bravo XL Pro, the Breville BOV650XL and the Cuisinart TOB-40 all print 1,800 watts, which is a whole 15 amp circuit, while the Panasonic and Ninja Flip never state a wattage. A kettle or a microwave on the same circuit will trip the breaker, so check which sockets share a run before you plug in."
     },
     {
       "criterion": "What the cap buys you",
@@ -442,7 +442,7 @@
           "value": "About 21.3 pounds"
         }
       ],
-      "description": "The Ninja Flip prints six infrared heating elements and an 85F to 450F range, and its signature trick is flipping up against the backsplash to take 50 percent less space when stored. Ninja says it bakes a 12 inch pizza, toasts up to six slices and air fries up to four pounds, all stated loads. Eight functions include air fry, roast, broil, bake, pizza, toast, bagel and dehydrate.\n\nInfrared elements heat the food surface directly, which shortens preheat and browns quickly. The oven ships an air fry basket, sheet pan, wire rack and crumb tray. It weighs about 21.3 pounds, the heaviest here.\n\nIt prints no interior dimension and no wattage in its feature text. For a kitchen that has no counter to spare and wants a big oven that disappears, it is the clever answer. Think of it as the right oven for a household that cooks big and stores small, provided the wall behind it is clear and the hands that flip it are strong. It prints no interior dimension, so the 12 inch figure is a stated load only.",
+      "description": "The Ninja Flip prints six infrared heating elements and an 85F to 450F range, and its signature trick is flipping up against the backsplash to take 50 percent less space when stored. Ninja says it bakes a 12 inch pizza, toasts up to six slices and air fries up to four pounds, all stated loads. Eight functions include air fry, roast, broil, bake, pizza, toast, bagel and dehydrate.\n\nInfrared elements heat the food surface directly, which shortens preheat and browns quickly. The oven ships an air fry basket, sheet pan, wire rack and crumb tray. It weighs about 21.3 pounds, the heaviest here.\n\nIt publishes neither an interior dimension nor a wattage. For a kitchen that has no counter to spare and wants a big oven that disappears, it is the clever answer. Think of it as the right oven for a household that cooks big and stores small, provided the wall behind it is clear and the hands that flip it are strong. It prints no interior dimension, so the 12 inch figure is a stated load only.",
       "bestFor": "A kitchen that wants infrared heat and a big oven that folds against the wall.",
       "pros": [
         "Six infrared elements heat the surface directly across 85F to 450F",

@@ -10,7 +10,7 @@
   "introParagraphs": [
     "A pet camera that also dispenses treats is a narrow product class, and a price cap narrows it further. Most of the cameras people picture when they search for this are sold at a higher tier, and a cheaper camera with no dispenser cannot do the job however good its picture is. That is why a capped lineup in this class is short, and why we would rather rank five real dispensers than pad the list to six.",
     "What the cap actually takes from you is not the camera. It is the choice between a toss that works the moment you plug it in and a toss that waits behind an account decision. Several dispensers at this level hide the real cost of ownership in the app rather than on the box, so the sensible question is what each one needs before it will throw a single treat.",
-    "Everything else in the class is secondary to that and to treat size. A dispenser that jams on the treats your pet likes is a camera with a lid, and a toss that lands under the sofa is a reward the dog never finds. This guide ranks the capped field on those two things first and treats picture quality and app polish as the tiebreakers they usually are."
+    "Everything else in the class is secondary to that and to treat size. A dispenser that jams on the treats your pet likes is a camera with a lid, and a toss that lands under the sofa is a reward the dog never finds. Picture quality and app polish decide only the ties, once those two questions are settled."
   ],
   "expertTake": "Decide in this order. First, whether you will accept a camera that stays dead until a paid plan is activated, because one pick here does exactly that. Second, whether your treats fit the printed size window. Third, whether your Wi-Fi is dual band. Ignore resolution tiers: a 3K sensor on a dispenser that jams is still a jammed dispenser, and the toss is what you are paying for.",
   "products": [
@@ -373,7 +373,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score here is an editorial judgement and not a bench result, built from the team's reading of each camera and what each maker prints. It leans first on what the toss needs from an account, then on treat size and Wi-Fi band. The Cypcat leads on that arithmetic, and the Furbo's activation requirement is what keeps a polished app out of first place. The older SKYMEE takes a lower slot for its 2.4GHz limit and unstated distance, and the Petcube's alerts behind a plan hold it below the Cypcat."
+      "description": "Scoring is subjective, and the toss plan terms plus treat size move a pick up the order more than any camera spec. It leans first on what the toss needs from an account, then on treat size and Wi-Fi band. The Cypcat leads on that arithmetic, and the Furbo's activation requirement is what keeps a polished app out of first place. The older SKYMEE takes a lower slot for its 2.4GHz limit and unstated distance, and the Petcube's alerts behind a plan hold it below the Cypcat."
     }
   ],
   "howToChoose": [
@@ -615,7 +615,7 @@
     },
     {
       "q": "Why does this list only have five cameras?",
-      "a": "Because the cap and the class together leave a thin field. The cameras that dispense treats tend to sit above this price, and a pan-tilt camera with no dispenser cannot do the job in the slug. Five real dispensers that meet the class is a more honest list than six where one cannot toss a treat. If more qualify later, the list will grow."
+      "a": "The cap and the class together leave a thin field. Because the cap and the class together leave a thin field. The cameras that dispense treats tend to sit above this price, and a pan-tilt camera with no dispenser cannot do the job in the slug. Five real dispensers that meet the class is a more honest list than six where one cannot toss a treat. If more qualify later, the list will grow."
     }
   ],
   "relatedGuides": [
