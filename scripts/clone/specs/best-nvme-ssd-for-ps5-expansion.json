@@ -47,7 +47,7 @@
           "value": "55% better than the 980 PRO"
         }
       ],
-      "description": "The 990 PRO with heatsink is the drive I would start from on a PS5, because it solves the one hard requirement, cooling, and does it with an ultra-slim integrated heatsink designed for the console. Sony requires a heatsink or equivalent and a slim one helps with the height limit inside the bay. The 2TB model states 7,450 MB/s read and 6,900 MB/s write, far above the 5,500 MB/s read Sony recommends.\n\nSamsung states more than 55 percent better random performance than the 980 PRO, which is a comparison with its own older drive and not an absolute figure. The listing says the drive is compatible with PS5, and that is Samsung's statement. Sony has not approved this drive and says it cannot guarantee any specific one, so the honest reading is that it meets the published requirements on paper and you confirm it works when you install it.\n\nNo TBW figure, no NAND type and no warranty term appear in the feature text, which is a gap for a drive at the top of the range. It is the wrong buy for a buyer on a tight budget, because it is the most established drive here and sells accordingly, and an unneeded one for someone who only plays a handful of installs. For a console that will hold a 2TB library for years, it is the safe choice.",
+      "description": "The 990 PRO with heatsink is the drive I would start from on a PS5, because it solves the one hard requirement, cooling, and does it with an ultra-slim integrated heatsink designed for the console. Sony requires a heatsink or equivalent and a slim one helps with the height limit inside the bay. The 2TB model states 7,450 MB/s read and 6,900 MB/s write, far above the 5,500 MB/s read Sony recommends.\n\nSamsung states more than 55 percent better random performance than the 980 PRO, which is a comparison with its own older drive and not an absolute figure. Samsung says the drive is compatible with PS5, and that is its own statement. Sony has not approved this drive and says it cannot guarantee any specific one, so the honest reading is that it meets the published requirements on paper and you confirm it works when you install it.\n\nNo TBW figure, no NAND type and no warranty term appear in the feature text, which is a gap for a drive at the top of the range. It is the wrong buy for a buyer on a tight budget, because it is the most established drive here and sells accordingly, and an unneeded one for someone who only plays a handful of installs. For a console that will hold a 2TB library for years, it is the safe choice.",
       "bestFor": "A PS5 owner who wants a heatsink-fitted drive from a major brand.",
       "pros": [
         "Ultra-slim integrated heatsink meets Sony's cooling requirement",
@@ -172,8 +172,8 @@
       "pros": [
         "Heatsink version is sold for PS5, meeting Sony's cooling requirement",
         "Built on Micron G8 NAND, a named flash type, not a generic claim",
-        "7,100 MB/s read and 6,000 MB/s write are stated at 1TB",
-        "Falls back to Gen 3 slots, so a PC can reuse it later"
+        "7,100 MB/s read and 6,000 MB/s write are both stated at 1TB",
+        "Falls back to Gen 3 slots, so a desktop PC can reuse it later"
       ],
       "cons": [
         "No TBW figure or warranty term appears in the feature text",
@@ -232,7 +232,7 @@
       "pros": [
         "Names 3D TLC NAND and a Maxio MAP1602 controller up front",
         "7,450 MB/s read and 6,500 MB/s write at 2TB clear Sony's guide",
-        "Supplied 1mm graphene heat sink keeps the height low",
+        "Supplied 1mm graphene heat sink keeps the total height low",
         "Kit includes screws, a screwdriver and an install manual"
       ],
       "cons": [
@@ -287,18 +287,18 @@
           "value": "5-year service"
         }
       ],
-      "description": "The S880R is the fanxiang that comes with an aluminum heatsink fitted, and it states 7,300 MB/s read, 5,200 MB/s write and 3D TLC NAND at 1TB. A fitted aluminum block meets the cooling requirement in the plain way Sony describes, and TLC sets a better post-cache floor than QLC would. It sits fifth because the write figure is lower than the Samsung, the Lexar and the Crucial.\n\nThe feature text says the drive is officially tested for PS5 storage expansion, and I would disregard it. Sony tests no drive on the public record and says it cannot guarantee any specific one, so this is the maker's own test and not an approval. Treat it as a compatibility claim to confirm at install. The five year term is described as service and lifetime technical support, which is a support promise rather than a stated hardware warranty.\n\nNo TBW figure, no cache or DRAM detail and no heatsink height are printed, so bay clearance is something to check before fitting the cover. It is the wrong drive for a buyer who wants a hard warranty term, and one I would not pick over the Lexar NM790 for cache detail. Its case is a fitted heatsink and TLC at a modest tier, and in a console where reads dominate, that is a perfectly sound shape.",
+      "description": "The S880R is the fanxiang that comes with an aluminum heatsink fitted, and it states 7,300 MB/s read, 5,200 MB/s write and 3D TLC NAND at 1TB. A fitted aluminum block meets the cooling requirement in the plain way Sony describes, and TLC sets a better post-cache floor than QLC would. It sits fifth because the write figure is lower than the Samsung, the Lexar and the Crucial.\n\nThe feature text says the drive is officially tested for PS5 storage expansion, and I would disregard it. Sony does not certify any drive and says it cannot guarantee any specific one, so this is the maker's own test and not an approval. Treat it as a compatibility claim to confirm at install. The five year term is described as service and lifetime technical support, which is a support promise rather than a stated hardware warranty.\n\nNo TBW figure, no cache or DRAM detail and no heatsink height are printed, so bay clearance is something to check before fitting the cover. It is the wrong drive for a buyer who wants a hard warranty term, and one I would not pick over the Lexar NM790 for cache detail. Its case is a fitted heatsink and TLC at a modest tier, and in a console where reads dominate, that is a perfectly sound shape.",
       "bestFor": "A 1TB PS5 buyer who wants a fitted aluminum heatsink and TLC NAND.",
       "pros": [
         "Built-in aluminum heatsink is fitted, so cooling is done on arrival",
-        "Names 3D TLC NAND, a better write floor than QLC",
+        "Names 3D TLC NAND, which gives a better write floor than QLC",
         "7,300 MB/s read clears Sony's 5,500 MB/s recommendation easily",
         "Five year service and lifetime technical support are stated"
       ],
       "cons": [
         "5,200 MB/s write trails the Samsung, Lexar and Crucial picks",
         "Claims PS5 is officially tested, which Sony does not confirm",
-        "No TBW, cache detail or heatsink height is printed"
+        "No TBW figure, cache detail or heatsink height is printed"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0DPG1DM38?tag=electroguides-amz-20",
@@ -371,15 +371,15 @@
   "buyingCriteria": [
     {
       "criterion": "Sony's published requirements",
-      "explanation": "Sony requires a PCIe Gen4 x4 M.2 NVMe drive between 250GB and 4TB, up to 2280 long, and recommends a sequential read of 5,500 MB/s or faster. A heatsink or equivalent cooling structure is required, and the total height with the cooling is the real limit inside the bay. Every drive in this guide clears the read recommendation, from the Crucial P310 at 7,100 MB/s to the Samsung 990 PRO at 7,450. Sony also says it cannot guarantee that any specific drive works, so a maker's compatibility line is the maker's claim. Check the read figure first, then the cooling, then the height."
+      "explanation": "Sony requires a PCIe Gen4 x4 M.2 NVMe drive between 250GB and 4TB, up to 2280 long, and recommends a sequential read of 5,500 MB/s or faster. A heatsink or equivalent cooling structure is required, and the total height with the cooling is the real limit inside the bay. Every drive in this guide clears the read recommendation, from the Crucial P310 at 7,100 MB/s to the Samsung 990 PRO at 7,450. Sony also says it cannot guarantee that any specific drive works, so a maker's compatibility line is the maker's claim. Check the read figure first, then the cooling, then the height. The Crucial P310 at 7,100 MB/s is the lowest read here and it still clears the bar by 1,600 MB/s."
     },
     {
       "criterion": "Heatsink fitted or heatsink supplied",
-      "explanation": "Cooling is the one requirement that most separates these drives. The Samsung 990 PRO, the Lexar NM790 and the fanxiang S880R arrive with a heatsink fitted, while the MOVE SPEED HB7450 supplies a 1mm graphene heat sink you install yourself and the Fikwot FN955 uses a graphite pad. A bare drive with no cooling does not meet Sony's requirement, and the Crucial P310 must be bought in its heatsink version. A fitted heatsink removes a step you can get wrong, so I rank it above a supplied one. A metal block also outperforms a pad."
+      "explanation": "Cooling is the one requirement that most separates these drives. The Samsung 990 PRO, the Lexar NM790 and the fanxiang S880R arrive with a heatsink fitted, while the MOVE SPEED HB7450 supplies a 1mm graphene heat sink you install yourself and the Fikwot FN955 uses a graphite pad. A bare drive with no cooling does not meet Sony's requirement, and the Crucial P310 must be bought in its heatsink version. A fitted heatsink removes a step you can get wrong, so I rank it above a supplied one. A metal block also outperforms a pad, which is why the Fikwot FN955 ranks last. The MOVE SPEED sits in between, because its 1mm graphene piece is in the box but waiting for you."
     },
     {
       "criterion": "Bay height with the heatsink",
-      "explanation": "The total height including the heatsink is what decides whether the console cover closes. Samsung calls its heatsink ultra-slim, MOVE SPEED states 1mm, and Lexar and fanxiang print no height. A drive that prints no height leaves you measuring or guessing. The Fikwot FN955's graphite pad adds almost nothing and the thicker aluminum block on the fanxiang S880R adds the most of the six. If the cover will not close, the drive is not usable however fast it is, so confirm the height before ordering."
+      "explanation": "The total height including the heatsink is what decides whether the console cover closes. Samsung calls its heatsink ultra-slim, MOVE SPEED states 1mm, and Lexar and fanxiang print no height. A drive that prints no height leaves you measuring or guessing. The Fikwot FN955's graphite pad adds almost nothing and the thicker aluminum block on the fanxiang S880R adds the most of the six. If the cover will not close, the drive is not usable however fast it is, so confirm the height before ordering. A thick aluminum block like the fanxiang S880R's is not automatically safer than a thin one if the cover will not seat."
     },
     {
       "criterion": "Read speed against the recommendation",
@@ -387,19 +387,19 @@
     },
     {
       "criterion": "NAND type and write behaviour",
-      "explanation": "A console copies large installs, and a drive writes into its SLC cache before falling to its native rate. The MOVE SPEED, the fanxiang S880R and the Fikwot FN955 name TLC, the Lexar names HMB 3.0 and dynamic SLC, and the Samsung and Crucial name neither. No pick prints a post-cache write figure. HMB and the SLC cache are different resources, one for the address map and one for bursts. Judge on the NAND type and the warranty when a figure is missing."
+      "explanation": "A console copies large installs, and a drive writes into its SLC cache before falling to its native rate. The MOVE SPEED, the fanxiang S880R and the Fikwot FN955 name TLC, the Lexar names HMB 3.0 and dynamic SLC, and the Samsung and Crucial name neither. No pick prints a post-cache write figure. HMB and the SLC cache are different resources, one for the address map and one for bursts. Judge on the NAND type and the warranty when a figure is missing. A TLC drive such as the MOVE SPEED HB7450 at 6,500 MB/s write has a better floor than an unnamed NAND at the same burst."
     },
     {
       "criterion": "Warranty and what support means",
-      "explanation": "The Lexar NM790 states a five year limited warranty, the fanxiang S880R and the Fikwot FN955 state five years of service and support, and the Samsung, Crucial and MOVE SPEED print no term. A hardware warranty covers faults, service and support is a different promise, and a 30 day return window, as MOVE SPEED prints, is a return policy and not a warranty. Do not read one for the other. Only the Lexar states a limited warranty by that name."
+      "explanation": "The Lexar NM790 states a five year limited warranty, the fanxiang S880R and the Fikwot FN955 state five years of service and support, and the Samsung, Crucial and MOVE SPEED print no term. A hardware warranty covers faults, service and support is a different promise, and a 30 day return window, as MOVE SPEED prints, is a return policy and not a warranty. Do not read one for the other. Only the Lexar states a limited warranty by that name, and I would weigh that over the longer sounding five years of support on the Fikwot."
     },
     {
       "criterion": "Capacity against Sony's window",
-      "explanation": "Sony accepts 250GB to 4TB, and every pick here sits inside that. The Samsung 990 PRO and the MOVE SPEED are 2TB, the Lexar, Crucial, fanxiang S880R and Fikwot are 1TB. Capacity changes speed, since the Samsung's write of 6,900 MB/s belongs to its capacity range and a smaller sibling may differ. Pick the size you need, since the console cannot add a second drive, and read the figure printed for that size. A 1TB library fills faster than most buyers expect."
+      "explanation": "Sony accepts 250GB to 4TB, and every pick here sits inside that. The Samsung 990 PRO and the MOVE SPEED are 2TB, the Lexar, Crucial, fanxiang S880R and Fikwot are 1TB. Capacity changes speed, since the Samsung's write of 6,900 MB/s belongs to its capacity range and a smaller sibling may differ. Pick the size you need, since the console cannot add a second drive, and read the figure printed for that size. A 1TB library fills faster than most buyers expect, and the Samsung at 2TB spares you from deleting installs."
     },
     {
       "criterion": "What a PS5 label really covers",
-      "explanation": "A drive that says PS5 on the box means the maker believes it meets Sony's requirements, not that Sony has approved it. The fanxiang S880R says officially tested, and Sony publishes no approval list and says it cannot guarantee any specific drive. Read the claim as an assertion about speed and fit. The same model without a heatsink, such as the bare Crucial P310 or the fanxiang S880E with a sticker, may not meet the cooling requirement at all."
+      "explanation": "A drive that says PS5 on the box means the maker believes it meets Sony's requirements, not that Sony has approved it. The fanxiang S880R says officially tested, and Sony does not certify any drive and says it cannot guarantee any specific one. Read the claim as an assertion about speed and fit. The same model without a heatsink, such as the bare Crucial P310 or the fanxiang S880E with a sticker, may not meet the cooling requirement at all. Always confirm the exact variant on the order page."
     }
   ],
   "howWeEvaluated": [
@@ -601,7 +601,7 @@
     {
       "spec": "Officially tested",
       "meaning": "A phrase on the fanxiang S880R's text about PS5.",
-      "watchFor": "Sony publishes no approval list, so this is the maker's own test and not a Sony result."
+      "watchFor": "Sony does not certify drives, so this is the maker's own test and not a Sony result."
     }
   ],
   "maintenance": [
@@ -642,7 +642,7 @@
     },
     {
       "q": "Is any of these drives approved by Sony?",
-      "a": "No. Sony publishes requirements and not an approved list, and it says it cannot guarantee any specific drive works. Every PS5 compatibility line in this guide is the maker's statement. The fanxiang S880R says officially tested, and I read that as its own testing. Confirm the drive works at install and keep the receipt."
+      "a": "No. Sony publishes requirements and does not certify drives, and it says it cannot guarantee any specific drive works. Every PS5 compatibility line in this guide is the maker's statement. The fanxiang S880R says officially tested, and I read that as its own testing. Confirm the drive works at install and keep the receipt."
     },
     {
       "q": "Does a faster drive load games faster?",
@@ -658,7 +658,7 @@
     },
     {
       "q": "Will the SSD void my PS5 warranty?",
-      "a": "Sony's published requirements describe expansion as supported, but this guide has no warranty term from Sony to quote, so check Sony's own support page. The drive's warranty is separate and covers its own hardware. The Lexar states five years limited, the Samsung prints no term. Keep the packaging until you are sure the drive works."
+      "a": "No Sony warranty term is quoted here, so read Sony's own support pages for how an expansion drive affects the console warranty. The drive's warranty is separate and covers its own hardware. The Lexar states five years limited, the Samsung prints no term. Keep the packaging until you are sure the drive works."
     }
   ],
   "relatedGuides": [

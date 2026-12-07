@@ -275,3 +275,54 @@ because the pattern repeats every wave:
 
 **A flag is a question, not a verdict.** Read the record before you delete a
 sentence, because a false positive turns a true statement into a gap.
+
+---
+
+# Added by writer R, which finished the cooling pad cluster
+
+## The naive-to-gate word ratio, finally measured
+
+Writer R is the fifth writer to undershoot the floor and the first to give the
+conversion: **a gate word count is about 0.72 of a naive count, so draft at
+about 6,000 naive words, not 5,000.** Its first drafts ran 3,046 to 4,587 gate
+words and 10 of 11 were under the floor. On top of the per-section additions
+earlier writers found, it recommends drafting `buyingCriteria` at 6 or more
+sentences, FAQ answers at 4 or more, and a 6th `howToChoose` subsection.
+
+## Every extension pass invites a new frame, and position is the tell
+
+Writer R's structure of 3 paragraphs of 3 sentences, with the excluded-user
+sentence last, put ONE opener at the head of the third paragraph in all 11
+guides, and `opening-repeat` failed at 11 against a limit of 6. **Vary where
+that sentence sits in the paragraph as well as how it reads.** Three paragraphs
+of three sentences is still the right shape; the excluded-user sentence does not
+have to be the ninth one every time.
+
+## Never append one helper sentence to several guides
+
+Writer R appended the same short upkeep sentence to several guides while
+closing the word gap and `cross-dupe` caught it. An extension sentence is
+written once, for that guide, naming that guide's pick and figure. Padding is
+what turns a word-count fix into a dupe.
+
+## The price-cap cross-reference trap
+
+**A guide slugged `-under-30` may not name `$20`, and the reverse.** Writer R
+tripped this twice by comparing a guide to its cheaper sibling by number. Say
+"the cheaper tier". The only money figure allowed on a page is the cap in its
+own slug.
+
+## Grep for "listing" before the first finish.mjs
+
+The banned-phrase gate matches "the listing" inside a loose sentence such as
+"on the listing", not only in the set phrases. Grep your draft for the word
+`listing` and for `spec sheet` before you run `finish.mjs`, not after.
+
+## Both provenance gates now read a European comma decimal
+
+Writer R was flagged on a 17.3 inch figure and pushed back with the record
+cited, and it was right: the KLIM Wind record prints "17,3 18 and 19 inches".
+Both gates have been taught the comma decimal, so the flag is gone. **If a
+provenance gate flags a figure you copied off a record, say so with the record
+quoted rather than deleting it.** That is the ninth gate bug of the same shape
+and every one was the gate, not the writer.
