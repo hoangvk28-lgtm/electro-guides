@@ -112,7 +112,7 @@
           "value": "0.9 lb"
         }
       ],
-      "description": "The HD5 is the closest thing this lineup has to a studio default, because PreSonus prints a 32 ohm load and a 15 Hz to 25 kHz range and builds a closed back cup around 50 mm neodymium drivers. A 32 ohm pair runs from a laptop, a phone or an interface without a headphone amp, which is the safe answer when you do not know your source. The 10 foot cable and the included 1/4 inch adapter mean it reaches an interface across a desk the day it arrives.\n\nPreSonus calls the range the entire frequency range, which is a reach claim and not a flatness one, since no tolerance window is printed beside it. No sensitivity is printed either, so unlike the StreamEye you know the load and not the loudness. At about 0.9 pounds it is heavier than the OneOdio at 0.77, and a long session on a thin headband is where that shows.\n\nThe 1/4 inch adapter is a separate piece, so the plug can walk out of a jack while the cable stays seated, and the 10 foot lead is not stated as detachable. If the lead is what worries you, the FIFINE unplugs it, and if you want sensitivity printed beside the load, only the StreamEye does. For a closed back with a printed load and a lead long enough for a desk, it is the plain choice I would buy.",
+      "description": "The HD5 is the closest thing this lineup has to a studio default, because PreSonus prints a 32 ohm load and a 15 Hz to 25 kHz range and builds a closed back cup around 50 mm neodymium drivers. A 32 ohm pair runs from a laptop, a phone or an interface without a headphone amp, which is the safe answer when you do not know your source. The 10 foot cable and the included 1/4 inch adapter mean it reaches an interface across a desk the day it arrives.\n\nPreSonus calls the range the entire frequency range, which is a reach claim and not a flatness one, since no tolerance window is printed beside it. No sensitivity is printed either, so unlike the StreamEye you know the load and not the loudness. At about 0.9 pounds it outweighs the OneOdio at 0.77, and a long session on a thin headband is where that shows.\n\nThe 1/4 inch adapter is a separate piece, so the plug can walk out of a jack while the cable stays seated, and the 10 foot lead is not stated as detachable. If the lead is what worries you, the FIFINE unplugs it, and if you want sensitivity printed beside the load, only the StreamEye does. For a closed back with a printed load and a lead long enough for a desk, it is the plain choice I would buy.",
       "bestFor": "A home mixer who wants a 32 ohm closed back pair with a 10 foot cable and a 1/4 inch adapter.",
       "pros": [
         "32 ohm load runs from any laptop, phone or interface headphone output",
@@ -178,7 +178,7 @@
         "Closed back cups and 50 mm drivers cover tracking and rough balance"
       ],
       "cons": [
-        "No impedance or sensitivity is printed, so the load is unknown",
+        "Impedance and sensitivity both go unprinted, leaving the load unknown",
         "Cup connector type is not stated, so spares are a guess",
         "20 Hz to 20 kHz range has no tolerance window printed with it"
       ],
@@ -283,7 +283,7 @@
           "value": "260 g (9.1 oz)"
         }
       ],
-      "description": "The AOC is the pair for a producer who plays a mix to someone else in the room, because a built-in share port lets a second pair plug into the first. Daisy chaining works from the 3.5 mm jack with the 6.35 mm output bridging to a friend, and both cables ship. At 260 grams with protein leather and memory foam it is light and warm.\n\nThe tuning is described as punchy bass, natural mids and clear highs, which tells you it leans toward the low end, as most DJ-style pairs do. No frequency range, impedance or sensitivity is printed, so the load is an unknown. Swivel cups allow single-sided monitoring, which suits tracking and does little for a mix.\n\nThe share port is the convenience and the liability, since it adds a connector you cannot repair and no load is printed to check it against. Working alone, the PreSonus HD5 is the more sensible buy, and for numbers on the box the StreamEye is. Two people in a small room with one budget is where it makes sense.",
+      "description": "The AOC is the pair for a producer who plays a mix to someone else in the room, because a built-in share port lets a second pair connect to the first. Daisy chaining works from the 3.5 mm jack with the 6.35 mm output bridging to a friend, and both cables ship. At 260 grams with protein leather and memory foam it is light and warm.\n\nThe tuning is described as punchy bass, natural mids and clear highs, which tells you it leans toward the low end, as most DJ-style pairs do. Frequency range, impedance and sensitivity all go unprinted, which leaves the load an unknown. Swivel cups allow single-sided monitoring, which suits tracking and does little for a mix.\n\nThe share port is the convenience and the liability, since it adds a connector you cannot repair and no load is printed to check it against. Working alone, the PreSonus HD5 is the more sensible buy, and for numbers on the box the StreamEye is. Two people in a small room with one budget is where it makes sense.",
       "bestFor": "A producer who plays mixes to a bandmate and wants a share port.",
       "pros": [
         "Share port lets a second pair listen without a splitter",
@@ -656,7 +656,7 @@
     },
     {
       "q": "Is a one year warranty meaningful?",
-      "a": "A little. The StreamEye states one year, which is more than most pairs here say. A warranty covers manufacturing faults and not a snapped cable, so it does not replace a detachable lead. Treat it as a tie-breaker between two otherwise equal pairs, such as the StreamEye and the PreSonus HD5. If a lead snaps in month fourteen, no warranty will help, so the detachable pair is the safer buy."
+      "a": "A little. The StreamEye states one year, which is more than most pairs here say. Manufacturing faults are what a warranty covers, not a snapped cable, so it does not replace a detachable lead. Treat it as a tie-breaker between two otherwise equal pairs, such as the StreamEye and the PreSonus HD5. If a lead snaps in month fourteen, no warranty will help, so the detachable pair is the safer buy."
     }
   ],
   "relatedGuides": [

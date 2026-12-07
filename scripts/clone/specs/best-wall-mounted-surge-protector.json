@@ -133,7 +133,7 @@
       ],
       "cons": [
         "No USB ports, so phones still need their own wall chargers",
-        "No indicator light is named, so a spent unit gives no warning"
+        "No indicator light is named, so a failed unit shows no sign"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0GH2K9WBH?tag=electroguides-amz-20",
@@ -251,7 +251,7 @@
           "value": "Overcurrent and overload protection"
         }
       ],
-      "description": "The Belkin is the wall tap for someone who wants to charge a phone fast from the wall. It has one USB-C port described as Power Delivery and one USB-A port, plus six AC outlets, so a modern phone or a small tablet can charge from the same tap as the lamp. It carries 1,680 joules and a safety indicator light, which is a combination none of the CyberPower taps matches, since they name no light.\n\nThe indicator is the practical point. A wall tap sits behind a sofa and a spent unit looks identical to a live one, so a light that reports status is worth real money. The caveat is that no Power Delivery wattage is stated in what I could read, so I would not plan on charging a laptop from it, and its 5.69 inch body is bulkier than the single-outlet taps.\n\nThe size matters: at 2.89 inches deep it stands further off the wall than the GE, so a tight gap behind a unit may not take it. It does not suit anyone with several bulky bricks, because six non-swivel outlets crowd, and the CyberPower CSP6WSUC handles that better. For a nightstand with a lamp and a charging phone it fits.",
+      "description": "The Belkin is the wall tap for someone who wants to charge a phone fast from the wall. It has one USB-C port described as Power Delivery and one USB-A port, plus six AC outlets, so a modern phone or a small tablet can charge from the same tap as the lamp. It carries 1,680 joules and a safety indicator light, which is a combination none of the CyberPower taps matches, since they name no light.\n\nThe indicator is the practical point. A wall tap sits behind a sofa and a spent unit looks identical to a live one, so a light that reports status is worth real money. The caveat is that no Power Delivery wattage is stated in what I could read, so I would not plan on charging a laptop from it, and its 5.69 inch body is bulkier than the single-outlet taps.\n\nThe size matters: at 2.89 inches deep it stands further off the wall than the GE, so a tight gap behind a unit may not take it. Several bulky bricks make it awkward, because six non-swivel outlets crowd, and the CyberPower CSP6WSUC handles that better. For a nightstand with a lamp and a charging phone it fits.",
       "bestFor": "A bedside or desk outlet where one phone charges fast and a light confirms protection is live.",
       "pros": [
         "A powered USB-C PD port charges a phone faster than a plain port",

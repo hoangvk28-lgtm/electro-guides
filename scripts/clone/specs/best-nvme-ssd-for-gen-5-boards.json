@@ -387,7 +387,7 @@
     },
     {
       "criterion": "DRAM, SLC cache and HMB are different things",
-      "explanation": "DRAM on the drive holds the address map and keeps random access quick, and the fanxiang and the OSCOO state it. The SLC cache is a separate resource: it takes writes in a fast single bit mode and then the drive falls to its native TLC rate when it fills, and the fanxiang is the only pick that states both. HMB borrows system memory for the map on a drive with no DRAM, and none of these picks mentions it. Because the six give no figure for writing past the cache, 14,000 MB/s of write on any of them is a burst and never a promise for a 200GB copy. Choose on the NAND type, which the fanxiang, SUNEAST, INLAND and OSCOO name as TLC while the SN8100 and the Predator GM9 name nothing."
+      "explanation": "DRAM on the drive holds the address map and keeps random access quick, and the fanxiang and the OSCOO state it. The SLC cache is a separate resource: it takes writes in a fast single bit mode and then the drive falls to its native TLC rate when it fills, and the fanxiang is the sole pick stating both. HMB borrows system memory for the map on a drive with no DRAM, and none of these picks mentions it. Because the six give no figure for writing past the cache, 14,000 MB/s of write on any of them is a burst and never a promise for a 200GB copy. Choose on the NAND type, which the fanxiang, SUNEAST, INLAND and OSCOO name as TLC while the SN8100 and the Predator GM9 name nothing."
     },
     {
       "criterion": "Capacity changes the speed",

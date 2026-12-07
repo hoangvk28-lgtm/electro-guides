@@ -289,7 +289,7 @@
       ],
       "cons": [
         "Share port is another connector that can fail on a pair you cannot fix",
-        "No frequency range or impedance is printed anywhere for this pair",
+        "Neither a frequency range nor an impedance appears for this pair",
         "Cable lengths are not stated, so reach to an interface is a guess"
       ],
       "rank": 5,
@@ -644,7 +644,7 @@
     },
     {
       "q": "What does the high-resolution label mean?",
-      "a": "On the USB C pair it is a marketing label and not a measurement. It does not tell you the response is flat or that the pair resolves more detail. Ignore it when you rank pairs. Read the printed range and load instead. The Turnstile TAPH100 is the only pair here that gives you both, and even that range has no tolerance window."
+      "a": "On the USB C pair it is a marketing label and not a measurement. It does not tell you the response is flat or that the pair resolves more detail. Ignore it when you rank pairs. Read the printed range and load instead. The Turnstile TAPH100 alone gives you both, and even that range has no tolerance window."
     },
     {
       "q": "How do I stop my mixes sounding thin?",

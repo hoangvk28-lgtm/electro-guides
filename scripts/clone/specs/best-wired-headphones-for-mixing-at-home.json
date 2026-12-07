@@ -51,7 +51,7 @@
           "value": "1/4 inch included"
         }
       ],
-      "description": "The HD5 is the pair I would start a home studio with, because it prints the three figures a mixing buyer needs and the figures are sensible. It is a closed back design, so a vocal take stays free of headphone bleed, and PreSonus states 32 ohms, which an audio interface, a laptop or a console controller can all drive without a separate amplifier. The 50 millimeter neodymium drivers and a stated 15 Hz to 25 kHz range complete a rare full picture.\n\nThe range carries no tolerance window, so treat it as extension and not accuracy. The 10 foot cable is long enough to reach across a desk and a rack, but it is fixed, and a cut cable is a repair job. Against the TASCAM TH-02 it prints the ohm figure and the range that the TASCAM leaves out, while the FIFINE HD8 has the detachable cables and this pair answers with a lower, safer load.\n\nThe sealed cup narrows the stage, so the HD5 is a tool for tracking and for the first rough mix, and a final balance is worth checking on an open back or on speakers. Anyone who wants a detachable cable will resent the fixed cord, and a person mixing alone in a quiet room can step up to the Sennheiser HD 599 for the second stage of the work.",
+      "description": "The HD5 is the pair I would start a home studio with, because it prints the three figures a mixing buyer needs and the figures are sensible. It is a closed back design, so a vocal take stays free of headphone bleed, and PreSonus states 32 ohms, which an audio interface, a laptop or a console controller can all drive without a separate amplifier. The 50 millimeter neodymium drivers and a stated 15 Hz to 25 kHz range complete a rare full picture.\n\nThe range carries no tolerance window, so treat it as extension and not accuracy. The 10 foot cable is long enough to reach across a desk and a rack, but it is fixed, and a cut cable is a repair job. Against the TASCAM TH-02 it prints the ohm figure and the range that the TASCAM leaves out, while the FIFINE HD8 has the detachable cables and this pair answers with a lower, safer load.\n\nThe sealed cup narrows the stage, so the HD5 is a tool for tracking and for the first rough mix, and a final balance is worth checking on an open back or on speakers. A detachable cable is missing, so the fixed cord will grate, and a person mixing alone in a quiet room can step up to the Sennheiser HD 599 for the second stage of the work.",
       "bestFor": "A home studio that tracks vocals and mixes from an interface with a low ohm headphone output.",
       "pros": [
         "States 32 ohms, so any interface or laptop output can drive it",
@@ -586,7 +586,7 @@
     {
       "spec": "6.35mm jack",
       "meaning": "The OneOdio Monitor 60 uses this studio plug, also called 1/4 inch. A laptop needs an adapter.",
-      "watchFor": "An adapter that is not in the box."
+      "watchFor": "An adapter missing from the box."
     },
     {
       "spec": "Detachable 9.8 ft cable",

@@ -791,3 +791,64 @@ Two standing rules out of this:
   every writer writes them, so they template across clusters even when no
   cluster fails. The variation has to be planned across the wave, in the brief,
   before any writer drafts.
+
+---
+
+# Added by writer AG: the wave-wide repair, and the THIRD synonym
+
+Writer AG took the wave from **62 frames to 0 at thresholds 4, 5, 6 and 8**, and
+also found `opening-repeat` failing at 17 guides and fixed that too. That was 80
+shared windows and about 175 rewritten sentences across 74 specs. Four things
+come out of it.
+
+## `opening-repeat` is a SEPARATE gate and clearing frames reshuffles it
+
+The frame count looked like the whole job; `opening-repeat` was failing at 17 on
+the excluded-user sentence's opener, and clearing frames moves openings around.
+**Run `opening-repeat` alongside `template-frame` after every batch.** Writer AG
+needed 57 further opening rewrites on top of the frame work. Openings now
+clustered at exactly 6, so avoid adding any more of: "Anyone who ...",
+"It does not suit", "A buyer who wants", "A household that wants", "We began
+with the". Subject-first openings such as "For a long roast, ..." are the way
+out.
+
+## Shapes already spent across this wave, so do not reuse them
+
+For the excluded-user sentence: subject-first refusals ("One-person kitchens
+should skip it"), "X is out", "rules it out", "will be let down", "will outgrow
+it", "is beyond it", "is off the table", "Skip it for", "look elsewhere",
+"shop higher". For the alternative-pick sentence: "is better off with", "is
+better matched by", "shortlist", "is covered by X and Y", "points to", "is the
+better route". For the dependency caveat: "depends on", "means little without",
+"matters only for", "comes down to", "lives or dies by". For the sole-pick
+claim: "alone", "the lone X", "the sole pick stating both", "no other unit in
+this lineup", "Only this pair". For the missing-figure family: "goes unquoted",
+"is left out", "is silent", "never quoted", "an assertion that goes
+unquantified", "a design pitch the maker never quantifies".
+
+## Never run `git stash` while another writer is active
+
+Writer AG ran `git stash` and `git stash pop` to compare against the old state,
+which reverted the whole working tree, including a concurrently running writer's
+files, for about two seconds. Nothing was lost and the stash list is empty, but
+it is pure luck. **To compare against an earlier state use `git show
+<rev>:<path>` or `git diff`, never stash, when any agent is running.**
+
+## "feature text" was the third synonym for the same banned construction
+
+A frame-repair writer found it, not the voice gate. **48 occurrences across 22
+guides**, concentrated in nvme-ssd and toaster-oven and reaching back into two
+guides already published in waves 1 to 3.
+
+So the sequence on this project is now: "the listing" was banned, writers were
+offered "the record" and shipped 456 of it, the gate learned "the record", and
+writers reached for "feature text". Section 4c's rule is proven three times:
+**ban the CONSTRUCTION, not the noun, and add the next synonym to the gate the
+day you first see it in a draft.** `selfcheck.mjs` now also matches "feature
+text", "feature bullet", "product listing", "in the features", "its own
+listing" and "the maker's listing", and deliberately NOT a bare "features",
+because a real product has features and telling a reader to check a page is
+allowed.
+
+**Expect a fourth synonym.** When a writer needs to say a figure is missing, the
+honest sentence has no source in it at all: the figure is simply not published.

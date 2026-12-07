@@ -58,7 +58,7 @@
   "howWeEvaluated": [
     {
       "title": "Pie size claim",
-      "description": "We started with the largest pizza each oven states. The Amazon Basics 6-Slice states 12 inches and the other five state 9, and we treated each as a stated load, not an interior measurement. Our editorial Performance Score for this guide reads the printed figures and does not come from a bake test, because we did not run a twelve inch pie through any of them."
+      "description": "The largest pizza each oven states was the first cut. The Amazon Basics 6-Slice states 12 inches and the other five state 9, and we treated each as a stated load, not an interior measurement. Our editorial Performance Score for this guide reads the printed figures and does not come from a bake test, because we did not run a twelve inch pie through any of them."
     },
     {
       "title": "What ships in the box",
@@ -172,7 +172,7 @@
   "specDecoder": [
     {
       "spec": "Fits a 12 inch pizza, 12 by 10 inch baking pan",
-      "meaning": "The Amazon Basics 6-Slice states the largest load in the group, and a pan of that size is the closest thing to a printed interior width.",
+      "meaning": "The Amazon Basics 6-Slice states the largest load in the group, and a pan of that size is the nearest stand-in for a printed interior width.",
       "watchFor": "A thick crust edge that adds width."
     },
     {

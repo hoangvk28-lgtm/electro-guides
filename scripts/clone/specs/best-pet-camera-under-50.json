@@ -412,7 +412,7 @@
     },
     {
       "criterion": "Brand support and the app",
-      "explanation": "A cheap camera is only as good as the app that runs it for the next five years. Tapo and Kasa are both TP-Link and share an app and a long update history, Blink sits inside Amazon's ecosystem, and YOTON uses the little known Osaio app. None prints a software support window. If you want the safest choice, buy a known brand and keep the card as your record."
+      "explanation": "A cheap camera lives or dies by the app that runs it for the next five years. Tapo and Kasa are both TP-Link and share an app and a long update history, Blink sits inside Amazon's ecosystem, and YOTON uses the little known Osaio app. None prints a software support window. If you want the safest choice, buy a known brand and keep the card as your record."
     }
   ],
   "howWeEvaluated": [
@@ -599,7 +599,7 @@
     {
       "spec": "2.4GHz wi-fi required",
       "meaning": "Tapo and Kasa say it plainly. It reaches further than 5GHz and is more crowded.",
-      "watchFor": "A router that merges both bands under one name."
+      "watchFor": "A router that presents 2.4GHz and 5GHz as a single network name."
     },
     {
       "spec": "Dual band 2.4GHz and 5GHz",

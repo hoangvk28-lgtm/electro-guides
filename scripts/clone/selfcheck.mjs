@@ -88,6 +88,21 @@ const BANNED = [
   /\brecords?\s+(below|here|above|themselves)\b/i,
   /\brecords?\s+(was|were|is|are)\s+(read|checked|silent|clear|quiet)\b/i,
   /\b(in|from|against|across|off)\s+(the|these|those)\s+records?\b/i,
+  // Wave 4, the THIRD synonym for the same banned construction, found by the
+  // frame-repair writer rather than by this gate: "feature text". 48
+  // occurrences across 22 guides, concentrated in nvme-ssd and toaster-oven,
+  // and reaching back into two guides already published in waves 1 to 3.
+  // "stated in the feature text", "the maker's own listing" and "in the
+  // features" are the same liability notice as "the listing" and "the record",
+  // which is section 4c's rule arriving for the third time: ban the
+  // CONSTRUCTION, not the noun, and add the next synonym the day it appears.
+  // NOT a bare /features?/: "the feature list a buyer should check" is advice
+  // about a page the reader is browsing, which the rules permit, and a real
+  // product legitimately has features.
+  /\bfeature text\b/i, /\bfeature bullets?\b/i,
+  /\b(its|their|the maker'?s?|the brand'?s?)\s+own\s+listing\b/i,
+  /\bproduct listing\b/i, /\bin the features\b/i,
+  /\bthe (maker|brand|seller)'?s?\s+listing\b/i,
 ];
 for (const re of BANNED) if (re.test(all)) F(`banned phrase ${re.source}: see CLAUDE.md section 4 Voice`);
 
