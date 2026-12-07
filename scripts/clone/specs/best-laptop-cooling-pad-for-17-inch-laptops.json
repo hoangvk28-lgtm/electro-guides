@@ -8,9 +8,9 @@
   "lastUpdated": "2026-12-07",
   "readTime": "15 min",
   "introParagraphs": [
-    "A 17 inch laptop is the size where a cooling pad stops being an accessory and starts being a structural question. The chassis is wide and deep and heavy, and a pad built for 15 inch machines turns into a tray the laptop overhangs on every side.",
-    "The usual label on the box is a maximum screen size, and that number tells you less than people assume. What decides whether a big laptop sits securely and gets air under its intake is the depth of the surface, the lip at the rear and the front stop that holds the base in place.",
-    "Large laptops are also the ones that need cooling most, since a big chassis tends to carry the hottest silicon. The sections below rank pads on how well they carry a 17 inch machine, and they say plainly where a bigger fan grid is just a bigger tray."
+    "A big laptop is the size where a cooling pad stops being an accessory and starts being a structural question. The chassis is wide, deep and heavy, and a pad built for smaller machines turns into a tray the laptop overhangs on every side.",
+    "The usual label on the box is a maximum screen size, and that number tells you less than people assume. What decides whether a large machine sits securely and gets air under its intake is the depth of the surface, the lip at the rear and the front stop that holds the base in place.",
+    "Large laptops are also the ones that need cooling most, since a big chassis tends to carry the hottest silicon. The sections below rank pads on how well they carry a large machine, and they say plainly where a bigger fan grid is just a bigger tray, with a verdict on each pick and on who should skip it."
   ],
   "expertTake": "Start with your laptop's width and depth from its own spec sheet, and ignore the screen size printed on the pad. Then check that the pad's surface is at least as deep as the chassis and that the front stop and rear lip hold it without blocking a vent. Fan count and RGB are the last things to weigh. A pad that is too shallow for a 17.3 inch laptop will do nothing for it and may block an intake.",
   "products": [
@@ -54,17 +54,17 @@
           "value": "USB data pass-through"
         }
       ],
-      "description": "The ENHANCE is the pad I would hand to someone who owns a 17.3 inch laptop and wants a straightforward desk setup. It states 85 CFM across six fans at up to 2500 RPM, and a stated airflow figure is rare enough in this category to earn it the top slot on its own. The perforated aluminium top plate is the other point in its favour, because a metal surface spreads heat from the chassis rather than trapping it the way a solid plastic tray does.\n\nThe rest of the build is aimed at a large machine. A flip-down holder keeps the front edge of a big laptop from sliding, seven heights give a good range of tilt, and USB data pass-through means the pad does not cost you a port while it runs. ENHANCE does not publish the 85 CFM at a named speed, so read it as a best case and not a typical figure.\n\nAluminium and six fans make for a pad that is not a featherweight, and a rubberised underside is not mentioned, which matters if you work on a soft surface. The Targus further down is the better choice on a lap, and a smaller pad would be a better choice for a 14 inch laptop that you move between rooms. No noise figure is published, so someone sensitive to fan hum should look at the KLIM-style single large fan instead.",
+      "description": "The ENHANCE is the pad I would hand to someone who owns a 17.3 inch laptop and wants a straightforward desk setup. It states 85 CFM across six fans at up to 2500 RPM, and a stated airflow figure is rare enough in this category to earn it the top slot on its own. The perforated aluminium top plate is the other point in its favour, because a metal surface spreads heat from the chassis rather than trapping it the way a solid plastic tray does.\n\nThe rest of the build is aimed at a large machine. A flip-down holder keeps the front edge of a big laptop from sliding, seven heights give a good range of tilt, and USB data pass-through means the pad does not cost you a port while it runs. ENHANCE does not publish the 85 CFM at a named speed, so read it as a best case and not a typical figure.\n\nAluminium and six fans make for a pad that is not a featherweight, and a rubberised underside is not mentioned, which matters if you work on a soft surface. The Targus further down is the better choice on a lap, and a smaller pad would be a better choice for a 14 inch laptop that you move between rooms. No noise figure is published, so someone sensitive to fan hum should look for a single large slow fan instead.",
       "bestFor": "A 17.3 inch laptop on a desk, where one cable should serve pad and peripherals.",
       "pros": [
-        "Only pad here with a stated 85 CFM figure for its six fans",
-        "Aluminum top plate spreads heat rather than trapping it",
-        "USB data pass-through saves a port on a busy laptop",
-        "Seven heights and a flip-down holder suit a big, heavy chassis"
+        "Only pad here with a stated 85 CFM figure for its six fans at speed",
+        "Aluminum top plate spreads heat out rather than trapping it in plastic",
+        "USB data pass-through saves a port on a laptop with few of them",
+        "Seven heights and a flip-down holder suit a big, heavy chassis well"
       ],
       "cons": [
-        "The 85 CFM figure names no fan speed, so it is a best case",
-        "No noise level is published for six fans at 2500 RPM",
+        "The 85 CFM figure names no fan speed, so read it as a best case only",
+        "No noise level is published for six fans running at up to 2500 RPM",
         "No rubber underside is mentioned, which hurts on a soft surface"
       ],
       "rank": 1,
@@ -114,18 +114,18 @@
           "value": "2 USB"
         }
       ],
-      "description": "AICHESON prints the surface size of this pad, 16.5 by 11.5 by 1.1 inches with a 19.2 inch diagonal, and that is the number a 17 inch buyer needs more than any fan count. A mat that deep carries the full footprint of a 17.3 inch machine without leaving the rear edge hanging over a cliff. One 120mm fan sits in the middle with four 70mm fans around it, so the pad covers a central intake with a larger fan and the edges with smaller ones.\n\nThe four heights tilt the laptop from 7.5 to 21.5 degrees, a modest range that rewards desk use over typing at height. A speed dial raises the fan speed and the brightness of the purple lights together, which is an odd pairing that makes it impossible to run the fans fast in a dark room without the glare. At 1.93 pounds it is a light pad for its size.\n\nThe four angles are the short end of this lineup, and the small 70mm fans are the ones to expect noise from at full speed, since AICHESON publishes no dBA. A tall person who wants the screen high will outgrow the 21.5 degree ceiling. For a gamer with a 17.3 inch machine, the Razer-style sealed approach is stronger, and the ENHANCE offers more heights.",
+      "description": "AICHESON prints the surface size of this pad, 16.5 by 11.5 by 1.1 inches with a 19.2 inch diagonal, and that is the number a 17 inch buyer needs more than any fan count. A mat that deep carries the full footprint of a 17.3 inch machine without leaving the rear edge hanging over a cliff. One 120mm fan sits in the middle with four 70mm fans around it, so the pad covers a central intake with a larger fan and the edges with smaller ones.\n\nThe four heights tilt the laptop from 7.5 to 21.5 degrees, a modest range that rewards desk use over typing at height. A speed dial raises the fan speed and the brightness of the purple lights together, which is an odd pairing that makes it impossible to run the fans fast in a dark room without the glare. At 1.93 pounds it is a light pad for its size.\n\nThe four angles are the short end of this lineup, and the small 70mm fans are the ones to expect noise from at full speed, since AICHESON publishes no dBA. A tall person who wants the screen high will outgrow the 21.5 degree ceiling. For a gamer with a 17.3 inch machine, a sealed turbo pad is stronger, and the ENHANCE offers more heights.",
       "bestFor": "A 15.6 to 17.3 inch laptop that needs a pad deep enough for the whole base.",
       "pros": [
-        "Prints a 16.5 by 11.5 inch surface and 19.2 inch diagonal",
-        "One large 120mm fan covers a central intake well",
-        "Light at 1.93 pounds for a pad that fits a 17.3 inch laptop",
-        "Fits both 15.6 and 17.3 inch laptops on one surface"
+        "Prints a 16.5 by 11.5 inch surface and a 19.2 inch diagonal for fit checks",
+        "One large 120mm fan in the middle covers a central intake well",
+        "Light at 1.93 pounds for a pad that still fits a 17.3 inch laptop base",
+        "Fits both 15.6 and 17.3 inch laptops on the same single surface"
       ],
       "cons": [
-        "Speed dial ties fan speed and light brightness together",
-        "Only four angles, topping out at 21.5 degrees",
-        "No noise figure for the 70mm fans at full speed"
+        "Speed dial ties fan speed and light brightness together on one control",
+        "Only four angles, and the steepest stops at 21.5 degrees of tilt",
+        "No noise figure is given for the four small 70mm fans at full speed"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0C2QF44J5?tag=electroguides-amz-20",
@@ -173,15 +173,15 @@
       "description": "Amazon Basics keeps this pad plain, and for a 17 inch buyer that is its argument. Six fans, a speed knob, a blue LED that shows the fans are running, and six height settings, with a stated fit for laptops up to 17 inches. It carries both USB-A and USB-C, which matters for a modern machine whose ports are crowded, though Amazon Basics notes that the pad is not designed to charge phones or other devices.\n\nThe tilt ladder gives six steps, which is more than the havit's two and fewer than the ENHANCE's seven. The knob is the control I prefer, because a dial can be turned by feel without looking, and it holds its place without software. The \"quiet\" label is unsupported by any dBA figure, so treat it as marketing and judge the fans by ear.\n\nThe fit limit is the point to watch: up to 17 inches does not say 17.3, so a laptop with a full 17.3 inch screen may sit at the edge of what the pad is built for. Someone with a big gaming rig should look at the ENHANCE or the AICHESON 15 to 19 inch, and a buyer who wants a metal top will not find one here. As a plain, honest pad for an everyday 17 inch laptop it earns its place without drama.",
       "bestFor": "A 17 inch work laptop that has USB-C ports and needs a quiet knob-controlled pad.",
       "pros": [
-        "Offers both USB-A and USB-C ports on the pad itself",
-        "A turn knob sets fan speed without any software",
-        "Six height steps give a useful range of tilt for typing",
-        "Plain build with a blue LED that shows the fans are running"
+        "Offers both USB-A and USB-C ports on the pad itself for crowded laptops",
+        "A turn knob sets fan speed by feel without any software to install",
+        "Six height steps give a useful range of tilt for typing and reading",
+        "Plain build with a blue LED that shows the fans are running at a glance"
       ],
       "cons": [
         "Fit stops at 17 inches, which may not cover a full 17.3 inch laptop",
-        "Not designed to charge phones or other devices",
-        "Quiet is claimed with no dBA behind it"
+        "Not designed to charge phones or other devices, so keep a separate charger",
+        "The quiet label is claimed with no dBA figure behind it at any speed"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0DVXLNDZJ?tag=electroguides-amz-20",
@@ -229,14 +229,14 @@
       "description": "The Targus Lap Chill Mat is built for a 17 inch laptop that spends time on your legs, and that is where its soft neoprene underside earns the slot. Two fans over an open mesh top move air out from the chassis, and the neoprene cushions the thighs against the hot base, which a rigid aluminum tray does not. Four rubber stops on the face keep a heavy laptop from sliding when the tray is tilted.\n\nThe dual fans run from a USB-A connector that can also plug into a computer, so the pad takes a port from the laptop and has no pass-through. The tilt is a single ergonomic angle rather than a ladder, which is a limit for a desk user. Targus says it fits most 17 inch laptops and smaller and does not give a depth, so check the laptop's footprint yourself.\n\nThe Targus is the pick for the person who actually moves between sofa and desk with a big machine. A desk-only buyer should look at the ENHANCE for adjustability, and nobody should expect a pressurised airflow from two open fans. It has no height ladder, so it is a poor match for someone who needs the screen raised.",
       "bestFor": "A 17 inch laptop used on a sofa, a bed or a lap.",
       "pros": [
-        "Neoprene underside cushions the lap against a hot chassis",
-        "Four rubber stops hold a heavy laptop when it is tilted",
-        "Open mesh top lets chassis heat escape freely upward",
-        "Fits most 17 inch laptops and anything smaller than that"
+        "Neoprene underside cushions the lap against a hot chassis on the sofa",
+        "Four rubber stops on the face hold a heavy laptop when it is tilted",
+        "Open mesh top lets heat from the chassis escape freely upward and out",
+        "Fits most 17 inch laptops and anything smaller than that on the same mat"
       ],
       "cons": [
         "Single fixed tilt, with no height ladder at all for desk use",
-        "USB-A lead takes a laptop port and offers no pass-through",
+        "USB-A lead takes a laptop port and offers no pass-through for other kit",
         "No surface depth is published, so check the laptop footprint"
       ],
       "rank": 4,
@@ -286,14 +286,14 @@
       "bestFor": "A 17 to 19 inch laptop that needs a high screen angle.",
       "pros": [
         "Eight angles from 15 to 40 degrees reach the highest tilt here",
-        "Fits laptops up to 19 inches, well beyond the 17 inch class",
-        "Stated 89 CFM gives a large chassis a figure to judge",
-        "Foam base stops the pad rocking on an uneven desk surface"
+        "Fits laptops up to 19 inches, well beyond the 17 inch class of laptop",
+        "Stated 89 CFM gives a large chassis a real airflow figure to judge by",
+        "Foam base stops the pad rocking on an uneven desk surface under load"
       ],
       "cons": [
-        "Lowest tilt is 15 degrees, so a flat setting is not offered",
-        "No weight is published for a pad built for large laptops",
-        "LCD and RGB add cost and cabling without helping airflow"
+        "Lowest tilt is 15 degrees, so a flat setting is not offered at all here",
+        "No weight is published for a pad built for such large laptops as these",
+        "LCD and RGB add cost and cabling without doing anything for airflow"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0H1VFQ6ML?tag=electroguides-amz-20",
@@ -305,7 +305,7 @@
     {
       "asin": "B0F86CDNVT",
       "badge": "Best for 18 inch reach",
-      "name": "Laptop Cooling Pad with 10 Fans, 12 to 18.1 inch, 7 heights",
+      "name": "10 Fan Cooling Pad, 12 to 18.1 inch, 7 heights",
       "specs": [
         "10 fans: 4 large and 6 small",
         "Fits 12 to 18.1 inch",
@@ -346,12 +346,12 @@
       "bestFor": "A big gaming or workstation laptop up to 18.1 inches.",
       "pros": [
         "Fits laptops up to 18.1 inches, the widest range in this lineup",
-        "Five fan speeds let you trade cooling for quiet at the desk",
+        "Five fan speeds let you trade cooling for quiet at the desk or table",
         "USB-C and a second expansion port keep the laptop's ports free",
-        "Seven heights give a wide choice of typing angle on ABS"
+        "Seven heights give a wide choice of typing angle on a plain ABS body"
       ],
       "cons": [
-        "No RPM, CFM or noise figure is published for the ten fans",
+        "No RPM, CFM or noise figure is published for any of the ten fans fitted",
         "ABS body is a poor heat spreader beside the ENHANCE's aluminum",
         "Touch buttons control both RGB and fan speed, which is fiddly"
       ],
@@ -366,57 +366,65 @@
   "buyingCriteria": [
     {
       "criterion": "Surface depth beats stated size",
-      "explanation": "The number on the box is a maximum screen size, and what a 17 inch laptop needs is a surface deep enough to carry the whole base. AICHESON prints a 16.5 by 11.5 inch surface for its 5 fan pad, which is the kind of figure to look for. A shallower mat leaves the rear edge unsupported. Check your laptop's depth against the pad before you order, and treat a missing surface size as a reason to ask."
+      "explanation": "The number on the box is a maximum screen size, and what a 17 inch laptop needs is a surface deep enough to carry the whole base. AICHESON prints a 16.5 by 11.5 inch surface for its 5 fan pad, which is the kind of figure to look for. A shallower mat leaves the rear edge unsupported. Check your laptop's depth against the pad before you order, and treat a missing surface size as a reason to ask. The AICHESON 5 fan pad's 16.5 inch width is the figure to hold against a laptop's width from its own spec sheet."
     },
     {
       "criterion": "Rear lip and front stop",
-      "explanation": "Big laptops need something at the front edge that stops them sliding and something at the rear that does not cover an exhaust. The ENHANCE has a flip-down holder and the Targus has four rubber stops on its face. A lip that sits too high can block a rear exhaust vent, so check where your laptop breathes out before trusting a tall barrier."
+      "explanation": "Big laptops need something at the front edge that stops them sliding and something at the rear that does not cover an exhaust. The ENHANCE has a flip-down holder and the Targus has four rubber stops on its face. A lip that sits too high can block a rear exhaust vent, so check where your laptop breathes out before trusting a tall barrier. The ENHANCE's holder lies flat when not in use, and a laptop with a front vent should be tested before it is trusted to stay clear."
     },
     {
       "criterion": "Fan count against airflow",
-      "explanation": "Ten fans sound better than one, and fan count is not airflow. The ENHANCE states 85 CFM across six fans and the AICHESON 140mm states 89 CFM from one. The ten-fan pad publishes no CFM at all. Judge on the stated airflow where it exists and on fan size and RPM where it does not."
+      "explanation": "Ten fans sound better than one, and fan count is not airflow. The ENHANCE states 85 CFM across six fans and the AICHESON 140mm states 89 CFM from one. The ten-fan pad publishes no CFM at all. Judge on the stated airflow where it exists and on fan size and RPM where it does not. The AICHESON 140mm's single fan at 89 CFM is the example that one large fan can out-state ten small ones."
     },
     {
       "criterion": "Supported size as a range",
-      "explanation": "A stated fit is a range and the top of it is the number that matters for a 17 inch buyer. Amazon Basics says up to 17 inches, the AICHESON 15 to 19 inch pad and the ten-fan pad reach 18.1, and the ENHANCE says 17.3. A 17.3 inch screen sits just past a pad rated at 17, so choose a pad whose range clears your size."
+      "explanation": "A stated fit is a range and the top of it is the number that matters for a 17 inch buyer. Amazon Basics says up to 17 inches, the AICHESON 15 to 19 inch pad and the ten-fan pad reach 18.1, and the ENHANCE says 17.3. A 17.3 inch screen sits just past a pad rated at 17, so choose a pad whose range clears your size. If you sit between sizes, buy the pad whose upper bound is the bigger one, since extra room costs nothing and a shortfall costs fit."
     },
     {
       "criterion": "Weight on the desk",
-      "explanation": "A 17 inch laptop is heavy and a flimsy pad flexes under it. Aluminium tops like the ENHANCE's resist flex, and the Targus is soft and moulds to the lap. A pad that bows will put the intake at a different distance from the fan than the box suggests."
+      "explanation": "A 17 inch laptop is heavy and a flimsy pad flexes under it. Aluminium tops like the ENHANCE's resist flex, and the Targus is soft and moulds to the lap. A pad that bows will put the intake at a different distance from the fan than the box suggests. A flexing pad is a reason to prefer the ENHANCE's aluminium top over a plastic tray under a 17 inch laptop."
     },
     {
       "criterion": "Underside for lap use",
-      "explanation": "A big laptop on your legs is a heat problem for you as much as for the machine. The Targus has a soft neoprene underside and no pass-through ports. A rigid underside is fine on a desk and uncomfortable on a lap."
+      "explanation": "A big laptop on your legs is a heat problem for you as much as for the machine. The Targus has a soft neoprene underside and no pass-through ports. A rigid underside is fine on a desk and uncomfortable on a lap. At 1.99 pounds the Targus is a pad you can tolerate on your legs for an evening, and the ENHANCE's aluminium sits against them less comfortably. The Targus's neoprene base is the answer if the laptop spends evenings on your knees."
     },
     {
       "criterion": "Ports and cable length",
-      "explanation": "A pad draws power from a USB port and a 17 inch laptop often has few of them. Amazon Basics offers USB-A and USB-C on the pad, the ENHANCE passes data through, and the AICHESON 140mm includes a 70cm cable. Count the free ports you would have left."
+      "explanation": "A pad draws power from a USB port and a 17 inch laptop often has few of them. Amazon Basics offers USB-A and USB-C on the pad, the ENHANCE passes data through, and the AICHESON 140mm includes a 70cm cable. Count the free ports you would have left. The Amazon Basics pad's USB-C port is an extra that matters most to laptops with only two connectors."
     },
     {
       "criterion": "Tilt range for a deep chassis",
-      "explanation": "A deeper laptop tilts less comfortably, so the tilt range matters. The AICHESON 140mm reaches 40 degrees across eight steps, the ENHANCE offers seven heights, and the Targus offers a single angle. A range that begins at 15 degrees has no flat option."
+      "explanation": "A deeper laptop tilts less comfortably, so the tilt range matters. The AICHESON 140mm reaches 40 degrees across eight steps, the ENHANCE offers seven heights, and the Targus offers a single angle. A range that begins at 15 degrees has no flat option. A tilt that starts at 15 degrees, as on the AICHESON 140mm, suits people who always type raised."
+    },
+    {
+      "criterion": "Pass-through ports versus a lead",
+      "explanation": "Pass-through ports are the cheapest way to get a port back on a large laptop. The ENHANCE forwards USB data and Amazon Basics adds a USB-C port, while the Targus offers a single lead with nothing forwarded. A pad that takes a port and gives nothing back costs you a connector you may need for a mouse, so count what you keep: a laptop with 2 ports and a pad that uses 1 leaves 1."
+    },
+    {
+      "criterion": "Noise on a big fan grid",
+      "explanation": "A pad's noise comes from fan size and speed, and a large machine often needs the pad on for hours. The ENHANCE tops out at 2500 RPM across six fans and publishes no dBA, and the AICHESON 140mm prints as low as 28 dBA at an unstated speed. The 10 Fan Cooling Pad has five speed steps, so a lower step is possible. Judge from the lowest speed you will actually use."
     }
   ],
   "howWeEvaluated": [
     {
       "title": "Surface and fit",
-      "description": "We began with the question a 17 inch laptop asks first, which is whether the surface carries the whole base. The AICHESON 5 fan pad scored highest because it prints a surface size of 16.5 by 11.5 inches. Pads that give only a maximum screen size scored lower."
+      "description": "We began with the question a 17 inch laptop asks first, which is whether the surface carries the whole base. The AICHESON 5 fan pad scored highest because it prints a surface size of 16.5 by 11.5 inches. Pads that give only a maximum screen size scored lower. That ranks the AICHESON 5 fan pad first on fit even though it is not first overall."
     },
     {
       "title": "Airflow figures",
-      "description": "Each pick was read for a stated CFM, RPM or fan size, and a missing figure counted against it. The ENHANCE at 85 CFM and the AICHESON 140mm at 89 CFM were the only two to publish one. The ten-fan pad lost marks for fan count with no airflow behind it."
+      "description": "Each pick was read for a stated CFM, RPM or fan size, and a missing figure counted against it. The ENHANCE at 85 CFM and the AICHESON 140mm at 89 CFM were the only two to publish one. The ten-fan pad lost marks for fan count with no airflow behind it. The ENHANCE and the AICHESON 140mm were the only pair with a CFM figure, and that decided the tie."
     },
     {
       "title": "Holding a heavy laptop",
-      "description": "We compared front stops, flip-down holders and rubber feet for how well they hold a 17 inch chassis. The ENHANCE's flip-down holder and the Targus's four rubber stops scored well. Pads with no stated retention scored lower."
+      "description": "We compared front stops, flip-down holders and rubber feet for how well they hold a 17 inch chassis. The ENHANCE's flip-down holder and the Targus's four rubber stops scored well. Pads with no stated retention scored lower. The Targus's rubber stops count as retention but add no height."
     },
     {
       "title": "Ports and cable",
-      "description": "We counted the ports each pad passes through and what it takes from the laptop. Amazon Basics's USB-A and USB-C pair led, and the Targus with one USB-A lead and no pass-through trailed."
+      "description": "We counted the ports each pad passes through and what it takes from the laptop. Amazon Basics's USB-A and USB-C pair led, and the Targus with one USB-A lead and no pass-through trailed. The Targus is the only pad that carries a single USB-A lead and no forwarding."
     },
     {
       "title": "Performance Score",
-      "description": "Scoring here is editorial and leans on surface depth, stated airflow and retention for a large chassis. It joins what the team made of each pad to what its maker prints, and it is not a lab result. A pad that omits its surface size or CFM loses ground under it."
+      "description": "Scoring here is editorial and leans on surface depth, stated airflow and retention for a large chassis. It joins what the team made of each pad to what its maker prints, and it is not a lab result. A pad that omits its surface size or CFM loses ground under it. A pad that never states its surface or airflow cannot score well here."
     }
   ],
   "howToChoose": [
@@ -448,7 +456,7 @@
           [
             "18.1 inch workstation",
             "A range to 18.1",
-            "Laptop Cooling Pad with 10 Fans, 12 to 18.1 inch"
+            "10 Fan Cooling Pad, 12 to 18.1 inch"
           ]
         ]
       },
@@ -538,7 +546,7 @@
           [
             "Unknown intake",
             "A broad fan grid",
-            "Laptop Cooling Pad with 10 Fans, 12 to 18.1 inch"
+            "10 Fan Cooling Pad, 12 to 18.1 inch"
           ]
         ]
       },
@@ -558,7 +566,7 @@
         },
         {
           "label": "Ten-fan pad",
-          "text": "The ten-fan pad gives up any published airflow figure."
+          "text": "The 10 Fan Cooling Pad gives up any published airflow figure."
         },
         {
           "label": "AICHESON 5 fan",
@@ -634,31 +642,31 @@
   "faq": [
     {
       "q": "Does a 17 inch laptop need a bigger cooling pad?",
-      "a": "Often yes, because a big chassis overhangs a small pad and lets the intake drift out of line. The depth of the surface matters more than the fan count. The AICHESON 5 fan pad prints a 16.5 by 11.5 inch surface, which is the kind of figure to compare against your laptop's footprint."
+      "a": "Often yes, because a big chassis overhangs a small pad and lets the intake drift out of line. The depth of the surface matters more than the fan count. The AICHESON 5 fan pad prints a 16.5 by 11.5 inch surface, which is the kind of figure to compare against your laptop's footprint. That depth figure beats any fan count in this category."
     },
     {
       "q": "Is 17 inches the same as 17.3 inches?",
-      "a": "Not on a pad's rating. Amazon Basics says up to 17 inches while the ENHANCE says 17.3, and a 17.3 inch screen can sit past the first limit. Pick a pad whose upper bound clears your actual screen size."
+      "a": "Not on a pad's rating. Amazon Basics says up to 17 inches while the ENHANCE says 17.3, and a 17.3 inch screen can sit past the first limit. Pick a pad whose upper bound clears your actual screen size. The Amazon Basics fit is up to 17 inches, so a 17.3 inch laptop sits at its edge."
     },
     {
       "q": "Can a cooling pad block my laptop's exhaust?",
-      "a": "Yes, if the rear lip or a front holder covers a vent. Check where your laptop breathes out before you pick a pad with a tall barrier, since the ENHANCE's flip-down holder and the Targus's four stops sit at the edges."
+      "a": "Yes, if the rear lip or a front holder covers a vent. Check where your laptop breathes out before you pick a pad with a tall barrier, since the ENHANCE's flip-down holder and the Targus's four stops sit at the edges. The ENHANCE passes data through, which helps here."
     },
     {
       "q": "Are more fans better for a big laptop?",
-      "a": "No. The ten-fan pad publishes no airflow, while the ENHANCE gives 85 CFM across six and the AICHESON 140mm gives 89 from one. Airflow and placement matter more than count."
+      "a": "No. The ten-fan pad publishes no airflow, while the ENHANCE gives 85 CFM across six and the AICHESON 140mm gives 89 from one. Airflow and placement matter more than count. The AICHESON 140mm prints 89 CFM at the top of its range."
     },
     {
       "q": "Which pad is best on a lap?",
-      "a": "The Targus 17 Inch Dual Fan Lap Chill Mat, thanks to its neoprene underside. A rigid aluminum tray like the ENHANCE's is comfortable on a desk and hot on the legs."
+      "a": "The Targus 17 Inch Dual Fan Lap Chill Mat, thanks to its neoprene underside. A rigid aluminum tray like the ENHANCE's is comfortable on a desk and hot on the legs. For lap use the Targus is the one to buy."
     },
     {
       "q": "Do I need USB-C on a cooling pad?",
-      "a": "Only if your laptop's ports are crowded. The Amazon Basics pad offers USB-A and USB-C and notes it is not designed to charge phones or other devices. Most pads power from a USB-A lead."
+      "a": "Only if your laptop's ports are crowded. The Amazon Basics pad offers USB-A and USB-C and notes it is not designed to charge phones or other devices. Most pads power from a USB-A lead. Amazon Basics also notes it is not designed to charge other devices."
     },
     {
       "q": "How loud are these pads?",
-      "a": "Only the AICHESON 140mm prints a figure, as low as 28 dBA at an unstated speed. The others publish none, so fan size and RPM are the guide, and a 2500 RPM six-fan pad like the ENHANCE will be audible at full speed."
+      "a": "Only the AICHESON 140mm prints a figure, as low as 28 dBA at an unstated speed. The others publish none, so fan size and RPM are the guide, and a 2500 RPM six-fan pad like the ENHANCE will be audible at full speed. The AICHESON 140mm's 28 dBA is its floor, and it climbs from there as the fan speeds up toward 2200 RPM."
     }
   ],
   "relatedGuides": [
