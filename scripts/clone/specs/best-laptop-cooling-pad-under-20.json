@@ -424,7 +424,7 @@
     },
     {
       "title": "Performance Score",
-      "description": "The Performance Score here is an editorial verdict built on stated figures, fan size and credibility for a cheapest cap bus powered pad. It joins what the team made of each pad with what each maker prints, and no bench produced it. A pad that states nothing cannot top it. The LIENS ranks first because it is the only one that states heights, angle and fan size together."
+      "description": "The Performance Score here is an editorial verdict built on stated figures, fan size and credibility for a cheapest cap bus powered pad. Behind it are the team's own impressions and each maker's stated numbers, and nothing was run on a bench. A pad that states nothing cannot top it. The LIENS ranks first because it is the only one that states heights, angle and fan size together."
     }
   ],
   "howToChoose": [
@@ -638,12 +638,12 @@
     {
       "task": "Dust the fans",
       "interval": "Twice a year",
-      "why": "MOPFOL's 7cm fans and KeiBn's two fans clog first. Blow along the blades with the pad unplugged. Small fans clog quickest and a clogged fan is a stopped one. A hand brush is enough."
+      "why": "MOPFOL's 7cm fans and KeiBn's two fans clog first. Use a puff of canned air along the blades while the pad is off the port. Small fans clog quickest and a clogged fan is a stopped one. A hand brush is enough."
     },
     {
       "task": "Check the baffle",
       "interval": "Every few months",
-      "why": "LIENS's detachable baffle and KeiBn's two baffles loosen. A baffle that moves under the laptop no longer holds. A pad that slips on its steep step is a risk to the laptop."
+      "why": "LIENS's detachable baffle and KeiBn's two baffles loosen. Once a baffle shifts under the laptop it has stopped doing its job. A pad that slips on its steep step is a risk to the laptop."
     },
     {
       "task": "Clean the mesh",
@@ -668,7 +668,7 @@
     },
     {
       "q": "Is 28 CFM enough?",
-      "a": "It is a modest figure for two 7cm fans and it is the only airflow figure at this cap. It does not mean a measured drop in temperature. MOPFOL pairs it with 2100 RPM, so you can see how the figure was reached. It means each fan moves about 14 cubic feet a minute on average, which is small and honest."
+      "a": "It is a modest figure for two 7cm fans and it is the only airflow figure at this cap. No temperature drop follows from the figure on its own. MOPFOL pairs it with 2100 RPM, so you can see how the figure was reached. It means each fan moves about 14 cubic feet a minute on average, which is small and honest."
     },
     {
       "q": "Which pad is quietest?",

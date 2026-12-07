@@ -74,7 +74,24 @@ const spellOutNumbers = (s) => String(s || "")
   .replace(new RegExp(`\\b(${WORDNUM_RE})\\s+(?=(?:millimet|centimet|inch|pound|watt|volt|amp|hour|minute|quart|litre|liter|foot|feet)\\w*\\b)`, "gi"),
     (_, a) => `${WORDNUM[a.toLowerCase()]} `);
 
-const stripThousands = (s) => String(s || "").replace(/(\d),(\d{3})(?!\d)/g, "$1$2");
+// A European comma decimal. The KLIM Wind record prints "17,3 18 and 19
+// inches", so the gate read 17 and 3 as separate numbers, found no 17.3, and
+// reported a correctly quoted 17.3 inch overhang as fabricated. Wave 4, writer
+// R, and the ninth instance of the one shape every gate bug here has had: the
+// record states the figure in a form the gate cannot parse.
+// Order matters. Thousands run first, because they take exactly three digits,
+// and only then does a comma followed by one or two digits become a decimal
+// point. A comma with a space after it, as in a list of "11, 15 and 17", is
+// never touched, because the pattern requires a digit immediately after.
+// Both gates gain this in the same commit, which is the standing rule here.
+const stripThousands = (s) => {
+  // Repeat the thousands pass: a single global replace consumes the digits it
+  // matched, so "1,000,000" came out as "1000,000" and the comma-decimal pass
+  // below would then have been wrong about it.
+  let out = String(s || ""), prev;
+  do { prev = out; out = out.replace(/(\d),(\d{3})(?!\d)/g, "$1$2"); } while (out !== prev);
+  return out.replace(/(\d),(\d{1,2})(?!\d)/g, "$1.$2");
+};
 
 const splitRunOnSentences = (s) => String(s || "").replace(/([A-Za-z])\.(\d)/g, "$1. $2");
 
