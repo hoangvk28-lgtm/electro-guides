@@ -194,7 +194,7 @@ submission from a new key.
 ## 5. Before launch, open items
 
 - [ ] Replace `AMAZON_ASSOCIATE_TAG` in `lib/brand.ts` with the real site tag.
-      It is currently the placeholder `electroguides-20` and every Amazon link
+      It is currently the placeholder `electroguides-amz-20` and every Amazon link
       on the site reads from it. `AMAZON_PARTNER_TAG` in `.env.local` is a
       different tag on purpose and is shared with ChairAdviser: it authenticates
       the Creators API fetch and is never written into a link.

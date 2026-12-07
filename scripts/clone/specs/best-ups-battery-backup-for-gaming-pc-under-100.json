@@ -72,7 +72,7 @@
         "Prints no waveform, so assume simulated and check your power supply"
       ],
       "rank": 1,
-      "amazonUrl": "https://www.amazon.com/dp/B0H46GPGPL?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0H46GPGPL?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41VecpqK1EL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -136,7 +136,7 @@
         "A ratio of 0.5 means the 1000VA headline is twice the real figure"
       ],
       "rank": 2,
-      "amazonUrl": "https://www.amazon.com/dp/B0D498PHNG?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0D498PHNG?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41H5ScmKNgL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -196,7 +196,7 @@
         "A simulated sine wave is a risk with an active PFC power supply"
       ],
       "rank": 3,
-      "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31u-pK1+OwL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -256,7 +256,7 @@
         "No AVR or waveform printed, so assume a standby unit with stepped output"
       ],
       "rank": 4,
-      "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B01FWAZEIU?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41h0sXfkrSL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -312,7 +312,7 @@
         "No waveform, outlet split or runtime is stated, so it is a gamble"
       ],
       "rank": 5,
-      "amazonUrl": "https://www.amazon.com/dp/B07NK6NWXT?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B07NK6NWXT?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31+PZXvNC8L._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -368,7 +368,7 @@
         "Prints no runtime and no replaceable battery, so it is a short term unit"
       ],
       "rank": 6,
-      "amazonUrl": "https://www.amazon.com/dp/B00DBA9YD0?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B00DBA9YD0?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41TuElA9PfL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",

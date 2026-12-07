@@ -19,7 +19,7 @@ is still owed.
 - The process rules, now CLAUDE.md section 4b.
 
 ### Rebuilt for this niche
-- `lib/brand.ts`: name, tagline, six content pillars, `electroguides-20` site
+- `lib/brand.ts`: name, tagline, six content pillars, `electroguides-amz-20` site
   tag, the Performance Score weighting (was the Comfort Score).
 - `data/categories.ts`, `data/nav.ts`, `lib/amazon-links.ts`: six categories,
   audio-video, computers-laptops, networking-storage, smart-home,

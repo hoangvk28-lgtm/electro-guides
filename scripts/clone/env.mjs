@@ -33,7 +33,7 @@ for (const k of ["AMAZON_CREATORS_CREDENTIAL_ID", "AMAZON_CREATORS_SECRET"]) {
 // Tag used for API auth: must belong to the Associates account that issued the credentials.
 export const PARTNER_TAG = process.env.AMAZON_PARTNER_TAG || "kiwihenry-20";
 // Tag written into the affiliate links we publish.
-export const SITE_TAG = process.env.SITE_AMAZON_TAG || "electroguides-20";
+export const SITE_TAG = process.env.SITE_AMAZON_TAG || "electroguides-amz-20";
 const VERSION = process.env.AMAZON_CREATORS_VERSION || "3.1";
 
 export async function token() {

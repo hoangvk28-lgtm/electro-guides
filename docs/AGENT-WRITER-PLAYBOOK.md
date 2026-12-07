@@ -280,7 +280,7 @@ to the raw total, not just "tokens per article".
 - **Data source is the Amazon Creators API**, not PA-API. Credentials live in
   `.env.local` as `AMAZON_CREATORS_CREDENTIAL_ID`, `AMAZON_CREATORS_SECRET`,
   `AMAZON_CREATORS_VERSION=3.1`, `AMAZON_PARTNER_TAG` (the tag of the Associates
-  account that issued the credentials) and `SITE_AMAZON_TAG=electroguides-20`
+  account that issued the credentials) and `SITE_AMAZON_TAG=electroguides-amz-20`
   (the tag written into published links). The two tags differ on purpose, and on
   this site the partner tag is shared with ChairAdviser while the site tag is
   not.

@@ -20,7 +20,7 @@ for (const c of JSON.parse(readFileSync(inputPath, "utf-8")).candidates) byAsin[
 
 // A writer supplies the ASIN and the editorial copy. Everything machine-known is
 // filled here, so a hand-typed image URL or affiliate tag can never ship.
-const SITE_TAG = process.env.SITE_AMAZON_TAG || "electroguides-20";
+const SITE_TAG = process.env.SITE_AMAZON_TAG || "electroguides-amz-20";
 const missing = [];
 spec.products.forEach((p, i) => {
   // A writer may give the ASIN as `asin`, as the `id` (sweetlivingroom style),

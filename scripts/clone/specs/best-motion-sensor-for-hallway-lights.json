@@ -73,7 +73,7 @@
         "The dearest sensor on the page, and overkill for a hallway nobody lingers in"
       ],
       "rank": 1,
-      "amazonUrl": "https://www.amazon.com/dp/B0FG2MD3YP?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0FG2MD3YP?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31SLCQCnMsL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -138,7 +138,7 @@
         "Needs a Zigbee hub, which adds to the cost of a single sensor"
       ],
       "rank": 2,
-      "amazonUrl": "https://www.amazon.com/dp/B0CNGKFG9Y?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0CNGKFG9Y?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31jV584oU9L._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -203,7 +203,7 @@
         "Works with the Tapo ecosystem, so a Home Assistant user has fewer options"
       ],
       "rank": 3,
-      "amazonUrl": "https://www.amazon.com/dp/B0BYH66C3S?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0BYH66C3S?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/21aWN+L3SCL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -268,7 +268,7 @@
         "Battery years are stated with no report rate behind them"
       ],
       "rank": 4,
-      "amazonUrl": "https://www.amazon.com/dp/B0FNWKMYHL?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0FNWKMYHL?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/414ti4wLgbL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -333,7 +333,7 @@
         "Best inside the Shelly ecosystem, and less compelling outside it"
       ],
       "rank": 5,
-      "amazonUrl": "https://www.amazon.com/dp/B0H4GD6GGK?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0H4GD6GGK?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/3179OcwxmmL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -398,7 +398,7 @@
         "PIR only, so a person standing still is reported as gone"
       ],
       "rank": 6,
-      "amazonUrl": "https://www.amazon.com/dp/B09KNP7ZTQ?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B09KNP7ZTQ?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41uw3PEX0lL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",

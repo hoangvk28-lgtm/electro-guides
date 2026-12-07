@@ -72,7 +72,7 @@
         "Runtime goes unquoted at every load and a battery swap is never described"
       ],
       "rank": 1,
-      "amazonUrl": "https://www.amazon.com/dp/B0D825R9S4?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0D825R9S4?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31td-JyCcBL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -136,7 +136,7 @@
         "Prints no runtime at any load and does not describe a battery swap"
       ],
       "rank": 2,
-      "amazonUrl": "https://www.amazon.com/dp/B00429N19W?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B00429N19W?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31DYxDN0bTL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -196,7 +196,7 @@
         "No waveform, AVR or runtime figure is stated anywhere for this model"
       ],
       "rank": 3,
-      "amazonUrl": "https://www.amazon.com/dp/B00DBAA696?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B00DBAA696?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41ceJ0z5B6L._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -260,7 +260,7 @@
         "No runtime is published and no battery swap is described for the unit"
       ],
       "rank": 4,
-      "amazonUrl": "https://www.amazon.com/dp/B0BCMLLSHL?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0BCMLLSHL?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41DQroZLfSL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -324,7 +324,7 @@
         "States no warranty length, and the fan speeds up audibly under load"
       ],
       "rank": 5,
-      "amazonUrl": "https://www.amazon.com/dp/B0D5QSYK69?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B0D5QSYK69?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/41lBJ4oYPfL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",
@@ -388,7 +388,7 @@
         "No runtime is published and the battery is not described as replaceable"
       ],
       "rank": 6,
-      "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=electroguides-20",
+      "amazonUrl": "https://www.amazon.com/dp/B07SKX78PV?tag=electroguides-amz-20",
       "imageUrl": "https://m.media-amazon.com/images/I/31u-pK1+OwL._SL500_.jpg",
       "price": "",
       "ctaLabel": "Check price on Amazon",

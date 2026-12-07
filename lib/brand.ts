@@ -18,7 +18,7 @@ export const SOCIAL_LINKS: { platform: string; url: string }[] = [];
 // fall back to this same string. AMAZON_PARTNER_TAG is a different tag on
 // purpose: it belongs to the account that issued the Creators API credentials
 // and must not be changed here.
-export const AMAZON_ASSOCIATE_TAG = "electroguides-20";
+export const AMAZON_ASSOCIATE_TAG = "electroguides-amz-20";
 
 export const AUDIENCE_DESCRIPTION =
   "People who want to know what a spec sheet actually means before they spend: remote workers kitting out a desk, families upgrading a living room, and anyone tired of marketing numbers with no measurement behind them.";
