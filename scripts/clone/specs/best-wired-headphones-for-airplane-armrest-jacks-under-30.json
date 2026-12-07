@@ -222,7 +222,7 @@
           "value": "0.32 lb"
         }
       ],
-      "description": "The Tune 530 earns its place on a flat cable, which is the one cord shape that does not knot itself when you tip a bag out at a gate. JBL says the connections are reinforced, which is a claim about the strain relief and not a measurement, but a flat cable is still the right start for a pair that gets stuffed into a pocket. The cups fold flat and the pair weighs 0.32 pounds.\n\nThe drivers are 33 mm with a bass-forward tune that suits film soundtracks better than the Koss does, though no frequency range or sensitivity is printed. An in-line button with a mic is useful on a plane only if you take a call at the gate, and the volume lives on the source, so the seat's own control does the work. No cord length is stated, so I cannot tell you whether it clears a tray table from a reclined seat.\n\nThe cap shows in what JBL leaves out: a printed range, a cord length and any isolation figure. A traveller who wants the longest reach should look at the Botesty at 4.9 feet, and anyone who wants closed cups should look at the Sony. If your cap is firm and your bag is chaotic, this is the pair whose cord will survive it.",
+      "description": "The Tune 530 earns its place on a flat cable, which is the one cord shape that does not knot itself when you tip a bag out at a gate. JBL says the connections are reinforced, which is a claim about the strain relief and not a measurement, but a flat cable is still the right start for a pair that gets stuffed into a pocket. The cups fold flat and the pair weighs 0.32 pounds.\n\nThe drivers are 33 mm with a bass-forward tune that suits film soundtracks better than the Koss does, though JBL prints neither a range nor a sensitivity. An in-line button with a mic is useful on a plane only if you take a call at the gate, and the volume lives on the source, so the seat's own control does the work. No cord length is stated, so I cannot tell you whether it clears a tray table from a reclined seat.\n\nThe cap shows in what JBL leaves out: a printed range, a cord length and any isolation figure. A traveller who wants the longest reach should look at the Botesty at 4.9 feet, and anyone who wants closed cups should look at the Sony. If your cap is firm and your bag is chaotic, this is the pair whose cord will survive it.",
       "bestFor": "A chaotic packer who needs a flat cable that will not knot in a bag.",
       "pros": [
         "Flat 3.5mm cable resists knotting when stuffed in a bag",
@@ -380,7 +380,7 @@
     },
     {
       "criterion": "Mic on the cable and what it does on a plane",
-      "explanation": "A mic on the cord is useless against engine noise and handy at the gate. The JBL Tune 530, the Cowyawn and the Botesty carry one, and the Sony, JVC and Koss do not. Botesty says its multi-function button works only on some devices and that volume is controlled from the device, so do not buy it for the button. A mic adds a failure point on a cord you cannot replace. If you never make calls from the seat, skip the mic and keep the cord simple."
+      "explanation": "A mic on the cord is useless against engine noise and handy at the gate. The JBL Tune 530, the Cowyawn and the Botesty carry one, and the Sony, JVC and Koss do not. Botesty says its multi-function button works only on some devices and that volume is controlled from the device, so do not buy it for the button. The mic module is one more thing on a cord you cannot replace, and a failed module ends the pair. If you never make calls from the seat, skip the mic and keep the cord simple."
     },
     {
       "criterion": "Fixed cord and what a tug does",
@@ -406,11 +406,11 @@
     },
     {
       "title": "How the score is built",
-      "description": "Treat the Performance Score as an argument and not a reading: it ranks plug angle, fold thickness, cord reach and what the cap makes you give up, and no bench produced it. We combine what the team has seen of this class of gear with what each maker prints. Where a maker prints nothing, the score reflects that gap and says so."
+      "description": "Treat the Performance Score as an argument rather than a reading. It ranks plug angle, fold thickness, cord reach and the compromise the $30 cap forces, and the numbers behind it are the team's judgement over each maker's own figures."
     },
     {
       "title": "Who each pick fails",
-      "description": "We finished by asking who each pair would disappoint, because at a low cap every pick fails someone. The Koss fails a bass lover, the JVC fails anyone who wants a quieter cabin and the Botesty fails a light packer. Those gaps moved the order as much as any strength did."
+      "description": "The last pass asked what each pair costs the person who buys it. The Koss disappoints a bass lover, the JVC a passenger who wants quiet, and the Botesty anyone counting grams."
     }
   ],
   "howToChoose": [
@@ -450,7 +450,7 @@
     },
     {
       "subheading": "Match the pair to the complaint",
-      "intro": "Seat complaints repeat, and each one points at a different part of the pair.",
+      "intro": "Seat complaints tend to repeat from flight to flight, so each one below maps to a part of the pair.",
       "table": {
         "headers": [
           "What you notice",
@@ -540,7 +540,7 @@
     },
     {
       "subheading": "What a tight cap makes you give up",
-      "intro": "Every pair here gives up something specific, and a quick scan shows what.",
+      "intro": "Each pair here drops something different from what you might expect, and the cards name it.",
       "cards": [
         {
           "label": "Replaceable cord",
@@ -628,7 +628,7 @@
   "faq": [
     {
       "q": "Do I need a special pair for an airplane armrest jack?",
-      "a": "No. Any pair with a 3.5mm plug works on a modern seat with one socket. On an older dual jack seat a single plug gives one channel or none, so you need a cheap adapter. The adapter is not the product we rank, and every pair here behaves the same way with it. Carry one and test it before you leave."
+      "a": "No. Any pair with a 3.5mm plug works on a modern seat with one socket. An older seat with two sockets sends one channel or nothing through a single plug, and a cheap adapter cures it. The adapter is not the product we rank, and every pair here behaves the same way with it. Carry one and test it before you leave."
     },
     {
       "q": "Is a cheap pair enough for a long haul flight?",
@@ -640,7 +640,7 @@
     },
     {
       "q": "Does the mic work in flight?",
-      "a": "Not usefully. The JBL Tune 530, Cowyawn and Botesty have a mic on the cable, but a seat jack carries audio out and not a call. The Botesty says its button works only on some devices. A mic is a gate or phone feature and should not decide the purchase."
+      "a": "Not usefully. The JBL Tune 530, Cowyawn and Botesty have a mic on the cable, but a seat jack carries audio out and not a call. Botesty admits the button works on only some devices. A mic is a gate or phone feature and should not decide the purchase."
     },
     {
       "q": "Is on ear or over ear better for sleeping?",

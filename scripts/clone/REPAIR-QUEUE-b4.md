@@ -4,7 +4,79 @@ Never more than two writers at once. This is what is owed, in priority order.
 Each item names the gate that found it and the measurement, so the next agent
 does not have to re-derive it.
 
-## 1. Surge protector cluster, 4 template frames. BLOCKS REGISTRATION.
+## 0. NINE OVER-CAP PICKS IN SIX GUIDES. BLOCKS REGISTRATION. Highest priority.
+
+Writer O reported honestly that it had not checked any price, so the "under $N"
+fit of its lineups was unverified. It was right to flag it and the audit found
+real misses. `underCap` in each compact file is derived from the record's own
+`price_internal_only`, so it is a real price and not a tier estimate.
+
+A guide titled under $30 that ranks a $79 product is wrong in the one way a
+reader checks immediately, and every one of these pools has plenty of genuinely
+under-cap items, so there is no thin-market excuse.
+
+```
+guide                                        cap   pick         price    over   under-cap
+                                                                                items in pool
+for-nintendo-switch-under-50                  50   B07T4M8GJV   $188.00   276%     15
+  Audio-Technica ATH-G1                       50   B074NBSF9N    $59.99    20%
+mixing-at-home-under-30                       30   B00HVLUQW8    $79.00   163%     15
+  Audio-Technica ATH-M30x                     30   B09D3MFSGJ    $32.99    10%
+                                              30   B0FB3QKRXJ    $30.99     3%
+mixing-at-home-under-50                       50   B0HBQTCPZ9    $69.99    40%     22
+  Superlux HD990                              50   B0C1N1TBYB    $56.99    14%
+with-inline-mic-under-30                      30   B01N7EXSJL    $34.99    17%     31
+surge-protector-for-home-theatre-under-30     30   B00D600HJU    $32.86    10%     15
+wired-headphones-under-200                   200   B0F4DBP55P   $209.99     5%     35
+```
+
+The two at 276% and 163% over must be replaced outright. The rest are a
+judgement the repair writer makes per guide and must state in its report: a
+pick a few percent over a cap is a defensible ranking only if the guide says
+plainly that it sits above the cap and why it earns the slot, and the cleaner
+answer in most cases is to take an under-cap pick from the same pool. Replacing
+a pick means rewriting its description, its pros and cons, its `howToChoose`
+row and any sentence elsewhere that names it, then re-running `finish.mjs` and
+checking the guide is still inside 4,200 to 6,000 words.
+
+The audit that found this, which should be re-run after the repair:
+
+```
+node --input-type=module -e "
+import {readFileSync, existsSync} from 'node:fs';
+const t=JSON.parse(readFileSync('scripts/clone/topics-w04.json','utf8'));
+for(const x of t){
+  if(!x.priceCap || !existsSync('scripts/clone/specs/'+x.slug+'.json')) continue;
+  const s=JSON.parse(readFileSync('scripts/clone/specs/'+x.slug+'.json','utf8'));
+  const d=JSON.parse(readFileSync('scripts/clone/work/'+x.slug+'.compact.json','utf8'));
+  const f=new Map((d.items||d.products||[]).map(i=>[i.asin,i.underCap]));
+  const bad=(s.products||[]).filter(p=>f.get(p.asin)===false);
+  if(bad.length) console.log(x.slug, bad.map(p=>p.asin).join(','));
+}"
+```
+
+**No price may appear in the copy.** The cap figure is allowed because the slug
+names it; the product's price is not, and none of these numbers may be written.
+
+## 1. Wired headphone cluster, 11 frames at exactly 4.
+
+The cluster is COMPLETE at 21 of 21. Writer O repaired writer I's 13 from 9
+frames to 0 at every threshold, by hand and with no noun-swap script, and both
+near-dupe pairs were rewritten rather than kept. Over the combined 21, however,
+`template-frame` shows **11 frames at exactly 4 and 0 at 5**, so the
+distribution is shallow but the bar of 3 is not met.
+
+The frames are the mandated sentences and the shared missing-figure line, not
+product facts, whatever writer O concluded: "and keep the receipt for the"
+(the warranty line), "ear pads press on the ear" (the comfort note),
+"frequency range or sensitivity is printed" (the absent-figure line),
+"an over ear pair such as" and "a second pair plug into the".
+
+Note that CLAUDE.md records this bar as never yet met on a list over 20 guides,
+and 0 at 5 on 21 guides is the best distribution this project has had at that
+size. Treat it as a tidy-up rather than a blocker, and take it after item 0.
+
+## 2. Surge protector cluster, 4 template frames.
 
 The cluster is complete at 11 of 11 and every other gate is clean. Writer K is
 past its context and cannot be resumed, so this needs a fresh agent with
@@ -32,7 +104,7 @@ subject per guide. Rewrite by hand, one instance at a time, never with a script.
 Word floors to respect while rewriting: home-theatre-under-30 sits at 4,312 and
 home-theatre-under-20 at 4,320, both within about 120 words of the 4,200 floor.
 
-## 2. Clusters not yet written
+## 3. Clusters not yet written
 
 | List | Count | Cluster | Notes |
 |---|---|---|---|
@@ -44,7 +116,7 @@ home-theatre-under-20 at 4,320, both within about 120 words of the 4,200 floor.
 Each is inside the ~25 ceiling and each is a whole cluster with its families
 intact, so any one of them is a complete job for one writer.
 
-## 3. Owed at registration, coordinator work
+## 4. Owed at registration, coordinator work
 
 - **`relink.mjs` over the whole wave.** Writer I's 13 guides and writer K's 7
   link to published guides from other clusters rather than to their own
@@ -82,3 +154,20 @@ delete them:
 
 A false positive that makes a writer delete a true figure is more expensive than
 a miss, because it converts a gap into a false statement.
+
+
+## 5. Coordinator false positives already cleared, so nobody chases them
+
+- **The banned-phrase grep.** A plain grep for "the record" over the specs
+  reported 17 hits across 9 guides. Every one was **"the recording"** or
+  "the recordings", which is the central noun of the video doorbell class. With
+  a word boundary the count is **zero across all 177 specs**, and the built
+  guides are zero on both the section 7 gate and the wider ban. Acting on the
+  first number would have sent writers to delete 17 correct sentences. Use
+  `\b(the|its|that|this) record\b` and never the bare substring. This is
+  section 4b's "read the record, do not grep it for the shape you expect",
+  arriving from the coordinator's side.
+- **Two cooling pad noise claims**, cleared against the KLIM 6300 RPM figure
+  and the Thermaltake temperature-regulated fan text. See the lessons file.
+- **Three surge protector prose figures**, all correct arithmetic on published
+  figures. See the banked gate results below.
