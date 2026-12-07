@@ -659,3 +659,35 @@ says. **When the floor and the market disagree, the slug goes.**
 - Reusing one `howToChoose` note, `howWeEvaluated` filler or `bestFor` line
   across sibling guides is what trips `cross-dupe`. Vary those at drafting time,
   not after the gate complains.
+
+---
+
+# Added by writer AB, pet cameras. The ban catches more than the set phrases.
+
+## The "record" ban matches a heading and an innocent verb
+
+`selfcheck`'s banned-phrase check also matches the word in a heading such as
+"Where the record lives", and inside an ordinary sentence such as "plans that
+record only on motion", where it is a verb and perfectly fine. **Grep with
+`\b(the|its|that|this) record\b` over the whole joined spec, then READ each hit
+before changing it.** Some are real and some are the verb. A coordinator audit
+made the mirror-image mistake and reported 17 hits that were all "the
+recording", the central noun of the doorbell class.
+
+## Drafting thin and padding costs more than drafting full
+
+Writer AB's thinnest first draft came in at 3,245 gate words and cost more in
+rework than any guide it drafted properly the first time. Heavy per-product
+comparison tables also burn context fast. **Draft full, once.**
+
+## Shared product facts frame at exactly 4, per cluster
+
+In the pet camera pools it was the Tapo's 512GB card limit, the 128GB and 256GB
+card ceilings, "the card is not in the box" and "5GHz only router". Each one is
+a true fact several guides must state. **Phrase each differently in each guide
+from the start**; they are the frames that survive every other repair.
+
+## A record carrying its own price
+
+The Sirwu pet camera record prints a dollar figure in its own feature text.
+Never copy a record's price into copy, whatever the field it sits in.

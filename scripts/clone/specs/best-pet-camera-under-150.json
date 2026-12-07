@@ -592,7 +592,7 @@
   "specDecoder": [
     {
       "spec": "microSD up to 512GB",
-      "meaning": "The Tapo C211 and Anona state it. The card is not in the box and fails with the camera.",
+      "meaning": "The Tapo C211 and Anona state it. The card has to be bought on its own and fails with the camera.",
       "watchFor": "A camera with a card slot and no stated ceiling."
     },
     {

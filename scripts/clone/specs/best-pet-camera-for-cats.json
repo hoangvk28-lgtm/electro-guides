@@ -116,7 +116,7 @@
           "value": "Up to 5 devices"
         }
       ],
-      "description": "Arenti is the choice for a cat that lives in a bigger or darker space, because it is the only pick here that states a night vision range of 32ft from 8 infrared LEDs at 840nm and also joins 5GHz as well as 2.4GHz. It pans and tilts and tracks movement on its own, so when a cat crosses the room the camera swings round to follow. The 5MP sensor is described as 3K, which gives more room to zoom into a shelf than the 1080p cameras do.\n\nIts alerts are the weak point for a cat. The AI motion and sound detection distinguishes humans from other objects, which says nothing about a cat the size of a loaf, so expect a stream of motion notifications until you tighten the detection zone. Storage is a card of up to 256GB that you buy yourself, with cloud as the alternative, and Privacy Mode pauses both the stream and the recording. Up to 5 devices can view at once, which is useful for a household that argues about whose turn it is to check on the cat.\n\nA very small flat does not need a camera with this much range, and the Tapo C200 will do the same work for less fuss. Anyone who wants a meowing alert by name should buy the Furbo instead, since Arenti prints no sound alert for a cat. Arenti is also a less familiar app, so check how it handles notifications before you rely on it.",
+      "description": "Arenti is the choice for a cat that lives in a bigger or darker space, because it is the only pick here that states a night vision range of 32ft from 8 infrared LEDs at 840nm and also joins 5GHz as well as 2.4GHz. It pans and tilts and tracks movement on its own, so when a cat crosses the room the camera swings round to follow. The 5MP sensor is described as 3K, which gives more room to zoom into a shelf than the 1080p cameras do.\n\nIts alerts are the weak point for a cat. The AI motion and sound detection distinguishes humans from other objects, which says nothing about a cat the size of a loaf, so expect a stream of motion notifications until you tighten the detection zone. Storage is cards as large as 256GB that you buy yourself, with cloud as the alternative, and Privacy Mode pauses both the stream and the recording. Up to 5 devices can view at once, which is useful for a household that argues about whose turn it is to check on the cat.\n\nA very small flat does not need a camera with this much range, and the Tapo C200 will do the same work for less fuss. Anyone who wants a meowing alert by name should buy the Furbo instead, since Arenti prints no sound alert for a cat. Arenti is also a less familiar app, so check how it handles notifications before you rely on it.",
       "bestFor": "An owner with a large, dim or open plan space and a dual band router who wants a camera that follows the cat.",
       "pros": [
         "A stated 32ft night vision range suits a big, dark open room",
@@ -308,7 +308,7 @@
         "Sound and light alarm doubles as a security camera at night"
       ],
       "cons": [
-        "Only 2.4GHz is stated and a 5GHz only network cannot join",
+        "Only 2.4GHz is stated and a router set to 5GHz alone will not connect it",
         "No pet or meow alert is named, so motion alerts are generic",
         "The head moves only when you move it, not after the cat"
       ],
@@ -404,7 +404,7 @@
     },
     {
       "criterion": "What a plan gates, and what a card replaces",
-      "explanation": "Furbo's Core camera keeps meowing alerts and 2-way audio with no plan, while Nanny AI alerts and video history need one. PETLIBRO's reels and activity features appear to need a cloud plan. The Tapo C200 writes to cards as big as 512GB, Arenti and VIRTAVO to a card up to 256GB, and a card is not in the box on any of them. A card keeps clips with no plan and loses them with a stolen camera."
+      "explanation": "Furbo's Core camera keeps meowing alerts and 2-way audio with no plan, while Nanny AI alerts and video history need one. PETLIBRO's reels and activity features appear to need a cloud plan. The Tapo C200 writes to cards as big as 512GB, Arenti and VIRTAVO to a card up to 256GB, and a card must be bought separately on any of them. A card keeps clips with no plan and loses them with a stolen camera."
     },
     {
       "criterion": "Night vision for an animal that wakes at night",
