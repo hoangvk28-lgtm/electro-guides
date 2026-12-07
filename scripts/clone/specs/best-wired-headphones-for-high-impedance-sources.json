@@ -173,7 +173,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "The A71 is built for the sources that sit in a bedroom or a practice room: a keyboard, a guitar amplifier, a mixer or a laptop. It includes both a 6.35mm plug and a 3.5mm plug, so there is no adapter to lose, and the cord is a coil that runs from 6.6 to 9.8 feet. The 90 degree swivel lets you keep one ear free to hear a conversation, which is a practical habit for anyone practising next to someone else.\n\nThe shared audio port is the odd feature, because it lets a second pair plug into the first, which splits the same signal two ways. Splitting a source drops the level available to each pair, so it is the place where impedance and sensitivity show up as a quiet headphone. OneOdio prints no ohm figure, so I cannot tell you how well it copes, and against the A71D it gives up the longer 2.2 metre run and gains the coil.\n\nThe driver is 40mm, and the foldable frame suits a gig bag. Pads and headband material are not described in detail, so durability past the first year is an open question. A studio with a high powered amplifier has outgrown it, and a reader who wants a printed load should pick a maker that gives one. For a keyboard player on a budget it is a sensible, plain choice.",
+      "description": "The A71 is built for the sources that sit in a bedroom or a practice room: a keyboard, a guitar amplifier, a mixer or a laptop. It includes both a 6.35mm plug and a 3.5mm plug, so there is no adapter to lose, and the cord is a coil that runs from 6.6 to 9.8 feet. The 90 degree swivel lets you keep one ear free to hear a conversation, which is a practical habit for anyone practising next to someone else.\n\nThe shared audio port is the odd feature, because it lets a second pair plug into the first, which splits the same signal two ways. Splitting a source drops the level available to each pair, so it is the place where impedance and sensitivity show up as a quiet headphone. OneOdio prints no ohm figure, so I cannot tell you how well it copes, and the A71D has the longer 2.2 metre run where this pair has the coil.\n\nThe driver is 40mm, and the foldable frame suits a gig bag. Pads and headband material are not described in detail, so durability past the first year is an open question. A studio with a high powered amplifier has outgrown it, and a reader who wants a printed load should pick a maker that gives one. For a keyboard player on a budget it is a sensible, plain choice.",
       "bestFor": "A bedroom or practice room with a keyboard, a small amp or a laptop and a second listener.",
       "pros": [
         "Ships both 6.35mm and 3.5mm plugs, so no adapter is needed",
@@ -630,7 +630,7 @@
     {
       "task": "Store the pair loose",
       "interval": "After each use",
-      "why": "The FIFINE HD8 coiled leads kink if wrapped tight round the cups, and a loose loop protects the strain relief."
+      "why": "The FIFINE HD8 coiled leads kink if wrapped tight round the cups, so keep the wrap slack to protect the strain relief."
     }
   ],
   "faq": [

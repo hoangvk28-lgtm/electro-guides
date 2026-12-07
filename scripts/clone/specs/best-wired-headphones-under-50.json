@@ -336,7 +336,7 @@
           "value": "Mic not supported on desktops and certain laptops"
         }
       ],
-      "description": "The Botesty is the foldable over ear option, and its real step up is the cable: a 4.9 foot nylon braided cord with a 120 degree curved plug is built to survive a bag better than a straight plastic lead. The mic sits on the cable and the seller says plainly that it is not supported on desktops and certain laptops, which is the sort of platform admission that saves a return. Volume is set on the connected device and not on the headphones.\n\nThe over ear cups rotate 90 degrees and the frame folds, so it packs into a bag for a commute. The memory protein cushions give a comfortable seal for an hour or more. Against the Pro-10 it gives up the 50 millimeter driver and the share port and gains a mic and a folding frame. Against the Skullcandy it gains a headband and over ear comfort and gives up the pocket size.\n\nA desktop user cannot rely on the mic, which is the main limit, and the cushions flake with time. No driver size or range is printed, so the sound is something to hear for yourself. The cord is also long enough to catch on a chair, and a buyer who wants a printed warranty should look at the Skullcandy, since no term is stated here.",
+      "description": "The Botesty is the foldable over ear option, and its real step up is the cable: a 4.9 foot nylon braided cord with a 120 degree curved plug is built to survive a bag better than a straight plastic lead. The mic sits on the cable and the seller says plainly that it is not supported on desktops and certain laptops, which is the sort of platform admission that saves a return. Volume is set on the connected device and not on the headphones.\n\nThe over ear cups rotate 90 degrees and the frame folds, so it packs into a bag for a commute. The memory protein cushions give a comfortable seal for an hour or more. Against the Pro-10 it gives up the 50 millimeter driver and the share port and gains a mic and a folding frame. Against the Skullcandy it gains a headband and over ear comfort and gives up the pocket size.\n\nA desktop user cannot rely on the mic, which is the main limit, and the cushions flake with time. No driver size or range is printed, so the sound is something to hear for yourself. The cord is also long enough to catch on a chair, and since no warranty term is stated here, the Skullcandy is where a printed term can be found.",
       "bestFor": "A commuter or student with a phone who wants a foldable over ear pair with a mic.",
       "pros": [
         "4.9 ft nylon braided cord with a curved plug survives a bag",
@@ -345,8 +345,8 @@
         "Memory protein cushions give a sealed, comfortable fit for an hour"
       ],
       "cons": [
-        "Mic does not work on desktops and certain laptops, per the seller",
-        "No driver size, range or warranty term is printed for this pair",
+        "Seller says the mic is dead on desktops and certain laptops, so check first",
+        "Nothing states the driver size, range or the length of the warranty",
         "Cushions flake with time and the long cord catches on a chair"
       ],
       "rank": 6,
@@ -380,7 +380,7 @@
     },
     {
       "criterion": "Warranty and cord wear",
-      "explanation": "The Skullcandy Jib states a 1 year USA limited warranty and no other pair prints a term. A warranty covers manufacturing faults and not a worn cord, and every pair here has a fixed cable. The Botesty braided cord and the JBL fixed lead are the sturdier designs. Plan for a replacement in two years and keep the receipt for the one pair that states a term. One pair in six prints a warranty term, so the other five are a bet on handling."
+      "explanation": "The Skullcandy Jib states a 1 year USA limited warranty and no other pair prints a term. Every pair here has a fixed cable, and a worn cord is wear, so weigh the warranty term only as protection against factory faults. The Botesty braided cord and the JBL fixed lead are the sturdier designs. Plan for a replacement in two years and keep the receipt for the one pair that states a term. One pair in six prints a warranty term, so the other five are a bet on handling."
     }
   ],
   "howWeEvaluated": [
@@ -609,7 +609,7 @@
     {
       "task": "Cap the empty mic socket",
       "interval": "When the boom is off",
-      "why": "The JBL Quantum 100M2 mic socket collects dust once the boom is detached, and a dirty contact is the commonest cause of a dead mic."
+      "why": "Wipe the JBL Quantum 100M2 mic socket whenever the boom comes off, because dust in it is the commonest reason for a dead mic."
     },
     {
       "task": "Coil the cord loosely",

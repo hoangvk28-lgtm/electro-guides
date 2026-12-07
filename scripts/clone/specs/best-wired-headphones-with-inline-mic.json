@@ -396,7 +396,7 @@
     },
     {
       "criterion": "Warranty against software support",
-      "explanation": "A wired headset has no software, so the only support that matters is the hardware warranty. The Skullcandy Jib states a 1 year USA limited warranty, and the others print no term. A warranty covers manufacturing faults and not a frayed cable after a year of bag life. Do not assume any pair here has a stated term unless the seller prints one, and keep the receipt for the ones that do. Only 1 of the 6 here prints a warranty term, so the others are a bet on the cable."
+      "explanation": "A wired headset has no software, so the only support that matters is the hardware warranty. The Skullcandy Jib states a 1 year USA limited warranty, and the others print no term. After a year of bag life a frayed cable is wear, and no warranty is built to answer that. Do not assume any pair here has a stated term unless the seller prints one, and keep the receipt for the ones that do. Only 1 of the 6 here prints a warranty term, so the others are a bet on the cable."
     }
   ],
   "howWeEvaluated": [
@@ -615,7 +615,7 @@
     {
       "task": "Wipe the 3.5mm plug",
       "interval": "Every month",
-      "why": "The KVIDIO gold plated jack picks up pocket lint, and a dirty contact is the usual cause of a silent mic or a missing channel."
+      "why": "Pocket lint clings to the KVIDIO gold plated jack, and a silent mic or a missing channel is usually just that grime on the contact."
     },
     {
       "task": "Replace flaking cushions",
@@ -625,7 +625,7 @@
     {
       "task": "Coil the cord loosely",
       "interval": "After each use",
-      "why": "The Panasonic 6.5 foot cord is long enough to knot, and a loose loop protects the strain relief where the cord meets the cup."
+      "why": "The Panasonic 6.5 foot cord is long enough to knot, and a slack wrap protects the strain relief where the cord meets the cup."
     },
     {
       "task": "Check the adapter",

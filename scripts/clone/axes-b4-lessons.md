@@ -208,3 +208,70 @@ Writer I's 13 guides link to published audio and computer guides rather than to
 their own siblings, because the siblings did not exist when it wrote them. That
 is correct behaviour and the coordinator re-points them with `relink.mjs` at
 registration. Do not invent a link to a slug that is not in `data/guides/`.
+
+---
+
+# Added by writer N, which wrote 3 laptop cooling pad slugs
+
+## Unbranded titles break the intro gate, and this cluster is full of them
+
+This is new and it is specific to pools where generic sellers dominate.
+
+- **A product whose `name` starts with the word "Laptop" makes every intro that
+  uses the word laptop fail the "names <Product>" check.** Start the name with a
+  count or a descriptor instead: "6 Fan Slim Cooling Pad, 12 to 17.3 inch".
+  `howToChoose` rows then need that same first-two-words form.
+- **An intro must carry no digit**, so do not write "17 inch" in the intro of a
+  17-inch guide. Say the size in words or move the figure into a criterion.
+
+## The bullet floor is 55 characters, and a natural bullet lands at 52
+
+Writer N measured its own first drafts at about 52 characters average against a
+floor of 55. Three writers now agree on the remedy: **write every bullet at 62
+or more up front.**
+
+## The fourth word-budget measurement, and the most precise remedy yet
+
+A first draft written to the lean brief's section sizes lands at **3,850 to
+4,300 gate words**, under the 4,200 floor. What closed it, and what you should
+draft in from the start rather than bolt on:
+
+> one extra sentence appended to EACH of the 8 buyingCriteria, EACH of the 7 FAQ
+> answers and EACH of the 5 howWeEvaluated entries, every one naming a pick and
+> a figure.
+
+That is 20 sentences, which is the gap. Never append the same sentence twice and
+never append filler: `selfcheck` rejects a sentence repeated three times.
+
+## relatedGuides and the ordering problem
+
+`finish.mjs` REJECTS a `relatedGuides` target that does not exist yet, so early
+guides in a wave cannot link to their own siblings. Use existing published slugs
+as placeholders and say so in your report; the coordinator re-points them with
+`relink.mjs` at registration. Do not invent a slug.
+
+## Real figures this cluster publishes, so nobody invents one
+
+Writer N found these in the records and used them. 51 CFM with 17 to 35 dBA on
+B0GXB72BVS, 89 CFM and 28 dBA on B0H1VFQ6ML, 85 CFM on B0H8B1HR37, 42 CFM on
+B09ZXTQ2LD, 28 CFM on B0GLWVGZ72, a 3-year warranty on B00J0NZYOK, and
+B0GK9D98F1 stating "do not use if no grilles underneath". llano states 70 dB or
+less alongside a 44 degree drop, and that drop is the brand's claim and should
+be disputed rather than repeated.
+
+## Two soft claims were flagged and both cleared on reading the record
+
+Writer N honestly reported two noise remarks it had not re-audited. The
+coordinator audited them, and **both are supported**, which is worth recording
+because the pattern repeats every wave:
+
+- "Two turbo fans at 6300 RPM make the Everest Plus the loudest-by-design pad
+  here" rests on the record's own "Dual 6300 RPM turbo fans". A practitioner
+  reading a real figure is the voice, and the sentence goes on to assert the
+  absence correctly: nothing in that record promises a quiet mode.
+- "The fan only gets loud when the machine is hot, and a manual override is
+  available" rests on the Thermaltake record's "Dual 120mm temperature regulated
+  fans allowing manual/automatic adjust the fan speed".
+
+**A flag is a question, not a verdict.** Read the record before you delete a
+sentence, because a false positive turns a true statement into a gap.

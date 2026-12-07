@@ -61,7 +61,7 @@
       ],
       "cons": [
         "Mic is not described as detachable, so it is awkward on a bus",
-        "No isolation figure or warranty term is printed for this pair",
+        "No isolation figure and no warranty length are stated for this pair",
         "Console voice chat often runs through a phone app, not this jack"
       ],
       "rank": 1,
@@ -118,7 +118,7 @@
       ],
       "cons": [
         "Noise cancelling mic wording describes voice focus and not cancelling",
-        "No weight, impedance or warranty term is printed for this pair",
+        "Weight, impedance and warranty length all go unstated for this pair",
         "Mic is not described as detachable, so it is awkward on a bus"
       ],
       "rank": 2,
@@ -344,7 +344,7 @@
           "value": "Not stated"
         }
       ],
-      "description": "The Quantum 100M2 is the cross platform headset with a detachable mic, and it is the pair I would choose for a household where the Switch is one of four devices. JBL says the directional microphone detaches and includes a mute option, and the single 3.5mm jack works across PC, PlayStation, Xbox, Switch, mobile, Mac and VR. A boom that you can take off turns it into plain headphones for a train.\n\nThe memory foam and breathable fabric cushions are a comfort gain for a long session. The spatial sound line is a label: JBL says it is compatible with Windows Sonic on Windows 10 and Xbox One, which is software that the platform supplies and that the Switch does not use. The QuantumSOUND signature is a house tuning with no published curve. Against the PowerA it gains a wider platform list and gives up a stated warranty.\n\nNo weight, driver size or warranty term is printed here, so the headset is an unknown on those axes. The mic socket collects dust when the boom is off, and the cable is fixed. It is a poor pick for a player who wants a licensed product for a child, and a buyer who wants a stated 2 year warranty should choose the PowerA.",
+      "description": "The Quantum 100M2 is the cross platform headset with a detachable mic, and it is the pair I would choose for a household where the Switch is one of four devices. JBL says the directional microphone detaches and includes a mute option, and the single 3.5mm jack works across PC, PlayStation, Xbox, Switch, mobile, Mac and VR. A boom that you can take off turns it into plain headphones for a train.\n\nThe memory foam and breathable fabric cushions are a comfort gain for a long session. The spatial sound line is a label: JBL says it is compatible with Windows Sonic on Windows 10 and Xbox One, which is software that the platform supplies and that the Switch does not use. The QuantumSOUND signature is a house tuning with no published curve. Against the PowerA it gains a wider platform list and gives up a stated warranty.\n\nNo weight, driver size or warranty term is printed here, so the headset is an unknown on those axes. The mic socket collects dust when the boom is off, and the cable is fixed. It is a poor pick for a player who wants a licensed product for a child; the PowerA is the one to choose for a stated 2 year warranty.",
       "bestFor": "A household that shares one headset across a Switch, a console, a PC and a phone.",
       "pros": [
         "Detachable directional mic with mute turns it into plain headphones",
@@ -607,7 +607,7 @@
     {
       "task": "Cap the empty boom socket",
       "interval": "When the boom is off",
-      "why": "The PowerA and JBL sockets collect dust once detached, and a dirty contact is the commonest cause of a dead mic."
+      "why": "Dust gathers in the PowerA and JBL sockets once detached, and that is the commonest reason for a dead mic."
     },
     {
       "task": "Wash the headband",

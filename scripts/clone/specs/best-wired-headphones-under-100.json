@@ -51,7 +51,7 @@
           "value": "Swiveling for storage"
         }
       ],
-      "description": "The ZX110 is the plainest example of the band's best habit: it names its driver and prints its window. Sony states a 1.38 inch neodymium dynamic driver and a 12 Hz to 22 kHz response, and while the window carries no tolerance, it is a figure you can hold against the next pair. The closed on ear cups seal sound in and mute a little of a bus, and the L-shaped plug sits flat against a phone.\n\nThe cups swivel for storage and the 3.94 foot cord is a pocket length. Against the ZX110NC it gives up the noise cancelling circuit and its battery, and gains a lighter, battery free frame that never needs a spare cell. Against the retro over ear pair it gives up the telescoping band and gains a stated range, and it is the one lineup member that names both driver and window.\n\nThe pads press on the ears and tire by the second hour, and the cord is fixed. I would not spend a flight on it if the long seat time is the point, because an on ear cup cannot match an over ear one. No microphone is described, so it will not take a call, and a buyer who needs a headset should choose an earbud with a remote from this list instead.",
+      "description": "The ZX110 is the plainest example of the band's best habit: it names its driver and prints its window. Sony states a 1.38 inch neodymium dynamic driver and a 12 Hz to 22 kHz response, and while the window carries no tolerance, it is a figure you can hold against the next pair. The closed on ear cups seal sound in and mute a little of a bus, and the L-shaped plug sits flat against a phone.\n\nThe cups swivel for storage and the 3.94 foot cord is a pocket length. Against the ZX110NC it gives up the noise cancelling circuit and its battery, and gains a lighter, battery free frame that never needs a spare cell. Against the retro over ear pair it gives up the telescoping band and gains a stated range, and it is the one lineup member that names both driver and window.\n\nBy the second hour the pads are tiring the ears, and the cord is fixed. I would not spend a flight on it if the long seat time is the point, because an on ear cup cannot match an over ear one. No microphone is described, so it will not take a call, and a buyer who needs a headset should choose an earbud with a remote from this list instead.",
       "bestFor": "A phone or laptop listener who wants a named driver and a printed response window.",
       "pros": [
         "Names a 1.38 in neodymium driver and a 12 Hz to 22 kHz window",
@@ -60,7 +60,7 @@
         "Swiveling cups fold flat to fit a bag or a coat pocket with ease"
       ],
       "cons": [
-        "On ear pads press on the ears and tire by the second hour",
+        "Pad pressure on the ear itself becomes tiring by the second hour",
         "No microphone is described, so it cannot take a phone call",
         "Fixed 3.94 ft cord ends the pair if it fails at the plug"
       ],
@@ -119,7 +119,7 @@
       "cons": [
         "The 80 hour battery figure has no stated condition behind it",
         "A cell is a running cost and a point of failure the plain pair avoids",
-        "On ear pads press on the ears however well the cancelling works"
+        "However well the cancelling works, on ear pads still load the ears"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B00NG57H4S?tag=electroguides-amz-20",
@@ -175,7 +175,7 @@
       ],
       "cons": [
         "Works only on Lightning devices, so Android and laptops are out",
-        "No range, driver size or warranty term is printed for the pair",
+        "Range, driver size and warranty length are all left unstated here",
         "Open fit leaks sound and the thin cord wears near the remote"
       ],
       "rank": 3,
@@ -279,7 +279,7 @@
           "value": "None described"
         }
       ],
-      "description": "The Stuffcool pack is the odd item in the band: two pairs of wired USB-C earbuds with an MFi certified plug and a claim of active noise cancellation. MFi is Apple's licensing program for accessories, and the seller says the plug is certified, which is a named standard with a stated scope: it covers connector compatibility with Apple devices and says nothing about sound. The pair works on any USB-C phone, tablet or laptop, according to the seller.\n\nThe noise cancellation claim is the part to question. The seller names no battery and no figure, and a wired earbud with no cell cannot do more than a seal, so I would treat the label as marketing until a power source is named. Against the Motorola it gains a second pair and an MFi plug and gives up the stated warranty and tip sizes. The in-ear fit and the mic and remote are the real features.\n\nTwo pairs in the box is the practical step up, because a spare is the best answer to a cord that fails. The ANC wording gives a false impression of what the pair can do on an aeroplane. A listener who needs real cancelling should choose the ZX110NC, and a buyer who wants a warranty should look at the Motorola.",
+      "description": "The Stuffcool pack is the odd item in the band: two pairs of wired USB-C earbuds with an MFi certified plug and a claim of active noise cancellation. MFi is Apple's licensing program for accessories, and the seller says the plug is certified, which is a named standard with a stated scope: it covers connector compatibility with Apple devices and says nothing about sound. The pair works on any USB-C phone, tablet or laptop, according to the seller.\n\nThe noise cancellation claim is the part to question. The seller names no battery and no figure, and a wired earbud with no cell cannot do more than a seal, so I would treat the label as marketing until a power source is named. Against the Motorola it gains a second pair and an MFi plug and gives up the stated warranty and tip sizes. The in-ear fit and the mic and remote are the real features.\n\nTwo pairs in the box is the practical step up, because a spare is the best answer to a cord that fails. The ANC wording gives a false impression of what the pair can do on an aeroplane. A listener who needs real cancelling should choose the ZX110NC, and the Motorola is where a stated warranty lives.",
       "bestFor": "A household that wants a spare pair and a certified plug for a USB-C phone or tablet.",
       "pros": [
         "Two pairs in the box mean a ready spare when a cord fails",
@@ -604,7 +604,7 @@
     {
       "task": "Check the connector seat",
       "interval": "Whenever sound drops",
-      "why": "The Lightning EarPods plug collects pocket lint, and a dirty contact is the usual cause of one channel."
+      "why": "Pocket lint builds up on the Lightning EarPods plug, and a single dead channel usually clears once it is wiped."
     },
     {
       "task": "Wipe the leather pads",
