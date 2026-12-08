@@ -1,0 +1,31 @@
+#,Category,Title,Slug,Word count
+1,Audio & Video,"DAC Measurements Explained: SINAD, THD+N, Dynamic Range, Output Voltage, and Real-World Audibility",dac-measurements-explained,2191
+2,Audio & Video,"Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",balanced-vs-unbalanced-headphone-outputs,2223
+3,Audio & Video,"Turntable Wow and Flutter Explained: Speed Accuracy, 33⅓ vs 45 RPM, Belt Drive, Direct Drive, and Audible Pitch",turntable-wow-and-flutter-explained,1985
+4,Audio & Video,"Room Correction Explained: Audyssey, Dirac Live, YPAO, Microphone Placement, Target Curves, and What EQ Cannot Fix",room-correction-explained,1972
+5,Audio & Video,"Soundbar Channel Numbers Explained: 2.1, 3.1, 5.1.2, 7.1.4, 11.1.4, Virtual Surround, and Up-Firing Speakers",soundbar-channel-numbers-explained,2023
+6,Audio & Video,"TV Motion Explained: 24p Judder, OLED Stutter, Motion Interpolation, Black Frame Insertion, and Soap Opera Effect",tv-motion-explained,1897
+7,Computers & Laptops,"Monitor PWM Flicker vs DC Dimming: Brightness Control, Flicker Frequency, Duty Cycle, and Eye Comfort",monitor-pwm-flicker-vs-dc-dimming,1832
+8,Computers & Laptops,"OLED Subpixel Layouts Explained: RGB, WRGB, QD-OLED, Text Fringing, PPI, and Desktop Clarity",oled-subpixel-layouts-explained,1837
+9,Computers & Laptops,"GPU VRAM Explained: Texture Resolution, Ray Tracing, Frame Buffers, 8GB vs 12GB vs 16GB, and Stutter",gpu-vram-explained,1837
+10,Computers & Laptops,"DDR5 Timings Explained: CAS Latency, tRCD, tRP, Frequency, True Latency, and Memory Tuning",ddr5-timings-explained,1810
+11,Computers & Laptops,"SSD SLC Cache Explained: Dynamic Cache, TLC/QLC Write Speed, Cache Exhaustion, and Sustained Performance",ssd-slc-cache-explained,1831
+12,Computers & Laptops,"USB Hub Power Budget Explained: Bus-Powered vs Self-Powered Hubs, Port Current, Charging, and Disconnects",usb-hub-power-budget-explained,1840
+13,Computers & Laptops,"Laptop Display Brightness Explained: Nits, Matte vs Glossy, Anti-Reflection, Outdoor Visibility, and HDR Headroom",laptop-display-brightness-explained,1819
+14,Networking & Storage,"Jumbo Frames and MTU Explained: 1500 vs 9000 Bytes, Fragmentation, Path MTU, and NAS Performance",jumbo-frames-and-mtu-explained,1894
+15,Networking & Storage,"SMB vs NFS for NAS: File Sharing, Permissions, Locking, Performance, and Windows/macOS/Linux Compatibility",smb-vs-nfs-for-nas,1803
+16,Networking & Storage,"SMB Multichannel Explained: Multiple NICs, RSS, Link Speed, Failover, and NAS Throughput",smb-multichannel-explained,1823
+17,Networking & Storage,"WireGuard vs OpenVPN for Home Remote Access: Throughput, CPU Load, UDP/TCP, NAT, and Management",wireguard-vs-openvpn-for-home-remote-access,1812
+18,Networking & Storage,"VLANs for Smart Home and IoT: Network Segmentation, Firewall Rules, mDNS, Casting, and Guest Devices",vlans-for-smart-home-and-iot,1851
+19,Networking & Storage,"Zigbee Channel Planning Explained: Wi-Fi Interference, Channels 11-26, Coordinator Placement, and Mesh Reliability",zigbee-channel-planning-explained,1811
+20,Networking & Storage,"NAS Snapshots Explained: Copy-on-Write, Btrfs, Retention, Ransomware Recovery, and Why Snapshots Are Not Backups",nas-snapshots-explained,1833
+21,Networking & Storage,"NAS Drive Hibernation Explained: Spin-Down, Wake Events, Power Savings, Noise, and HDD Start/Stop Cycles",nas-drive-hibernation-explained,1834
+22,Smart Home,"ONVIF Profile T vs RTSP: Camera Interoperability, H.265, Events, Authentication, and NVR Compatibility",onvif-profile-t-vs-rtsp,1807
+23,Smart Home,"Local vs Cloud Smart Home Control: Latency, Internet Outages, Privacy, Automations, and Failure Modes",local-vs-cloud-smart-home-control,1824
+24,Smart Home,"Smart Water Leak Sensors Explained: Placement, Probe Design, Battery Life, Alerts, and Automatic Shutoff Valves",smart-water-leak-sensors-explained,1829
+25,Smart Home,"Smart Smoke and CO Alarms Explained: Interconnect, Hardwired vs Battery, Sensors, App Alerts, and Replacement Life",smart-smoke-and-co-alarms-explained,1814
+26,Smart Home,"Smart Thermostat Geofencing and Occupancy Explained: Presence, Setbacks, Recovery Time, and False Away Events",smart-thermostat-geofencing-and-occupancy-explained,1833
+27,Home Appliances,"Heat Pump vs Condenser vs Vented Dryers: Energy Use, Cycle Time, Venting, Condensate, and Fabric Care",heat-pump-vs-condenser-vs-vented-dryers,1809
+28,Kitchen Electronics,"Induction Cooktop Power Sharing Explained: 1800W vs 3600W Zones, Boost Mode, Pan Size, and Circuit Limits",induction-cooktop-power-sharing-explained,1836
+29,Home Appliances,"Washing Machine Capacity and Efficiency Explained: Cubic Feet, Load Size, IMEF, IWF, Spin Speed, and Water Use",washing-machine-capacity-and-efficiency-explained,1805
+30,Home Appliances,"Room Air Conditioner Sizing Explained: BTU, CEER, Inverter vs Fixed-Speed, Humidity, and Oversizing",room-air-conditioner-sizing-explained,1815

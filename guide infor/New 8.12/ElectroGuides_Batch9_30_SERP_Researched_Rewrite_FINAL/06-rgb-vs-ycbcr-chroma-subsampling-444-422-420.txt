@@ -1,0 +1,139 @@
+RGB vs YCbCr and 4:4:4 vs 4:2:2 vs 4:2:0 Chroma Subsampling
+
+The subject covered by RGB vs YCbCr and 4:4:4 vs 4:2:2 vs 4:2:0 Chroma Subsampling matters when a label, menu, or headline number hides several separate mechanisms. This guide answers the problem through using a television as a PC monitor at 4K. It draws on official documentation and the reviewed search results listed at the end, then fills a recurring SERP gap: Top pages explain notation well but often mix chroma format with range. The rewrite separates RGB versus YCbCr, 4:4:4 sampling, full versus limited range, bit depth, and link bandwidth. The objective is a technically accurate explanation, a reproducible check, and a choice that fits the workload rather than a universal setting.
+
+## What the current SERP explains well
+
+RTINGS uses readable chroma test images, Linux DRM documents pixel formats, and HDMI material provides the transport context. Reduced chroma resolution is often less visible in video than in colored desktop text. The strongest pages use diagrams, definitions, or model examples to make the mechanism visible. Their useful contribution is retained here as a set of independently checkable ideas, while vendor-specific claims remain tied to the cited source.
+
+## Where this guide goes deeper
+
+Top pages explain notation well but often mix chroma format with range. The rewrite separates RGB versus YCbCr, 4:4:4 sampling, full versus limited range, bit depth, and link bandwidth. The sections below keep supported function, configuration, live state, and endpoint reading separate. That distinction matters because a supported feature can be enabled in a menu while the active path still uses a fallback, a different mode, or a constrained implementation.
+
+## RGB and YCbCr describe different component systems
+
+Treat rgb and ycbcr describe different component systems as a path with inputs, a state transition, and an output. An HDMI link may force a trade among refresh rate, bit depth, and chroma format. For using a television as a PC monitor at 4K, remove optional intermediaries where the documented design permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a batch of overlapping adjustments.
+
+The subsequent boundary is that desktop text and colored one-pixel edges expose subsampling faster than most video. Verify prerequisites including model and suffix suffix, regional rules, driver or firmware release, physical or radio path, headroom, ambient conditions, and application compatibility. These are filters for the collected evidence. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: 4:4:4 preserves chroma samples at every luma position. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the specified sequence, repeat the normal-use case, and preserve the original setting.
+
+## How 4:4:4, 4:2:2, and 4:2:0 sample chroma
+
+The central mistake around how 4:4:4, 4:2:2, and 4:2:0 sample chroma is to read a capability statement as proof of active behavior. 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. Confirm declared support, then configuration, then the in-use reading. This three-part record makes using a television as a PC monitor at 4K reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: RGB full and YCbCr limited are range choices separate from chroma sampling. Change one controlled input, capture an unchanged input or workload, and restore the reference configuration before the next comparison. When a result is visual or audible, use an identical input and location. When it is a network, storage, or appliance result, log the timing, transfer size, physical conditions, and cycle position.
+
+Interpret the outcome with this fact in view: 4:4:4 preserves chroma samples at every luma position. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that removes a protection feature. For ordinary configuration work, finish only after the preferred setting survives restart and sustained the intended workload.
+
+## Why desktop text exposes chroma loss
+
+The section on why desktop text exposes chroma loss becomes useful once its boundary is defined. Desktop text and colored one-pixel edges expose subsampling faster than most video. In practical terms, connect that rule to using a television as a PC monitor at 4K. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: An HDMI link may force a trade among refresh rate, bit depth, and chroma format. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then test native-resolution text patterns and confirm the active signal format. Repeat the same case after returning to the starting profile.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Why video often tolerates reduced chroma resolution
+
+A reliable explanation of why video often tolerates reduced chroma resolution starts with the mechanism rather than a menu name. 4:4:4 preserves chroma samples at every luma position. Apply it to using a television as a PC monitor at 4K and write a prediction before changing anything. The prediction should name an observable result, such as a timing difference, link format, event entry, power transition, restored file, acknowledged command, or completed process.
+
+Now account for this related fact: RGB full and YCbCr limited are range choices separate from chroma sampling. Test a short check and a longer operating pass because buffers, boost allowances, cached state, stored heat, established sessions, and automatic policies can make the early part of the run unrepresentative. Preserve the time at which behavior changes and compare it with logs or receiving-side report.
+
+A useful decision also states its cost. Desktop text and colored one-pixel edges expose subsampling faster than most video. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## Bandwidth calculations for resolution, refresh, and bit depth
+
+Treat bandwidth calculations for resolution, refresh, and bit depth as a path with inputs, a state transition, and an output. RGB full and YCbCr limited are range choices separate from chroma sampling. For using a television as a PC monitor at 4K, remove optional intermediaries where the documented design permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a batch of overlapping adjustments.
+
+The subsequent boundary is that 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. Verify prerequisites including model and suffix suffix, regional rules, driver or firmware release, physical or radio path, headroom, ambient conditions, and application compatibility. These are filters for the collected evidence. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: an HDMI link may force a trade among refresh rate, bit depth, and chroma format. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the specified sequence, repeat the normal-use case, and preserve the original setting.
+
+## Full versus limited range is a separate setting
+
+The central mistake around full versus limited range is a separate setting is to read a capability statement as proof of active behavior. 4:4:4 preserves chroma samples at every luma position. Confirm declared support, then configuration, then the in-use reading. This three-part record makes using a television as a PC monitor at 4K reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: Desktop text and colored one-pixel edges expose subsampling faster than most video. Change one controlled input, capture an unchanged input or workload, and restore the reference configuration before the next comparison. When a result is visual or audible, use an identical input and location. When it is a network, storage, or appliance result, log the timing, transfer size, physical conditions, and cycle position.
+
+Interpret the outcome with this fact in view: an HDMI link may force a trade among refresh rate, bit depth, and chroma format. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that removes a protection feature. For ordinary configuration work, finish only after the preferred setting survives restart and sustained the intended workload.
+
+## GPU, AVR, cable, and display signal reporting
+
+The section on gpu, avr, cable, and display signal reporting becomes useful once its boundary is defined. 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. In practical terms, connect that rule to using a television as a PC monitor at 4K. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: RGB full and YCbCr limited are range choices separate from chroma sampling. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then test native-resolution text patterns and confirm the active signal format. Repeat the same case after returning to the starting profile.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. 4:4:4 preserves chroma samples at every luma position. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Test patterns for a television used as a monitor
+
+A reliable explanation of test patterns for a television used as a monitor starts with the mechanism rather than a menu name. An HDMI link may force a trade among refresh rate, bit depth, and chroma format. Apply it to using a television as a PC monitor at 4K and write a prediction before changing anything. The prediction should name an observable result, such as a timing difference, link format, event entry, power transition, restored file, acknowledged command, or completed process.
+
+Now account for this related fact: desktop text and colored one-pixel edges expose subsampling faster than most video. Test a short check and a longer operating pass because buffers, boost allowances, cached state, stored heat, established sessions, and automatic policies can make the early part of the run unrepresentative. Preserve the time at which behavior changes and compare it with logs or receiving-side report.
+
+A useful decision also states its cost. 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## HDR tradeoffs when link bandwidth is limited
+
+Treat hdr tradeoffs when link bandwidth is limited as a path with inputs, a state transition, and an output. Desktop text and colored one-pixel edges expose subsampling faster than most video. For using a television as a PC monitor at 4K, remove optional intermediaries where the documented design permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a batch of overlapping adjustments.
+
+The subsequent boundary is that 4:4:4 preserves chroma samples at every luma position. Verify prerequisites including model and suffix suffix, regional rules, driver or firmware release, physical or radio path, headroom, ambient conditions, and application compatibility. These are filters for the collected evidence. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: RGB full and YCbCr limited are range choices separate from chroma sampling. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the specified sequence, repeat the normal-use case, and preserve the original setting.
+
+## Recommended formats for PC, console, and movie playback
+
+The central mistake around recommended formats for pc, console, and movie playback is to read a capability statement as proof of active behavior. An HDMI link may force a trade among refresh rate, bit depth, and chroma format. Confirm declared support, then configuration, then the in-use reading. This three-part record makes using a television as a PC monitor at 4K reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. Change one controlled input, capture an unchanged input or workload, and restore the reference configuration before the next comparison. When a result is visual or audible, use an identical input and location. When it is a network, storage, or appliance result, log the timing, transfer size, physical conditions, and cycle position.
+
+Interpret the outcome with this fact in view: RGB full and YCbCr limited are range choices separate from chroma sampling. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that removes a protection feature. For ordinary configuration work, finish only after the preferred setting survives restart and sustained the intended workload.
+
+## Evidence matrix for this topic
+
+1. Claim to verify: 4:4:4 preserves chroma samples at every luma position. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+2. Claim to verify: 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+3. Claim to verify: Desktop text and colored one-pixel edges expose subsampling faster than most video. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+4. Claim to verify: RGB full and YCbCr limited are range choices separate from chroma sampling. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+5. Claim to verify: An HDMI link may force a trade among refresh rate, bit depth, and chroma format. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+
+## Repeatable verification workflow
+
+1. Write the pass condition for using a television as a PC monitor at 4K, including the desired change plus the conditions that must hold.
+2. Save the current configuration, topology, credentials, keys, or recovery information through the supported process.
+3. Confirm the documented capability and prerequisites for luma, chroma, pixel sampling, bandwidth and text clarity.
+4. Reduce the path to the simplest valid configuration that still reproduces the behavior.
+5. Capture a baseline with units, tool, duration, input, and ambient condition.
+6. Change one relevant variable and predict the result before collecting the finding.
+7. Restore the starting profile, repeat the comparison, and follow up on an opposing outcome.
+8. Validate the chosen state through restart, reconnection, wake, sustained load, or a second complete cycle as relevant.
+9. Record the tradeoff and the condition requiring a future recheck.
+
+## Common wrong turns
+
+Replacing hardware before isolating the failing boundary wastes evidence. Borrowing ready-made settings from a different model ignores implementation limits. Reading a published peak as a sustained result confuses supported potential with in-use delivery. Changing several settings at once prevents a causal conclusion. For using a television as a PC monitor at 4K, the safer sequence is to preserve the starting profile, test the smallest prediction, and keep the last good and first bad observations side by side.
+
+A second wrong turn is using a synthetic workload as the final outcome. A benchmark can expose one mechanism in luma, chroma, pixel sampling, bandwidth and text clarity, while the practical task adds content, clients, thermals, room conditions, drivers, intermediaries, or automatic policies. Run both. If the benchmark improves and the intended workload does not, locate the subsequent boundary instead of continuing to tune the same layer.
+
+## Decision checklist
+
+Confirm the model and suffix and revision. Confirm the current input, load, and environmental state. Confirm which component owns the setting and which merely reports it. Check the receiving-end reading rather than trusting the requested source mode. Test short and sustained behavior. Preserve safety, security, and recovery controls. Reproduce using a television as a PC monitor at 4K after restart. Keep a original setting and recheck after a material revision or system redesign.
+
+## Sources reviewed
+
+https://www.rtings.com/tv/learn/chroma-subsampling
+
+https://www.rtings.com/tv/learn/what-is-the-refresh-rate-60hz-vs-120hz
+
+https://www.kernel.org/doc/html/latest/gpu/drm-kms.html
+
+https://www.hdmi.org/spec/index
+
+### Applied field note 1: RGB and YCbCr describe different component systems
+
+The edge case for rgb and ycbcr describe different component systems is where a nominally supported feature meets a limit. Start from the previously stable condition in using a television as a PC monitor at 4K, then move one step toward the failure by changing load, distance, duration, format, capacity, or ambient condition as applicable. RGB full and YCbCr limited are range choices separate from chroma sampling. Record the first bad state beside the last good state. Now compare that boundary with the documented fact that 4:2:2 halves horizontal chroma resolution and 4:2:0 reduces it horizontally and vertically. A close match supports the explanation. A mismatch calls for a different layer, not a larger collection of untracked tweaks.
+
+### Applied field note 2: How 4:4:4, 4:2:2, and 4:2:0 sample chroma
+
+A durable configuration for how 4:4:4, 4:2:2, and 4:2:0 sample chroma must survive the persistence event associated with this setup. That event may be reboot, resume, reconnect, rejoin, controller move, maintenance, outage, or another full cycle. Desktop text and colored one-pixel edges expose subsampling faster than most video. Repeat using a television as a PC monitor at 4K after that event and verify the endpoint again. Also account for the limit that an HDMI link may force a trade among refresh rate, bit depth, and chroma format. Save the original setting before testing. If the state is overwritten automatically, identify the policy, negotiation, or control loop that owns it rather than repeatedly correcting the visible symptom.

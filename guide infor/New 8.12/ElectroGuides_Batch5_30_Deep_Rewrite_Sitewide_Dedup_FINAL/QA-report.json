@@ -1,0 +1,76 @@
+{
+  "articles": 30,
+  "total_words": 60431,
+  "min_words": 1872,
+  "median_words": 1986.5,
+  "max_words": 2244,
+  "within_exact_duplicate_paragraphs": 0,
+  "within_exact_duplicate_long_sentences": 0,
+  "within_max_8word_jaccard": {
+    "files": [
+      "14-wifi-channel-width-20-40-80-160-320mhz.html",
+      "16-wifi-router-placement-antennas-dead-zones.html"
+    ],
+    "score": 0.010802469135802469
+  },
+  "eight_word_phrases_in_5_or_more_articles": 20,
+  "cross_batch_exact_paragraph_matches": 0,
+  "cross_batch_exact_long_sentence_matches": 0,
+  "cross_batch_max_8word_jaccard": {
+    "files": [
+      "11-usb-c-monitors-as-laptop-docks.html",
+      "ElectroGuides_Batch4_FINAL_MANUAL_REWRITE.zip::09-docking-station-ethernet-usb-bandwidth-contention.html"
+    ],
+    "score": 0.0015787099684258007
+  },
+  "title_overlap_ge_0_62": 0,
+  "em_dash_count": 0,
+  "word_counts": {
+    "01-headphone-impedance-sensitivity-amp-matching.html": 2244,
+    "02-bluetooth-audio-latency-troubleshooting.html": 2160,
+    "03-anc-vs-passive-noise-isolation-transparency-mode.html": 2101,
+    "04-pcm-vs-bitstream-for-soundbars.html": 1968,
+    "05-soundbar-lip-sync-audio-delay-troubleshooting.html": 2168,
+    "06-hdmi-2-2-ultra96-cables-explained.html": 1990,
+    "07-displayport-vs-hdmi-gaming-monitor.html": 2049,
+    "08-monitor-overdrive-explained.html": 2018,
+    "09-vrr-adaptive-sync-freesync-gsync-explained.html": 2073,
+    "10-hdr-monitor-brightness-local-dimming-color-volume.html": 2198,
+    "11-usb-c-monitors-as-laptop-docks.html": 1957,
+    "12-usb-c-cables-power-data-video-specs.html": 2100,
+    "13-6-ghz-wi-fi-explained.html": 1978,
+    "14-wifi-channel-width-20-40-80-160-320mhz.html": 2038,
+    "15-mesh-wi-fi-node-placement-guide.html": 2048,
+    "16-wifi-router-placement-antennas-dead-zones.html": 1952,
+    "17-nas-raid-1-5-6-10-shr-explained.html": 2056,
+    "18-nas-raid-rebuild-time-explained.html": 2046,
+    "19-ssd-endurance-tbw-dwpd-tlc-qlc.html": 1951,
+    "20-nas-ssd-cache-read-write-when-useful.html": 1962,
+    "21-matter-fabrics-and-multi-admin-explained.html": 1940,
+    "22-thread-border-router-mesh-extender-sleepy-device.html": 1910,
+    "23-smart-plug-scheduling-and-offline-control.html": 1967,
+    "24-video-doorbell-power-and-chime-wiring-explained.html": 1955,
+    "25-poe-vs-wifi-security-cameras.html": 1983,
+    "26-air-purifier-noise-vs-cadr.html": 1927,
+    "27-air-purifier-ionizers-and-ozone-explained.html": 1937,
+    "28-air-purifier-placement-noise-airflow.html": 1998,
+    "29-dehumidifier-drainage-and-defrost-guide.html": 1872,
+    "30-ultrasonic-vs-evaporative-vs-warm-mist-humidifier.html": 1885
+  },
+  "replaced_topics": {
+    "2": "Bluetooth Audio Latency Troubleshooting: A2DP Buffering, Game Modes, USB Dongles, and Lip-Sync",
+    "4": "PCM vs Bitstream for Soundbars: Dolby Digital Plus, TrueHD, DTS, TV Passthrough, and eARC",
+    "6": "HDMI 2.2 Ultra96 Cables Explained: 48Gbps vs 96Gbps, Certification, Active Cables, and Long Runs",
+    "8": "Monitor Overdrive Explained: Response Time, Overshoot, Variable Overdrive, and Best Settings for VRR",
+    "11": "USB-C Monitors as Laptop Docks: Power Delivery, DisplayPort Alt Mode, USB Hub Speed, Ethernet, and Bandwidth Sharing",
+    "13": "6 GHz Wi-Fi Explained: Wi-Fi 6E/7 Coverage, Channel Width, PSC, Interference, and When It Helps",
+    "15": "Mesh Wi-Fi Node Placement Guide: Spacing, Signal Strength, Overlap, Capacity, and When to Add a Node",
+    "18": "NAS RAID Rebuild Time Explained: Drive Size, Throughput, Degraded Performance, URE Risk, and Recovery Planning",
+    "21": "Matter Fabrics and Multi-Admin Explained: Controllers, Commissioners, Credentials, Sharing Devices, and Reset Behavior",
+    "23": "Smart Plug Scheduling and Offline Control: Local vs Cloud Automations, Power Restore, Wi-Fi Outages, and Reliability",
+    "24": "Video Doorbell Power and Chime Wiring Explained: Transformers, Mechanical Chimes, Power Kits, Battery Trickle Charging, and Bypass Modes",
+    "26": "Air Purifier Noise vs CADR: Sleep Mode, Fan Speed, Bedroom Sizing, and Clean Air at the Noise Level You Can Tolerate",
+    "27": "Air Purifier Ionizers and Ozone Explained: Electrostatic Cleaning, Bipolar Ionization, Ozone Risk, and When to Disable It",
+    "29": "Dehumidifier Drainage and Defrost Guide: Gravity Hoses, Condensate Pumps, Low-Temperature Operation, and Continuous Use"
+  }
+}

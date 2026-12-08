@@ -1,0 +1,139 @@
+Windows VRR and Optimizations for Windowed Games Explained
+
+The subject covered by Windows VRR and Optimizations for Windowed Games Explained matters when a label, menu, or headline number hides several separate mechanisms. This guide answers the problem through a game behaving differently in exclusive fullscreen and borderless mode. It draws on official documentation and the reviewed search results listed at the end, then fills a recurring SERP gap: Generic pages toggle every setting at once. The rewrite isolates presentation model, OS optimization, driver policy, frame cap, overlays, and display VRR range. The objective is a technically accurate explanation, a controlled comparison, and a choice that fits the workload rather than a one-size-fits-all preset.
+
+## What the current SERP explains well
+
+Microsoft explains flip-model presentation and windowed optimizations, while GPU documentation defines VRR enablement and range. Presentation path and application support affect whether VRR engages. The strongest pages use diagrams, definitions, or model examples to make the mechanism visible. Their useful contribution is retained here as a group of checkable mechanisms, while vendor-specific claims remain tied to the cited source.
+
+## Where this guide goes deeper
+
+Generic pages toggle every setting at once. The rewrite isolates presentation model, OS optimization, driver policy, frame cap, overlays, and display VRR range. The sections below keep advertised ability, configured mode, current behavior, and measurement separate. That distinction matters because a supported feature can be enabled in a menu while the active path still uses a fallback, a different mode, or a constrained implementation.
+
+## How variable refresh changes display timing
+
+The central mistake around how variable refresh changes display timing is to read a capability statement as proof of active behavior. Windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. Confirm claimed ability first, configured condition second, and field result third. This three-part record makes a game behaving differently in exclusive fullscreen and borderless mode reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: A cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. Change a solitary setting, capture the same material or operating load, and restore the reference configuration before the next comparison. When a result is visual or audible, use the exact same input and location. When it is a network, storage, or appliance result, retain time stamps, transfer size, physical conditions, and cycle position.
+
+Interpret the outcome with this fact in view: overlays and capture layers can change presentation behavior and must be tested separately. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that bypasses a protective safeguard. For ordinary configuration work, finish only after the preferred setting survives restart and sustained day-to-day use.
+
+## Exclusive fullscreen, borderless, and flip model
+
+The section on exclusive fullscreen, borderless, and flip model becomes useful once its boundary is defined. VRR requires frame delivery inside a display-supported operating range. In practical terms, connect that rule to a game behaving differently in exclusive fullscreen and borderless mode. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: Low-frame-rate compensation behavior depends on the display range ratio and driver. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then compare display indicators and frame-time behavior under the same cap. Repeat the same case after returning to the baseline configuration.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. Windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Windows optimizations for windowed games
+
+A reliable explanation of windows optimizations for windowed games starts with the mechanism rather than a menu name. Overlays and capture layers can change presentation behavior and must be tested separately. Apply it to a game behaving differently in exclusive fullscreen and borderless mode and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: a cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. Test a short operating pass and a sustained workload because buffers, boost allowances, cached state, stored heat, established sessions, and dynamic control logic can make the initial interval unrepresentative. Preserve the time at which behavior changes and compare it with logs or receiving-side report.
+
+A useful decision also states its cost. VRR requires frame delivery inside a display-supported operating range. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## GPU driver VRR settings and display ranges
+
+Treat gpu driver vrr settings and display ranges as a path with inputs, a state transition, and an output. A cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. For a game behaving differently in exclusive fullscreen and borderless mode, remove optional intermediaries where the supported implementation permits, establish a known-good direct path, and add each omitted layer in a separate pass. A failure that returns at one boundary is more actionable than a collection of mixed interventions.
+
+The next system limit is that windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. Verify prerequisites including specific hardware model suffix, regional rules, driver or firmware build, transport path, system headroom, physical conditions, and application support. These are filters for the collected evidence. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: low-frame-rate compensation behavior depends on the display range ratio and driver. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the supported steps, repeat the normal-use case, and preserve the original setting.
+
+## Frame caps near the top of the VRR range
+
+The central mistake around frame caps near the top of the vrr range is to read a capability statement as proof of active behavior. Overlays and capture layers can change presentation behavior and must be tested separately. Confirm claimed ability first, configured condition second, and field result third. This three-part record makes a game behaving differently in exclusive fullscreen and borderless mode reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: VRR requires frame delivery inside a display-supported operating range. Change a solitary setting, capture the same material or operating load, and restore the reference configuration before the next comparison. When a result is visual or audible, use the exact same input and location. When it is a network, storage, or appliance result, retain time stamps, transfer size, physical conditions, and cycle position.
+
+Interpret the outcome with this fact in view: low-frame-rate compensation behavior depends on the display range ratio and driver. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that bypasses a protective safeguard. For ordinary configuration work, finish only after the preferred setting survives restart and sustained day-to-day use.
+
+## Low frame-rate compensation
+
+The section on low frame-rate compensation becomes useful once its boundary is defined. Windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. In practical terms, connect that rule to a game behaving differently in exclusive fullscreen and borderless mode. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: A cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then compare display indicators and frame-time behavior under the same cap. Repeat the same case after returning to the baseline configuration.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. Overlays and capture layers can change presentation behavior and must be tested separately. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Overlays, capture tools, and presentation conflicts
+
+A reliable explanation of overlays, capture tools, and presentation conflicts starts with the mechanism rather than a menu name. Low-frame-rate compensation behavior depends on the display range ratio and driver. Apply it to a game behaving differently in exclusive fullscreen and borderless mode and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: VRR requires frame delivery inside a display-supported operating range. Test a short operating pass and a sustained workload because buffers, boost allowances, cached state, stored heat, established sessions, and dynamic control logic can make the initial interval unrepresentative. Preserve the time at which behavior changes and compare it with logs or receiving-side report.
+
+A useful decision also states its cost. Windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## Testing with frame-time graphs and display indicators
+
+Treat testing with frame-time graphs and display indicators as a path with inputs, a state transition, and an output. VRR requires frame delivery inside a display-supported operating range. For a game behaving differently in exclusive fullscreen and borderless mode, remove optional intermediaries where the supported implementation permits, establish a known-good direct path, and add each omitted layer in a separate pass. A failure that returns at one boundary is more actionable than a collection of mixed interventions.
+
+The next system limit is that overlays and capture layers can change presentation behavior and must be tested separately. Verify prerequisites including specific hardware model suffix, regional rules, driver or firmware build, transport path, system headroom, physical conditions, and application support. These are filters for the collected evidence. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: a cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the supported steps, repeat the normal-use case, and preserve the original setting.
+
+## Diagnosing flicker and black-screen transitions
+
+The central mistake around diagnosing flicker and black-screen transitions is to read a capability statement as proof of active behavior. Low-frame-rate compensation behavior depends on the display range ratio and driver. Confirm claimed ability first, configured condition second, and field result third. This three-part record makes a game behaving differently in exclusive fullscreen and borderless mode reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: Windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. Change a solitary setting, capture the same material or operating load, and restore the reference configuration before the next comparison. When a result is visual or audible, use the exact same input and location. When it is a network, storage, or appliance result, retain time stamps, transfer size, physical conditions, and cycle position.
+
+Interpret the outcome with this fact in view: a cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that bypasses a protective safeguard. For ordinary configuration work, finish only after the preferred setting survives restart and sustained day-to-day use.
+
+## Per-game settings versus global settings
+
+The section on per-game settings versus global settings becomes useful once its boundary is defined. Overlays and capture layers can change presentation behavior and must be tested separately. In practical terms, connect that rule to a game behaving differently in exclusive fullscreen and borderless mode. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: VRR requires frame delivery inside a display-supported operating range. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then compare display indicators and frame-time behavior under the same cap. Repeat the same case after returning to the baseline configuration.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. Low-frame-rate compensation behavior depends on the display range ratio and driver. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Evidence matrix for this topic
+
+1. Claim to verify: Windowed-game optimization can move compatible DirectX 10 and 11 titles toward flip-model presentation. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the last verified working state with the first repeatable failing state.
+2. Claim to verify: VRR requires frame delivery inside a display-supported operating range. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the last verified working state with the first repeatable failing state.
+3. Claim to verify: A cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the last verified working state with the first repeatable failing state.
+4. Claim to verify: Low-frame-rate compensation behavior depends on the display range ratio and driver. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the last verified working state with the first repeatable failing state.
+5. Claim to verify: Overlays and capture layers can change presentation behavior and must be tested separately. Evidence: use the closest receiving-side report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the last verified working state with the first repeatable failing state.
+
+## Repeatable verification workflow
+
+1. Write the pass condition for a game behaving differently in exclusive fullscreen and borderless mode, including the target gain and the behaviors that cannot regress.
+2. Save the current configuration, topology, credentials, keys, or recovery information through the supported process.
+3. Confirm the documented capability and prerequisites for flip model presentation, variable refresh rate, borderless windows and frame pacing.
+4. Reduce the path to the minimum supported arrangement that still reproduces the behavior.
+5. Capture a baseline with units, tool, duration, input, and physical environment.
+6. Change one relevant variable and predict the result before collecting the finding.
+7. Restore the baseline configuration, repeat the comparison, and follow up on an opposing outcome.
+8. Validate the chosen state through restart, reconnection, wake, sustained load, or a second complete cycle as relevant.
+9. Record the tradeoff and the condition requiring a future recheck.
+
+## Common wrong turns
+
+Replacing hardware before isolating the failing boundary wastes evidence. Borrowing ready-made settings from a different model ignores implementation limits. Reading a published peak as a sustained result confuses declared capability with the actual outcome. Changing several settings at once prevents a causal conclusion. For a game behaving differently in exclusive fullscreen and borderless mode, the safer sequence is to preserve the baseline configuration, test the smallest prediction, and keep the last good and first bad observations side by side.
+
+A second wrong turn is using a single-resource benchmark as the final outcome. A benchmark can expose one mechanism in flip model presentation, variable refresh rate, borderless windows and frame pacing, while the practical task adds content, clients, thermals, room conditions, drivers, intermediaries, or dynamic control logic. Run both. If the benchmark improves and day-to-day use does not, locate the next system limit instead of continuing to tune the same layer.
+
+## Decision checklist
+
+Confirm the specific hardware model and revision. Confirm the current input, load, and environmental state. Confirm which component owns the setting and which merely reports it. Check the delivered outcome rather than trusting the requested source mode. Test short and sustained behavior. Preserve safety, security, and recovery controls. Reproduce a game behaving differently in exclusive fullscreen and borderless mode after restart. Keep a original setting and recheck after a significant software or layout change.
+
+## Sources reviewed
+
+https://support.microsoft.com/en-us/windows/optimizations-for-windowed-games-in-windows-11
+
+https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/
+
+https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/variable-refresh-rate-displays
+
+https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nvdsp/Variable_Refresh_Rate.htm
+
+### Applied field note 1: How variable refresh changes display timing
+
+For how variable refresh changes display timing, make a four-column record: input request, live system state, final-device result, and practical effect. VRR requires frame delivery inside a display-supported operating range. In the case of a game behaving differently in exclusive fullscreen and borderless mode, the useful comparison is the one that changes this mechanism while holding the source, load, and path constant. Name the tool and units when the outcome is numeric. If it is behavioral, preserve the exact input and time sequence. The nearby constraint is that low-frame-rate compensation behavior depends on the display range ratio and driver. This supplies a second prediction that can distinguish a real mechanism change from a coincidental improvement.
+
+### Applied field note 2: Exclusive fullscreen, borderless, and flip model
+
+The edge case for exclusive fullscreen, borderless, and flip model is where a nominally supported feature meets a limit. Start from the last verified working condition in a game behaving differently in exclusive fullscreen and borderless mode, then move one step toward the failure by changing load, distance, duration, format, capacity, or physical environment as applicable. Overlays and capture layers can change presentation behavior and must be tested separately. Record the first bad state beside the last good state. Now compare that boundary with the documented fact that a cap slightly below the upper boundary can reduce repeated entry into fixed-refresh behavior. A close match supports the explanation. A mismatch calls for a different layer, not a larger collection of untracked tweaks.

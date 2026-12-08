@@ -56,6 +56,7 @@ for (const [a, b] of OVERRIDES.crossLinkPairs ?? []) {
 const CATEGORY_SLUGS = {
   "audio & video": "audio-video",
   "computers & laptops": "computers-laptops",
+  "computers & displays": "computers-laptops",
   "networking & storage": "networking-storage",
   "smart home": "smart-home",
   "home appliances": "home-appliances",
@@ -164,7 +165,9 @@ for (const dir of dirs) {
 
     const csvDesc = (row.meta_description ?? "").trim();
     const htmlDesc = raw.match(/<meta name="description" content="([^"]*)"/)?.[1]?.trim() ?? "";
-    const description = csvDesc || htmlDesc || (ov.metaDescription ?? "").trim();
+    // The overrides file wins: it is where a bundle's short or missing
+    // description gets rewritten into CLAUDE.md's 120..160 band.
+    const description = (ov.metaDescription ?? "").trim() || csvDesc || htmlDesc;
     if (!description) { problems.push(`${slug}: no meta description in the CSV, the HTML or the overrides`); continue; }
     if (description.length < 120) problems.push(`${slug}: description is ${description.length} chars, under the 120 floor`);
 

@@ -1,0 +1,44 @@
+#,Slug,Source,URL
+1,headphone-impedance-sensitivity-amp-matching,https://www.rtings.com/headphones/learn/how-to-make-headphones-louder,https://www.rtings.com/headphones/learn/how-to-make-headphones-louder
+1,headphone-impedance-sensitivity-amp-matching,https://www.rtings.com/headphones/learn/how-we-test,https://www.rtings.com/headphones/learn/how-we-test
+2,bluetooth-audio-latency-troubleshooting,Bluetooth A2DP 1.4.1,https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/a2dp_v1-4-1_1752513648/A2DP_v1.4.1/out/en/index-en.html
+2,bluetooth-audio-latency-troubleshooting,Bluetooth LE Audio LC3 latency,https://www.bluetooth.com/wp-content/uploads/2025/01/Introduction-to-LE-Audio-2.0.pdf
+3,anc-vs-passive-noise-isolation-transparency-mode,https://www.rtings.com/headphones/learn/how-we-test,https://www.rtings.com/headphones/learn/how-we-test
+3,anc-vs-passive-noise-isolation-transparency-mode,https://www.rtings.com/headphones/learn/bluetooth-versions-comparison-profiles,https://www.rtings.com/headphones/learn/bluetooth-versions-comparison-profiles
+4,pcm-vs-bitstream-for-soundbars,HDMI 2.2 Specification Overview,https://www.hdmi.org/spec/hdmi2?pubDate=20260205
+5,soundbar-lip-sync-audio-delay-troubleshooting,https://www.rtings.com/soundbar/tests/connectivity/latency,https://www.rtings.com/soundbar/tests/connectivity/latency
+5,soundbar-lip-sync-audio-delay-troubleshooting,https://www.rtings.com/soundbar/learn/research/1-3-tbu-article,https://www.rtings.com/soundbar/learn/research/1-3-tbu-article
+6,hdmi-2-2-ultra96-cables-explained,HDMI 2.2 / Ultra96,https://www.hdmi.org/spec/hdmi2_1/
+6,hdmi-2-2-ultra96-cables-explained,HDMI Cable Overview,https://www.hdmi.org/resource/cables
+7,displayport-vs-hdmi-gaming-monitor,https://www.displayport.org/faq/,https://www.displayport.org/faq/
+7,displayport-vs-hdmi-gaming-monitor,https://www.displayport.org/how-to-choose-a-displayport-cable-and-not-get-a-bad-one/,https://www.displayport.org/how-to-choose-a-displayport-cable-and-not-get-a-bad-one/
+7,displayport-vs-hdmi-gaming-monitor,https://www.hdmi.org/spec/hdmi2,https://www.hdmi.org/spec/hdmi2
+8,monitor-overdrive-explained,VESA Adaptive-Sync overview,https://www.vesa.org/featured-articles/vesa-launches-industrys-first-open-standard-and-logo-program-for-pc-monitor-and-laptop-display-variable-refresh-rate-performance/
+9,vrr-adaptive-sync-freesync-gsync-explained,https://www.displayport.org/faq/,https://www.displayport.org/faq/
+9,vrr-adaptive-sync-freesync-gsync-explained,https://www.hdmi.org/spec/hdmi2,https://www.hdmi.org/spec/hdmi2
+10,hdr-monitor-brightness-local-dimming-color-volume,https://www.hdmi.org/spec/hdmi2,https://www.hdmi.org/spec/hdmi2
+10,hdr-monitor-brightness-local-dimming-color-volume,https://www.displayport.org/faq/,https://www.displayport.org/faq/
+11,usb-c-monitors-as-laptop-docks,USB4 Hub DisplayPort Requirements,https://www.usb.org/sites/default/files/D2T1-4%20-%20VESA%20DP%20Alt%20Mode%20over%20USB%20Type-C.pdf
+12,usb-c-cables-power-data-video-specs,https://www.intel.com/content/www/us/en/gaming/resources/upgrade-gaming-accessories-thunderbolt-4.html,https://www.intel.com/content/www/us/en/gaming/resources/upgrade-gaming-accessories-thunderbolt-4.html
+12,usb-c-cables-power-data-video-specs,https://www.displayport.org/how-to-choose-a-displayport-cable-and-not-get-a-bad-one/,https://www.displayport.org/how-to-choose-a-displayport-cable-and-not-get-a-bad-one/
+13,6-ghz-wi-fi-explained,Wi-Fi Alliance Wi-Fi 6E overview,https://www.wi-fi.org/discover-wi-fi/wi-fi-6e
+14,wifi-channel-width-20-40-80-160-320mhz,https://www.threadgroup.org/built-for-iot/smart-home,https://www.threadgroup.org/built-for-iot/smart-home
+15,mesh-wi-fi-node-placement-guide,Cisco Wi-Fi roaming best practices,https://www.cisco.com/c/en/us/products/collateral/wireless/access-points/enterprise-best-practices-ios-ipados-wp.html
+16,wifi-router-placement-antennas-dead-zones,https://www.threadgroup.org/built-for-iot/smart-home,https://www.threadgroup.org/built-for-iot/smart-home
+17,nas-raid-1-5-6-10-shr-explained,https://www.synology.com/en-global/dsm/7.4/software_spec/storage_management,https://www.synology.com/en-global/dsm/7.4/software_spec/storage_management
+17,nas-raid-1-5-6-10-shr-explained,https://www.seagate.com/files/www-content/product-content/nas-fam/nas-hdd/en-us/docs/nas-drive-selection-guide-marketing-bulletin-mb632-1-1305us.pdf,https://www.seagate.com/files/www-content/product-content/nas-fam/nas-hdd/en-us/docs/nas-drive-selection-guide-marketing-bulletin-mb632-1-1305us.pdf
+18,nas-raid-rebuild-time-explained,Synology RAID information,https://kb.synology.com/en-global/DSM/help/DSM/StorageManager/storage_pool_what_is_raid
+19,ssd-endurance-tbw-dwpd-tlc-qlc,https://www.synology.com/en-global/dsm/7.4/software_spec/storage_management,https://www.synology.com/en-global/dsm/7.4/software_spec/storage_management
+20,nas-ssd-cache-read-write-when-useful,https://www.synology.com/en-global/dsm/7.4/software_spec/storage_management,https://www.synology.com/en-global/dsm/7.4/software_spec/storage_management
+21,matter-fabrics-and-multi-admin-explained,Matter 1.2 Core Specification - Multiple Fabrics,https://csa-iot.org/wp-content/uploads/2023/10/Matter-1.2-Core-Specification.pdf
+22,thread-border-router-mesh-extender-sleepy-device,https://www.threadgroup.org/built-for-iot/smart-home,https://www.threadgroup.org/built-for-iot/smart-home
+22,thread-border-router-mesh-extender-sleepy-device,https://csa-iot.org/all-solutions/matter/matter-faq/,https://csa-iot.org/all-solutions/matter/matter-faq/
+23,smart-plug-scheduling-and-offline-control,Matter smart-home standard,https://csa-iot.org/all-solutions/matter/
+25,poe-vs-wifi-security-cameras,https://csa-iot.org/all-solutions/matter/matter-faq/,https://csa-iot.org/all-solutions/matter/matter-faq/
+26,air-purifier-noise-vs-cadr,EPA Guide to Air Cleaners in the Home,https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home
+27,air-purifier-ionizers-and-ozone-explained,EPA ionizers and ozone-generating air cleaners,https://www.epa.gov/indoor-air-quality-iaq/what-are-ionizers-and-other-ozone-generating-air-cleaners
+27,air-purifier-ionizers-and-ozone-explained,EPA air cleaners and respiratory viruses,https://www.epa.gov/indoor-air-quality-iaq/air-cleaners-hvac-filters-and-respiratory-viruses
+28,air-purifier-placement-noise-airflow,https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home,https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home
+29,dehumidifier-drainage-and-defrost-guide,ENERGY STAR Dehumidifiers,https://www.energystar.gov/products/dehumidifiers
+30,ultrasonic-vs-evaporative-vs-warm-mist-humidifier,https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers,https://www.epa.gov/indoor-air-quality-iaq/use-and-care-home-humidifiers
+30,ultrasonic-vs-evaporative-vs-warm-mist-humidifier,https://www.epa.gov/mold/mold-course-chapter-2,https://www.epa.gov/mold/mold-course-chapter-2

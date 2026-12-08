@@ -1,49 +1,146 @@
 {
   "_note": "Per-slug overrides for scripts/import-info-guides.mjs. metaTitle keeps CLAUDE.md's title + 12 <= 60 budget (so 48 chars max); categorySlug fills in the bundles whose SEO-metadata.csv omits the column; metaDescription fills in the bundle whose CSV omits the column entirely. linkAliases maps cross-links written against slug forms this site does not serve onto the ones it does.",
-
   "guides": {
-    "ansi-vs-iso-vs-led-lumens-projector-brightness": { "metaTitle": "ANSI vs ISO vs LED Lumens Explained", "categorySlug": "audio-video" },
-    "projector-throw-ratio-screen-size-distance": { "metaTitle": "Projector Throw Ratio Explained", "categorySlug": "audio-video" },
-    "hdmi-21-bandwidth-40-vs-48-gbps-4k-120": { "metaTitle": "HDMI 2.1 Bandwidth: 40 vs 48 Gbps", "categorySlug": "audio-video" },
-    "hdmi-earc-vs-arc-vs-optical": { "metaTitle": "HDMI eARC vs ARC vs Optical", "categorySlug": "audio-video" },
-    "bluetooth-audio-codecs-sbc-aac-aptx-ldac-lc3": { "metaTitle": "Bluetooth Audio Codecs Explained", "categorySlug": "audio-video" },
-    "monitor-refresh-rate-vs-response-time-vs-input-lag": { "metaTitle": "Refresh Rate vs Response Time vs Lag", "categorySlug": "computers-laptops" },
-    "displayhdr-hdr400-hdr600-hdr1000-true-black": { "metaTitle": "DisplayHDR 400, 600 and 1000 Explained", "categorySlug": "computers-laptops" },
-    "usb-c-vs-thunderbolt-vs-usb4": { "metaTitle": "USB-C vs Thunderbolt vs USB4", "categorySlug": "computers-laptops" },
-    "laptop-battery-health-cycle-count-capacity": { "metaTitle": "Laptop Battery Health Explained", "categorySlug": "computers-laptops" },
-    "pcie-4-vs-pcie-5-nvme-ssd": { "metaTitle": "PCIe 4.0 vs PCIe 5.0 NVMe SSDs", "categorySlug": "computers-laptops" },
-    "wifi-6-vs-6e-vs-7": { "metaTitle": "Wi-Fi 6 vs Wi-Fi 6E vs Wi-Fi 7", "categorySlug": "networking-storage" },
-    "mesh-wifi-backhaul-wired-vs-wireless": { "metaTitle": "Mesh Wi-Fi Backhaul Explained", "categorySlug": "networking-storage" },
-    "nas-raid-vs-backup-3-2-1": { "metaTitle": "RAID Is Not a Backup: NAS and 3-2-1", "categorySlug": "networking-storage" },
-    "matter-vs-thread-vs-wifi-vs-zigbee": { "metaTitle": "Matter vs Thread vs Wi-Fi vs Zigbee", "categorySlug": "smart-home" },
-    "video-doorbell-local-storage-vs-cloud": { "metaTitle": "Video Doorbell Local vs Cloud Storage", "categorySlug": "smart-home" },
-    "security-camera-resolution-bitrate-frame-rate": { "metaTitle": "Camera Resolution vs Bitrate vs Frames", "categorySlug": "smart-home" },
-    "air-purifier-cadr-room-size-ach": { "metaTitle": "Air Purifier CADR and ACH Explained", "categorySlug": "home-appliances" },
-    "hepa-vs-merv-vs-activated-carbon": { "metaTitle": "HEPA vs MERV vs Activated Carbon", "categorySlug": "home-appliances" },
-    "dehumidifier-capacity-pints-room-size-ief": { "metaTitle": "Dehumidifier Capacity Explained", "categorySlug": "home-appliances" },
-    "robot-vacuum-suction-pa-airflow-navigation": { "metaTitle": "Robot Vacuum Suction Power Explained", "categorySlug": "home-appliances" },
-
-    "projector-contrast-ratio-native-dynamic-ansi": { "metaTitle": "Projector Contrast Ratio Explained" },
-    "laser-vs-led-vs-lamp-projector-light-source": { "metaTitle": "Laser vs LED vs Lamp Projectors" },
-    "oled-vs-mini-led-vs-qled-tv": { "metaTitle": "OLED vs Mini-LED vs QLED TVs" },
-    "hdr10-vs-hdr10plus-vs-dolby-vision-vs-hlg": { "metaTitle": "HDR10 vs HDR10+ vs Dolby Vision" },
-    "headphone-driver-types-dynamic-planar-balanced-armature": { "metaTitle": "Headphone Driver Types Explained" },
-    "laptop-tdp-tgp-cpu-gpu-power-limits": { "metaTitle": "Laptop CPU TDP and GPU TGP Explained" },
-    "ssd-dram-vs-hmb-vs-dramless": { "metaTitle": "DRAM vs HMB vs DRAM-Less SSDs" },
-    "monitor-color-gamut-srgb-adobe-rgb-dci-p3-delta-e": { "metaTitle": "Monitor Color Gamut Explained" },
-    "mechanical-keyboard-switches-linear-tactile-clicky": { "metaTitle": "Linear vs Tactile vs Clicky Switches" },
-    "gaming-mouse-polling-rate-dpi-1000-4000-8000hz": { "metaTitle": "Gaming Mouse Polling Rate and DPI" },
-    "2-5gbe-vs-10gbe-home-network": { "metaTitle": "2.5GbE vs 10GbE for Home Networks" },
-    "cmr-vs-smr-hard-drives-nas": { "metaTitle": "CMR vs SMR Hard Drives for NAS" },
-    "poe-poe-plus-poe-plus-plus-802-3af-at-bt": { "metaTitle": "PoE, PoE+ and PoE++ Power Budgets" },
-    "security-camera-night-vision-ir-color-aperture-sensor-wdr": { "metaTitle": "Security Camera Night Vision Explained" },
-    "smart-plug-power-ratings-15a-1800w-inrush": { "metaTitle": "Smart Plug Power Ratings Explained" },
-    "air-fryer-capacity-quarts-liters-basket-area": { "metaTitle": "Air Fryer Capacity Explained" },
-    "air-fryer-wattage-heating-speed-circuit-load": { "metaTitle": "Air Fryer Wattage Explained" },
-    "conical-vs-flat-burr-coffee-grinders": { "metaTitle": "Conical vs Flat Burr Coffee Grinders" },
-    "espresso-machine-pressure-9-bar-15-bar-20-bar": { "metaTitle": "Espresso Machine Pressure Explained" },
-    "blender-watts-vs-horsepower-motor-power": { "metaTitle": "Blender Watts vs Horsepower" },
-
+    "ansi-vs-iso-vs-led-lumens-projector-brightness": {
+      "metaTitle": "ANSI vs ISO vs LED Lumens Explained",
+      "categorySlug": "audio-video"
+    },
+    "projector-throw-ratio-screen-size-distance": {
+      "metaTitle": "Projector Throw Ratio Explained",
+      "categorySlug": "audio-video"
+    },
+    "hdmi-21-bandwidth-40-vs-48-gbps-4k-120": {
+      "metaTitle": "HDMI 2.1 Bandwidth: 40 vs 48 Gbps",
+      "categorySlug": "audio-video"
+    },
+    "hdmi-earc-vs-arc-vs-optical": {
+      "metaTitle": "HDMI eARC vs ARC vs Optical",
+      "categorySlug": "audio-video"
+    },
+    "bluetooth-audio-codecs-sbc-aac-aptx-ldac-lc3": {
+      "metaTitle": "Bluetooth Audio Codecs Explained",
+      "categorySlug": "audio-video"
+    },
+    "monitor-refresh-rate-vs-response-time-vs-input-lag": {
+      "metaTitle": "Refresh Rate vs Response Time vs Lag",
+      "categorySlug": "computers-laptops"
+    },
+    "displayhdr-hdr400-hdr600-hdr1000-true-black": {
+      "metaTitle": "DisplayHDR 400, 600 and 1000 Explained",
+      "categorySlug": "computers-laptops"
+    },
+    "usb-c-vs-thunderbolt-vs-usb4": {
+      "metaTitle": "USB-C vs Thunderbolt vs USB4",
+      "categorySlug": "computers-laptops"
+    },
+    "laptop-battery-health-cycle-count-capacity": {
+      "metaTitle": "Laptop Battery Health Explained",
+      "categorySlug": "computers-laptops"
+    },
+    "pcie-4-vs-pcie-5-nvme-ssd": {
+      "metaTitle": "PCIe 4.0 vs PCIe 5.0 NVMe SSDs",
+      "categorySlug": "computers-laptops"
+    },
+    "wifi-6-vs-6e-vs-7": {
+      "metaTitle": "Wi-Fi 6 vs Wi-Fi 6E vs Wi-Fi 7",
+      "categorySlug": "networking-storage"
+    },
+    "mesh-wifi-backhaul-wired-vs-wireless": {
+      "metaTitle": "Mesh Wi-Fi Backhaul Explained",
+      "categorySlug": "networking-storage"
+    },
+    "nas-raid-vs-backup-3-2-1": {
+      "metaTitle": "RAID Is Not a Backup: NAS and 3-2-1",
+      "categorySlug": "networking-storage"
+    },
+    "matter-vs-thread-vs-wifi-vs-zigbee": {
+      "metaTitle": "Matter vs Thread vs Wi-Fi vs Zigbee",
+      "categorySlug": "smart-home"
+    },
+    "video-doorbell-local-storage-vs-cloud": {
+      "metaTitle": "Video Doorbell Local vs Cloud Storage",
+      "categorySlug": "smart-home"
+    },
+    "security-camera-resolution-bitrate-frame-rate": {
+      "metaTitle": "Camera Resolution vs Bitrate vs Frames",
+      "categorySlug": "smart-home"
+    },
+    "air-purifier-cadr-room-size-ach": {
+      "metaTitle": "Air Purifier CADR and ACH Explained",
+      "categorySlug": "home-appliances"
+    },
+    "hepa-vs-merv-vs-activated-carbon": {
+      "metaTitle": "HEPA vs MERV vs Activated Carbon",
+      "categorySlug": "home-appliances"
+    },
+    "dehumidifier-capacity-pints-room-size-ief": {
+      "metaTitle": "Dehumidifier Capacity Explained",
+      "categorySlug": "home-appliances"
+    },
+    "robot-vacuum-suction-pa-airflow-navigation": {
+      "metaTitle": "Robot Vacuum Suction Power Explained",
+      "categorySlug": "home-appliances"
+    },
+    "projector-contrast-ratio-native-dynamic-ansi": {
+      "metaTitle": "Projector Contrast Ratio Explained"
+    },
+    "laser-vs-led-vs-lamp-projector-light-source": {
+      "metaTitle": "Laser vs LED vs Lamp Projectors"
+    },
+    "oled-vs-mini-led-vs-qled-tv": {
+      "metaTitle": "OLED vs Mini-LED vs QLED TVs"
+    },
+    "hdr10-vs-hdr10plus-vs-dolby-vision-vs-hlg": {
+      "metaTitle": "HDR10 vs HDR10+ vs Dolby Vision"
+    },
+    "headphone-driver-types-dynamic-planar-balanced-armature": {
+      "metaTitle": "Headphone Driver Types Explained"
+    },
+    "laptop-tdp-tgp-cpu-gpu-power-limits": {
+      "metaTitle": "Laptop CPU TDP and GPU TGP Explained"
+    },
+    "ssd-dram-vs-hmb-vs-dramless": {
+      "metaTitle": "DRAM vs HMB vs DRAM-Less SSDs"
+    },
+    "monitor-color-gamut-srgb-adobe-rgb-dci-p3-delta-e": {
+      "metaTitle": "Monitor Color Gamut Explained"
+    },
+    "mechanical-keyboard-switches-linear-tactile-clicky": {
+      "metaTitle": "Linear vs Tactile vs Clicky Switches"
+    },
+    "gaming-mouse-polling-rate-dpi-1000-4000-8000hz": {
+      "metaTitle": "Gaming Mouse Polling Rate and DPI"
+    },
+    "2-5gbe-vs-10gbe-home-network": {
+      "metaTitle": "2.5GbE vs 10GbE for Home Networks"
+    },
+    "cmr-vs-smr-hard-drives-nas": {
+      "metaTitle": "CMR vs SMR Hard Drives for NAS"
+    },
+    "poe-poe-plus-poe-plus-plus-802-3af-at-bt": {
+      "metaTitle": "PoE, PoE+ and PoE++ Power Budgets"
+    },
+    "security-camera-night-vision-ir-color-aperture-sensor-wdr": {
+      "metaTitle": "Security Camera Night Vision Explained"
+    },
+    "smart-plug-power-ratings-15a-1800w-inrush": {
+      "metaTitle": "Smart Plug Power Ratings Explained"
+    },
+    "air-fryer-capacity-quarts-liters-basket-area": {
+      "metaTitle": "Air Fryer Capacity Explained"
+    },
+    "air-fryer-wattage-heating-speed-circuit-load": {
+      "metaTitle": "Air Fryer Wattage Explained"
+    },
+    "conical-vs-flat-burr-coffee-grinders": {
+      "metaTitle": "Conical vs Flat Burr Coffee Grinders"
+    },
+    "espresso-machine-pressure-9-bar-15-bar-20-bar": {
+      "metaTitle": "Espresso Machine Pressure Explained"
+    },
+    "blender-watts-vs-horsepower-motor-power": {
+      "metaTitle": "Blender Watts vs Horsepower"
+    },
     "portable-projector-battery-runtime-wh-mah-brightness": {
       "metaTitle": "Portable Projector Battery Runtime",
       "categorySlug": "audio-video",
@@ -144,50 +241,368 @@
       "categorySlug": "home-appliances",
       "metaDescription": "A throw, a blanket and a mattress pad put warmth in three different places. Coverage, heat direction, controls and washing decide which one fits your room."
     },
-
-    "microphone-polar-patterns-cardioid-supercardioid-omni": { "metaTitle": "Microphone Polar Patterns Explained" },
-    "dynamic-vs-condenser-microphones": { "metaTitle": "Dynamic vs Condenser Microphones" },
-    "phono-preamp-mm-vs-mc-cartridges": { "metaTitle": "Phono Preamps: MM vs MC Cartridges" },
-    "speaker-impedance-amplifier-power-matching": { "metaTitle": "Speaker Impedance and Amp Power" },
-    "subwoofer-crossover-phase-placement": { "metaTitle": "Subwoofer Crossover and Phase" },
-    "stereo-speaker-placement-toe-in-imaging": { "metaTitle": "Stereo Speaker Placement Guide" },
-    "mouse-dpi-polling-rate-latency": { "metaTitle": "Mouse DPI and Polling Rate Explained" },
-    "mechanical-keyboard-switches-actuation-force-travel": { "metaTitle": "Keyboard Switch Force and Travel" },
-    "oled-monitor-burn-in-image-retention-pixel-care": { "metaTitle": "OLED Monitor Burn-In Explained" },
-    "usb-c-pd-charger-wattage-epr-240w": { "metaTitle": "USB-C Power Delivery Explained" },
-    "monitor-pixel-density-scaling-4k-27-vs-32": { "metaTitle": "Pixel Density: 4K at 27 vs 32 Inches" },
-    "single-vs-dual-channel-ram-memory-bandwidth": { "metaTitle": "Single vs Dual-Channel RAM" },
-    "ethernet-cat5e-cat6-cat6a-speed-distance": { "metaTitle": "Cat5e vs Cat6 vs Cat6a Ethernet" },
-    "poe-af-at-bt-power-budget": { "metaTitle": "Power over Ethernet Budgets Explained" },
-    "nas-3-2-1-backup-snapshots-sync": { "metaTitle": "NAS 3-2-1 Backup Guide" },
-    "nas-hard-drives-rotational-vibration-workload": { "metaTitle": "NAS Hard Drives Explained" },
-    "nvme-ssd-thermal-throttling-heatsink": { "metaTitle": "NVMe SSD Thermal Throttling" },
-    "router-qos-bufferbloat-sqm": { "metaTitle": "Router QoS and Bufferbloat Explained" },
-    "dns-resolver-ttl-doh-dot-cache": { "metaTitle": "DNS Explained for Home Networks" },
-    "wifi-roaming-80211k-v-r-sticky-clients": { "metaTitle": "Wi-Fi Roaming Explained: 802.11k, v, r" },
-    "pir-vs-mmwave-presence-sensors": { "metaTitle": "PIR vs mmWave Presence Sensors" },
-    "door-window-contact-sensor-reed-switch-magnet": { "metaTitle": "Door and Window Contact Sensors" },
-    "smart-thermostat-c-wire-hvac-compatibility": { "metaTitle": "Smart Thermostat C-Wire Explained" },
-    "smart-lock-wifi-bluetooth-z-wave-matter": { "metaTitle": "Smart Lock Connectivity Explained" },
-    "smart-bulbs-wall-switches-power-cutoff-dimming": { "metaTitle": "Smart Bulbs and Wall Switches" },
-    "vacuum-suction-airflow-air-watts": { "metaTitle": "Vacuum Suction vs Airflow vs Watts" },
-    "sealed-hepa-vacuum-filtration": { "metaTitle": "Sealed HEPA Vacuums Explained" },
-    "robot-vacuum-navigation-lidar-camera-gyro": { "metaTitle": "Robot Vacuum Navigation Explained" },
-    "ceiling-fan-cfm-blade-span-efficiency": { "metaTitle": "Ceiling Fan CFM and Blade Span" },
-    "bagged-vs-bagless-vacuum": { "metaTitle": "Bagged vs Bagless Vacuums" }
+    "microphone-polar-patterns-cardioid-supercardioid-omni": {
+      "metaTitle": "Microphone Polar Patterns Explained"
+    },
+    "dynamic-vs-condenser-microphones": {
+      "metaTitle": "Dynamic vs Condenser Microphones"
+    },
+    "phono-preamp-mm-vs-mc-cartridges": {
+      "metaTitle": "Phono Preamps: MM vs MC Cartridges"
+    },
+    "speaker-impedance-amplifier-power-matching": {
+      "metaTitle": "Speaker Impedance and Amp Power"
+    },
+    "subwoofer-crossover-phase-placement": {
+      "metaTitle": "Subwoofer Crossover and Phase"
+    },
+    "stereo-speaker-placement-toe-in-imaging": {
+      "metaTitle": "Stereo Speaker Placement Guide"
+    },
+    "mouse-dpi-polling-rate-latency": {
+      "metaTitle": "Mouse DPI and Polling Rate Explained"
+    },
+    "mechanical-keyboard-switches-actuation-force-travel": {
+      "metaTitle": "Keyboard Switch Force and Travel"
+    },
+    "oled-monitor-burn-in-image-retention-pixel-care": {
+      "metaTitle": "OLED Monitor Burn-In Explained"
+    },
+    "usb-c-pd-charger-wattage-epr-240w": {
+      "metaTitle": "USB-C Power Delivery Explained"
+    },
+    "monitor-pixel-density-scaling-4k-27-vs-32": {
+      "metaTitle": "Pixel Density: 4K at 27 vs 32 Inches"
+    },
+    "single-vs-dual-channel-ram-memory-bandwidth": {
+      "metaTitle": "Single vs Dual-Channel RAM"
+    },
+    "ethernet-cat5e-cat6-cat6a-speed-distance": {
+      "metaTitle": "Cat5e vs Cat6 vs Cat6a Ethernet"
+    },
+    "poe-af-at-bt-power-budget": {
+      "metaTitle": "Power over Ethernet Budgets Explained"
+    },
+    "nas-3-2-1-backup-snapshots-sync": {
+      "metaTitle": "NAS 3-2-1 Backup Guide"
+    },
+    "nas-hard-drives-rotational-vibration-workload": {
+      "metaTitle": "NAS Hard Drives Explained"
+    },
+    "nvme-ssd-thermal-throttling-heatsink": {
+      "metaTitle": "NVMe SSD Thermal Throttling"
+    },
+    "router-qos-bufferbloat-sqm": {
+      "metaTitle": "Router QoS and Bufferbloat Explained"
+    },
+    "dns-resolver-ttl-doh-dot-cache": {
+      "metaTitle": "DNS Explained for Home Networks"
+    },
+    "wifi-roaming-80211k-v-r-sticky-clients": {
+      "metaTitle": "Wi-Fi Roaming Explained: 802.11k, v, r"
+    },
+    "pir-vs-mmwave-presence-sensors": {
+      "metaTitle": "PIR vs mmWave Presence Sensors"
+    },
+    "door-window-contact-sensor-reed-switch-magnet": {
+      "metaTitle": "Door and Window Contact Sensors"
+    },
+    "smart-thermostat-c-wire-hvac-compatibility": {
+      "metaTitle": "Smart Thermostat C-Wire Explained"
+    },
+    "smart-lock-wifi-bluetooth-z-wave-matter": {
+      "metaTitle": "Smart Lock Connectivity Explained"
+    },
+    "smart-bulbs-wall-switches-power-cutoff-dimming": {
+      "metaTitle": "Smart Bulbs and Wall Switches"
+    },
+    "vacuum-suction-airflow-air-watts": {
+      "metaTitle": "Vacuum Suction vs Airflow vs Watts"
+    },
+    "sealed-hepa-vacuum-filtration": {
+      "metaTitle": "Sealed HEPA Vacuums Explained"
+    },
+    "robot-vacuum-navigation-lidar-camera-gyro": {
+      "metaTitle": "Robot Vacuum Navigation Explained"
+    },
+    "ceiling-fan-cfm-blade-span-efficiency": {
+      "metaTitle": "Ceiling Fan CFM and Blade Span"
+    },
+    "bagged-vs-bagless-vacuum": {
+      "metaTitle": "Bagged vs Bagless Vacuums"
+    },
+    "headphone-impedance-sensitivity-amp-matching": {
+      "metaTitle": "Headphone Impedance and Sensitivity",
+      "metaDescription": "How impedance and sensitivity together decide loudness, which headphones really need an amp, and which ones a phone drives perfectly well."
+    },
+    "bluetooth-audio-latency-troubleshooting": {
+      "metaTitle": "Bluetooth Audio Latency Fixes",
+      "metaDescription": "Where Bluetooth delay comes from, what A2DP buffering and game modes change, and when a USB dongle is the only fix for lip sync."
+    },
+    "anc-vs-passive-noise-isolation-transparency-mode": {
+      "metaTitle": "ANC vs Passive Noise Isolation",
+      "metaDescription": "What active cancellation blocks, what a good seal blocks, why fit decides the result, and how transparency mode rebuilds the outside world."
+    },
+    "pcm-vs-bitstream-for-soundbars": {
+      "metaTitle": "PCM vs Bitstream for Soundbars",
+      "metaDescription": "How a TV sends Dolby Digital Plus, TrueHD and DTS over eARC, which setting keeps Atmos alive, and when PCM is the safer choice."
+    },
+    "soundbar-lip-sync-audio-delay-troubleshooting": {
+      "metaTitle": "Soundbar Lip Sync Problems Explained",
+      "metaDescription": "Why soundbar audio drifts behind the picture, which device is adding the delay, and how to fix it on eARC, HDMI in and optical."
+    },
+    "hdmi-2-2-ultra96-cables-explained": {
+      "metaTitle": "HDMI 2.2 Ultra96 Cables Explained",
+      "metaDescription": "What 96Gbps adds over 48Gbps, how to spot a certified cable, when an active cable is needed, and what survives a long run."
+    },
+    "displayport-vs-hdmi-gaming-monitor": {
+      "metaTitle": "DisplayPort vs HDMI for Gaming",
+      "metaDescription": "Which port gives you the refresh rate you paid for, what DSC changes, and how VRR and HDR behave differently on each connection."
+    },
+    "monitor-overdrive-explained": {
+      "metaTitle": "Monitor Overdrive Explained",
+      "metaDescription": "How response time, overshoot and variable overdrive interact, which preset to pick, and why the best setting changes once VRR is on."
+    },
+    "vrr-adaptive-sync-freesync-gsync-explained": {
+      "metaTitle": "VRR and Adaptive Sync Explained",
+      "metaDescription": "How Adaptive-Sync, FreeSync and G-SYNC Compatible differ, what low framerate compensation does, and why some panels flicker in VRR."
+    },
+    "hdr-monitor-brightness-local-dimming-color-volume": {
+      "metaTitle": "HDR Monitor Specs Explained",
+      "metaDescription": "What peak brightness, local dimming zones, contrast, color volume and bit depth each decide, and which numbers a real HDR panel has to hit."
+    },
+    "usb-c-monitors-as-laptop-docks": {
+      "metaTitle": "USB-C Monitors as Laptop Docks",
+      "metaDescription": "How power delivery, DisplayPort Alt Mode, hub speed and Ethernet share one cable, and why bandwidth sharing can cut your refresh rate."
+    },
+    "usb-c-cables-power-data-video-specs": {
+      "metaTitle": "USB-C Cable Specs Explained",
+      "metaDescription": "Charging wattage, USB data speed, video support, e-markers and length limits, and why one USB-C cable will not do every job."
+    },
+    "6-ghz-wi-fi-explained": {
+      "metaTitle": "6 GHz Wi-Fi Explained",
+      "metaDescription": "What the 6 GHz band gives Wi-Fi 6E and Wi-Fi 7 clients, how wide channels and PSC scanning work, and where the range drop hurts."
+    },
+    "wifi-channel-width-20-40-80-160-320mhz": {
+      "metaTitle": "Wi-Fi Channel Width Explained",
+      "metaDescription": "How 20, 40, 80, 160 and 320 MHz channels trade throughput against interference and range, and which width suits a crowded building."
+    },
+    "mesh-wi-fi-node-placement-guide": {
+      "metaTitle": "Mesh Wi-Fi Node Placement Guide",
+      "metaDescription": "Node spacing, signal strength targets, overlap, backhaul capacity, and how to tell when a dead zone needs another node or a better one."
+    },
+    "wifi-router-placement-antennas-dead-zones": {
+      "metaTitle": "Wi-Fi Router Placement Guide",
+      "metaDescription": "Height, wall materials, antenna aiming and dead zone hunting, plus the point at which a wired access point beats moving the router again."
+    },
+    "nas-raid-1-5-6-10-shr-explained": {
+      "metaTitle": "NAS RAID Levels Explained",
+      "metaDescription": "How RAID 1, 5, 6, 10 and SHR trade usable capacity against fault tolerance, and why rebuild risk decides the level on large drives."
+    },
+    "nas-raid-rebuild-time-explained": {
+      "metaTitle": "NAS RAID Rebuild Time Explained",
+      "metaDescription": "How drive size and throughput set rebuild hours, what degraded performance costs you, and how read error risk shapes recovery planning."
+    },
+    "ssd-endurance-tbw-dwpd-tlc-qlc": {
+      "metaTitle": "SSD Endurance Explained",
+      "metaDescription": "What TBW and DWPD actually promise, how NAND cycles differ between TLC and QLC, and why most home workloads never reach the limit."
+    },
+    "nas-ssd-cache-read-write-when-useful": {
+      "metaTitle": "NAS SSD Cache Explained",
+      "metaDescription": "When a read cache helps, when read-write cache is worth the risk, how much RAM you need first, and which workloads see nothing at all."
+    },
+    "matter-fabrics-and-multi-admin-explained": {
+      "metaTitle": "Matter Fabrics and Multi-Admin",
+      "metaDescription": "How a Matter device joins several controllers at once, what multi-admin sharing really does, and why a factory reset is sometimes unavoidable."
+    },
+    "thread-border-router-mesh-extender-sleepy-device": {
+      "metaTitle": "Thread Border Routers Explained",
+      "metaDescription": "How a border router joins Thread to your network, what sleepy devices need from the mesh, and what several borders do to home coverage."
+    },
+    "smart-plug-scheduling-and-offline-control": {
+      "metaTitle": "Smart Plug Scheduling Explained",
+      "metaDescription": "Which schedules survive a Wi-Fi outage, what happens when power returns, and how to tell a local automation from a cloud one."
+    },
+    "video-doorbell-power-and-chime-wiring-explained": {
+      "metaTitle": "Video Doorbell Power and Wiring",
+      "metaDescription": "What transformer voltage your doorbell needs, when a power kit is required, and why a mechanical chime buzzes or stays silent."
+    },
+    "poe-vs-wifi-security-cameras": {
+      "metaTitle": "PoE vs Wi-Fi Security Cameras",
+      "metaDescription": "How the two differ on power, bandwidth, reliability and install effort, and what each one means for recording to an NVR or a card."
+    },
+    "air-purifier-noise-vs-cadr": {
+      "metaTitle": "Air Purifier Noise vs CADR",
+      "metaDescription": "Why the headline clean air rate belongs to the loudest speed, what sleep mode really delivers, and how to size one for a bedroom."
+    },
+    "air-purifier-ionizers-and-ozone-explained": {
+      "metaTitle": "Air Purifier Ionizers and Ozone",
+      "metaDescription": "What an ioniser actually does to particles, which designs produce ozone, and why the ioniser is usually the first switch to turn off."
+    },
+    "air-purifier-placement-noise-airflow": {
+      "metaTitle": "Air Purifier Placement Guide",
+      "metaDescription": "How walls, corners and furniture choke airflow, where a unit belongs in a bedroom or an open plan room, and what that costs in noise."
+    },
+    "dehumidifier-drainage-and-defrost-guide": {
+      "metaTitle": "Dehumidifier Drainage and Defrost",
+      "metaDescription": "How to run a gravity hose or a condensate pump, what defrost does in a cold basement, and what continuous drainage really requires."
+    },
+    "ultrasonic-vs-evaporative-vs-warm-mist-humidifier": {
+      "metaTitle": "Humidifier Types Compared",
+      "metaDescription": "How the three types differ on output, white dust, cleaning effort and safety, and which water you can get away with using."
+    },
+    "dac-measurements-explained": {
+      "metaTitle": "DAC Measurements Explained",
+      "metaDescription": "What SINAD, THD+N, dynamic range and output voltage each tell you, and which of those numbers you can actually hear in use."
+    },
+    "balanced-vs-unbalanced-headphone-outputs": {
+      "metaTitle": "Balanced vs Unbalanced Outputs",
+      "metaDescription": "How 3.5mm, 4.4mm and XLR differ on available power and crosstalk, and the narrow cases where balanced output genuinely helps."
+    },
+    "turntable-wow-and-flutter-explained": {
+      "metaTitle": "Turntable Wow and Flutter Explained",
+      "metaDescription": "Where speed error comes from on belt and direct drive decks, how to tell an off centre pressing from the motor, and what is audible."
+    },
+    "room-correction-explained": {
+      "metaTitle": "Room Correction Explained",
+      "metaDescription": "How Audyssey, Dirac Live and YPAO measure a room, where to put the microphone, what target curves do, and what EQ cannot repair."
+    },
+    "soundbar-channel-numbers-explained": {
+      "metaTitle": "Soundbar Channel Numbers Explained",
+      "metaDescription": "What 2.1, 5.1.2 and 7.1.4 actually count, how virtual surround differs from real speakers, and when up firing drivers do anything."
+    },
+    "tv-motion-explained": {
+      "metaTitle": "TV Motion Handling Explained",
+      "metaDescription": "Where 24p judder, OLED stutter and panel response come from, what interpolation and black frame insertion each cost, and what to turn off."
+    },
+    "monitor-pwm-flicker-vs-dc-dimming": {
+      "metaTitle": "Monitor PWM vs DC Dimming",
+      "metaDescription": "How a backlight dims by pulsing or by voltage, why flicker frequency and duty cycle matter, and how to test your own panel."
+    },
+    "oled-subpixel-layouts-explained": {
+      "metaTitle": "OLED Subpixel Layouts Explained",
+      "metaDescription": "How RGB, WRGB and QD-OLED arrange subpixels, why text fringes on some panels, and what pixel density it takes to hide it."
+    },
+    "gpu-vram-explained": {
+      "metaTitle": "GPU VRAM Explained",
+      "metaDescription": "How texture resolution, ray tracing and frame buffers consume VRAM, where 8GB runs out, and when 12GB or 16GB actually stops the stutter."
+    },
+    "ddr5-timings-explained": {
+      "metaTitle": "DDR5 Timings Explained",
+      "metaDescription": "How CAS latency, tRCD and tRP combine with frequency to set true latency in nanoseconds, and which kit is faster once you do the sum."
+    },
+    "ssd-slc-cache-explained": {
+      "metaTitle": "SSD SLC Cache Explained",
+      "metaDescription": "How a dynamic SLC cache hides TLC and QLC write speed, what happens when it runs dry mid transfer, and which drives hold up after that."
+    },
+    "usb-hub-power-budget-explained": {
+      "metaTitle": "USB Hub Power Budget Explained",
+      "metaDescription": "Why a bus powered hub drops devices under load, how port current is shared, and when a self powered hub is the only answer."
+    },
+    "laptop-display-brightness-explained": {
+      "metaTitle": "Laptop Display Brightness Explained",
+      "metaDescription": "What nits you need outdoors, how matte and glossy finishes trade reflections for contrast, and what HDR headroom means on a laptop."
+    },
+    "jumbo-frames-and-mtu-explained": {
+      "metaTitle": "Jumbo Frames and MTU Explained",
+      "metaDescription": "When 9000 byte frames help a NAS, what breaks when one device disagrees, and how to find the real path MTU before changing anything."
+    },
+    "smb-vs-nfs-for-nas": {
+      "metaTitle": "SMB vs NFS for a NAS",
+      "metaDescription": "How the two protocols differ on permissions, file locking and throughput, and which one fits a mixed Windows, macOS and Linux household."
+    },
+    "smb-multichannel-explained": {
+      "metaTitle": "SMB Multichannel Explained",
+      "metaDescription": "How SMB uses several NICs at once, what RSS and link speed change, how failover behaves, and what it does for NAS throughput."
+    },
+    "wireguard-vs-openvpn-for-home-remote-access": {
+      "metaTitle": "WireGuard vs OpenVPN at Home",
+      "metaDescription": "How the two compare on throughput, CPU load and UDP or TCP behaviour, and which one is easier to keep running behind home NAT."
+    },
+    "vlans-for-smart-home-and-iot": {
+      "metaTitle": "VLANs for Smart Home and IoT",
+      "metaDescription": "How to segment smart home gear without breaking casting, which firewall rules you need, and what mDNS reflection is actually for."
+    },
+    "zigbee-channel-planning-explained": {
+      "metaTitle": "Zigbee Channel Planning Explained",
+      "metaDescription": "How Wi-Fi traffic sits on top of Zigbee channels 11 to 26, where to place the coordinator, and how to pick a channel that stays quiet."
+    },
+    "nas-snapshots-explained": {
+      "metaTitle": "NAS Snapshots Explained",
+      "metaDescription": "How copy on write snapshots work on Btrfs, what retention to set, where they help against ransomware, and why they are not a backup."
+    },
+    "nas-drive-hibernation-explained": {
+      "metaTitle": "NAS Drive Hibernation Explained",
+      "metaDescription": "What spin down saves in power and noise, which wake events keep defeating it, and what start stop cycles do to drive life."
+    },
+    "onvif-profile-t-vs-rtsp": {
+      "metaTitle": "ONVIF Profile T vs RTSP",
+      "metaDescription": "What Profile T adds over a plain RTSP stream for H.265, events and authentication, and how each affects NVR and camera compatibility."
+    },
+    "local-vs-cloud-smart-home-control": {
+      "metaTitle": "Local vs Cloud Smart Home Control",
+      "metaDescription": "What keeps working when the internet drops, where the latency goes, what leaves your house, and which failure modes you can design out."
+    },
+    "smart-water-leak-sensors-explained": {
+      "metaTitle": "Smart Water Leak Sensors Explained",
+      "metaDescription": "Where to place a leak sensor, how probe design changes detection, what battery life to expect, and when an automatic shutoff valve pays."
+    },
+    "smart-smoke-and-co-alarms-explained": {
+      "metaTitle": "Smart Smoke and CO Alarms Explained",
+      "metaDescription": "How interconnect works, what hardwired gives you over battery, which sensor types catch which fires, and when the unit expires."
+    },
+    "smart-thermostat-geofencing-and-occupancy-explained": {
+      "metaTitle": "Smart Thermostat Geofencing",
+      "metaDescription": "How presence detection decides setbacks, what recovery time costs you in comfort, and how to stop false away events cooling an empty house."
+    },
+    "heat-pump-vs-condenser-vs-vented-dryers": {
+      "metaTitle": "Dryer Types Compared",
+      "metaDescription": "How the three types compare on energy use and cycle time, what each needs for venting or condensate, and what they do to fabrics."
+    },
+    "induction-cooktop-power-sharing-explained": {
+      "metaTitle": "Induction Power Sharing Explained",
+      "metaDescription": "Why two zones slow each other down, what boost mode borrows, how pan size changes output, and what the circuit can actually supply."
+    },
+    "washing-machine-capacity-and-efficiency-explained": {
+      "metaTitle": "Washing Machine Capacity Explained",
+      "metaDescription": "How cubic feet maps to a real load, what IMEF and IWF measure, and how spin speed changes both water use and drying time."
+    },
+    "room-air-conditioner-sizing-explained": {
+      "metaTitle": "Room Air Conditioner Sizing",
+      "metaDescription": "How to pick a BTU rating that controls humidity, what CEER tells you, how inverters differ, and why oversizing makes a room clammy."
+    }
   },
-
   "_nearDupeNote": "Pairs of guides that argue the same topic from a different angle. CLAUDE.md section 5 calls a duplicate topic a page that competes with our own, so each of these is forced to the front of the other's relatedGuides: the reader is handed the sibling angle instead of landing on two pages that look interchangeable.",
   "crossLinkPairs": [
-    ["poe-af-at-bt-power-budget", "poe-poe-plus-poe-plus-plus-802-3af-at-bt"],
-    ["mouse-dpi-polling-rate-latency", "gaming-mouse-polling-rate-dpi-1000-4000-8000hz"],
-    ["mechanical-keyboard-switches-actuation-force-travel", "mechanical-keyboard-switches-linear-tactile-clicky"],
-    ["nas-3-2-1-backup-snapshots-sync", "nas-raid-vs-backup-3-2-1"],
-    ["robot-vacuum-navigation-lidar-camera-gyro", "robot-vacuum-suction-pa-airflow-navigation"],
-    ["vacuum-suction-airflow-air-watts", "robot-vacuum-suction-pa-airflow-navigation"],
-    ["sealed-hepa-vacuum-filtration", "hepa-vs-merv-vs-activated-carbon"]
+    [
+      "poe-af-at-bt-power-budget",
+      "poe-poe-plus-poe-plus-plus-802-3af-at-bt"
+    ],
+    [
+      "mouse-dpi-polling-rate-latency",
+      "gaming-mouse-polling-rate-dpi-1000-4000-8000hz"
+    ],
+    [
+      "mechanical-keyboard-switches-actuation-force-travel",
+      "mechanical-keyboard-switches-linear-tactile-clicky"
+    ],
+    [
+      "nas-3-2-1-backup-snapshots-sync",
+      "nas-raid-vs-backup-3-2-1"
+    ],
+    [
+      "robot-vacuum-navigation-lidar-camera-gyro",
+      "robot-vacuum-suction-pa-airflow-navigation"
+    ],
+    [
+      "vacuum-suction-airflow-air-watts",
+      "robot-vacuum-suction-pa-airflow-navigation"
+    ],
+    [
+      "sealed-hepa-vacuum-filtration",
+      "hepa-vs-merv-vs-activated-carbon"
+    ]
   ],
-
   "linkAliases": {
     "monitor-response-time-vs-input-lag": "monitor-refresh-rate-vs-response-time-vs-input-lag",
     "monitor-refresh-rate-response-time-input-lag": "monitor-refresh-rate-vs-response-time-vs-input-lag",

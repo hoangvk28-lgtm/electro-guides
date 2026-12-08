@@ -1,0 +1,49 @@
+ElectroGuides Batch 5 - DEEP REWRITE + SITE-WIDE DEDUPE FINAL
+
+Why this batch was rebuilt
+The previous Batch 5 had 100,044 words, but six H2 blocks were repeated across all 30 articles:
+- Worked example
+- Diagnostic sequence
+- Buying filters
+- FAQ
+- Related ElectroGuides reading
+- Research references
+
+Before the common scaffold, the factual core was only about 1,593-2,007 words/article (median ~1,741).
+
+What changed
+- Rebuilt all 30 article structures.
+- Removed the 10-H2 x 3-paragraph rigid pattern and the six repeated scaffold blocks.
+- Replaced 14 topics whose search intent overlapped existing ElectroGuides batches.
+- Kept 16 non-cannibalizing intents and edited them around fewer, deeper concept groups.
+- Added narrower practical calculations, compatibility cases, verification matrices, troubleshooting or buying thresholds only where they support the specific topic.
+- No em dash characters.
+
+Final QA
+- Articles: 30
+- Total rendered words: 60,431
+- Shortest article: 1,872
+- Median: 1,986
+- Longest article: 2,244
+- Exact duplicate paragraphs inside Batch 5: 0
+- Exact duplicate long sentences inside Batch 5: 0
+- Highest within-batch 8-word Jaccard overlap: 1.0802%
+- 8-word phrases appearing in >=5 articles: 20
+- Exact paragraph matches vs other ElectroGuides batches: 0
+- Exact long-sentence matches vs other ElectroGuides batches: 0
+- Highest cross-batch 8-word Jaccard overlap: 0.1579%
+- Remaining title overlap >=0.62 vs other batches: 0
+- Em dash count: 0
+
+Important
+This version intentionally does not force every article to 3,000+ words. The earlier 3k+ target was one cause of template padding. Depth is handled through topic-specific calculations, failure modes, test procedures and narrower search intent instead.
+
+Files
+- 30 HTML articles
+- 30 TXT copies
+- SEO-metadata.csv
+- Topic-replacement-map.csv
+- Internal-link-map.csv
+- External-reference-map.csv
+- QA-report.json
+- READ-ME.txt

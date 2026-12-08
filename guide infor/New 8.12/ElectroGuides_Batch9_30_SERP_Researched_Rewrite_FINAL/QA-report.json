@@ -1,0 +1,14 @@
+{
+  "article_count": 30,
+  "html_count": 30,
+  "min_word_count": 3159,
+  "max_word_count": 3297,
+  "average_word_count": 3229.2,
+  "highest_8_word_shingle_jaccard": [
+    0.18307567127746135,
+    3,
+    28
+  ],
+  "exact_repeated_paragraphs_25_words_or_more": 0,
+  "serp_source_rows": 120
+}

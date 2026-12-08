@@ -1,0 +1,34 @@
+ElectroGuides Batch 7 - Deep Researched Final
+
+Editorial rules used
+- Dedupe intent against 140 articles from Batch 1-6 before writing.
+- 30 new informational intents only.
+- No forced 3,000-word padding.
+- Topic-specific technical research, calculations, failure modes, validation tests and ownership implications.
+- No em dash characters.
+- Category-hub internal links only where live article URLs could not be reliably verified.
+
+QA
+- Articles: 30
+- Total words: 56,130
+- Shortest: 1,803
+- Median: 1,832.5
+- Longest: 2,223
+- Exact duplicate paragraphs inside Batch 7: 0
+- Exact duplicate long sentences inside Batch 7: 0
+- Highest pairwise 8-word Jaccard overlap: 3.0373%
+- Exact paragraph matches vs Batch 1-6: 0
+- Exact long-sentence matches vs Batch 1-6: 0
+- Highest cross-batch 8-word Jaccard overlap: 0.0450%
+- Title overlap >= 0.62 vs Batch 1-6: 0
+- Em dash count: 0
+
+Package
+- 30 HTML
+- 30 TXT
+- SEO-metadata.csv
+- Internal-link-map.csv
+- External-reference-map.csv
+- Content-summary.csv
+- QA-report.json
+- READ-ME.txt

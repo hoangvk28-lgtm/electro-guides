@@ -1,0 +1,67 @@
+<article><h1>Air Purifier Noise vs CADR: Sleep Mode, Fan Speed, Bedroom Sizing, and Clean Air at the Noise Level You Can Tolerate</h1>
+<p>Air purifier CADR is most useful when paired with the noise level at the same operating point. A unit can post an excellent maximum CADR while producing 60 dBA of fan noise that most people will not tolerate overnight. Bedroom sizing should therefore use the airflow available at the quiet setting the owner will actually run.</p>
+<p>For adjacent product research, browse ElectroGuides’ <a href="https://www.electroguides.com/categories/home-appliances">Home Appliances</a> hub.</p>
+<h2>Maximum CADR is often measured at maximum fan speed</h2>
+<p>Air purifier CADR is most useful when paired with the noise level at the same operating point. A unit can post an excellent maximum CADR while producing 60 dBA of fan noise that most people will not tolerate overnight.</p>
+<p>Bedroom sizing should therefore use the airflow available at the quiet setting the owner will actually run.</p>
+<h2>Why Sleep mode can be misleading</h2>
+<p>Sleep mode often reduces fan speed dramatically and may also dim display lights. The resulting noise is low, but clean-air delivery can fall to a fraction of the maximum.</p>
+<p>If the room needs 180 CFM to reach the target ACH and Sleep mode provides only 60 CFM, the purifier is undersized for overnight control despite having a strong headline CADR.</p>
+<p><strong>Why this changes the decision:</strong> Oversizing can improve quiet performance becomes the next constraint to check. A larger purifier can often deliver a required clean-air rate at a lower fan setting than a small unit running flat out.</p>
+<h2>Oversizing can improve quiet performance</h2>
+<p>A larger purifier can often deliver a required clean-air rate at a lower fan setting than a small unit running flat out. This can reduce noise while preserving the same ACH.</p>
+<p>Oversizing also provides reserve for smoke events or open doors, though it costs more and takes more floor space.</p>
+<h2>A-weighted dB does not describe sound character</h2>
+<p>Two purifiers can both measure 35 dBA and sound different. One may produce smooth broadband airflow while another has a motor whine, bearing tone, or grille whistle.</p>
+<p>Reviews should note tonal character as well as SPL. A low-frequency hum can be especially noticeable in a quiet bedroom even when the meter value is modest.</p>
+<h2>Calculate clean air at the fan setting you use</h2>
+<p>A 300 sq ft room with an 8 ft ceiling contains 2400 cubic feet. Five ACH requires about 200 CFM.</p>
+<p>If the purifier reaches 300 CFM on Turbo but only 170 CFM at the acceptable bedroom noise level, it delivers about 4.25 ACH at that setting. That may still be useful, but the calculation should match actual use.</p>
+<p><strong>Why this changes the decision:</strong> Distance from the bed becomes the next constraint to check. Putting a purifier directly beside the pillow can make fan noise and draft more intrusive, causing the user to lower the speed.</p>
+<h2>Distance from the bed</h2>
+<p>Putting a purifier directly beside the pillow can make fan noise and draft more intrusive, causing the user to lower the speed. Moving it several feet away while preserving open intake and outlet clearance can allow a higher setting.</p>
+<p>Placement should be optimized for both airflow circulation and acoustic comfort.</p>
+<h2>Nighttime versus daytime strategy</h2>
+<p>One practical approach is to run the purifier at a higher speed before sleep or while the room is empty, then reduce it overnight. This increases total clean-air delivery without requiring maximum noise all night.</p>
+<p>The approach works best when pollution sources are intermittent rather than continuous.</p>
+<p><strong>Why this changes the decision:</strong> What to compare in reviews becomes the next constraint to check. Look for CADR or measured airflow at multiple fan speeds, SPL at a stated distance, power consumption, filter cost, and the shape of the noise spectrum.</p>
+<h2>What to compare in reviews</h2>
+<p>Look for CADR or measured airflow at multiple fan speeds, SPL at a stated distance, power consumption, filter cost, and the shape of the noise spectrum. A purifier that is efficient and quiet at medium speed can be a better bedroom product than one that wins only the maximum-CADR contest.</p>
+<h2>Verification checklist for air purifier noise vs cadr</h2><ol>
+<li><strong>Maximum CADR is often measured at maximum fan speed:</strong> Air purifier CADR is most useful when paired with the noise level at the same operating point.</li>
+<li><strong>Why Sleep mode can be misleading:</strong> Sleep mode often reduces fan speed dramatically and may also dim display lights.</li>
+<li><strong>Oversizing can improve quiet performance:</strong> A larger purifier can often deliver a required clean-air rate at a lower fan setting than a small unit running flat out.</li>
+<li><strong>A-weighted dB does not describe sound character:</strong> Two purifiers can both measure 35 dBA and sound different.</li>
+<li><strong>Calculate clean air at the fan setting you use:</strong> A 300 sq ft room with an 8 ft ceiling contains 2400 cubic feet.</li>
+<li><strong>Distance from the bed:</strong> Putting a purifier directly beside the pillow can make fan noise and draft more intrusive, causing the user to lower the speed.</li>
+</ol>
+<h2>What to record during a real air purifier noise vs cadr test</h2>
+<table><thead><tr><th>Area</th><th>Evidence to capture</th></tr></thead><tbody>
+<tr><td>Oversizing can improve quiet performance</td><td>A larger purifier can often deliver a required clean-air rate at a lower fan setting than a small unit running flat out. This can reduce noise while preserving the same ACH.</td></tr>
+<tr><td>A-weighted dB does not describe sound character</td><td>Two purifiers can both measure 35 dBA and sound different. One may produce smooth broadband airflow while another has a motor whine, bearing tone, or grille whistle.</td></tr>
+<tr><td>Calculate clean air at the fan setting you use</td><td>A 300 sq ft room with an 8 ft ceiling contains 2400 cubic feet. Five ACH requires about 200 CFM.</td></tr>
+<tr><td>Distance from the bed</td><td>Putting a purifier directly beside the pillow can make fan noise and draft more intrusive, causing the user to lower the speed. Moving it several feet away while preserving open intake and outlet clearance can allow a higher setting.</td></tr>
+<tr><td>Nighttime versus daytime strategy</td><td>One practical approach is to run the purifier at a higher speed before sleep or while the room is empty, then reduce it overnight. This increases total clean-air delivery without requiring maximum noise all night.</td></tr>
+</tbody></table>
+<h2>Technical background that supports air purifier noise vs cadr</h2>
+<h3>Cadr Definition</h3>
+<p>Clean Air Delivery Rate represents the amount of particle-free air a purifier effectively delivers, combining airflow and removal efficiency. For CADR definition, that fact sets the baseline. Compare CADR definition while multiple units stays unchanged. Noise is a performance variable because a purifier that is too loud may be turned down or off, reducing real filtration. A change that appears only after multiple units moves is not a pure CADR definition effect.</p>
+<p>Use smoke dust pollen as the second control. AHAM-style labels can list separate smoke, dust, and pollen CADR values because particle sizes differ. For the CADR definition run, log the CADR definition baseline, the worst smoke dust pollen transient, and the active CADR definition mode. Compare that log with smoke dust pollen to decide whether CADR definition has usable headroom.</p>
+<h3>Ach</h3>
+<p>Air changes per hour translate CADR into how often an equivalent room volume of clean air is supplied. For ACH, that fact sets the baseline. Compare ACH while room area stays unchanged. EPA guidance suggests choosing a CADR large enough for the room and provides example sizing based on an eight-foot ceiling. A change that appears only after room area moves is not a pure ACH effect.</p>
+<p>Use noise tradeoff as the second control. Proper sizing should use the fan speed the owner can tolerate continuously, not only the maximum turbo-mode CADR. For the ACH run, log the CADR definition baseline, the worst smoke dust pollen transient, and the active CADR definition mode. Compare that log with smoke dust pollen to decide whether ACH has usable headroom.</p>
+<h3>Fan Speed</h3>
+<p>Open doors connect the purifier to a larger effective volume, so a bedroom rating does not automatically apply to an open-plan floor. For fan speed, that fact sets the baseline. Compare fan speed while ACH stays unchanged. Air changes per hour translate CADR into how often an equivalent room volume of clean air is supplied. A change that appears only after ACH moves is not a pure fan speed effect.</p>
+<p>Use ceiling height as the second control. Room volume matters when ceilings are higher than the standard assumptions used in simple square-foot labels. For the fan speed run, log the CADR definition baseline, the worst smoke dust pollen transient, and the active CADR definition mode. Compare that log with smoke dust pollen to decide whether fan speed has usable headroom.</p>
+<h3>Noise Tradeoff</h3>
+<p>Proper sizing should use the fan speed the owner can tolerate continuously, not only the maximum turbo-mode CADR. For noise tradeoff, that fact sets the baseline. Compare noise tradeoff while open doors stays unchanged. Two smaller purifiers can distribute clean air more evenly than one large unit in a complicated space. A change that appears only after open doors moves is not a pure noise tradeoff effect.</p>
+<p>Use noise tradeoff as the second control. Proper sizing should use the fan speed the owner can tolerate continuously, not only the maximum turbo-mode CADR. For the noise tradeoff run, log the CADR definition baseline, the worst smoke dust pollen transient, and the active CADR definition mode. Compare that log with smoke dust pollen to decide whether noise tradeoff has usable headroom.</p>
+<h2>Failure case in a normal setup: maximum cadr is often measured at maximum fan speed with a-weighted db does not describe sound character</h2>
+<p>Air purifier CADR is most useful when paired with the noise level at the same operating point. A unit can post an excellent maximum CADR while producing 60 dBA of fan noise that most people will not tolerate overnight. Two purifiers can both measure 35 dBA and sound different. One may produce smooth broadband airflow while another has a motor whine, bearing tone, or grille whistle. In this combination, the useful evidence is whether the observed limit follows maximum cadr is often measured at maximum fan speed or changes only after a-weighted db does not describe sound character is altered.</p>
+<h2>Edge case under sustained use: oversizing can improve quiet performance with distance from the bed</h2>
+<p>A larger purifier can often deliver a required clean-air rate at a lower fan setting than a small unit running flat out. This can reduce noise while preserving the same ACH. Putting a purifier directly beside the pillow can make fan noise and draft more intrusive, causing the user to lower the speed. Moving it several feet away while preserving open intake and outlet clearance can allow a higher setting. In this combination, the useful evidence is whether the observed limit follows oversizing can improve quiet performance or changes only after distance from the bed is altered.</p>
+<h2>Compatibility case before replacement: calculate clean air at the fan setting you use with what to compare in reviews</h2>
+<p>A 300 sq ft room with an 8 ft ceiling contains 2400 cubic feet. Five ACH requires about 200 CFM. Look for CADR or measured airflow at multiple fan speeds, SPL at a stated distance, power consumption, filter cost, and the shape of the noise spectrum. A purifier that is efficient and quiet at medium speed can be a better bedroom product than one that wins only the maximum-CADR contest. In this combination, the useful evidence is whether the observed limit follows calculate clean air at the fan setting you use or changes only after what to compare in reviews is altered.</p>
+<h2>Technical references for air purifier noise vs cadr</h2><ul>
+<li><a href="https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home" rel="nofollow noopener">EPA Guide to Air Cleaners in the Home</a></li>
+</ul></article>

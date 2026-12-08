@@ -1,0 +1,60 @@
+{
+  "articles": 30,
+  "total_words": 56130,
+  "min_words": 1803,
+  "median_words": 1832.5,
+  "max_words": 2223,
+  "within_exact_duplicate_paragraphs": 0,
+  "within_exact_duplicate_long_sentences": 0,
+  "within_max_8word_jaccard": {
+    "files": [
+      "07-monitor-pwm-flicker-vs-dc-dimming.html",
+      "23-local-vs-cloud-smart-home-control.html"
+    ],
+    "score": 0.03037293348712034
+  },
+  "eight_word_phrases_in_5_or_more_articles": 236,
+  "cross_batch_exact_paragraph_matches": 0,
+  "cross_batch_exact_long_sentence_matches": 0,
+  "cross_batch_max_8word_jaccard": {
+    "files": [
+      "19-zigbee-channel-planning-explained.html",
+      "ElectroGuides_Batch4_FINAL_MANUAL_REWRITE.zip::12-zigbee-motion-sensor-sleepy-end-device-mesh-routing.html"
+    ],
+    "score": 0.00044974139869574995
+  },
+  "title_overlap_ge_0_62": 0,
+  "em_dash_count": 0,
+  "word_counts": {
+    "01-dac-measurements-explained.html": 2191,
+    "02-balanced-vs-unbalanced-headphone-outputs.html": 2223,
+    "03-turntable-wow-and-flutter-explained.html": 1985,
+    "04-room-correction-explained.html": 1972,
+    "05-soundbar-channel-numbers-explained.html": 2023,
+    "06-tv-motion-explained.html": 1897,
+    "07-monitor-pwm-flicker-vs-dc-dimming.html": 1832,
+    "08-oled-subpixel-layouts-explained.html": 1837,
+    "09-gpu-vram-explained.html": 1837,
+    "10-ddr5-timings-explained.html": 1810,
+    "11-ssd-slc-cache-explained.html": 1831,
+    "12-usb-hub-power-budget-explained.html": 1840,
+    "13-laptop-display-brightness-explained.html": 1819,
+    "14-jumbo-frames-and-mtu-explained.html": 1894,
+    "15-smb-vs-nfs-for-nas.html": 1803,
+    "16-smb-multichannel-explained.html": 1823,
+    "17-wireguard-vs-openvpn-for-home-remote-access.html": 1812,
+    "18-vlans-for-smart-home-and-iot.html": 1851,
+    "19-zigbee-channel-planning-explained.html": 1811,
+    "20-nas-snapshots-explained.html": 1833,
+    "21-nas-drive-hibernation-explained.html": 1834,
+    "22-onvif-profile-t-vs-rtsp.html": 1807,
+    "23-local-vs-cloud-smart-home-control.html": 1824,
+    "24-smart-water-leak-sensors-explained.html": 1829,
+    "25-smart-smoke-and-co-alarms-explained.html": 1814,
+    "26-smart-thermostat-geofencing-and-occupancy-explained.html": 1833,
+    "27-heat-pump-vs-condenser-vs-vented-dryers.html": 1809,
+    "28-induction-cooktop-power-sharing-explained.html": 1836,
+    "29-washing-machine-capacity-and-efficiency-explained.html": 1805,
+    "30-room-air-conditioner-sizing-explained.html": 1815
+  }
+}

@@ -1,0 +1,68 @@
+<article><h1>PCM vs Bitstream for Soundbars: Dolby Digital Plus, TrueHD, DTS, TV Passthrough, and eARC</h1>
+<p>PCM means the source or TV has already decoded the compressed soundtrack into audio samples. Bitstream means the compressed format is passed to the soundbar or AV system for decoding. Neither is inherently higher quality. The correct choice depends on which device understands the source format, how many channels the transport can carry, and whether the TV preserves metadata such as Dolby Atmos.</p>
+<p>For adjacent product research, browse ElectroGuides’ <a href="https://www.electroguides.com/categories/audio-video">Audio &amp; Video</a> hub.</p>
+<h2>PCM and bitstream are delivery choices</h2>
+<p>PCM means the source or TV has already decoded the compressed soundtrack into audio samples. Bitstream means the compressed format is passed to the soundbar or AV system for decoding.</p>
+<p>Neither is inherently higher quality. The correct choice depends on which device understands the source format, how many channels the transport can carry, and whether the TV preserves metadata such as Dolby Atmos.</p>
+<h2>Stereo PCM versus multichannel PCM</h2>
+<p>Ordinary ARC has limited bandwidth and typically cannot carry lossless multichannel PCM. eARC has much more audio bandwidth and can carry higher-rate multichannel PCM when both devices support it.</p>
+<p>A console set to multichannel PCM can therefore work perfectly over eARC but fall back to stereo through an older ARC-only path. This is a transport limit, not evidence that PCM is worse than bitstream.</p>
+<p><strong>Why this changes the decision:</strong> Dolby Digital Plus and streaming Atmos becomes the next constraint to check. Most streaming Atmos is delivered in Dolby Digital Plus with Atmos metadata.</p>
+<h2>Dolby Digital Plus and streaming Atmos</h2>
+<p>Most streaming Atmos is delivered in Dolby Digital Plus with Atmos metadata. That compressed format fits within the capabilities of many ARC setups if the TV and soundbar support passthrough.</p>
+<p>The same Atmos logo can also appear with Dolby TrueHD on Blu-ray, which has very different bandwidth requirements. Always identify the base codec underneath the Atmos layer.</p>
+<h2>TrueHD and DTS-HD from discs</h2>
+<p>Lossless disc formats such as Dolby TrueHD and DTS-HD Master Audio require an eARC-class path when a player is connected to the TV first. If the TV does not pass the format, connect the player directly to the soundbar or receiver if the audio device has a compatible HDMI input.</p>
+<p>Some TVs also omit DTS passthrough even when eARC is present, so format support must be checked separately from bandwidth.</p>
+<h2>TV passthrough, Auto, and PCM settings</h2>
+<p>TV audio menus often include PCM, Auto, Passthrough, or Bitstream labels that mean slightly different things by brand. PCM can force the TV to decode and sometimes downmix.</p>
+<p>Passthrough usually attempts to send the incoming bitstream unchanged. Auto may decode some formats and pass others. When troubleshooting, test one known source format and read the format reported by the soundbar instead of relying on the menu name alone.</p>
+<p><strong>Why this changes the decision:</strong> Console audio setup becomes the next constraint to check. Game consoles complicate the choice because they can generate real-time multichannel audio.</p>
+<h2>Console audio setup</h2>
+<p>Game consoles complicate the choice because they can generate real-time multichannel audio. Multichannel PCM is often the cleanest path over eARC.</p>
+<p>Encoding the console output to Dolby Digital can add latency because the console must compress the audio before sending it. If the TV or soundbar cannot accept multichannel PCM, a compressed output may be necessary, but it should be treated as a compatibility fallback rather than an automatic quality upgrade.</p>
+<h2>Atmos from games</h2>
+<p>Atmos gaming can be carried as Dolby MAT, which combines PCM-style real-time audio with Atmos metadata. That behaves differently from streaming Dolby Digital Plus Atmos and disc-based TrueHD Atmos.</p>
+<p>If a TV passes one Atmos source but not another, the difference may be the underlying format rather than a broken eARC link.</p>
+<p><strong>Why this changes the decision:</strong> A clean troubleshooting matrix becomes the next constraint to check. Write down four things for each test: source device, source format, TV output setting, and format reported by the soundbar.</p>
+<h2>A clean troubleshooting matrix</h2>
+<p>Write down four things for each test: source device, source format, TV output setting, and format reported by the soundbar. Then test direct-to-soundbar versus source-to-TV-to-soundbar.</p>
+<p>This matrix quickly reveals whether the TV is decoding, downmixing, blocking a format, or simply passing it. Change one variable at a time; otherwise PCM/bitstream troubleshooting becomes guesswork.</p>
+<h2>Verification checklist for pcm vs bitstream for soundbars</h2><ol>
+<li><strong>PCM and bitstream are delivery choices:</strong> PCM means the source or TV has already decoded the compressed soundtrack into audio samples.</li>
+<li><strong>Stereo PCM versus multichannel PCM:</strong> Ordinary ARC has limited bandwidth and typically cannot carry lossless multichannel PCM.</li>
+<li><strong>Dolby Digital Plus and streaming Atmos:</strong> Most streaming Atmos is delivered in Dolby Digital Plus with Atmos metadata.</li>
+<li><strong>TrueHD and DTS-HD from discs:</strong> Lossless disc formats such as Dolby TrueHD and DTS-HD Master Audio require an eARC-class path when a player is connected to the TV first.</li>
+<li><strong>TV passthrough, Auto, and PCM settings:</strong> TV audio menus often include PCM, Auto, Passthrough, or Bitstream labels that mean slightly different things by brand.</li>
+<li><strong>Console audio setup:</strong> Game consoles complicate the choice because they can generate real-time multichannel audio.</li>
+</ol>
+<h2>What to record during a real pcm vs bitstream for soundbars test</h2>
+<table><thead><tr><th>Area</th><th>Evidence to capture</th></tr></thead><tbody>
+<tr><td>Dolby Digital Plus and streaming Atmos</td><td>Most streaming Atmos is delivered in Dolby Digital Plus with Atmos metadata. That compressed format fits within the capabilities of many ARC setups if the TV and soundbar support passthrough.</td></tr>
+<tr><td>TrueHD and DTS-HD from discs</td><td>Lossless disc formats such as Dolby TrueHD and DTS-HD Master Audio require an eARC-class path when a player is connected to the TV first. If the TV does not pass the format, connect the player directly to the soundbar or receiver if the audio device has a compatible HDMI input.</td></tr>
+<tr><td>TV passthrough, Auto, and PCM settings</td><td>TV audio menus often include PCM, Auto, Passthrough, or Bitstream labels that mean slightly different things by brand. PCM can force the TV to decode and sometimes downmix.</td></tr>
+<tr><td>Console audio setup</td><td>Game consoles complicate the choice because they can generate real-time multichannel audio. Multichannel PCM is often the cleanest path over eARC.</td></tr>
+<tr><td>Atmos from games</td><td>Atmos gaming can be carried as Dolby MAT, which combines PCM-style real-time audio with Atmos metadata. That behaves differently from streaming Dolby Digital Plus Atmos and disc-based TrueHD Atmos.</td></tr>
+</tbody></table>
+<h2>Technical background that supports pcm vs bitstream for soundbars</h2>
+<h3>Compressed Vs Lossless Atmos</h3>
+<p>Dolby Atmos is a presentation format that can arrive through different underlying codecs; seeing the Atmos logo does not by itself prove lossless TrueHD transport. For compressed vs lossless Atmos, that fact sets the baseline. Compare compressed vs lossless Atmos while older TV compatibility stays unchanged. ARC and eARC interoperability depends on manufacturer implementation; eARC is not defined as universally backwards compatible with every ARC behavior. A change that appears only after older TV compatibility moves is not a pure compressed vs lossless Atmos effect.</p>
+<p>Use TV passthrough as the second control. TV audio passthrough support determines whether a connected console or disc player can send a given format through the TV to the soundbar. For the compressed vs lossless Atmos run, log the ARC basics baseline, the worst eARC bandwidth transient, and the active ARC basics mode. Compare that log with eARC bandwidth to decide whether compressed vs lossless Atmos has usable headroom.</p>
+<h3>Tv Passthrough</h3>
+<p>TV audio passthrough support determines whether a connected console or disc player can send a given format through the TV to the soundbar. For TV passthrough, that fact sets the baseline. Compare TV passthrough while setup order stays unchanged. A clean setup starts with identifying the source device, target audio format, TV passthrough support, and soundbar input capabilities. A change that appears only after setup order moves is not a pure TV passthrough effect.</p>
+<p>Use cable requirements as the second control. Certified modern HDMI cables reduce uncertainty, but a cable cannot add eARC capability to a TV or soundbar that lacks the feature. For the TV passthrough run, log the ARC basics baseline, the worst eARC bandwidth transient, and the active ARC basics mode. Compare that log with eARC bandwidth to decide whether TV passthrough has usable headroom.</p>
+<h3>Console Routing</h3>
+<p>Connecting a console directly to a soundbar can improve audio compatibility but may introduce video-passthrough limits if the soundbar cannot pass the desired gaming mode. For console routing, that fact sets the baseline. Compare console routing while compressed vs lossless Atmos stays unchanged. Dolby Atmos is a presentation format that can arrive through different underlying codecs; seeing the Atmos logo does not by itself prove lossless TrueHD transport. A change that appears only after compressed vs lossless Atmos moves is not a pure console routing effect.</p>
+<p>Use eARC bandwidth as the second control. eARC expands the audio return path and is designed for higher-bitrate and uncompressed multichannel formats. For the console routing run, log the ARC basics baseline, the worst eARC bandwidth transient, and the active ARC basics mode. Compare that log with eARC bandwidth to decide whether console routing has usable headroom.</p>
+<h3>Handshake Failures</h3>
+<p>Handshake issues can present as silence, wrong format, or fallback to stereo and often require checking input settings on both TV and soundbar. For handshake failures, that fact sets the baseline. Compare handshake failures while TV passthrough stays unchanged. TV audio passthrough support determines whether a connected console or disc player can send a given format through the TV to the soundbar. A change that appears only after TV passthrough moves is not a pure handshake failures effect.</p>
+<p>Use TV passthrough as the second control. TV audio passthrough support determines whether a connected console or disc player can send a given format through the TV to the soundbar. For the handshake failures run, log the ARC basics baseline, the worst eARC bandwidth transient, and the active ARC basics mode. Compare that log with eARC bandwidth to decide whether handshake failures has usable headroom.</p>
+<h2>Failure case in a normal setup: pcm and bitstream are delivery choices with truehd and dts-hd from discs</h2>
+<p>PCM means the source or TV has already decoded the compressed soundtrack into audio samples. Bitstream means the compressed format is passed to the soundbar or AV system for decoding. Lossless disc formats such as Dolby TrueHD and DTS-HD Master Audio require an eARC-class path when a player is connected to the TV first. If the TV does not pass the format, connect the player directly to the soundbar or receiver if the audio device has a compatible HDMI input. In this combination, the useful evidence is whether the observed limit follows pcm and bitstream are delivery choices or changes only after truehd and dts-hd from discs is altered.</p>
+<h2>Edge case under sustained use: dolby digital plus and streaming atmos with console audio setup</h2>
+<p>Most streaming Atmos is delivered in Dolby Digital Plus with Atmos metadata. That compressed format fits within the capabilities of many ARC setups if the TV and soundbar support passthrough. Game consoles complicate the choice because they can generate real-time multichannel audio. Multichannel PCM is often the cleanest path over eARC. In this combination, the useful evidence is whether the observed limit follows dolby digital plus and streaming atmos or changes only after console audio setup is altered.</p>
+<h2>Compatibility case before replacement: tv passthrough, auto, and pcm settings with a clean troubleshooting matrix</h2>
+<p>TV audio menus often include PCM, Auto, Passthrough, or Bitstream labels that mean slightly different things by brand. PCM can force the TV to decode and sometimes downmix. Write down four things for each test: source device, source format, TV output setting, and format reported by the soundbar. Then test direct-to-soundbar versus source-to-TV-to-soundbar. In this combination, the useful evidence is whether the observed limit follows tv passthrough, auto, and pcm settings or changes only after a clean troubleshooting matrix is altered.</p>
+<h2>Technical references for pcm vs bitstream for soundbars</h2><ul>
+<li><a href="https://www.hdmi.org/spec/hdmi2?pubDate=20260205" rel="nofollow noopener">HDMI 2.2 Specification Overview</a></li>
+</ul></article>

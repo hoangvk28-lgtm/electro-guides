@@ -1,0 +1,31 @@
+#,Title,Slug,Cluster,Word count,Sources reviewed
+1,Audio Interface Buffer Size and Round-Trip Latency Explained,audio-interface-buffer-size-round-trip-latency,audio,3228,4
+2,"48V Phantom Power: Condenser, Dynamic, and Ribbon Microphone Compatibility",phantom-power-48v-condenser-dynamic-ribbon-mics,audio,3242,4
+3,"Audio Bit Depth, Dither, and Noise Shaping Explained",audio-bit-depth-dither-noise-shaping,audio,3200,4
+4,Speaker Boundary Interference vs Room Modes: How to Diagnose Bass Problems,speaker-boundary-interference-room-modes,audio,3254,4
+5,Dolby Dialnorm and Dialogue Level Metadata Explained,dolby-dialnorm-dialogue-level-metadata,audio,3247,4
+6,RGB vs YCbCr and 4:4:4 vs 4:2:2 vs 4:2:0 Chroma Subsampling,rgb-vs-ycbcr-chroma-subsampling-444-422-420,display,3274,4
+7,8-Bit vs 10-Bit Color and FRC Dithering Explained,8-bit-vs-10-bit-color-frc-dithering,display,3159,4
+8,"HDMI Handshake, EDID, and HDCP: A Black-Screen Troubleshooting Guide",hdmi-handshake-edid-hdcp-black-screen,display,3283,4
+9,Windows Fractional Scaling and Blurry Apps on High-DPI Displays,windows-fractional-scaling-blurry-apps,display,3256,4
+10,OLED ABL and Automatic Static Brightness Limiting Explained,oled-abl-asbl-brightness-dimming,display,3240,4
+11,"PCIe Lanes, Bifurcation, and M.2 Slot Sharing Explained",pcie-lanes-bifurcation-m2-slot-sharing,pc,3178,4
+12,"SSD TRIM, Garbage Collection, and Write Amplification Explained",ssd-trim-garbage-collection-write-amplification,pc,3240,4
+13,"CPU PL1, PL2, and Tau Power Limits Explained",cpu-pl1-pl2-tau-power-limits,pc,3161,4
+14,"PC Fan Curves, Hysteresis, and Spin-Up Delay Explained",pc-fan-curve-hysteresis-spin-up-delay,pc,3180,4
+15,Windows VRR and Optimizations for Windowed Games Explained,windows-vrr-windowed-games-optimizations,pc,3191,4
+16,Wi-Fi DFS Channels and Radar Events Explained,wifi-dfs-channels-radar-events,network,3297,4
+17,OFDMA vs MU-MIMO in Wi-Fi 6: What Each Feature Actually Does,wifi-ofdma-vs-mu-mimo,network,3206,4
+18,Wi-Fi 7 Multi-Link Operation Explained,wifi-7-multi-link-operation-mlo,network,3253,4
+19,"NAT Loopback, Hairpinning, and Split DNS for Home Services",nat-loopback-hairpinning-split-dns,network,3219,4
+20,"VPN MTU, MSS Clamping, and Fragmentation Explained",vpn-mtu-mss-fragmentation,network,3266,4
+21,NAS Snapshot Replication vs Backup: Recovery Design Explained,nas-snapshot-replication-vs-backup,storage,3248,4
+22,ZFS Compression vs Deduplication: Space Savings and Resource Cost,zfs-compression-vs-deduplication,storage,3243,4
+23,NAS Encryption at Rest and Key Recovery Planning,nas-encryption-at-rest-key-recovery,storage,3165,4
+24,"MQTT QoS, Retained Messages, and Persistent Sessions Explained",mqtt-qos-retained-messages-persistent-sessions,smart-home,3271,4
+25,"Zigbee Groups, Binding, and Scenes Explained",zigbee-groups-binding-scenes,smart-home,3284,4
+26,"Z-Wave S2, SmartStart, and Long Range Explained",zwave-s2-smartstart-long-range,smart-home,3247,4
+27,"Matter Commissioning, Fabrics, and Factory Reset Explained",matter-commissioning-fabrics-factory-reset,smart-home,3190,4
+28,"Dishwasher Drying Methods: Condensation, Fan, Heated, and Auto-Open",dishwasher-drying-condensation-fan-heated-door-open,appliance,3263,4
+29,True Convection vs Fan-Assisted Oven Cooking Explained,convection-oven-true-convection-fan-assisted,appliance,3223,4
+30,"Heat Pump Water Heater Modes: Heat Pump, Hybrid, and Electric Resistance",heat-pump-water-heater-modes-hybrid-resistance,appliance,3168,4

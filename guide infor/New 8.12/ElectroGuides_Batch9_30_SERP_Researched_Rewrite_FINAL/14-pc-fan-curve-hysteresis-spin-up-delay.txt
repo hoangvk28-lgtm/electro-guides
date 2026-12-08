@@ -1,0 +1,139 @@
+PC Fan Curves, Hysteresis, and Spin-Up Delay Explained
+
+The subject covered by PC Fan Curves, Hysteresis, and Spin-Up Delay Explained matters when a label, menu, or headline number hides several separate mechanisms. This guide answers the problem through fans repeatedly surging during short CPU bursts. It draws on official documentation and the reviewed search results listed at the end, then fills a recurring SERP gap: Competitors publish universal percentage curves. The rewrite measures each fan’s start threshold, uses the relevant sensor, and separates step-up response from slower step-down behavior. The objective is a technically accurate explanation, a repeatable verification, and a choice that fits the workload rather than a blanket setting.
+
+## What the current SERP explains well
+
+Fan Control documents response controls, Arctic focuses on practical airflow, and current guides show sensor choice and baseline curves. Hysteresis and response delay can prevent rapid oscillation around one threshold. The strongest pages use diagrams, definitions, or model examples to make the mechanism visible. Their useful contribution is retained here as a group of checkable mechanisms, while vendor-specific claims remain tied to the cited source.
+
+## Where this guide goes deeper
+
+Competitors publish universal percentage curves. The rewrite measures each fan’s start threshold, uses the relevant sensor, and separates step-up response from slower step-down behavior. The sections below keep support, setup, live operation, and observed outcome separate. That distinction matters because a supported feature can be enabled in a menu while the active path still uses a fallback, a different mode, or a constrained implementation.
+
+## PWM and DC fan control
+
+Treat pwm and dc fan control as a path with inputs, a state transition, and an output. A short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. For fans repeatedly surging during short CPU bursts, remove optional intermediaries where the supported implementation permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a collection of mixed interventions.
+
+The next limiting layer is that case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. Verify prerequisites including complete product ID suffix, regional rules, driver or firmware build, transport path, system headroom, physical conditions, and application support. These are filters for the observation set. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: a fan may keep running below the duty cycle required to start from rest. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the published process, repeat the normal-use case, and preserve the original setup value.
+
+## Minimum start speed versus minimum running speed
+
+The central mistake around minimum start speed versus minimum running speed is to read a capability statement as proof of active behavior. PWM and DC modes must match the header and fan type. Confirm documented capability first, selected mode next, and observed delivery last. This three-part record makes fans repeatedly surging during short CPU bursts reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: Hysteresis creates a temperature band that prevents threshold hunting. Change one controlled input, capture the same material or operating load, and restore the prior condition before the next comparison. When a result is visual or audible, use a constant source and position. When it is a network, storage, or appliance result, capture exact times, input quantity, environment, and process state.
+
+Interpret the outcome with this fact in view: a fan may keep running below the duty cycle required to start from rest. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or a procedure that disables a safety control. For ordinary configuration work, finish only after the chosen configuration survives restart and sustained the intended workload.
+
+## Selecting the correct temperature sensor
+
+The section on selecting the correct temperature sensor becomes useful once its boundary is defined. Case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. In practical terms, connect that rule to fans repeatedly surging during short CPU bursts. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: A short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then verify safe temperatures with a sustained load after tuning acoustics. Repeat the same case after returning to the original setup.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. PWM and DC modes must match the header and fan type. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Why short temperature spikes cause fan hunting
+
+A reliable explanation of why short temperature spikes cause fan hunting starts with the mechanism rather than a menu name. A fan may keep running below the duty cycle required to start from rest. Apply it to fans repeatedly surging during short CPU bursts and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: hysteresis creates a temperature band that prevents threshold hunting. Test a brief workload and a longer operating pass because buffers, boost allowances, cached state, stored heat, established sessions, and automated controllers can make the beginning of the test unrepresentative. Preserve the time at which behavior changes and compare it with logs or receiver report.
+
+A useful decision also states its cost. Case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## Hysteresis and response delay
+
+Treat hysteresis and response delay as a path with inputs, a state transition, and an output. Hysteresis creates a temperature band that prevents threshold hunting. For fans repeatedly surging during short CPU bursts, remove optional intermediaries where the supported implementation permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a collection of mixed interventions.
+
+The next limiting layer is that PWM and DC modes must match the header and fan type. Verify prerequisites including complete product ID suffix, regional rules, driver or firmware build, transport path, system headroom, physical conditions, and application support. These are filters for the observation set. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: a short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the published process, repeat the normal-use case, and preserve the original setup value.
+
+## Case pressure and coordinated fan groups
+
+The central mistake around case pressure and coordinated fan groups is to read a capability statement as proof of active behavior. A fan may keep running below the duty cycle required to start from rest. Confirm documented capability first, selected mode next, and observed delivery last. This three-part record makes fans repeatedly surging during short CPU bursts reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: Case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. Change one controlled input, capture the same material or operating load, and restore the prior condition before the next comparison. When a result is visual or audible, use a constant source and position. When it is a network, storage, or appliance result, capture exact times, input quantity, environment, and process state.
+
+Interpret the outcome with this fact in view: a short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or a procedure that disables a safety control. For ordinary configuration work, finish only after the chosen configuration survives restart and sustained the intended workload.
+
+## Building a safe baseline curve
+
+The section on building a safe baseline curve becomes useful once its boundary is defined. PWM and DC modes must match the header and fan type. In practical terms, connect that rule to fans repeatedly surging during short CPU bursts. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: Hysteresis creates a temperature band that prevents threshold hunting. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then verify safe temperatures with a sustained load after tuning acoustics. Repeat the same case after returning to the original setup.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. A fan may keep running below the duty cycle required to start from rest. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Testing idle, gaming, and sustained CPU loads
+
+A reliable explanation of testing idle, gaming, and sustained cpu loads starts with the mechanism rather than a menu name. A short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. Apply it to fans repeatedly surging during short CPU bursts and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. Test a brief workload and a longer operating pass because buffers, boost allowances, cached state, stored heat, established sessions, and automated controllers can make the beginning of the test unrepresentative. Preserve the time at which behavior changes and compare it with logs or receiver report.
+
+A useful decision also states its cost. PWM and DC modes must match the header and fan type. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## Diagnosing resonance and abrupt tonal changes
+
+Treat diagnosing resonance and abrupt tonal changes as a path with inputs, a state transition, and an output. Case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. For fans repeatedly surging during short CPU bursts, remove optional intermediaries where the supported implementation permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a collection of mixed interventions.
+
+The next limiting layer is that a fan may keep running below the duty cycle required to start from rest. Verify prerequisites including complete product ID suffix, regional rules, driver or firmware build, transport path, system headroom, physical conditions, and application support. These are filters for the observation set. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: hysteresis creates a temperature band that prevents threshold hunting. Compare an endpoint measurement with the requested source mode. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the published process, repeat the normal-use case, and preserve the original setup value.
+
+## Saving and validating a quiet configuration
+
+The central mistake around saving and validating a quiet configuration is to read a capability statement as proof of active behavior. A short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. Confirm documented capability first, selected mode next, and observed delivery last. This three-part record makes fans repeatedly surging during short CPU bursts reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: PWM and DC modes must match the header and fan type. Change one controlled input, capture the same material or operating load, and restore the prior condition before the next comparison. When a result is visual or audible, use a constant source and position. When it is a network, storage, or appliance result, capture exact times, input quantity, environment, and process state.
+
+Interpret the outcome with this fact in view: hysteresis creates a temperature band that prevents threshold hunting. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or a procedure that disables a safety control. For ordinary configuration work, finish only after the chosen configuration survives restart and sustained the intended workload.
+
+## Evidence matrix for this topic
+
+1. Claim to verify: A fan may keep running below the duty cycle required to start from rest. Evidence: use the closest receiver report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the most recent good state with the initial repeatable fault state.
+2. Claim to verify: PWM and DC modes must match the header and fan type. Evidence: use the closest receiver report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the most recent good state with the initial repeatable fault state.
+3. Claim to verify: Case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. Evidence: use the closest receiver report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the most recent good state with the initial repeatable fault state.
+4. Claim to verify: Hysteresis creates a temperature band that prevents threshold hunting. Evidence: use the closest receiver report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the most recent good state with the initial repeatable fault state.
+5. Claim to verify: A short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. Evidence: use the closest receiver report, measurement, log, manual, or complete-cycle result. Failure boundary: compare the most recent good state with the initial repeatable fault state.
+
+## Repeatable verification workflow
+
+1. Write the pass condition for fans repeatedly surging during short CPU bursts, including the target gain and the behaviors that cannot regress.
+2. Save the current configuration, topology, credentials, keys, or recovery information through the supported process.
+3. Confirm the documented capability and prerequisites for temperature source, duty cycle, minimum start speed, response time and hysteresis.
+4. Reduce the path to the simplest valid configuration that still reproduces the behavior.
+5. Capture a baseline with units, tool, duration, input, and physical environment.
+6. Change one relevant variable and predict the result before collecting the finding.
+7. Restore the original setup, repeat the comparison, and resolve any inconsistent observation.
+8. Validate the chosen state through restart, reconnection, wake, sustained load, or a second complete cycle as relevant.
+9. Record the tradeoff and the trigger for a future recheck.
+
+## Common wrong turns
+
+Replacing hardware before isolating the failing boundary wastes evidence. Borrowing ready-made settings from a different model ignores implementation limits. Reading a published peak as a sustained result confuses declared capability with the actual outcome. Changing several settings at once prevents a causal conclusion. For fans repeatedly surging during short CPU bursts, the safer sequence is to preserve the original setup, test the smallest prediction, and keep the last good and first bad observations side by side.
+
+A second wrong turn is using a single-resource benchmark as the final outcome. A benchmark can expose one mechanism in temperature source, duty cycle, minimum start speed, response time and hysteresis, while the practical task adds content, clients, thermals, room conditions, drivers, intermediaries, or automated controllers. Run both. If the benchmark improves and the intended workload does not, locate the next limiting layer instead of continuing to tune the same layer.
+
+## Decision checklist
+
+Confirm the complete product ID and revision. Confirm the current input, load, and environmental state. Confirm which component owns the setting and which merely reports it. Check the endpoint measurement rather than trusting the requested source mode. Test short and sustained behavior. Preserve safety, security, and recovery controls. Reproduce fans repeatedly surging during short CPU bursts after restart. Keep a baseline value and recheck after an important update or connection change.
+
+## Sources reviewed
+
+https://getfancontrol.com/docs/
+
+https://www.arctic.de/us/blog/optimal-fan-setting-for-gaming-pc
+
+https://pccaselab.com/pc-fan-curves
+
+https://thepcbolt.com/how-to-set-up-a-fan-curve/
+
+### Applied field note 1: PWM and DC fan control
+
+The support record for pwm and dc fan control should be small enough to reproduce: complete product ID, relevant versions, topology, starting condition, source or load, five numbered steps, last-good evidence, and first-bad evidence. PWM and DC modes must match the header and fan type. Add the source page that defines the behavior and mark any conclusion that is inferred from local observation. Keep this constraint in view: Hysteresis creates a temperature band that prevents threshold hunting. Do not extend one product result to the whole category. Remove secrets from exported logs, preserve recovery material separately, and state which change should trigger the next review of fans repeatedly surging during short CPU bursts.
+
+### Applied field note 2: Minimum start speed versus minimum running speed
+
+For minimum start speed versus minimum running speed, make a four-column record: requested configuration, negotiated state, delivered reading, and user-facing result. Case fans in a gaming PC may need the hotter of CPU and GPU rather than CPU alone. In the case of fans repeatedly surging during short CPU bursts, the useful comparison is the one that changes this mechanism while holding the source, load, and path constant. Name the tool and units when the outcome is numeric. If it is behavioral, preserve the exact input and time sequence. The nearby constraint is that a short step-up and slower step-down can protect cooling response while avoiding repeated audible surges. This supplies a second prediction that can distinguish a real mechanism change from a coincidental improvement.

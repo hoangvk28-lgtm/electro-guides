@@ -1,0 +1,143 @@
+Windows Fractional Scaling and Blurry Apps on High-DPI Displays
+
+The subject covered by Windows Fractional Scaling and Blurry Apps on High-DPI Displays matters when a label, menu, or headline number hides several separate mechanisms. This guide answers the problem through moving a legacy application between a laptop panel and external monitor. It draws on official documentation and the reviewed search results listed at the end, then fills a recurring SERP gap: Consumer fixes usually recommend 100% scaling. The rewrite explains logical pixels and shows why a system-DPI-aware app becomes bitmap-scaled after crossing monitors. The objective is a technically accurate explanation, a controlled comparison, and a choice that fits the workload rather than a context-free preset.
+
+## What the current SERP explains well
+
+Microsoft documents DPI-awareness modes, manifests, compatibility behavior, and mixed-monitor transitions. DPI-unaware applications may be bitmap-scaled and look soft at fractional factors. The strongest pages use diagrams, definitions, or model examples to make the mechanism visible. Their useful contribution is retained here as a collection of testable concepts, while vendor-specific claims remain tied to the cited source.
+
+## Where this guide goes deeper
+
+Consumer fixes usually recommend 100% scaling. The rewrite explains logical pixels and shows why a system-DPI-aware app becomes bitmap-scaled after crossing monitors. The sections below keep supported function, configuration, live state, and endpoint reading separate. That distinction matters because a supported feature can be enabled in a menu while the active path still uses a fallback, a different mode, or a constrained implementation.
+
+## Logical pixels and Windows scale factors
+
+A reliable explanation of logical pixels and windows scale factors starts with the mechanism rather than a menu name. System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. Apply it to moving a legacy application between a laptop panel and external monitor and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: 125 percent scaling maps 96 logical DPI to 120 effective DPI. Test a brief transition and a steady-state check because buffers, boost allowances, cached state, stored heat, established sessions, and automatic policies can make the first observation window unrepresentative. Preserve the time at which behavior changes and compare it with logs or destination status.
+
+A useful decision also states its cost. Native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## DPI-unaware, system-aware, and per-monitor-aware apps
+
+Treat dpi-unaware, system-aware, and per-monitor-aware apps as a path with inputs, a state transition, and an output. 125 percent scaling maps 96 logical DPI to 120 effective DPI. For moving a legacy application between a laptop panel and external monitor, remove optional intermediaries where the specified topology permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a batch of overlapping adjustments.
+
+The remaining constraint is that per-monitor-aware applications can re-layout after a DPI-change message. Verify prerequisites including full model number suffix, regional rules, driver or firmware build, wired or wireless path, available capacity, surroundings, and app capability. These are filters for the recorded proof. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: DPI-unaware applications are bitmap-scaled by Windows. Compare an endpoint measurement with the input-side report. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the supported steps, repeat the normal-use case, and preserve the saved prior value.
+
+## Why 125 and 150 percent can expose bitmap scaling
+
+The central mistake around why 125 and 150 percent can expose bitmap scaling is to read a capability statement as proof of active behavior. System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. Confirm claimed ability first, configured condition second, and field result third. This three-part record makes moving a legacy application between a laptop panel and external monitor reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: Native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. Change only one condition, capture the same material or operating load, and restore the reference configuration before the next comparison. When a result is visual or audible, use the exact same input and location. When it is a network, storage, or appliance result, capture exact times, data volume, environment, and current cycle phase.
+
+Interpret the outcome with this fact in view: DPI-unaware applications are bitmap-scaled by Windows. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that removes a protection feature. For ordinary configuration work, finish only after the final operating condition survives restart and sustained the intended workload.
+
+## Mixed-DPI laptop and external-monitor behavior
+
+The section on mixed-dpi laptop and external-monitor behavior becomes useful once its boundary is defined. Per-monitor-aware applications can re-layout after a DPI-change message. In practical terms, connect that rule to moving a legacy application between a laptop panel and external monitor. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: 125 percent scaling maps 96 logical DPI to 120 effective DPI. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then separate application rendering limitations from panel sharpness. Repeat the same case after returning to the starting profile.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## Remote desktop and virtual-machine scaling
+
+A reliable explanation of remote desktop and virtual-machine scaling starts with the mechanism rather than a menu name. DPI-unaware applications are bitmap-scaled by Windows. Apply it to moving a legacy application between a laptop panel and external monitor and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. Test a brief transition and a steady-state check because buffers, boost allowances, cached state, stored heat, established sessions, and automatic policies can make the first observation window unrepresentative. Preserve the time at which behavior changes and compare it with logs or destination status.
+
+A useful decision also states its cost. Per-monitor-aware applications can re-layout after a DPI-change message. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## Application compatibility overrides
+
+Treat application compatibility overrides as a path with inputs, a state transition, and an output. Native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. For moving a legacy application between a laptop panel and external monitor, remove optional intermediaries where the specified topology permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a batch of overlapping adjustments.
+
+The remaining constraint is that system-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. Verify prerequisites including full model number suffix, regional rules, driver or firmware build, wired or wireless path, available capacity, surroundings, and app capability. These are filters for the recorded proof. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: 125 percent scaling maps 96 logical DPI to 120 effective DPI. Compare an endpoint measurement with the input-side report. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the supported steps, repeat the normal-use case, and preserve the saved prior value.
+
+## Text sharpness versus panel native resolution
+
+The central mistake around text sharpness versus panel native resolution is to read a capability statement as proof of active behavior. DPI-unaware applications are bitmap-scaled by Windows. Confirm claimed ability first, configured condition second, and field result third. This three-part record makes moving a legacy application between a laptop panel and external monitor reproducible across a firmware update or replacement device.
+
+A controlled comparison must also account for this condition: Per-monitor-aware applications can re-layout after a DPI-change message. Change only one condition, capture the same material or operating load, and restore the reference configuration before the next comparison. When a result is visual or audible, use the exact same input and location. When it is a network, storage, or appliance result, capture exact times, data volume, environment, and current cycle phase.
+
+Interpret the outcome with this fact in view: 125 percent scaling maps 96 logical DPI to 120 effective DPI. Stop if the procedure encounters damaged wiring, overheating, electrical symptoms, integrity errors, or an action that removes a protection feature. For ordinary configuration work, finish only after the final operating condition survives restart and sustained the intended workload.
+
+## Testing an app across two monitors
+
+The section on testing an app across two monitors becomes useful once its boundary is defined. System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. In practical terms, connect that rule to moving a legacy application between a laptop panel and external monitor. Identify the component that creates the state, the intermediary that can translate it, and the endpoint that reports the result. Keep the units and direction explicit. A value measured at the source is not automatically the value delivered at the endpoint.
+
+Use this as the second check: Native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. This detail changes the interpretation of the first result and prevents a common category error. Record the active model, software or firmware version, connection path, starting condition, and the exact input. Then separate application rendering limitations from panel sharpness. Repeat the same case after returning to the starting profile.
+
+The acceptance condition for this section is concrete: the expected state and the observed state agree, the original symptom changes in the predicted direction, and no adjacent function regresses. DPI-unaware applications are bitmap-scaled by Windows. If that prediction fails, keep the result. It eliminates one explanation and directs the next test toward another layer.
+
+## What developers can fix and what users can configure
+
+A reliable explanation of what developers can fix and what users can configure starts with the mechanism rather than a menu name. 125 percent scaling maps 96 logical DPI to 120 effective DPI. Apply it to moving a legacy application between a laptop panel and external monitor and write a prediction before changing anything. The prediction should name an observable result, such as a time delta, negotiated mode, timestamped event, power transition, recovered object, command result, or cycle completion.
+
+Now account for this related fact: per-monitor-aware applications can re-layout after a DPI-change message. Test a brief transition and a steady-state check because buffers, boost allowances, cached state, stored heat, established sessions, and automatic policies can make the first observation window unrepresentative. Preserve the time at which behavior changes and compare it with logs or destination status.
+
+A useful decision also states its cost. System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. The chosen configuration may trade speed for stability, quality for bandwidth, recovery for efficiency, convenience for key security, or silence for thermal margin. Document that trade beside the setting so a future update does not overwrite an intentional choice.
+
+## A practical mixed-monitor setup checklist
+
+Treat a practical mixed-monitor setup checklist as a path with inputs, a state transition, and an output. Per-monitor-aware applications can re-layout after a DPI-change message. For moving a legacy application between a laptop panel and external monitor, remove optional intermediaries where the specified topology permits, establish a known-good direct path, and add a single device or condition on each run. A failure that returns at one boundary is more actionable than a batch of overlapping adjustments.
+
+The remaining constraint is that DPI-unaware applications are bitmap-scaled by Windows. Verify prerequisites including full model number suffix, regional rules, driver or firmware build, wired or wireless path, available capacity, surroundings, and app capability. These are filters for the recorded proof. They should not become a generic excuse when an observed result conflicts with documentation.
+
+Finally, use the following anchor: native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. Compare an endpoint measurement with the input-side report. If they disagree, report both values and the layer that produced each one. Restart or power-cycle through the supported steps, repeat the normal-use case, and preserve the saved prior value.
+
+## Evidence matrix for this topic
+
+1. Claim to verify: 125 percent scaling maps 96 logical DPI to 120 effective DPI. Evidence: use the closest destination status, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+2. Claim to verify: DPI-unaware applications are bitmap-scaled by Windows. Evidence: use the closest destination status, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+3. Claim to verify: System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. Evidence: use the closest destination status, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+4. Claim to verify: Per-monitor-aware applications can re-layout after a DPI-change message. Evidence: use the closest destination status, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+5. Claim to verify: Native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. Evidence: use the closest destination status, measurement, log, manual, or complete-cycle result. Failure boundary: compare the previously stable state with the first verified bad state.
+
+## Repeatable verification workflow
+
+1. Write the pass condition for moving a legacy application between a laptop panel and external monitor, including the desired change plus the conditions that must hold.
+2. Save the current configuration, topology, credentials, keys, or recovery information through the supported process.
+3. Confirm the documented capability and prerequisites for DPI awareness, bitmap scaling, per-monitor scale factors and mixed-density displays.
+4. Reduce the path to the minimum documented topology that still reproduces the behavior.
+5. Capture a baseline with units, tool, duration, input, and physical environment.
+6. Change one relevant variable and predict the result prior to checking the result.
+7. Restore the starting profile, repeat the comparison, and follow up on an opposing outcome.
+8. Validate the chosen state through restart, reconnection, wake, sustained load, or a second complete cycle as relevant.
+9. Record the tradeoff and the change that should prompt a future recheck.
+
+## Common wrong turns
+
+Replacing hardware before isolating the failing boundary wastes evidence. Borrowing ready-made settings from a different model ignores implementation limits. Reading a published peak as a sustained result confuses specification support with field delivery. Changing several settings at once prevents a causal conclusion. For moving a legacy application between a laptop panel and external monitor, the safer sequence is to preserve the starting profile, test the smallest prediction, and keep the last good and first bad observations side by side.
+
+A second wrong turn is using a lab-style workload as the final outcome. A benchmark can expose one mechanism in DPI awareness, bitmap scaling, per-monitor scale factors and mixed-density displays, while the everyday workload adds content, clients, thermals, room conditions, drivers, intermediaries, or automatic policies. Run both. If the benchmark improves and the intended workload does not, locate the remaining constraint instead of continuing to tune the same layer.
+
+## Decision checklist
+
+Confirm the full model number and revision. Confirm the current input, load, and environmental state. Confirm which component owns the setting and which merely reports it. Check the endpoint measurement rather than trusting the input-side report. Test short and sustained behavior. Preserve safety, security, and recovery controls. Reproduce moving a legacy application between a laptop panel and external monitor after restart. Keep a saved prior value and recheck after a material revision or system redesign.
+
+## Sources reviewed
+
+https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows
+
+https://learn.microsoft.com/en-us/windows/win32/hidpi/setting-the-default-dpi-awareness-for-a-process
+
+https://support.microsoft.com/en-us/windows/fix-apps-that-appear-blurry-in-windows-10
+
+https://blogs.windows.com/windowsdeveloper/2017/04/04/high-dpi-scaling-improvements-desktop-applications-windows-10-creators-update/
+
+### Applied field note 1: Logical pixels and Windows scale factors
+
+The support record for logical pixels and windows scale factors should be small enough to reproduce: full model number, relevant versions, topology, starting condition, source or load, five numbered steps, last-good evidence, and first-bad evidence. DPI-unaware applications are bitmap-scaled by Windows. Add the source page that defines the behavior and mark any conclusion that is inferred from local observation. Keep this constraint in view: Per-monitor-aware applications can re-layout after a DPI-change message. Do not extend one product result to the whole category. Remove secrets from exported logs, preserve recovery material separately, and state which change should trigger the next review of moving a legacy application between a laptop panel and external monitor.
+
+### Applied field note 2: DPI-unaware, system-aware, and per-monitor-aware apps
+
+For dpi-unaware, system-aware, and per-monitor-aware apps, make a four-column record: input request, live system state, final-device result, and practical effect. System-aware applications may be sharp on the startup monitor and blurry after a mixed-DPI move. In the case of moving a legacy application between a laptop panel and external monitor, the useful comparison is the one that changes this mechanism while holding the source, load, and path constant. Name the tool and units when the outcome is numeric. If it is behavioral, preserve the exact input and time sequence. The nearby constraint is that native panel resolution, text antialiasing, and app DPI awareness are separate causes of softness. This supplies a second prediction that can distinguish a real mechanism change from a coincidental improvement.
+
+### Applied field note 3: Why 125 and 150 percent can expose bitmap scaling
+
+The edge case for why 125 and 150 percent can expose bitmap scaling is where a nominally supported feature meets a limit. Start from the previously stable condition in moving a legacy application between a laptop panel and external monitor, then move one step toward the failure by changing load, distance, duration, format, capacity, or physical environment as applicable. 125 percent scaling maps 96 logical DPI to 120 effective DPI. Record the first bad state beside the last good state. Now compare that boundary with the documented fact that per-monitor-aware applications can re-layout after a DPI-change message. A close match supports the explanation. A mismatch calls for a different layer, not a larger collection of untracked tweaks.

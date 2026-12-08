@@ -1,0 +1,121 @@
+#,Slug,SERP/source order,URL,Observed strength or role
+1,audio-interface-buffer-size-round-trip-latency,1,https://help.ableton.com/hc/en-us/articles/209072289-How-to-reduce-latency,"Ableton maps the DAW signal path, Focusrite explains buffer pressure, Microsoft defines round-trip latency, and Audizer supplies current setting tables."
+1,audio-interface-buffer-size-round-trip-latency,2,https://support.focusrite.com/hc/en-gb/articles/207546885-What-is-latency-in-audio,Used to verify a distinct mechanism or implementation detail
+1,audio-interface-buffer-size-round-trip-latency,3,https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio,Used to verify a distinct mechanism or implementation detail
+1,audio-interface-buffer-size-round-trip-latency,4,https://www.audizer.com/audio-latency-guide/,Used to verify a distinct mechanism or implementation detail
+2,phantom-power-48v-condenser-dynamic-ribbon-mics,1,https://www.shure.com/en-US/insights/what-is-phantom-power-why-do-i-need-it,"Shure explains equal DC on balanced signal conductors, Focusrite gives interface practice, and Sound Devices covers powering standards and current demand."
+2,phantom-power-48v-condenser-dynamic-ribbon-mics,2,https://service.shure.com/s/article/phantom-power?language=en_US,Used to verify a distinct mechanism or implementation detail
+2,phantom-power-48v-condenser-dynamic-ribbon-mics,3,https://support.focusrite.com/hc/en-gb/articles/115005178505-What-is-Phantom-Power-48V,Used to verify a distinct mechanism or implementation detail
+2,phantom-power-48v-condenser-dynamic-ribbon-mics,4,https://www.sounddevices.com/phantom-powering-basics/,Used to verify a distinct mechanism or implementation detail
+3,audio-bit-depth-dither-noise-shaping,1,https://manual.audacityteam.org/man/dither.html,"Audacity distinguishes dither types, iZotope shows final-stage use and noise shaping, while engineering explainers connect bit depth with quantization."
+3,audio-bit-depth-dither-noise-shaping,2,https://www.izotope.com/en/learn/what-is-dithering-in-audio.html,Used to verify a distinct mechanism or implementation detail
+3,audio-bit-depth-dither-noise-shaping,3,https://www.soundonsound.com/techniques/digital-problems-practical-solutions,Used to verify a distinct mechanism or implementation detail
+3,audio-bit-depth-dither-noise-shaping,4,https://www.adobe.com/creativecloud/video/discover/audio-bit-depth.html,Used to verify a distinct mechanism or implementation detail
+4,speaker-boundary-interference-room-modes,1,https://www.soundonsound.com/techniques/all-about-sbir,"Sound On Sound and Sonarworks visualize reflected-path cancellation, Genelec focuses on placement, and AMROC calculates modal candidates."
+4,speaker-boundary-interference-room-modes,2,https://www.sonarworks.com/blog/learn/what-is-speaker-boundary-interference,Used to verify a distinct mechanism or implementation detail
+4,speaker-boundary-interference-room-modes,3,https://www.genelec.com/monitor-placement,Used to verify a distinct mechanism or implementation detail
+4,speaker-boundary-interference-room-modes,4,https://amcoustics.com/tools/amroc,Used to verify a distinct mechanism or implementation detail
+5,dolby-dialnorm-dialogue-level-metadata,1,https://professionalsupport.dolby.com/s/article/Guide-to-Dolby-Metadata,"Dolby defines dialnorm and decoder behavior, NRSC adds broadcast context, and Dolby developer material situates the field in encoded delivery."
+5,dolby-dialnorm-dialogue-level-metadata,2,https://professionalsupport.dolby.com/s/article/Loudness-and-Dialnorm,Used to verify a distinct mechanism or implementation detail
+5,dolby-dialnorm-dialogue-level-metadata,3,https://www.nrscstandards.org/standards-and-guidelines/documents/archive/nrsc-g2-a.pdf,Used to verify a distinct mechanism or implementation detail
+5,dolby-dialnorm-dialogue-level-metadata,4,https://developer.dolby.com/technology/dolby-audio/dolby-digital-plus/,Used to verify a distinct mechanism or implementation detail
+6,rgb-vs-ycbcr-chroma-subsampling-444-422-420,1,https://www.rtings.com/tv/learn/chroma-subsampling,"RTINGS uses readable chroma test images, Linux DRM documents pixel formats, and HDMI material provides the transport context."
+6,rgb-vs-ycbcr-chroma-subsampling-444-422-420,2,https://www.rtings.com/tv/learn/what-is-the-refresh-rate-60hz-vs-120hz,Used to verify a distinct mechanism or implementation detail
+6,rgb-vs-ycbcr-chroma-subsampling-444-422-420,3,https://www.kernel.org/doc/html/latest/gpu/drm-kms.html,Used to verify a distinct mechanism or implementation detail
+6,rgb-vs-ycbcr-chroma-subsampling-444-422-420,4,https://www.hdmi.org/spec/index,Used to verify a distinct mechanism or implementation detail
+7,8-bit-vs-10-bit-color-frc-dithering,1,https://www.rtings.com/monitor/tests/picture-quality/gradient,"RTINGS supplies gradient methodology, EIZO explains code depth, and display specialists distinguish native panels from temporal FRC."
+7,8-bit-vs-10-bit-color-frc-dithering,2,https://www.rtings.com/tv/learn/hdr-vs-sdr,Used to verify a distinct mechanism or implementation detail
+7,8-bit-vs-10-bit-color-frc-dithering,3,https://www.eizo.com/library/basics/maximum_display_colors/,Used to verify a distinct mechanism or implementation detail
+7,8-bit-vs-10-bit-color-frc-dithering,4,https://www.tftcentral.co.uk/articles/panel-bit-depth,Used to verify a distinct mechanism or implementation detail
+8,hdmi-handshake-edid-hdcp-black-screen,1,https://cedia.org/smart-home-professionals/knowledge/hdmi-troubleshooting,"CEDIA emphasizes isolation and power sequence, HDFury exposes EDID behavior, HDMI resources cover cable capability, and a current guide organizes symptoms."
+8,hdmi-handshake-edid-hdcp-black-screen,2,https://www.hdfury.com/docs/,Used to verify a distinct mechanism or implementation detail
+8,hdmi-handshake-edid-hdcp-black-screen,3,https://www.hdmi.org/resource/cables,Used to verify a distinct mechanism or implementation detail
+8,hdmi-handshake-edid-hdcp-black-screen,4,https://www.itechguides.com/hdmi-handshake-edid-hdcp-black-screen/,Used to verify a distinct mechanism or implementation detail
+9,windows-fractional-scaling-blurry-apps,1,https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows,"Microsoft documents DPI-awareness modes, manifests, compatibility behavior, and mixed-monitor transitions."
+9,windows-fractional-scaling-blurry-apps,2,https://learn.microsoft.com/en-us/windows/win32/hidpi/setting-the-default-dpi-awareness-for-a-process,Used to verify a distinct mechanism or implementation detail
+9,windows-fractional-scaling-blurry-apps,3,https://support.microsoft.com/en-us/windows/fix-apps-that-appear-blurry-in-windows-10,Used to verify a distinct mechanism or implementation detail
+9,windows-fractional-scaling-blurry-apps,4,https://blogs.windows.com/windowsdeveloper/2017/04/04/high-dpi-scaling-improvements-desktop-applications-windows-10-creators-update/,Used to verify a distinct mechanism or implementation detail
+10,oled-abl-asbl-brightness-dimming,1,https://www.eizo.com/library/basics/oled_monitor/,"EIZO explains panel load, TFTCentral separates ABL from static-content systems, and RTINGS measures different window sizes."
+10,oled-abl-asbl-brightness-dimming,2,https://tftcentral.co.uk/articles/oled-dimming-confusion-apl-abl-asbl-tpc-and-gsr-explained,Used to verify a distinct mechanism or implementation detail
+10,oled-abl-asbl-brightness-dimming,3,https://www.rtings.com/tv/tests/picture-quality/peak-brightness,Used to verify a distinct mechanism or implementation detail
+10,oled-abl-asbl-brightness-dimming,4,https://www.flatpanelshd.com/focus.php?subaction=showfull&id=1606961598,Used to verify a distinct mechanism or implementation detail
+11,pcie-lanes-bifurcation-m2-slot-sharing,1,https://www.intel.com/content/www/us/en/products/docs/processors/core/pcie-lanes.html,"Intel distinguishes processor I/O, ASUS covers bifurcation support, MSI shows lane-sharing tables, and a current explainer translates symptoms."
+11,pcie-lanes-bifurcation-m2-slot-sharing,2,https://www.asus.com/support/faq/1037507/,Used to verify a distinct mechanism or implementation detail
+11,pcie-lanes-bifurcation-m2-slot-sharing,3,https://www.msi.com/blog/m2-slot-and-pcie-lane-sharing,Used to verify a distinct mechanism or implementation detail
+11,pcie-lanes-bifurcation-m2-slot-sharing,4,https://www.itechguides.com/pcie-lanes-bifurcation-m2-slot-sharing/,Used to verify a distinct mechanism or implementation detail
+12,ssd-trim-garbage-collection-write-amplification,1,https://www.snia.org/education/what-is-trim,"SNIA defines write amplification, Kingston covers spare area, Crucial explains consumer TRIM, and a current guide connects the mechanisms."
+12,ssd-trim-garbage-collection-write-amplification,2,https://www.kingston.com/en/blog/pc-performance/overprovisioning,Used to verify a distinct mechanism or implementation detail
+12,ssd-trim-garbage-collection-write-amplification,3,https://www.crucial.com/articles/about-ssd/what-is-trim,Used to verify a distinct mechanism or implementation detail
+12,ssd-trim-garbage-collection-write-amplification,4,https://www.itechguides.com/ssd-trim-garbage-collection-write-amplification/,Used to verify a distinct mechanism or implementation detail
+13,cpu-pl1-pl2-tau-power-limits,1,https://www.intel.com/content/www/us/en/docs/programmable/683395/current/package-power-control.html,"Intel documents package power control, AnandTech provides historical implementation context, and current explainers translate firmware labels."
+13,cpu-pl1-pl2-tau-power-limits,2,https://www.intel.com/content/www/us/en/products/docs/processors/core/core-technical-resources.html,Used to verify a distinct mechanism or implementation detail
+13,cpu-pl1-pl2-tau-power-limits,3,https://www.anandtech.com/show/13544/why-intel-processors-draw-more-power-than-expected-tdp-turbo,Used to verify a distinct mechanism or implementation detail
+13,cpu-pl1-pl2-tau-power-limits,4,https://www.itechguides.com/cpu-pl1-pl2-tau-power-limits/,Used to verify a distinct mechanism or implementation detail
+14,pc-fan-curve-hysteresis-spin-up-delay,1,https://getfancontrol.com/docs/,"Fan Control documents response controls, Arctic focuses on practical airflow, and current guides show sensor choice and baseline curves."
+14,pc-fan-curve-hysteresis-spin-up-delay,2,https://www.arctic.de/us/blog/optimal-fan-setting-for-gaming-pc,Used to verify a distinct mechanism or implementation detail
+14,pc-fan-curve-hysteresis-spin-up-delay,3,https://pccaselab.com/pc-fan-curves,Used to verify a distinct mechanism or implementation detail
+14,pc-fan-curve-hysteresis-spin-up-delay,4,https://thepcbolt.com/how-to-set-up-a-fan-curve/,Used to verify a distinct mechanism or implementation detail
+15,windows-vrr-windowed-games-optimizations,1,https://support.microsoft.com/en-us/windows/optimizations-for-windowed-games-in-windows-11,"Microsoft explains flip-model presentation and windowed optimizations, while GPU documentation defines VRR enablement and range."
+15,windows-vrr-windowed-games-optimizations,2,https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/,Used to verify a distinct mechanism or implementation detail
+15,windows-vrr-windowed-games-optimizations,3,https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/variable-refresh-rate-displays,Used to verify a distinct mechanism or implementation detail
+15,windows-vrr-windowed-games-optimizations,4,https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nvdsp/Variable_Refresh_Rate.htm,Used to verify a distinct mechanism or implementation detail
+16,wifi-dfs-channels-radar-events,1,https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/212344-dynamic-frequency-selection-dfs.html,"Cisco explains regulatory state changes, TP-Link provides consumer behavior, and Wi-Fi specialists show log interpretation and client effects."
+16,wifi-dfs-channels-radar-events,2,https://www.tp-link.com/us/support/faq/763/,Used to verify a distinct mechanism or implementation detail
+16,wifi-dfs-channels-radar-events,3,https://wyebot.com/blogs/dfs-channels-wifi/,Used to verify a distinct mechanism or implementation detail
+16,wifi-dfs-channels-radar-events,4,https://wifispeed.io/dfs-channels/,Used to verify a distinct mechanism or implementation detail
+17,wifi-ofdma-vs-mu-mimo,1,https://info.support.huawei.com/info-finder/encyclopedia/en/OFDMA.html,"Huawei compares frequency allocation, Cisco explains spatial separation, and Meraki visualizes multi-user scheduling."
+17,wifi-ofdma-vs-mu-mimo,2,https://www.cisco.com/site/us/en/learn/topics/networking/what-is-mu-mimo.html,Used to verify a distinct mechanism or implementation detail
+17,wifi-ofdma-vs-mu-mimo,3,https://documentation.meraki.com/Wireless/Design_and_Configure/Architecture_and_Best_Practices/Wi-Fi_6_%28802.11ax%29_Technical_Guide,Used to verify a distinct mechanism or implementation detail
+17,wifi-ofdma-vs-mu-mimo,4,https://www.extremenetworks.com/resources/glossary/what-is-80211ax,Used to verify a distinct mechanism or implementation detail
+18,wifi-7-multi-link-operation-mlo,1,https://source.android.com/docs/core/connect/wifi-7,"Android exposes negotiated link information, ASUS distinguishes STR and EMLSR, Cisco diagrams modes, and MikroTik documents deployment constraints."
+18,wifi-7-multi-link-operation-mlo,2,https://www.asus.com/global/support/faq/1053342/,Used to verify a distinct mechanism or implementation detail
+18,wifi-7-multi-link-operation-mlo,3,https://www.cisco.com/c/en/us/products/collateral/networking/wireless/wifi7-future-of-wireless-dg.html,Used to verify a distinct mechanism or implementation detail
+18,wifi-7-multi-link-operation-mlo,4,https://manual.mikrotik.com/docs/wireless/wifi/multi-link-operation/,Used to verify a distinct mechanism or implementation detail
+19,nat-loopback-hairpinning-split-dns,1,https://docs.netgate.com/pfsense/en/latest/nat/reflection.html,"Netgate compares NAT reflection with split DNS, NetBird provides a self-hosted case, APNIC explains NAT behavior, and Jelia connects it to RFC requirements."
+19,nat-loopback-hairpinning-split-dns,2,https://docs.netbird.io/selfhosted/maintenance/scaling/hairpin-nat-and-split-dns,Used to verify a distinct mechanism or implementation detail
+19,nat-loopback-hairpinning-split-dns,3,https://blog.apnic.net/2022/05/03/how-nat-traversal-works-concerning-cgnats/,Used to verify a distinct mechanism or implementation detail
+19,nat-loopback-hairpinning-split-dns,4,https://networks.jelia.nyc/nat/,Used to verify a distinct mechanism or implementation detail
+20,vpn-mtu-mss-fragmentation,1,https://live.paloaltonetworks.com/t5/globalprotect-articles/troubleshooting-globalprotect-mtu-issues/ta-p/384894,"Palo Alto and Cisco tie encapsulation overhead to symptoms, RFC 1191 defines PMTUD, and Avanet supplies a current symptom-led workflow."
+20,vpn-mtu-mss-fragmentation,2,https://www.cisco.com/c/en/us/support/docs/security/dynamic-multipoint-vpn-dmvpn/111976-dmvpn-troubleshoot-00.html,Used to verify a distinct mechanism or implementation detail
+20,vpn-mtu-mss-fragmentation,3,https://www.rfc-editor.org/rfc/rfc1191,Used to verify a distinct mechanism or implementation detail
+20,vpn-mtu-mss-fragmentation,4,https://www.avanet.com/en/kb/sophos-firewall-mtu-mss-vpn/,Used to verify a distinct mechanism or implementation detail
+21,nas-snapshot-replication-vs-backup,1,https://kb.synology.com/en-af/DSM/tutorial/How_to_back_up_your_Synology_NAS,"Synology maps tools to destinations, QNAP compares independence, and CISA emphasizes isolated recovery copies."
+21,nas-snapshot-replication-vs-backup,2,https://www.qnap.com/en-us/reference/snapshots-or-backups-the-difference-between-snapshots-and-backups,Used to verify a distinct mechanism or implementation detail
+21,nas-snapshot-replication-vs-backup,3,https://kb.synology.com/en-uk/DSM/tutorial/What_tools_can_I_use_to_replicate_data_on_my_Synology_NAS,Used to verify a distinct mechanism or implementation detail
+21,nas-snapshot-replication-vs-backup,4,https://www.cisa.gov/stopransomware/ransomware-guide,Used to verify a distinct mechanism or implementation detail
+22,zfs-compression-vs-deduplication,1,https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Data%20Storage/Compression.html,"OpenZFS documents properties and cost, workload tuning explains records and DDT behavior, and FreeBSD provides operational warnings."
+22,zfs-compression-vs-deduplication,2,https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Data%20Storage/Deduplication.html,Used to verify a distinct mechanism or implementation detail
+22,zfs-compression-vs-deduplication,3,https://openzfs.github.io/openzfs-docs/Performance%20and%20Tuning/Workload%20Tuning.html,Used to verify a distinct mechanism or implementation detail
+22,zfs-compression-vs-deduplication,4,https://docs.freebsd.org/en/books/handbook/zfs/,Used to verify a distinct mechanism or implementation detail
+23,nas-encryption-at-rest-key-recovery,1,https://kb.synology.com/en-eu/WP/Synology_Volume_Encryption_White_Paper/4,"Synology describes vault and recovery keys, QNAP provides a theft-focused decision guide, and TrueNAS explains key and passphrase recovery behavior."
+23,nas-encryption-at-rest-key-recovery,2,https://www.qnap.com/en-uk/how-to/faq/article/which-encryption-settings-help-prevent-data-disclosure-if-nas-stolen,Used to verify a distinct mechanism or implementation detail
+23,nas-encryption-at-rest-key-recovery,3,https://www.truenas.com/docs/core/coretutorials/storage/pools/storageencryption/,Used to verify a distinct mechanism or implementation detail
+23,nas-encryption-at-rest-key-recovery,4,https://kb.synology.com/index.php/en-us/DSM/help/DSM/StorageManager/volume_create_volume,Used to verify a distinct mechanism or implementation detail
+24,mqtt-qos-retained-messages-persistent-sessions,1,https://docs.oasis-open.org/mqtt/mqtt/v5.0/mqtt-v5.0.html,"OASIS defines protocol state, Mosquitto gives concise semantics, AWS documents persistent sessions, and HiveMQ provides practical diagrams."
+24,mqtt-qos-retained-messages-persistent-sessions,2,https://mosquitto.org/man/mqtt-7.html,Used to verify a distinct mechanism or implementation detail
+24,mqtt-qos-retained-messages-persistent-sessions,3,https://docs.aws.amazon.com/iot/latest/developerguide/mqtt.html,Used to verify a distinct mechanism or implementation detail
+24,mqtt-qos-retained-messages-persistent-sessions,4,https://www.hivemq.com/mqtt/mqtt-essentials/,Used to verify a distinct mechanism or implementation detail
+25,zigbee-groups-binding-scenes,1,https://www.zigbee2mqtt.io/guide/usage/binding.html,"Zigbee2MQTT shows direct group binding, Home Assistant distinguishes Zigbee groups, and Silicon Labs explains endpoint binding."
+25,zigbee-groups-binding-scenes,2,https://www.zigbee2mqtt.io/information/groups.html,Used to verify a distinct mechanism or implementation detail
+25,zigbee-groups-binding-scenes,3,https://www.home-assistant.io/integrations/zha/,Used to verify a distinct mechanism or implementation detail
+25,zigbee-groups-binding-scenes,4,https://docs.silabs.com/zigbee/latest/zigbee-concepts-app-layer/,Used to verify a distinct mechanism or implementation detail
+26,zwave-s2-smartstart-long-range,1,https://www.z-wave.com/learn,"Z-Wave Alliance provides certification records, Alarm.com separates S2 from SmartStart, and Zooz shows a real inclusion flow."
+26,zwave-s2-smartstart-long-range,2,https://products.z-wavealliance.org/,Used to verify a distinct mechanism or implementation detail
+26,zwave-s2-smartstart-long-range,3,https://answers.alarm.com/Partner/Installation_and_Troubleshooting/Z_Wave/General_Z-Wave/What_is_the_difference_between_Z_Wave_Security_2_%28S2%29_and_SmartStart,Used to verify a distinct mechanism or implementation detail
+26,zwave-s2-smartstart-long-range,4,https://www.support.getzooz.com/kb/article/1874-how-to-add-your-zen52-double-relay-to-homeseer/,Used to verify a distinct mechanism or implementation detail
+27,matter-commissioning-fabrics-factory-reset,1,https://csa-iot.org/developer-resource/specifications-download-request/,"CSA defines commissioning and reset requirements, Amazon documents user failure points, Espressif provides implementation commands, and a field checklist maps flows."
+27,matter-commissioning-fabrics-factory-reset,2,https://developer.amazon.com/docs/alexaplus/smarthome/best-practices-commission-matter,Used to verify a distinct mechanism or implementation detail
+27,matter-commissioning-fabrics-factory-reset,3,https://docs.espressif.com/projects/esp-matter/en/latest/esp32/developing.html,Used to verify a distinct mechanism or implementation detail
+27,matter-commissioning-fabrics-factory-reset,4,https://www.theiotfieldguide.com/reference/matter-commissioning-checklist/,Used to verify a distinct mechanism or implementation detail
+28,dishwasher-drying-condensation-fan-heated-door-open,1,https://blog.yaleappliance.com/hubfs/docs/buying-guides/dishwasher-buying-guide.pdf,"Yale compares named systems, DOE describes condensation and fans, Reviewed maps tradeoffs, and Good Housekeeping covers user variables."
+28,dishwasher-drying-condensation-fan-heated-door-open,2,https://www.energy.gov/sites/default/files/2022-01/dw-tsd.pdf,Used to verify a distinct mechanism or implementation detail
+28,dishwasher-drying-condensation-fan-heated-door-open,3,https://www.reviewed.com/dishwashers/features/how-dishwashers-dry-dishes/,Used to verify a distinct mechanism or implementation detail
+28,dishwasher-drying-condensation-fan-heated-door-open,4,https://www.goodhousekeeping.com/home/cleaning/a69035962/dishwasher-drying-hacks/,Used to verify a distinct mechanism or implementation detail
+29,convection-oven-true-convection-fan-assisted,1,https://products.geappliances.com/appliance/gea-support-search-content?contentId=18231,"GE defines the rear element, KitchenAid compares modes, America’s Test Kitchen focuses on cooking behavior, and Lowe’s supplies buying context."
+29,convection-oven-true-convection-fan-assisted,2,https://www.kitchenaid.com/pinch-of-help/major-appliances/what-is-convection-oven-baking-cooking.html,Used to verify a distinct mechanism or implementation detail
+29,convection-oven-true-convection-fan-assisted,3,https://support.americastestkitchen.com/hc/en-us/articles/22917926810779-Convection-Oven-Cooking,Used to verify a distinct mechanism or implementation detail
+29,convection-oven-true-convection-fan-assisted,4,https://www.lowes.com/n/buying-guide/conventional-oven-vs-convection-oven,Used to verify a distinct mechanism or implementation detail
+30,heat-pump-water-heater-modes-hybrid-resistance,1,https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/installation_best_practices,"ENERGY STAR explains installation and hybrid defaults, PNNL maps modes, Rheem gives current control behavior, and GE shows mode-specific element use."
+30,heat-pump-water-heater-modes-hybrid-resistance,2,https://basc.pnnl.gov/resource-guides/heat-pump-water-heaters-single-family-homes,Used to verify a distinct mechanism or implementation detail
+30,heat-pump-water-heater-modes-hybrid-resistance,3,https://www.rheem.com/water-heating/articles/understanding-rheem-hybrid-electric-heat-pump-water-heater-operating-modes/,Used to verify a distinct mechanism or implementation detail
+30,heat-pump-water-heater-modes-hybrid-resistance,4,https://products.geappliances.com/appliance/gea-support-search-content?contentId=17039,Used to verify a distinct mechanism or implementation detail
