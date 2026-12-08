@@ -103,6 +103,32 @@ const BANNED = [
   /\b(its|their|the maker'?s?|the brand'?s?)\s+own\s+listing\b/i,
   /\bproduct listing\b/i, /\bin the features\b/i,
   /\bthe (maker|brand|seller)'?s?\s+listing\b/i,
+
+  // ── The FOURTH synonym, added 2026-12-08 during wave 7. ──────────────────
+  // Found by a writer reading its own sentences, not by this gate: "the
+  // nearest thing in the pool". By then it had already shipped about 60 times
+  // across the electric blanket, pet camera, UPS, surge protector, video
+  // doorbell and smart home hub clusters. The sequence is now on record FOUR
+  // times: "the listing" was banned, writers were handed "the record" and
+  // shipped 456 of it, the gate learned "the record", writers reached for
+  // "feature text", the gate learned that, and writers reached for "the pool".
+  //
+  // The pool is our candidate set. A sentence that ranks "the most useful in
+  // the pool" or sets "throws aside out of the pool" is telling the reader
+  // about our filtering, which is how we work and not what we publish. Say it
+  // about the lineup, the category or the picks instead: "the most useful care
+  // line of the six here".
+  //
+  // "The search returns" is the same sentence narrating the fetch instead of
+  // the file, and it is in this list for that reason.
+  //
+  // NOT in this list: /the sample/, tested and rejected. Every occurrence in
+  // the corpus is a real audio term, as in sample rate and sample grid.
+  // NOT a bare /pool/: a product can legitimately be rated for a swimming pool.
+  /\bin (the|this|our) pool\b/i, /\bof the pool\b/i, /\bthe pool'?s\b/i,
+  /\bthe pool (gives|offers|holds|has|shows|is|returns|carries)\b/i,
+  /\bcandidate pool\b/i, /\bthe search returns?\b/i,
+  /\bthese pools?\b/i, /\bthe (item|product) pool\b/i,
 ];
 for (const re of BANNED) if (re.test(all)) F(`banned phrase ${re.source}: see CLAUDE.md section 4 Voice`);
 

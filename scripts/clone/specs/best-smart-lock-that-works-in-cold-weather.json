@@ -59,7 +59,7 @@
           "value": "1 year, plus 1 on registration"
         }
       ],
-      "description": "Veise prints the widest temperature range in this guide, -35 to 160 F, and for a cold-weather buyer that is the figure that earns the top slot. It sits beside an IP55 rating and an all-metal zinc alloy body, so the lock states both a thermal limit and a water limit. A printed range tells you the brand rated the electronics for that span, which is more than most of the field offers.\n\nFour AA cells are quoted at about 12 months with the usual caveat about use, and no temperature is attached to that life, so assume it shortens in a real frost. A USB-C emergency port takes a power bank when the cells go flat, which is exactly the cold-morning problem. A mechanical key and a code sit behind the fingerprint reader, which is the part of any lock I would trust least on a bare cold door.\n\nRemote unlock, voice control and remote logs all need the Veise G1 Gateway sold separately, so a traveller buys a second device. Veise states a thickness of 1-3/8 to 2 inches and a bore of 1-1/2 or 2-1/8 inches, with a 1 year warranty plus a second on registration. Anyone who wants Matter or built-in WiFi should look at the eufy, and a buyer who wants a stated security grade will find none printed for this model beyond a BHMA/ANSI wording.",
+      "description": "Veise prints the widest temperature range in this guide, -35 to 160 F, and for a cold-weather buyer that is the figure that earns the top slot. It sits beside an IP55 rating and an all-metal zinc alloy body, so the lock states both a thermal limit and a water limit. A printed range tells you the brand rated the electronics for that span, which is more than most of the field offers.\n\nFour AA cells are quoted at about 12 months with the usual caveat about use, and no temperature is attached to that life, so assume it shortens in a real frost. A USB-C emergency port takes a power bank when the cells go flat, which is exactly the cold-morning problem. A mechanical key and a code sit behind the fingerprint reader, which is the part of any lock I would trust least on a bare cold door.\n\nRemote unlock, voice control and logs come only with the Veise G1 Gateway, which is sold separately and means a second device for a traveller. Veise states a thickness of 1-3/8 to 2 inches and a bore of 1-1/2 or 2-1/8 inches, with a 1 year warranty plus a second on registration. Matter and built-in WiFi are the eufy's territory, and the only security wording here is a BHMA and ANSI mention with no grade number.",
       "bestFor": "A door in a hard-freeze climate where a printed range down to -35 F and a power-bank rescue matter most.",
       "pros": [
         "Prints -35 to 160 F, the widest operating range in this lineup",
@@ -124,7 +124,7 @@
           "value": "3.3 pounds"
         }
       ],
-      "description": "eufy prints a range, a grade and a battery life together, which makes it the most fully documented lock for winter. It states -22 to 158 F, BHMA Grade 3 after more than 100,000 lock cycles and around 8 months from eight AA cells. The battery figure carries a caveat about use frequency but no temperature, so treat the 8 months as a mild-weather number.\n\nBuilt-in WiFi means no bridge, and a physical key backs up the keypad and the fingerprint reader. That is the arrangement I would want in January, when the cheapest component to fail is the one you cannot see. The lock is described as fitting bores under 54 mm without drilling.\n\nThe IP53 rating covers spray and dust and not a door facing driven snow, and at 3.3 pounds the unit is heavier than the Veise because of its eight-cell compartment. Eight cells mean a larger refill, and a cold-drained set will not last 8 months. Anyone who wants a wider range should look at the Veise, and a household that wants Apple Home or Matter should look beyond this lock, since neither is named for it.",
+      "description": "eufy prints a range, a grade and a battery life together, which makes it the most fully documented lock for winter. It states -22 to 158 F, BHMA Grade 3 after more than 100,000 lock cycles and around 8 months from eight AA cells. The battery figure carries a caveat about use frequency but no temperature, so treat the 8 months as a mild-weather number.\n\nThere is no bridge to buy, and a physical key backs up the keypad and the fingerprint reader. That is the arrangement I would want in January, when the cheapest component to fail is the one you cannot see. The lock is described as fitting bores under 54 mm without drilling.\n\nThe IP53 rating covers spray and dust and not a door facing driven snow, and at 3.3 pounds the unit is heavier than the Veise because of its eight-cell compartment. Eight cells mean a larger refill, and a cold-drained set will not last 8 months. A wider range is the Veise's, and neither Apple Home nor Matter is named for this lock, so those households should look beyond it.",
       "bestFor": "A covered front door in a cold region where a printed range, a grade and a battery life should all be on the box.",
       "pros": [
         "Prints -22 to 158 F, BHMA Grade 3 and a 100,000 cycle test together",
@@ -198,7 +198,7 @@
         "Two keys in the box cover a seized motor or a flat set of cells"
       ],
       "cons": [
-        "Eight AA cells are not included and make the refill large",
+        "Eight cells are sold separately, which makes each refill a large one",
         "No security grade is printed, only a force and weather rating",
         "Warranty is 12 months and covers hardware, not how long the app is kept"
       ],
@@ -254,7 +254,7 @@
           "value": "US and Canada only"
         }
       ],
-      "description": "Yale pairs -22 to 140 F with a stated BHMA Grade 2, a combination that ties the electronics and the mechanism together better than any other lock here. Yale words the range as built to perform from -22 F winters to 140 F summer heat, a plain statement of intent. Grade 2 sits above the entry residential level, so the bolt and strike were tested against more abuse than a Grade 3 part.\n\nDoorSense is the feature I would value in winter, because a door that has swollen or shrunk with the temperature may not sit square, and the sensor stops Auto-Lock from throwing the bolt against an open edge. The motor still has to drive a bolt through a stiff door, so check the alignment before the first frost. A backup key sits behind the keypad.\n\nThe cold range is narrower than the Veise's, which prints -35 F, and the Yale prints no battery cell count or life. The app is limited to the US and Canada. Someone in a place that sees below -22 F regularly should look at the Veise or Philips, and a household that wants fingerprint entry should choose another lock.",
+      "description": "Yale pairs -22 to 140 F with a stated BHMA Grade 2, a combination that ties the electronics and the mechanism together better than any other lock here. Yale words the range as built to perform from -22 F winters to 140 F summer heat, a plain statement of intent. Grade 2 sits above the entry residential level, so the bolt and strike were tested against more abuse than a Grade 3 part.\n\nDoorSense is the feature I would value in winter, because a door that has swollen or shrunk with the temperature may not sit square, and the sensor stops Auto-Lock from throwing the bolt against an open edge. The motor still has to drive a bolt through a stiff door, so check the alignment before the first frost. A backup key sits behind the keypad.\n\nThe cold range is narrower than the Veise's, which prints -35 F, and the Yale prints no battery cell count or life. The app works only in the US and Canada. Someone in a place that sees below -22 F regularly should look at the Veise or Philips, and a household that wants fingerprint entry should choose another lock.",
       "bestFor": "A US or Canadian front door where a stated grade plus a stated range matter more than the widest cold figure.",
       "pros": [
         "Pairs a printed -22 to 140 F range with a stated BHMA Grade 2",
@@ -265,7 +265,7 @@
       "cons": [
         "The cold range is narrower than the Veise and Philips ranges",
         "No battery cell count or life figure is printed for this lock",
-        "Yale Access is limited to the US and Canada, an app region risk"
+        "Yale Access works only in the US and Canada, an app region risk"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0B9HWYMV5?tag=electroguides-amz-20",
@@ -319,13 +319,13 @@
           "value": "3 pounds"
         }
       ],
-      "description": "ULTRALOQ is here as the counterexample: it states ANSI Grade 1, the strongest residential grade, and prints no temperature range at all. It says the lock is an IP65 dust and weather unit built to withstand heat and cold, which is a sentence and not a figure. For a cold-weather buyer that is the reverse of the Veise, strong on the bolt and silent on the electronics.\n\nULTRALOQ also says the lock proves up to 35 times the strength of standard residential locks, a comparison with no baseline that I would ignore. It fits most standard US doors and installs in about 10 minutes, and two mechanical keys sit behind the keypad, the app and the watch app. A key is the cold-weather answer when the motor sulks.\n\nThe lock needs the ULTRALOQ Bridge, sold separately, for remote unlock and voice control, so a household that wants WiFi buys a second device. The warranty is lifetime on the mechanism and 18 months on the electronics, two separate terms. Anyone who needs a printed temperature range should choose the Veise or eufy, and a buyer who wants a fingerprint reader should note this model has none.",
+      "description": "ULTRALOQ is here as the counterexample: it states ANSI Grade 1, the strongest residential grade, and prints no temperature range at all. It says the lock is an IP65 dust and weather unit built to withstand heat and cold, which is a sentence and not a figure. For a cold-weather buyer that is the reverse of the Veise, strong on the bolt and silent on the electronics.\n\nULTRALOQ also says the lock proves up to 35 times the strength of standard residential locks, a comparison with no baseline that I would ignore. It fits most standard US doors and installs in about 10 minutes, and two mechanical keys sit behind the keypad, the app and the watch app. A key is the cold-weather answer when the motor sulks.\n\nThe lock needs the ULTRALOQ Bridge, sold separately, for remote unlock and voice control, so a household that wants WiFi buys a second device. The warranty has two terms: the mechanism for life, the electronics for 18 months. A printed temperature range is the Veise's and eufy's to give, and there is no fingerprint reader on this model for those who want one.",
       "bestFor": "A door where bolt strength matters more than a printed temperature range and a key is the backup.",
       "pros": [
         "States ANSI Grade 1, the strongest residential grade in this lineup",
         "Two mechanical keys give a dependable cold-morning fallback",
         "IP65 covers dust and rain better than the IP53 on some rivals",
-        "Warranty is lifetime on the mechanism and 18 months electronic"
+        "The mechanism is warrantied for life and the electronics for 18 months"
       ],
       "cons": [
         "No operating temperature range is printed at all for this lock",
@@ -384,7 +384,7 @@
           "value": "With magnetic door sensor, optional"
         }
       ],
-      "description": "AURON prints -4 to 122 F, the narrowest range in the guide, and a seller who prints a range at least lets you judge it. At -4 F it stops well short of the Veise and the eufy, which makes it a lock for a mild-winter or a sheltered door and not for a bare door in a hard freeze. The IP65 rating covers dust and water jets, a better water figure than the IP53 on some rivals.\n\nIt offers five ways in: a fingerprint read in under a second, a backlit touchscreen keypad, Bluetooth app control, a proximity card and a traditional key. Time-limited codes for guests expire automatically through the app, though remote reach is Bluetooth and not WiFi. The lock fits doors from 1-3/8 to 1-3/4 inches and installs in about 15 minutes with a screwdriver.\n\nAuto-lock with a magnetic door sensor is optional, which suggests an extra part to fit and keep aligned. No grade, battery cell count or battery life is printed, so the winter running cost is unknown. A household in a hard-freeze climate should choose the Veise or Philips, and a buyer who wants WiFi without a gateway should look at the eufy.",
+      "description": "AURON prints -4 to 122 F, the narrowest range in the guide, and a seller who prints a range at least lets you judge it. At -4 F it stops well short of the Veise and the eufy, which makes it a lock for a mild-winter or a sheltered door and not for a bare door in a hard freeze. The IP65 rating covers dust and water jets, a better water figure than the IP53 on some rivals.\n\nIt offers five ways in: a fingerprint read in under a second, a backlit touchscreen keypad, Bluetooth app control, a proximity card and a traditional key. Time-limited codes for guests expire automatically through the app, though remote reach is Bluetooth and not WiFi. The lock fits doors from 1-3/8 to 1-3/4 inches and installs in about 15 minutes with a screwdriver.\n\nAuto-lock with a magnetic door sensor is optional, which suggests an extra part to fit and keep aligned. No grade, battery cell count or battery life is printed, so the winter running cost is unknown. Hard-freeze climates belong to the Veise or Philips, and WiFi without a gateway belongs to the eufy.",
       "bestFor": "A sheltered front door in a mild-winter region that wants a stated range and five ways in.",
       "pros": [
         "Prints a range, -4 to 122 F, which many rivals leave out entirely",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Grade, where it is stated",
-      "explanation": "The mechanism matters as much as the electronics. The ULTRALOQ U-Bolt states ANSI Grade 1, the Yale BHMA Grade 2 and the eufy BHMA Grade 3. The Philips and AURON print no grade, and the Veise names a BHMA/ANSI wording with no number. A stated grade is a claim about the bolt and strike and has nothing to do with temperature. Pair a high grade with a printed range if you can. None of the five printed ranges tells you how the bolt behaves, which is why the grade deserves a separate look."
+      "explanation": "The mechanism matters as much as the electronics. The ULTRALOQ U-Bolt states ANSI Grade 1, the Yale BHMA Grade 2 and the eufy BHMA Grade 3. The Philips and AURON print no grade, and the Veise names a BHMA/ANSI wording with no number. A stated grade speaks for the bolt and strike only, and temperature is another matter. Pair a high grade with a printed range if you can. None of the five printed ranges tells you how the bolt behaves, which is why the grade deserves a separate look."
     }
   ],
   "howWeEvaluated": [
@@ -446,11 +446,11 @@
     },
     {
       "title": "Grade and build",
-      "description": "Stated grades were compared and never carried between models. The ULTRALOQ U-Bolt states ANSI Grade 1, the Yale Grade 2 and the eufy Grade 3, while the Philips and AURON print none. A grade speaks to the bolt and strike and not to temperature, so it adds to a lock's score without replacing a range."
+      "description": "Stated grades were compared and never carried between models. The ULTRALOQ U-Bolt states ANSI Grade 1, the Yale Grade 2 and the eufy Grade 3, while the Philips and AURON print none. A grade covers the bolt and strike and says nothing on temperature, so it adds to a lock's score without replacing a range."
     },
     {
       "title": "How scores are built",
-      "description": "The Performance Score is an editorial judgement of range, mechanical backup, battery honesty and grade, informed by hands-on comparison and the figures each brand prints. It is not a lab result and no cold reading in this guide is ours. A printed floor lower than a rival's earns more than a longer battery claim."
+      "description": "No freezer was involved in these scores. Range, mechanical backup, battery honesty and grade are weighed from the printed figures and what the team saw comparing the locks, and no cold reading here is ours. A printed floor lower than a rival's earns more than a longer battery claim."
     }
   ],
   "howToChoose": [
@@ -607,7 +607,7 @@
         },
         {
           "label": "Veise VE017",
-          "text": "The Veise gives up built-in remote reach, since it needs a gateway, in exchange for the widest printed range."
+          "text": "The Veise forgoes built-in remote reach, since it needs a gateway, in exchange for the widest printed range."
         },
         {
           "label": "Yale and eufy",
@@ -665,9 +665,9 @@
       "why": "The Philips and eufy use eight AA cells and cold drains them faster than the mild-weather figures suggest, so start the season fresh."
     },
     {
-      "task": "Test the key and the power-bank cable",
+      "task": "Check the key and the power-bank cable",
       "interval": "Each autumn",
-      "why": "The ULTRALOQ's two keys and the Veise's USB-C port are the cold-morning answers, and a cable that has gone missing is found on the worst day."
+      "why": "The ULTRALOQ's two keys and the Veise's USB-C port are the cold-morning answers, so test both before the first frost."
     },
     {
       "task": "Dry and clear the keyway and sensor",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
     },
     {
-      "title": "Best Video Doorbells With Existing Wiring",
-      "href": "/guide/best-video-doorbell-with-existing-wiring"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $30",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-30"
     },
     {
-      "title": "Best Wired Video Doorbells",
-      "href": "/guide/best-wired-video-doorbell"
+      "title": "Best Laptop Stands for Cooling",
+      "href": "/guide/best-laptop-stand-for-cooling"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41CE9enVz8L._SL500_.jpg"

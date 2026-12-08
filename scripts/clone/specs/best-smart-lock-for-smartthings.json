@@ -59,7 +59,7 @@
           "value": "A Z-Wave hub is needed, not included"
         }
       ],
-      "description": "Yale is the only Z-Wave lock in this guide with a fingerprint reader, and it names Samsung SmartThings and Hubitat among the systems it joins. Yale says the Z-Wave module runs on a low-frequency mesh that is more reliable and more battery-efficient than WiFi, which is the right argument for this platform. A touch of the reader opens the door, with a backlit keypad and Auto-Unlock behind it.\n\nCodes are unlimited, schedulable and shareable, so an Airbnb guest can be given entry that expires at checkout, and DoorSense confirms the door is closed before Auto-Lock secures it. BHMA Grade 2 is stated, which is the stronger of the two Grade 2 claims here since Yale prints it plainly beside the bolt. Alerts reach you through Z-Wave apps, not through a Yale cloud.\n\nA Z-Wave hub is not in the box, and the US and Canada limit applies. No battery cell count or life figure is printed in the text I could read, so upkeep is unknown until you open it. Anyone outside North America should skip this one, and a buyer who wants a long-range Z-Wave radio should look at the Kwikset 918.",
+      "description": "Yale is the only Z-Wave lock in this guide with a fingerprint reader, and it names Samsung SmartThings and Hubitat among the systems it joins. Yale says the Z-Wave module runs on a low-frequency mesh that is more reliable and more battery-efficient than WiFi, which is the right argument for this platform. A touch of the reader opens the door, with a backlit keypad and Auto-Unlock behind it.\n\nCodes are unlimited, schedulable and shareable, so an Airbnb guest can be given entry that expires at checkout, and DoorSense confirms the door is closed before Auto-Lock secures it. BHMA Grade 2 is stated, which is the stronger of the two Grade 2 claims here since Yale prints it plainly beside the bolt. Alerts reach you through Z-Wave apps, not through a Yale cloud.\n\nA Z-Wave hub is not in the box, and the US and Canada limit applies. No battery cell count or life figure is printed in the text I could read, so upkeep is unknown until you open it. Outside North America this lock is a non-starter, and the Kwikset 918 is where a long-range Z-Wave radio is on offer.",
       "bestFor": "A SmartThings or Hubitat household in the US or Canada that wants Z-Wave with a fingerprint reader.",
       "pros": [
         "Names Samsung SmartThings and Hubitat on a Z-Wave module explicitly",
@@ -124,7 +124,7 @@
           "value": "BHMA Grade 2, stated by Kwikset"
         }
       ],
-      "description": "Kwikset is the pick for owners who want the Z-Wave details spelled out: Z-Wave 700 Long Range for a direct connection to the hub across the whole house, S2 encryption, and SmartStart for easy inclusion. The title is blunt that a Samsung SmartThings Hub is required and sold separately, so nothing is hidden. The lock also works with Ring Alarm, with its own Ring hub requirement.\n\nUp to 250 user codes and one programming code can be managed, with auto-lock at 30 seconds, 1, 3, 5 or 10 minutes. Four AA cells ship in the box, and Kwikset quotes at least 12 months, a stated figure with no use rate. Fit is printed in full, for doors 1-3/8 to 2 inches thick and an adjustable backset of 2-3/8 to 2-3/4 inches, and SmartKey lets you rekey the lock yourself in seconds.\n\nKwikset says its Grade 2 is up to 2.5 times stronger than a Grade 3 lock, a comparison against a stated baseline that I would still read as a marketing figure. There is no fingerprint reader and no WiFi route, so remote use goes through the hub. Anyone who wants a biometric reader should choose the Yale, and a house with no hub should not start here.",
+      "description": "Kwikset is the pick for owners who want the Z-Wave details spelled out: Z-Wave 700 Long Range for a direct connection to the hub across the whole house, S2 encryption, and SmartStart for easy inclusion. The title is blunt that a Samsung SmartThings Hub is required and sold separately, so nothing is hidden. The lock also works with Ring Alarm, with its own Ring hub requirement.\n\nUp to 250 user codes and one programming code can be managed, with auto-lock at 30 seconds, 1, 3, 5 or 10 minutes. Kwikset supplies four AA cells and quotes at least 12 months, a figure that carries no use rate. Fit is printed in full, for doors 1-3/8 to 2 inches thick and an adjustable backset of 2-3/8 to 2-3/4 inches, and SmartKey lets you rekey the lock yourself in seconds.\n\nKwikset says its Grade 2 is up to 2.5 times stronger than a Grade 3 lock, a comparison against a stated baseline that I would still read as a marketing figure. There is no fingerprint reader and no WiFi route, so remote use goes through the hub. Anyone who wants a biometric reader should choose the Yale, and a house with no hub should not start here.",
       "bestFor": "A SmartThings house that wants Z-Wave Long Range, S2 encryption and a stated fit with a large code list.",
       "pros": [
         "States Z-Wave 700 Long Range with S2 encryption and SmartStart",
@@ -189,7 +189,7 @@
           "value": "SmartKey, by the owner"
         }
       ],
-      "description": "The Home Connect 620 is the older Kwikset, and it is the sensible buy for a house that only needs the Z-Wave link and a keypad. It names Samsung SmartThings and Ring Alarm in its title, notes that a Z-Wave hub is required, and uses a fast, quiet motorised deadbolt with an illuminated keypad and one-touch locking. There is no Long Range radio here, so range depends on your mesh.\n\nAuto-lock runs from several time settings, and four AA cells ship in the box with a stated life of 12 months or longer. It fits doors from 1-3/8 to 1-3/4 inches thick, a narrower window than the 918's. SmartKey protects against advanced break-in techniques and lets you rekey it in seconds.\n\nNo security grade, encryption layer or code count is printed in the text I could read, so it is the thinnest on paper of the Z-Wave locks. A buyer who wants S2 encryption and 250 codes should choose the 918, and one who wants a fingerprint reader should choose the Yale. For a door that already has a SmartThings hub next to it, this is the cheaper way in.",
+      "description": "The Home Connect 620 is the older Kwikset, and it is the sensible buy for a house that only needs the Z-Wave link and a keypad. It names Samsung SmartThings and Ring Alarm in its title, notes that a Z-Wave hub is required, and uses a fast, quiet motorised deadbolt with an illuminated keypad and one-touch locking. There is no Long Range radio here, so range depends on your mesh.\n\nAuto-lock offers several delay settings, and the four AA cells included are quoted at 12 months or longer. It fits doors from 1-3/8 to 1-3/4 inches thick, a narrower window than the 918's. SmartKey protects against advanced break-in techniques and lets you rekey it in seconds.\n\nNo security grade, encryption layer or code count is printed in the text I could read, so it is the thinnest on paper of the Z-Wave locks. S2 encryption and 250 codes mean the 918, and a fingerprint reader means the Yale. For a door that already has a SmartThings hub next to it, this is the cheaper way in.",
       "bestFor": "A house with a Z-Wave hub already installed that wants a simple keypad lock and a lower entry cost.",
       "pros": [
         "Names Samsung SmartThings and Ring Alarm in the title, plainly",
@@ -254,7 +254,7 @@
           "value": "Left-handed doors only"
         }
       ],
-      "description": "Dreame is the way into the platform without Z-Wave: it names SmartThings among the four platforms that reach it over Matter on Thread, and it keeps built-in WiFi as a second route. A compatible Thread Border Router or hub is still required for the Matter side, which in this house might be the SmartThings hub itself. Seven unlock methods include fingerprint, geofencing, NFC cards and codes.\n\nDreame states BHMA Grade 2 and an operating range of 14 to 131 F, which is more evidence than the 620 offers, though the floor is shallow for a cold porch. The pack lasts up to 8 months on a single charge, with a USB-C port for emergency power. The lock is rated IP65.\n\nThe handing limit is the trap, since the lock fits left-handed doors only and has no right-handed variant offered. Check your door before you check the platforms. A Z-Wave purist who wants no cloud should choose the Yale or Kwikset, and a right-handed door should look at the eufy.",
+      "description": "Dreame is the way into the platform without Z-Wave: it names SmartThings among the four platforms that reach it over Matter on Thread, and it keeps built-in WiFi as a second route. A compatible Thread Border Router or hub is still required for the Matter side, which in this house might be the SmartThings hub itself. Seven unlock methods include fingerprint, geofencing, NFC cards and codes.\n\nDreame states BHMA Grade 2 and an operating range of 14 to 131 F, which is more evidence than the 620 offers, though the floor is shallow for a cold porch. The pack lasts up to 8 months on a single charge, with a USB-C port for emergency power. The lock is rated IP65.\n\nThe handing limit is the trap, since the lock fits left-handed doors only and has no right-handed variant offered. Check your door before you check the platforms. Z-Wave purists who want no cloud are better served by the Yale or Kwikset, and a right-handed door points to the eufy.",
       "bestFor": "A SmartThings house with a left-handed door that prefers Matter to Z-Wave and wants a stated grade.",
       "pros": [
         "Names SmartThings among four platforms reached over Matter on Thread",
@@ -319,7 +319,7 @@
           "value": "No drilling for most doors"
         }
       ],
-      "description": "The eufy E32 names SmartThings among four platforms and states that it integrates with an existing hub, which makes it the least demanding way to join the platform with a fingerprint reader. Built-in WiFi means remote control works through the eufy app, and the Matter side uses whatever controller you already own. That avoids buying a Z-Wave hub for a house that has none.\n\nThe lock takes eight AA cells for up to 8 months, with a caveat about frequency of use, and its fingerprint reader improves as it learns your touch. It fits standard US and Canadian single cylinder deadbolts and states that round faceplates and mortise locks are not compatible. Installation is quoted as drilling-free for most doors.\n\nNo grade, temperature range or code count is printed, and the radio is WiFi, which drains cells faster than Z-Wave would. A SmartThings owner who wants a local mesh and S2 encryption should choose the Kwikset 918. A door with a mortise lock cannot take this lock at all.",
+      "description": "The eufy E32 names SmartThings among four platforms and states that it integrates with an existing hub, which makes it the least demanding way to join the platform with a fingerprint reader. Built-in WiFi means remote control works through the eufy app, and the Matter side uses whatever controller you already own. That avoids buying a Z-Wave hub for a house that has none.\n\nEight AA cells run it for up to 8 months, less if the door is busy, and the fingerprint reader improves as it learns your touch. Standard US and Canadian single cylinder deadbolts are the only fit, with round faceplates and mortise sets ruled out by eufy. No drilling is needed on most doors, according to eufy.\n\nNo grade, temperature range or code count is printed, and the radio is WiFi, which drains cells faster than Z-Wave would. A SmartThings owner who wants a local mesh and S2 encryption should choose the Kwikset 918. A door with a mortise lock cannot take this lock at all.",
       "bestFor": "A SmartThings house with no Z-Wave hub that wants a fingerprint lock over WiFi and Matter.",
       "pros": [
         "Names SmartThings with three other platforms over Matter and WiFi",
@@ -384,7 +384,7 @@
           "value": "5.4 pounds"
         }
       ],
-      "description": "eufy puts a video doorbell, a palm vein reader and a lock in one 5.4 pound unit, and it names Matter with Apple Home, Google Home, Alexa and SmartThings. The title states BHMA Grade 1, the strongest residential grade here, and the palm vein reader unlocks in 0.6 seconds with data stored on the lock. It is the one unit in this guide that also answers who is at the door.\n\nA 2K camera with a 150 degree head-to-toe view and 16 GB of built-in storage handles recording, and a rear screen shows the door status without an app. Power comes from a rechargeable pack quoted at up to 4 months plus four AAA cells as an emergency set that adds a month of basic function. The eufy HomeBase 3 is named for advanced AI security features, so some of the value sits behind a second device.\n\nFour months is the shortest battery interval in this guide, and the camera makes the lock a cloud-adjacent product even with local storage. It is the heaviest and largest option, and it replaces the deadbolt and the doorbell together. A buyer who wants a plain lock that works without a camera should choose the Kwikset, and one who wants no recharging should avoid it.",
+      "description": "eufy puts a video doorbell, a palm vein reader and a lock in one 5.4 pound unit, and it names Matter with Apple Home, Google Home, Alexa and SmartThings. The title states BHMA Grade 1, the strongest residential grade here, and the palm vein reader unlocks in 0.6 seconds with data stored on the lock. It is the one unit in this guide that also answers who is at the door.\n\nA 2K camera with a 150 degree head-to-toe view and 16 GB of built-in storage handles recording, and a rear screen shows the door status without an app. Power comes from a rechargeable pack quoted at up to 4 months plus four AAA cells as an emergency set that adds a month of basic function. The eufy HomeBase 3 is named for advanced AI security features, so some of the value sits behind a second device.\n\nFour months is the shortest battery interval in this guide, and the camera makes the lock a cloud-adjacent product even with local storage. It is the heaviest and largest option, and it replaces the deadbolt and the doorbell together. A plain lock with no camera is the Kwikset's job, and anyone who dislikes recharging should avoid this one.",
       "bestFor": "A SmartThings household that wants a camera and a Grade 1 lock in one unit and accepts a charging habit.",
       "pros": [
         "States BHMA Grade 1, the strongest residential grade in this guide",
@@ -442,7 +442,7 @@
     },
     {
       "title": "Grade and fit",
-      "description": "Stated grades and fit were read as printed. The Yale, Kwikset 918 and Dreame state Grade 2, the eufy S3 Max states Grade 1, and the Kwikset 620 states none. A grade says nothing about the radio, so each earned credit on its own. The grade claims, Grade 1 for the eufy S3 Max and Grade 2 for the Yale, 918 and Dreame, were never carried between models."
+      "description": "Stated grades and fit were read as printed. The Yale, Kwikset 918 and Dreame state Grade 2, the eufy S3 Max states Grade 1, and the Kwikset 620 states none. Grade and radio are separate questions, so each was credited separately. The grade claims, Grade 1 for the eufy S3 Max and Grade 2 for the Yale, 918 and Dreame, were never carried between models."
     },
     {
       "title": "Battery and local behaviour",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How scores are set",
-      "description": "Scores here are the team's judgement, set by comparing the hub requirement, radio, grade and battery that each maker prints, and they do not come from a bench. No range or latency figure in this guide is ours. A lock that names its hub and its security layer climbs, however short its feature list."
+      "description": "These scores reward a lock that names its hub and its security layer, and they are built from printed figures and the team's comparison alone. No range or latency number here comes from a bench of ours. The feature list counts last."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the lock to the complaint",
-      "intro": "Owners on this platform report a handful of faults, each with a cause in the figures. Each row gives a cause you can check at home in an evening.",
+      "intro": "On this platform the faults cluster around hubs and mesh range, so each row names the hub-side cause before the lock that avoids it.",
       "table": {
         "headers": [
           "What you notice",
@@ -534,7 +534,7 @@
     },
     {
       "subheading": "Z-Wave versus Matter",
-      "intro": "The two routes differ in what they need and what they lean on, and the cards compare them.",
+      "intro": "Z-Wave and Matter are two different bargains with the platform, and the cards lay out what each one needs and what it leans on.",
       "cards": [
         {
           "label": "Yale and Kwikset, Z-Wave",
@@ -595,7 +595,7 @@
     },
     {
       "subheading": "What you give up going simpler",
-      "intro": "The simpler locks here print less, and each card names what.",
+      "intro": "The simpler locks give up different things, and the cards spell out which.",
       "cards": [
         {
           "label": "Kwikset 620",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best Smart Home Hubs for Beginners",
-      "href": "/guide/best-smart-home-hub-for-beginners"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     },
     {
-      "title": "Best Video Doorbells With Local Storage",
-      "href": "/guide/best-video-doorbell-with-local-storage"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $30",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-30"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/416cCduuIYL._SL500_.jpg"

@@ -59,7 +59,7 @@
           "value": "Sold separately"
         }
       ],
-      "description": "Aqara is the lock for an Apple household that wants every part of the arrangement stated: Home Key tap to unlock requires an Apple Thread-enabled Matter controller, which Aqara lists as a HomePod 2nd generation, a HomePod mini or an Apple TV 4K from 2021 or 2022. The U400 adds ultra-wideband unlocking that detects you approaching and opens the door, with its own stated floor of an iPhone 11 or later on iOS 18.5 and an Apple Watch Series 6 or later on watchOS 11.5. That precision about the dependencies is why it ranks first.\n\nIt joins the house over Matter over Thread, so one lock can sit in more than one ecosystem, and the battery is a rechargeable pack that lasts up to 6 months per charge. A USB-C port recharges the lock without taking it offline, a voice alert sounds below 20 percent, and Night Latch Mode restricts unlocking to admins and keys after dark. It is IP65 rated and BHMA certified, with no grade number printed.\n\nThe NFC card is sold separately, so a household that wants a card for a child buys one more part. UWB unlocking depends on a recent phone and a Thread hub, so a house with an older iPhone or a HomeKit hub that is not Thread-enabled gets a plain tap and nothing hands-free. Anyone on Android who wants tap to unlock should look at the ULTRALOQ Bolt NFC, and a buyer who wants a stated grade should look at the Yale or ULTRALOQ.",
+      "description": "Aqara is the lock for an Apple household that wants every part of the arrangement stated: Home Key tap to unlock requires an Apple Thread-enabled Matter controller, which Aqara lists as a HomePod 2nd generation, a HomePod mini or an Apple TV 4K from 2021 or 2022. The U400 adds ultra-wideband unlocking that detects you approaching and opens the door, with its own stated floor of an iPhone 11 or later on iOS 18.5 and an Apple Watch Series 6 or later on watchOS 11.5. That precision about the dependencies is why it ranks first.\n\nIt joins the house over Matter over Thread, so one lock can sit in more than one ecosystem, and the battery is a rechargeable pack that lasts up to 6 months per charge. A USB-C port recharges the lock without taking it offline, a voice alert sounds below 20 percent, and Night Latch Mode restricts unlocking to admins and keys after dark. It is IP65 rated and BHMA certified, with no grade number printed.\n\nThe NFC card is sold separately, so a household that wants a card for a child buys one more part. UWB unlocking depends on a recent phone and a Thread hub, so a house with an older iPhone or a HomeKit hub that is not Thread-enabled gets a plain tap and nothing hands-free. Android users who want tap to unlock should look at the ULTRALOQ Bolt NFC, which is also where a stated grade can be found along with the Yale.",
       "bestFor": "An iPhone and Apple Watch household with a Thread-enabled HomePod or Apple TV that wants hands-free entry.",
       "pros": [
         "States exactly which Apple controllers Home Key and UWB entry require",
@@ -70,7 +70,7 @@
       "cons": [
         "UWB entry needs a recent iPhone or watch and a Thread-enabled hub",
         "The NFC card is sold separately, so a child's access is another buy",
-        "BHMA certified is printed with no grade number to judge it by"
+        "BHMA certified appears here with no grade to judge it by"
       ],
       "rank": 1,
       "amazonUrl": "https://www.amazon.com/dp/B0FRS6T6HL?tag=electroguides-amz-20",
@@ -124,7 +124,7 @@
           "value": "Yale Access, US and Canada only"
         }
       ],
-      "description": "Yale pairs Home Key with Express Mode, which opens the lock without waking the phone or watch, and with a stated BHMA Grade 2 and an operating range of -22 to 140 F. Express Mode is the nearest thing to a real hands-free unlock on a lock that does not need a recent phone, which is why the Assure Lock 2 sits close behind the Aqara. Yale says a HomePod or Apple TV is the piece that shares Home Keys, enables Siri and runs automations.\n\nBuilt-in WiFi on 2.4 or 5 GHz serves the Yale Access app for remote access, though the app is limited to the US and Canada. Codes are unlimited and can be scheduled, so a guest entry that expires at checkout works from the keypad, and DoorSense plus Auto-Lock secure the door once it is fully closed. The touchscreen keypad is the fallback when the phone is flat.\n\nNo fingerprint reader is named, and no Matter route is printed, so this is an Apple and Yale Access lock and not a multi-ecosystem one. No battery life or cell count is printed either. Anyone outside the US and Canada should look at the ULTRALOQ, and a household that wants fingerprint entry should choose the Aqara U400 or ThorBolt.",
+      "description": "Yale pairs Home Key with Express Mode, which opens the lock without waking the phone or watch, and with a stated BHMA Grade 2 and an operating range of -22 to 140 F. Express Mode is the nearest thing to a real hands-free unlock on a lock that does not need a recent phone, which is why the Assure Lock 2 sits close behind the Aqara. Yale says a HomePod or Apple TV is the piece that shares Home Keys, enables Siri and runs automations.\n\nBuilt-in WiFi on 2.4 or 5 GHz serves the Yale Access app for remote access, though the app runs only in the US and Canada. Codes are unlimited and can be scheduled, so a guest entry that expires at checkout works from the keypad, and DoorSense plus Auto-Lock secure the door once it is fully closed. The touchscreen keypad is the fallback when the phone is flat.\n\nNo fingerprint reader is named, and no Matter route is printed, so this is an Apple and Yale Access lock and not a multi-ecosystem one. No battery life or cell count is printed either. Anyone outside the US and Canada should look at the ULTRALOQ, and a household that wants fingerprint entry should choose the Aqara U400 or ThorBolt.",
       "bestFor": "A US or Canadian iPhone household that wants Express Mode, a keypad fallback and a stated grade.",
       "pros": [
         "Express Mode opens the door without waking the phone or watch",
@@ -133,7 +133,7 @@
         "DoorSense stops Auto-Lock firing against an open door edge"
       ],
       "cons": [
-        "Yale Access is limited to the US and Canada, which bars travellers",
+        "Yale Access runs only in the US and Canada, which bars travellers",
         "No fingerprint reader, no Matter route and no stated battery life",
         "Sharing Home Keys and Siri need a HomePod or Apple TV in the house"
       ],
@@ -189,7 +189,7 @@
           "value": "3.4 pounds"
         }
       ],
-      "description": "ULTRALOQ is the Apple pick for a mixed household, because it taps open for an iPhone, an Apple Watch and an Android phone, and it stores up to 50 tap devices. It also states that it is certified to BHMA Grade 1, the highest residential grade, which is the strongest durability claim in this guide. A door sensor comes in the box, so Auto-Lock only fires when the door is shut.\n\nEight AA cells are quoted at up to 1 year of regular use, a heavy refill that buys a long interval, and the lock names Apple Home, Alexa, Google Home, SmartThings and IFTTT. Up to 50 access codes can be shared remotely for permanent, scheduled or one-time entry, and lock history and alerts arrive in the app. ULTRALOQ asks owners to update the firmware after setup, which it says improves NFC smoothness and energy use.\n\nThe 3.4 pound unit is bulky on a thin door, and no temperature range is printed for it. No Thread or Matter route is named for this model, so the Apple link rides on WiFi. A household that wants Matter should choose the Aqara U400 or ThorBolt, and anyone who dislikes changing eight cells should choose the rechargeable Aqara.",
+      "description": "ULTRALOQ is the Apple pick for a mixed household, because it taps open for an iPhone, an Apple Watch and an Android phone, and it stores up to 50 tap devices. It also states that it is certified to BHMA Grade 1, the highest residential grade, which is the strongest durability claim in this guide. A door sensor comes in the box, so Auto-Lock only fires when the door is shut.\n\nEight AA cells are quoted at up to 1 year of regular use, a heavy refill that buys a long interval, and the lock names Apple Home, Alexa, Google Home, SmartThings and IFTTT. Up to 50 access codes can be shared remotely for permanent, scheduled or one-time entry, and lock history and alerts arrive in the app. ULTRALOQ asks owners to update the firmware after setup, which it says improves NFC smoothness and energy use.\n\nThe 3.4 pound unit is bulky on a thin door, and no temperature range is printed for it. No Thread or Matter route is named for this model, so the Apple link rides on WiFi. Matter points to the Aqara U400 or ThorBolt, and anyone who dislikes changing eight cells should choose the rechargeable Aqara.",
       "bestFor": "A household with both iPhone and Android users that wants tap to unlock for everyone and a stated Grade 1.",
       "pros": [
         "Taps open for iPhone, Apple Watch and Android, up to 50 devices",
@@ -254,7 +254,7 @@
           "value": "IP65"
         }
       ],
-      "description": "ThorBolt says its X1 runs HomeKit over Thread and states that remote access needs a Thread-enabled Apple hub within 33 feet of the lock, which is a rare distance to see printed and a useful one to measure before you buy. A hub in the other end of the house will not do. Home Key works through a dedicated NFC sensing zone, with Siri, the app, passcodes and keys as other routes.\n\nCapacity is generous: 50 users, supporting 100 passcodes and 100 fingerprints, with fingerprint data encrypted and stored on the lock. The lock typically runs up to 1 year on 8 AA cells from a well-known brand, which is a claim with a stated cell choice. Fit is printed in full, with a thickness of 1-3/8 to 1-3/4 inches, an adjustable backset of 2-3/8 to 2-3/4 inches and 2-1/8 or 1-1/2 inch door holes.\n\nThorBolt is a new brand, its Sleekpoint app is the only app route, and the lock states IP65 but no grade and no temperature range. Eight cells are a heavy refill, and the iOS-only focus leaves Android users out. A household with a mixed set of phones should choose the ULTRALOQ, and anyone who wants a stated grade should choose the Yale or ULTRALOQ.",
+      "description": "ThorBolt says its X1 runs HomeKit over Thread and states that remote access needs a Thread-enabled Apple hub within 33 feet of the lock, which is a rare distance to see printed and a useful one to measure before you buy. A hub in the other end of the house will not do. Home Key works through a dedicated NFC sensing zone, with Siri, the app, passcodes and keys as other routes.\n\nCapacity is generous: 50 users, supporting 100 passcodes and 100 fingerprints, with fingerprint data encrypted and stored on the lock. The lock typically runs up to 1 year on 8 AA cells from a well-known brand, which is a claim with a stated cell choice. Fit is printed in full, with a thickness of 1-3/8 to 1-3/4 inches, an adjustable backset of 2-3/8 to 2-3/4 inches and 2-1/8 or 1-1/2 inch door holes.\n\nThorBolt is a new brand, its Sleekpoint app is the only app route, and the lock states IP65 but no grade and no temperature range. Eight cells are a heavy refill, and the iOS-only focus leaves Android users out. Mixed phones in one household point to the ULTRALOQ, and the Yale or ULTRALOQ is where a stated grade lives.",
       "bestFor": "An iPhone household with a Thread hub near the door that wants a big user list and a printed fit.",
       "pros": [
         "States the hub must be within 33 feet, a distance worth measuring",
@@ -265,7 +265,7 @@
       "cons": [
         "Remote access fails if the Thread hub is out of the 33 foot range",
         "Eight AA cells are a heavy refill, and the brand is new",
-        "No grade or temperature range is printed, and Android is not served"
+        "Neither a grade nor a temperature range appears, and Android is not served"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0DYJTJQDH?tag=electroguides-amz-20",
@@ -384,17 +384,17 @@
           "value": "2.59 pounds"
         }
       ],
-      "description": "Aqara states that the U100 opens with Home Key even when the iPhone or Apple Watch is out of power, which is the most direct answer here to the flat-phone question. It holds up to 50 fingerprints, and four AA cells ship in the box with a stated life of up to 8 months. A USB-C port gives emergency power, and the zinc alloy body is IP65 rated.\n\nThe catch is the hub: remotely configurable passwords through the Aqara Home app need an Aqara Zigbee 3.0 hub, and sharing Home Keys needs an Apple Home hub. So a household that wants guest codes and key sharing buys two devices. With the Zigbee hub the lock also reaches Google Home, Alexa and IFTTT.\n\nThe NFC card is sold separately, and no Matter route is named for this model, which is the difference from the U400. It prints no temperature range or grade. A buyer who wants one hub should choose the Aqara U400 or the Yale, and a household that wants WiFi built in should choose the Yale or ULTRALOQ.",
+      "description": "Aqara states that the U100 opens with Home Key even when the iPhone or Apple Watch is out of power, which is the most direct answer here to the flat-phone question. It holds up to 50 fingerprints, and the four AA cells included are quoted at up to 8 months. Emergency power arrives through a USB-C socket, and the zinc alloy body is IP65 rated.\n\nThe catch is the hub: remotely configurable passwords through the Aqara Home app need an Aqara Zigbee 3.0 hub, and sharing Home Keys needs an Apple Home hub. So a household that wants guest codes and key sharing buys two devices. With the Zigbee hub the lock also reaches Google Home, Alexa and IFTTT.\n\nThe NFC card is sold separately, and no Matter route is named for this model, which is the difference from the U400. It prints no temperature range or grade. One hub is enough with the Aqara U400 or the Yale, and the Yale or ULTRALOQ is where WiFi is built in.",
       "bestFor": "An Aqara household that already owns a Zigbee 3.0 hub and wants Home Key that survives a flat phone.",
       "pros": [
         "Home Key opens the door even when the phone or watch is out of power",
         "Holds up to 50 fingerprints with 4 AA cells included in the box",
-        "USB-C port gives emergency power when the cells run out",
+        "USB-C lets a power bank rescue the lock when the cells run out of charge",
         "Works with Google Home, Alexa and IFTTT through the Zigbee hub"
       ],
       "cons": [
         "Remote passwords need an Aqara hub and key sharing needs an Apple hub",
-        "No Matter route, grade or temperature range is printed for this one",
+        "A Matter route, a grade and a temperature range are all absent here",
         "The NFC card is sold separately, so a child's access costs extra"
       ],
       "rank": 6,
@@ -446,11 +446,11 @@
     },
     {
       "title": "Grade and weather honesty",
-      "description": "Stated grades and ranges were compared and never carried across models. The ULTRALOQ states Grade 1, the Yale Grade 2 and a range, the LNDU prints a range, and several others print none. A grade speaks to the bolt and a range to the electronics, so each earned separate credit."
+      "description": "Stated grades and ranges were compared and never carried across models. The ULTRALOQ states Grade 1, the Yale Grade 2 and a range, the LNDU prints a range, and several others print none. The bolt is what a grade describes and the electronics are what a range describes, so each earned its own credit."
     },
     {
       "title": "How scores are built",
-      "description": "The Performance Score is the team's editorial judgement of hub requirements, phone behaviour, radio cost and stated durability, weighed against the published figures. It reflects hands-on comparison and not a lab test, and no tap or UWB timing is ours. A lock that states what the house must contain outranks one with a longer unlock list."
+      "description": "Scores here lean on what the house must contain, how the lock behaves with a flat phone and what the radio costs in cells. They come from printed figures and the team's comparison and not from a tap or UWB timing of ours. A lock that states its hub needs outranks one with a longer unlock list."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the lock to the complaint",
-      "intro": "Apple-lock owners report a short list of faults, each with a cause in the figures. Each cause can be checked at home before you buy, usually in a single evening.",
+      "intro": "Apple-lock faults nearly always begin with a hub that is out of range or not Thread-enabled, and each row points to the pick that sidesteps it.",
       "table": {
         "headers": [
           "What you notice",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Air Fryer Wattage Explained: Heating Speed, Temperature Recovery, Circuit Load, and Efficiency",
+      "href": "/guide/air-fryer-wattage-heating-speed-circuit-load"
     },
     {
-      "title": "Best Smart Home Hubs for Matter Devices Under $100",
-      "href": "/guide/best-smart-home-hub-for-matter-devices-under-100"
+      "title": "Air Purifier CADR Explained: Room Size, ACH, Smoke CADR and How to Size a Purifier",
+      "href": "/guide/air-purifier-cadr-room-size-ach"
     },
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "Air Purifier Ionizers and Ozone Explained: Electrostatic Cleaning, Bipolar Ionization, Ozone Risk, and When to Disable It",
+      "href": "/guide/air-purifier-ionizers-and-ozone-explained"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "Air Purifier Noise vs CADR: Sleep Mode, Fan Speed, Bedroom Sizing, and Clean Air at the Noise Level You Can Tolerate",
+      "href": "/guide/air-purifier-noise-vs-cadr"
     },
     {
-      "title": "Best Video Doorbells With Local Storage",
-      "href": "/guide/best-video-doorbell-with-local-storage"
+      "title": "Air Purifier Placement Guide: Airflow, Walls, Corners, Bedrooms, Noise, and Open-Plan Rooms",
+      "href": "/guide/air-purifier-placement-noise-airflow"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31Pzef9VbeL._SL500_.jpg"

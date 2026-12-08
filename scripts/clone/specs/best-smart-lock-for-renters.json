@@ -10,7 +10,7 @@
   "introParagraphs": [
     "Renting changes the smart lock question completely. A replacement deadbolt means new holes, a new key set and a conversation with a landlord who may say no, while a retrofit unit bolts onto the thumbturn on the inside and leaves everything on the outside alone. Those are different products, and a guide that mixes them sends tenants shopping for the wrong one.",
     "The retrofit idea has its own ways to disappoint. The motor has to turn a deadbolt that was never designed for one, the lock has to clear whatever sits around the thumbturn, and the old hardware has to go back on when the lease ends. Some units only work for a single cylinder deadbolt, and a few need a bridge before the phone can reach them from outside the building.",
-    "The decision, then, is which retrofit fits the deadbolt you already have, what it does when its battery gives out, and how a code reaches a visitor without anyone drilling the door frame. This guide ranks six retrofit locks on exactly that, starting with the question of what a landlord will notice and ending with the cost of the cells inside."
+    "The decision, then, is which retrofit fits the deadbolt you already have, what it does when its battery gives out, and how a code reaches a visitor without anyone drilling the door frame. Six retrofit locks are ranked on exactly that, starting with the question of what a landlord will notice and ending with the cost of the cells inside."
   ],
   "expertTake": "Read the lease, then photograph the inside of the door before anything else. A retrofit that touches only the thumbturn side is usually a lighter conversation than a replacement, but a keypad mounted on the frame or exterior wall changes what the landlord sees. Choose on whether the old thumbturn can go back, whether your original key still works, and whether the unit sits happily on a single cylinder deadbolt. Ignore voice assistant lists until the mechanical fit is confirmed.",
   "products": [
@@ -319,7 +319,7 @@
           "value": "2.9 pounds"
         }
       ],
-      "description": "SwitchBot is the one retrofit here that names Matter, and it is also the only one with a stated path for Jimmy Proof and mortise locks, through an accessory kit sold separately. The lock fits most standard apartment locks in the US and needs no replacement of the lock core.\n\nSwitchBot quotes 12 months from its Triple Power System and a quiet mode that switches off sounds at night, a pleasant detail in a flat with thin walls. Up to 100 fingerprints are supported, and with the Hub mini the number of unlock methods rises to 17. Remote unlock asks for two-step confirmation in the app, which is a safeguard worth leaving on.\n\nThe product name mentions built-in WiFi while the ecosystem notes lean on the Hub mini, so confirm which route remote control uses before you count on it. Matter still needs a controller in the building, a point the hub guide on this site covers in full. Anyone with a European cylinder should avoid this version, which SwitchBot says needs the correct EU mount. A tenant with a plain single cylinder deadbolt gets more for less from the August.",
+      "description": "SwitchBot is the one retrofit here that names Matter, and it is also the only one with a stated path for Jimmy Proof and mortise locks, through an accessory kit sold separately. The lock fits most standard apartment locks in the US and needs no replacement of the lock core.\n\nSwitchBot quotes 12 months from its Triple Power System and a quiet mode that switches off sounds at night, a pleasant detail in a flat with thin walls. Up to 100 fingerprints are supported, and with the Hub mini the number of unlock methods rises to 17. Remote unlock asks for two-step confirmation in the app, which is a safeguard worth leaving on.\n\nThe product name mentions built-in WiFi while the ecosystem notes lean on the Hub mini, so confirm which route remote control uses before you count on it. Matter still needs a controller in the building, a point the published Matter hub guide covers at length. Anyone with a European cylinder should avoid this version, which SwitchBot says needs the correct EU mount. A tenant with a plain single cylinder deadbolt gets more for less from the August.",
       "bestFor": "A renter with an older or mortise-style lock who also wants Matter and Apple Home in the same unit.",
       "pros": [
         "The only retrofit here with a stated path for mortise locks",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How scores are set",
-      "description": "Each Performance Score is the team's judgement of fit, power, access and ecosystem, set against what each brand prints. It reflects hands-on handling and comparison plus the stated figures, and it is not a lab result. No battery or torque figure here is our own. A pick with a thinner paper trail, such as the third generation August, loses points for what it leaves unsaid."
+      "description": "Treat each score as an argued position and not a reading. It combines what handling a thumbturn retrofit suggests with the stated fit, power and ecosystem, and no torque or battery figure in this guide is ours. A thinner paper trail, as on the third generation August, costs points."
     }
   ],
   "howToChoose": [
@@ -667,7 +667,7 @@
     {
       "task": "Recheck door alignment",
       "interval": "After every humid season",
-      "why": "A swollen door loads the motor of any retrofit, and the August 3rd generation needs the bolt moving freely to keep its auto-lock reliable."
+      "why": "Damp swelling in the door puts extra load on any retrofit motor, and the August 3rd generation needs the bolt moving freely to keep its auto-lock reliable."
     },
     {
       "task": "Confirm the keypad mount holds",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best Smart Home Hubs for Beginners",
-      "href": "/guide/best-smart-home-hub-for-beginners"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best Smart Home Hubs Without a Monthly Fee",
-      "href": "/guide/best-smart-home-hub-without-a-monthly-fee"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best Video Doorbells for Apartments Without Wiring Under $75",
-      "href": "/guide/best-video-doorbell-for-apartments-without-existing-wiring-under-75"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best Video Doorbells Without a Subscription",
-      "href": "/guide/best-video-doorbell-without-subscription"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/4120PG5xbhL._SL500_.jpg"

@@ -12,7 +12,7 @@
     "The measurements that decide fit are mundane and no software update repairs them. The distance from the door edge to the centre of the bore, the thickness of the slab and the diameter of the cross bore all have to land inside the range a lock was built for. Retail pages often print only one of them, and some print none, which leaves the buyer holding a tape measure at the worst moment.",
     "After fit comes the way the lock gets power and the way it fails. A deadbolt that runs on AA cells needs a plan for the flat-battery morning, and one with built-in WiFi spends those cells faster than a Bluetooth unit. This guide ranks six replacements for a standard front door deadbolt on the mechanical points first, then on access and upkeep."
   ],
-  "expertTake": "Measure the door before you open a single app screenshot: backset, thickness and bore, in that order. Then ask which pick states a grade and a temperature range, because most do not, and treat a missing grade as unknown rather than as bad. Choose the battery and backup story you can live with at 7 a.m. in January. Ignore voice assistant badges and fingerprint speed claims until the lock fits the door and the bolt is metal all the way through.",
+  "expertTake": "Measure the door before you open a single app screenshot: backset, thickness and bore, in that order. Then ask which pick prints both a grade and a cold rating, because most do not, and treat a missing grade as unknown rather than as bad. Choose the battery and backup story you can live with at 7 a.m. in January. Ignore voice assistant badges and fingerprint speed claims until the lock fits the door and the bolt is metal all the way through.",
   "products": [
     {
       "asin": "B07HXMLCBT",
@@ -59,7 +59,7 @@
           "value": "3.4 pounds"
         }
       ],
-      "description": "Schlage earns the top slot because it is the one lock here that states both fit measurements a retrofit buyer needs: a door thickness of 1-3/8 to 1-3/4 inches and a backset of 2-3/8 or 2-3/4 inches. I would rather buy a deadbolt whose fit I can verify than one with a longer feature list and a blank where the dimensions should be.\n\nSchlage says the lock holds the highest residential rating for security, durability and finish from BHMA, but it never prints a grade number, so I will not name one for it. Judge it on the steel hardware and the Snap 'n Stay mount, which holds the body in place while you drive the screws with both hands free. Four AA cells ship in the box and Schlage quotes up to 6 months with typical use, which is a stated condition rather than a promise at any particular number of openings. Against the Yale in this guide, which publishes a grade and a temperature range, the Schlage gives you the clearer mechanical fit and less proof about cold.\n\nA forced-entry and door-movement alarm is built in, and one physical key sits behind the keypad as the answer to a flat battery. Anyone with a door thinner than 1-3/8 inches or a backset that is neither 2-3/8 nor 2-3/4 should look elsewhere, because this body will not shim to fit. A household that wants thumb entry should pick the Philips or eufy instead, because the touchscreen and the app are the only keyless routes on this lock.",
+      "description": "Schlage earns the top slot because it is the one lock here that states both fit measurements a retrofit buyer needs: a door thickness of 1-3/8 to 1-3/4 inches and a backset of 2-3/8 or 2-3/4 inches. I would rather buy a deadbolt whose fit I can verify than one with a longer feature list and a blank where the dimensions should be.\n\nSchlage says the lock holds the highest residential rating for security, durability and finish from BHMA, but it never prints a grade number, so I will not name one for it. Judge it on the steel hardware and the Snap 'n Stay mount, which holds the body in place while you drive the screws with both hands free. Schlage packs the four AA cells in the box and quotes up to 6 months with typical use, a stated condition and not a promise at any number of openings. Against the Yale in this guide, which prints a grade and a cold rating, the Schlage gives you the clearer mechanical fit and less proof about cold.\n\nA forced-entry and door-movement alarm is built in, and one physical key sits behind the keypad as the answer to a flat battery. Anyone with a door thinner than 1-3/8 inches or a backset that is neither 2-3/8 nor 2-3/4 should look elsewhere, because this body will not shim to fit. A household that wants thumb entry should pick the Philips or eufy instead, because the touchscreen and the app are the only keyless routes on this lock.",
       "bestFor": "A standard US front door where the backset and thickness are already known and fit is not worth gambling on.",
       "pros": [
         "States both door thickness and backset, so fit is checkable before buying",
@@ -124,7 +124,7 @@
           "value": "US and Canada only"
         }
       ],
-      "description": "Yale is the only pick here that pairs a stated security grade with a stated temperature range: BHMA Grade 2, and operation from -22 to 140 F. Grade 2 sits above the entry residential level, which means the strike, bolt and latch were tested against more abuse, though it says nothing about how the electronics age.\n\nNo door thickness, backset or bolt throw is printed for this lock, so I would measure the door and read the install sheet before opening the box, because the Schlage is the one that states both. The lock joins 2.4 or 5 GHz WiFi without a hub, which spares the common 2.4 only complaint that sends people back to the router settings. DoorSense watches the frame so Auto-Lock only fires when the door is actually closed, a small piece of engineering that stops the bolt extending into an open edge.\n\nThe Yale Access app is limited to the US and Canada, and the title says so, which rules the lock out for anyone who travels with a phone on a foreign account. Unlimited codes and scheduled sharing work through that app, so a guest code or an expiring contractor code depends on the app account staying alive. Someone who wants fingerprint entry should choose the eufy or Philips instead, since this lock offers keypad, app, Apple Watch and key. Apple Home and Matter support are not named for this lock, so a HomeKit household would buy something else.",
+      "description": "Only the Yale here pairs a stated security grade with a stated temperature range: BHMA Grade 2, and operation from -22 to 140 F. Grade 2 sits above the entry residential level, which means the strike, bolt and latch were tested against more abuse, though it says nothing about how the electronics age.\n\nNo door thickness, backset or bolt throw is printed for this lock, so I would measure the door and read the install sheet before opening the box, because the Schlage is the one that states both. The lock joins 2.4 or 5 GHz WiFi without a hub, which spares the common 2.4 only complaint that sends people back to the router settings. DoorSense watches the frame so Auto-Lock only fires when the door is actually closed, a small piece of engineering that stops the bolt extending into an open edge.\n\nThe Yale Access app works only in the US and Canada, and the title says so, which rules the lock out for anyone who travels with a phone on a foreign account. Unlimited codes and scheduled sharing work through that app, so a guest code or an expiring contractor code depends on the app account staying alive. Someone who wants fingerprint entry should choose the eufy or Philips instead, since this lock offers keypad, app, Apple Watch and key. Apple Home and Matter support are not named for this lock, so a HomeKit household would buy something else.",
       "bestFor": "A weather-exposed front door where a stated grade and a stated cold range matter more than a fingerprint reader.",
       "pros": [
         "Publishes both a BHMA Grade 2 claim and a -22 to 140 F range",
@@ -134,8 +134,8 @@
       ],
       "cons": [
         "No backset or door thickness is printed, so measurement is on you",
-        "Yale Access app is limited to the US and Canada, which bars travellers",
-        "No fingerprint reader, so the keypad is the only keyless route in"
+        "The Access app works only in the US and Canada, which bars travellers",
+        "No fingerprint reader, which leaves the keypad as the one keyless way in"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0B9HWYMV5?tag=electroguides-amz-20",
@@ -198,8 +198,8 @@
         "Costs less than the Schlage and Yale yet adds a fingerprint reader"
       ],
       "cons": [
-        "Eight AA cells are not included and no battery life is stated",
-        "No security grade or temperature range is printed for it",
+        "Eight cells must be bought separately and Philips states no battery life for them",
+        "Neither a security grade nor a temperature range appears in the printed figures",
         "Fingerprint reader on an outward face is untested in wet or cold"
       ],
       "rank": 3,
@@ -384,7 +384,7 @@
           "value": "3.3 pounds"
         }
       ],
-      "description": "The eufy C220 is the only lock in this guide that publishes a grade, a cycle count, a temperature range and a battery life together, which is exactly the stack a front door buyer should ask for. It states BHMA Grade 3 after more than 100,000 lock and unlock cycles, an operating range of -22 to 158 F, and about 8 months from 8 AA cells with the caveat that use frequency changes the result. Grade 3 is entry level, so the Yale's Grade 2 outranks it on the mechanism while the eufy leads on how much it tells you.\n\nFit is described through the bore: it takes bores under 54 mm once the spacer is removed, and it is quoted as a 15 minute install without drilling on most standard deadbolt preps. No backset or door thickness range is printed, so the measuring job is still yours. Built-in WiFi means no bridge, a fingerprint reader with self-learning behaviour speeds up repeat reads, and Apple Watch, Alexa and Google voice control extend the unlock routes. A physical key is the backup when the eight cells run flat.\n\nThe IP53 rating covers spray from above and fine dust, which is rain-shed protection rather than a door that faces driving weather, so a covered porch is the home this lock suits. A household that wants Matter or Apple Home should look beyond this lock, since neither is named for it.",
+      "description": "The eufy C220 is the only lock in this guide that publishes a grade, a cycle count, a temperature range and a battery life together, which is exactly the stack a front door buyer should ask for. It states BHMA Grade 3 after more than 100,000 lock and unlock cycles, an operating range of -22 to 158 F, and about 8 months from 8 AA cells with the caveat that use frequency changes the result. Grade 3 is entry level, so the Yale's Grade 2 outranks it on the mechanism while the eufy leads on how much it tells you.\n\nFit is described through the bore: it takes bores under 54 mm once the spacer is removed, and it is quoted as a 15 minute install without drilling on most standard deadbolt preps. No backset or door thickness range is printed, so the measuring job is still yours. With WiFi built in there is no bridge, a fingerprint reader with self-learning behaviour speeds up repeat reads, and Apple Watch, Alexa and Google voice control extend the unlock routes. A physical key is the backup when the eight cells run flat.\n\nThe IP53 rating covers spray from above and fine dust, which is rain-shed protection rather than a door that faces driving weather, so a covered porch is the home this lock suits. Matter and Apple Home go unnamed for this lock, which rules it out for those households.",
       "bestFor": "A covered front porch where a stated grade, cold range and battery life should all be on the box.",
       "pros": [
         "Publishes grade, cycle count, temperature range and battery life together",
@@ -408,7 +408,7 @@
   "buyingCriteria": [
     {
       "criterion": "Backset and door thickness first",
-      "explanation": "Backset is the distance from the door edge to the centre of the bore, and the usual residential values are 2-3/8 and 2-3/4 inches. The Schlage and the fingerprint Philips both cover both values, while the Philips handle set prints no backset at all. Door thickness decides whether the thumbturn and exterior body can clamp through the slab, and the Philips range of 1-3/8 to 2 inches is a quarter inch wider than the Schlage's top end of 1-3/4. Measure both before comparing apps, because no software update changes either number. A lock that prints neither figure is not wrong, but the buyer carries the risk."
+      "explanation": "Backset is the distance from the door edge to the centre of the bore, and the usual residential values are 2-3/8 and 2-3/4 inches. The Schlage and the fingerprint Philips both cover both values, while the Philips handle set prints no backset at all. Door thickness decides whether the thumbturn and exterior body can clamp through the slab, and the Philips range of 1-3/8 to 2 inches is a quarter inch wider than the Schlage's top end of 1-3/4. Measure both before comparing apps, because no software update changes either number. Printing neither figure is not wrong, but the buyer carries the risk."
     },
     {
       "criterion": "Cross bore and the spacer",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score on each pick is an editorial judgement. It folds in what the team found handling and comparing the locks with the dimensions, grade, power and fallback each brand prints, weighted heavily toward fit and bolt. It is not a lab result and no cycle or temperature reading in this guide comes from our own bench. Where two locks tie on fit, the one that prints more evidence about its mechanism sits higher."
+      "description": "The number beside each pick is an editorial call, weighted toward fit and the bolt, and made from the team's handling of the locks together with what each brand prints. No cycle or temperature reading here is ours. When two locks tie on fit, the one that prints more evidence about its mechanism sits higher."
     }
   ],
   "howToChoose": [
@@ -639,12 +639,12 @@
     },
     {
       "spec": "Up to 8 months battery",
-      "meaning": "The eufy quotes this from 8 AA cells with a caveat about frequency of use. The condition matters more than the month count.",
+      "meaning": "The eufy gives this figure for 8 AA cells and adds that use frequency changes it. The condition matters more than the month count.",
       "watchFor": "A life figure that names no cell type or number of openings."
     },
     {
       "spec": "IP53",
-      "meaning": "The first digit covers dust and the second covers spray at an angle up to 60 degrees. The eufy carries this rating, which suits a covered porch.",
+      "meaning": "The first digit covers dust and the second covers water spray. The eufy carries this rating, which suits a covered porch.",
       "watchFor": "Reading IP53 as waterproof, when it is only spray resistant."
     },
     {
@@ -667,7 +667,7 @@
     {
       "task": "Test the physical key",
       "interval": "Every autumn",
-      "why": "The key on the Yale or the eufy is the flat-battery plan, and a cylinder that has seized in cold weather is discovered only on the bad day."
+      "why": "The key on the Yale or the eufy is the flat-battery plan, so find out on a calm day whether the cylinder still turns after a hard winter."
     },
     {
       "task": "Recheck bolt alignment",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Air Purifier Noise vs CADR: Sleep Mode, Fan Speed, Bedroom Sizing, and Clean Air at the Noise Level You Can Tolerate",
+      "href": "/guide/air-purifier-noise-vs-cadr"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "Air Purifier Placement Guide: Airflow, Walls, Corners, Bedrooms, Noise, and Open-Plan Rooms",
+      "href": "/guide/air-purifier-placement-noise-airflow"
     },
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     },
     {
-      "title": "Best Smart Home Hubs for Beginners",
-      "href": "/guide/best-smart-home-hub-for-beginners"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     },
     {
-      "title": "Best Video Doorbells With Local Storage",
-      "href": "/guide/best-video-doorbell-with-local-storage"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best Video Doorbells With Existing Wiring",
-      "href": "/guide/best-video-doorbell-with-existing-wiring"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31KPRDndISL._SL500_.jpg"

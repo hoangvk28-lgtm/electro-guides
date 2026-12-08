@@ -10,7 +10,7 @@
   "introParagraphs": [
     "An older television and a small budget make an unusually honest pairing, because the set cannot show most of what a modern stick offers and the money cannot buy most of it anyway. What is left is a short list of things that decide whether the install works on the night: whether the stick seats in a cramped socket, whether the power is steady and whether the interface survives a few years on an ageing panel.",
     "Spending less forces compromises, and the useful habit is to name them. Every device at this level leaves something out, and the omission differs from one to the next. One drops the wall adapter, another drops the extension cables, another drops the modern high dynamic range tier and another publishes no update window at all. A set that tops out at full high definition makes most of those omissions harmless.",
-    "The trick is to match the omission to the room. A bedroom set with a clear socket and a spare outlet tolerates almost any gap, while a wall-mounted set with a recessed input tolerates few. This guide ranks six devices by the compromise each one makes under the cap and says who that compromise suits and who it quietly punishes."
+    "The trick is to match the omission to the room. A bedroom set with a clear socket and a spare outlet tolerates almost any gap, while a wall-mounted set with a recessed input tolerates few. Six devices follow, ordered by the compromise each one makes under the cap, with a note on who that compromise suits and who it quietly punishes."
   ],
   "expertTake": "List what your set offers before you shop: a free HDMI input, the panel resolution and the nearest outlet. Then pick the device whose omission costs you least, since every pick here leaves one thing out. If the set is 1080p, ignore 4K entirely. If the USB port is old, insist on a wall adapter in the box. Spend nothing on formats the panel cannot show. Treat the generic Android sticks as a gamble on software and a bargain on hardware, and the Roku and ONN picks as the reverse.",
   "products": [
@@ -275,7 +275,7 @@
           "value": "Power cable included, adapter not included"
         }
       ],
-      "description": "What this box gives up under the cap is a power brick, and what it keeps is an AV output, which is the one thing here that speaks to the very oldest televisions. The package names both an HDMI port and an AV output, so a set with no HDMI at all has a route in, though I would test the picture before trusting it. That alone makes it the stranger and more useful pick for a spare room with an old tube or early flat panel.\n\nIt states an Allwinner H618 quad-core chip, 2GB of RAM, 16GB of storage, Android 12 and Wi-Fi 6 on both bands. The box ships with a remote, a cable and wall-mount stickers, but no power adapter, so a brick from your drawer is the missing part. A USB port is also listed.\n\nAndroid 12 is an older release, no software support window is published and no HDR format is named, which is where the cap shows. A certified Netflix experience means looking elsewhere, and a tidy plain interface is the Roku Streaming Stick HD's job. For a technical user with an unusual television it is the only pick here that offers a way in.",
+      "description": "What this box gives up under the cap is a power brick, and what it keeps is an AV output, which is the one thing here that speaks to the very oldest televisions. The package names both an HDMI port and an AV output, so a set with no HDMI at all has a route in, though I would test the picture before trusting it. That alone makes it the stranger and more useful pick for a spare room with an old tube or early flat panel.\n\nIt states an Allwinner H618 quad-core chip, 2GB of RAM, 16GB of storage, Android 12 and Wi-Fi 6 on both bands. The box ships with a remote, a cable and wall-mount stickers, but no power adapter, so a brick from your drawer is the missing part. A USB port is also listed.\n\nAndroid 12 is an older release, no software support window is published and no HDR format is named, which is where the cap shows. A certified Netflix experience means looking elsewhere, and a tidy plain interface is the Roku Streaming Stick HD's job. For a technical user with an unusual television nothing else here offers a way in.",
       "bestFor": "A spare room with a very old set that offers an AV input and no good HDMI port.",
       "pros": [
         "States an AV output beside HDMI for very old sets with no HDMI",
@@ -639,28 +639,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "HDMI eARC vs ARC vs Optical",
-      "href": "/guide/hdmi-earc-vs-arc-vs-optical"
+      "title": "Best Laptop Stands for Neck Pain Under $20",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-20"
     },
     {
-      "title": "Best Surge Protector for Home Theatre Under 20",
-      "href": "/guide/best-surge-protector-for-home-theatre-under-20"
+      "title": "Best Laptop Stands for Neck Pain Under $30",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-30"
     },
     {
-      "title": "Ethernet Cat5e vs Cat6 vs Cat6a",
-      "href": "/guide/ethernet-cat5e-cat6-cat6a-speed-distance"
+      "title": "Best Laptop Stands for Standing Desks",
+      "href": "/guide/best-laptop-stand-for-standing-desks"
     },
     {
-      "title": "Best AV Receiver Under 300",
-      "href": "/guide/best-av-receiver-under-300"
+      "title": "Best Laptop Stands Under $100",
+      "href": "/guide/best-laptop-stand-under-100"
     },
     {
-      "title": "6 GHz Wi-Fi Explained",
-      "href": "/guide/6-ghz-wi-fi-explained"
+      "title": "Best Laptop Stands Under $20",
+      "href": "/guide/best-laptop-stand-under-20"
     },
     {
-      "title": "Best Wall Mounted Surge Protector",
-      "href": "/guide/best-wall-mounted-surge-protector"
+      "title": "Best Laptop Stands Under $30",
+      "href": "/guide/best-laptop-stand-under-30"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31sgWoEi1uL._SL500_.jpg"

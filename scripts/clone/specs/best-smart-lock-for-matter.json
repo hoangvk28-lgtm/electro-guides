@@ -10,9 +10,9 @@
   "introParagraphs": [
     "Matter is a shared language, and a lock that speaks it can be added to more than one smart home at the same time. That is the whole promise for a lock owner: the household member who lives in one voice assistant's app and the one who lives in another can both see the same front door, without a second lock or a second account.",
     "It is not a radio, and it does not remove the need for a controller. A Matter lock still joins over WiFi or over Thread, a Thread lock needs a border router in the building, and some remote features depend on a hub that sits somewhere other than the door. The published hub guide on this site covers that argument in full, so this guide takes only the lock owner's side of it.",
-    "What the label does not tell you is which platforms the lock actually names, whether it keeps a WiFi route for a house with no border router, and what a flat battery does. Six locks follow, ordered by how plainly each says what Matter buys you at the front door."
+    "What the label does not tell you is which platforms the lock actually names, whether it keeps a WiFi route for homes lacking a border router, and what a flat battery does. Six locks follow, ordered by how plainly each says what Matter buys you at the front door."
   ],
-  "expertTake": "Count the platforms in your household, then look for a lock that names each of them rather than a bare Matter logo. Check the radio next: a Thread lock without a border router in the house works at the door and nowhere else. Prefer a lock that keeps a WiFi route as a fallback, and one that states a grade. Ignore the number of unlock methods, which says nothing about whether the lock is easy to live with.",
+  "expertTake": "Count the platforms in your household, then look for a lock that names each of them rather than a bare Matter logo. Check the radio next, since a Thread lock with no border router nearby works at the door and nowhere else. Prefer a lock that keeps a WiFi route as a fallback, and one that states a grade. Ignore the number of unlock methods, which says nothing about whether the lock is easy to live with.",
   "products": [
     {
       "asin": "B0GFN226RF",
@@ -254,8 +254,8 @@
           "value": "2 mechanical keys"
         }
       ],
-      "description": "ULTRALOQ is the Matter lock that states most plainly why Thread matters: it quotes up to 18 months of battery life on Thread's low-power mesh, against the shorter lives of its WiFi peers. It names Apple Home, Alexa and Google with Siri voice control, and it keeps built-in 2.4 GHz WiFi so a house without a border router has a working fallback. Every Matter claim on the page carries the same sentence, that a compatible Thread Border Router is required.\n\nUp to 50 fingerprints and 50 access codes put it in the middle of the capacity range, and two mechanical keys sit behind the reader. IP65 is printed, with a warranty that is lifetime on the mechanism and 18 months on the electronics. The router must be within 70 feet of the lock for the WiFi route.\n\nSmartThings is not named here, which separates it from the Dreame and TCL, and no temperature range or grade number is printed. A household that lives in SmartThings should buy the Dreame or TCL. Anyone with no Thread hub and no wish for one gains little from the 18 month figure.",
-      "bestFor": "A house with a Thread border router that wants the longest stated cell life and a WiFi fallback.",
+      "description": "ULTRALOQ is the Matter lock that states most plainly why Thread matters: it quotes up to 18 months of battery life on Thread's low-power mesh, against the shorter lives of its WiFi peers. It names Apple Home, Alexa and Google with Siri voice control, and it keeps built-in 2.4 GHz WiFi so a house without a border router has a working fallback. Every Matter claim on the page carries the same sentence, that a compatible Thread Border Router is required.\n\nUp to 50 fingerprints and 50 access codes put it in the middle of the capacity range, and two mechanical keys sit behind the reader. The warranty splits into a lifetime term for the mechanism and 18 months for the electronics, beside an IP65 rating. The router must be within 70 feet of the lock for the WiFi route.\n\nSmartThings is not named here, which separates it from the Dreame and TCL, and no temperature range or grade number is printed. A household that lives in SmartThings should buy the Dreame or TCL. Anyone with no Thread hub and no wish for one gains little from the 18 month figure.",
+      "bestFor": "A Thread border router in the building, a wish for the longest stated cell life and a WiFi fallback.",
       "pros": [
         "States up to 18 months on Thread, the longest battery claim here",
         "Keeps built-in WiFi, so a house with no border router still works",
@@ -264,7 +264,7 @@
       ],
       "cons": [
         "SmartThings is not named, unlike the Dreame and TCL in this guide",
-        "No temperature range or grade number is printed for this particular lock",
+        "Neither a temperature range nor a grade number appears for it",
         "A Thread Border Router is required for every Matter feature it names"
       ],
       "rank": 4,
@@ -319,7 +319,7 @@
           "value": "No drilling for most doors"
         }
       ],
-      "description": "The eufy E32 names Matter beside Apple Home, Google Home, Alexa and SmartThings, and it says the lock is designed to work with your existing hub, with remote control from anywhere through built-in WiFi and no bridge. That makes it the Matter lock with the least ceremony: no Thread border router is named as a requirement, and the eufy app handles access control and notifications by itself. A self-learning fingerprint reader improves with use.\n\nThe battery is eight AA cells quoted at up to 8 months, with a caveat about frequency of use. The lock fits standard US and Canadian single cylinder deadbolts, and eufy states plainly that round faceplates and mortise locks are not compatible, which saves a returns trip. Installation is quoted as drilling-free for most doors.\n\nNo grade, range or fingerprint capacity is printed, so the durability case is thin beside the Dreame or Kwikset. Matter on this lock arrives over WiFi, which spends more cells than Thread does. Anyone who wants Thread's long life should choose the ULTRALOQ, and a door with a mortise lock cannot use this one at all.",
+      "description": "The eufy E32 names Matter beside Apple Home, Google Home, Alexa and SmartThings, and it says the lock is designed to work with your existing hub, with remote control from anywhere through built-in WiFi and no bridge. Here is the Matter lock with the least ceremony: no Thread border router is named as a requirement, and the eufy app handles access control and notifications by itself. A self-learning fingerprint reader improves with use.\n\neufy puts eight AA cells at up to 8 months, a figure that shrinks as the door opens more often. Only standard US and Canadian single cylinder deadbolts take it, and eufy rules out round faceplates and mortise sets up front, which saves a returns trip. eufy says most doors need no drilling to take it.\n\nNo grade, range or fingerprint capacity is printed, so the durability case is thin beside the Dreame or Kwikset. Matter on this lock arrives over WiFi, which spends more cells than Thread does. Anyone who wants Thread's long life should choose the ULTRALOQ, and a door with a mortise lock cannot use this one at all.",
       "bestFor": "A house with no Thread border router that still wants Matter, a fingerprint reader and four platforms.",
       "pros": [
         "Names Matter and four platforms with no bridge and no border router",
@@ -328,7 +328,7 @@
         "Self-learning reader improves recognition with each use over weeks"
       ],
       "cons": [
-        "No grade, temperature range or fingerprint capacity is printed",
+        "Nothing is printed on grade, temperature range or fingerprint capacity",
         "Matter over WiFi drains eight cells faster than Thread would",
         "Only single cylinder deadbolts fit, never mortise locks or round plates"
       ],
@@ -395,7 +395,7 @@
       "cons": [
         "UWB and Home Key need a Thread-enabled controller and a recent phone",
         "No WiFi route is named, so a house without Thread has little remote",
-        "BHMA certified is printed with no grade number, and the NFC card costs extra"
+        "The BHMA wording has no grade number, and the NFC card costs extra"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0FRS6T6HL?tag=electroguides-amz-20",
@@ -416,7 +416,7 @@
     },
     {
       "criterion": "A stated grade or bolt",
-      "explanation": "A Matter logo says nothing about the bolt. The Dreame states BHMA Grade 2, the Kwikset states ANSI/BHMA Grade 2 and a 1 inch anti-saw steel deadbolt, and the TCL and Aqara print BHMA certified with no number. The eufy and ULTRALOQ print neither. Where no grade is printed, judge the lock on the metal and the fixings. A strong bolt matters more than a fourth platform. The Kwikset's 1 inch anti-saw bolt is a mechanical claim you can verify by eye on the box, which is more than most listings offer."
+      "explanation": "A Matter logo says nothing about the bolt. The Dreame states BHMA Grade 2, the Kwikset states ANSI/BHMA Grade 2 and a 1 inch anti-saw steel deadbolt, and the TCL and Aqara print BHMA certified with no number. The eufy and ULTRALOQ print neither. With no grade printed, judge the bolt by its metal and its mounting. A strong bolt matters more than a fourth platform. The Kwikset's 1 inch anti-saw bolt is a mechanical claim you can verify by eye on the box, which is more than most listings offer."
     },
     {
       "criterion": "Battery and what drains it",
@@ -424,7 +424,7 @@
     },
     {
       "criterion": "Handing, fit and door type",
-      "explanation": "Matter does not fix a lock that does not fit. The Dreame is designed for left-handed doors only, the TCL needs a single lock hole, and the eufy states it does not fit mortise locks or round faceplates. The Kwikset and ULTRALOQ print no handing limit. Check the door before comparing platforms, since a returns trip costs more than any feature gains. Of the 6 locks, 3 print a handing or door-type limit and 3 print none, which is an uneven standard of warning."
+      "explanation": "Matter cannot make a body seat in a door it was never built for. The Dreame is designed for left-handed doors only, the TCL needs a single lock hole, and the eufy states it does not fit mortise locks or round faceplates. The Kwikset and ULTRALOQ print no handing limit. Check the door before comparing platforms, since a returns trip costs more than any feature gains. Of the 6 locks, 3 print a handing or door-type limit and 3 print none, which is an uneven standard of warning."
     },
     {
       "criterion": "Fingerprint capacity and local storage",
@@ -442,7 +442,7 @@
     },
     {
       "title": "Grade, bolt and weather",
-      "description": "Stated grades and ranges were read as printed and never carried between models. The Dreame and Kwikset state Grade 2, the Dreame prints 14 to 131 F, and the others print less. Matter is a connectivity claim, so the bolt and the weather side were scored on their own."
+      "description": "Each grade and range was taken from the product it is printed for and was never borrowed from a sibling model. The Dreame and Kwikset state Grade 2, the Dreame prints 14 to 131 F, and the others print less. Matter is a connectivity claim, so the bolt and the weather side were scored on their own."
     },
     {
       "title": "Power and fit",
@@ -450,7 +450,7 @@
     },
     {
       "title": "How scores come together",
-      "description": "Each score weighs platform naming, radio honesty, stated durability and fit against what the maker prints, and it reflects the team's hands-on comparison of those figures. Nothing here is a bench reading, so no latency or range figure is ours. A lock that says what the house must contain ranks above one that simply lists logos."
+      "description": "Platform naming, radio honesty, stated durability and fit set these scores, read from what each maker prints and from the team's side-by-side comparison. There is no bench behind them, so no latency or range figure is ours. Saying plainly what the house must contain earns a pick its place."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the lock to the complaint",
-      "intro": "Matter owners report a short list of faults, each with a cause in the printed figures. Each row gives the cause, so you can test it at home before you buy.",
+      "intro": "Matter owners tend to run into the same few gaps between the logo and the house, and the rows tie each gap to a lock that closes it.",
       "table": {
         "headers": [
           "What you notice",
@@ -534,7 +534,7 @@
     },
     {
       "subheading": "Thread, WiFi or both",
-      "intro": "The radio decides what survives without a border router, and the cards compare the designs.",
+      "intro": "Which radio carries the Matter link decides what keeps working when the border router is off, and the four cards set the designs side by side.",
       "cards": [
         {
           "label": "Dreame and TCL, both radios",
@@ -556,7 +556,7 @@
     },
     {
       "subheading": "Fit limits that stop a Matter lock",
-      "intro": "A lock that does not fit goes back in the box, whatever the platforms, so check these first.",
+      "intro": "Whatever the platform list, a body that will not seat goes back, so check these first.",
       "table": {
         "headers": [
           "Your door",
@@ -595,7 +595,7 @@
     },
     {
       "subheading": "What you give up going cheaper",
-      "intro": "The lower priced Matter locks print less, and each card names what.",
+      "intro": "The lower priced Matter locks leave facts out, and the cards say which.",
       "cards": [
         {
           "label": "ULTRALOQ",
@@ -611,7 +611,7 @@
         },
         {
           "label": "Kwikset and Aqara",
-          "text": "The Kwikset and Aqara cost more and print a grade or a rechargeable pack, and lean on a Thread hub."
+          "text": "The Kwikset and Aqara are dearer and print a grade or a rechargeable pack, and lean on a Thread hub."
         }
       ]
     }
@@ -619,7 +619,7 @@
   "specDecoder": [
     {
       "spec": "Matter over Thread",
-      "meaning": "The Dreame, TCL, Kwikset, ULTRALOQ and Aqara name this route, which needs a border router in the house. It is the low-power local path.",
+      "meaning": "The Dreame, TCL, Kwikset, ULTRALOQ and Aqara name this route, which needs a border router somewhere in the building. It is the low-power local path.",
       "watchFor": "A Thread claim with no mention of the border router."
     },
     {
@@ -677,13 +677,13 @@
     {
       "task": "Test the key or the USB-C port",
       "interval": "Every autumn",
-      "why": "The Dreame and Aqara rely on USB-C power and the ULTRALOQ on two keys, and a cable that has gone missing is found on the bad day."
+      "why": "The Dreame and Aqara rely on USB-C power and the ULTRALOQ on two keys, so store a short cable beside the key hook."
     }
   ],
   "faq": [
     {
       "q": "Does Matter mean I do not need a hub?",
-      "a": "No. A Matter lock over Thread needs a border router in the house, and some features need a controller. The Dreame and ULTRALOQ both print the border router requirement. The published hub guide on this site covers the controller side. Place the border router near the lock rather than at the far end of the house."
+      "a": "No. Over Thread a Matter lock leans on a border router somewhere in the building, and some features need a controller too. The Dreame and ULTRALOQ both print the border router requirement. The published hub guide on this site covers the controller side. Place the border router near the lock rather than at the far end of the house."
     },
     {
       "q": "Can one lock work with Apple, Alexa and Google at once?",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     },
     {
-      "title": "Best Smart Home Hubs for Matter Devices Under $100",
-      "href": "/guide/best-smart-home-hub-for-matter-devices-under-100"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best Smart Home Hubs for Beginners",
-      "href": "/guide/best-smart-home-hub-for-beginners"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best Video Doorbells With Local Storage",
-      "href": "/guide/best-video-doorbell-with-local-storage"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/416ArivETmL._SL500_.jpg"

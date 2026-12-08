@@ -1,0 +1,40 @@
+# Wave 7 skips, with the reason. A skip is recorded, never silent.
+best-streaming-device-under-30
+#   Three real devices under cap on a 33-item pool: the Roku Streaming Stick HD,
+#   the Fire TV Stick 4K Select and the Fire TV Stick HD. Of the seven under-cap
+#   items writer C first found, four were accessories that the first-pass filter
+#   phrases could not reach, which is how a skip and a lineup can look alike.
+#   A Stage A retry on cheap-stick keywords took the pool from 29 to 33 and
+#   added no fourth device. A thin market at this cap, not a thin pool.
+best-streaming-device-for-older-tvs-under-30
+#   Four under cap on a 34-item pool, the fourth being the Roku 2 XS old model.
+#   Below the floor of five. The base guide and the -under-50 cap both ship.
+best-streaming-device-for-4k-hdr-under-30
+#   Four under cap and only two of them do 4K HDR at all, the Fire TV Stick 4K
+#   Select and the Roku Premiere. The rest are HD sticks, and an HD stick in a
+#   4K HDR guide is the padding rule's exact case.
+best-streaming-device-for-apple-ecosystem-under-30
+#   One under-cap pick. Apple's own box does not come near this cap, so the only
+#   honest version of this guide ranks non-Apple devices that carry AirPlay, and
+#   one is not a lineup.
+best-streaming-device-for-apple-ecosystem-under-50
+#   Retried on AirPlay-shaped keywords to 19 items and 10 under cap, then each
+#   of the ten was checked for an AirPlay or HomeKit statement in its own
+#   record: exactly ONE has it, the Roku Express 4K+ 2021 renewed listing. The
+#   enlarged pool made the skip better evidenced rather than avoidable.
+best-smart-lock-for-renters-under-75
+#   Two genuine retrofits under cap, the CANDY HOUSE Sesame 5 US and Sesame 5
+#   Pro, after a coordinator retry on three retrofit-shaped keywords took the
+#   pool to 35 items. The other under-cap items are replacement deadbolts,
+#   knobs and handle sets, which are the product this guide argues against.
+best-smart-lock-for-renters-under-100
+#   Same two retrofits on a 38-item pool. The August WiFi, FEOCEY, Philips
+#   retrofit and Yale Approach are all over the cap. The base guide ships and
+#   carries the whole no-drill argument.
+#
+# NOT skipped, and worth recording as the counter-example:
+# best-streaming-device-with-ethernet-port was reported as a skip with 3
+# qualifying models, and it ships. A thin pool is a Stage A problem, not a
+# reason to skip: four product-shaped keywords took it from 14 to 27 items and
+# five models state a port in their own record. Section 4b's rule, earning its
+# place again.

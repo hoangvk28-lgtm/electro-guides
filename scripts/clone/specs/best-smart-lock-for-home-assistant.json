@@ -59,7 +59,7 @@
           "value": "1-3/8 to 2 inches thick, backset 2-3/8 to 2-3/4 inches"
         }
       ],
-      "description": "Kwikset is the lock a local-first owner reaches for, because Z-Wave is a mesh that talks to a controller in your own house and the maker's cloud is not part of the lock's basic job. It names Z-Wave 700 Long Range, S2 encryption and SmartStart, three phrases that tell a server owner exactly how the radio is secured and included. Kwikset says a Z-Wave hub is required and sold separately, which in a home automation setup means the controller stick or hub that the server already runs.\n\nThe lock holds up to 250 user codes plus one programming code, with auto-lock at 30 seconds, 1, 3, 5 or 10 minutes, and four AA cells ship in the box with at least 12 months stated. Fit is printed in full, for doors 1-3/8 to 2 inches thick with a 2-3/8 to 2-3/4 inch backset, and SmartKey lets you rekey it yourself. BHMA Grade 2 is stated, with Kwikset's own comparison to Grade 3 as a marketing figure.\n\nKwikset does not print a Home Assistant claim, so the fit with the platform is an inference from the protocol and not something the maker promises. There is no fingerprint reader and no WiFi route, which suits a local setup and bores everyone else. An owner who wants a reader should choose the Aqara, and a house with no Z-Wave radio on its server should not start here.",
+      "description": "Kwikset is the lock a local-first owner reaches for, because Z-Wave is a mesh that talks to a controller in your own house and the maker's cloud is not part of the lock's basic job. It names Z-Wave 700 Long Range, S2 encryption and SmartStart, three phrases that tell a server owner exactly how the radio is secured and included. Kwikset says a Z-Wave hub is required and sold separately, which in a home automation setup means the controller stick or hub that the server already runs.\n\nUp to 250 user codes and one programming code can be stored, auto-lock is offered at 30 seconds, 1, 3, 5 or 10 minutes, and the four AA cells supplied are rated at least 12 months. Fit is printed in full, for doors 1-3/8 to 2 inches thick with a 2-3/8 to 2-3/4 inch backset, and SmartKey lets you rekey it yourself. BHMA Grade 2 is stated, with Kwikset's own comparison to Grade 3 as a marketing figure.\n\nKwikset does not print a Home Assistant claim, so the fit with the platform is an inference from the protocol and not something the maker promises. There is no fingerprint reader and no WiFi route, which suits a local setup and bores everyone else. An owner who wants a reader should choose the Aqara, and a house with no Z-Wave radio on its server should not start here.",
       "bestFor": "A Home Assistant owner who already runs, or will add, a Z-Wave controller and wants a locally secured mesh lock.",
       "pros": [
         "Names Z-Wave 700 Long Range with S2 encryption and SmartStart",
@@ -124,7 +124,7 @@
           "value": "Sold separately"
         }
       ],
-      "description": "Aqara is the only lock in this guide that puts Home Assistant in the product title, alongside HomeKit, Alexa and Google, and it joins over Matter on Thread. That is the strongest statement of intent available here, though a title is a compatibility line and not a tested guarantee. For a server owner, Matter over Thread means a border router in the house and the Matter server on the automation box doing the work, not a vendor cloud.\n\nThe pack is rechargeable, with up to 6 months per charge and a voice alert below 20 percent, and the USB-C port recharges the lock without taking it offline. Apple Home Key and ultra-wideband unlocking are stated and depend on Apple controllers, which is more of an iPhone feature than a local one. Night Latch Mode, Do Not Disturb Mode and auto-lock live in the Aqara app, which is where a purist would turn off cloud features.\n\nIP65 and a BHMA certified wording are printed without a grade, and the NFC card costs extra. A household with no Thread border router will find the Matter route unavailable and little else to fall back on. An owner who wants a Zigbee mesh should look at the Aqara U100 or U50, and one who wants a Z-Wave mesh should choose the Kwikset.",
+      "description": "Aqara is the only lock in this guide that puts Home Assistant in the product title, alongside HomeKit, Alexa and Google, and it joins over Matter on Thread. That is the strongest statement of intent available here, though a title is a compatibility line and not a tested guarantee. For a server owner, Matter over Thread means a border router somewhere in the building, with the Matter server on the automation box doing the work and no vendor cloud involved.\n\nThe pack is rechargeable, with up to 6 months per charge and a voice alert below 20 percent, and the USB-C port recharges the lock without taking it offline. Apple Home Key and ultra-wideband unlocking are stated and depend on Apple controllers, which is more of an iPhone feature than a local one. Night Latch Mode, Do Not Disturb Mode and auto-lock live in the Aqara app, which is where a purist would turn off cloud features.\n\nIP65 and a BHMA certified wording are printed without a grade, and the NFC card costs extra. A household with no Thread border router will find the Matter route unavailable and little else to fall back on. An owner who wants a Zigbee mesh should look at the Aqara U100 or U50, and one who wants a Z-Wave mesh should choose the Kwikset.",
       "bestFor": "An automation owner with a Thread border router who wants the one lock that names Home Assistant in its title.",
       "pros": [
         "Names Home Assistant in the title beside HomeKit, Alexa and Google",
@@ -135,7 +135,7 @@
       "cons": [
         "A title claim is not a tested guarantee of any local integration",
         "Needs a Thread border router, and no WiFi route is named",
-        "BHMA certified is printed with no grade number, and the NFC card costs extra"
+        "BHMA certified appears without a grade, and the NFC card is a separate buy"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0FRRBCVMN?tag=electroguides-amz-20",
@@ -189,7 +189,7 @@
           "value": "2.59 pounds"
         }
       ],
-      "description": "The Aqara U100 is the lock to choose when the radio is Zigbee, because it states that remotely configurable passwords need an Aqara Zigbee 3.0 hub and that the hub opens the lock to Google Home, Alexa and IFTTT. A server owner reads that as a Zigbee 3.0 device behind a hub, which is the arrangement a Zigbee coordinator on the automation box can imitate, though Aqara does not state it. Fingerprints are stored locally and AES encrypted, which is the privacy argument a self-hosting household wants.\n\nThe lock holds up to 50 fingerprints, runs on four AA cells included for up to 8 months, and prints an operating range of -31 to 151 F, the widest cold figure in this lineup. A USB-C port gives emergency power and Home Key works even when the phone is out of power. An IP65 zinc body completes the weather side.\n\nThe NFC card is sold separately, and the Zigbee link still leans on an Aqara hub unless you run your own coordinator, which Aqara does not promise to support. If you want Matter, choose the U400. If you want a Z-Wave mesh with S2 encryption and 250 codes, choose the Kwikset.",
+      "description": "The Aqara U100 is the lock to choose when the radio is Zigbee, because it states that remotely configurable passwords need an Aqara Zigbee 3.0 hub and that the hub opens the lock to Google Home, Alexa and IFTTT. A server owner reads that as a Zigbee 3.0 device behind a hub, which is the arrangement a Zigbee coordinator on the automation box can imitate, though Aqara does not state it. Fingerprints are stored locally and AES encrypted, which is the privacy argument a self-hosting household wants.\n\nThe lock holds up to 50 fingerprints, runs on four AA cells included for up to 8 months, and prints an operating range of -31 to 151 F, the widest cold figure in this lineup. Backup power can be fed through USB-C, and Home Key still works when the phone has no charge left. An IP65 zinc body completes the weather side.\n\nThe NFC card is sold separately, and the Zigbee link still leans on an Aqara hub unless you run your own coordinator, which Aqara does not promise to support. If you want Matter, choose the U400. If you want a Z-Wave mesh with S2 encryption and 250 codes, choose the Kwikset.",
       "bestFor": "A Zigbee household that wants a stated cold range, local fingerprint storage and 50 prints on one lock.",
       "pros": [
         "Prints -31 to 151 F, the widest cold range in this lineup",
@@ -200,7 +200,7 @@
       "cons": [
         "Remote passwords need an Aqara Zigbee 3.0 hub, not just any hub",
         "The NFC card is sold separately, so a child's access costs extra",
-        "No Matter route or grade number is printed for this model"
+        "A Matter route and a grade number are both absent from this model"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0BZSD2L1W?tag=electroguides-amz-20",
@@ -254,7 +254,7 @@
           "value": "Gyroscope, locks after you close the door"
         }
       ],
-      "description": "Aqara states that the U50's cylinder is designed for rekeying, so a locksmith can adjust the pins to your existing 5-pin key and you keep one key for everything. It also states that one-time local passwords work when no internet connection is available, which is the nearest thing in the pool to a printed offline guarantee for a keypad lock. For a local-first household both are meaningful, since the lock does not need the cloud to let a visitor in.\n\nRemote passwords through the Aqara Home app need an Aqara Zigbee 3.0 hub, and Matter support depends on a Matter compatible Aqara hub, so the lock reaches an automation server through another device in either case. A built-in gyroscope locks the door after you close it, four AA cells ship in the box for up to 6 months, and a USB-C port gives emergency power. IP65 and a zinc alloy body are stated.\n\nThere is no fingerprint reader, and no grade, range or Home Assistant claim is printed. A household that wants fingerprints should choose the U100, and one that wants a Thread mesh should choose the U400.",
+      "description": "Aqara states that the U50's cylinder is designed for rekeying, so a locksmith can adjust the pins to your existing 5-pin key and you keep one key for everything. It also states that one-time local passwords work when no internet connection is available, which is the nearest thing among these locks to a printed offline guarantee for a keypad lock. For a local-first household both are meaningful, since the lock does not need the cloud to let a visitor in.\n\nRemote passwords through the Aqara Home app need an Aqara Zigbee 3.0 hub, and Matter support depends on a Matter compatible Aqara hub, so the lock reaches an automation server through another device in either case. A built-in gyroscope locks the door after you close it, four AA cells are packed for up to 6 months, and a USB-C socket supplies emergency power. IP65 and a zinc alloy body are stated.\n\nThere is no fingerprint reader, and no grade, range or Home Assistant claim is printed. Fingerprints mean the U100, and a Thread mesh means the U400.",
       "bestFor": "A local-first owner who wants a keypad lock with offline one-time codes and a rekeyable cylinder.",
       "pros": [
         "One-time local passwords work when no internet connection exists",
@@ -319,7 +319,7 @@
           "value": "Lifetime mechanical, 18 months electronic"
         }
       ],
-      "description": "ULTRALOQ names Matter over Thread and states that remote management through it requires a compatible Thread Border Router, which is exactly the sentence a self-hosting owner needs. It also keeps built-in 2.4 GHz WiFi, so a house with no border router can still reach the lock through the maker's app. The WiFi route is a cloud route, and the local one is Matter, so the choice of which to use is yours.\n\nUp to 50 fingerprints and 50 access codes, two mechanical keys and a stated up to 18 months on Thread make it the long-lived Matter lock here. IP65 is printed, with a warranty that is lifetime on the mechanism and 18 months on the electronics, and the router must sit within 70 feet for the WiFi route. No Home Assistant claim is made.\n\nNo temperature range or grade number is printed, and the app is the way to manage fingerprints and codes, so those live with the maker unless the lock stores them on the device, which is not stated. A buyer who wants the platform named should choose the Aqara U400. A buyer with no Thread hub gains little from the 18 month figure.",
+      "description": "ULTRALOQ names Matter over Thread and states that remote management through it requires a compatible Thread Border Router, which is exactly the sentence a self-hosting owner needs. It also keeps built-in 2.4 GHz WiFi, so a house with no border router can still reach the lock through the maker's app. The WiFi route is a cloud route, and the local one is Matter, so the choice of which to use is yours.\n\nTwo mechanical keys, 50 fingerprints, 50 access codes and a stated up to 18 months on Thread make it the long-lived Matter lock here. IP65 is printed, the mechanism is covered for life and the electronics for 18 months, and the router must sit within 70 feet for the WiFi route. No Home Assistant claim is made.\n\nNo temperature range or grade number is printed, and the app is the way to manage fingerprints and codes, so those live with the maker unless the lock stores them on the device, which is not stated. The Aqara U400 is the one that names the platform. A buyer with no Thread hub gains little from the 18 month figure.",
       "bestFor": "A server owner with a Thread border router who wants Matter, a WiFi fallback and a large fingerprint list.",
       "pros": [
         "Names Matter over Thread and states the border router requirement",
@@ -330,7 +330,7 @@
       "cons": [
         "No Home Assistant claim is made, so integration is an inference",
         "Where fingerprints and codes are stored is not stated anywhere",
-        "No temperature range or grade number is printed for this lock"
+        "Temperature range and grade number are both unstated for this lock"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0FQC6VCDW?tag=electroguides-amz-20",
@@ -384,7 +384,7 @@
           "value": "No drilling for most doors"
         }
       ],
-      "description": "eufy says its E32 supports Matter and works with an existing hub, which for a self-hosting owner means a Matter controller on the automation box can reach the lock over the house WiFi with no Thread border router. That is the simplest local route in the lineup. Four platforms are named, and Home Assistant is not among them, so the integration is again an inference from the protocol.\n\nThe lock runs on eight AA cells quoted at up to 8 months, with a caveat about frequency of use, and a self-learning fingerprint reader improves with each use. It fits standard US and Canadian single cylinder deadbolts and states plainly that round faceplates and mortise locks are not compatible. Installation is quoted as drilling-free for most doors.\n\nMatter over WiFi spends more cells than Thread would, and eufy prints no grade, temperature range or capacity. The eufy app remains the way to manage fingerprints, so assume some of the setup lives with the maker. Anyone who wants a stated grade should look at the Kwikset, and a mortise door cannot use this lock at all.",
+      "description": "eufy says its E32 supports Matter and works with an existing hub, which for a self-hosting owner means a Matter controller on the automation box can reach the lock over the house WiFi with no Thread border router. That is the simplest local route in the lineup. Four platforms are named, and Home Assistant is not among them, so the integration is again an inference from the protocol.\n\neufy gives eight AA cells up to 8 months, a number that depends on use, and the self-learning reader improves each time it is touched. The fit is limited to standard single cylinder deadbolts, and eufy excludes round faceplates and mortise sets. A drill is not part of the install on most doors.\n\nMatter over WiFi spends more cells than Thread would, and eufy prints no grade, temperature range or capacity. The eufy app remains the way to manage fingerprints, so assume some of the setup lives with the maker. The Kwikset is where a stated grade lives, and a mortise door rules this lock out entirely.",
       "bestFor": "A self-hosting owner with no Thread border router who wants a fingerprint lock reachable over Matter and WiFi.",
       "pros": [
         "States Matter support and works with an existing hub in the house",
@@ -420,7 +420,7 @@
     },
     {
       "criterion": "Security layer on the radio",
-      "explanation": "A local radio is a path someone could try, so a named layer matters. The Kwikset names S2 encryption and SmartStart for Z-Wave, while the Aqara Zigbee locks and the Matter locks print no layer in the figures I could read. Matter carries its own security by design, but the text does not say so. Where nothing is named, treat the radio as unverified and keep the key route. The Kwikset's S2 is the only named layer among the 6, which counts for something and not for everything."
+      "explanation": "A local radio is a path someone could try, so a named layer matters. The Kwikset names S2 encryption and SmartStart for Z-Wave, while the Aqara Zigbee locks and the Matter locks print no layer. Matter carries its own security by design, but the text does not say so. Where nothing is named, treat the radio as unverified and keep the key route. The Kwikset's S2 is the only named layer among the 6, which counts for something and not for everything."
     },
     {
       "criterion": "Battery by radio",
@@ -446,11 +446,11 @@
     },
     {
       "title": "Security layer and grade",
-      "description": "Named radio security and stated grades were compared and never carried across models. The Kwikset names S2 and Grade 2, the Aqara locks print IP65 with BHMA wording, and the Matter locks print less. A grade speaks to the bolt and a layer to the radio."
+      "description": "Named radio security and stated grades were compared and never carried across models. The Kwikset names S2 and Grade 2, the Aqara locks print IP65 with BHMA wording, and the Matter locks print less. A grade describes the bolt, while a named layer describes the radio."
     },
     {
       "title": "How scores are set",
-      "description": "Scores combine route, platform naming, local behaviour and stated durability, read from what each maker prints and from the team's hands-on comparison. They are judgements and not bench figures. No latency or reliability number here is ours, and a lock that is honest about what it needs outranks a longer feature list."
+      "description": "Route, platform naming, local behaviour and stated durability produce these scores, read from what each maker prints and what the team found comparing them. They are judgements, and no latency or reliability number here is ours. Honesty about what a lock needs outranks a longer feature list."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the lock to the complaint",
-      "intro": "Self-hosting owners report a short list of faults, each with a cause in the figures.",
+      "intro": "Self-hosting owners hit the same few walls, mostly a cloud dependency or a radio the server does not speak, and the rows pair each wall with its lock.",
       "table": {
         "headers": [
           "What you notice",
@@ -534,7 +534,7 @@
     },
     {
       "subheading": "Z-Wave, Zigbee or Matter",
-      "intro": "The three routes differ in what they need, and the cards compare them.",
+      "intro": "Z-Wave, Zigbee and Matter ask different things of a server, and the cards set the three routes against each other.",
       "cards": [
         {
           "label": "Kwikset, Z-Wave",
@@ -635,7 +635,7 @@
     {
       "spec": "Fingerprints stored locally, AES encrypted",
       "meaning": "The Aqara U100 states this. The data lives on the lock and is not synced to a cloud.",
-      "watchFor": "Storage claims with no mention of where logs live."
+      "watchFor": "Local-storage language with no word on where history is kept."
     },
     {
       "spec": "One-time local passwords with no internet",
@@ -667,7 +667,7 @@
     {
       "task": "Replace the cells together",
       "interval": "At the first alert",
-      "why": "The Kwikset takes 4 AA for 12 months and the eufy E32 takes 8 for 8, and a mixed set triggers a second alert soon after."
+      "why": "The Kwikset takes 4 AA for 12 months and the eufy E32 takes 8 for 8, and mixing old cells with new ones brings a second warning not long after."
     },
     {
       "task": "Test the key and the USB-C port",
@@ -712,28 +712,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control Under $100",
-      "href": "/guide/best-smart-home-hub-for-local-control-under-100"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     },
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best Video Doorbells With Local Storage",
-      "href": "/guide/best-video-doorbell-with-local-storage"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best Smart Home Hubs Without a Monthly Fee",
-      "href": "/guide/best-smart-home-hub-without-a-monthly-fee"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/4179qoZW5ML._SL500_.jpg"

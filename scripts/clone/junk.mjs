@@ -371,6 +371,12 @@ const WRONG_CATEGORY = {
     "padlock", "locker lock",
     // A key safe holds a key beside the door and is not a lock.
     "lock box",
+    // Weather shields and child guards that fit OVER a lock. Found by a Stage A
+    // retry on retrofit keywords, which is where the accessory aisle for this
+    // class lives: six of them, and in a renters cap they are the difference
+    // between a lineup and a skip. All tested against the 152 kept titles.
+    "lock cover", "flip-cover", "guard cover", "deadbolt cover",
+    "childproof", "child proof",
     // An add-on keypad for a lock the reader already owns. Nuki labels it in
     // its own title, which is the shape worth reaching for.
     "smart home accessory",

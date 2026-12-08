@@ -59,7 +59,7 @@
           "value": "Lifetime mechanical, 18 months electronic"
         }
       ],
-      "description": "ULTRALOQ is the lock that most clearly answers the two questions this guide asks. It holds up to 50 fingerprints and up to 50 access codes, which is more than a family of five plus helpers will use, and behind the reader sit a keypad, the app and two mechanical keys. That three-layer fallback is why I rank it first, because the reader is a convenience and not a single point of failure.\n\nBuilt-in 2.4 GHz WiFi works without a hub, though ULTRALOQ asks you to keep the router within 70 feet of the lock. Matter over Thread is named, with Apple Home, Alexa and Google, but Thread needs a border router in the building, which is a purchase the Matter hub guide on this site explains. ULTRALOQ quotes up to 18 months of battery on Thread, an IP65 rating, and warranty that is lifetime on the mechanism and 18 months on the electronics.\n\nNo recognition percentage or read time is printed, which I prefer to an unsupported claim. No cold range is printed either, so a reader on an outward face in winter is a risk you carry. A household that wants Apple Home Key tap-to-unlock should not assume it from this entry, and a buyer who needs a stated grade will find only an ANSI BHMA certified wording with no grade number.",
+      "description": "ULTRALOQ is the lock that most clearly answers the two questions this guide asks. It holds up to 50 fingerprints and up to 50 access codes, which is more than a family of five plus helpers will use, and behind the reader sit a keypad, the app and two mechanical keys. That three-layer fallback is why I rank it first, because the reader is a convenience and not a single point of failure.\n\nBuilt-in 2.4 GHz WiFi works without a hub, though ULTRALOQ asks you to keep the router within 70 feet of the lock. Matter over Thread is named, with Apple Home, Alexa and Google, but Thread wants a border router somewhere in the building, which is a purchase the Matter hub guide on this site explains. ULTRALOQ quotes up to 18 months of battery on Thread and prints IP65, and the warranty runs lifetime on the mechanism, 18 months on the electronics.\n\nNo recognition percentage or read time is printed, which I prefer to an unsupported claim. No cold range is printed either, so a reader on an outward face in winter is a risk you carry. Apple Home Key tap-to-unlock is not something to assume from this entry, and a buyer who needs a stated grade will find only an ANSI BHMA certified wording with no grade number.",
       "bestFor": "A busy household that needs plenty of prints and codes with a key behind the reader.",
       "pros": [
         "Holds up to 50 fingerprints and 50 codes, ample for a large household",
@@ -70,7 +70,7 @@
       "cons": [
         "Matter over Thread needs a border router, a second purchase for many",
         "No operating temperature range is printed for the outward-facing reader",
-        "ANSI BHMA wording carries no grade number to judge it by"
+        "ANSI BHMA wording is printed with no grade number attached"
       ],
       "rank": 1,
       "amazonUrl": "https://www.amazon.com/dp/B0FQC6VCDW?tag=electroguides-amz-20",
@@ -124,7 +124,7 @@
           "value": "Bores under 54 mm, spacer removable"
         }
       ],
-      "description": "eufy is the reader to choose for a door that faces weather, because it states an operating range of -22 to 158 F, the only one in this guide printed beside a fingerprint sensor. Cold skin and a cold sensor are the reasons readers fail in January, and a printed range at least tells you the electronics are rated for it. Behind the reader sit a keypad, the app, Apple Watch control, voice commands and a physical key, so a missed read costs a few seconds.\n\nThe sensor is described as self-learning, with recognition that improves as you use it, which is a reasonable mechanism and a claim with no number attached. eufy does not say how many prints the lock stores, so a household needing more than a handful should look at the ULTRALOQ. Power is eight AA cells for around 8 months, with a caveat about frequency of use, and built-in WiFi means no bridge.\n\nIt states BHMA Grade 3 and an IP53 rating, which means spray resistance and not a driven rain test, and it fits bores under 54 mm once the spacer is removed. At 3.3 pounds with eight cells it is heavier than the Veise or Wyze. Anyone who wants a rechargeable pack should look at the eufy E31, and anyone who needs a stated print count should not buy this one.",
+      "description": "eufy is the reader to choose for a door that faces weather, because it states an operating range of -22 to 158 F, the only one in this guide printed beside a fingerprint sensor. Cold skin and a cold sensor are the reasons readers fail in January, and a printed range at least tells you the electronics are rated for it. Behind the reader sit a keypad, the app, Apple Watch control, voice commands and a physical key, so a missed read costs a few seconds.\n\nThe sensor is described as self-learning, with recognition that improves as you use it, which is a reasonable mechanism and a claim with no number attached. eufy does not say how many prints the lock stores, so a household needing more than a handful should look at the ULTRALOQ. Eight AA cells are quoted at around 8 months, a figure that moves with how often the door opens, and the WiFi radio is built in so no bridge is needed.\n\nIt states BHMA Grade 3 and an IP53 rating, which means spray resistance and not a driven rain test, and it fits bores under 54 mm once the spacer is removed. At 3.3 pounds with eight cells it is heavier than the Veise or Wyze. Anyone who wants a rechargeable pack should look at the eufy E31, and anyone who needs a stated print count should not buy this one.",
       "bestFor": "A covered porch or garage door in a cold region where the reader sits outside all winter.",
       "pros": [
         "States -22 to 158 F, the only temperature range beside a reader here",
@@ -135,7 +135,7 @@
       "cons": [
         "No fingerprint capacity is printed, so household size is a guess",
         "Eight AA cells add weight and a refill every few months",
-        "IP53 is spray resistance and not a door facing driving rain"
+        "IP53 covers spray, so a door facing driving rain is a stretch"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0C7C69FPS?tag=electroguides-amz-20",
@@ -254,8 +254,8 @@
           "value": "2.15 pounds"
         }
       ],
-      "description": "Wyze states BHMA Grade 2, which makes it the only fingerprint lock in this guide with a grade above the entry level. The scanner sits behind scratch and smudge resistant tempered glass, and Wyze quotes a 0.5 second unlock, slower than some rivals but with a claim that learning improves it. If the reader misses, the keypad, the app and the physical keys are all still there.\n\nWhen the eight AA cells run out after the quoted 8 months, a USB-C port takes any power bank, which turns a dead lock into a two-minute job. Built-in WiFi means no hub, and a Wyze Video Doorbell can unlock the lock from its live feed, a useful pairing for a household already in the Wyze system. IP53 spray resistance is the water rating.\n\nWyze prints no fingerprint capacity and no temperature range, so the cold-door risk remains. The reader is also slower than the ULTRALOQ's headline numbers, though a claimed difference of a fraction of a second hardly matters at the door. A household that wants Matter or Apple Home should skip it, since neither is named, and a buyer who wants a rechargeable pack should look at the eufy E31.",
-      "bestFor": "A household that wants a stated Grade 2 and a power-bank rescue behind a fingerprint reader.",
+      "description": "Wyze states BHMA Grade 2, which makes it the only fingerprint lock in this guide with a grade above the entry level. The scanner sits behind scratch and smudge resistant tempered glass, and Wyze quotes a 0.5 second unlock, slower than some rivals but with a claim that learning improves it. If the reader misses, the keypad, the app and the physical keys are all still there.\n\nWhen the eight AA cells run out after the quoted 8 months, a USB-C port takes any power bank, which turns a dead lock into a two-minute job. The WiFi sits inside, so no hub is needed, and a Wyze Video Doorbell can unlock the lock from its live feed, a useful pairing for a household already in the Wyze system. IP53 spray resistance is the water rating.\n\nWyze prints no fingerprint capacity and no temperature range, so the cold-door risk remains. The reader is also slower than the ULTRALOQ's headline numbers, though a claimed difference of a fraction of a second hardly matters at the door. Matter and Apple Home are not named, so those households should skip it, and the eufy E31 is the answer for anyone who wants a rechargeable pack.",
+      "bestFor": "Stated Grade 2 plus a power-bank rescue behind a fingerprint reader.",
       "pros": [
         "States BHMA Grade 2, a step above the entry residential level",
         "USB-C port accepts any power bank when the cells run out on the day",
@@ -264,7 +264,7 @@
       ],
       "cons": [
         "No fingerprint capacity or operating temperature is printed",
-        "No Matter or Apple Home support is named for this particular lock",
+        "Matter and Apple Home are not named anywhere for this lock",
         "Eight AA cells and a 0.5 second read are slower than rivals"
       ],
       "rank": 4,
@@ -319,7 +319,7 @@
           "value": "4 AA, not included"
         }
       ],
-      "description": "GHome prints the most complete fit and capacity data of the lower priced locks: 50 fingerprints, 50 PIN codes, a door thickness of 35 to 55 mm, a backset of 60 or 70 mm and a cross bore of 38 or 54 mm. That is real information for a buyer with a tape measure, and it sits beside a physical backup key and a USB-C emergency port. A reader with a keypad, a key and a power port behind it has three answers to a missed read.\n\nGHome states recognition of up to 98.9 percent, which is an unusually honest figure compared with the 99.99 percent claims elsewhere, though it still carries no sample size. App control works within Bluetooth range, and remote control needs a compatible GHome Smart WiFi gateway sold separately, so this is a two-part purchase for anyone who travels. Four AA cells are not included and no battery life is printed.\n\nIP54 covers splashes and dust and nothing about cold, so a reader on a winter door is untested. A homeowner who wants remote codes without a gateway should look at the ULTRALOQ or eufy, and anyone who wants Matter will find nothing named. Bluetooth range also makes the app a nearby tool rather than a way to let a guest in from another city.",
+      "description": "GHome prints the most complete fit and capacity data of the lower priced locks: 50 fingerprints, 50 PIN codes, a door thickness of 35 to 55 mm, a backset of 60 or 70 mm and a cross bore of 38 or 54 mm. That is real information for a buyer with a tape measure, and it sits beside a physical backup key and a USB-C emergency port. A reader with a keypad, a key and a power port behind it has three answers to a missed read.\n\nGHome states recognition of up to 98.9 percent, which is an unusually honest figure compared with the 99.99 percent claims elsewhere, though it still carries no sample size. App control works within Bluetooth range, and remote control needs a compatible GHome Smart WiFi gateway sold separately, so this is a two-part purchase for anyone who travels. No cells ship with the lock and no life figure is given, so buy four AA and watch for the first alert.\n\nIP54 covers splashes and dust and nothing about cold, so a reader on a winter door is untested. A homeowner who wants remote codes without a gateway should look at the ULTRALOQ or eufy, and anyone who wants Matter will find nothing named. Bluetooth range also makes the app a nearby tool rather than a way to let a guest in from another city.",
       "bestFor": "A budget front door where capacity, fit figures and a key plus USB-C fallback matter more than WiFi.",
       "pros": [
         "Prints capacity, 50 fingerprints and 50 PINs, and a full set of fit figures",
@@ -329,7 +329,7 @@
       ],
       "cons": [
         "Remote control needs a WiFi gateway sold separately, a second purchase",
-        "No battery life or temperature range is printed for the reader",
+        "Neither a battery life nor a temperature range is printed for the reader",
         "IP54 covers splashes only, not driven rain or deep cold"
       ],
       "rank": 5,
@@ -384,7 +384,7 @@
           "value": "-35 to 160 F"
         }
       ],
-      "description": "Veise states a Swedish FPC sensor that reads in under 0.2 seconds and an operating range of -35 to 160 F, which is the widest figure in the guide and the best print beside a reader that sits outdoors. Fingerprints, entry records and credentials are stored on the lock with AES128 encryption, which means no cloud holds your biometric data. Veise also lists a code, an app, a fob and a mechanical key behind the reader, plus a USB-C port for emergency power.\n\nThe 99.99 percent accuracy claim and the AI that improves with use are the sort of headline I would ignore, because neither has a sample size. Four AA cells are quoted at about 12 months, with the usual caveat about use. A fingerprint capacity is not printed for this model, which separates it from the ULTRALOQ and GHome.\n\nRemote access, voice control and remote logs all need the Veise G1 Gateway sold separately, so a traveller is buying a second device. Install is quoted at 15 minutes with a screwdriver. Anyone who wants remote unlock without extra hardware should choose the ULTRALOQ or eufy, and a household that needs a printed print count should skip this one.",
+      "description": "Veise states a Swedish FPC sensor that reads in under 0.2 seconds and an operating range of -35 to 160 F, which is the widest figure in the guide and the best print beside a reader that sits outdoors. Fingerprints, entry records and credentials are held on the lock under AES128 encryption, which means no cloud holds your biometric data. Veise also lists a code, an app, a fob and a mechanical key behind the reader, plus a USB-C port for emergency power.\n\nThe 99.99 percent accuracy claim and the AI that improves with use are the sort of headline I would ignore, because neither has a sample size. Four AA cells are quoted at about 12 months, with the usual caveat about use. A fingerprint capacity is not printed for this model, which separates it from the ULTRALOQ and GHome.\n\nAnything remote, whether access, voice control or logs, waits on the Veise G1 Gateway sold separately, so a traveller is buying a second device. Install is quoted at 15 minutes with a screwdriver. Anyone who wants remote unlock without extra hardware should choose the ULTRALOQ or eufy, and a household that needs a printed print count should skip this one.",
       "bestFor": "A privacy-minded household that wants biometric data to stay on the lock and a wide printed temperature range.",
       "pros": [
         "Operating range of -35 to 160 F is the widest printed in this guide",
@@ -428,7 +428,7 @@
     },
     {
       "criterion": "Remote reach and hubs",
-      "explanation": "The fingerprint is local on every lock, but remote lock and unlock differ. The ULTRALOQ, eufy and Wyze reach the router directly, while the GHome and Veise need a gateway sold separately. Matter on the ULTRALOQ and eufy E31 still needs a controller, and over Thread a border router. Decide whether you will ever unlock from another city before paying for a second box. The Wyze doorbell link is a further convenience for owners of that doorbell, and it adds a second device to the chain."
+      "explanation": "The fingerprint is local on every lock, but remote lock and unlock differ. The ULTRALOQ, eufy and Wyze reach the router directly, while the GHome and Veise need a gateway sold separately. Matter on the ULTRALOQ and eufy E31 still wants a controller, plus a border router when it rides Thread. Decide whether you will ever unlock from another city before paying for a second box. The Wyze doorbell link is a further convenience for owners of that doorbell, and it adds a second device to the chain."
     }
   ],
   "howWeEvaluated": [
@@ -450,7 +450,7 @@
     },
     {
       "title": "How scores are built",
-      "description": "The Performance Score is the team's editorial judgement of capacity, fallback, exposure and power, weighed against the published figures. It reflects hands-on comparison, not a lab run, and no recognition rate here is ours. A lock that prints more evidence about its reader sits higher than one with a faster claimed read."
+      "description": "Scores here reward evidence about the reader over speed. Capacity, fallback, exposure and power are weighed from what each brand prints and what the team saw comparing them, with no recognition rate of our own. A lock that prints more about its sensor sits above one with a faster claimed read."
     }
   ],
   "howToChoose": [
@@ -495,7 +495,7 @@
     },
     {
       "subheading": "Match the lock to the complaint",
-      "intro": "Fingerprint owners complain about a handful of things, each with a cause in the figures.",
+      "intro": "Most fingerprint complaints turn out to be power, cold or a missing fallback, and each row below names the lock that deals with the cause.",
       "table": {
         "headers": [
           "What you notice",
@@ -644,7 +644,7 @@
     },
     {
       "spec": "Matter over Thread",
-      "meaning": "The ULTRALOQ names this and still needs a Thread border router in the home. It is a protocol, not a feature.",
+      "meaning": "The ULTRALOQ names this and still depends on a Thread border router at home. It is a protocol, not a feature.",
       "watchFor": "Matter claimed with no mention of the controller."
     },
     {
@@ -665,9 +665,9 @@
       "why": "The Wyze's tempered glass resists smudges, but grit on any reader scratches it, so use a dry cloth."
     },
     {
-      "task": "Test the key and the port",
+      "task": "Try the key and the port",
       "interval": "Every six months",
-      "why": "The GHome and Wyze both rely on a key or a USB-C bank as the fallback, and a cable that has gone missing is found on the bad day."
+      "why": "The GHome and Wyze both rely on a key or a USB-C bank as the fallback, so keep the cable where the key is kept."
     },
     {
       "task": "Recharge or replace the cells",
@@ -707,33 +707,33 @@
     },
     {
       "q": "How should I read the Matter claims?",
-      "a": "The ULTRALOQ and eufy E31 name Matter, which lets one lock appear in several ecosystems. It still needs a controller, and over Thread a border router in the building. The Matter hub guide on this site covers that. Without a hub, Matter adds nothing at the door."
+      "a": "The ULTRALOQ and eufy E31 name Matter, which lets one lock appear in several ecosystems. It still wants a controller, plus a border router somewhere in the building if it uses Thread. The hub guide for Matter devices walks through that. Without a hub, Matter adds nothing at the door."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Best Laptop Stands for Cooling",
+      "href": "/guide/best-laptop-stand-for-cooling"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control",
-      "href": "/guide/best-smart-home-hub-for-local-control"
+      "title": "Best Laptop Stands for Desk and Lap Use",
+      "href": "/guide/best-laptop-stand-for-desk-and-lap-use"
     },
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "Best Laptop Stands for Desk and Lap Use Under $20",
+      "href": "/guide/best-laptop-stand-for-desk-and-lap-use-under-20"
     },
     {
-      "title": "Best Video Doorbells With Local Storage",
-      "href": "/guide/best-video-doorbell-with-local-storage"
+      "title": "Best Laptop Stands for Desk and Lap Use Under $30",
+      "href": "/guide/best-laptop-stand-for-desk-and-lap-use-under-30"
     },
     {
-      "title": "Best Video Doorbells for Packages on the Porch",
-      "href": "/guide/best-video-doorbell-for-packages-on-the-porch"
+      "title": "Best Laptop Stands for Neck Pain",
+      "href": "/guide/best-laptop-stand-for-neck-pain"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Laptop Stands for Neck Pain Under $20",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-20"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41NcYkCuCFL._SL500_.jpg"

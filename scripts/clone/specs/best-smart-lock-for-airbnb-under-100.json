@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-for-airbnb-under-100",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock for airbnb under $100",
+  "guideTitle": "Best Smart Locks for Airbnb Under $100 (2026)",
+  "metaTitle": "Best Smart Locks for Airbnb Under $100",
+  "metaDescription": "Short-term rental locks under $100, split between built-in WiFi and a gateway sold separately, with the grade or battery figure each one leaves out named.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A larger cap lets a rental host stop making the hardest choice at the bottom of the range, between a lock with no remote reach and a lock with no code features. Here the choice is subtler and it is about radios. Two locks in this price band carry WiFi inside, and four are Bluetooth locks that need a small bridge before a host can send a code from another town.",
+    "The bridge is not a defect, but it is a cost. It is a second plug and sometimes a second account, and the lock's own listing rarely makes it the headline. Hosts who read only the first line of a title discover it on the first guest's arrival, when the phone shows a lock it cannot reach.",
+    "What this cap still withholds is evidence: a stated grade, a battery figure with its conditions, a temperature range. The six picks below are ordered on how they handle the radio question first, with the missing evidence named for each, so a host can see what the extra budget bought and what it did not."
+  ],
+  "expertTake": "Decide whether remote code creation matters on the day a guest arrives, then pick between built-in WiFi and a gateway with that in mind. Look for named code types and a capacity that suits the property, and note where the log lives. Treat a missing grade or battery figure as a gap you will cover with a spare set of cells and a visual check of the bolt. Ignore unlock counts, which are padding. Keep a printed list of live codes in the host's own records and not in the app.",
+  "products": [
+    {
+      "asin": "B0HG9XXSLN",
+      "badge": "Best overall for WiFi, named code types and a log",
+      "name": "Philips WiFi Keypad Deadbolt, 100 Passwords, Log",
+      "specs": [
+        "Built-in WiFi, no gateway",
+        "Permanent, one-time and timed passwords",
+        "Up to 100 passwords",
+        "Real-time notifications and event history",
+        "-31 to 150 F operating range"
+      ],
+      "specList": [
+        {
+          "label": "Radio",
+          "value": "Built-in WiFi, no gateway"
+        },
+        {
+          "label": "Passwords",
+          "value": "Up to 100, permanent, one-time and timed"
+        },
+        {
+          "label": "Alerts",
+          "value": "Real-time notifications and event history"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "10 to 180 seconds"
+        },
+        {
+          "label": "Battery",
+          "value": "8 AA, up to 6 months at 20 to 30 uses a day"
+        },
+        {
+          "label": "Operating range",
+          "value": "-31 to 150 F"
+        },
+        {
+          "label": "Backup",
+          "value": "2 keys included"
+        },
+        {
+          "label": "Warranty",
+          "value": "12 months"
+        }
+      ],
+      "description": "Philips is the one lock in this band that states a code type list, a log and a radio together: up to 100 passwords that can be permanent, one-time or timed, real-time lock and unlock notifications with an event history, and built-in WiFi with no gateway. That trio is the core of a host's workflow, and having it printed in one place is why the Philips leads. A host can assign passwords to tenants and cleaners and trace who entered.\n\nThe battery claim carries a use rate, which makes it the most honest figure in the guide: up to 6 months from eight AA cells at 20 to 30 uses a day. A rental door opened by guests and cleaners will land at the higher end of that range or above it, so expect fewer months. Auto-lock runs from 10 to 180 seconds, two keys come with it, and the lock beeps below 10 percent and alerts the app.\n\nWhat the cap withholds is a stated grade, since only a 2200 N force figure and IP54 are printed, and the 12 month warranty covers hardware and not the app. The eight cells are not included. A host who wants a printed grade should look at the dearer guide, and one who wants a larger code list should choose the BEBASIA. For a single listing with decent WiFi, nothing here beats it.",
+      "bestFor": "A single listing with decent WiFi that needs named code types, a log and a stated battery use rate.",
+      "pros": [
+        "Names permanent, one-time and timed passwords with up to 100 stored",
+        "Real-time notifications and an event history come with built-in WiFi",
+        "Battery claim carries a use rate of 20 to 30 uses a day, so it scales",
+        "Prints -31 to 150 F and ships with two keys for a flat-cell day"
+      ],
+      "cons": [
+        "No security grade is printed, only a force rating and IP54",
+        "Eight AA cells are not included, a heavy refill for a rental",
+        "Warranty is 12 months and covers hardware only, not how long the app lasts"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0HG9XXSLN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Bpb7VjlcL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FQC6VCDW",
+      "badge": "Best for scheduled eKeys and a stated 18 months",
+      "name": "ULTRALOQ Bolt SE WiFi Fingerprint Deadbolt, Matter",
+      "specs": [
+        "Built-in WiFi, no hub",
+        "Scheduled and temporary eKeys and passcodes",
+        "Up to 50 fingerprints, 50 codes",
+        "Activity history and real-time notifications",
+        "Up to 18 months on Thread"
+      ],
+      "specList": [
+        {
+          "label": "Radio",
+          "value": "Built-in 2.4 GHz WiFi, no hub"
+        },
+        {
+          "label": "Guest access",
+          "value": "Permanent, scheduled or temporary eKeys and passcodes"
+        },
+        {
+          "label": "Capacity",
+          "value": "Up to 50 fingerprints and 50 access codes"
+        },
+        {
+          "label": "Logs",
+          "value": "Activity history and real-time notifications"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 18 months on Thread"
+        },
+        {
+          "label": "Matter",
+          "value": "Over Thread, a border router is required"
+        },
+        {
+          "label": "Fallback",
+          "value": "2 mechanical keys"
+        },
+        {
+          "label": "Warranty",
+          "value": "Lifetime mechanical, 18 months electronic"
+        }
+      ],
+      "description": "ULTRALOQ states that you can share permanent, scheduled or temporary eKeys and passcodes with family, guests or service providers, and that activity history and real-time notifications are available, all without a hub. That is the host's feature set under one sentence, and it pairs with built-in 2.4 GHz WiFi. Fifty fingerprints and 50 access codes handle the host's own staff and a rolling list of guests.\n\nThe long battery figure is the draw: up to 18 months, which ULTRALOQ ties to Thread's low-power mesh, so a rental with a border router changes cells far less often than a WiFi lock with eight cells. Without a border router the lock falls back to its WiFi route and a shorter interval. Two backup keys cover the reader, and IP65 is printed beside cover for life on the mechanism and 18 months on the electronics.\n\nWhat the cap withholds is a grade number and a temperature range, since only an ANSI BHMA certified wording appears. The router must sit within 70 feet for the WiFi route. A host with no Thread hub pays for a feature they cannot use, and should choose the Philips instead. A host who wants a stated grade should look at the dearer guide.",
+      "bestFor": "A host with a Thread border router who wants scheduled eKeys, a log and the longest interval between cell changes.",
+      "pros": [
+        "Names permanent, scheduled and temporary eKeys and passcodes",
+        "Built-in WiFi needs no hub, with activity history in the app",
+        "States up to 18 months on Thread, the longest battery claim here",
+        "Two backup keys cover the reader and the keypad if the cells fail"
+      ],
+      "cons": [
+        "No grade number or temperature range is printed, only a BHMA wording",
+        "The 18 month figure needs a Thread border router in the building",
+        "WiFi route needs the router within 70 feet of the door to hold up"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0FQC6VCDW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41NcYkCuCFL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D9HGK3NB",
+      "badge": "Best for the largest stated fingerprint and code list",
+      "name": "Sifely Fingerprint Smart Deadbolt, 100+ Prints and Codes",
+      "specs": [
+        "Over 100 fingerprints and over 100 codes",
+        "Scheduled permissions for tenants and visitors",
+        "Access logs in the Sifely app",
+        "Remote needs the Sifely WiFi Gateway",
+        "4 AA, not included"
+      ],
+      "specList": [
+        {
+          "label": "Fingerprints",
+          "value": "Over 100"
+        },
+        {
+          "label": "Access codes",
+          "value": "Over 100"
+        },
+        {
+          "label": "Scheduling",
+          "value": "Scheduled permissions for family, visitors and tenants"
+        },
+        {
+          "label": "Logs",
+          "value": "Access logs in the Sifely app"
+        },
+        {
+          "label": "Remote access",
+          "value": "Sifely WiFi Gateway, sold separately"
+        },
+        {
+          "label": "Voice",
+          "value": "Alexa and Google through the gateway"
+        },
+        {
+          "label": "Modes",
+          "value": "Privacy Mode and Passage Mode"
+        },
+        {
+          "label": "Cells",
+          "value": "4 AA, not included"
+        }
+      ],
+      "description": "Sifely prints the biggest capacity in the lineup, over 100 fingerprints and over 100 access codes, and says outright that the lock is designed for single-family homes, multi-family residences, apartments and short-term rental properties. Scheduled permissions can be set for family, visitors and tenants, and access logs sit in the Sifely app. Privacy Mode restricts code access and Passage Mode lets the door stay open for a cleaning crew.\n\nRemote management requires the Sifely WiFi Gateway, sold separately, and the same gateway adds Alexa and Google voice, so this is a Bluetooth lock with a bridge for any host who does not live next door. Cells are not in the box and no life is named, so the first month is the experiment. The design supports left and right handed doors and installs with a screwdriver on compatible standard doors.\n\nWhat the cap withholds is a built-in radio, a printed grade and a battery figure. Hosts who run several units and need a large code list should weigh the gateway as a plug per property. WiFi inside belongs to the Philips and ULTRALOQ, and the free portal belongs to the Sifely keyless deadbolt with 150+ codes, ranked in the cheaper Airbnb guide.",
+      "bestFor": "A multi-unit host who needs a large code and fingerprint list and will buy a gateway for each property.",
+      "pros": [
+        "Over 100 fingerprints and over 100 codes, the largest stated list here",
+        "Scheduled permissions for tenants and visitors sit in the app",
+        "Access logs and Privacy and Passage Modes suit a rental routine",
+        "Designed for short-term rental and multi-family doors, as stated"
+      ],
+      "cons": [
+        "Remote management needs the Sifely WiFi Gateway, sold separately",
+        "Cells are not in the box and no battery life figure is named for it",
+        "No grade, temperature range or built-in WiFi radio is offered"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0D9HGK3NB?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41pWXF2M0WL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D56SNWHN",
+      "badge": "Best for a web portal and 250 codes on a handle set",
+      "name": "BEBASIA Smart Fingerprint Lock with Handle Set, 250+ Codes",
+      "specs": [
+        "50 fingerprints, 250+ codes, 1000+ IC cards",
+        "Web portal and app, eKey sharing",
+        "Gateway sold separately for remote",
+        "Door 1-3/8 to 2-3/16 inches",
+        "Handle set, 2 backup keys"
+      ],
+      "specList": [
+        {
+          "label": "Fingerprints",
+          "value": "50"
+        },
+        {
+          "label": "User codes",
+          "value": "250+"
+        },
+        {
+          "label": "IC cards",
+          "value": "1000+, 3 included"
+        },
+        {
+          "label": "Code types",
+          "value": "Permanent, timed, one-time, custom, recurring, erase"
+        },
+        {
+          "label": "Remote access",
+          "value": "BEBASIA gateway, sold separately"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 2-3/16 inches (35 to 55 mm)"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "5 to 900 seconds"
+        },
+        {
+          "label": "Weight",
+          "value": "3.76 pounds"
+        }
+      ],
+      "description": "BEBASIA names more code types than any other pick, permanent, timed, one-time, custom, recurring and erase passcodes, and pairs them with 50 fingerprints, 250 or more user codes and over 1000 IC cards, three of which are included. A web portal and an app let a host share eKeys, and it names Airbnb in the same breath as hotels and offices. A handle set means the outside trim comes with the lock.\n\nRemote unlock, Alexa and Google voice control and real-time access logs arrive only with the BEBASIA gateway sold separately. Auto-lock spans 5 to 900 seconds, and the lock adds privacy, silent and passage modes plus a wrong passcode limit. The fit is a door thickness of 1-3/8 to 2-3/16 inches, and the weight of 3.76 pounds reflects the set.\n\nWhat the cap withholds is any printed grade, battery life or temperature range, and a remote route without a second purchase. A lock this heavy also puts strain on a poorly aligned door. A host who wants WiFi built in should choose the Philips, and a host who wants a lighter lock should choose the Sifely. For a hotel-style property with cards and many codes, it is the most complete.",
+      "bestFor": "A hotel-style rental with many users and cards that wants a web portal and a handle set in one box.",
+      "pros": [
+        "Names six code types, from timed to recurring, for every guest pattern",
+        "Holds 250 or more codes and over 1000 IC cards with 3 included",
+        "Web portal and app let a host share eKeys from a laptop too",
+        "Prints a door thickness of 1-3/8 to 2-3/16 inches for each door"
+      ],
+      "cons": [
+        "Remote unlock, voice and logs need a gateway sold separately",
+        "Nothing is printed about a grade, a battery life or a temperature range",
+        "At 3.76 pounds the handle set loads a door that is out of true"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0D56SNWHN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41URdcQR5VL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CLCKJVYV",
+      "badge": "Best for remote one-time codes via a gateway",
+      "name": "MSR X6 Smart Door Lock with Handle, TT Lock, G2 Gateway",
+      "specs": [
+        "8-in-1 unlock, fingerprint in 0.3 seconds",
+        "TT Lock app, eKey sharing",
+        "G2 gateway sold separately",
+        "One-time, permanent and scheduled codes",
+        "Installs in 10 minutes, no drilling"
+      ],
+      "specList": [
+        {
+          "label": "Unlock methods",
+          "value": "Fingerprint, keypad code, IC card, eKey, auto unlock, keys, app, Alexa"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "0.3 seconds, opens within 1 second"
+        },
+        {
+          "label": "App",
+          "value": "TT Lock"
+        },
+        {
+          "label": "Remote access",
+          "value": "G2 WiFi gateway, sold separately"
+        },
+        {
+          "label": "Remote codes",
+          "value": "One-time, permanent or scheduled, with the gateway"
+        },
+        {
+          "label": "Logs",
+          "value": "Real-time access logs with the gateway"
+        },
+        {
+          "label": "Install",
+          "value": "About 10 minutes, no wiring or drilling"
+        },
+        {
+          "label": "Handle",
+          "value": "Reversible, fits left and right doors"
+        }
+      ],
+      "description": "MSR X6 sells itself on short-term rental use and the TT Lock app, which lets a host generate a passcode remotely and send eKeys to visitors. With the G2 WiFi gateway, sold separately, the app creates one-time, permanent or scheduled passcodes for guests and housekeepers and shows real-time access logs from anywhere. Without the gateway, the lock is a Bluetooth unit with a keypad and a fingerprint reader.\n\nThe reader is quoted at 0.3 seconds with a one second unlock, eight ways in include IC card, eKey, mechanical key and Alexa through the gateway, and the handle is reversible. The install is quoted at about 10 minutes with a screwdriver, no wiring and no drilling, and the lock replaces handles, levers, knobs and deadbolts.\n\nWhat the cap withholds is a printed capacity, grade, battery life or fit range, so the text gives you a feature list and little else to hold the maker to. The TT Lock platform is shared by many brands, which makes the app familiar and the support route uncertain. A host who wants numbers should choose the Philips or Sifely, and one who wants a printed thickness should choose the BEBASIA.",
+      "bestFor": "A host who already uses the TT Lock app and will add a gateway for remote one-time codes.",
+      "pros": [
+        "Generates one-time, permanent or scheduled passcodes remotely with the gateway",
+        "TT Lock app shares eKeys and shows real-time logs from anywhere",
+        "Quoted 10 minute install with no wiring or drilling at all",
+        "Reversible handle fits left and right handed doors alike"
+      ],
+      "cons": [
+        "Remote codes and logs need the G2 gateway, sold separately",
+        "No capacity, grade, battery life or fit range is printed here",
+        "Many brands share the TT Lock platform, so support is a question"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0CLCKJVYV?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41trp0dsKIL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07Y5V15SY",
+      "badge": "Best for a printed fit and Bluetooth-only honesty",
+      "name": "Sifely Fingerprint Smart Lock with Handle and Keypad",
+      "specs": [
+        "Permanent, timed, one-time and recurring codes",
+        "Standard model is Bluetooth, no WiFi",
+        "Door 1-3/8 to 2-1/4 in, backset 2-3/8 or 2-3/4",
+        "Micro-USB emergency power",
+        "IP65 zinc alloy lever"
+      ],
+      "specList": [
+        {
+          "label": "Code types",
+          "value": "Permanent, timed, one-time and recurring"
+        },
+        {
+          "label": "Radio",
+          "value": "Bluetooth, no built-in WiFi on the standard model"
+        },
+        {
+          "label": "Remote access",
+          "value": "Sifely WiFi Gateway, sold separately"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 2-1/4 inches"
+        },
+        {
+          "label": "Backset",
+          "value": "2-3/8 or 2-3/4 inches"
+        },
+        {
+          "label": "Emergency power",
+          "value": "Micro-USB port"
+        },
+        {
+          "label": "Cells",
+          "value": "4 AA, not included"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        }
+      ],
+      "description": "Sifely says plainly that its standard model uses local Bluetooth with no built-in WiFi, and that remote internet control requires a compatible Sifely WiFi Gateway, sold separately. It then prints the fit in full: a door thickness of 1-3/8 to 2-1/4 inches, a 2-1/8 inch bore and a backset of 2-3/8 or 2-3/4 inches. That combination of honest radio and full fit data is rare at this cap, and it is the reason for the slot.\n\nPermanent, timed, one-time and recurring codes are named, and a host can share time-limited codes with visitors, cleaners or rental guests without making spare keys. Automatic relocking, Passage Mode and Privacy Mode suit a rental routine, and a physical backup key and a micro-USB emergency port cover a dead set of four AA cells that are not included. IP65 protection is printed for the zinc alloy lever.\n\nWhat the cap withholds is a built-in radio, a battery life and a printed grade. This is a lever and not a deadbolt, so the bolt throw is a different thing from the Philips or ULTRALOQ. A host who wants a deadbolt should choose the Philips or ULTRALOQ. A host who wants WiFi should avoid the standard model.",
+      "bestFor": "A host who wants a lever lock with a printed thickness and backset and accepts a gateway for remote use.",
+      "pros": [
+        "Prints thickness, bore and backset, so each door can be checked first",
+        "Names permanent, timed, one-time and recurring codes for guests",
+        "States that the standard model is Bluetooth and needs a gateway",
+        "Micro-USB emergency power and a backup key cover a flat set"
+      ],
+      "cons": [
+        "Remote internet control needs the Sifely WiFi Gateway, sold apart",
+        "It is a lever lock and not a deadbolt with a real bolt throw",
+        "No battery life, no grade and no temperature range appear in its figures"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B07Y5V15SY?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41a+Ug4Q-9L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "WiFi inside or a gateway",
+      "explanation": "Under this cap 2 of the 6 picks, the Philips and ULTRALOQ, carry WiFi inside, and 4, the Sifely deadbolt, BEBASIA, MSR X6 and Sifely lever, are Bluetooth locks that need a gateway sold separately for any remote use. The bridge takes a socket and a login of its own. For a host who sends codes from another town, that cost belongs in the comparison before the headline price. The 2 WiFi locks cost cells and the 4 gateway locks cost plugs, and a host with 3 doors should count both before picking."
+    },
+    {
+      "criterion": "Named code types and capacity",
+      "explanation": "BEBASIA names six types and holds 250 or more codes, the Sifely deadbolt holds over 100 codes and over 100 fingerprints, the Philips names three types with 100 passwords and the ULTRALOQ names scheduled and temporary eKeys with 50 codes. A single listing rarely needs more than a dozen live codes, so the type list matters more than the count. Expiry is the feature to test on day one. Whatever you choose, send yourself a test code with a start and an end time and watch it stop on schedule before a guest depends on it."
+    },
+    {
+      "criterion": "Where the log lives",
+      "explanation": "The Philips and ULTRALOQ keep event history in the app account, the Sifely locks keep access logs in the Sifely app and the MSR X6 and BEBASIA show real-time logs once the gateway is paired. None states on-lock storage. A log that lives in an account is lost when the account lapses, so export it from time to time where the app allows. A host who must export history for a platform dispute should ask each maker whether the log can leave the app."
+    },
+    {
+      "criterion": "Battery honesty for a rental door",
+      "explanation": "The Philips ties 6 months to 20 to 30 uses a day, the ULTRALOQ quotes up to 18 months on Thread, and the Sifely, BEBASIA and MSR X6 print nothing. A rental door sees many openings, so every claim runs short. Keep a spare set and a USB cable at the property, and treat a missing figure as a reason for more care. The ULTRALOQ's 18 months and the Philips's use rate are the only two claims here that can be scaled to a real turnover pattern."
+    },
+    {
+      "criterion": "Printed fit and door load",
+      "explanation": "The Sifely lever prints thickness, bore and backset, BEBASIA prints thickness of 1-3/8 to 2-3/16 inches, and the others print less. A heavy handle set such as the BEBASIA at 3.76 pounds loads a door that is out of true. Measure the door before ordering, and check the lock's weight against the door's hinges. A lock that ships with a keeper plate and screws for a thick door saves a trip, so check what is in the box."
+    },
+    {
+      "criterion": "What the cap still withholds",
+      "explanation": "No pick here prints a numbered grade, and only the Philips prints a temperature range. The extra budget over the cheaper guide bought WiFi inside, a log and named code types. It did not buy evidence about the bolt, so judge the metal and the fixings yourself. Of the 6 picks, 0 print a numbered grade and 1 prints a temperature range, so the extra budget over the cheaper guide bought features and not evidence."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The radio question",
+      "description": "We began with whether remote use is built in or needs a gateway. The Philips and ULTRALOQ carry WiFi, and the other four need a gateway sold separately. A lock that stated its gateway plainly, like the Sifely lever, earned credit over one that buried it. The answer sorted the field into two groups before any other score was applied."
+    },
+    {
+      "title": "Code features for a host",
+      "description": "Code types, expiry and capacity were compared. BEBASIA names six types, the Sifely lever four, the Philips three and the ULTRALOQ names scheduled and temporary eKeys. The weighting favours expiry over a large count. Expiry was tested in the description of each lock and not assumed from a list."
+    },
+    {
+      "title": "Log and account",
+      "description": "We checked where each log lives and what survives an account lapse. All six keep logs in an app or portal, and none states on-lock storage. That is a shared limit at this cap and the guide says so."
+    },
+    {
+      "title": "Cells and fit",
+      "description": "Battery claims were checked for a use rate and fit figures for completeness. The Philips ties its months to a use rate, the ULTRALOQ to Thread, and the Sifely lever prints the fullest fit. A lock with neither was marked a gap."
+    },
+    {
+      "title": "How the scores settle",
+      "description": "The radio, the code features and what each pick withholds set the order. Scores come from the figures printed and from our comparison of the locks, with no bench behind them and no battery or log figure of ours. Being honest about the gateway lifts a pick."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how you send a code",
+      "intro": "How a code reaches a guest decides the radio, and the radio decides the lock. A host who can answer that sentence in one line will pick quickly.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Codes sent from another town",
+            "Built-in WiFi, named types",
+            "Philips WiFi keypad deadbolt"
+          ],
+          [
+            "A Thread border router in place",
+            "Scheduled eKeys and 18 months",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "Many units, a large code list",
+            "Over 100 prints and codes",
+            "Sifely fingerprint deadbolt"
+          ],
+          [
+            "Hotel-style, cards and many codes",
+            "250 codes and 1000 cards",
+            "BEBASIA handle set"
+          ],
+          [
+            "Already on the TT Lock app",
+            "Remote one-time codes",
+            "MSR X6"
+          ]
+        ]
+      },
+      "note": "A gateway is a decision about plugs, not a defect, so count it in the price."
+    },
+    {
+      "subheading": "Match the lock to the complaint",
+      "intro": "Rental hosts in this band complain about gateways, cells and missing code types, and every row names the lock that avoids the complaint.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "App shows a lock it cannot reach",
+            "Bluetooth with no gateway",
+            "Philips, built-in WiFi"
+          ],
+          [
+            "Cells flat between guests",
+            "A busy door on 8 AA",
+            "ULTRALOQ, 18 months on Thread"
+          ],
+          [
+            "Door sags under the lock",
+            "A heavy handle set",
+            "Sifely lever, lighter and printed fit"
+          ],
+          [
+            "A code type is missing",
+            "No named types",
+            "BEBASIA, six types named"
+          ],
+          [
+            "Support is hard to reach",
+            "A shared platform",
+            "Philips, US phone support stated"
+          ]
+        ]
+      },
+      "note": "Most complaints trace to the missing gateway or the missing fit figure."
+    },
+    {
+      "subheading": "WiFi built in versus a gateway",
+      "intro": "Two of these locks carry WiFi inside and four lean on a bridge, and the cards compare how each design copes with a guest arriving.",
+      "cards": [
+        {
+          "label": "Philips, WiFi inside",
+          "text": "The Philips reaches your router directly and states named code types, a log and a use-rate battery claim."
+        },
+        {
+          "label": "ULTRALOQ, WiFi and Thread",
+          "text": "The ULTRALOQ carries WiFi and Matter over Thread and quotes 18 months, but needs a border router for the long interval."
+        },
+        {
+          "label": "Sifely locks, Bluetooth",
+          "text": "The Sifely deadbolt and lever are Bluetooth locks and need a gateway sold separately for any remote use."
+        },
+        {
+          "label": "BEBASIA and MSR X6, Bluetooth",
+          "text": "The BEBASIA and MSR X6 both need a gateway sold separately for remote unlock, logs and voice."
+        }
+      ]
+    },
+    {
+      "subheading": "What each pick still withholds",
+      "intro": "Every pick at this cap leaves something unsaid, and the table names it. The pattern across the six is that the cap bought features and not evidence.",
+      "table": {
+        "headers": [
+          "The missing figure",
+          "What to look for",
+          "The pick that withholds it"
+        ],
+        "rows": [
+          [
+            "A numbered grade",
+            "Only wording is printed",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "A battery life",
+            "No figure at all",
+            "BEBASIA handle set"
+          ],
+          [
+            "A temperature range",
+            "No range printed",
+            "Sifely fingerprint deadbolt"
+          ],
+          [
+            "A fit range",
+            "Nothing on thickness",
+            "MSR X6"
+          ],
+          [
+            "Built-in WiFi",
+            "A gateway is needed",
+            "Sifely lever lock"
+          ]
+        ]
+      },
+      "note": "A missing figure is a reason to verify, not a reason to reject."
+    },
+    {
+      "subheading": "What you give up under the cap",
+      "intro": "A larger cap still forces a choice at every pick, and the cards name the one it forces.",
+      "cards": [
+        {
+          "label": "Philips",
+          "text": "The Philips drops a printed grade and a light cell load, in exchange for WiFi, named types and a use rate."
+        },
+        {
+          "label": "ULTRALOQ",
+          "text": "The ULTRALOQ gives up a grade number and a range, in exchange for 18 months on Thread and scheduled eKeys."
+        },
+        {
+          "label": "BEBASIA and Sifely",
+          "text": "The BEBASIA and Sifely give up WiFi and printed battery lives, in exchange for large code lists and a web portal."
+        },
+        {
+          "label": "MSR X6",
+          "text": "The MSR X6 gives up every printed capacity and fit figure, in exchange for TT Lock remote one-time codes."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Up to 100 passwords: permanent, one-time, timed",
+      "meaning": "The Philips names its code types and capacity together. Each type maps to a guest pattern. At 20 to 30 openings a day, a six-guest weekend with cleaners can sit inside that rate, which is why the figure is worth scaling.",
+      "watchFor": "A capacity with no named types."
+    },
+    {
+      "spec": "Scheduled or temporary eKeys",
+      "meaning": "The ULTRALOQ names these for guests and service providers. They expire by date. A scheduled eKey is created in the app and deleted by the lock when the window closes, if the lock reached the router at the time.",
+      "watchFor": "eKeys that need the app online to be created."
+    },
+    {
+      "spec": "Remote requires the gateway, sold separately",
+      "meaning": "The Sifely, BEBASIA and MSR X6 print this. Without the gateway the lock answers only a nearby phone. The same sentence appears on three of the six, and none of them hides it, which is fair.",
+      "watchFor": "Remote claims in a headline and the gateway in a note."
+    },
+    {
+      "spec": "Over 100 fingerprints and over 100 codes",
+      "meaning": "The Sifely deadbolt prints a capacity beyond what any single listing needs. It suits multi-unit hosts. A single listing rarely fills a tenth of it.",
+      "watchFor": "A large capacity used to disguise a missing grade."
+    },
+    {
+      "spec": "1000+ IC cards",
+      "meaning": "BEBASIA prints a card capacity for hotel-style use. Three cards ship in the box. Cards are for a front desk or a cleaning team and not for guests.",
+      "watchFor": "A card list with no word on how lost cards are revoked."
+    },
+    {
+      "spec": "Standard model uses local Bluetooth",
+      "meaning": "The Sifely lever states plainly that it has no built-in WiFi. It is a Bluetooth lock with a gateway option. The Sifely deadbolt in this guide is the same maker, with a different radio story.",
+      "watchFor": "A model number that changes the radio."
+    },
+    {
+      "spec": "Up to 18 months on Thread",
+      "meaning": "The ULTRALOQ ties this to Thread's low-power mesh. It needs a border router. The WiFi route works with fewer months.",
+      "watchFor": "A life figure with no named radio."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test a guest code end to end",
+      "interval": "Each quarter",
+      "why": "The Philips and ULTRALOQ name expiring code types, and only a code sent from the app to the keypad shows that expiry truly works. A calendar reminder keeps it from slipping. Pair it with a quarterly check of the key."
+    },
+    {
+      "task": "Replace the cells between stays",
+      "interval": "Every few months",
+      "why": "The Philips quotes 6 months at 20 to 30 uses a day and rentals run hotter, so change cells on a calendar. Use alkaline cells only, as makers advise."
+    },
+    {
+      "task": "Check the gateway is powered",
+      "interval": "Monthly",
+      "why": "A switched-off gateway silences remote use on the Sifely, BEBASIA and MSR X6, leaving the keypad as the sole route. A spare plug in the same room protects against a loose one."
+    },
+    {
+      "task": "Tighten the handle fixings",
+      "interval": "Twice a year",
+      "why": "The BEBASIA handle set at 3.76 pounds works loose with use, and a handle that wobbles strains the mortise. A drop of thread-locking compound is overkill, so a quarter turn of a screwdriver is enough. A dab of paint pen on the screws shows if they move."
+    },
+    {
+      "task": "Purge expired codes",
+      "interval": "Monthly",
+      "why": "The Sifely and BEBASIA hold hundreds of entries, and a list full of dead ones hides the live ones when a guest calls. Remove codes of staff who have left."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is built-in WiFi worth it for a rental?",
+      "a": "Yes if you send codes from away. The Philips and ULTRALOQ carry it. The other four need a gateway sold separately, which is a second plug and account. The gateway is the real price of a cheaper lock."
+    },
+    {
+      "q": "Do I need Thread for the ULTRALOQ?",
+      "a": "Only for the 18 month figure and Matter. Without a border router the lock runs as a WiFi lock and the interval shortens. Check your house first. A border router is a small extra if a compatible hub is already in the house."
+    },
+    {
+      "q": "Which pick holds the most codes?",
+      "a": "BEBASIA holds 250 or more and over 1000 IC cards, and the Sifely deadbolt over 100 prints and codes. A single listing rarely needs more than a dozen. Capacity matters less than expiry."
+    },
+    {
+      "q": "How reliable is the TT Lock platform?",
+      "a": "It is shared by many brands, so the app is familiar and support varies by maker. The MSR X6 needs its G2 gateway for remote codes. Check which brand your gateway belongs to before buying a second lock."
+    },
+    {
+      "q": "What if my guest has no signal?",
+      "a": "A keypad needs none. Send the code earlier, and keep a key or a USB-C bank with the cleaner. The Sifely lever has a micro-USB port. Keep a USB cable with the cleaner."
+    },
+    {
+      "q": "Do these locks state a grade?",
+      "a": "None prints a numbered grade. The ULTRALOQ prints an ANSI BHMA wording. Judge the metal and the fixings. A missing grade is an unknown, not a failing mark."
+    },
+    {
+      "q": "Which pick sits closest to the cap?",
+      "a": "The BEBASIA bundles a handle set, cards and a portal, which puts it nearest the line, with the Sifely lever furthest below it. The Sifely lever is the cushion at the other end."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "2.5GbE vs 10GbE for Home Networks: WAN, LAN, NAS, Switch, and Cable Bottlenecks",
+      "href": "/guide/2-5gbe-vs-10gbe-home-network"
+    },
+    {
+      "title": "6 GHz Wi-Fi Explained: Wi-Fi 6E/7 Coverage, Channel Width, PSC, Interference, and When It Helps",
+      "href": "/guide/6-ghz-wi-fi-explained"
+    },
+    {
+      "title": "8-Bit vs 10-Bit Colour and FRC Dithering Explained",
+      "href": "/guide/8-bit-vs-10-bit-color-frc-dithering"
+    },
+    {
+      "title": "Air Fryer Capacity Explained: Quarts, Liters, Basket Area, and Usable Food Capacity",
+      "href": "/guide/air-fryer-capacity-quarts-liters-basket-area"
+    },
+    {
+      "title": "Air Fryer Wattage Explained: Heating Speed, Temperature Recovery, Circuit Load, and Efficiency",
+      "href": "/guide/air-fryer-wattage-heating-speed-circuit-load"
+    },
+    {
+      "title": "Air Purifier CADR Explained: Room Size, ACH, Smoke CADR and How to Size a Purifier",
+      "href": "/guide/air-purifier-cadr-room-size-ach"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41Bpb7VjlcL._SL500_.jpg"
+}

@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-under-100",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock under $100",
+  "guideTitle": "Best Smart Locks Under $100 (2026)",
+  "metaTitle": "Best Smart Locks Under $100",
+  "metaDescription": "Under $100 is where WiFi and a keypad arrive in smart locks, and where batteries become the running cost. Six picks sorted by cells, radio and what they print.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Moving up a price band in smart locks buys two concrete things. A WiFi radio arrives inside the lock, so the phone can reach it from anywhere with no bridge, and a keypad becomes standard, so a flat phone is no longer a lockout. Both are real improvements, and both have a running cost that does not appear on the price tag.",
+    "That cost is cells. A WiFi radio that listens for the router draws far more than a Bluetooth radio, and the locks that include one tend to ask for eight AA cells where a plain keypad lock asks for four. Across a year the refill can cost more than the difference between two locks, which is why battery claims deserve more scrutiny here than anywhere else in the range.",
+    "The honest comparison at this tier is therefore a triangle: the radio, the cell count and the figures the maker is willing to print. Six locks follow, each placed on that triangle, with a note on who it fails. Where a battery figure carries no use rate, it is treated as a best case."
+  ],
+  "expertTake": "Work out how often the door opens in a day, then compare each lock's cell count and stated months against that rate. Decide whether you need remote access at all, because WiFi is the single biggest drain on cells. Prefer a lock that prints a grade or a range over one that prints only a speed. Ignore fingerprint percentages, which carry no sample size, and judge the radio and the refill.",
+  "products": [
+    {
+      "asin": "B0FD3WMV2T",
+      "badge": "Best overall for a stated grade and a power-bank rescue",
+      "name": "Wyze Lock Bolt v2 WiFi Fingerprint Deadbolt, Grade 2",
+      "specs": [
+        "BHMA Grade 2, as Wyze states it",
+        "8 AA, up to 8 months",
+        "Built-in WiFi, fingerprint, keypad",
+        "USB-C emergency power",
+        "IP53 water resistance"
+      ],
+      "specList": [
+        {
+          "label": "Security grade",
+          "value": "BHMA Grade 2, stated by Wyze"
+        },
+        {
+          "label": "Radio",
+          "value": "Built-in WiFi, no hub"
+        },
+        {
+          "label": "Battery",
+          "value": "8 AA, up to 8 months"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "0.5 seconds, tempered glass scanner"
+        },
+        {
+          "label": "Emergency power",
+          "value": "USB-C, any power bank"
+        },
+        {
+          "label": "Fallback",
+          "value": "Keypad and physical keys"
+        },
+        {
+          "label": "Water resistance",
+          "value": "IP53"
+        },
+        {
+          "label": "Weight",
+          "value": "2.15 pounds"
+        }
+      ],
+      "description": "Wyze puts WiFi, a fingerprint reader and a keypad into one lock under the cap, and it alone here states a grade above the entry level. BHMA Grade 2 is a claim about the bolt and strike, which is the part that matters when somebody leans on the door. That is the reason it leads a price band where most rivals print nothing about the mechanism.\n\nThe cost shows up as eight AA cells, quoted at up to 8 months, so a year of ownership means two full refills, and Wyze names no use rate. A USB-C port takes any power bank when the cells are spent, which converts a flat lock from a lockout into a two-minute job. A Wyze Video Doorbell can unlock it from its live feed, a nice pairing for a household already in the Wyze system.\n\nThe scanner sits behind tempered glass and reads in 0.5 seconds, slower than rivals that boast fractions of that, though the difference is invisible at a door. IP53 covers spray and is no driven rain rating, and no temperature range is printed. Anyone who wants Matter or Apple Home should look at the ULTRALOQ, and a household that opens the door fifty times a day will see the 8 months shrink.",
+      "bestFor": "A WiFi and fingerprint household that wants a stated Grade 2 and does not mind two cell changes a year.",
+      "pros": [
+        "States BHMA Grade 2, the only grade above entry level at this cap",
+        "USB-C port turns a flat set of cells into a two-minute fix",
+        "Fingerprint, keypad and physical keys all sit behind the WiFi link",
+        "Pairs with a Wyze Video Doorbell to unlock from the live feed"
+      ],
+      "cons": [
+        "Eight AA cells mean two refills a year and no stated use rate",
+        "IP53 is spray resistance and no temperature range is printed",
+        "No Matter or Apple Home support is named for this lock at all"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0FD3WMV2T?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41HLSGMV-1L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FQC6VCDW",
+      "badge": "Best for the longest stated battery interval",
+      "name": "ULTRALOQ Bolt SE WiFi Fingerprint Deadbolt, Matter",
+      "specs": [
+        "Up to 18 months on Thread",
+        "Built-in WiFi as well",
+        "Up to 50 fingerprints, 50 codes",
+        "Matter over Thread, border router needed",
+        "2 mechanical keys"
+      ],
+      "specList": [
+        {
+          "label": "Battery life",
+          "value": "Up to 18 months on Thread"
+        },
+        {
+          "label": "Radios",
+          "value": "Built-in 2.4 GHz WiFi and Matter over Thread"
+        },
+        {
+          "label": "Border router",
+          "value": "A Thread Border Router is required for Matter"
+        },
+        {
+          "label": "Fingerprints",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Access codes",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Fallback",
+          "value": "2 mechanical keys"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        },
+        {
+          "label": "Warranty",
+          "value": "Lifetime mechanical, 18 months electronic"
+        }
+      ],
+      "description": "ULTRALOQ answers the battery question better than any rival here, since it quotes up to 18 months and ties that figure to Thread's low-power mesh. A lock that asks for a refill every year and a half is a different ownership experience from one that asks twice a year. The catch is in the same sentence: the long life needs a Thread Border Router in the house, and without one the lock falls back to its built-in WiFi and a shorter interval.\n\nBoth radios are on board, so the lock works as a plain WiFi lock where no border router exists, and adds Matter with Apple Home, Alexa and Google where one does. Fifty fingerprints and 50 access codes handle a large household, and two spare keys sit behind the reader. ULTRALOQ prints IP65 and gives a lifetime term on the mechanism with 18 months electronic.\n\nNo grade number and no temperature range are printed, and the router must sit within 70 feet for the WiFi route. A house with no Thread hub pays for a feature it cannot use. A stated grade at this cap is the Wyze's, and the TEEHO is cheaper for a buyer who only needs a keypad.",
+      "bestFor": "A home with Thread already set up that wants the longest stated cell interval and a large fingerprint list.",
+      "pros": [
+        "States up to 18 months of battery life, the longest interval here",
+        "Carries both WiFi and Matter over Thread, so it works either way",
+        "Holds 50 fingerprints and 50 codes with two keys behind them",
+        "The mechanism is covered for life and the electronics for 18 months"
+      ],
+      "cons": [
+        "The 18 month figure depends on a Thread border router being present",
+        "A grade number and a temperature range are both absent from the figures",
+        "The router must sit within 70 feet for the WiFi route to hold"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0FQC6VCDW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41NcYkCuCFL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HG9XXSLN",
+      "badge": "Best for a stated use rate and cold range",
+      "name": "Philips WiFi Keypad Deadbolt, 100 Passwords, -31 F",
+      "specs": [
+        "8 AA, up to 6 months at 20 to 30 uses a day",
+        "-31 to 150 F operating range",
+        "Physical buttons, 2 keys",
+        "Up to 100 passwords",
+        "IP54, 12 month warranty"
+      ],
+      "specList": [
+        {
+          "label": "Battery",
+          "value": "8 AA, not included"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 6 months at 20 to 30 uses a day"
+        },
+        {
+          "label": "Operating range",
+          "value": "-31 to 150 F"
+        },
+        {
+          "label": "Passwords",
+          "value": "Up to 100"
+        },
+        {
+          "label": "Low battery",
+          "value": "Beep below 10 percent plus app alert"
+        },
+        {
+          "label": "Backup",
+          "value": "2 keys included"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP54"
+        },
+        {
+          "label": "Warranty",
+          "value": "12 months"
+        }
+      ],
+      "description": "Philips is the one pick that attaches a use rate to its battery claim, up to 6 months from eight AA cells at 20 to 30 uses a day, and that condition lets you scale the figure to your own door. A household opening it ten times a day will beat the claim, and one opening it sixty will miss it. It also prints an operating range of -31 to 150 F, which is the second-lowest cold floor in this band, behind only the Veise's.\n\nPhysical buttons replace a touchscreen, so a glove is no obstacle, and two keys are included. Up to 100 passwords come in permanent, one-time and timed forms, and WiFi gives remote control and a history in the Philips app. The lock beeps below 10 percent and alerts the app, a warning window that the cheaper keypad locks do not state.\n\nThe cells are not included, eight of them, and no grade is printed, only a 2200 N pressure resistance and IP54. The warranty is 12 months, which is hardware only. The Wyze carries the stated grade, and anyone who dislikes an eight-cell refill is better off with the TEEHO or the Veise VE017.",
+      "bestFor": "A cold-climate door with heavy daily use where a stated use rate and a wide range matter most.",
+      "pros": [
+        "Battery claim carries a use rate of 20 to 30 uses a day, so it scales",
+        "Prints -31 to 150 F, a cold floor that few rivals in this band print",
+        "Physical buttons work with gloves and wet hands at the door",
+        "Warns below 10 percent by a beep at the door and by an app alert"
+      ],
+      "cons": [
+        "Eight cells are sold separately, which makes every refill a bigger job",
+        "No security grade is printed, only a force rating and IP54",
+        "Warranty is 12 months and covers hardware only, not how long the app lasts"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0HG9XXSLN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Bpb7VjlcL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09P56Z4JC",
+      "badge": "Best for a keypad lock with the lowest cell cost",
+      "name": "TEEHO TE001 Keypad Deadbolt, ANSI Grade 3, 365 Days",
+      "specs": [
+        "4 AA, up to 365 days",
+        "ANSI Grade 3, as TEEHO states it",
+        "20 user codes plus a one-time code",
+        "2 backup keys",
+        "54 mm door holes only"
+      ],
+      "specList": [
+        {
+          "label": "Battery life",
+          "value": "Up to 365 days on 4 AA"
+        },
+        {
+          "label": "Low battery",
+          "value": "Red light below 15 percent"
+        },
+        {
+          "label": "Security grade",
+          "value": "ANSI Grade 3, stated by TEEHO"
+        },
+        {
+          "label": "Codes",
+          "value": "20 user codes plus one-time code"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "10 to 99 seconds, off by default"
+        },
+        {
+          "label": "Backup",
+          "value": "2 backup keys"
+        },
+        {
+          "label": "Door hole",
+          "value": "2-1/8 inches (54 mm) only"
+        },
+        {
+          "label": "Warranty",
+          "value": "2 years"
+        }
+      ],
+      "description": "TEEHO is the control case for this whole band: no WiFi, no app, no reader, and the cheapest cells of the six. TEEHO says four AA cells last up to 365 days, so a year of ownership costs one refill, and a red light warns below 15 percent. If remote unlock is not on your list, this is where the sensible money goes.\n\nGrade 3 and a 2 year warranty are the facts that bear on the bolt here, and 20 codes with a self-deleting one-time code cover visitors. Two backup keys cover a flat set. Auto-lock runs from 10 to 99 seconds but ships switched off, which catches people out, and holding any key for 2 seconds locks the bolt.\n\nThe door hole must be 2-1/8 inches (54 mm), and TEEHO says plainly that a 38 mm hole will not do. The 365 day claim has no stated use rate, so it is a best case. Anyone who wants remote codes or a log should choose a WiFi pick above, and a household with a smaller bore cannot use this lock at all.",
+      "bestFor": "A front door where remote access is not needed and the lowest cell cost and a stated grade are the goals.",
+      "pros": [
+        "Four AA cells with a stated year keep the running cost lowest here",
+        "States ANSI Grade 3 and a 2 year warranty, rare at this band",
+        "Red light below 15 percent gives weeks of warning before cells fail",
+        "One-time code deletes itself after use, handy for a single visit"
+      ],
+      "cons": [
+        "No WiFi, app or fingerprint reader, so there is no remote reach",
+        "Fits only 2-1/8 inch (54 mm) holes, never a smaller 38 mm one",
+        "Auto-lock is off by default and the 365 days has no use rate"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B09P56Z4JC?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41YEcbSEVhL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DCJYTLFX",
+      "badge": "Best for Bluetooth with a year of cells",
+      "name": "Veise VE017 Fingerprint Smart Lock, Bluetooth, 4 AA",
+      "specs": [
+        "4 AA, about 12 months",
+        "Bluetooth, G1 Gateway for remote",
+        "Operating range -35 to 160 F",
+        "USB-C emergency power",
+        "Data stored on the lock, AES128"
+      ],
+      "specList": [
+        {
+          "label": "Battery",
+          "value": "4 AA, about 12 months"
+        },
+        {
+          "label": "Radio",
+          "value": "Bluetooth to the app"
+        },
+        {
+          "label": "Remote access",
+          "value": "Veise G1 Gateway, sold separately"
+        },
+        {
+          "label": "Operating range",
+          "value": "-35 to 160 F"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "Under 0.2 seconds, Swedish FPC sensor"
+        },
+        {
+          "label": "Emergency power",
+          "value": "USB-C port"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year, plus 1 on registration"
+        }
+      ],
+      "description": "The Veise VE017 gets its battery number the honest way, by being a Bluetooth lock: four AA cells for about 12 months, with the same caveat about frequency of use that every maker adds. Bluetooth is easy on cells, which is why this lock lasts longer than the WiFi picks around it. The price is that remote access, voice and logs away from home need the Veise G1 Gateway, sold separately.\n\nVeise prints an operating range of -35 to 160 F, the widest in the band, and IP55 weather protection. A fingerprint reader works in under 0.2 seconds, entry records and credentials sit on the lock under AES128 encryption, and emergency power arrives through a USB-C socket. A mechanical key and a code sit behind the reader.\n\nRemote use means buying the G1 Gateway as well, which belongs in the price you compare. No grade number is printed, only a BHMA and ANSI wording, and no fingerprint capacity is stated. Veise backs the hardware for a year, extended to a second on registration. WiFi inside is the Wyze's and ULTRALOQ's offer.",
+      "bestFor": "A buyer who rarely needs remote use and wants a year of cells, a wide range and local data storage.",
+      "pros": [
+        "About 12 months from 4 AA cells, the longest quoted for a non-Thread lock",
+        "Prints -35 to 160 F, the widest temperature range in this band",
+        "Entry records and fingerprints stay on the lock, AES128 encrypted",
+        "USB-C port covers a flat set of cells without opening the lock"
+      ],
+      "cons": [
+        "Remote access and voice both need the separate G1 Gateway to work",
+        "No grade number and no fingerprint capacity are printed for it",
+        "Battery figure carries no use rate, so it is a best case"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0DCJYTLFX?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41CE9enVz8L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FNCR9HGB",
+      "badge": "Best for WiFi with Grade 3 and local storage",
+      "name": "Veise VE027 WiFi Fingerprint Deadbolt, 8 AA, Alexa",
+      "specs": [
+        "Built-in 2.4 GHz WiFi, no gateway",
+        "BHMA and ANSI Grade 3",
+        "AES encrypted local storage",
+        "8 AA, not included",
+        "Alexa and Google named"
+      ],
+      "specList": [
+        {
+          "label": "Radio",
+          "value": "Built-in 2.4 GHz WiFi, no gateway"
+        },
+        {
+          "label": "Security grade",
+          "value": "BHMA and ANSI Grade 3, stated by Veise"
+        },
+        {
+          "label": "Cells",
+          "value": "8 AA, not included"
+        },
+        {
+          "label": "Fingerprints",
+          "value": "20+"
+        },
+        {
+          "label": "Data",
+          "value": "Stored on the lock chip, AES encrypted"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        },
+        {
+          "label": "Voice",
+          "value": "Alexa and Google Assistant"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 1-3/4 inches"
+        }
+      ],
+      "description": "The Veise VE027 is the cheap way to a WiFi lock with a stated grade: built-in 2.4 GHz WiFi with no gateway, BHMA and ANSI Grade 3 printed beside IP65, and credentials stored on the lock with AES encryption. It sits one rung under the Wyze on grade and one rung over the keypad locks on features. Alexa and Google voice control are named.\n\nThe battery side is where the bargain thins. Eight AA cells are not included, no month figure is printed, and Veise's claim of 98 percent longer life than a four-cell WiFi lock has no baseline, so I would ignore it and plan on frequent changes. A Type-C port gives backup power, and the lock fits doors from 1-3/8 to 1-3/4 inches thick.\n\nTwenty or more fingerprints cover a small household and not a large one. A stated battery life is the Philips's or ULTRALOQ's, and anyone who rarely uses remote access gets cheaper cells from the TEEHO or Veise VE017.",
+      "bestFor": "A WiFi buyer who wants Grade 3 and on-lock data storage without paying for a stated battery life.",
+      "pros": [
+        "WiFi with no gateway and a printed Grade 3 at this price band",
+        "Credentials and logs stay on the lock chip with AES encryption",
+        "Names Alexa and Google, with a Type-C port for backup power",
+        "Fits doors 1-3/8 to 1-3/4 inches thick with no drilling needed"
+      ],
+      "cons": [
+        "Eight cells must be bought apart and no month figure is quoted for them",
+        "No baseline accompanies the 98 percent longer life claim",
+        "Only 20 or more fingerprints are stated, a modest household list"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0FNCR9HGB?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41CppqfPRSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Radio and the cost of cells",
+      "explanation": "WiFi inside the lock is the largest drain on cells, and the numbers show it. The TEEHO quotes up to 365 days on 4 AA, the Veise VE017 about 12 months on Bluetooth, and the WiFi locks quote up to 8 months on 8 AA at best. The ULTRALOQ is the exception at up to 18 months, because it leans on Thread. A year of ownership means one refill for the first two and at least two for the Wyze and Philips. Eight cells twice a year is sixteen cells, and four cells once is four, so the TEEHO's running cost is a quarter of the Wyze's before any WiFi benefit is counted. Spread over three years that gap is the price of a second lock."
+    },
+    {
+      "criterion": "Remote access, built in or bought",
+      "explanation": "The Wyze, ULTRALOQ, Philips and Veise VE027 reach your router directly, while the Veise VE017 needs the G1 Gateway and the TEEHO has no remote at all. Count what you really do from away: unlock for a delivery, share a code, check status. If the answer is none, the TEEHO is the efficient purchase. If it is any, the gateway or the WiFi cells are a real running cost. The ULTRALOQ's Thread route removes the gateway too, but it needs a border router, which is the same extra box under a different name."
+    },
+    {
+      "criterion": "A keypad as the standard fallback",
+      "explanation": "Every pick here keeps a keypad behind its other routes, which is the first thing this band buys over the one below. The TEEHO and Philips add two keys each, the Wyze adds keys and a power bank, and the Veise locks add a USB-C port. A flat phone is no longer a lockout. Test the key once on installation day. The Veise VE017 and Wyze both name a USB-C port, which makes the flat-cell case a short task with a power bank rather than a call to someone with a key."
+    },
+    {
+      "criterion": "What the maker is willing to print",
+      "explanation": "The Wyze prints Grade 2, the TEEHO Grade 3 and the Veise VE027 Grade 3, while the Philips prints a range of -31 to 150 F and the Veise VE017 -35 to 160 F. The ULTRALOQ prints neither grade nor range. A grade describes the bolt and a range describes the electronics, so a lock that prints one is more honest than one that prints a speed. Nothing printed about a bolt does not make a lock bad, only unverifiable, and the buyer carries that gap."
+    },
+    {
+      "criterion": "Use rate behind the battery claim",
+      "explanation": "Only the Philips attaches a use rate, 20 to 30 uses a day. The Wyze, TEEHO and Veise print months with no rate, and the ULTRALOQ prints 18 months on Thread with none. A claim without a rate cannot be scaled to your door. Assume the best case holds for a quiet house and fails for a busy one. The Philips figure of 6 months at 20 to 30 uses a day is about 3,600 to 5,400 openings, which makes the other months-only claims easy to sanity check against your own door."
+    },
+    {
+      "criterion": "Fit and bore",
+      "explanation": "Radios cannot fix a body that sits wrong in the door. The TEEHO fits only 54 mm holes, the Veise VE027 states 1-3/8 to 1-3/4 inches of thickness, and the Wyze, ULTRALOQ and Philips print less. Measure the bore, the backset and the thickness before you order, because a returned lock costs more than a bad cell. The Wyze, ULTRALOQ and Philips print no thickness or backset, so confirm those on the install sheet before ordering."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Cells and the radio",
+      "description": "Cell count, stated life and radio were the first comparison. The TEEHO and Veise VE017 carry 4 AA with stated lives of up to 365 days and about 12 months, the WiFi locks carry 8 AA with up to 8 months, and the ULTRALOQ quotes up to 18 months on Thread. A claim with no use rate was marked as a best case. That arithmetic, more than any speed claim, decided the order."
+    },
+    {
+      "title": "Remote access and its extras",
+      "description": "Each lock was read for whether remote use is built in or needs a gateway. Four reach the router directly, the Veise VE017 needs a gateway sold separately, and the TEEHO has none. A gateway counted as part of the purchase."
+    },
+    {
+      "title": "Fallbacks behind the reader",
+      "description": "Each lock had to open without a phone, through a keypad, key, fob or port. All six keep a keypad, and the Wyze and Veise locks add a USB-C route. A lock with fewer than two routes would have failed."
+    },
+    {
+      "title": "Printed grade and range",
+      "description": "A grade or range counts only for the product that prints it, so none was lent from one model to another. The Wyze states Grade 2, the TEEHO and Veise VE027 Grade 3, and the Philips and Veise VE017 print ranges. A lock that printed a grade or a range outranked one that printed only a read time."
+    },
+    {
+      "title": "How the scores sit",
+      "description": "Radio against cells drives these scores, with the figures each maker prints as the evidence. They come from reading those figures and comparing the locks, and no battery or range reading here is ours. A use rate and a printed range are what lift a pick."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how often the door opens",
+      "intro": "The use rate and the need for remote access set the cell bill, so count them first. A door opened ten times a day and one opened sixty need different locks.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A quiet door, no remote needed",
+            "A keypad lock with a stated year",
+            "TEEHO TE001"
+          ],
+          [
+            "A busy door in a cold climate",
+            "A stated use rate and range",
+            "Philips WiFi keypad deadbolt"
+          ],
+          [
+            "A Thread border router in place",
+            "Up to 18 months on Thread",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "WiFi and a stated Grade 2",
+            "A grade above entry level",
+            "Wyze Lock Bolt v2"
+          ],
+          [
+            "Bluetooth, remote rarely used",
+            "About 12 months on 4 AA",
+            "Veise VE017"
+          ]
+        ]
+      },
+      "note": "If the door opens a few times a day, almost every stated life here holds."
+    },
+    {
+      "subheading": "Match the lock to the complaint",
+      "intro": "Owners in this band complain about cells and about reach, and each row ties the complaint to a figure on the box.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Cells vanish within a season",
+            "WiFi radio on 8 AA",
+            "Veise VE017, Bluetooth, 12 months"
+          ],
+          [
+            "The app shows an old lock state",
+            "Bluetooth with no gateway",
+            "Wyze Lock Bolt v2, built-in WiFi"
+          ],
+          [
+            "Keypad ignores a gloved hand",
+            "Touchscreen needs bare skin",
+            "Philips, physical buttons"
+          ],
+          [
+            "Locked out with flat cells",
+            "No port behind the keypad",
+            "Wyze, USB-C power bank"
+          ],
+          [
+            "Lock does not fit the bore",
+            "A 54 mm limit",
+            "Veise VE027, stated thickness"
+          ]
+        ]
+      },
+      "note": "Cell cost is the complaint hiding behind most of these rows."
+    },
+    {
+      "subheading": "Keypad only, Bluetooth or WiFi",
+      "intro": "Keypad only, Bluetooth or WiFi is the choice behind most of the cell bill, and the cards set the four designs side by side.",
+      "cards": [
+        {
+          "label": "TEEHO, keypad only",
+          "text": "The TEEHO has no radio, which is why four AA cells last a stated year and nothing can be done from away."
+        },
+        {
+          "label": "Veise VE017, Bluetooth",
+          "text": "The Veise VE017 uses Bluetooth for about 12 months of cells and needs a gateway for any remote reach."
+        },
+        {
+          "label": "Wyze and Veise VE027, WiFi",
+          "text": "The Wyze and Veise VE027 reach your router directly and pay with eight AA cells and a shorter interval."
+        },
+        {
+          "label": "ULTRALOQ and Philips",
+          "text": "The ULTRALOQ pairs WiFi with Thread for 18 months, and the Philips spends 8 AA on WiFi with a stated use rate."
+        }
+      ]
+    },
+    {
+      "subheading": "Which pick prints the most",
+      "intro": "The table ranks the picks by how much each maker is willing to print.",
+      "table": {
+        "headers": [
+          "The figure you want",
+          "What to look for",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A grade above entry level",
+            "BHMA Grade 2 printed",
+            "Wyze Lock Bolt v2"
+          ],
+          [
+            "A grade plus a year of cells",
+            "Grade 3 and 365 days",
+            "TEEHO TE001"
+          ],
+          [
+            "A cold range and a use rate",
+            "-31 F and 20 to 30 uses a day",
+            "Philips WiFi keypad deadbolt"
+          ],
+          [
+            "The widest range",
+            "-35 to 160 F",
+            "Veise VE017"
+          ],
+          [
+            "WiFi with Grade 3",
+            "Grade 3 and local storage",
+            "Veise VE027"
+          ]
+        ]
+      },
+      "note": "A printed figure is something you can hold the maker to, and an unprinted one is a gap."
+    },
+    {
+      "subheading": "What you give up under the cap",
+      "intro": "Each pick gives up one specific thing for its price, and the cards say which.",
+      "cards": [
+        {
+          "label": "TEEHO",
+          "text": "The TEEHO gives up all remote use and a fingerprint reader, in exchange for a stated year of cells and a grade."
+        },
+        {
+          "label": "Veise VE017",
+          "text": "The Veise VE017 surrenders built-in remote reach, in exchange for 12 months of cells and a wide range."
+        },
+        {
+          "label": "Wyze",
+          "text": "The Wyze gives up a long battery interval, in exchange for WiFi and a stated Grade 2."
+        },
+        {
+          "label": "ULTRALOQ",
+          "text": "The ULTRALOQ drops a printed grade and range, in exchange for 18 months on Thread and a large fingerprint list."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Up to 365 days on 4 AA",
+      "meaning": "The TEEHO quotes a year from a keypad lock with no radio. It is a best case with no use rate.",
+      "watchFor": "A year figure on a lock with WiFi inside."
+    },
+    {
+      "spec": "Up to 6 months at 20 to 30 uses a day",
+      "meaning": "Philips attaches a use rate to its 8 AA claim, which lets you scale it to your door. It is the most usable claim in this band.",
+      "watchFor": "A month figure with no rate."
+    },
+    {
+      "spec": "Up to 18 months on Thread",
+      "meaning": "The ULTRALOQ ties its longest life to Thread's low-power mesh. It needs a border router.",
+      "watchFor": "A life figure with no named radio."
+    },
+    {
+      "spec": "BHMA Grade 2 or ANSI Grade 3",
+      "meaning": "The Wyze states Grade 2 and the TEEHO and Veise VE027 Grade 3. It describes the bolt, not the radio.",
+      "watchFor": "Grade wording with no number."
+    },
+    {
+      "spec": "G1 Gateway, sold separately",
+      "meaning": "The Veise VE017 needs this bridge for remote access. It adds a plug and a point of failure.",
+      "watchFor": "A remote feature advertised in the title while the bridge sits in a footnote."
+    },
+    {
+      "spec": "-31 to 150 F",
+      "meaning": "The Philips prints this range for its electronics. It is a rating for operation, not for the finish.",
+      "watchFor": "A range with no mention of the cells."
+    },
+    {
+      "spec": "Built-in WiFi, no hub",
+      "meaning": "The Wyze, ULTRALOQ, Philips and Veise VE027 state this. Direct remote access arrives with a heavier draw on the cells.",
+      "watchFor": "WiFi named with no cell life."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Change all cells together",
+      "interval": "At the first alert",
+      "why": "The Wyze and Philips take eight AA and the Veise VE017 four, and a mixed set sends a second low-battery warning soon after the first. Write the date inside the battery cover."
+    },
+    {
+      "task": "Try the key and the USB-C port",
+      "interval": "Every six months",
+      "why": "The Wyze and Veise locks rely on a port and the TEEHO and Philips on keys, so put a cable in the key drawer and check it twice a year. A short cable kept with the keys is the version that gets used."
+    },
+    {
+      "task": "Check the gateway is powered",
+      "interval": "Monthly",
+      "why": "Everything remote on the Veise VE017 hangs on its G1 Gateway, so a socket that gets switched off leaves just the keypad and reader."
+    },
+    {
+      "task": "Turn on auto-lock",
+      "interval": "Once, on installation day",
+      "why": "The TEEHO ships with auto-lock off, and a front door that does not secure itself defeats half the point of the lock. The lock app shows the setting, and the setting resets after a cell change on some models."
+    },
+    {
+      "task": "Wipe the keypad",
+      "interval": "Every season",
+      "why": "On the Philips buttons and the Veise pad, finger oil gives away the digits you press most, so wipe them."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is WiFi worth it under this cap?",
+      "a": "Only if you will use remote access. The Wyze, ULTRALOQ, Philips and Veise VE027 spend more cells for it. The TEEHO and Veise VE017 last longer on 4 AA. Count your remote uses before paying the cell bill. A lock that needs no radio is the cheapest to run."
+    },
+    {
+      "q": "How many batteries will I buy a year?",
+      "a": "The TEEHO needs one set of 4 AA, the Veise VE017 about one set, the Wyze and Veise VE027 two sets of 8 and the Philips two sets of 8. The ULTRALOQ may need under one set. Buy the cells in packs of eight and keep one pack spare."
+    },
+    {
+      "q": "Do these locks state a grade?",
+      "a": "The Wyze states Grade 2 and the TEEHO and Veise VE027 Grade 3. The others print none. A stated grade describes the bolt and strike. Grade 3 is the entry level and Grade 2 a step above."
+    },
+    {
+      "q": "Which pick sits closest to the line?",
+      "a": "The ULTRALOQ has the most going on, with Matter and a big fingerprint list, which makes it the pick a price move would hit first, while the TEEHO sits well below the line. The TEEHO is the cushion at the bottom. The TEEHO is the cushion at the bottom of the band."
+    },
+    {
+      "q": "What if the cells die on a busy day?",
+      "a": "Use the key, the keypad or a USB-C power bank. The Wyze and Veise locks have the port, and the TEEHO and Philips have keys. Never rely on the reader alone. A power bank in the car beats a spare key in the house."
+    },
+    {
+      "q": "Does a fingerprint reader matter at this price?",
+      "a": "It speeds entry for a household and fails in cold. The Wyze, ULTRALOQ and Veise locks have one, with a keypad behind it. A keypad lock like the TEEHO costs less to run. Cold dry skin reads poorly on any sensor."
+    },
+    {
+      "q": "Is Matter worth having here?",
+      "a": "The ULTRALOQ alone names Matter, and a Thread border router is part of the deal. Without one, you have a WiFi lock. Check your house first. Matter is a standard, not a feature you will notice day to day."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
+    },
+    {
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
+    },
+    {
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
+    },
+    {
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $30",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-30"
+    },
+    {
+      "title": "Best Laptop Stands for Cooling",
+      "href": "/guide/best-laptop-stand-for-cooling"
+    },
+    {
+      "title": "Best Laptop Stands for Desk and Lap Use",
+      "href": "/guide/best-laptop-stand-for-desk-and-lap-use"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41HLSGMV-1L._SL500_.jpg"
+}
