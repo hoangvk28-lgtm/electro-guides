@@ -278,6 +278,49 @@ const WRONG_CATEGORY = {
   // a luminaire, never a sensor. NOT tested as a global phrase, because
   // "ceiling light" and "garage light" belong in their own categories, and NOT
   // including "lumens" or "lm," which match real projectors.
+  // A streaming device pool is the accessory aisle for the four devices it
+  // holds. Every phrase below was tested against all 88 kept titles of the
+  // wave 7 streaming pools and hit off-class items only. REJECTED there:
+  // "screencast", which matched the H96MAX, a real Android stick that lists
+  // screencasting as a feature it has. NOT present, and it cannot be: "smart
+  // tv", because half of these sticks sell themselves as the thing that turns
+  // a TV into a smart TV, so the televisions in these pools are the writer's
+  // hand rejection and are named as such in the brief.
+  "streaming-device": [
+    // Casting receivers. An AirPlay or Miracast dongle has no apps and no
+    // platform: it mirrors a phone. Real product, different class.
+    "screen mirroring", "display adapter", "display dongle", "anycast",
+    // Capture hardware goes the other way down the cable.
+    "capture card", "video capture", "video streaming hdmi device", "streameez",
+    // Remotes, cases, mounts and power leads for the devices themselves.
+    "universal remote", "remote control replacement", "replacement tv remote",
+    "remote cover", "silicone case", "usb power cable", "power supply cable",
+    "otg cable", "device holder", "totalmount", "universal mount",
+    "mount for apple", "cables & adapters",
+    // Cables. NOT a bare "hdmi cable": three real Roku players ship one and
+    // say so in the title. "braided" catches all three cables in the corpus.
+    "braided", "ultra high speed hdmi", "usb c to hdmi",
+    // Televisions. The Apple-shaped keyword retry pulled in three Roku TV sets,
+    // and their titles read almost exactly like a stick's. "smart tv" cannot be
+    // the phrase, so the panel words are: both of these hit the same three sets
+    // and no real device. The writer still rejects any that get through.
+    "television", "flat screen",
+    // AUDIO streamers. A WiiM, a Sonos Port or an iEAST is a real product that
+    // streams to a stereo and never to a TV. "siri remote" was TESTED AND
+    // REJECTED: the real Apple TV 4K names the Siri Remote in its own title.
+    "music streamer", "your stereo", "audio receiver", "streaming component",
+    "apple tv siri remote", "carplay",
+    // Network hardware a streaming search returns.
+    "ethernet adapter for", "to ethernet", "mobile hotspot", "wifi extender",
+    // Other Apple and Amazon hardware, which these keywords pull in by the
+    // dozen because the brand matches.
+    "macbook", "ipad", "airpods", "mac mini", "mini pc", "hd 8 tablet",
+    "smart speaker", "selfie stick", "charging station",
+    // Inherited from audio-video.
+    "laptop", "desktop computer", "keyboard", "computer mouse",
+    "wifi router", "mesh system", "external hard drive",
+    "air purifier", "air fryer", "blender", "vacuum cleaner",
+  ],
   // A laptop stand pool is three product classes wearing one keyword, and only
   // a dimension or a mechanism separates them. Every phrase below was tested
   // against all 97 kept titles of the wave 6 stand pools. REJECTED there:
@@ -305,6 +348,30 @@ const WRONG_CATEGORY = {
     "soundbar", "wireless earbuds", "over ear headphones", "projector screen",
     "wifi router", "mesh wifi", "air purifier", "air fryer", "blender",
     "robot vacuum", "smart plug", "video doorbell",
+  ],
+  // A smart lock pool is the cleanest new category this site has fetched: 144
+  // distinct items and five contaminants. Every phrase tested against all 144
+  // kept titles. Not present because they matched NOTHING in this corpus, and
+  // so would be untested guesses: "bike lock", "cabinet lock", "gun safe",
+  // "strike plate", "key fob". Add them the day one appears.
+  "smart-lock": [
+    // Locks that are not door locks. Four padlocks, one of them a gym locker.
+    "padlock", "locker lock",
+    // A key safe holds a key beside the door and is not a lock.
+    "lock box",
+    // An add-on keypad for a lock the reader already owns. Nuki labels it in
+    // its own title, which is the shape worth reaching for.
+    "smart home accessory",
+    // A pair of fleece-lined hiking trousers, returned by the cold-weather
+    // keyword. One hit, and a reminder that a keyword with a season in it
+    // searches the whole catalogue.
+    "hiking pants",
+    // Inherited from smart-home. "keyboard" stays, because a keypad lock never
+    // says keyboard, but note what is deliberately absent: nothing here names
+    // a door, a bolt or a key.
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "external hard drive", "air fryer", "blender",
+    "robot vacuum", "keyboard", "computer mouse",
   ],
   // A smart home hub names in its own title every device class it controls:
   // "works with Alexa, smart plugs, robot vacuum, TV". Inheriting smart-home
@@ -540,7 +607,14 @@ const ACCESSORY_EXEMPT = {
   // sticks sell themselves as the thing that turns a TV into a smart TV; and
   // "keyboard" stays out of the lock list because a keypad lock is one letter
   // away from it in a careless phrase.
-  "streaming-device": [],
+  // Same shape as wave 6's "mount compatible with", and the eleventh instance of
+  // it: "extension cord" is global because a lead sold alone is not a product,
+  // and three REAL Roku players title themselves "with USB Extension Cord and
+  // HDMI" because that is what is in the box. The Roku Ultra Ultimate, the
+  // Ultra LT and the Premiere were all dropped by it. "hdmi extender" is NOT
+  // exempt here: all three of its hits in these pools are genuine cables, and
+  // no real stick calls itself an extender.
+  "streaming-device": ["extension cord"],
   "smart-lock": [],
 };
 

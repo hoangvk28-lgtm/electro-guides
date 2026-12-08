@@ -193,3 +193,41 @@ or measured result of our own is a fabrication.
 Report back with: slugs done, tool calls per article, first-draft words, the
 near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
+
+## Pool notes from Stage A, read before you start
+
+Item counts after filtering, and the under-cap count where there is a cap.
+`underCap` is the only price field you may act on.
+
+```
+for-older-tvs                   15        for-4k-hdr                 14
+for-plex                        13        for-travel                 11
+with-ethernet-port              14        without-ads                27
+for-apple-ecosystem             10
+under-30        29 items,  7 under cap    under-50   13 items, 10 under
+under-100       13 items, 13 under cap
+for-older-tvs-under-30     27,  5 under   -under-50  14 items, 13 under
+for-4k-hdr-under-30        28,  6 under   -under-50  12 items, 10 under
+for-apple-ecosystem-under-30  10, 1 under  -under-50  10 items, 3 under
+```
+
+Three decisions are yours, with the numbers above:
+
+- **`for-apple-ecosystem-under-30` has ONE under-cap item.** Apple's own box
+  does not come near that cap, so the only honest version of this guide ranks
+  non-Apple devices that carry AirPlay. One pick is not a lineup. Read the
+  records and report it as a skip with the reason unless five appear.
+- **`for-apple-ecosystem-under-50` has three.** Same argument, same decision,
+  and the floor is five.
+- **`for-older-tvs-under-30` has five under cap** out of 27, so it is exactly at
+  the floor with no margin. If one of the five turns out off class, it is a
+  five-pick guide or a skip, not a padded six.
+
+The apple-ecosystem pools were re-fetched on Apple-shaped keywords after the
+first fetch returned AirPlay mirroring dongles and no Apple TV at all. The
+Apple TV 4K (4th generation) is in all three pools now. The keyword had been
+written around the modifier in the slug rather than around the product, which
+is the commonest cause of a pool that looks like a thin market.
+
+**Three Roku televisions survived into the apple pools** and the panel-word
+phrases should have caught them; if one reaches you, it is a TV and not a pick.

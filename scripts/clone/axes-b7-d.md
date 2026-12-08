@@ -213,3 +213,41 @@ or measured result of our own is a fabrication.
 Report back with: slugs done, tool calls per article, first-draft words, the
 near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
+
+## Pool notes from Stage A, read before you start
+
+This is the cleanest new category this site has fetched: 144 distinct products
+across the 23 pools, and only five contaminants in the whole corpus (four
+padlocks, a gym locker lock, a key lock box, an add-on Nuki keypad, and one
+pair of fleece-lined hiking trousers that the cold-weather keyword returned).
+All are filtered. Every pool holds 16 or more real items.
+
+Under-cap counts, and `underCap` is the only price field you may act on:
+
+```
+under-75        22 items, 14 under cap    under-100   16 items, 12 under
+under-150       18 items, 16 under cap    under-250   17 items, 17 under
+for-airbnb-under-75      23, 15 under     -under-100  21 items, 18 under
+for-renters-under-75     20, 12 under     -under-100  18 items, 14 under
+for-front-door-under-75  18,  8 under     -under-100  16 items, 13 under
+```
+
+No cap in your list is tight, which means the work is in the arguments rather
+than in the lineups. Two consequences:
+
+- **Your thirteen base guides are where this cluster can go wrong.** Five of
+  them are ecosystem guides and the pool will offer the same Aqara, Yale,
+  Schlage, ULTRALOQ and Kwikset families to all five. Each one has to turn on
+  what that ecosystem needs, and the picks have to differ because the
+  requirement differs: Apple Home Key and Thread for HomeKit, a Z-Wave model
+  for SmartThings and Ring, a local integration for Home Assistant.
+- The corpus carries plenty of unbranded Tuya and TTLock hardware alongside the
+  named brands. Those are real locks and often the only under-cap option, but
+  their records are thin and sometimes self-contradictory. A contaminated record
+  is a reason to drop a product, not to guess at its figures.
+
+One figure to notice while reading: several records state an ANSI or BHMA grade
+and several state a battery life in months. Those two, plus an operating
+temperature range, are the only hard numbers this category publishes with any
+consistency, and a guide whose axis is one of them should say which picks
+publish it and which do not.
