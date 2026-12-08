@@ -1,0 +1,96 @@
+<p>The fans of a gaming PC sit quiet for a minute, surge to a roar for four seconds, drop away and surge again, forever. The cure people reach for is a flatter curve copied from a forum, and it rarely works because it was built for someone else's fans, case and sensors. Three ideas explain the hunting and fix it: where a fan starts, which sensor drives it, and how long the controller waits before reacting.</p>
+
+<h2>PWM and DC fan control</h2>
+<p>A four-pin fan receives a constant 12 volts and a separate control signal that switches the motor's drive on and off many times a second. The share of time it is on, the duty cycle, sets the speed. A three-pin fan has no control wire and is slowed by lowering the supply voltage instead.</p>
+<p>A header must match the fan. A header in the wrong mode either leaves a three-pin fan running at one speed or refuses to slow a four-pin fan below a certain level.</p>
+
+<h2>Mixing fan types on a splitter</h2>
+<p>A splitter shares one header between several fans, and the header sees only the average of their feedback. A four-pin fan and a three-pin fan on one splitter respond differently to the same command. Keeping like with like on each header makes the curve behave predictably, and it makes the readings sensible.</p>
+
+<h2>Minimum start speed versus minimum running speed</h2>
+<p>A fan at rest has to overcome the friction of its bearing and the inertia of its blades, so it needs more drive to start than to keep turning. A fan that starts only above 35 percent duty may keep spinning down to 20 percent once it is moving. A curve that asks for 25 percent from a standstill produces a stalled fan or a stuttering one.</p>
+<p>Measuring both numbers for each fan model is the sound way to set a floor, because the two figures differ between models and between individual units.</p>
+
+<h2>How to find a fan's start and stop thresholds</h2>
+<p>Set the header to a manual percentage and raise it in steps of 2 or 3 percent from zero until the fan starts reliably, then lower it until it stops. Repeat from a cold start several times. The start value is usually higher than the stop value, and the gap between them defines where the curve's lowest point should sit.</p>
+<p>A curve floor just above the start threshold avoids stalls, and a floor just above the stop threshold can be used for fans that are already running.</p>
+
+<h2>Selecting the correct temperature sensor</h2>
+<p>A fan that cools the case should react to what heats the case. In a gaming PC, the graphics card may produce twice the heat of the processor under load. A case fan driven by the processor alone will stay slow during a game that loads the card heavily and the processor lightly.</p>
+<p>Fan Control's documentation covers combining sensors, and a mixed source that takes the hotter of the processor and the graphics card suits case fans well.</p>
+
+<h2>Which fan answers to which sensor</h2>
+<p>A processor cooler should follow the processor's package temperature. Radiator fans on a liquid cooler follow the liquid temperature, if the cooler reports it, since the liquid moves heat slowly and smooths out spikes. Case intake fans follow the hotter of the main components, and exhaust fans can follow the same source or the processor.</p>
+
+<h2>Why short temperature spikes cause fan hunting</h2>
+<p>A processor can jump from 40 to 70 degrees in under a second when a program opens, and fall back just as fast. A curve tied directly to that reading sends the fan from quiet to loud and back to quiet within seconds. The sudden changes in tone are more irritating than a steady noise at a higher level.</p>
+<p>Fan hunting is almost always a sign of a curve that is too responsive for a sensor that is too jumpy.</p>
+
+<h2>Hysteresis and response delay</h2>
+<p>Hysteresis builds a gap between the temperature that raises the fan speed and the temperature that lowers it. If the fan steps up at 60 degrees, it might not step down until the sensor falls below 55. Within that band the fan holds its speed, and it stops chasing small changes.</p>
+<p>A response delay adds a time component as well, so the controller ignores a spike that lasts only a second or two.</p>
+
+<h2>Fast up and slow down</h2>
+<p>A short step-up time protects the components, because the fan reacts quickly when heat really builds. A long step-down time, of 10 to 30 seconds, stops the fan from surging each time a brief load ends. The asymmetry gives a quick response to genuine need and a calm response to passing spikes.</p>
+<p>Fan Control exposes both the response time and the hysteresis as separate settings, which makes this arrangement easy to build.</p>
+
+<h2>Case pressure and coordinated fan groups</h2>
+<p>Intake and exhaust fans together decide whether the case runs at positive or negative pressure. Slowing all of them by the same amount keeps the balance roughly constant. Slowing only the intake fans lowers the pressure inside and pulls air through gaps and dust filters, which pulls in more dust.</p>
+<p>Putting related fans on one curve keeps the airflow balanced, and giving exhaust a slightly lower speed than intake favours positive pressure.</p>
+
+<h2>Building a safe baseline curve</h2>
+<p>Start with a flat low line up to a threshold temperature, such as 45 degrees, then a gentle slope to about 70 percent at 75 degrees, and then a steeper climb to full speed at 85. Put a floor under it based on the measured start speed. This shape leaves the system quiet at idle, ramps as the load builds and reaches maximum cooling well before the chip's thermal limit.</p>
+<p>It is a starting point, not a final answer. Arctic's practical guide stresses that the right values depend on the case and the cooling parts.</p>
+
+<h2>Testing idle, gaming and sustained CPU loads</h2>
+<p>Observe the temperatures after ten minutes at idle. Run a typical game for twenty minutes and watch the processor, graphics card and fan speeds together. Then run a processor-heavy task for a long period, such as a render. Each load heats a different part, and a curve tuned for one can fail the others.</p>
+<p>Look for plateaus. A temperature that levels out well below the limit shows the curve has headroom, and one that keeps climbing shows it needs a steeper slope.</p>
+
+<h2>Diagnosing resonance and abrupt tonal changes</h2>
+<p>A fan may hum at one specific speed because the case panel or a nearby fan resonates at that frequency. The noise appears at a narrow band of speeds and goes away on either side. Shifting the curve so it avoids lingering at that speed, or changing the mounting, removes it.</p>
+<p>A tonal change at a step in the curve is often just a gap between two points that is too large. Smoothing the curve with more points removes the audible jump.</p>
+
+<h2>Bearing noise and blade interaction</h2>
+<p>A rattle that comes and goes at low speeds can be a failing bearing, and a beating or pulsing sound can come from two fans running at nearly the same speed. Setting two adjacent fans at slightly different speeds breaks up the beat. A clicking fan that stays noisy at every speed is a candidate for replacement.</p>
+
+<h2>Saving and validating a quiet configuration</h2>
+<p>Save the profile, then test after a restart and after the machine has been left in sleep. Some boards reset the header mode or ignore the software at start-up, which makes the fans run at their default curve until the software loads. Confirming the behaviour on a cold boot proves the setting really persists.</p>
+<p>Keep a note of the final curve points, so they can be restored after a firmware update or a software reinstall.</p>
+
+<h2>Who should not tune fan curves</h2>
+<p>A system with a tower cooler barely adequate for its processor needs more cooling, not a quieter curve. A desktop used in a hot room or one with clogged filters should be cleaned before any tuning. Someone who is happy with the board's default curve and hears no problem has nothing to fix.</p>
+
+<h2>A worked hysteresis example</h2>
+<p>Suppose the curve moves a case fan from 35 to 55 percent at 60 degrees, and a 5 degree hysteresis holds it there until the sensor falls to 55. A processor that bounces between 57 and 63 degrees during a game crosses 60 many times, yet the fan changes speed once and stays put. Without the band, the same bounce produces a fan that changes speed every few seconds.</p>
+<p>The width of the band should be larger than the typical swing in the sensor and smaller than the gap between idle and load, or the fan will never come back down.</p>
+
+<h2>Pump speed is not part of the curve</h2>
+<p>A liquid cooler's pump needs a steady flow and is happiest at a fixed speed, whatever the processor temperature does. Putting it on a curve makes it speed up and slow down for no benefit and can cause audible changes in pitch. Connect it to a header set to a constant value, and keep the radiator fans on the curve.</p>
+
+<h2>Zero-speed modes on graphics cards</h2>
+<p>Many graphics cards stop their fans at low temperatures and start them again as the card warms. The pause is by design, and it can give the false impression that the case fans are the only source of cooling at idle. Case fans that follow the card's temperature will react as the card's own fans start, and the two noises can overlap.</p>
+
+<h2>Ambient temperature moves every threshold</h2>
+<p>A curve tuned on a cool winter evening gives a different result in a warm summer room, since every component starts several degrees higher. A curve that leaves only a thin margin in winter may have no margin in summer. Testing at the warmest condition the machine will see, and leaving a margin for dust, avoids a surprise.</p>
+
+<h2>Static pressure and the fan's job</h2>
+<p>A fan pushing air through a radiator or a dust filter faces resistance, and fans designed for pressure handle that better than fans designed for open airflow. Replacing a quiet, airflow-oriented fan at a radiator with a pressure-oriented one may change the noise at a given speed. The curve is only half of the story, since the fan design decides how much air each percent of duty delivers.</p>
+
+<h2>Smoothing a jumpy sensor</h2>
+<p>Many fan control tools let a user average a reading over a few seconds, or pick a slower sensor such as the liquid temperature or the motherboard's own reading. A smoothed input removes the spikes before they reach the curve. Combined with hysteresis, it gives a fan that responds to trends and ignores flickers.</p>
+
+<h2>Fan speed against noise in practice</h2>
+<p>Noise rises steeply as a fan approaches full speed, so most of the audible benefit of a custom curve comes from keeping the top end lower, not from lowering idle. A fan that runs at 60 percent instead of 100 percent through a long game can be far quieter while cooling nearly as well, if the case has enough airflow. Spending effort on the region between 50 and 80 percent usually pays best.</p>
+
+<h2>Updating the curve when the hardware changes</h2>
+<p>A new graphics card, a different cooler or an extra drive changes how the case heats. A curve that suited the old parts may be too timid for the new ones. Repeat the three load tests after any major change, and compare the temperatures with the earlier notes, since the numbers show immediately whether the old settings still fit.</p>
+
+<h2>Dust filters and cleaning intervals</h2>
+<p>A clogged front filter lowers intake airflow at every speed, so a curve that kept the machine cool in spring may run hot by autumn. Checking the filter on a regular schedule keeps the temperature readings comparable. A rising idle temperature with an unchanged curve is the usual early sign of a blocked path.</p>
+<h2>Research references</h2>
+<ul>
+<li><a href="https://getfancontrol.com/docs/" rel="nofollow noopener">Fan Control documentation: response time, hysteresis and mixed sensors</a></li>
+<li><a href="https://www.arctic.de/us/blog/optimal-fan-setting-for-gaming-pc" rel="nofollow noopener">Arctic: practical airflow and fan settings for a gaming PC</a></li>
+<li><a href="https://pccaselab.com/pc-fan-curves" rel="nofollow noopener">PC Case Lab: choosing sensors and baseline curves</a></li>
+<li><a href="https://thepcbolt.com/how-to-set-up-a-fan-curve/" rel="nofollow noopener">The PC Bolt: setting up a fan curve step by step</a></li>
+</ul>

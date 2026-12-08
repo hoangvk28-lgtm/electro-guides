@@ -1,0 +1,96 @@
+<p>A builder installs a second NVMe drive and one of the SATA ports stops working, or the graphics card drops to half its expected link width. The motherboard manual has a footnote about lane sharing, and the box lists three M.2 sockets and four full-length slots. Counting connectors does not tell the story. Tracing where each lane comes from does.</p>
+
+<h2>CPU lanes versus chipset lanes</h2>
+<p>A processor provides a fixed number of PCI Express lanes directly. Mainstream desktop chips commonly offer enough for a graphics card at x16 and one or two M.2 drives at x4, depending on the model. The chipset on the motherboard offers many more lanes for extra drives, USB and network chips, but they all funnel back to the processor through a single link.</p>
+<p>Intel's documentation on processor I/O separates the two pools, and the difference decides which devices compete.</p>
+
+<h2>The chipset uplink is a shared pipe</h2>
+<p>Everything attached to the chipset shares one connection to the CPU, called DMI on Intel boards. On the 100 to 300 series Intel chipsets that link is DMI 3.0, equal to four lanes of PCIe 3.0 or about 3.9 GB per second in each direction. The 500 series widens it to x8, and DMI 4.0 at x8 arrives with Alder Lake. Two fast drives on chipset lanes can each reach their rated speed alone, and slow down when they work together.</p>
+<p>A drive copying to another drive across the chipset is hit twice, since both ends use the same uplink.</p>
+
+<h2>Physical slot length and electrical link width</h2>
+<p>A slot's shape says how long its connector is, and its wiring says how many lanes are actually connected. A full-length slot at the bottom of a board is commonly wired for x4 or x1 even though the connector looks like x16. The card fits and works, at the speed of the wiring.</p>
+<p>Manuals list this as the electrical width, usually written as x16 or x4 mode, and the number matters more than the length of the plastic.</p>
+
+<h2>How generation and width multiply</h2>
+<p>Each PCIe generation doubles the data rate per lane. Gen 3 gives roughly 1 GB per second per lane, Gen 4 about 2 GB per second and Gen 5 about 4 GB per second. A Gen 4 x4 link is therefore worth about 8 GB per second, and a Gen 3 x4 link is worth about 4 GB per second.</p>
+<p>A Gen 4 card placed in a Gen 3 slot runs at Gen 3 speed, and a card with fewer lanes than the slot uses only its own width. The link settles on the lowest common value for both generation and width.</p>
+
+<h2>What PCIe bifurcation changes</h2>
+<p>Bifurcation splits one wide group of lanes into several narrower links. A x16 slot can become two x8 links or four x4 links, and each narrower link can serve a separate device. The split is needed when a single slot must carry several drives.</p>
+<p>It happens at the processor's root port, so the CPU, the board wiring and the firmware must all permit the split. If any one of them does not, the second device never appears.</p>
+
+<h2>Why bifurcation support is not universal</h2>
+<p>Some boards expose the setting in the firmware menu, with options such as x4x4x4x4 or x8x8. Others hide it, or provide only x8x8 for a graphics card and a second slot. ASUS's support documentation lists which boards offer it and where the option sits. A board whose menu lacks the option cannot be forced to split.</p>
+
+<h2>M.2 sockets that share SATA or PCIe resources</h2>
+<p>Many boards share bandwidth between an M.2 socket and either SATA ports or a PCIe slot. Installing a drive in a shared socket disables one SATA port, or lowers a slot from x16 to x8 or from x4 to x2. The relationship is spelled out in a table in the manual, and MSI's lane-sharing explainer shows examples of the typical combinations.</p>
+<p>The same socket can behave differently with a SATA M.2 drive and an NVMe drive. A SATA-type module uses the SATA resources, and an NVMe drive uses PCIe lanes.</p>
+
+<h2>Reading a lane-sharing table</h2>
+<p>A table lists sockets and slots in rows and states, with a mark where one device disables another. Find the socket for the new drive, then follow its row to see what is shut off. A line such as socket 2 in use disables SATA 5 and SATA 6 is a clear instruction.</p>
+<p>When the table says a slot drops to x8, check whether the graphics card at x8 matters for the intended use, which in most gaming cases it does not.</p>
+
+<h2>Chipset uplink contention in a loaded system</h2>
+<p>A system with two NVMe drives on chipset lanes, a 10 gigabit network card and several USB drives can approach the uplink's limit. Each device is individually fast and the total is not. Moving the busiest drive to a CPU-attached socket removes it from the shared pipe.</p>
+<p>For a typical home system the uplink is rarely the limit, and a workstation with a capture card, fast network and arrays of drives is where it appears.</p>
+
+<h2>Reading a motherboard block diagram</h2>
+<p>Many manuals include a block diagram that shows the CPU in the middle, with lines to the graphics slot, the first M.2 socket and the chipset. Everything drawn below the chipset shares the uplink. The diagram answers in one glance which devices are direct and which are not.</p>
+<p>Where a manual lacks a diagram, the specifications page usually states which slots are connected to the processor and which to the chipset.</p>
+
+<h2>GPU link-width checks under load</h2>
+<p>A graphics card may lower its link speed when idle to save power, so a reading at the desktop can show a slower link than the card uses in games. A utility that offers a render test forces full load and shows the link at its working speed. Reading it while idle can cause a false alarm.</p>
+<p>The width shown should match the slot's electrical wiring. A x16 card showing x4 in a board with a x16 slot suggests the card sits in the wrong slot or the slot shares lanes with an M.2 socket.</p>
+
+<h2>Multi-NVMe adapter requirements</h2>
+<p>A passive adapter that carries four drives in one slot has no chip of its own. It relies on the board to split the slot into four x4 links, so it needs the x4x4x4x4 mode and a processor that supports it. An adapter with a PCIe switch chip works on any slot, because the chip does the splitting, and costs more.</p>
+<p>Putting a passive four-drive carrier in a board that cannot bifurcate gives access to the first drive only.</p>
+
+<h2>Troubleshooting a missing drive or disabled port</h2>
+<p>If a drive does not appear, check the firmware drive list first. Then read the manual's sharing table for the socket. If a SATA port has gone dead after fitting an M.2 drive, the sharing rule is the likely cause, and moving the cable to another port or the drive to another socket resolves it.</p>
+<p>Reseating the drive and updating the firmware are cheap steps, since early firmware sometimes mishandles bifurcation.</p>
+
+<h2>Planning expansion before purchasing hardware</h2>
+<p>List every device that will be installed, and mark each as needing CPU lanes or happy with chipset lanes. A graphics card and a primary boot drive want the CPU, while a mass-storage drive and a sound card are fine on the chipset. Check the board's table for conflicts between them before buying anything.</p>
+<p>A board with fewer sockets and fewer conflicts can be better than a board with more sockets and a thicket of exclusions.</p>
+
+<h2>When lane counting is not worth the effort</h2>
+<p>A system with one graphics card and one or two drives has few conflicts to trace. A reader building that kind of machine can simply follow the manual's recommended slot order. The detail matters for builders who add capture cards, network cards and extra drives.</p>
+
+<h2>A lane budget worked through</h2>
+<p>Imagine a processor that exposes 20 usable lanes. A graphics card at x16 takes 16 of them, a CPU-attached M.2 drive takes 4, and the budget is spent. A second CPU-attached drive would need 4 more, so the board either puts it on the chipset or takes lanes away from the graphics slot and runs it at x8.</p>
+<p>Adding up the lanes each device wants, and comparing the total with what the processor offers, tells a builder in a minute where the compromises will fall.</p>
+
+<h2>What running a graphics card at x8 really costs</h2>
+<p>A card at x8 has half the link bandwidth, though a current-generation x8 link is as fast as an older x16 link. Most games show little difference between x16 and x8 on a card that matches the slot's generation. The loss grows when the card is an entry-level model that only has x8 or x4 wiring and sits in an older generation slot.</p>
+<p>The penalty depends on the combination of generation and width, so a single width number is not enough to judge it.</p>
+
+<h2>Newer-generation sockets that borrow from the graphics slot</h2>
+<p>Boards with a first M.2 socket running at the newest generation sometimes feed it from the same group of lanes as the graphics slot, so the slot falls to x8 when the socket is occupied. The manual describes this as a mode switch, and it applies the moment a drive is fitted. A reader who wants both a full x16 card and the fastest drive should look for a board that wires them separately.</p>
+
+<h2>Risers, extension cables and signal margin</h2>
+<p>A riser cable that moves a graphics card to a vertical mount lengthens the electrical path. At the highest generations, a poor cable causes the link to train at a lower generation, or produces errors that show up as stutters. Setting the slot's generation to a lower value in the firmware often restores stability, and a better-shielded riser is the proper fix.</p>
+
+<h2>Add-in cards that quietly use lanes</h2>
+<p>A Wi-Fi card, a Thunderbolt or USB4 controller, a capture card and a sound card each draw lanes, usually from the chipset. A Thunderbolt add-in card often needs a header on the board and a specific slot. When a card is installed and the board refuses to enumerate an M.2 drive, the card's lane draw is the first thing to read in the manual.</p>
+
+<h2>CPU-attached and chipset-attached drives in practice</h2>
+<p>A single drive in either position reads and writes at its full rated speed when the system is otherwise idle, so the benefit of the CPU path appears only under combined load. A boot drive that sees small random reads has a slightly shorter route when attached to the processor. Reserving the CPU socket for the busiest drive is a free optimisation.</p>
+
+<h2>Reading the generation of an installed device</h2>
+<p>A drive that shows only half its rated speed has probably linked at a lower generation or a narrower width than expected. Monitoring tools list the current link speed and width beside the maximum the device supports. A mismatch between the two pinpoints a slot restriction, a cable fault or a firmware limit, and it saves hours of guessing about the drive itself.</p>
+<p>Bring the system under load before reading the figure, as with a graphics card, because some devices downshift when idle.</p>
+
+<h2>Servers, workstations and why they differ</h2>
+<p>Workstation and server processors expose far more lanes, often 48 or 64 or more, so the compromises above relax. Boards for them advertise bifurcation as a normal feature and fit multiple x16 slots with true x16 wiring. The extra cost buys freedom from the lane budget, and a typical desktop buyer rarely needs it.</p>
+
+<h2>Reading the manual's wording carefully</h2>
+<p>Manuals use phrases such as shares bandwidth with, disables or runs in x8 mode when. Each describes a different outcome, from a speed drop to a dead port. A line stating that a socket supports both SATA and PCIe devices usually hides a rule that the SATA type disables a port, and the footnote that follows is the part that matters.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.intel.com/content/www/us/en/products/docs/processors/core/pcie-lanes.html" rel="nofollow noopener">Intel: processor PCIe lanes and platform I/O</a></li>
+<li><a href="https://www.asus.com/support/faq/1037507/" rel="nofollow noopener">ASUS support: PCIe bifurcation and board support</a></li>
+<li><a href="https://www.msi.com/blog/m2-slot-and-pcie-lane-sharing" rel="nofollow noopener">MSI: M.2 slot and PCIe lane sharing tables</a></li>
+</ul>

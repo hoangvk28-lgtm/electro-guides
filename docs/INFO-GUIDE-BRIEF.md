@@ -110,9 +110,24 @@ to close, the sources, and a section outline. Use all four.
   fabrications. Judgement that follows from a published figure is the point:
   "at 2.67 ms a drummer is still hearing themselves late" is fine.
 - **Never invent a test rig, a room, a duration or an incident.**
-- **Never invent a standard, a certification or a statistic.** If a fact is
-  not in your brief and not in a source you can name, it does not go on the
-  page.
+- **Never invent a standard, a certification or a statistic.**
+- **A published specification is a fact, so state it as one.** You do not need
+  a citation line for the per-lane rate of a PCIe generation or the size of an
+  EDID base block, any more than for the boiling point of water. Attribute
+  only a claim you are disputing, and then name the brand or the standards
+  body, not a document. What is banned is INVENTING a figure, not stating a
+  known one.
+  This rule was tightened too far once, to "nothing stays on the page
+  unsourced", and two writers correctly followed it by deleting about fifteen
+  true and well documented figures, because a writer has no way to fetch a URL
+  and confirm one. If you cannot source a figure you are confident is real,
+  state it plainly and flag it in your report. Let the coordinator, who can
+  check, decide. Deleting a true fact is the more expensive mistake: it turns
+  a gap into a false impression.
+- **Never invent a reference URL.** Every entry in Research references comes
+  from your brief's source list. If you want to cite something the brief does
+  not give you, say so in your report instead of writing a URL from memory. A
+  link that does not support the sentence beside it is worse than no link.
 - **Never narrate where a number came from.** These are banned: the listing,
   according to the listing, per the listing, published specs, the
   manufacturer claims, the spec sheet, the record, in the record, the data

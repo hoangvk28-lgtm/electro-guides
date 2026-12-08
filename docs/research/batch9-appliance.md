@@ -30,7 +30,7 @@ as a sequence, and write the sentences yourself.
 2. A fan may circulate or vent air and does not always mean a heated-air system.
 3. Heated dry increases available heat but can add energy use and plastic concerns.
 4. Automatic door opening releases humid air after a controlled point in the cycle.
-5. Plastics have low thermal mass and often retain pooled droplets even when glass and ceramic dry.
+5. Plastic items are light and thin, so they store little heat in total and bead water rather than sheeting it, which is why they stay wet after glass and ceramic have dried. Do not write that plastic has low thermal mass: per gram it holds more heat than ceramic does.
 
 **Sources reviewed.**
 

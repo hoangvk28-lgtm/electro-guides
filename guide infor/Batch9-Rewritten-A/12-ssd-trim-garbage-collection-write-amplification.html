@@ -1,0 +1,100 @@
+<p>An SSD that started fast now writes large files at a fraction of its early speed, and a forum post says to run TRIM to clean it. That advice mixes up three different mechanisms and sends people to optimisation tools that may not help. Flash memory has an odd set of rules about writing and erasing, and every one of those mechanisms follows from them.</p>
+
+<h2>NAND pages, erase blocks and out-of-place writes</h2>
+<p>Flash stores data in pages that are a few kilobytes in size, and a page can be programmed only when it is empty. Erasing, however, works on a whole block of many pages at once. A block cannot be partly erased, and a used page cannot be overwritten in place.</p>
+<p>When a file changes, the drive writes the new version to a fresh page and marks the old one stale. The drive's map of logical addresses to physical pages is updated, and the stale page waits to be reclaimed.</p>
+
+<h2>Why a block full of stale pages is still not free</h2>
+<p>Stale pages occupy space until their block is erased. If a block holds both stale pages and pages that are still valid, the drive cannot erase it without first moving the valid ones. The space looks used from the drive's point of view, even though the operating system considers it free.</p>
+<p>This is the root of the whole subject, because it creates work that the user never asked for.</p>
+
+<h2>What the operating system sends with TRIM</h2>
+<p>When a file is deleted, the file system simply marks its space as available. The drive, left uninformed, still treats those pages as valid data to be preserved. The TRIM command closes that gap by telling the drive which logical ranges no longer matter.</p>
+<p>SNIA's description makes the point that TRIM is a hint from the host and not an instruction to erase. The drive decides when and how to use it.</p>
+
+<h2>TRIM does not clean the drive</h2>
+<p>A frequent claim is that TRIM wipes deleted data or restores speed directly. It does neither. The command only marks pages as stale. Reclaiming the space is the job of a separate process inside the drive.</p>
+<p>Because the command carries no data, running it takes very little time, and a scheduled optimisation that completes in seconds is not a sign that it did nothing.</p>
+
+<h2>How background garbage collection reclaims blocks</h2>
+<p>Garbage collection picks blocks with many stale pages, copies their remaining valid pages to an empty block, and erases the source block. The cost depends on how many valid pages must be moved. A block with a single valid page is cheap to clear, and a block with most of its pages valid is expensive.</p>
+<p>TRIM helps by increasing the number of stale pages, so fewer valid pages need to be copied. Without it, deleted data looks valid and is copied again and again.</p>
+
+<h2>Why free space and overprovisioning matter</h2>
+<p>A drive with a lot of free space has many empty blocks to write to, and garbage collection can wait for idle moments. A nearly full drive must reclaim a block for almost every write, and the copying happens in the way of the user's data. Kingston's article on overprovisioning explains that manufacturers also reserve a hidden portion of the flash for this purpose.</p>
+<p>A user can add to that reserve by leaving part of the drive unpartitioned, which gives the controller more working room.</p>
+
+<h2>Write amplification as a ratio</h2>
+<p>Write amplification is the number of bytes the flash actually writes divided by the bytes the host asked to write. If a system writes 100 GB and the controller writes 250 GB of flash in order to do it, the figure is 2.5. A value of 1 means no extra copying.</p>
+<p>The ratio is not displayed in most operating systems. A few drives expose host writes and NAND writes in their self-monitoring data, so the division can be done by the reader.</p>
+
+<h2>Why write amplification limits endurance</h2>
+<p>Each block can be erased only a limited number of times before it wears out. Extra internal writes consume that budget without adding anything the user wanted. A workload with a high amplification factor wears the flash faster than the same amount of data written sequentially onto a mostly empty drive.</p>
+<p>For ordinary desktop use the numbers rarely matter. A heavy database or a surveillance recorder that writes constantly is where endurance ratings become relevant.</p>
+
+<h2>How the workload shapes amplification</h2>
+<p>Large sequential writes fill whole blocks, and later deletions often free whole blocks together, so the copying is small. Small random writes scatter stale pages across many blocks, and garbage collection must move more valid pages. A drive that mostly stores and reads media files has low amplification, and one that handles small database updates has high.</p>
+
+<h2>SLC cache exhaustion versus garbage collection</h2>
+<p>Many consumer drives write incoming data first to a fast cache made from flash that is run in a single-bit mode, then move it to its final, denser storage later. A large copy can fill that cache, after which the speed drops to the rate of the slower, final storage. That drop happens on a perfectly healthy, freshly formatted drive.</p>
+<p>Sustained slowdown after a number of gigabytes is therefore the cache running out, and it should not be taken as proof that TRIM has stopped working.</p>
+
+<h2>How to tell the two slowdowns apart</h2>
+<p>Cache exhaustion appears at a consistent point in a long sequential write, and the speed recovers after the drive rests. A drive struggling with garbage collection shows irregular dips and a general drop in performance when it is nearly full. Writing the same amount of data to the drive after freeing a large amount of space shows which one is at work.</p>
+
+<h2>Verifying TRIM without unsafe optimisation tools</h2>
+<p>On Windows, a built-in command line query reports whether delete notifications are enabled, and the drive optimisation tool reports a retrim operation on a schedule. On other systems the equivalent is a periodic trim service or a mount option. Those are the checks that matter, and a third-party tool that claims to restore speed by rewriting the drive is not needed.</p>
+<p>Defragmenting an SSD is also unnecessary, and the system's optimiser knows to retrim instead.</p>
+
+<h2>Secure erase, sanitize and ordinary deletion</h2>
+<p>Ordinary deletion plus TRIM leaves the data recoverable until the drive's internal cleanup overwrites it, which can take a while. A secure erase or sanitize command asks the controller to clear the whole device and, in many cases, to reset its map and restore the drive to a state much like a new one. It is the correct step before selling or reusing a drive.</p>
+<p>The command wipes everything, so the data must be backed up first.</p>
+
+<h2>Testing sustained writes responsibly</h2>
+<p>A fair test writes a single large file, bigger than the drive's cache, and records the speed over time. Doing it on a drive that holds data adds wear and slows the machine, so use a spare drive or accept one test. A graph of speed against time shows the cache edge as a clear step.</p>
+<p>Repeating the test many times to chase a number only consumes endurance.</p>
+
+<h2>Drives in RAID, NAS units and hardware controllers</h2>
+<p>Some RAID controllers and older NAS firmware do not pass TRIM to the drives beneath them, so the drives have to rely on internal housekeeping and on spare area. Leaving extra space unallocated is a standard remedy in that setting. A NAS that stores mostly large media files will see little impact, and one that handles virtual machines will see more.</p>
+
+<h2>Maintenance practices for client and NAS SSDs</h2>
+<p>Leave 10 to 20 percent of a drive empty if the workload is write-heavy. Keep the system's scheduled retrim enabled. Update the drive's firmware when the maker publishes a fix. Do not fill a drive to the brim with static data that never changes, since that also leaves the controller less room to rotate wear.</p>
+<p>A NAS drive that runs in a RAID group deserves the same care as a desktop drive, with extra attention to how the unit handles TRIM.</p>
+
+<h2>Cases where none of this matters</h2>
+<p>A machine used for browsing and documents will never reach the limits discussed here, and a half-empty drive handles its workload without strain. A reader with a nearly full old drive and a very slow computer should suspect other causes before blaming garbage collection.</p>
+
+<h2>A worked block of 256 pages</h2>
+<p>Take a block holding 256 pages, of which 64 are still valid and 192 are stale. To make room for 192 new pages of host data, the controller copies the 64 valid pages elsewhere and erases the block. The flash has written 192 plus 64, which is 256 pages, to satisfy 192 pages of host writes, so the amplification is about 1.33.</p>
+<p>If TRIM had flagged half of those 64 as stale as well, only 32 would need copying and the figure would fall to about 1.17.</p>
+
+<h2>Spare area expressed as a percentage</h2>
+<p>A drive built from 512 GiB of flash is about 550 GB in decimal units. Sold as 480 GB, it holds roughly 70 GB in reserve, which is about 14.5 percent of the visible capacity. Enterprise drives keep a larger share in reserve than consumer drives.</p>
+<p>The same arithmetic applies to an unpartitioned strip left by the owner, which adds to the hidden reserve.</p>
+
+<h2>When the cache fills, a worked example</h2>
+<p>Suppose a drive writes at 3 GB per second into a cache of 100 GB. The cache fills after about 33 seconds of continuous writing. After that, the speed falls to whatever the final storage supports, which may be a fraction of the burst rate. A 200 GB copy would run fast for the first half and slowly for the second.</p>
+<p>Real cache sizes shrink as a drive fills up, since the cache borrows free space, so the cliff arrives sooner on a crowded drive.</p>
+
+<h2>The Windows command that reports TRIM status</h2>
+<p>Opening a command prompt with administrator rights and running the fsutil behavior query for delete notifications reports a value of 0 when TRIM is enabled and 1 when it is disabled. A reader who sees 0 can stop worrying. The query covers the file system, and it says nothing about whether a RAID controller or an enclosure passes the command to the drive.</p>
+
+<h2>External enclosures and TRIM</h2>
+<p>A USB enclosure must translate the TRIM command for the drive inside, and some bridge chips do not. A drive that supports TRIM internally may therefore never receive it when used in a cheap enclosure. Enclosures that advertise UASP support are more likely to pass it, although the packaging seldom states TRIM by name.</p>
+
+<h2>Why a nearly full drive slows down even with TRIM working</h2>
+<p>TRIM can only mark space that the file system has released. A drive that is 95 percent full of live data has nothing to mark, so the controller has only its fixed reserve to work with. Every new write forces copying, and the cache shrinks as well. Both effects stack, which is why the drop in speed on a crowded drive is steeper than the arithmetic of a single mechanism suggests.</p>
+
+<h2>After deleting a very large amount of data</h2>
+<p>Removing several hundred gigabytes at once leaves the drive with a long list of newly stale pages, and the controller works through them in idle periods. Leaving the machine powered and idle for a while after a big clear-out lets that happen, and a test of speed immediately afterwards may show a drive that is still busy. Waiting a short time and testing again gives a fairer number.</p>
+<p>A drive that is powered off right after a deletion keeps its stale pages until it is next used.</p>
+
+<h2>Reading the drive's own health report</h2>
+<p>Most drives report total host writes and a wear percentage through their health data, and a few report total flash writes as well. Reading the two figures a few weeks apart gives a rough amplification for the actual workload, using the division described earlier. A wear percentage that climbs quickly relative to host writes suggests a punishing workload for that model.</p>
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.snia.org/education/what-is-trim" rel="nofollow noopener">SNIA: what TRIM is and how write amplification is defined</a></li>
+<li><a href="https://www.kingston.com/en/blog/pc-performance/overprovisioning" rel="nofollow noopener">Kingston: overprovisioning and spare area</a></li>
+<li><a href="https://www.crucial.com/articles/about-ssd/what-is-trim" rel="nofollow noopener">Crucial: consumer TRIM explained</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/fsutil-behavior" rel="nofollow noopener">Microsoft: the fsutil behavior command and its delete notification query</a></li>
+</ul>

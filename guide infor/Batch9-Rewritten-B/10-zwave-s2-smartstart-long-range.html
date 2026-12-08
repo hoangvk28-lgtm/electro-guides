@@ -1,0 +1,105 @@
+<p>A hub screen shows a padlock next to a new Z-Wave lock, the box says S2, SmartStart and Long Range, and it is easy to conclude that one feature is at work. Three separate ideas are packed into that label. S2 is about which keys the device was granted, SmartStart is about how it was added to the network, and Long Range is about how its radio talks to the controller. A device can have any of them without the others, and the mix decides what the installer actually gets.</p>
+
+<h2>S2 is a security framework with classes</h2>
+<p>Security 2 gives a device one or more security classes, and each class has its own key. The three used for ordinary devices are S2 Unauthenticated, S2 Authenticated and S2 Access Control, with the older S0 and plain non-secure inclusion below them.</p>
+<p>A device granted a class can exchange encrypted frames with the controller using that class's key. A device not granted one still works, but its traffic is less protected.</p>
+
+<h2>Which devices need which class</h2>
+<p>Door locks and garage door openers are expected to use the highest class, S2 Access Control, since they control physical entry. Many sensors and switches use Unauthenticated or Authenticated, and some low-risk devices join without security.</p>
+<p>The different classes exist so a controller can match protection to the risk of the device, and a controller that grants a lock only the Unauthenticated class has granted less than the lock asked for.</p>
+
+<h2>Authenticated inclusion needs the PIN</h2>
+<p>The classes above Unauthenticated verify that the device being added is the one the installer is holding. The check relies on the device-specific key, a 40 digit number split into eight groups of five digits, of which the first group is the PIN to type or confirm.</p>
+<p>Zooz's walkthrough for adding a ZEN52 relay to HomeSeer shows the prompt at the point where the controller asks for that five digit PIN, and mistyping it ends the inclusion rather than falling back quietly.</p>
+
+<h2>The QR code carries the full key</h2>
+<p>Printed on the device or its box, the QR code encodes the full device-specific key together with product details. Scanning it with a controller app avoids typing and avoids errors in the PIN.</p>
+<p>Treat the label as part of the device. A photo of it taken before the unit is installed in a ceiling box or inside a lock body saves a long search later.</p>
+
+<h2>SmartStart is a way of adding devices, not a security level</h2>
+<p>SmartStart lets an installer pre-load the device key in the controller's provisioning list, so a device begins inclusion by itself when it is powered on within range. No inclusion mode button has to be pressed at the device, and the controller already knows the key.</p>
+<p>Alarm.com separates the two ideas plainly: S2 describes the protection, SmartStart describes how the device joins. A SmartStart device uses S2, and an S2 device can also join the old way, by putting both into inclusion mode.</p>
+
+<h2>What SmartStart changes for a large installation</h2>
+<p>An installer with forty switches can scan forty codes at a desk, then mount them all and power them up one by one. Each joins when it wakes, which replaces forty rounds of pressing a button while standing by a wall.</p>
+<p>A household with six devices gains less, and the manual method remains available on every device that supports it.</p>
+
+<h2>Classic mesh routes through neighbours</h2>
+<p>In the original Z-Wave design, a mains-powered device repeats frames for others, so the controller can reach a far node through up to four hops. Adding powered devices strengthens the mesh, and the route changes as the network does.</p>
+<p>That design suits houses with many switches and plugs, and it makes range a property of the whole network rather than one radio.</p>
+
+<h2>Long Range uses a star around the controller</h2>
+<p>Z-Wave Long Range devices talk directly to the controller and do not relay for each other. The topology is a star, and its reach depends on a single radio link from the device to the controller.</p>
+<p>The alliance advertises distances of up to a mile in open air, which is a line-of-sight best case. Walls, floors and garden soil cut that sharply, so the practical figure for a house is far smaller, and a buyer should read the number as an upper bound.</p>
+
+<h2>Long Range devices must be added with SmartStart</h2>
+<p>A Long Range node joins through the SmartStart provisioning list, so the key and the product type have to be entered before the device is powered. It then announces itself, the controller recognises it, and inclusion proceeds with the right radio settings.</p>
+<p>Anyone planning a Long Range sensor at the end of a garden should have the QR code scanned before the sensor is carried outside.</p>
+
+<h2>Controller and device must both be capable</h2>
+<p>The controller needs Long Range firmware and a radio that supports it, and not every hub or USB stick does. A hub that supports classic Z-Wave only will not include a Long Range device as one.</p>
+<p>The Z-Wave Alliance's certification database lists which products are certified for what. Searching it for the exact controller model is more reliable than reading the box.</p>
+
+<h2>Regions use different frequencies</h2>
+<p>Z-Wave radios are built for a regional band, and a device from the wrong region may not communicate at all. In the United States, classic Z-Wave uses 908.42 and 916 MHz and Long Range uses 912 and 920 MHz, so Long Range is not on the classic frequency.</p>
+<p>Europe, Australia and other regions use their own frequencies, and whether Long Range is available there depends on regional approval and the controller. A buyer importing a device should confirm the region code, not just the logo.</p>
+
+<h2>A padlock icon is not proof of the class</h2>
+<p>Many hub interfaces show a lock symbol for any secured device, and S0, S2 Unauthenticated and S2 Access Control can all produce one. The only way to know what was granted is to open the device's details and read the security class or the granted keys.</p>
+<p>If a lock shows anything lower than Access Control, exclude it and include it again, paying attention to the prompt that asks which classes to grant. The default of accepting everything offered is correct, whereas unticking boxes quietly weakens the result.</p>
+
+<h2>Why a lower class can be granted</h2>
+<p>If the PIN step is skipped, or the controller times out waiting for it, inclusion can finish with Unauthenticated or no security. Some controllers do this without a warning, and the device works normally, which makes it easy to miss.</p>
+<p>That is the reason to verify. The cost of a check is thirty seconds, and the cost of discovering a lock was added without its top key is a security gap that nothing will flag.</p>
+
+<h2>Exclusion and reset before a device changes hands</h2>
+<p>A device remembers the network it joined. Selling or moving it without removing it leaves the old controller with a node that no longer answers, and the new owner cannot include it until it is excluded or reset.</p>
+<p>Exclusion through the old controller is the clean method. A factory reset on the device works when the controller is gone, though the old controller will still list the node until it is removed as failed.</p>
+
+<h2>SmartStart entries linger after a reset</h2>
+<p>A device that is reset while its entry is still in the provisioning list will rejoin by itself the next time it powers up in range. That is helpful when a device lost its settings and unhelpful when someone intended to remove it.</p>
+<p>When retiring a device, delete its provisioning entry as well as excluding the node, or it may reappear in the network after a power cut.</p>
+
+<h2>Testing range without confusing repeaters</h2>
+<p>For a classic device, a poor direct signal may still work through a neighbour, so a successful command does not prove the controller can reach it directly. Controller tools that show the route or neighbour list reveal whether a hop is involved.</p>
+<p>For Long Range there are no hops to hide behind. A device that responds from the test position is reaching the controller itself, and one that fails needs a better controller location, not a repeater, because repeaters do not extend a star.</p>
+
+<h2>Mixing classic and Long Range on one controller</h2>
+<p>A controller with both radios can run a classic mesh and a Long Range star side by side. The mesh covers the house with many small devices, and the star reaches the outbuildings with a few.</p>
+<p>The two do not route for one another, so a classic repeater does nothing for a Long Range sensor. Where something in the middle of the range fails, the cause is the controller's position.</p>
+
+<h2>Adding locks and outdoor sensors safely</h2>
+<p>Bring the lock within a few metres of the controller for inclusion, scan its QR code, grant every class offered, and confirm Access Control in the details page. Only then fit it to the door and test the range from its final position.</p>
+<p>For an outdoor sensor, include it indoors first, since Long Range joins by provisioning anyway and a cold garden is a poor place to type keys.</p>
+
+<h2>Who should not worry about Long Range</h2>
+<p>A flat or small house with powered switches throughout is well served by the classic mesh, and the extra range adds nothing. A buyer chasing the label with a controller that does not support it ends up with a device that cannot join.</p>
+<p>The feature is for detached garages, workshops, long plots and farm buildings, where one link has to cross open ground.</p>
+
+<h2>The arithmetic behind the five digit PIN</h2>
+<p>Five decimal digits allow 100,000 combinations, so a guess at the PIN has a one in 100,000 chance. That is enough to confirm that the installer is holding the device they think they are, and it is not meant to be a secret for later use.</p>
+<p>The remaining 35 digits sit in the QR code and the full label. An installer who types only the PIN relies on the device and the controller to complete the rest of the exchange between them.</p>
+
+<h2>Network size changes with the topology</h2>
+<p>A classic Z-Wave network is limited to 232 nodes. Long Range raises the ceiling to up to about 4,000, which matters for commercial buildings and rarely for houses.</p>
+<p>A home with sixty devices is far below either limit, so capacity is not a reason to choose one over the other. Range and the radio's ability to reach the controller are the better ones.</p>
+
+<h2>Moving to a new controller carries the keys with it</h2>
+<p>Security keys live in the controller. A migration that copies the network, including the keys, keeps locks and sensors working without being touched, and one that does not leaves every secure device unable to talk to the new hub.</p>
+<p>A fresh start means excluding and re-including each secure device, which is tolerable for a dozen switches and miserable for a lock mounted in a door that needs a ladder to reach.</p>
+
+<h2>Reading the database entry for a product</h2>
+<p>The alliance's product listing for a device shows its certified command classes, supported security, frequency and whether it is Long Range capable. It is the most direct way to compare a device against a controller's capabilities before purchase.</p>
+<p>A listing that lacks a feature the box claims deserves a question to the maker, because certification covers what was tested and not what the packaging says.</p>
+
+<h2>A realistic inclusion sequence for a lock</h2>
+<p>Scan the QR code into the controller's provisioning list while the lock is still in its box, power it from fresh batteries within a few metres of the controller, and wait for it to announce itself. Accept every security class the prompt offers, then open the node's details and read the granted class.</p>
+<p>If the details show less than Access Control, exclude and repeat the sequence once. A second failure points to the controller's support for that class, not the lock.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.z-wave.com/learn" rel="nofollow noopener">Z-Wave Alliance: technology overview, security and Long Range</a></li>
+<li><a href="https://products.z-wavealliance.org/" rel="nofollow noopener">Z-Wave Alliance: certified product database, with regional frequency and Long Range support per product</a></li>
+<li><a href="https://answers.alarm.com/Partner/Installation_and_Troubleshooting/Z_Wave/General_Z-Wave/What_is_the_difference_between_Z_Wave_Security_2_%28S2%29_and_SmartStart" rel="nofollow noopener">Alarm.com: how S2 differs from SmartStart</a></li>
+<li><a href="https://www.support.getzooz.com/kb/article/1874-how-to-add-your-zen52-double-relay-to-homeseer/" rel="nofollow noopener">Zooz: adding a ZEN52 double relay to HomeSeer</a></li>
+</ul>

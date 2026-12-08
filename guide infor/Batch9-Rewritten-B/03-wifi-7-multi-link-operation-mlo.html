@@ -1,0 +1,101 @@
+<p>A Wi-Fi 7 box lists a combined speed across three bands, and the natural reading is that a phone will add them up. It will not. Multi-link operation lets one client keep more than one radio connection to one access point, and what that buys depends on how the client's radios are built, which links are available where the buyer lives, and whether anything else in the path can keep up.</p>
+
+<h2>A link is one band connection, not a new kind of speed</h2>
+<p>In multi-link operation, each connection on a band or channel is a link. An access point that serves 2.4, 5 and 6 GHz is an access point multi-link device, and it can offer several of those links to a client that supports the feature.</p>
+<p>The client still has a single identity on the network, with one address and one association. Software above the radio sees a single connection whose frames may travel on whichever link is best at the moment.</p>
+
+<h2>Both ends must be multi-link devices</h2>
+<p>Support is needed in the access point and in the client, and the client side is the scarcer half. A Wi-Fi 7 router serving a Wi-Fi 6 laptop behaves as a normal Wi-Fi 6 router for that laptop, band by band.</p>
+<p>Android describes how phones report the links they negotiated, which is a useful reminder that some handsets list Wi-Fi 7 on the box yet connect with a single link on a given network. Both devices have to opt in, and drivers have to expose it.</p>
+
+<h2>Simultaneous radios and shared radios are different hardware</h2>
+<p>A client with simultaneous transmit and receive, STR, has separate radios able to work on two links at once. That is the case where traffic can actually be spread across bands, and it needs more silicon and more antennas.</p>
+<p>A client that reuses one radio and hops between links, known as enhanced multi-link single radio or EMLSR, listens on two links but transmits on one at a time. ASUS draws this line in its own documentation, and it matters because a cheaper phone may do the second thing and not the first.</p>
+
+<h2>What each mode is good for</h2>
+<p>Simultaneous links can raise throughput by combining bands, though the real gain depends on traffic that is steady enough to spread. Switched links mainly improve responsiveness, since the client can use whichever band is clear at the instant it has something to send.</p>
+<p>A phone doing video calls benefits from the second, and a desktop with a large download benefits from the first. Anyone choosing hardware for one workload should check which style the client uses, since product literature seldom says so plainly.</p>
+
+<h2>The goals are latency and reliability before raw rate</h2>
+<p>The design target is lower worst-case delay. If a link suffers interference from a neighbour's microwave oven or a radar-triggered channel move, traffic can continue on the other link while the first recovers.</p>
+<p>A game or call that used to stutter for a second on a band change may not notice it. That is a more modest claim than "three times faster", and it is the more defensible one.</p>
+
+<h2>Dropping a link need not drop the connection</h2>
+<p>When a link has to be disabled temporarily, for example because a DFS channel must be vacated, the client can keep working on the remaining link. A single-band connection would have had to reassociate from scratch.</p>
+<p>This is the meaning of the "seamless" language in vendor material. It holds as long as at least one link survives, and it does not apply if all links share the same trouble, such as a router reboot.</p>
+
+<h2>Why 6 GHz availability decides how much you get</h2>
+<p>The third link usually sits on 6 GHz, and what that band allows depends on region. Some countries open the whole band, others a portion, and channel widths up to 320 MHz require a large contiguous block that may not be legal or free.</p>
+<p>A buyer in a region with a narrow 6 GHz allocation gets a smaller headline benefit from the same hardware. Checking the local rules for the country setting is a reasonable step before paying for a tri-band model.</p>
+
+<h2>The 2.4 GHz link is the slow companion</h2>
+<p>Many combinations pair 5 and 6 GHz for speed and keep 2.4 GHz as a long-range fallback. That link carries a fraction of the rate and adds a little in total, yet it keeps a connection alive far from the router, where the higher bands fail first.</p>
+<p>It is therefore the 2.4 GHz link that keeps a call going at the end of the garden, and the other two that serve the living room. MLO does not erase that difference in range.</p>
+
+<h2>Arithmetic of a headline rate</h2>
+<p>Take a client with two spatial streams. On a 320 MHz 6 GHz channel with the highest modulation, the radio's rate climbs into the multi-gigabit range, and the 802.11be specification fixes the exact figure for each combination of width, streams and modulation. Add a 5 GHz link at 160 MHz and the sum rises further.</p>
+<p>That sum is a physical rate for the best case. Protocol overhead, retransmissions and the gap between that rate and the file the user actually moves take a large share, and no page can quote the share without a test.</p>
+
+<h2>The wire often caps the result first</h2>
+<p>A gigabit Ethernet port carries 1,448 bytes of TCP payload in every 1,538 bytes on the wire, which is about 94 percent, or roughly 940 Mbps. A router with a 2.5 Gbps port tops out near 2.35 Gbps in the same way.</p>
+<p>A client that combines links to reach 3 Gbps over the air is capped by the port it reaches. Buyers upgrading the radio without checking the wired side often find that nothing improved.</p>
+
+<h2>Servers and internet plans cap it next</h2>
+<p>Most internet services will not push a single stream near a multi-gigabit rate, and a NAS with a single gigabit link or a spinning disk is no faster. The local test that shows Wi-Fi 7 off needs a source that can serve it, such as a fast SSD behind a multi-gig port.</p>
+<p>Anyone whose daily traffic is streaming and browsing is limited far below the radio, and gains lower latency rather than speed.</p>
+
+<h2>What association and security look like</h2>
+<p>The client associates once with the multi-link device, so the key exchange does not repeat for every band. The 6 GHz band requires WPA3, so a multi-link network that includes it must offer WPA3 on the rest of the links, or the client may be left with fewer links than expected.</p>
+<p>A mixed-mode network using older security for legacy devices can hold a Wi-Fi 7 client to a single link. Separating the SSIDs is the usual workaround.</p>
+
+<h2>What the client driver tells you</h2>
+<p>Settings on phones and operating systems vary in how they expose link status. Some show the current links and their channels, some show only the active one, and some show nothing beyond "Wi-Fi 7".</p>
+<p>When no status is shown, the access point's own client list is the only reliable view. It lists the links per client on firmware that supports it, and MikroTik documents the matching configuration for its own routers.</p>
+
+<h2>How to test near, far and noisy conditions</h2>
+<p>Run a sustained transfer to a wired server while standing in the same room as the router, then repeat from a far room and from a spot behind a wall. Note which links each position uses, if the status is visible, and record both the speed and the ping time.</p>
+<p>To test interference, start a large transfer on a neighbouring device on the same channel and watch whether the client's latency spikes less than it did on a single-band connection.</p>
+
+<h2>Why EMLSR clients behave oddly in a speed test</h2>
+<p>A switched client that listens on two links but transmits on one will show the speed of one link in a throughput run. Its benefit is in the first packet after a wait, which an iperf test across ten seconds averages away.</p>
+<p>Judging it by sustained throughput is like judging a sprinter by marathon time. Compare idle-to-first-response times, such as the ping after a few seconds of silence.</p>
+
+<h2>Who should not wait for it</h2>
+<p>A household with a few streaming devices and a modern Wi-Fi 6 router has little to gain, and the client side of the upgrade is the expensive part. Phones and laptops replace slowly, so the multi-link benefit arrives device by device over years.</p>
+<p>The opposite case is a home office with a Wi-Fi 7 laptop and a wired multi-gig connection, where the radio really is the bottleneck.</p>
+
+<h2>Planning an upgrade around real clients</h2>
+<p>List the devices that matter, such as the work laptop, the phone and the console, and check each for Wi-Fi 7 support and its antenna count. Then check the wired port of the access point and any switch behind it.</p>
+<p>Only then choose the router. Buying first and discovering that the clients are Wi-Fi 6 is the usual way to pay for a feature that sits unused.</p>
+
+<h2>Link steering decides which traffic rides which band</h2>
+<p>The standard lets the pair of devices map traffic categories to links, so a voice stream can ride the clearest link while a bulk download uses another. The mapping is negotiated, and a vendor may simply default to sending everything on every link.</p>
+<p>Whether a particular router exposes the mapping is a firmware question. When it does not, the only evidence of steering is behaviour: stable calls during a large download suggest the traffic was separated, and stutter suggests it was not.</p>
+
+<h2>A dedicated backhaul radio is a link you do not get</h2>
+<p>A tri-band mesh node that spends its 5 GHz or 6 GHz radio on the wireless link back to the main unit has that radio unavailable to clients. Marketing for the bundle still counts the band, yet a client cannot form a link on a radio that is busy carrying the backhaul.</p>
+<p>A wired backhaul leaves every radio free for clients. For anyone buying a mesh pack for MLO, whether the bands are shared with the backhaul matters as much as how many bands are listed.</p>
+
+<h2>Power draw is part of the design</h2>
+<p>Keeping two radios awake costs battery. Switched designs exist partly because a phone can sleep its second radio and wake it only when needed, trading peak speed for endurance.</p>
+<p>A laptop on mains power can afford simultaneous links, and a phone on a long day may not. Vendors often hold the phone back in firmware, so an identical chip can behave differently in two products.</p>
+
+<h2>Firmware maturity and the off switch</h2>
+<p>Some routers expose multi-link operation as a toggle and a few ship with it disabled or marked experimental. A client that connects with one link on such a router may be doing what it was told, and a settings page rather than a fault is the likely explanation.</p>
+<p>Checking that the toggle is on, that the SSID names for the bands match where the vendor requires it, and that the client driver is current covers most of the cases of an unexplained single link.</p>
+
+<h2>A decision example with two households</h2>
+<p>One household owns a Wi-Fi 7 laptop and a phone, and has a 2.5 Gbps wired port to a fast NAS. Their radio is the bottleneck and a simultaneous-link client can move closer to 2.35 Gbps, so the upgrade matters.</p>
+<p>Another owns a Wi-Fi 5 television, two Wi-Fi 6 phones and a gigabit internet plan. Nothing they own forms a second link, and the wired cap is already about 940 Mbps, so a router swap is a cost with no visible return.</p>
+
+<h2>What a reasonable result looks like</h2>
+<p>A multi-link laptop a few metres from the router, on a 2.5 Gbps wired server, can plausibly beat a single-link Wi-Fi 6 laptop by a wide margin on a sustained copy. A phone streaming video will show no change at all, because the stream needs a few tens of megabits and one link supplies that.</p>
+<p>Expectations should follow the traffic. If the test file is small, or the server is a spinning disk, the radio is not what is being measured.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://source.android.com/docs/core/connect/wifi-7" rel="nofollow noopener">Android: how the platform reports Wi-Fi 7 link information</a></li>
+<li><a href="https://www.asus.com/global/support/faq/1053342/" rel="nofollow noopener">ASUS: STR and EMLSR client differences</a></li>
+<li><a href="https://www.cisco.com/c/en/us/products/collateral/networking/wireless/wifi7-future-of-wireless-dg.html" rel="nofollow noopener">Cisco: Wi-Fi 7 design guide and link modes</a></li>
+<li><a href="https://manual.mikrotik.com/docs/wireless/wifi/multi-link-operation/" rel="nofollow noopener">MikroTik: multi-link operation deployment constraints</a></li>
+</ul>

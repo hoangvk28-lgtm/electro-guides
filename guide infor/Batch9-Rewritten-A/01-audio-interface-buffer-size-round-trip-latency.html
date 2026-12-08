@@ -1,0 +1,92 @@
+<p>A singer puts on headphones, hears a faint echo of their own voice a beat behind the vocal, and the session grinds to a halt. The usual advice is to drag the buffer slider to its lowest value, and that works until the audio starts crackling. This guide turns the slider into arithmetic, so the setting can be chosen on purpose and then checked with a measurement.</p>
+
+<h2>Where latency enters an interface chain</h2>
+<p>A sound passes through a microphone preamp, an analog to digital converter, the interface driver, the DAW, the driver again on the way out, a digital to analog converter and finally the headphone amplifier. Each stage holds samples briefly before handing them on.</p>
+<p>Only some of those delays are adjustable. The buffer size is the large one a user controls, while converter filtering and driver safety margins are fixed by the hardware and its software.</p>
+
+<h2>One buffer period is samples divided by sample rate</h2>
+<p>The conversion is a single division. A buffer of 128 samples at 48 kHz lasts 128 divided by 48,000, which is 2.67 ms. The same 128 samples at 44.1 kHz last 2.90 ms, because fewer samples arrive each second.</p>
+<p>Multiply by 1,000 to get milliseconds. A reader with a 256 sample buffer at 44.1 kHz can work out 5.80 ms in a few seconds with any phone calculator.</p>
+
+<h2>How the numbers move at 44.1, 48 and 96 kHz</h2>
+<p>At 44.1 kHz the common buffer sizes of 64, 128, 256 and 512 samples last 1.45, 2.90, 5.80 and 11.61 ms. At 48 kHz they last 1.33, 2.67, 5.33 and 10.67 ms. At 96 kHz the same four settings drop to 0.67, 1.33, 2.67 and 5.33 ms.</p>
+<p>That last row is why 96 kHz sessions look attractive for latency. The cost is that the computer must finish twice as many samples in each millisecond, so the processing load doubles even though the buffer time shrinks.</p>
+
+<h2>Input latency, output latency and round trip</h2>
+<p>Input latency is the delay between sound reaching the microphone and the samples becoming available to the DAW. Output latency is the delay between the DAW releasing samples and sound leaving the headphones. Round trip latency, abbreviated RTL, is the sum of both, and it is the figure a performer actually feels when monitoring through the computer.</p>
+<p>A driver that advertises a 128 sample buffer therefore implies at least two buffer periods in the loop, one in each direction. At 48 kHz that is 5.33 ms before any converter or driver overhead is counted.</p>
+
+<h2>Why measured RTL exceeds the buffer arithmetic</h2>
+<p>Converters use digital filters that delay the signal by a fixed amount, and that amount differs between models and sample rates. Many drivers also keep a small safety buffer so that a late callback does not produce a dropout. Some control panels fold that margin into the number they display, and others leave it out.</p>
+<p>The practical lesson is that the number printed beside the buffer slider is a lower bound. Only a loopback measurement reveals the true loop time.</p>
+
+<h2>ASIO, Core Audio and shared system paths</h2>
+<p>On Windows, an interface with its own ASIO driver talks to the DAW directly and bypasses the system mixer. The generic WASAPI shared path mixes every application together first, and Microsoft documents that shared mode adds its own buffering on top of the application's request. Choose ASIO for tracking whenever the manufacturer provides it.</p>
+<p>On macOS, Core Audio gives every class-compliant and driver-based interface a similar low overhead route, which is why Mac users rarely hunt for a separate driver. Buffer behavior still depends on the device, so the same measurement procedure applies on both platforms.</p>
+
+<h2>Direct monitoring skips the computer entirely</h2>
+<p>Many interfaces can route the input straight to the headphone output inside the hardware, before the signal ever reaches the DAW. That path is limited only by analog and converter delay, so the buffer slider no longer matters for what the performer hears. Recording still happens through the buffer, but it no longer disturbs the performance.</p>
+<p>The mixer panel for this feature usually appears as a knob labelled monitor mix or as a software routing window supplied with the driver. A performer who hears a doubled, flanged sound is often listening to the direct signal and the software return at the same time, so one of them should be muted.</p>
+
+<h2>What direct monitoring cannot reproduce</h2>
+<p>A guitarist using an amp simulator, a vocalist wanting a reverb on the headphone feed or a keyboardist playing a software instrument cannot hear those effects through a hardware path. The effects exist only inside the DAW, so the signal has to make the full round trip.</p>
+<p>Some interfaces include built-in DSP effects that run in the hardware mixer, which gives a limited amount of reverb or compression without the software delay. That is a feature of specific models rather than a general capability, and the effects are fixed by the manufacturer.</p>
+
+<h2>Plug-ins, lookahead and delay compensation</h2>
+<p>A limiter with lookahead holds the audio for a few milliseconds so it can see peaks coming. Linear-phase equalizers and convolution reverbs behave the same way. Each adds latency that no buffer setting can remove.</p>
+<p>Modern DAWs apply plug-in delay compensation so tracks stay aligned during playback. That compensation is helpful for mixing, and it is the reason a track armed for recording should carry no lookahead processors at all.</p>
+
+<h2>A repeatable loopback measurement</h2>
+<p>Connect an output of the interface to one of its inputs with a short cable. Create a track that plays a single click, arm a second track on that input, and record the returning click. Zoom in until the sample grid is visible and read the distance between the original click and the recorded one.</p>
+<p>Turn the sample count into time by dividing by the sample rate. A gap of 412 samples at 48 kHz is 8.58 ms. Repeat the test at each buffer size, since the result changes with the setting and the sample rate.</p>
+
+<h2>Reading the hidden margin in the result</h2>
+<p>Suppose a 128 sample buffer at 48 kHz implies 5.33 ms for two buffer periods and the measured loop shows 8.58 ms. The 3.25 ms difference is converter delay plus driver safety margin. That difference stays roughly constant when the buffer changes, so it tells a reader how much of the total is out of reach.</p>
+<p>Many DAWs offer a recording offset field that can be filled with the measured samples. Entering it moves recorded audio earlier on the timeline so overdubs line up with the tracks they were played against.</p>
+
+<h2>What the performer actually notices</h2>
+<p>Singers hear their own voice partly through the skull, so any electronic return that arrives late sounds like a separate echo. Drummers and percussive players notice delay in the feel of the hit, because the sound should arrive with the strike. Players of sustained instruments, such as pads or bowed strings, tolerate more delay before the timing feels wrong.</p>
+<p>No single threshold fits everyone, and the honest approach is to lower the loop time until the performer stops mentioning it. A vocalist on direct monitoring will not care what the buffer is set to.</p>
+
+<h2>A tracking profile</h2>
+<p>For recording, set the smallest buffer that runs without clicks, such as 64 or 128 samples at 48 kHz. Disable lookahead plug-ins on the chain of any track armed for recording, freeze heavy virtual instruments, and close other applications that compete for the processor.</p>
+<p>This profile is deliberately fragile. It is meant to be used for a take and then abandoned.</p>
+
+<h2>An overdubbing profile</h2>
+<p>When a part is being added against an existing mix, the performer hears the playback through the headphones and only the new input is live. A moderate buffer is fine because the playback is not time critical, as long as the offset field has been filled from the loopback test.</p>
+<p>Check one overdub by soloing the new track beside the old one and zooming in on a clear transient. A visible gap means the offset field is wrong.</p>
+
+<h2>A mixing profile</h2>
+<p>Mixing has no live input, so latency stops mattering. Raise the buffer to 512 or 1024 samples, which at 48 kHz is 10.67 or 21.33 ms, and let the processor spend its effort on plug-ins instead of on short deadlines. Lookahead limiters and linear-phase processors can then be used without reservation.</p>
+<p>Moving between the profiles by hand is tedious, so saving two named presets in the driver panel or the DAW is worth the few minutes it takes.</p>
+
+<h2>Clicks, pops and buffer underruns</h2>
+<p>A click is a gap in the stream. It happens when the processor misses the deadline imposed by the buffer, so the driver delivers an unfinished block. The cure is to double the buffer, which doubles the time the computer has to finish.</p>
+<p>If clicks persist even at 512 samples, the cause is probably elsewhere: a USB hub sharing bandwidth, a power saving mode throttling the processor, a wireless adapter interrupting at intervals, or a single plug-in with a heavy peak load. Disabling each in turn isolates the offender more efficiently than adjusting the buffer again.</p>
+
+<h2>Practical settings for small and large sessions</h2>
+<p>A solo vocalist recording a podcast with three plug-ins can run 128 samples at 48 kHz comfortably on most modern laptops. A 40 track session with several amp simulators and orchestral instruments should be tracked live at 256 samples or higher, or the heavy tracks should be frozen first.</p>
+<p>Adding tracks does not raise the buffer latency, but it does raise the chance of missing the deadline. That is why a template that behaves at 64 samples on an empty project may fail at the same setting once the arrangement fills.</p>
+
+<h2>Readers who should not chase the lowest buffer</h2>
+<p>A producer who builds beats with a MIDI controller and software instruments should care about the controller to sound delay, which is separate from the audio round trip. A podcaster who records a single microphone and edits later needs no live monitoring from the computer at all. For both of them, a larger buffer that never glitches beats a tiny one that occasionally does.</p>
+
+<h2>Sample rate is also a latency decision</h2>
+<p>Choosing 96 kHz purely to halve the buffer time is a trade, not a free gain. Files take twice the disk space, plug-ins that oversample work harder, and the processor must meet deadlines that arrive in half the time. A session that glitches at 64 samples and 48 kHz may behave at 128 samples and 96 kHz, since the time per buffer is identical at 1.33 ms, but the load per second is not.</p>
+
+<h2>Bluetooth headphones undo every buffer decision</h2>
+<p>A wireless headset adds its own encoding, transmission and decoding delay after the interface has finished its work. That delay sits outside the buffer, outside the loopback test and outside the control panel. A performer who monitors on Bluetooth earbuds will hear a lagging return whatever the driver is set to, so tracking should always use a cable.</p>
+
+<h2>The controller to sound delay is a different clock</h2>
+<p>Playing a software synthesizer from a MIDI keyboard involves the keyboard scan, the USB transfer, the instrument calculation and the output buffer. Only the last part is governed by the audio buffer. A keyboardist who feels sluggish response at 128 samples may find that dropping to 64 helps, but may also find the instrument itself is the slow stage because it applies a long internal attack or oversampling filter.</p>
+
+<h2>Reading a control panel without being misled</h2>
+<p>Driver panels often show latency in milliseconds beside the sample count, and the figure may be calculated for input only, output only or both. A panel that shows 2.7 ms at 128 samples and 48 kHz is describing one buffer period, so doubling it gives the minimum loop. When a panel shows a larger number than the arithmetic predicts, the difference is usually the safety buffer, and that is worth a note beside the loopback result.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://help.ableton.com/hc/en-us/articles/209072289-How-to-reduce-latency" rel="nofollow noopener">Ableton: how the DAW signal path creates latency and how to reduce it</a></li>
+<li><a href="https://support.focusrite.com/hc/en-gb/articles/207546885-What-is-latency-in-audio" rel="nofollow noopener">Focusrite: what latency is and how buffer pressure causes it</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows-hardware/drivers/audio/low-latency-audio" rel="nofollow noopener">Microsoft: low latency audio and the definition of round trip latency</a></li>
+<li><a href="https://www.audizer.com/audio-latency-guide/" rel="nofollow noopener">Audizer: current buffer setting tables and latency guidance</a></li>
+</ul>

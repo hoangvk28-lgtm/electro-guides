@@ -16,6 +16,16 @@ NOTES={
  'phantom-power-48v-condenser-dynamic-ribbon-mics':"Sibling: the published dynamic-vs-condenser-microphones mentions phantom power as one facet. This page owns ribbon safety, miswired XLR, patchbays, adapters and hot-plug transients.",
  'vpn-mtu-mss-fragmentation':"Sibling: jumbo-frames-and-mtu-explained (just published) owns MTU on the LAN and NAS throughput. This page owns the tunnel: encapsulation overhead, MSS clamping, and why PMTUD fails across a VPN.",
 }
+# Corrections to the bundle's own claims, found by the writers and verified here.
+# The bundle's facts are not authoritative: keep correcting them in place.
+FACT_FIXES={
+ 'dishwasher-drying-condensation-fan-heated-door-open':[(
+  'Plastics have low thermal mass and often retain pooled droplets even when glass and ceramic dry.',
+  'Plastic items are light and thin, so they store little heat in total and bead water rather than '
+  'sheeting it, which is why they stay wet after glass and ceramic have dried. Do not write that '
+  'plastic has low thermal mass: per gram it holds more heat than ceramic does.')],
+}
+
 by=collections.defaultdict(list)
 for r in rows: by[r['Cluster']].append(r)
 
@@ -39,7 +49,9 @@ for cluster,items in by.items():
         t=open(f,encoding='utf-8').read()
         heads=[html.unescape(re.sub('<[^>]+>','',h)) for h in re.findall(r'<h2>(.*?)</h2>',t)]
         heads=[h for h in heads if h not in DROP_BOILER]
+        fixes=dict(FACT_FIXES.get(slug,[]))
         claims=list(dict.fromkeys(html.unescape(re.sub('<[^>]+>','',c)).strip() for c in re.findall(r'Claim to verify: (.*?) Evidence:',t)))
+        claims=[fixes.get(c,c) for c in claims]
         srcs=list(dict.fromkeys(re.findall(r'href="(http[^"]+)"',t)))
         g=gap.get(slug,{})
         out+= [ "---","",f"## {r['Title']}","",f"- slug: `{slug}`",

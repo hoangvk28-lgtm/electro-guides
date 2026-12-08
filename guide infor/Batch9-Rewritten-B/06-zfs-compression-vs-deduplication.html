@@ -1,0 +1,101 @@
+<p>A new ZFS pool offers two switches that both promise more capacity from the same disks, and they are nothing alike. One is cheap, almost always safe and can be changed at any time. The other builds a table that the pool then depends on, costs memory the buyer may not have planned for, and cannot be cleanly undone. Treating them as a pair of equals is how a home NAS ends up swapping to disk.</p>
+
+<h2>Compression works on each block before it is written</h2>
+<p>When compression is on, ZFS shrinks each record as it is written and stores the smaller result. Reads decompress on the way out. Nothing about the data's identity changes, and every file stays independent of every other.</p>
+<p>LZ4 is the usual choice because it is fast enough that the disks, not the CPU, set the pace on most systems. OpenZFS documents the cost as comparatively low, and the compression ratio of a dataset is visible in its compressratio property.</p>
+
+<h2>Incompressible data costs almost nothing to try</h2>
+<p>ZFS keeps a record in compressed form only when the saving is worth having. Otherwise it stores the block as it was. A folder of already compressed photos and video therefore takes the same space with compression on, and wastes only a small amount of CPU on the attempt.</p>
+<p>That asymmetry is why compression is the default recommendation: the downside is bounded, and the upside on text, logs, documents and virtual disks is real.</p>
+
+<h2>Deduplication stores each unique block once</h2>
+<p>With dedup on, ZFS hashes every block and consults a table to see whether an identical block already exists. If so, it writes a reference and not a second copy. The table is the deduplication table, abbreviated DDT.</p>
+<p>The unit is the block, not the file, so two virtual machine images that share most of their contents can collapse to little more than one. The saving is invisible to applications, which see two normal files.</p>
+
+<h2>The table is the cost</h2>
+<p>Every unique block on the pool needs an entry, and every write must look its block up. When the whole table fits in memory the lookups are quick. When it does not, each write may trigger random reads from disk to fetch table entries, and write speed falls sharply.</p>
+<p>OpenZFS's own documentation warns about this, and FreeBSD's handbook repeats the caution. Newer releases have reworked the table to soften it, yet the principle that capacity savings are paid for in memory has not gone away.</p>
+
+<h2>Sizing the table with arithmetic you can repeat</h2>
+<p>One tebibyte of unique data at the default 128 KiB record size is 8,388,608 blocks. The table costs a few hundred bytes per unique block and has to stay resident to be fast. Assuming 320 bytes per entry for this sum, a labelled assumption and not a published constant, that is about 2.5 GiB of table, and the pool's own report gives the real size.</p>
+<p>The same terabyte written at 16 KiB records is 67,108,864 blocks and about 20 GiB. Record size is therefore the lever that decides whether dedup is tolerable, and small-record workloads such as databases are the worst fit.</p>
+
+<h2>Estimating a ratio before turning it on</h2>
+<p>The zdb tool can simulate deduplication on an existing pool and print a histogram of duplicate blocks together with the projected ratio. It reads the whole pool, so it takes time and adds load, and it is best run when the system is quiet.</p>
+<p>A projected ratio near 1.0 means almost no duplicates and the table would be pure overhead. A ratio of 1.2, a 20 percent saving, rarely justifies the memory, while something above 3 starts to warrant a conversation.</p>
+
+<h2>Compressibility depends on what is stored</h2>
+<p>Text, source code, logs, databases and many virtual machine images compress well, often to half their size or better. JPEG photos, H.264 video, MP3 and ZIP archives have already been compressed and gain nothing.</p>
+<p>The compressratio property of a real dataset beats any rule of thumb. A mixed home share often settles somewhere between 1.1 and 1.5, which is still free capacity for the price of a property.</p>
+
+<h2>Record size interacts with both features</h2>
+<p>Larger records give the compressor more to work with and produce fewer table entries, which is why a media dataset benefits from a 1 MiB record. Small records compress poorly and bloat the table.</p>
+<p>The disk's sector size adds a rounding step: with 4 KiB sectors, a 16 KiB record that compresses to 5 KiB still occupies 8 KiB. Matching the recordsize property to the workload matters before any ratio can be trusted.</p>
+
+<h2>Dedup is a pool-wide table, enabled per dataset</h2>
+<p>The property is set on a dataset, but the table belongs to the pool, so blocks written by different dedup-enabled datasets can match each other. A single dataset with the property on can hold the table at a manageable size, provided its contents are the only ones that use it.</p>
+<p>Keeping dedup to one purpose-built dataset, such as a repository of near-identical backups, limits how much of the pool depends on the table.</p>
+
+<h2>Turning dedup off does not undo it</h2>
+<p>Setting dedup to off changes only how new writes are handled. Blocks that were already stored by reference stay shared, and their entries stay in the table, so the memory pressure and the table dependency remain until those blocks are rewritten.</p>
+<p>Many administrators discover this after the fact, expecting disk usage to rise and memory to fall immediately. Neither happens, and a pool destroyed by a table that no longer fits cannot be rescued by flipping a switch.</p>
+
+<h2>How to actually get rid of dedup</h2>
+<p>The clean route is to copy the data into a new dataset that has dedup off, using zfs send and receive or a plain file copy, then destroy the old one. That rewrites every block as an independent copy and drops the table entries.</p>
+<p>The step needs free space for the expanded data, so a pool that depends on a 3x ratio needs roughly triple the capacity during the move. Check the numbers before starting, not halfway through.</p>
+
+<h2>Snapshots and clones are not deduplication</h2>
+<p>A snapshot preserves old blocks because ZFS is copy-on-write, and a clone starts as a writable view of a snapshot. Both share blocks by construction and cost no table entries.</p>
+<p>Creating twenty virtual machines from one template through clones saves nearly everything dedup would save, with no table at all. The sharing erodes as each clone is changed, but the cost of that is nothing more than ordinary space use.</p>
+
+<h2>Dedup and encrypted data</h2>
+<p>Blocks encrypted under different keys never match, so duplicates cannot be found across datasets that use separate keys. Backup software that encrypts before ZFS sees the data produces ciphertext that is unique every time.</p>
+<p>A pool of encrypted backups from several sources is a poor candidate for dedup whatever the underlying files hold. The same holds for archives from tools that deduplicate and encrypt by themselves.</p>
+
+<h2>Recommended settings for common workloads</h2>
+<p>For a media library, use compression with a large record size and leave dedup off. For documents and general shares, LZ4 and the default record size are a safe baseline. For database data, match the recordsize property to the database page size and keep compression on.</p>
+<p>For virtual machine storage, prefer clones from a template over dedup. Reserve dedup for a repository where repeated full copies are the whole purpose and a measured ratio justifies the memory.</p>
+
+<h2>Who should not enable dedup</h2>
+<p>Anyone with 8 GiB of RAM and several terabytes of varied data is outside the safe zone, as is anybody who cannot rebuild the pool if the table fails to import cleanly. A small home NAS with photos, video and a laptop backup gets no return worth the risk.</p>
+<p>The people who benefit are few: those with an estimated ratio well above 2, spare memory, and a dedicated dataset.</p>
+
+<h2>A migration path for a pool that is already struggling</h2>
+<p>Measure first. The pool's status output with the dedup histogram flag shows entry counts and sizes, and the system's memory statistics show whether the table is being evicted. If writes are slow and the table exceeds memory, the fix is the copy-out described above.</p>
+<p>Plan it as a project with a verified backup beforehand, since a move of this size is a good time to learn whether the backup restores.</p>
+
+<h2>LZ4 or zstd</h2>
+<p>LZ4 is the conservative choice, quick on both compression and decompression. Zstd offers levels that trade CPU time for a tighter result, and a low level often beats LZ4's ratio at a modest cost on a modern processor.</p>
+<p>The deciding factor is the CPU of the machine. A small ARM or Atom-class NAS gains little from a high zstd level and loses throughput, while a desktop-class processor can afford it on a cold archive dataset that is written once and read rarely.</p>
+
+<h2>Zeros cost nothing when compression is on</h2>
+<p>A block that contains only zeros is stored as a hole rather than as data once compression is enabled. A virtual disk image with a large empty area therefore takes only the space of what is actually inside it.</p>
+<p>That is a quiet source of savings on thinly used VM disks and one more reason to turn compression on by default, even where the ratio on ordinary files is small.</p>
+
+<h2>Reading the ratios without mixing them up</h2>
+<p>The compressratio property belongs to a dataset and describes how well its data shrank. The dedup ratio in the pool listing belongs to the whole pool and describes how many references share each stored block.</p>
+<p>They multiply in effect, but they are measured differently and neither includes the savings from snapshots or clones. A page that quotes one combined figure is hiding which mechanism produced it.</p>
+
+<h2>The table competes with the cache</h2>
+<p>ZFS uses RAM as its adaptive read cache, and the table draws from the same memory. A table that grows takes space away from cached file data, so reads slow even where nothing is being written.</p>
+<p>Limits on the cache and the table interact in ways that are easy to misjudge. Watching memory statistics during a heavy copy is the dependable way to see which one is winning.</p>
+
+<h2>Putting the table on fast storage</h2>
+<p>OpenZFS allows a dedicated allocation class for the table, so it can live on a pair of fast SSDs instead of competing for RAM. That improves lookups when the table is large, and the devices must be mirrored, because losing them loses the pool.</p>
+<p>It turns a memory problem into a redundancy problem, which is a fair trade for a deliberate repository and an unnecessary one for a general-purpose home pool.</p>
+
+<h2>Deleting deduplicated data is slow</h2>
+<p>Removing a large dataset or snapshot on a deduplicated pool means updating a table entry for every block released, and with a table that spills to disk that work runs for a long time. On a large pool that can stretch far beyond the time an ordinary delete takes.</p>
+<p>It is a hidden cost of the choice, not just the write path, and it applies to the moment someone finally decides to get out.</p>
+
+<h2>A small worked comparison on one dataset</h2>
+<p>Consider 2 TiB of virtual machine images, written at 64 KiB blocks. Compression at a ratio of 1.6 leaves about 1.25 TiB, with no extra memory use. Dedup at an assumed ratio of 2 would leave roughly 1 TiB before compression, but it needs a table of about 17 million entries, which at the same assumed 320 bytes each is around 5 GiB.</p>
+<p>The extra saving of a few hundred gibibytes has to be weighed against five gibibytes of table that must stay fast. On a machine with 16 GiB of memory, that is a poor exchange, and it is the kind of sum worth doing before the property is set.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Data%20Storage/Compression.html" rel="nofollow noopener">OpenZFS: compression algorithms and their cost</a></li>
+<li><a href="https://openzfs.github.io/openzfs-docs/Basic%20Concepts/Data%20Storage/Deduplication.html" rel="nofollow noopener">OpenZFS: deduplication and the deduplication table</a></li>
+<li><a href="https://openzfs.github.io/openzfs-docs/Performance%20and%20Tuning/Workload%20Tuning.html" rel="nofollow noopener">OpenZFS: workload tuning, record size and DDT behavior</a></li>
+<li><a href="https://docs.freebsd.org/en/books/handbook/zfs/" rel="nofollow noopener">FreeBSD Handbook: ZFS operational guidance and warnings</a></li>
+</ul>

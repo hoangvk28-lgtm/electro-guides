@@ -1,0 +1,104 @@
+<p>A VPN connects, pings work, and SSH logs in, yet a website half-loads and a large upload freezes at the same byte count every time. That pattern points at packet size, and the packets in question are the ones wrapped inside the tunnel. This page is about the tunnel's own overhead and the checks that break across it, which is a different question from choosing a frame size for the local network or a storage server.</p>
+
+<h2>Every tunnel header comes out of the payload</h2>
+<p>The physical link carries at most 1,500 bytes per packet in the common Ethernet case. A tunnel wraps each inner packet in an outer IP header and a tunnel header, so the inner packet has to be smaller by exactly the size of that wrapper.</p>
+<p>WireGuard over IPv4 adds 60 bytes, from a 20 byte IP header, 8 bytes of UDP and 32 bytes of its own framing (a 16 byte header and a 16 byte authentication tag), and it adds 80 over IPv6. That is why 1420, which is 1,500 minus the larger overhead, is the usual MTU for carrying IPv4 and IPv6 over a 1500 byte underlay.</p>
+
+<h2>Overhead differs by protocol and cipher</h2>
+<p>IPsec in tunnel mode adds an outer header, the ESP header, padding and an integrity tag, and the total moves with the cipher and with whether NAT traversal wraps the packet in UDP. The exact overhead for a given configuration has to be read from the gateway, and a single quoted figure is not safe to reuse.</p>
+<p>GRE adds 24 bytes, a 4 byte GRE header plus a 20 byte outer IPv4 header. Cisco's DMVPN troubleshooting page, which stacks GRE with IPsec, suggests a tunnel MTU of 1400 and an MSS of 1360. OpenVPN's mssfix option defaults to 1450. All of these are starting points for tuning, not universal truths.</p>
+
+<h2>Why the packet cannot just be split</h2>
+<p>IPv4 routers may fragment a packet that is too large for the next link, but most modern traffic sets the do-not-fragment bit, which forbids it. A router that meets an oversized packet with that bit set must discard it and send back an error.</p>
+<p>That error is the foundation of path MTU discovery. The sender learns the limit from the failure and shrinks its packets, provided the failure notice reaches it.</p>
+
+<h2>How path MTU discovery depends on ICMP</h2>
+<p>RFC 1191 defines the IPv4 method: the router returns an ICMP destination unreachable message, code 4, "fragmentation needed", carrying the next-hop MTU. The sender then lowers its packet size for that destination.</p>
+<p>IPv6 uses the Packet Too Big message in ICMPv6, and it is not optional, because IPv6 routers never fragment in transit. The smallest MTU an IPv6 link may have is 1280 bytes.</p>
+
+<h2>What a black hole looks like</h2>
+<p>If a firewall on the way discards those ICMP messages, the sender never learns the limit and keeps sending full-size packets that die silently. The connection then works for anything small and stalls for anything large.</p>
+<p>Palo Alto's troubleshooting notes for GlobalProtect describe the same signature: the handshake completes, early data flows, and the transfer hangs as soon as full-size segments begin. A TLS handshake is a classic trigger, because a certificate chain fills several segments.</p>
+
+<h2>Why a small ping passes while a website stalls</h2>
+<p>A default ping carries 32 or 56 bytes of data, which fits any tunnel. A web page needs full TCP segments, and the first full-size one hits the limit. The tools used to check "is the VPN up" never test the size at which it breaks.</p>
+<p>That is also why a login shell works and a file copy over the same link hangs. Interactive typing sends tiny packets, while bulk transfer sends the largest the sender is willing to use.</p>
+
+<h2>What MSS is and what it excludes</h2>
+<p>The TCP maximum segment size states how much data each side will accept in one segment, excluding the IP and TCP headers. On plain Ethernet that is 1,460 bytes for IPv4, which is 1,500 minus 20 and 20, and 1,440 for IPv6 with its 40 byte header.</p>
+<p>Each side announces its value in the SYN packet. Both then use the smaller of the two, so lowering the number in a SYN passing through a router lowers the segment size for the whole connection.</p>
+
+<h2>How clamping works at the tunnel edge</h2>
+<p>A gateway that knows the tunnel's MTU can rewrite the MSS option in SYN packets as they pass through. Linux's iptables TCPMSS target does this either to a fixed value or to the interface's path MTU, and commercial firewalls have an equivalent setting.</p>
+<p>With the clamp in place, TCP endpoints never send a segment that would need an ICMP rescue. It works without any ICMP feedback, so it fixes black holes on networks that block it.</p>
+
+<h2>Where clamping does nothing</h2>
+<p>The MSS option exists only in TCP. A UDP application sends datagrams of whatever size it chooses, and clamping cannot touch them. DNS responses with many records, some VoIP packets and tunnels carried over UDP are the cases that still break.</p>
+<p>QUIC avoids part of this by starting at a minimum datagram size of 1,200 bytes, which fits within nearly every tunnel, and by probing upward itself. Applications that do neither depend on the interface MTU being right.</p>
+
+<h2>Interface MTU versus MSS clamp</h2>
+<p>Setting the tunnel interface's MTU makes the operating system split outgoing inner packets and also feeds into path MTU discovery for forwarded traffic. It covers TCP, UDP and ICMP alike, including traffic the gateway itself originates.</p>
+<p>A clamp is narrower and cheaper to reason about but covers TCP SYN packets only. Many deployments use both: a conservative interface MTU for everything and a clamp so that TCP does not rely on ICMP at all.</p>
+
+<h2>IPv4 fragmentation as a stopgap</h2>
+<p>If a sender clears the do-not-fragment bit, the gateway can split large packets into pieces, and the far end reassembles them. This works, at the price of extra processing, reduced throughput and sensitivity to loss, since one lost piece discards the whole packet.</p>
+<p>Some firewalls drop fragments, and some NAT devices cannot track them. Relying on fragmentation moves the problem rather than removing it, which is why correct MTU and MSS values are the better answer.</p>
+
+<h2>Nested tunnels compound the loss</h2>
+<p>DSL services that use PPPoE lower the link MTU to 1492, because PPPoE takes 8 bytes of header, as RFC 2516 describes. A WireGuard tunnel run over that connection has 1,492 minus 60, so 1,432, available for inner packets if the outer path is IPv4.</p>
+<p>Put a second tunnel inside the first, as with a site link carrying a remote user's VPN, and each layer subtracts its own wrapper. The sums are simple, though people forget to repeat them for each layer.</p>
+
+<h2>Finding the largest working packet safely</h2>
+<p>Send pings with the do-not-fragment option and a chosen payload size, and move the size up and down until the largest one succeeds. On Linux, ping -M do -s 1372 sends 1,372 bytes of data, and the packet on the wire is 28 bytes larger because of the ICMP and IP headers, so 1,400 in total.</p>
+<p>Windows uses ping -f -l, and macOS uses ping -D -s. Test through the tunnel to a host on the far side and not to the gateway itself, because the gateway may answer a path that the real destination cannot take.</p>
+
+<h2>Doing the search for IPv6</h2>
+<p>For IPv6 the header is 40 bytes and ICMPv6 adds 8, so the overhead on top of the ping payload is 48 bytes and not 28. A payload of 1,232 therefore makes a 1,280 byte packet, the minimum every IPv6 link must carry.</p>
+<p>If the Packet Too Big message arrives, ping says so outright, which helps a lot. If a size fails with no message at all, something on the path is discarding the feedback.</p>
+
+<h2>Choosing a value without over-reducing</h2>
+<p>Take the largest working packet and subtract nothing if it was measured through the whole tunnel, or use the arithmetic from the overhead sums when the path varies. Lowering MTU well below the need, say to 1,280 everywhere, costs a measurable share of efficiency on every packet.</p>
+<p>The per-packet cost is easy to compute: a 40 byte header on a 1,400 byte packet is about 2.9 percent, and the same header on a 1,200 byte packet is 3.3 percent. Small, but it adds up on a link that is already the bottleneck.</p>
+
+<h2>Testing TCP, UDP and a real application</h2>
+<p>After each change, run a long TCP transfer, a UDP test at a size that matches the application, and the actual application. A change that fixes web pages may leave a video call with broken audio, since the call uses UDP.</p>
+<p>iperf with a chosen UDP length and the do-not-fragment option reveals whether UDP packets survive. If TCP works and UDP does not, the clamp is in place and the interface MTU is still wrong.</p>
+
+<h2>Who should leave the defaults alone</h2>
+<p>A single user on a mainstream VPN client over ordinary home broadband is usually served by the vendor's default, which was chosen for this case. Hand-tuning without a symptom risks making things worse, and the symptom to wait for is a stall at a fixed size.</p>
+<p>Those running site-to-site links, nested tunnels or DSL with PPPoE are the ones who need the sums.</p>
+
+<h2>Documenting a stable value</h2>
+<p>Record the outer interface MTU, the overhead for each layer, the resulting tunnel MTU, the clamp value and the date of the ping search. A later firmware change, a move from IPv4 to IPv6 or a new provider can shift one number, and the note shows which.</p>
+<p>The note should say which path was tested, since a mobile network and a home line can differ by tens of bytes.</p>
+
+<h2>Which ICMP messages a firewall must let through</h2>
+<p>Blanket blocking of ICMP is a common hardening habit, and it is exactly what creates black holes. For IPv4 the message that has to pass is destination unreachable with code 4, and for IPv6 it is Packet Too Big, ICMPv6 type 2.</p>
+<p>Echo requests can stay blocked without harm to discovery, though blocking them also makes the ping search in this page impossible. Allowing the two error messages and nothing else is a defensible minimum.</p>
+
+<h2>Computing the clamp from the tunnel MTU</h2>
+<p>The MSS for a given tunnel MTU is that MTU minus the inner IP header and the 20 byte TCP header. A tunnel MTU of 1420 carrying IPv4 gives 1420 minus 40, which is 1380. The same tunnel carrying IPv6 inside gives 1420 minus 60, which is 1360.</p>
+<p>A single clamp value therefore cannot be right for both families on one tunnel. Where both are in use, the lower figure protects both at the cost of a few bytes on the IPv4 side.</p>
+
+<h2>A worked stack: PPPoE, then WireGuard, then IPv6 inside</h2>
+<p>Begin with the 1,492 byte PPPoE link. The outer packet of the VPN is IPv4, so WireGuard adds 60 bytes and leaves 1,432 for the inner packet. If the inner traffic is IPv6, its minimum of 1,280 still fits, with 152 bytes to spare.</p>
+<p>Switch the outer path to IPv6, which adds 80, and the figure falls to 1,412. The same router and the same client can need a different setting after a provider changes address families, so the value belongs in the documentation with the family it was calculated for.</p>
+
+<h2>Why the problem returns after an apparent fix</h2>
+<p>A server-side change can fix one path and leave another. A clamp on the gateway protects traffic that crosses it, and a laptop that connects through a hotel network with its own tunnel adds another layer the gateway never sees.</p>
+<p>Mobile carriers also vary in how they handle large packets, and roaming users move between networks without noticing. A symptom that appears only on one network is a hint that its path has extra overhead.</p>
+
+<h2>Why a bigger tunnel MTU is not a free upgrade</h2>
+<p>Raising the tunnel interface above what the outer path can carry makes things worse, because every full-size packet is then fragmented or dropped. The setting only helps when the outer path is known to carry the extra bytes, for instance on a link with a larger MTU end to end.</p>
+<p>Some operators run jumbo-sized paths between sites, and there a larger tunnel value is sensible. On the public internet, 1,500 is the ceiling to plan around.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://live.paloaltonetworks.com/t5/globalprotect-articles/troubleshooting-globalprotect-mtu-issues/ta-p/384894" rel="nofollow noopener">Palo Alto Networks: GlobalProtect MTU symptoms and fixes</a></li>
+<li><a href="https://www.cisco.com/c/en/us/support/docs/security/dynamic-multipoint-vpn-dmvpn/111976-dmvpn-troubleshoot-00.html" rel="nofollow noopener">Cisco: DMVPN troubleshooting, MTU and MSS values</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc1191" rel="nofollow noopener">RFC 1191: path MTU discovery for IPv4</a></li>
+<li><a href="https://www.wireguard.com/papers/wireguard.pdf" rel="nofollow noopener">WireGuard: whitepaper with the message format behind the overhead sums</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc2784" rel="nofollow noopener">RFC 2784: GRE header format</a></li>
+<li><a href="https://www.rfc-editor.org/rfc/rfc2516" rel="nofollow noopener">RFC 2516: PPPoE and its 8 byte header</a></li>
+<li><a href="https://www.avanet.com/en/kb/sophos-firewall-mtu-mss-vpn/" rel="nofollow noopener">Avanet: MTU and MSS settings for a Sophos firewall VPN</a></li>
+</ul>

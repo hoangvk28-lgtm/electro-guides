@@ -1,0 +1,102 @@
+<p>A monitor advertises variable refresh rate, the game runs in a borderless window because alt-tabbing is easier, and the picture tears or stutters anyway. Guides tell the reader to switch on every related setting at once, which works by luck and teaches nothing. Six separate things decide whether variable refresh works in a window, and each can be checked alone.</p>
+
+<h2>How variable refresh changes display timing</h2>
+<p>A fixed-refresh display scans out a new image at regular intervals, whether or not the game has one ready. With variable refresh, the display waits for the graphics card to finish a frame and then starts the scan. The refresh follows the frame rate, within the range the display supports.</p>
+<p>This removes tearing without the stutter that fixed-refresh vertical sync adds when a frame misses its slot.</p>
+
+<h2>Exclusive fullscreen, borderless and flip model</h2>
+<p>A game in exclusive fullscreen owns the display output, which long gave it the most direct path. A game in a borderless window shares the desktop with the compositor, which blends all windows together. Modern Windows can present a window's content with a flip model, in which the game's buffer is handed to the display with little or no copying.</p>
+<p>Microsoft's explanation of full-screen optimisations describes how many games that ask for exclusive fullscreen now get a flip-model path that behaves almost the same.</p>
+
+<h2>Why the old windowed path blocked variable refresh</h2>
+<p>Older presentation methods copied the game's image into the desktop and composed it with everything else. The desktop runs at the display's fixed refresh rate, so the game's own timing was lost. Variable refresh needs the display to follow the game, and a compositor that sets the timing defeats it.</p>
+<p>This is the reason variable refresh traditionally worked only in exclusive fullscreen.</p>
+
+<h2>Windows optimisations for windowed games</h2>
+<p>Windows 11 includes a setting called optimisations for windowed games. It lets compatible DirectX 10 and 11 titles that run windowed or borderless use the flip model presentation, bringing lower latency and allowing variable refresh. It does not apply to DirectX 12 titles, which already use flip presentation, or to older graphics interfaces.</p>
+<p>The switch lives in the graphics section of the display settings, as a default for all games and as a per-app option.</p>
+
+<h2>When the setting changes nothing</h2>
+<p>A game that already uses a flip-model swap chain gains nothing from the switch. A game that runs in true exclusive fullscreen is also unaffected. The setting matters only for older titles that run windowed on the legacy path, so a reader whose game is a recent DirectX 12 title can skip it.</p>
+
+<h2>GPU driver variable refresh settings and display ranges</h2>
+<p>The driver has its own control for variable refresh, with an option for full screen only and another for windowed and full screen. The window option must be enabled for a borderless game to benefit. NVIDIA's control panel documentation describes the choices, and AMD's driver has an equivalent setting.</p>
+<p>The display must also have variable refresh enabled in its own menu, and it must be connected over a link that supports it.</p>
+
+<h2>The supported range is the real limit</h2>
+<p>Every display supports variable refresh only within a range, for example 48 to 144 Hz. Inside the range, the screen follows the game. Outside it, the screen reverts to fixed behaviour or to a compensation scheme, and tearing or stutter can return. A range that starts at 48 means a game at 40 frames per second is below the window.</p>
+<p>The range is usually listed in the driver's panel or in the display's own information page.</p>
+
+<h2>Frame caps near the top of the VRR range</h2>
+<p>A game that runs faster than the display's maximum refresh leaves the range at the top. The display then has to decide whether to wait or to tear. Setting a frame cap slightly below the maximum keeps the frame rate inside the range at all times.</p>
+<p>The cap prevents repeated entries into fixed-refresh behaviour, which show up as small stutters or a sudden rise in input delay.</p>
+
+<h2>Where to set the cap</h2>
+<p>A cap in the driver or in the game's own settings is usually more consistent than one applied by a third-party tool. An in-engine cap generally gives the best frame pacing. A driver-level cap is a good fallback for games that lack the option. Pick one and avoid stacking several.</p>
+
+<h2>Low frame-rate compensation</h2>
+<p>When the frame rate falls below the bottom of the range, some drivers repeat each frame, so the display refreshes at a multiple of the game's rate and stays in range. A game at 30 frames per second can be shown at 60 Hz with each frame doubled. The scheme works best when the top of the range is at least about twice the bottom, which is an approximate rule and not a hard limit.</p>
+<p>Whether it is active depends on the display and the driver, and a narrow range such as 48 to 75 Hz leaves no room for it.</p>
+
+<h2>Overlays, capture tools and presentation conflicts</h2>
+<p>Overlays from chat programs, game launchers, performance monitors and recording tools hook into the presentation path. Some of them force the game back to a copy-based path or add a layer that disables variable refresh. The symptom is that the feature works with overlays off and fails with them on.</p>
+<p>Turning them off one at a time isolates the culprit, since each hooks the game in a different way.</p>
+
+<h2>Testing with frame-time graphs and display indicators</h2>
+<p>A frame-time graph from a monitoring overlay shows each frame's duration as a line. A flat line indicates steady pacing, and spikes mark stutters. Many displays also have an on-screen indicator for the current refresh rate, and watching it track the frame rate proves that variable refresh is active.</p>
+<p>If the indicator stays at the maximum while the frame rate wobbles, the display is in fixed-refresh mode.</p>
+
+<h2>Changing one thing at a time</h2>
+<p>Begin with the game in exclusive fullscreen, where variable refresh is most likely to work. Then move to borderless with the windowed optimisation off, and then on. Then enable the driver's windowed option. Test with overlays off, and add them back at the end. Each step answers one question.</p>
+
+<h2>Diagnosing flicker and black-screen transitions</h2>
+<p>Switching between fullscreen and windowed modes, or alt-tabbing, can make the display blank for a moment as the mode changes. Some panels, particularly OLED panels, show a brightness flicker when the frame rate swings widely, since the refresh changes affect the drive of the pixels. A steady cap reduces both.</p>
+<p>A black screen that does not recover may be a driver or cable problem and has little to do with the optimisation settings.</p>
+
+<h2>Per-game settings versus global settings</h2>
+<p>A global change affects every program, including those that behave badly with it. A per-game override limits the risk to one title. The sensible approach is to leave the global setting at its default and change it for the specific game that needs it, keeping a record of what was changed.</p>
+
+<h2>Who should leave these settings alone</h2>
+<p>A player who uses exclusive fullscreen and sees no tearing has no reason to switch to windowed play. A desktop with a fixed-refresh monitor gets nothing from the variable refresh settings. A very fast game at a frame rate far above the display's range benefits more from a frame cap than from any presentation switch.</p>
+
+<h2>Frame-time arithmetic for a capped game</h2>
+<p>A 144 Hz display refreshes every 6.94 ms at its fastest. Suppose the game is capped at 140 frames per second. That asks for a new frame every 7.14 ms, so the display always has a little time to spare and never sees a frame arrive before it is ready. At the other end, a range that starts at 48 Hz allows a slowest frame time of 20.83 ms before the display must act on its own.</p>
+<p>Frame time is the reciprocal of frame rate, so a reader can check any cap by dividing 1,000 by the figure.</p>
+
+<h2>Frame doubling in numbers</h2>
+<p>A game at 30 frames per second produces a frame every 33.3 ms. If the display's range tops out at 144 Hz and starts at 48, the driver can show each frame twice, giving 60 Hz, or three times, giving 90 Hz. Both land inside the range, and the picture stays free of tearing, though the motion is still 30 frames per second.</p>
+
+<h2>V-sync settings alongside variable refresh</h2>
+<p>A common arrangement is variable refresh on, the driver's vertical sync on, and the game's own vertical sync off, together with a frame cap. The driver option only takes effect when the frame rate tries to exceed the range, and a cap prevents that from happening. Leaving the game's sync on as well may add a second queue and latency.</p>
+<p>Read the driver's documentation before changing it, because the names and defaults differ between vendors and releases.</p>
+
+<h2>Finding out which DirectX version a game uses</h2>
+<p>The game's store page or settings menu usually names the graphics interface, and many titles offer a choice between DirectX 11 and 12. Choosing the version that matches the optimisation rules can decide whether the windowed switch is useful. A title that offers both may behave differently in each, so test the two before settling.</p>
+
+<h2>Several monitors with different refresh rates</h2>
+<p>Windows composes the desktop for every connected display, and a second screen at a different refresh rate can influence the timing of windowed content. Reports of stutter in borderless windows often involve a video playing on a second monitor. Closing the video, or running the game in exclusive fullscreen on the primary display, shows whether the second screen is involved.</p>
+
+<h2>Cable and link requirements</h2>
+<p>Variable refresh needs a link and a display that support it, and the connection type matters. Some displays offer the feature on one input and not another, and some need a menu setting to be switched on. A display that shows a refresh indicator only on one of its ports is telling the reader which cable to use.</p>
+
+<h2>Reading the driver's compatibility status</h2>
+<p>Driver panels may list a display as validated or as compatible but not tested. A validated entry means the vendor has checked the display's behaviour across its range, while an untested entry may still work. Flicker or blank screens on an untested display are reasons to try a lower upper limit, with a cap a few frames below it.</p>
+
+<h2>Why a game can look smooth in the graph and still feel wrong</h2>
+<p>Variable refresh removes tearing and the sudden stutter of a missed refresh, but it cannot hide uneven frame delivery. A game that alternates 6 ms and 14 ms frames shows a steady average and still feels uneven, even with variable refresh working perfectly. The frame-time graph, not the frame counter, shows this pattern, and the cure lies in the game's settings or the processor load.</p>
+
+<h2>Launchers and anti-cheat layers</h2>
+<p>Some launchers inject their own overlay and some anti-cheat systems restrict what other tools can hook. A game that behaves differently when started from a launcher than when started directly is a strong hint that a layer is altering the presentation. Testing both start routes costs a minute and often names the cause.</p>
+
+<h2>A short test plan for one evening</h2>
+<p>Pick one game, one cap and one display mode. Record a two-minute run with the frame-time graph visible, and note the refresh indicator. Change a single setting, repeat the run, and compare the graphs. After four or five changes the useful settings stand out, and the rest can be reverted.</p>
+
+<h2>When borderless is simply the wrong choice</h2>
+<p>A competitive player who needs the lowest delay may still prefer exclusive fullscreen or a game's own flip-model fullscreen option, since the path is shortest there. A player who streams, uses a second screen and switches windows constantly will accept a little extra delay for convenience. The settings above serve the second kind of player, not the first.</p>
+<h2>Research references</h2>
+<ul>
+<li><a href="https://support.microsoft.com/en-us/windows/optimizations-for-windowed-games-in-windows-11" rel="nofollow noopener">Microsoft support: optimisations for windowed games in Windows 11</a></li>
+<li><a href="https://devblogs.microsoft.com/directx/demystifying-full-screen-optimizations/" rel="nofollow noopener">DirectX blog: how full-screen optimisations and flip model work</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows/win32/direct3ddxgi/variable-refresh-rate-displays" rel="nofollow noopener">Microsoft: variable refresh rate displays and DXGI</a></li>
+<li><a href="https://www.nvidia.com/content/Control-Panel-Help/vLatest/en-us/mergedProjects/nvdsp/Variable_Refresh_Rate.htm" rel="nofollow noopener">NVIDIA: variable refresh rate control panel help</a></li>
+</ul>

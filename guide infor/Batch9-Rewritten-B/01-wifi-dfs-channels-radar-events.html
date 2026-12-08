@@ -1,0 +1,97 @@
+<p>A video call freezes for half a minute, every device on the 5 GHz network drops, and the network name vanishes for a while before it returns on a different channel. Nothing was rebooted and nobody walked out of range. When the access point sits on a DFS channel, this is often a radar event, and it is a legal obligation of the radio rather than a fault. The trick is proving that, because a reboot, a roaming glitch and a radar hit look the same from the sofa.</p>
+
+<h2>Why a slice of 5 GHz carries a radar obligation</h2>
+<p>Parts of the 5 GHz band were allocated to radar before Wi-Fi arrived, including weather radar and some airport and military systems. Regulators let Wi-Fi use those channels on condition that it gets out of the way. Dynamic Frequency Selection is the set of rules that enforces that condition.</p>
+<p>In the United States the affected blocks are the middle of the band, roughly channels 52 to 64 and 100 to 144. Channels 36 to 48 and 149 to 165 are outside it.</p>
+
+<h2>What a channel availability check does before the first beacon</h2>
+<p>An access point that wants a DFS channel cannot simply start transmitting. It first listens for radar for a fixed period, commonly 60 seconds, and only then sends beacons. During that listen window the radio is silent, so the SSID does not exist on that band.</p>
+<p>This is why a router that was told to switch channels can leave 5 GHz dark for a minute. On the terminal doppler weather radar channels, 120, 124 and 128, the check stretches to 600 seconds, which turns a short outage into a ten minute one. Europe goes further: ETSI rules keep automatic channel selection off those three channels altogether.</p>
+
+<h2>What radar detection forces the access point to do</h2>
+<p>If the radio hears a pulse pattern that matches a radar signature while serving clients, it must stop transmitting on that channel within a short regulatory window and move. Clients are told to follow through a channel switch announcement, but a client that misses the announcement simply loses the network and starts scanning.</p>
+<p>The move itself is quick when a clear non-DFS channel is available. It is slow when the new channel is also DFS, because the listen window starts over.</p>
+
+<h2>Why a detected channel stays blocked for half an hour</h2>
+<p>After a hit, the channel enters a non-occupancy period, typically 30 minutes, in which the access point may not use it again. The timer belongs to that radio, so a second access point on the same channel can still be using it, which is how neighbours end up on different sides of the same event.</p>
+<p>The practical effect for a home is that a repeated hit eats the list of usable channels. Three hits in an afternoon on a coastal or airport-adjacent site can leave the auto-channel picker with few DFS choices and a fallback it did not want.</p>
+
+<h2>How channel width multiplies the exposure</h2>
+<p>A radar pulse only needs to land inside one 20 MHz piece of the channel being used. An 80 MHz channel is four of those pieces, so it presents four times the surface of a 20 MHz one. The wider the channel, the more probable it is that something in it sees a pulse.</p>
+<p>This is a probability argument and not a measured rate. A site with no radar nearby can run 80 MHz on DFS for months, while a site beside a weather station can lose a 40 MHz channel weekly.</p>
+
+<h2>Why the 160 MHz block at 36 to 64 is half DFS</h2>
+<p>A 160 MHz channel is eight 20 MHz pieces. The block beginning at channel 36 covers 36, 40, 44 and 48, which are free of DFS, plus 52, 56, 60 and 64, which are not. Four of the eight pieces carry the obligation, so a 160 MHz network there inherits every radar rule.</p>
+<p>The other 160 MHz block, 100 to 128, is entirely DFS. Anyone who bought a router for its 160 MHz headline should expect radar hits to interrupt it more than 80 MHz on channel 36 or 149.</p>
+
+<h2>Why some clients never join a DFS network</h2>
+<p>A DFS channel can only be used passively by a client: it may listen for beacons but not send probe requests until it has heard the access point. Some cheap IoT chipsets and older phones skip DFS channels entirely to avoid this, so a camera or printer may report that the network does not exist.</p>
+<p>TP-Link and others tell owners to switch to a fixed lower channel when a device refuses to join. That advice is correct for those clients and wasteful for the rest of the house.</p>
+
+<h2>Why scanning clients find DFS networks slowly</h2>
+<p>Passive scanning means waiting through each channel for a beacon, which arrives roughly every 100 milliseconds. A phone sweeping a dozen DFS channels that way takes longer than one that can send probes on non-DFS channels and get answers instantly.</p>
+<p>That slowness shows up after a radar event as a long reconnect. Devices that rejoin in seconds on channel 36 may take much longer when the network reappears on a DFS channel they scan passively.</p>
+
+<h2>What a radar event looks like in an access point log</h2>
+<p>Linux based routers running hostapd print distinct lines for the sequence: a detected radar, a channel switch, a channel availability check start and finish, and a non-occupancy timer ending. Commercial controllers use their own wording but follow the same order.</p>
+<p>The signature is the order and the gaps. A radar event is a detection line followed by a channel change within a second or two, then the new channel either going straight to service or sitting in a 60 second check.</p>
+
+<h2>How to tell radar from a reboot</h2>
+<p>A reboot resets the uptime counter and replays the whole boot log, with the DHCP server, the wired interfaces and the Wi-Fi driver all starting again. A radar move leaves uptime untouched and the wired side keeps passing traffic the entire time.</p>
+<p>A quick test is a continuous ping to the router from an Ethernet-connected laptop. If the ping never drops while Wi-Fi vanishes, the radio moved and the router did not restart.</p>
+
+<h2>How to tell radar from ordinary roaming</h2>
+<p>Roaming affects one client at a time and follows that client's own movement. A radar event affects every client on the band at once, regardless of where they sit, and the BSSID or the channel number changes for all of them.</p>
+<p>In a multi-AP house, check whether the disconnects line up across devices to the same second. Simultaneous drops with a channel number change in the log point to radar. A single phone dropping as someone carries it upstairs points to roaming thresholds.</p>
+
+<h2>Why the same house sees hits at the same hours</h2>
+<p>Weather radars and airport systems work to schedules and storms, so detections are not random. A pattern such as a drop each afternoon near the same minute suggests a scanning radar sweep, while a one-off after a storm front suggests weather.</p>
+<p>Keeping the log across a week is more useful than any single event. It shows which specific channels are repeat offenders so that they can be excluded rather than avoiding DFS altogether.</p>
+
+<h2>Why mesh backhaul on DFS is the costly case</h2>
+<p>When a mesh node uses a DFS channel for the link back to the main unit, a radar move drops the backhaul together with every client behind it. The node then has to find the parent again, and if the parent is in its listen window it cannot.</p>
+<p>That chain explains why a mesh system can be dark for several minutes where a single router would be down for one. Pinning the backhaul to a non-DFS channel, where the system allows it, removes that failure.</p>
+
+<h2>What the non-DFS alternatives actually offer</h2>
+<p>Staying off DFS leaves channels 36 to 48 and 149 to 165 in the United States, which is nine 20 MHz channels in total. That supports two or three non-overlapping 80 MHz channels, enough for a small office, tight in an apartment block.</p>
+<p>Some regions provide fewer non-DFS channels than the US does, so the answer to "just avoid DFS" is local. Check the allowed list for the country setting before promising anything.</p>
+
+<h2>What 6 GHz changes</h2>
+<p>The 6 GHz band under Wi-Fi 6E and 7 uses different sharing rules, and in most regions it does not apply the radar listen-and-vacate mechanism that 5 GHz does. It only helps clients that support it, and range is shorter through walls.</p>
+<p>It is a way out of the problem for new devices and not a fix for the cameras and printers that sit on 5 GHz.</p>
+
+<h2>Who should not turn DFS off</h2>
+<p>A flat in a dense block with a dozen neighbouring networks gains from the extra channels. Switching DFS off there trades an occasional radar hit for constant co-channel interference, which costs more throughput than the hit does.</p>
+<p>Someone near an airport or a coastal weather station is the opposite case, and for them a fixed non-DFS channel with a narrower width is the more stable arrangement.</p>
+
+<h2>A mitigation workflow for a home or small office</h2>
+<p>Start by logging a week of events and noting the channel on each. If detections cluster on one or two channels, exclude those and keep the rest. If they are spread, move to a non-DFS channel at 40 or 80 MHz and watch whether drops stop.</p>
+<p>Then handle the awkward clients: if a camera will not join, check whether it joins on channel 36 temporarily. Keep the mesh backhaul fixed first, because that is where an outage lasts longest.</p>
+
+<h2>The arithmetic of a 60 second check and a 30 minute timer</h2>
+<p>Take three radar hits in one afternoon on channels that the access point then tries to replace with other DFS channels. Each replacement costs a 60 second listen, so the band is dark for at least three minutes in total. Each abandoned channel then stays unusable for 30 minutes, which takes three channels out of rotation for an hour and a half.</p>
+<p>Anyone can redo that sum with their own log. If the detections arrive faster than the timers expire, the radio runs out of DFS choices, and that is the moment an auto-channel setting starts landing on crowded fallbacks.</p>
+
+<h2>Why the auto channel picker keeps returning to DFS</h2>
+<p>Automatic channel selection normally picks whichever channel has the least interference. DFS channels are often the quietest because older neighbouring routers and many client devices avoid them, so the picker finds them attractive again as soon as the timer lapses.</p>
+<p>The result is a loop: quiet channel chosen, radar hit, move, timer expires, quiet channel chosen again. Breaking it needs a fixed channel or an exclusion list, because the picker has no memory of why it left.</p>
+
+<h2>Why lowering transmit power does not prevent a detection</h2>
+<p>Radar detection is done on the receive side. The access point is listening for pulses, so turning down its own transmit power changes nothing about what it hears. Raising sensitivity is not a setting a consumer router offers either.</p>
+<p>What can change is the antenna's exposure: a unit beside a window facing an airport hears more pulses than one in an interior hallway. Moving the router a few metres inward is a legitimate test, though it also changes coverage, so it deserves a note in the log.</p>
+
+<h2>Why the country setting matters more than it looks</h2>
+<p>The DFS rules a router applies come from its regulatory domain. A unit set to the wrong country may offer channels that are not legal where it sits, or hide channels that are, and the listen periods differ between regions as the weather radar example shows.</p>
+<p>When a channel list looks short or odd, check that setting before blaming the firmware. Travellers who bring a router across a border run into this more than anyone.</p>
+
+<h2>Why a client on the wrong side of a wall hears nothing</h2>
+<p>An access point hears radar as a received pulse, while a client in another room may hear nothing and keep transmitting for a moment after the access point has moved. That mismatch is why a channel switch announcement exists, and why a client with a weak link may miss it and need a full rescan.</p>
+<p>It also explains why two phones in one house recover at different speeds after the same event: one heard the announcement and followed, the other lost the network and began searching from the beginning.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/212344-dynamic-frequency-selection-dfs.html" rel="nofollow noopener">Cisco: DFS regulatory behavior, the 60 second availability check and the 30 minute non-occupancy period</a></li>
+<li><a href="https://www.tp-link.com/us/support/faq/763/" rel="nofollow noopener">TP-Link: consumer router behavior on DFS channels</a></li>
+<li><a href="https://wyebot.com/blogs/dfs-channels-wifi/" rel="nofollow noopener">Wyebot: DFS channels and what clients experience</a></li>
+<li><a href="https://wifispeed.io/dfs-channels/" rel="nofollow noopener">WiFiSpeed: DFS channel lists and practical advice</a></li>
+</ul>

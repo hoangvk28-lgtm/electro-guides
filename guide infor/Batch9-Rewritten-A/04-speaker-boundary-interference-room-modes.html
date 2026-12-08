@@ -1,0 +1,94 @@
+<p>A bass note that vanishes at the desk but booms two steps to the left is a common complaint in small rooms, and it gets called a room mode by default. Sometimes it is, and sometimes the cause is the wall behind the speakers cancelling the very notes it was meant to support. The two problems look alike on a graph and respond to opposite treatments, which is why telling them apart saves hours.</p>
+
+<h2>Room modes and boundary cancellation are different problems</h2>
+<p>A room mode is a standing wave. Sound travels back and forth between parallel surfaces and reinforces itself at frequencies tied to the distance between them. Boundary interference, usually called SBIR, is a cancellation that arises when a speaker's direct sound meets its own reflection from a nearby wall a fraction of a cycle later.</p>
+<p>One depends on the size of the room and where a listener sits. The other depends on how far each speaker sits from a wall.</p>
+
+<h2>Calculating axial mode candidates from room dimensions</h2>
+<p>The lowest axial mode between two parallel surfaces has a wavelength of twice their spacing. With sound travelling at about 343 metres per second, the frequency is 343 divided by twice the dimension. A room 4 metres long has its first axial mode near 43 Hz, a width of 3 metres gives 57 Hz, and a height of 2.5 metres gives 69 Hz.</p>
+<p>Harmonics follow at two, three and four times each value, so the 4 metre length also carries energy near 86, 129 and 172 Hz. The full list is a set of candidates, not a diagnosis.</p>
+
+<h2>Why a small room has its worst modes in the bass</h2>
+<p>In a large hall the modes crowd together so densely that they blend into a smooth decay. In a bedroom or a small treatment-free studio, the first few modes are far apart, which leaves some notes much louder and others much quieter than their neighbours. Those gaps are where a bass line will sound uneven.</p>
+<p>That is also why a tiny room cannot be fixed by volume. The mode pattern exists whether the speaker is loud or quiet.</p>
+
+<h2>How speaker distance creates SBIR notches</h2>
+<p>A speaker sitting 0.6 metres from the front wall sends sound to the wall and back, so the reflection travels an extra 1.2 metres. The first cancellation occurs where that extra path equals half a wavelength, which gives 343 divided by 2.4, or about 143 Hz. A speaker 1 metre from the wall puts the notch near 86 Hz.</p>
+<p>Because the notch frequency falls as the distance grows, a speaker pushed back against the wall moves the dip upward, and one pulled out moves it down. The depth depends on how strongly the wall reflects at that frequency.</p>
+
+<h2>Why the dip is wide and shallow in some rooms and sharp in others</h2>
+<p>A speaker near a floor, a ceiling and a side wall has several boundaries at once, each making its own notch. The result is a cluster of dips that overlap and merge into a broad, deep region of cancellation. A speaker in free space away from every surface has none of these, so its response stays smooth.</p>
+<p>Readers sometimes find that a monitor on a desk shows a dip nowhere near the front wall value. The desk surface is a boundary too, and it adds its own path.</p>
+
+<h2>Listening position nulls and peaks</h2>
+<p>A mode has pressure peaks at the room's boundaries and a null at its midpoint. A listener sitting exactly halfway between the front and rear walls in a room 4 metres long sits at the null of the first length mode near 43 Hz. Moving a quarter of the room's length either way gives a very different result.</p>
+<p>The listener position therefore changes what each mode contributes. SBIR, by contrast, is mostly set by the speaker and nearby wall, and the listener has less influence on it.</p>
+
+<h2>Moving the speaker versus moving the listener</h2>
+<p>Moving a loudspeaker changes the SBIR geometry, since the path to each boundary changes. It also changes how strongly the speaker excites each room mode. Moving the listener alters only how the modes are sampled, because the speaker's relationship to the walls stays put.</p>
+<p>This distinction gives a quick experiment. If a dip stays at the same frequency when the listener moves, geometry near the speaker is the likelier cause. If it shifts or disappears, modal sampling is.</p>
+
+<h2>Measurement sweep setup and microphone placement</h2>
+<p>A measurement microphone with a flat response, placed at ear height at the listening position and pointed at the ceiling or at the speakers according to its calibration, records a sine sweep played through the speakers. Free acoustic measurement programs convert that into a response curve.</p>
+<p>Repeat the measurement with the speaker moved and with the microphone moved, taking care to change only one element at a time. A graph taken after a placement move is only comparable if the sweep level and microphone height stayed the same.</p>
+
+<h2>Reading the curve without being misled</h2>
+<p>Smoothing hides detail, and a graph smoothed to one third of an octave will show broad hills where a sharp, narrow null sits underneath. Looking at the raw curve and a lightly smoothed one together shows which dips are narrow modal effects and which are wide boundary cancellations.</p>
+<p>A modal peak usually rings, and a waterfall or decay plot shows it persisting after the sweep stops. A pure cancellation notch decays like its neighbours, because nothing is resonating.</p>
+
+<h2>Moving speakers before applying equalization</h2>
+<p>Placement fixes act on the physics, while equalization acts on the symptom. Pulling a speaker out from the wall by 20 to 30 centimetres, or toward it, moves the notch frequency and often shifts it out of the range the listener cares about. The change is free and reversible.</p>
+<p>Genelec's placement guidance recommends exploring distances from walls and the corner rather than assuming the speaker must sit flush. A move of a few centimetres can change a dip by several decibels.</p>
+
+<h2>Subwoofer placement and crossover interaction</h2>
+<p>A subwoofer excites the room modes more strongly than a small monitor does, since it carries the lowest octaves. Putting it near a corner raises its output but excites every mode at once. Testing four or five positions with the same sweep and picking the smoothest result is a well-worn method for finding a good compromise.</p>
+<p>The crossover frequency determines which dips each driver must deal with. A sub crossing over at 80 Hz and a monitor with an SBIR notch at 143 Hz are handling different problems, and the overlap region needs its own check.</p>
+
+<h2>Why EQ cannot fill a deep geometric null</h2>
+<p>A cancellation null means the direct and reflected waves arrive out of phase. Boosting that frequency raises the level of both, and the cancellation continues because the ratio between them has not changed. The amplifier works harder and the null stays.</p>
+<p>A modal peak is a different animal and benefits from a cut. For that reason a null that is deep, narrow and moves when the speaker moves belongs to placement, and a ringing peak that is broad belongs to treatment or equalization.</p>
+
+<h2>Using several measurements instead of one point</h2>
+<p>A single microphone position can mislead, since a null that appears at that one point may be absent a hand's width away. Taking five or more measurements spread over the area where the listener's head can sit, and comparing them, shows which features are consistent.</p>
+<p>A dip that appears in every curve is a broad problem worth fixing. One that appears only in one curve is local and can be ignored.</p>
+
+<h2>A worked small-room placement sequence</h2>
+<p>Begin with the speakers one-third of the way into the room's shortest dimension, the listener at about 38 percent of the room's length from the front wall, and the speakers 0.5 to 1 metre from the front wall. Measure. Then slide each speaker 15 centimetres forward and measure again, keeping the microphone fixed.</p>
+<p>Next, move the listening position back 20 centimetres and repeat. When the curve is smooth to within a few decibels across several points, stop. Equalization comes last and only for broad peaks.</p>
+
+<h2>When a room needs treatment more than placement</h2>
+<p>Placement cannot remove a mode that is ringing for a long time. Thick porous absorbers in corners reduce modal decay in the low bass, and a thin foam panel does nothing there. That is the one case where buying something beats moving something.</p>
+
+<h2>Readers who can ignore this</h2>
+<p>A headphone mixer has no room to fix. A listener with speakers on open shelves in a large living room, listening at the sofa, is far more likely to benefit from moving the sofa off the back wall than from any calculation here.</p>
+
+<h2>Tangential and oblique modes fill in the gaps</h2>
+<p>Axial modes involve one pair of walls, and they are the strongest. Tangential modes bounce between four surfaces, and oblique modes use all six. These carry less energy, but in a small room they add to the clutter between the axial peaks and explain why the measured curve has more bumps than a three-number calculation predicts.</p>
+<p>A calculator such as AMROC lists them in order and shows where several modes land close together. Clusters at nearly the same frequency are the ones that tend to be audible as a single heavy note.</p>
+
+<h2>Why corners excite every mode at once</h2>
+<p>Every mode has a pressure maximum in the corners, so a speaker or subwoofer placed there drives all of them at their strongest. That produces maximum bass output and maximum unevenness together. For a small bookshelf monitor the extra level is rarely wanted, and the same logic explains why sitting in a corner makes a room sound boomy.</p>
+
+<h2>The desk and the floor are boundaries as well</h2>
+<p>A speaker on a stand at ear height sits roughly a metre or more above the floor, which puts the floor-bounce notch at a similar frequency to a wall one metre away. A speaker standing directly on a desk adds a second reflection from the desktop. Foam pads under the speaker do not alter this, since they reduce vibration, not the reflection path.</p>
+<p>Moving a speaker onto a stand that raises its tweeter to the ear moves the desk reflection past the listener's ear and smooths the midrange as a side benefit.</p>
+
+<h2>Side walls change the stereo picture and the bass</h2>
+<p>A side wall close to one speaker creates its own notch, and when the other speaker has a different distance the left and right bass levels differ. A listener hears that as a lopsided image on low notes. Keeping the two speakers at equal distances from their nearest side walls and from the front wall prevents this.</p>
+
+<h2>Calibration microphones and phone apps</h2>
+<p>A calibrated measurement microphone comes with a correction file that compensates for its own response. A phone's built-in microphone has no such file and carries a roll-off at the bottom of the band, exactly where the room's problems live. Trust a phone for rough before and after comparisons at the same position, and not for absolute level.</p>
+
+<h2>Automatic room correction has limits</h2>
+<p>Room correction software measures at several positions and calculates a filter. It copes well with modal peaks, because a cut reduces them in every position. It copes poorly with cancellation notches for the reason already described: boosting does nothing when the notch is a path-length effect. Placement first and the software second is the order that avoids chasing impossible targets.</p>
+
+<h2>What a null does to the music that is played</h2>
+<p>A null near 143 Hz removes the weight from a male voice and the body from a snare drum, and a null near 60 Hz removes the thump from a kick. A mix engineer who works in that room may compensate by pushing the affected range upward, and the mix will then sound heavy elsewhere. Fixing the room first prevents the mix from carrying the room's error into every other listening space.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://www.soundonsound.com/techniques/all-about-sbir" rel="nofollow noopener">Sound On Sound: speaker boundary interference and reflected-path cancellation</a></li>
+<li><a href="https://www.sonarworks.com/blog/learn/what-is-speaker-boundary-interference" rel="nofollow noopener">Sonarworks: visualising boundary interference</a></li>
+<li><a href="https://www.genelec.com/monitor-placement" rel="nofollow noopener">Genelec: monitor placement relative to walls</a></li>
+<li><a href="https://amcoustics.com/tools/amroc" rel="nofollow noopener">AMROC: modal frequency calculator</a></li>
+</ul>

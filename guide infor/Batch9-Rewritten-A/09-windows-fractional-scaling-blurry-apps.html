@@ -1,0 +1,102 @@
+<p>A new laptop with a sharp 4K panel looks wonderful until one program opens with soft, fuzzy text next to crisp ones. The usual online fix is to set scaling to 100 percent, which makes everything tiny. The blur is not a display fault. It is Windows stretching a picture of an app that never learned how to draw itself at the chosen scale.</p>
+
+<h2>Logical pixels and Windows scale factors</h2>
+<p>Windows measures sizes in logical units based on a baseline of 96 dots per inch. A scale of 100 percent uses 96, 125 percent maps to 120, 150 percent to 144 and 200 percent to 192. An app that asks for a button 100 units wide gets 100 physical pixels at 100 percent and 150 pixels at 150 percent.</p>
+<p>The scale factor does not change the panel. It changes how many physical pixels each logical unit receives.</p>
+
+<h2>Why 100 and 200 percent are easy and the middle values are not</h2>
+<p>At 200 percent every logical pixel is exactly two physical pixels wide, so even a program that knows nothing about scaling can be stretched without blur. At 125 or 150 percent, a logical pixel covers a fractional number of physical pixels, and the edges land between them. Stretching an image by those ratios requires interpolation, which softens it.</p>
+<p>That is why a 4K laptop looks acceptable at 200 percent in an old app and soft at 150.</p>
+
+<h2>DPI-unaware, system-aware and per-monitor-aware apps</h2>
+<p>Microsoft defines several levels of awareness. A DPI-unaware app assumes 96 dots per inch everywhere, and Windows scales its whole window as a bitmap. A system-aware app reads the main display's scale at startup and draws itself correctly for that value, and only that value. A per-monitor-aware app receives a message when the scale changes and redraws itself for the new value.</p>
+<p>Only the last kind remains sharp everywhere. The first two are a sign that the app's code predates high-resolution screens.</p>
+
+<h2>What bitmap scaling does to an unaware app</h2>
+<p>The operating system lets the app draw its window at 96 dots per inch, then enlarges the result to the requested scale. Text and lines that were drawn on a pixel grid get resampled, and the strokes smear. The effect is worst on thin fonts and on one-pixel lines.</p>
+<p>Windows improved the quality of this scaling in recent versions, but it cannot add detail that the app never drew.</p>
+
+<h2>Why 125 and 150 percent expose the problem</h2>
+<p>A scale of 125 percent means each logical pixel needs 1.25 physical pixels, so a stretched edge falls partway across a pixel. A one-pixel line becomes a one and a quarter pixel line, and the extra quarter shows as a pale smear. At 150 percent the effect repeats with a different phase.</p>
+<p>An app that is aware and redraws itself at 150 percent draws its lines on whole physical pixels, and so it stays sharp.</p>
+
+<h2>System-aware apps become blurry after crossing monitors</h2>
+<p>A system-aware app is sharp when started on the primary monitor, because it read that monitor's scale. Drag the window to a second monitor with a different scale and Windows has to bitmap-scale it to the new value. The text goes soft on the second screen even though it was crisp a moment earlier.</p>
+<p>The same app opened directly on the second monitor would use the primary's value anyway, so the blur depends on which monitor was primary when it started.</p>
+
+<h2>Per-monitor-aware apps re-lay themselves out</h2>
+<p>When such an app moves between monitors, Windows sends a DPI-change message. The app resizes its controls, loads appropriate icons and redraws its text for the new scale. Microsoft's developer documentation describes this and the later improvements to the model.</p>
+<p>Some apps handle the message poorly, so a window may jump in size or leave a stale layout, which is a bug in the app's handling and not in the scale.</p>
+
+<h2>Mixed-DPI laptop and external monitor behaviour</h2>
+<p>A laptop with a 4K panel at 150 percent connected to a 1080p external monitor at 100 percent is a mixed-DPI setup. Windows keeps a separate scale for each display and shifts the window's apparent size as it crosses the boundary. Apps that are only system-aware are the ones that go soft in this arrangement.</p>
+<p>Matching the scale on both monitors, if the sizes allow, removes the transition entirely.</p>
+
+<h2>Remote desktop and virtual machines</h2>
+<p>A remote desktop session reports its own scale and resolution to the apps, and these may differ from the local screen. A virtual machine window may be scaled by the host on top of the guest's own scaling, which doubles the interpolation. A guest that has its resolution adjusted to match the window, and a scale set inside the guest, avoids double scaling.</p>
+
+<h2>Application compatibility overrides</h2>
+<p>Windows lets the user change who performs the scaling for a specific program. In the program's properties, under compatibility, the high DPI settings let the user override the behaviour and choose application, system or system enhanced scaling. Choosing application means the app is trusted to handle it, and system enhanced applies the improved scaling that Microsoft added.</p>
+<p>The override fixes some apps and breaks others, so it is a per-app experiment and not a global switch.</p>
+
+<h2>Reading the three override options</h2>
+<p>Application leaves everything to the program, which is correct for an aware app and produces tiny output in an unaware one. System asks Windows to scale the program as a bitmap. System enhanced uses a better scaler for text in programs that support it. Trying them in that order on a misbehaving app finds the one that gives sharp text with sensible size.</p>
+
+<h2>Text sharpness versus panel native resolution</h2>
+<p>Blur can also come from running the panel at a non-native resolution. A 4K panel set to 1080p scales the whole image, and every app looks soft. The display setting for resolution should be at the panel's native value, with the scale slider handling size.</p>
+<p>A quick check is to look at the system's own text, such as the Settings window. If that is soft, the panel is not at native resolution or the scale is set to an unusual custom value.</p>
+
+<h2>Text antialiasing is a third source of softness</h2>
+<p>Windows smooths text with ClearType, and its settings can be tuned in a built-in wizard. A user who has turned ClearType off will see jagged, thin text that looks blurry in a different way. An app that draws its own text through a graphics library may ignore ClearType altogether.</p>
+
+<h2>Testing an app across two monitors</h2>
+<p>Open the app on monitor A and note the text sharpness. Drag it to monitor B and compare. Close it, open it on monitor B and compare again. An app that is sharp on A and soft on B, and then sharp on B only when opened there, is system-aware.</p>
+<p>An app that is soft everywhere that the scale is not 100 percent is unaware, and the compatibility override is the lever.</p>
+
+<h2>Signing out for the scale to apply</h2>
+<p>Some apps read the scale only at launch, and a change in the display settings may need the app to be closed and reopened. A few older programs need a full sign out. Rebooting is rarely required, though it is the simple step if the behaviour looks stuck.</p>
+
+<h2>What developers can fix and what users can configure</h2>
+<p>A developer fixes the problem by declaring per-monitor awareness in the application manifest and handling the DPI-change message. A user cannot add that, and can only change who does the scaling. The override is a patch for a program whose author will not or cannot update it.</p>
+<p>Users should expect old installers, utilities and engineering tools to remain unaware, and plan for them with the override, not with a lower scale for the entire system.</p>
+
+<h2>A practical mixed-monitor setup checklist</h2>
+<p>Set each monitor to its native resolution. Choose the scale that gives readable text, preferably 100, 150 or 200 percent where the maths is cleaner. Place the monitor with the higher scale as the primary where possible. Test each important app across both screens, and apply the override only to those that fail.</p>
+
+<h2>Cases where 100 percent really is the answer</h2>
+<p>A large monitor at a moderate resolution, such as 32 inches at 4K viewed from a metre away, can be comfortable at 125 percent or even 100 percent with good eyesight. A user who works only in programs that are unaware and cannot be overridden may prefer 100 percent and a larger font setting inside the app.</p>
+
+<h2>Effective resolution after scaling</h2>
+<p>Dividing the panel's width by the scale factor gives the workspace an app sees. A 3,840 pixel wide screen at 150 percent offers 2,560 logical pixels, at 125 percent it offers 3,072, and at 200 percent it offers 1,920. A reader who wants the room of a 1440p desktop on a 4K panel is choosing 150 percent, with all the awkward fractions that implies.</p>
+<p>The calculation also shows why 200 percent on a 4K screen feels cramped: it is a 1080p workspace drawn with four times the detail.</p>
+
+<h2>How to see which kind of app is running</h2>
+<p>Task Manager has a hidden column that answers the question directly. Open the Details tab, right-click a column heading, choose select columns and tick DPI awareness. Each running process then shows unaware, system aware or per-monitor aware, and the soft ones are quickly identified.</p>
+<p>The column makes the earlier two-monitor test redundant for most programs and explains the odd one out in a row of sharp apps.</p>
+
+<h2>Custom scale values and their side effects</h2>
+<p>Windows allows a typed custom scale, but the setting applies to every display and requires signing out. Some apps behave badly at unusual values such as 137 percent, since fonts and bitmaps were designed for the standard steps. Staying with the preset values keeps older programs closer to their tested behaviour.</p>
+
+<h2>Improvements in later Windows versions</h2>
+<p>Microsoft's Creators Update notes describe scaling of title bars, menus and common dialogs for desktop apps that use the standard Windows frameworks. Some older apps gained sharper chrome without code changes, while their content area stayed unaware. A window that has a sharp title bar and soft body text is showing exactly this split.</p>
+
+<h2>Games and full-screen programs sit outside this system</h2>
+<p>A game in exclusive full screen draws at its own resolution and ignores the desktop scale. Its menus use their own scaling controls. A game launcher or a configuration utility, however, is an ordinary window and follows every rule above, so the launcher can look blurry while the game itself is sharp.</p>
+
+<h2>Docking and undocking leave apps at the wrong scale</h2>
+<p>A laptop that leaves a desk and returns to its internal panel changes the scale under every open program. A system-aware app was told the scale once, when it started, and it keeps drawing for the old value. The result after undocking is a window that is the wrong size or soft, and closing and reopening the app fixes it.</p>
+<p>Opening the important programs after the display layout has settled, and not before, avoids the problem during the working day.</p>
+
+<h2>A fair order of fixes for one blurry program</h2>
+<p>Check that the panel is at native resolution first, because that fault blurs everything. Then read the program's awareness in Task Manager. If it is unaware or system aware, restart it on the display where it will be used, and only then apply the compatibility override, trying application, system and system enhanced in turn. Each step is cheap and reversible, and the order moves from the broadest cause to the narrowest.</p>
+
+<h2>Who the scaling fixes do not rescue</h2>
+<p>An engineer who depends on a fixed-size legacy tool with bitmap icons will get a blurry tool at any fractional scale, and no setting can make it sharp. A user with a very small 4K laptop screen who needs at least 150 percent for comfort has no choice but to live with the fractions, and the override is the best available tool.</p>
+
+<h2>Research references</h2>
+<ul>
+<li><a href="https://learn.microsoft.com/en-us/windows/win32/hidpi/high-dpi-desktop-application-development-on-windows" rel="nofollow noopener">Microsoft: high DPI desktop application development and awareness modes</a></li>
+<li><a href="https://learn.microsoft.com/en-us/windows/win32/hidpi/setting-the-default-dpi-awareness-for-a-process" rel="nofollow noopener">Microsoft: setting the default DPI awareness for a process</a></li>
+<li><a href="https://support.microsoft.com/en-us/windows/fix-apps-that-appear-blurry-in-windows-10" rel="nofollow noopener">Microsoft support: fixing blurry apps</a></li>
+<li><a href="https://blogs.windows.com/windowsdeveloper/2017/04/04/high-dpi-scaling-improvements-desktop-applications-windows-10-creators-update/" rel="nofollow noopener">Windows developer blog: high DPI scaling improvements for desktop applications</a></li>
+</ul>

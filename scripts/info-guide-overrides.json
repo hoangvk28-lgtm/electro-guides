@@ -570,6 +570,90 @@
     "room-air-conditioner-sizing-explained": {
       "metaTitle": "Room Air Conditioner Sizing",
       "metaDescription": "How to pick a BTU rating that controls humidity, what CEER tells you, how inverters differ, and why oversizing makes a room clammy."
+    },
+    "audio-interface-buffer-size-round-trip-latency": {
+      "metaTitle": "Buffer Size and Round Trip Latency"
+    },
+    "phantom-power-48v-condenser-dynamic-ribbon-mics": {
+      "metaTitle": "48V Phantom Power and Ribbon Mic Safety"
+    },
+    "audio-bit-depth-dither-noise-shaping": {
+      "metaTitle": "Bit Depth, Dither and Noise Shaping"
+    },
+    "speaker-boundary-interference-room-modes": {
+      "metaTitle": "Speaker Boundary Interference vs Room Modes"
+    },
+    "dolby-dialnorm-dialogue-level-metadata": {
+      "metaTitle": "Dolby Dialnorm and Dialogue Level"
+    },
+    "rgb-vs-ycbcr-chroma-subsampling-444-422-420": {
+      "metaTitle": "RGB vs YCbCr and Chroma Subsampling"
+    },
+    "8-bit-vs-10-bit-color-frc-dithering": {
+      "metaTitle": "8-Bit vs 10-Bit Colour and FRC"
+    },
+    "hdmi-handshake-edid-hdcp-black-screen": {
+      "metaTitle": "HDMI Handshake, EDID and HDCP Black Screen"
+    },
+    "windows-fractional-scaling-blurry-apps": {
+      "metaTitle": "Windows Fractional Scaling and Blurry Apps"
+    },
+    "oled-abl-asbl-brightness-dimming": {
+      "metaTitle": "OLED ABL and Static Brightness Limiting"
+    },
+    "pcie-lanes-bifurcation-m2-slot-sharing": {
+      "metaTitle": "PCIe Lanes, Bifurcation and M.2 Sharing"
+    },
+    "ssd-trim-garbage-collection-write-amplification": {
+      "metaTitle": "SSD TRIM, Garbage Collection and Wear"
+    },
+    "cpu-pl1-pl2-tau-power-limits": {
+      "metaTitle": "CPU PL1, PL2 and Tau Power Limits"
+    },
+    "pc-fan-curve-hysteresis-spin-up-delay": {
+      "metaTitle": "PC Fan Curves, Hysteresis and Spin Up"
+    },
+    "windows-vrr-windowed-games-optimizations": {
+      "metaTitle": "Windows VRR and Windowed Game Settings"
+    },
+    "wifi-dfs-channels-radar-events": {
+      "metaTitle": "Wi-Fi DFS Channels and Radar Events"
+    },
+    "wifi-ofdma-vs-mu-mimo": {
+      "metaTitle": "OFDMA vs MU-MIMO in Wi-Fi 6"
+    },
+    "wifi-7-multi-link-operation-mlo": {
+      "metaTitle": "Wi-Fi 7 Multi-Link Operation Explained"
+    },
+    "nat-loopback-hairpinning-split-dns": {
+      "metaTitle": "NAT Loopback, Hairpinning and Split DNS"
+    },
+    "vpn-mtu-mss-fragmentation": {
+      "metaTitle": "VPN MTU, MSS Clamping and Fragmentation"
+    },
+    "zfs-compression-vs-deduplication": {
+      "metaTitle": "ZFS Compression vs Deduplication"
+    },
+    "nas-encryption-at-rest-key-recovery": {
+      "metaTitle": "NAS Encryption and Key Recovery Planning"
+    },
+    "mqtt-qos-retained-messages-persistent-sessions": {
+      "metaTitle": "MQTT QoS, Retained Messages, Sessions"
+    },
+    "zigbee-groups-binding-scenes": {
+      "metaTitle": "Zigbee Groups, Binding and Scenes"
+    },
+    "zwave-s2-smartstart-long-range": {
+      "metaTitle": "Z-Wave S2, SmartStart and Long Range"
+    },
+    "dishwasher-drying-condensation-fan-heated-door-open": {
+      "metaTitle": "Dishwasher Drying Methods Compared"
+    },
+    "convection-oven-true-convection-fan-assisted": {
+      "metaTitle": "True Convection vs Fan-Assisted Ovens"
+    },
+    "heat-pump-water-heater-modes-hybrid-resistance": {
+      "metaTitle": "Heat Pump Water Heater Modes Explained"
     }
   },
   "_nearDupeNote": "Pairs of guides that argue the same topic from a different angle. CLAUDE.md section 5 calls a duplicate topic a page that competes with our own, so each of these is forced to the front of the other's relatedGuides: the reader is handed the sibling angle instead of landing on two pages that look interchangeable.",
