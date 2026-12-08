@@ -855,3 +855,168 @@ narrow and ran `template-frame` every four guides got through two to three
 times as many as those that printed full pools and gated at the end. Seven
 writers independently measured the first draft landing UNDER the 4,200 floor;
 the conversion is that a gate word count is about 0.72 of a naive count.
+
+## Wave 6, laptop stands and smart home hubs (2026-12-08)
+
+31 slugs attempted from plan wave 6, two clusters, two writers in parallel.
+**27 registered, 4 skipped.** Plan wave 5 needed no work: 40 of its 45 slugs
+shipped inside wave 4 and the other 5 are wave 4 skips.
+
+### Both junk collisions were predicted from the phrase list, one was not
+
+Section 4c's procedure paid for itself twice in one Stage A.
+
+- **laptop stand.** `laptop stand` is a global `NOT_A_PRODUCT` phrase, so every
+  pool would have emptied. Predicted before the fetch, profile written first.
+- **The one the procedure missed: `mount compatible with`.** A doorbell-mount
+  phrase, and the house style of this entire class is "Notebook Riser, Laptop
+  Mount Compatible with Air, Pro, Dell, HP". It dropped **11 real stands**,
+  the BESIGN LS03 among them, and it was found by printing `junkReason` per
+  candidate, not by the item counts. The lesson is unchanged and now has a
+  tenth instance: expanding the product class's own name catches the collision
+  the class NAMES, and only the drop reasons catch the one it merely resembles.
+- **smart home hub.** A hub's title lists every device class it controls, so
+  `smart plug`, `robot vacuum` and `smart tv` cannot be filter terms here. The
+  profile carries its own `WRONG_CATEGORY` list for that reason, and the site
+  has a `best-smart-plug` topic in a later wave, which is why the phrase is
+  profile scoped rather than global.
+
+```
+phrase changes   waves 1-5 corpus: 5,622 candidates, 0 verdicts changed
+books, global    2,004 kept titles corpus wide, 6 hits on "user guide" and
+                 "for beginners 20", every one a Kindle or paperback guide
+```
+
+Five phrases were tested and REJECTED because they matched real products:
+`laptop table` (the ElfAnt stand, whose title reads "Laptop Tablet"),
+`standing desk converter` and `desk converter` (both hit the real Urmust
+rotating stand through its feature text), `printer stand` (the real GleYo
+stand) and `monitor riser` (the WALI, which does state a laptop riser and is
+the writer's call, not the filter's).
+
+The best phrase of the pass was `hub required`: 9 hits, every one a plug, bulb,
+button, siren or sensor declaring in its own title that it is not the product.
+That shape keeps earning its place.
+
+### Writers read one of `opening-repeat`'s two sections and called it a pass
+
+Both writers reported `opening-repeat` as passing. It prints **two** sections,
+product descriptions and all prose fields, and only the first was passing: the
+second failed at 9 guides on "A 17 inch laptop" and 9 on "A stand that is",
+both writer A's. Nine of its openings began with a bare "A" plus a laptop or a
+stand, which is one skeleton for the excluded-user thought that `template-frame`
+cannot see because the windows diverge further along.
+
+**Read every section a gate prints.** This is the `tail` lesson from wave 4
+arriving by a different route: a gate's answer is the whole answer, and a
+partial read carries the authority of a measurement.
+
+### The over-cap defect repeated, and the audit caught it before registering
+
+**Five picks were known to be over their cap** in four of writer A's guides:
+the LOXP at $31.99 in three under-30 and under-20 guides, the Uncaged WorkEZ at
+$36.67 and a TECKNET at $26.99 in two under-20 guides. Same defect as wave 4's
+50-pick failure, found this time by the coordinator's own `underCap` audit
+rather than three repair rounds later. Both desk-and-lap capped guides lost the
+WorkEZ and no longer claim bed use; they point at the base guide instead.
+
+The audit is cheap and it belongs in every wave: compare each capped guide's
+picks against `underCap` in its own compact file, and never against `priceTier`.
+
+### A pool can be exhausted at the cap, and Stage A is still the fix
+
+`for-desk-and-lap-use-under-30` shared 4 of 6 picks with `best-laptop-stand-
+under-30`, and the writer was right that a swap inside the pool just traded one
+4-of-6 for another. Two `search.mjs` runs on lap-shaped keywords took three
+desk-and-lap pools from 9 to 21, 23 and 11 real items and freed B0HH8K2VDF,
+which is what let the pair fall to 3 of 6.
+
+### The coordinator's own audit was wrong twice, in the two documented ways
+
+Both are worth more than the defects they chased.
+
+- **The excluded-user count.** A broad pattern flagged 83 of 159 products, a
+  wider one 44, and reading ten of the flagged descriptions found the sentence
+  present in nine, in wording no pattern covers: "an unwise one for a heavy
+  machine", "a fixed riser frustrates", "keeps heavy gaming laptops off it",
+  "I would put the money on the Nulaxy", "the Aeotec is the better answer".
+  Writer A then checked the list and changed **3**. Acting on 83, or on 44,
+  would have ordered dozens of sound sentences rewritten. Third time this
+  project has recorded this exact failure.
+- **A hyphen defeated the coordinator's grep.** The non-numeric claim audit
+  reported the Echo Hub's PoE claim as unbacked across three guides, because it
+  matched "poe" and "power over ethernet" and the record hyphenates it:
+  "Use in-wall cable pass-throughs or a power-over-ethernet adapter (both sold
+  separately)". Writer B refused the edit and quoted the record. It was right.
+  **Ninth instance of the only shape a provenance bug has ever had here, and
+  the second to be caught by a writer's pushback.** Order the re-read, never
+  the deletion.
+
+The non-numeric audit was still worth running: it cleared "Matter-certified" on
+the Aeotec against a record reading "Certified for Matter, SmartThings, Z-Wave
+Plus (V3 model only)", and confirmed the Hubitat C-8 Pro's Thread lines are
+correctly NEGATIVE, saying it earns credit for Matter 1.5 and not for Thread.
+
+### Frames reached zero on a single-pool list of 27
+
+```
+             before      after
+frames @4      26          0
+frames @5       1          0
+openings     FAIL, 9     ok, 6
+near-dupe     1 pair      0
+overlap      1 pair       0
+```
+
+Writer B took its 10 from 26 frames to 7 in one round; writer A cleared the
+rest. Both repaired by hand. Confirmation of wave 4's finding that frames are
+cross-cluster: every frame was a mandated sentence, and the two writers reached
+for the same skeleton for the same required thought from the same brief.
+
+### Final gate results, 27 guides
+
+```
+cross-dupe, wave          0
+cross-dupe, whole set     0 over all 421 guides
+near-dupe                 0 pairs, 4,611 sentences compared
+asin-provenance           0 of 159 products
+numeric-provenance        0 fabricated PRODUCT figures, 4 arithmetic prose
+                          figures kept as the comparison the reader came for
+template-frame            0 at thresholds 4, 5, 6 and 8
+opening-repeat            both sections pass, top at 6, limit 6
+lineup-overlap            0 pairs sharing 4+, across 271 guides
+price-cap audit           0 picks over cap
+selfcheck                 27 of 27 clean, 4,239 to 4,710 words
+SEO budgets               0 of 27 outside
+page-compliance           27 pages, 0 issues
+voice gate                0 on every pattern including all three banned synonyms
+em and en dashes          0
+typecheck / lint          clean, 15 pre-existing warnings
+build                     Compiled successfully, Finished TypeScript, 451/451
+affiliate tag             2,493 links on electroguides-amz-20, 0 on the old tag
+```
+
+### Brittle, recorded rather than fixed
+
+`best-laptop-stand-under-100` at 4,239 words and
+`best-laptop-stand-for-neck-pain-under-30` at 4,246 sit 39 and 46 words above
+the floor. Outside the 30-word warning band, but they are the two guides where
+the next edit is most likely to break a gate.
+
+### Skips
+
+Four, all recorded with their reasons in `scripts/clone/skips-b6.txt`. Three
+are Z-Wave and local-control caps where the radio or the local statement does
+not exist under the cap at all. The fourth,
+`best-smart-home-hub-for-matter-devices-under-50`, was the coordinator's call
+after reading two records: the fifth slot held a bridge whose own record says it
+converts its own brand's Zigbee devices to Matter, so it cannot add a Matter
+device, which is the one thing that slug promises.
+
+### Costs
+
+Two writers, never more than two at once, 17 and 14 slugs. Both reported 6 to 9
+tool calls per article against a budget of 5, almost all of it `finish.mjs` fix
+rounds, and both drafted UNDER the 4,200 floor again, confirming wave 4's
+conversion of about 0.72 gate words per naive word. Four repair rounds each,
+all by hand, no scripted rewrites.

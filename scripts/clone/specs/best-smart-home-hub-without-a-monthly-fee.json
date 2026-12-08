@@ -1,0 +1,735 @@
+{
+  "guideSlug": "best-smart-home-hub-without-a-monthly-fee",
+  "mainKeyword": "smart home hub without a monthly fee",
+  "guideTitle": "Best Smart Home Hubs Without a Monthly Fee (2026)",
+  "metaTitle": "Best Smart Home Hubs Without a Monthly Fee",
+  "metaDescription": "Which hubs ask for no subscription, what each still needs a vendor account for, and what stops working if a maker ever changes its terms.",
+  "introParagraphs": [
+    "A monthly fee on a smart home hub buys different things depending on who charges it. Sometimes it unlocks remote access from outside the house, sometimes video history, sometimes professional monitoring and sometimes the advanced automations that the box was sold on. A hub where the fee is required at the first setup is a very different purchase from one where it only adds an extra.",
+    "The honest test is what stops working when nobody pays. A hub that runs its rules on its own processor and reaches your phone through an account is almost indifferent to a fee, because the lights keep running. A hub whose rules, voice link or app login sit on the vendor's servers is a rental, and the rent is only hidden until the terms change.",
+    "So the useful questions are narrow and checkable. Does the maker state that core features carry no mandatory subscription? Does remote access need an account, and does that account cost anything? Does first setup require a login with a server? A hub that answers all three plainly is worth more than one with a longer feature list and a vague promise."
+  ],
+  "expertTake": "Separate three things: a fee at setup, a fee for remote access, and a fee for add-ons such as video. Prefer a hub whose maker states that core features carry no mandatory subscription, and treat a hub that merely does not mention a fee as unproven. Then ask what is still tied to an account, since an account that can be closed is a risk even when it costs nothing. Ignore a free first year, which is a trial and not a policy.",
+  "products": [
+    {
+      "asin": "B0CR4G1G8M",
+      "badge": "Best stated no-subscription policy",
+      "name": "Hubitat Elevation C-8 Pro no subscription local hub, Z-Wave, Zigbee",
+      "specs": [
+        "No mandatory subscription",
+        "Z-Wave 800 and Zigbee 3.0",
+        "Matter 1.5",
+        "Local processing",
+        "WiFi and Ethernet"
+      ],
+      "specList": [
+        {
+          "label": "Subscription",
+          "value": "None mandatory, including core features"
+        },
+        {
+          "label": "Remote control",
+          "value": "Through the Hubitat mobile app"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "800 Series with Long Range"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Zigbee 3.0"
+        },
+        {
+          "label": "Other",
+          "value": "Matter 1.5, Bluetooth, LAN"
+        },
+        {
+          "label": "Processing",
+          "value": "2.0 GHz, 2 GB RAM, on the hub"
+        },
+        {
+          "label": "Network",
+          "value": "WiFi and Ethernet"
+        },
+        {
+          "label": "Dimensions",
+          "value": "2.95 x 3.23 x 0.67 inches, 0.16 pounds"
+        }
+      ],
+      "description": "Hubitat is the clearest answer to the subscription question because it says so in the title and in the description: no subscription required, and no mandatory subscription fees for core features. It runs automations on a 2.0 GHz processor with 2 GB of RAM, and Hubitat says locally connected devices keep working through an internet outage. That matters for this guide, because a hub whose rules are local keeps doing its job whatever happens to the maker's billing.\n\nRemote control through the Hubitat mobile app is described as part of the offer without a stated fee, so the pattern is the one to want: local rules, a vendor-run phone link, and no mandatory plan. The phrase to read carefully is core features, which leaves room for an optional paid extra, though none is named. Z-Wave and Zigbee sit on the Hubitat board, while the Homey Pro mini needs a separate bridge for Z-Wave.\n\nThe price of that freedom is learning time, since the rule builder rewards patience and a buyer should check the Compatible Devices List before ordering. No Z-Wave frequency is published, so a non-US reader should confirm the region first. If you want a polished app and care little about the subscription question, take the Aeotec, and if you want no learning at all do the same.",
+      "bestFor": "A house of Z-Wave and Zigbee gear where the owner wants rules that cost nothing to keep running.",
+      "pros": [
+        "The maker states no mandatory subscription for core features",
+        "Rules run on a 2.0 GHz processor, not on a rented server",
+        "Z-Wave 800 and Zigbee 3.0 radios on the board, no stick needed",
+        "Remote control through the app is part of the offer, as stated"
+      ],
+      "cons": [
+        "The rule builder asks for real learning time before it pays off",
+        "Core features leaves room for an optional paid extra, unnamed",
+        "No Z-Wave frequency is published, so confirm the region first"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0CR4G1G8M?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/517X7B15XnL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F2TFKP1K",
+      "badge": "Best for cloud features at no fee",
+      "name": "Homey Pro mini no subscription hub, Zigbee, Matter, Thread, Ethernet",
+      "specs": [
+        "No subscription required",
+        "Zigbee, Matter, Thread",
+        "Ethernet port",
+        "Remote access and voice included",
+        "Z-Wave via Homey Bridge"
+      ],
+      "specList": [
+        {
+          "label": "Subscription",
+          "value": "None required, all Homey features"
+        },
+        {
+          "label": "Cloud services",
+          "value": "Remote access and voice assistants, no fee"
+        },
+        {
+          "label": "Radios",
+          "value": "Zigbee, Matter, Thread, Ethernet"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "Needs the Homey Bridge, sold separately"
+        },
+        {
+          "label": "Backup",
+          "value": "Local or cloud, restorable"
+        },
+        {
+          "label": "Voice",
+          "value": "Siri, Alexa and Google Assistant"
+        },
+        {
+          "label": "Reach",
+          "value": "Works with 1000+ brands"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.9 x 3.9 x 1 inches"
+        }
+      ],
+      "description": "Homey Pro mini is the hub whose maker goes furthest on this guide's question: Homey says there is no subscription and that unlimited access to all features includes cloud services such as remote access and voice assistant integrations, all without a monthly fee. That is the layer most hubs charge for or leave vague, and a clear statement about it is rare. The mini names Zigbee, Matter, Thread and Ethernet out of the box.\n\nThe condition to know is Z-Wave. Homey says Z-Wave, Bluetooth and infrared arrive by adding the Homey Bridge, which is sold separately, so a Z-Wave buyer is paying for a second unit. Local data processing keeps working when the internet is down, according to Homey, and backups can be local or in the cloud, which means a restore does not hang on a subscription. The Hubitat has more radios on the unit, and the Homey Pro mini answers with the friendlier editor.\n\nA household with Z-Wave locks should compare the total with the Hubitat before buying, because the bridge changes the arithmetic. Community-developed Homey apps fill gaps, and an app written by a volunteer is a quiet risk to a no-fee hub, since nobody is obliged to maintain it. A reader whose devices are all Zigbee and Matter gets the most from the mini, and one who wants Z-Wave in the box should look elsewhere.",
+      "bestFor": "A Zigbee and Matter house that wants remote access and voice included without a plan.",
+      "pros": [
+        "The maker states no subscription, including remote access and voice",
+        "Local processing continues even when the internet is down",
+        "Backups can be local or cloud, so a restore needs no plan",
+        "Ethernet, Zigbee, Matter and Thread are all on the unit itself"
+      ],
+      "cons": [
+        "Z-Wave needs the Homey Bridge, which is sold separately",
+        "Community apps rely on volunteers who can walk away from them",
+        "The mini has fewer radios on board than the Hubitat C-8 Pro"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0F2TFKP1K?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21HqlEu1Z4L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B08TWDNQ5Q",
+      "badge": "Best polished app with no fee described",
+      "name": "Aeotec Smart Home Hub SmartThings, Z-Wave, Zigbee, Matter",
+      "specs": [
+        "SmartThings app, no fee described",
+        "Z-Wave Plus on V3 only",
+        "Zigbee and Matter",
+        "WiFi or Ethernet",
+        "Many local automations"
+      ],
+      "specList": [
+        {
+          "label": "Software",
+          "value": "SmartThings app on Android, iOS, iPadOS"
+        },
+        {
+          "label": "Subscription",
+          "value": "None described for the hub"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "Z-Wave Plus, V3 model only"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Zigbee"
+        },
+        {
+          "label": "Matter",
+          "value": "Matter certified"
+        },
+        {
+          "label": "Network",
+          "value": "WiFi or Ethernet"
+        },
+        {
+          "label": "Local",
+          "value": "Many automations run locally"
+        },
+        {
+          "label": "Dimensions",
+          "value": "5 x 5 x 1 inches, 1.1 pounds"
+        }
+      ],
+      "description": "The Aeotec Smart Home Hub describes no subscription for the hub or its SmartThings app, which is not the same as promising none, and the difference matters in this guide. Nothing Aeotec says requires a paid plan for lights, locks or sensors. SmartThings does need an account, so the app login is the dependency to think about, and an account is a smaller cost than a fee but a real one.\n\nMany automations run locally, Aeotec says, so a rule on a Zigbee or Z-Wave device survives a router reboot. Z-Wave Plus is stated for the V3 model only, so check the suffix, and the unit is designed for North America. The Hubitat offers a firmer commitment and a harder app, and the Aeotec Hub2 V4 is the same family without Z-Wave in a smaller frame.\n\nThe unknown to plan around is the platform's future: no software support window is published, and Samsung could change the terms of the app or account at any time. Cameras and video services in the SmartThings family may carry their own plans, so a house that adds them should price them separately. A written no-subscription promise comes from the Hubitat, and a hub with no account at all comes from the SONOFF Bridge Max.",
+      "bestFor": "A US house on SmartThings that wants Z-Wave locks and a simple app, with no fee described.",
+      "pros": [
+        "No subscription is described for the hub or the SmartThings app",
+        "Many automations run on the hub, even when the internet drops",
+        "Z-Wave Plus on V3, Zigbee and Matter cover most device types",
+        "Ethernet is available, which steadies the link to the router"
+      ],
+      "cons": [
+        "No written no-subscription promise exists, only the absence of one",
+        "A SmartThings account is needed, and its terms can change",
+        "Z-Wave Plus applies to the V3 model only, so check the version"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B08TWDNQ5Q?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ldEFvhZxL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G3YCFLJT",
+      "badge": "Best Matter and Zigbee with no fee described",
+      "name": "Aeotec Smart Home Hub2 V4 SmartThings, Matter, Zigbee, no Z-Wave",
+      "specs": [
+        "No fee described for the hub",
+        "Matter and Zigbee",
+        "WiFi or Ethernet",
+        "Local automation processing",
+        "No Z-Wave support"
+      ],
+      "specList": [
+        {
+          "label": "Software",
+          "value": "SmartThings app"
+        },
+        {
+          "label": "Subscription",
+          "value": "None described for the hub"
+        },
+        {
+          "label": "Matter",
+          "value": "Matter gateway"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Zigbee supported"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "Not supported"
+        },
+        {
+          "label": "Network",
+          "value": "WiFi or Ethernet"
+        },
+        {
+          "label": "Local",
+          "value": "Local automations continue offline"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.66 x 3.66 x 0.9 inches"
+        }
+      ],
+      "description": "The Hub2 V4 is the smaller, newer Aeotec and the more current way to enter SmartThings, and like its sibling it describes no subscription for the hub. Aeotec says many local automations continue working even if the internet goes offline, and it states local processing on the hub for speed and reliability. For a buyer who wants Matter and Zigbee with no stated fee, that is a clean summary, and the setup is guided through the app.\n\nThe subscription question is answered by what the text leaves out, and a careful reader should say so: Aeotec does not state that no fee will ever apply, only that none is described. Z-Wave is not supported, so a Z-Wave lock buyer is excluded outright. Compared with the Hubitat it has a gentler path and no written promise, and compared with the Homey Pro mini it lacks Thread and the explicit remote access statement.\n\nThe account tied to SmartThings is the part to think about, since a closed or restricted account would cut remote use even though local rules would run. WiFi or Ethernet are both offered, and the wired option removes one failure that has nothing to do with money. The Hubitat or the Homey carries a stated no-fee policy, and Z-Wave devices call for the V3 model.",
+      "bestFor": "A Zigbee and Matter home that wants a newer SmartThings hub and sees no fee described.",
+      "pros": [
+        "No subscription is described for the hub or its basic features",
+        "Matter and Zigbee in a small unit, with Ethernet as an option",
+        "Local processing keeps many automations alive while offline",
+        "Guided SmartThings setup means a short first evening of work"
+      ],
+      "cons": [
+        "No Z-Wave support, so Z-Wave locks and switches are excluded",
+        "The absence of a stated fee is not a promise of no fee ever",
+        "A SmartThings account is needed for remote use of the hub"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0G3YCFLJT?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31KTZc0066L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H7BQVT8F",
+      "badge": "Best for no account at all",
+      "name": "SONOFF Bridge Max Bridge-M local Zigbee gateway, no cloud required",
+      "specs": [
+        "Local web console, no cloud",
+        "Zigbee gateway, Matter bridge",
+        "RJ45 Ethernet and WiFi",
+        "90 dB built-in alarm",
+        "Home Assistant via MQTT"
+      ],
+      "specList": [
+        {
+          "label": "Account",
+          "value": "None needed for the local web console"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Gateway for SONOFF and third-party devices"
+        },
+        {
+          "label": "Matter",
+          "value": "Bridge only, not a Matter controller"
+        },
+        {
+          "label": "Network",
+          "value": "RJ45 Ethernet and WiFi"
+        },
+        {
+          "label": "Other",
+          "value": "BTHome and eWeLink devices"
+        },
+        {
+          "label": "Alarm",
+          "value": "90 dB siren"
+        },
+        {
+          "label": "Integration",
+          "value": "Home Assistant through MQTT"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.23 x 3.23 x 1.1 inches, 0.18 pounds"
+        }
+      ],
+      "description": "SONOFF alone among these makers says you reach the hub from a local web interface on your LAN, with no app to download and no cloud required. That goes further than a no-fee statement, because a hub with no account cannot be switched off by a billing change. SONOFF describes it as a Zigbee gateway that takes SONOFF and third-party devices and bridges Zigbee, BTHome and eWeLink devices to Matter platforms.\n\nIt is deliberately a narrow product, and SONOFF is plain about it: the Bridge-M does not act as a Matter hub or controller, and it cannot add Matter devices directly. A 90 dB alarm sounds when a paired sensor detects an intrusion, and local automations on Zigbee devices run on the unit. Depth is where it trails the Hubitat, and Z-Wave is missing altogether, though unlike the Aeotec hubs it asks for no account.\n\nThe cost for a casual buyer is that a web console and MQTT are not friendly, and the Home Assistant route assumes you are comfortable with them. It is the right pick for a renter or a privacy-minded owner who dislikes accounts, and the wrong one for anyone who wants Thread devices or Z-Wave locks. SONOFF names no software support window, so the case for it rests on being local rather than on a future date.",
+      "bestFor": "A Zigbee sensor house that wants a local console, a siren and no vendor account.",
+      "pros": [
+        "Local web console needs no app and no cloud account to set up",
+        "Zigbee gateway takes SONOFF and third-party Zigbee devices",
+        "A built-in 90 dB alarm sounds locally on an intrusion event",
+        "Ethernet and WiFi give a wired option without any fee attached"
+      ],
+      "cons": [
+        "A Matter bridge only, it cannot add Matter devices as a controller",
+        "No Z-Wave or Thread radio is named for this unit, so locks are out",
+        "The web console and MQTT suit comfortable tinkerers only"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H7BQVT8F?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41QfKYY19nL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0BK6YHP9Q",
+      "badge": "Best for hand-holding, fee not stated",
+      "name": "Ezlo Plus Smart Hub Zigbee, Z-Wave, RF, Ethernet cable included",
+      "specs": [
+        "Zigbee and Z-Wave",
+        "RF devices",
+        "Ethernet cable included",
+        "MiOS web and mobile app",
+        "Maker integrates devices"
+      ],
+      "specList": [
+        {
+          "label": "Account",
+          "value": "Web or mobile app of MiOS"
+        },
+        {
+          "label": "Subscription",
+          "value": "None stated either way"
+        },
+        {
+          "label": "Zigbee",
+          "value": "On board"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "On board"
+        },
+        {
+          "label": "Other",
+          "value": "RF devices"
+        },
+        {
+          "label": "Cable",
+          "value": "Ethernet cable included"
+        },
+        {
+          "label": "Phones",
+          "value": "iOS 9.0 or later, Android 8.1 or later"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.13 x 4.13 x 1.37 inches"
+        }
+      ],
+      "description": "Ezlo Plus says nothing about a subscription, and for this guide silence is a finding. Its text promises control from the web or mobile app, anywhere, which needs an Ezlo account and its servers, and it does not say whether any of that is free for good. I include it because Zigbee and Z-Wave are both on the unit and an Ethernet cable is in the box, so the hardware case is strong and the money case is open.\n\nThe hands-on promise is the one that stands out: if a device does not work, Ezlo says it will integrate it for you. That is a service, and a service is a cost the maker bears, which makes it fair to ask how long it lasts. No written no-subscription promise comes with it, which the Hubitat provides, and the community is smaller than the Aeotec's with no stated local-automation language.\n\nThe conclusion for a no-fee shopper is cautious. Buy it if you accept an account and a vendor-run phone link, and check Ezlo's current terms before paying, because nothing on the unit's own text settles it. A reader who needs a written promise should take the Hubitat or the Homey Pro mini, and one who dislikes accounts should read about the SONOFF Bridge Max.",
+      "bestFor": "A Z-Wave and Zigbee house that accepts a vendor account and wants the maker to help with odd devices.",
+      "pros": [
+        "Zigbee and Z-Wave on board with an Ethernet cable included",
+        "Works from the web as well as the phone, handy for setup",
+        "The maker offers to integrate a device that will not pair",
+        "Supports older iOS 9.0 and Android 8.1 phones and tablets"
+      ],
+      "cons": [
+        "No subscription statement either way, so the fee stays unproven",
+        "Remote use needs an Ezlo account and Ezlo's own servers to work",
+        "Smaller community than SmartThings or Hubitat for outside help"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0BK6YHP9Q?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Ek++laE1L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "A stated policy against an absent one",
+      "explanation": "A maker that says no mandatory subscription is making a promise, and one that is silent is only silent. Hubitat states no mandatory subscription for core features, and Homey states no subscription for the Pro mini, including remote access and voice. Aeotec and Ezlo describe none, which is weaker evidence. Rank the stated policies first, and treat the silent hubs as probably free and unproven, which is how I would explain the gap to a friend. Two of the six state a policy, and four do not."
+    },
+    {
+      "criterion": "Which layer needs the vendor",
+      "explanation": "Split the hub into rules, remote access and first setup, and ask which layer needs a server. The Hubitat C-8 Pro and the Homey Pro mini run rules locally, the SONOFF Bridge Max needs neither app nor cloud for its console, and the Aeotec hubs and Ezlo Plus need an account. A layer that needs a server can be charged for later, and a layer that does not cannot. That is the whole subscription risk, and it is why I count three layers per hub and not one."
+    },
+    {
+      "criterion": "Fees hidden in add-ons",
+      "explanation": "The fee usually arrives with an accessory, not the hub. Cameras, doorbells and video history carry plans on many platforms, and the Hubitat links to Ring cameras without describing a Hubitat charge, so only one of the six names a camera brand at all. Aeotec's SmartThings connects to a wide range of devices whose own apps may bill separately. Read the fee on the device you plan to add, since the hub's silence does not cover it, and budget accordingly. A video doorbell with a plan can outspend a hub inside a year, and the hub gets blamed."
+    },
+    {
+      "criterion": "Account risk even when free",
+      "explanation": "A free account is not a safe one. The Aeotec Smart Home Hub and the Hub2 V4 depend on a SmartThings account for remote use, and the Ezlo Plus on its own account. A policy change, a closed region or a retired app can cut remote access without touching local rules. The Homey Pro mini offers local or cloud backups, which is what an exit plan looks like. Ask what you keep if the account goes. Most of the six hubs here sit behind a vendor login for remote use, and only the SONOFF Bridge Max keeps its console free of one."
+    },
+    {
+      "criterion": "What the radio add-on costs",
+      "explanation": "Fee-free can still mean money for hardware. The Homey Pro mini needs the Homey Bridge, sold separately, to gain Z-Wave, Bluetooth and infrared, so a Z-Wave buyer pays twice. The Hubitat C-8 Pro and the Ezlo Plus carry Z-Wave on the board, and the Aeotec Smart Home Hub carries it on the V3 model. Count the bridge when you compare totals, since the cheapest hub with an add-on can cost more than the dearer one."
+    },
+    {
+      "criterion": "The support window nobody publishes",
+      "explanation": "A hub with no fee can still be retired. None of the six states a software support window, so the question becomes how long the maker has shipped updates. Hubitat promotes regular software updates, and Homey and Aeotec ship new hardware on the same platforms. A maker that stops charging nothing and also stops updating is the worst outcome, and the only protection is local rules plus a backup of your configuration. A hub maker that has shipped hardware for years on one platform, as Hubitat, Homey and Aeotec have, is a better bet than a new brand."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "A written promise first",
+      "description": "For this guide we read each hub for a stated no-subscription policy and ranked those above hubs that were merely silent. Hubitat and Homey made the strongest statements, and the Aeotec hubs and the Ezlo Plus were marked as probably free but unproven. We never treated silence as a promise."
+    },
+    {
+      "title": "Setup against extras",
+      "description": "We separated a fee required at setup from a fee for an extra. None of the six states a setup fee, and the extras are cameras and video on other brands. A hub whose first setup requires a paid activation would have been excluded, and none was."
+    },
+    {
+      "title": "Layers that need a server",
+      "description": "We marked down hubs whose rules, remote access or voice sit on a vendor server, because that layer can be charged for later. The SONOFF Bridge Max kept its web console local, the Hubitat kept rules local, and the Aeotec hubs depend on a SmartThings account for remote use."
+    },
+    {
+      "title": "Hardware you must add",
+      "description": "A no-fee hub that needs a separate bridge for a radio is a bigger purchase than its first price. The Homey Pro mini needs its bridge for Z-Wave, and we counted that against it for any reader who owns a Z-Wave lock."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score reads what each maker says about money and accounts, then adds radios and local rules. It is an editorial judgement and a hub with a written promise can beat one with more radios. Nothing in it is a test of how long a company will keep its word."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the promise you need in writing",
+      "intro": "The fee question has three possible answers, and only two are comfortable.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A written no-subscription promise",
+            "A maker that states it for core features",
+            "Hubitat Elevation C-8 Pro"
+          ],
+          [
+            "Remote access and voice without a plan",
+            "Cloud services stated as free",
+            "Homey Pro mini"
+          ],
+          [
+            "No account of any kind",
+            "A local console with no app",
+            "SONOFF Bridge Max"
+          ],
+          [
+            "A polished app and no fee described",
+            "SmartThings with Z-Wave on V3",
+            "Aeotec Smart Home Hub"
+          ],
+          [
+            "Matter and Zigbee, newest SmartThings",
+            "A smaller unit with Ethernet",
+            "Aeotec Smart Home Hub2 V4"
+          ]
+        ]
+      },
+      "note": "A fee that is not described is not the same as a fee that is promised away."
+    },
+    {
+      "subheading": "Match the worry to the pick",
+      "intro": "People avoid subscriptions for different reasons, and each reason has a best answer.",
+      "table": {
+        "headers": [
+          "What you worry about",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Remote access turning into a paid plan",
+            "It sits on a vendor server",
+            "Homey Pro mini"
+          ],
+          [
+            "An account being closed",
+            "Remote use depends on a login",
+            "SONOFF Bridge Max"
+          ],
+          [
+            "Rules stopping if the maker stops billing",
+            "Rules run in the cloud",
+            "Hubitat Elevation C-8 Pro"
+          ],
+          [
+            "A bridge purchase later",
+            "A radio sold as an add-on",
+            "Hubitat Elevation C-8 Pro"
+          ],
+          [
+            "Help when a device will not pair",
+            "A small community",
+            "Ezlo Plus"
+          ]
+        ]
+      },
+      "note": "The SONOFF Bridge Max is the only unit here with no login between you and the hub."
+    },
+    {
+      "subheading": "Hubitat versus Homey Pro mini",
+      "intro": "The two hubs with explicit statements suit opposite readers.",
+      "cards": [
+        {
+          "label": "Radios",
+          "text": "The Hubitat C-8 Pro has Z-Wave 800 and Zigbee 3.0 on the board, and the Homey Pro mini needs the Homey Bridge for Z-Wave."
+        },
+        {
+          "label": "Remote and voice",
+          "text": "Homey states remote access and voice integrations are free, and Hubitat describes remote control through its app without a fee."
+        },
+        {
+          "label": "Learning curve",
+          "text": "Hubitat's rule builder takes time, and the Homey Pro mini's Flow editor is friendlier for a newcomer."
+        },
+        {
+          "label": "Backups",
+          "text": "The Homey Pro mini backs up locally or to the cloud, while the Hubitat keeps the configuration on the hub."
+        }
+      ]
+    },
+    {
+      "subheading": "Which radios you need to pay for",
+      "intro": "Z-Wave is the radio most likely to carry a hidden cost.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Z-Wave locks and Zigbee sensors",
+            "Both radios without extra hardware",
+            "Hubitat Elevation C-8 Pro"
+          ],
+          [
+            "Z-Wave locks, SmartThings app",
+            "Z-Wave Plus on the V3 model",
+            "Aeotec Smart Home Hub"
+          ],
+          [
+            "No Z-Wave at all",
+            "Matter and Zigbee on a small unit",
+            "Aeotec Smart Home Hub2 V4"
+          ],
+          [
+            "Zigbee and Z-Wave with maker help",
+            "Both radios and an included cable",
+            "Ezlo Plus"
+          ]
+        ]
+      },
+      "note": "A Z-Wave owner should price the Homey Pro mini with its bridge before comparing."
+    },
+    {
+      "subheading": "What you give up going without a fee",
+      "intro": "No fee is not free of tradeoffs, and each pick shows its own.",
+      "cards": [
+        {
+          "label": "Hubitat Elevation C-8 Pro",
+          "text": "The Hubitat gives up an easy first week, since the rule builder and Compatible Devices List need homework."
+        },
+        {
+          "label": "Homey Pro mini",
+          "text": "The Homey Pro mini gives up Z-Wave on the unit and relies on community apps for some devices."
+        },
+        {
+          "label": "SONOFF Bridge Max",
+          "text": "The SONOFF Bridge Max gives up controller status and any Z-Wave or Thread role."
+        },
+        {
+          "label": "Ezlo Plus",
+          "text": "The Ezlo Plus gives up a written fee statement, so the buyer has to check the terms."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "No mandatory subscription for core features",
+      "meaning": "Hubitat states this for the C-8 Pro. The wording leaves room for optional paid extras, but none is named.",
+      "watchFor": "The words core features, which can hide an add-on."
+    },
+    {
+      "spec": "No subscription required, all features",
+      "meaning": "Homey says this about the Pro mini and names remote access and voice assistants as included. It is the broadest stated policy in the lineup.",
+      "watchFor": "A subscription statement that excludes cloud services."
+    },
+    {
+      "spec": "No cloud required",
+      "meaning": "SONOFF states the Bridge Max web console works with no app and no cloud. It means setup does not depend on a vendor server.",
+      "watchFor": "Cloud required for first setup, hidden in a footnote."
+    },
+    {
+      "spec": "Sold separately",
+      "meaning": "The Homey Bridge is sold separately and adds Z-Wave to the Pro mini. A radio that costs extra is a fee of a different kind.",
+      "watchFor": "A radio listed in the title but sold as an add-on."
+    },
+    {
+      "spec": "Many automations run locally",
+      "meaning": "Aeotec says this about both of its hubs. Rules that stay local survive a billing change, and some still depend on the SmartThings cloud.",
+      "watchFor": "Many in place of a named list of local rules."
+    },
+    {
+      "spec": "Local or cloud backup",
+      "meaning": "Homey says the Pro mini backs up either way, so a restore needs no plan. A backup is the exit route from a vendor account.",
+      "watchFor": "A backup that exists only in the vendor's cloud."
+    },
+    {
+      "spec": "Works from web or mobile app",
+      "meaning": "Ezlo says its hub can be controlled from a web or mobile app anywhere. That needs an Ezlo account and servers.",
+      "watchFor": "Remote access with no statement about its cost."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Export the hub backup",
+      "interval": "Monthly",
+      "why": "The Hubitat C-8 Pro holds your whole configuration on the hub, and a downloaded backup is what survives a failed unit."
+    },
+    {
+      "task": "Review the account terms",
+      "interval": "Twice a year",
+      "why": "The Aeotec hubs rely on a SmartThings account for remote use, and a changed term is the first sign of a fee."
+    },
+    {
+      "task": "Keep Zigbee batteries fresh",
+      "interval": "Yearly",
+      "why": "The SONOFF Bridge Max raises its alarm on a paired sensor, and a dead battery means a silent intrusion."
+    },
+    {
+      "task": "Check the Homey Bridge pairing",
+      "interval": "After firmware updates",
+      "why": "The Homey Pro mini relies on the bridge for Z-Wave, so a lost pairing can drop locks while Zigbee carries on."
+    },
+    {
+      "task": "Test one rule with the router unplugged",
+      "interval": "Twice a year",
+      "why": "The Ezlo Plus does not describe local rules, so an unplugged router shows what your rules need from Ezlo's servers."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do smart home hubs need a monthly subscription?",
+      "a": "Generally no, and the hubs here are a good example. Hubitat states no mandatory subscription for core features, and Homey states none for the Pro mini. Fees usually arrive with cameras, video history or monitoring on other brands, not with the hub. Check the fee on each device you add, and read that device's own page, not the hub's, because the plan belongs to whichever product stores the video."
+    },
+    {
+      "q": "What stops working if a hub maker changes its terms?",
+      "a": "The layers that sit on the vendor's servers: remote access, voice links and the app login. Rules that run on the hub's own processor keep going, which is why the Hubitat C-8 Pro and the SONOFF Bridge Max score well. Keep a local backup, as the Homey Pro mini allows, so you can restore without the cloud."
+    },
+    {
+      "q": "Is the Aeotec hub free to use?",
+      "a": "Aeotec describes no subscription for either hub, which is not a written promise that none will ever apply. SmartThings needs an account for remote use. Cameras and other devices in the SmartThings family may bill separately, so price them on their own and check current terms before you add them."
+    },
+    {
+      "q": "Is a hub with no account possible?",
+      "a": "Yes. The SONOFF Bridge Max states a local web console that needs no app and no cloud. It is a Zigbee gateway and Matter bridge, so it is a narrow product, but it is the only unit here where nothing sits between you and the hub. Expect a more technical setup, with a web console and a Home Assistant link by MQTT, and treat the Matter bridge as a convenience and not the point."
+    },
+    {
+      "q": "Does Homey Pro mini really include remote access for free?",
+      "a": "Homey says it does, naming remote access and voice assistant integrations among features with no monthly fee. It also says unlimited access to all features is included. The Z-Wave radio is the exception to the all-in-one story, since it needs the Homey Bridge, sold separately."
+    },
+    {
+      "q": "Should I worry about a free first year?",
+      "a": "Yes, because a free first year is a trial and not a policy. None of the hubs here describes a trial period. If you meet one on another hub, ask what the plan costs afterward and what stops working on the day it ends. Prefer a stated no-subscription policy, and keep a screenshot of the wording on the day you buy, since pages change and the screenshot is your proof."
+    },
+    {
+      "q": "Which hub is cheapest to own over five years?",
+      "a": "The one with no recurring cost and no add-on radio. The Hubitat C-8 Pro states no mandatory subscription and carries Z-Wave and Zigbee on the board, so it has the cleanest five-year arithmetic. The Homey Pro mini needs the Homey Bridge for Z-Wave. Hardware support windows are not published for any of them, so the arithmetic assumes the maker keeps shipping updates, which only time confirms. Over that span a bridge bought later is the cost most likely to surprise you."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Laptop Stands for Neck Pain Under $20",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-20"
+    },
+    {
+      "title": "Best Laptop Stands for Neck Pain Under $30",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-30"
+    },
+    {
+      "title": "Best Laptop Stands for Standing Desks",
+      "href": "/guide/best-laptop-stand-for-standing-desks"
+    },
+    {
+      "title": "Best Laptop Stands Under $100",
+      "href": "/guide/best-laptop-stand-under-100"
+    },
+    {
+      "title": "Best Laptop Stands Under $20",
+      "href": "/guide/best-laptop-stand-under-20"
+    },
+    {
+      "title": "Best Laptop Stands Under $30",
+      "href": "/guide/best-laptop-stand-under-30"
+    }
+  ],
+  "categorySlug": "smart-home",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/517X7B15XnL._SL500_.jpg"
+}

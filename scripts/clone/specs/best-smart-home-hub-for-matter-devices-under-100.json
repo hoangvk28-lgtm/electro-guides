@@ -1,0 +1,674 @@
+{
+  "guideSlug": "best-smart-home-hub-for-matter-devices-under-100",
+  "mainKeyword": "smart home hub for matter devices under 100",
+  "guideTitle": "Best Smart Home Hubs for Matter Devices Under $100 (2026)",
+  "metaTitle": "Best Smart Hubs for Matter Devices Under $100",
+  "metaDescription": "Matter hubs that fit under the cap, with controller and Thread border router credited separately, and what the cap makes each one give up.",
+  "introParagraphs": [
+    "Matter hubs at a modest budget make a trade that is easy to miss on the box. The standard asks a controller to speak to devices over WiFi and Ethernet, and a border router to reach the Thread devices that run on a low-power mesh. Spending less usually means one of those two jobs is done well and the other is borrowed from somewhere else in the house.",
+    "The cap also forces choices about breadth. A hub can take every Matter device in principle and still refuse devices that are not Matter, or accept one maker's Zigbee sensors and nobody else's. Because Matter is meant to remove brand walls, a hub that rebuilds them with a scope note in the small print deserves a hard look before it earns a place on the shelf.",
+    "The sensible shopping order is therefore backwards from the marketing. Decide whether you own Thread devices, because that needs a border router. Decide which brands' Zigbee sensors you plan to keep, because that sets the scope. Then ask what the hub gives up at this budget, and whether your house can live without it."
+  ],
+  "expertTake": "Credit the two Matter jobs separately: a controller role and a Thread border router are different claims, and a hub earns one or both. Then read the scope note, because several hubs under this cap take one brand's Zigbee devices only. Prefer a wired port and a stated local mode over extra badges. Ignore the Alexa, Google and Apple logos, which sit on every box, and ignore device counts that carry no brand list.",
+  "products": [
+    {
+      "asin": "B0FLXXF4YW",
+      "badge": "Best overall, both Matter roles",
+      "name": "Aqara Smart Hub M200 Matter controller, Thread, Zigbee, PoE",
+      "specs": [
+        "Matter controller and Thread border router",
+        "40 Aqara Zigbee, 40 Thread devices",
+        "PoE and dual-band WiFi",
+        "Local Zigbee and Matter rules",
+        "Built-in speaker"
+      ],
+      "specList": [
+        {
+          "label": "Matter",
+          "value": "Controller and Matter bridge"
+        },
+        {
+          "label": "Thread",
+          "value": "Border router, up to 40 devices"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Up to 40 Aqara devices"
+        },
+        {
+          "label": "Network",
+          "value": "Dual-band WiFi, PoE"
+        },
+        {
+          "label": "Power",
+          "value": "USB-C port takes a mini-UPS or power bank"
+        },
+        {
+          "label": "Local",
+          "value": "Zigbee and Matter automations run locally"
+        },
+        {
+          "label": "IR",
+          "value": "360 degree IR blaster"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.93 x 3.93 x 1.21 inches, 0.29 pounds"
+        }
+      ],
+      "description": "The Aqara M200 is the hub in this guide that states both Matter jobs, and states them plainly: Aqara calls it a Matter controller, a Thread border router and a Matter bridge. That means a Matter plug over WiFi and a Thread contact sensor can join the same unit, and it is why the M200 sits first. It adds a wired PoE port and dual-band WiFi, which settles the question of how the controller reaches the router, and a built-in speaker plays alerts, a doorbell tone or an alarm clock.\n\nThe cap shows up in the capacity and the scope. The M200 states up to 40 Aqara Zigbee devices and up to 40 Thread devices, and its Zigbee side does not accept third-party sensors, so what you give up here is breadth beyond Aqara and any headroom for a very large house. Next to the M1 Pro it offers a clearer controller claim, and next to the Aqara M100 it adds the wired port and doubles the stated ceiling.\n\nAqara says Zigbee and Matter automations run locally and keep working without WiFi, and it names push notifications as the part that still needs the cloud. A USB-C socket takes a mini-UPS or power bank, which keeps the Thread mesh up through a brief outage. Anyone with Z-Wave locks, or with sensors from five different makers, should look at a higher cap, and a buyer with a handful of Thread devices and Aqara sensors is the person this is for. I would also keep a small power bank on the USB-C socket from day one, since a border router that reboots with every flicker teaches a house to distrust its sensors.",
+      "bestFor": "A flat or small house with Thread sensors, Matter plugs and a few dozen Aqara devices.",
+      "pros": [
+        "States a Matter controller and a Thread border router together",
+        "PoE port gives a wired link that the cheaper Matter hubs lack",
+        "Zigbee and Matter rules run locally, even without any WiFi",
+        "A USB-C socket accepts a power bank to ride out short outages"
+      ],
+      "cons": [
+        "The cap gives up third-party Zigbee, since only Aqara devices join",
+        "Forty devices per radio is a low ceiling for a large house",
+        "Cloud push notifications still need the internet connection"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0FLXXF4YW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/312FgT5vNML._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GRFML6M1",
+      "badge": "Best for Tuya devices with Thread",
+      "name": "Blindsmart Matter Hub M1 Pro Thread border router, Tuya Zigbee, IR",
+      "specs": [
+        "Thread border router",
+        "Matter bridge, Tuya Zigbee gateway",
+        "Built-in 38kHz IR",
+        "Ethernet and dual-band WiFi",
+        "128 Tuya Zigbee sub-devices"
+      ],
+      "specList": [
+        {
+          "label": "Thread",
+          "value": "Thread border router functionality"
+        },
+        {
+          "label": "Matter",
+          "value": "Bridge, a separate controller is required"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Tuya Zigbee gateway, up to 128 sub-devices"
+        },
+        {
+          "label": "IR",
+          "value": "38kHz, up to 9 m in front, 4 m to the side"
+        },
+        {
+          "label": "Network",
+          "value": "10/100 Mbps Ethernet, 2.4 and 5 GHz WiFi"
+        },
+        {
+          "label": "Local",
+          "value": "Hub-side scenes run during an outage"
+        },
+        {
+          "label": "Power",
+          "value": "USB-C at 5V and 2A"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.46 x 4.23 x 2.16 inches"
+        }
+      ],
+      "description": "The M1 Pro earns its place by stating a Thread border router in a hub that also acts as a Tuya Zigbee gateway and an infrared blaster, and it is honest about what it is not. Its title says Matter controller, but the product text calls it a Matter bridge and says a compatible Matter controller or border router is required, so I credit the Thread claim and treat the controller claim as unproven. That split is precisely this guide's argument.\n\nSetup is Tuya first: you add the hub to Tuya Smart or Smart Life, then share devices to Apple Home, Google Home, SmartThings or Alexa. That is a cloud account you need before anything works, and initial activation requires an Ethernet connection, with 2.4GHz WiFi for the first app pairing. After that, the hub can run on WiFi, and the maker says hub-side scenes continue during an internet outage while cloud services and voice assistants may not.\n\nThe limit is brand scope, because it controls Tuya standard Zigbee devices and, like its cousins, will not take every Zigbee sensor. The Aqara M200 states a clear controller role that this unit gives up, in return for more sub-device headroom at 128 and an IR blaster. The IR side connects compatible air conditioners, televisions and other infrared appliances through the Tuya app, though what appears in a third-party Matter ecosystem varies by appliance. A buyer with an Apple Home house and Thread sensors can use it, and a buyer who wants the hub to be the Matter brain should buy the Aqara, and the IR range is stated as up to 9 metres in front under unobstructed conditions, which covers a living room television and not the bedroom next door.",
+      "bestFor": "A Tuya Zigbee house with Thread sensors and an existing Matter controller that wants one more wired radio hub.",
+      "pros": [
+        "States Thread border router functionality on a wired Ethernet hub",
+        "Hub-side scenes keep running when the internet connection is down",
+        "Built-in IR blaster also handles air conditioners and televisions",
+        "Supports up to 128 Tuya Zigbee sub-devices on one gateway"
+      ],
+      "cons": [
+        "Needs a separate Matter controller, so it is no Matter brain",
+        "Setup starts in the Tuya app and needs an Ethernet activation",
+        "Controls Tuya standard Zigbee devices, not every Zigbee sensor"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0GRFML6M1?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31b8o5ry9zL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H44RPS63",
+      "badge": "Best for Yeelight lighting on a wire",
+      "name": "YEELIGHT E1 Matter controller, Thread border router, Ethernet",
+      "specs": [
+        "Matter controller, Thread border router",
+        "WiFi and Ethernet",
+        "Up to 150 sub-devices",
+        "Local routines",
+        "Home Assistant LAN API"
+      ],
+      "specList": [
+        {
+          "label": "Matter",
+          "value": "Matter controller"
+        },
+        {
+          "label": "Thread",
+          "value": "Built-in border router"
+        },
+        {
+          "label": "Network",
+          "value": "WiFi and Ethernet gateway"
+        },
+        {
+          "label": "Capacity",
+          "value": "Up to 150 sub-devices"
+        },
+        {
+          "label": "Local",
+          "value": "Key routines run on the local network"
+        },
+        {
+          "label": "Platforms",
+          "value": "Apple Home, Alexa, Google Home, SmartThings"
+        },
+        {
+          "label": "Scope",
+          "value": "Yeelight Matter devices, plus colour lights"
+        },
+        {
+          "label": "Integration",
+          "value": "LAN API and Home Assistant"
+        }
+      ],
+      "description": "The YEELIGHT E1 is the other unit here that states both Matter jobs, and its capacity figure is the highest in this guide at up to 150 sub-devices over Ethernet or WiFi. What the cap makes it give up is scope: the E1 currently supports Matter devices from Yeelight, and from other makers only colour-capable and adjustable colour temperature lights. A Matter lock or sensor from another maker is outside the promise.\n\nWithin that corner it is a well-specified hub. Yeelight says key automations run over the local network and can keep working when the internet is interrupted, and it offers a LAN API with Home Assistant compatibility for advanced users. It presents the same devices to Apple Home, Alexa, Google Home and SmartThings at once. More stated capacity and a clear Ethernet port come with far fewer device types than the Aqara M200 will accept.\n\nThis is the hub for a house whose lights are mostly Yeelight and that wants a wired Thread border router behind them. It is the wrong hub for a reader who plans to collect Matter contact sensors, plugs and locks from five brands. One-click data migration is stated for growing homes, though how faithfully it carries rules from another hub is not published, so test it before you rely on it, and the Home Assistant LAN API is the more interesting extra, because it lets the E1 sit under a bigger platform later without a second border router.",
+      "bestFor": "A home lit mostly by Yeelight that wants Thread and Matter wired in, with local scenes.",
+      "pros": [
+        "Matter controller and Thread border router both stated on the unit",
+        "Ethernet port with up to 150 sub-devices stated for whole homes",
+        "Key routines run on the local network if the internet drops",
+        "LAN API and Home Assistant compatibility suit tinkerers"
+      ],
+      "cons": [
+        "The cap gives up other brands, since only Yeelight and some lights join",
+        "Narrow scope makes it a lighting hub more than a home hub",
+        "How rules migrate from other hubs is not described in detail"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0H44RPS63?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31zQMxc6yeL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DWK8318H",
+      "badge": "Best compact entry with both claims",
+      "name": "Aqara Smart Hub M100 Matter controller, Thread, Aqara Zigbee",
+      "specs": [
+        "Matter controller, Thread border router",
+        "20 Aqara Zigbee, 20 Thread devices",
+        "Local Zigbee and Matter rules",
+        "2.4GHz WiFi 6",
+        "USB-A power"
+      ],
+      "specList": [
+        {
+          "label": "Matter",
+          "value": "Controller with Matter bridge function"
+        },
+        {
+          "label": "Thread",
+          "value": "Border router, up to 20 Thread devices"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Up to 20 Aqara devices, no third-party"
+        },
+        {
+          "label": "Local",
+          "value": "Zigbee and Matter automations run locally"
+        },
+        {
+          "label": "Network",
+          "value": "2.4GHz WiFi 6, WPA3, no Ethernet"
+        },
+        {
+          "label": "Power",
+          "value": "USB-A for power bank, outlet or router"
+        },
+        {
+          "label": "Placement",
+          "value": "Shaft adjusts over 210 degrees"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.25 x 1.18 x 0.31 inches"
+        }
+      ],
+      "description": "The Aqara M100 states the same two Matter jobs as its larger sibling in a stick of a unit that runs from a USB-A port. Aqara names a Matter controller, a Thread border router and a Matter bridge, and says its Zigbee and Matter rules execute on the unit and carry on through a WiFi or cloud loss. For a buyer who only wants to prove Matter works in their house, the M100 is a modest way in.\n\nThe cap bites hardest here. The stated ceilings are 20 Aqara Zigbee devices and 20 Thread devices, there is no Ethernet port, and the radio is 2.4GHz WiFi 6 only, so the link to the router is the weak point of the unit. Against the Aqara M200 it gives up the wired port and half the capacity. Against the YEELIGHT E1 it gives up a high ceiling and keeps wider device types.\n\nThe USB-A power route is a small surprise: it can take a power bank, a wall outlet or a router's USB socket, so the hub can ride a short outage. Twelve sensors sit well inside the limits, and a house with more than twenty Thread devices will hit them quickly. A reader with third-party Zigbee gear should not buy it, since the Zigbee side is Aqara only, and the 210 degree adjustable shaft is a small piece of thoughtful design, because a stick that points its antenna at the room is easier to place than a square box.",
+      "bestFor": "A small flat with a dozen Aqara sensors and a few Thread devices on a strong WiFi link.",
+      "pros": [
+        "States a Matter controller and a Thread border router in a stick",
+        "Zigbee and Matter automations continue without WiFi or cloud",
+        "USB-A power accepts a power bank, outlet or a router USB port",
+        "Shaft adjusts over 210 degrees, so placement is flexible"
+      ],
+      "cons": [
+        "No Ethernet port, so the hub depends on a 2.4GHz WiFi 6 link",
+        "Twenty Zigbee and twenty Thread devices is a low ceiling",
+        "Zigbee side serves Aqara devices only, not third-party sensors"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0DWK8318H?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/311F4g6imhL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FGJ68497",
+      "badge": "Best Zigbee gateway with Matter on the side",
+      "name": "Blindsmart Matter Hub M6 Zigbee gateway with antenna, 125+ devices",
+      "specs": [
+        "Zigbee gateway with antenna",
+        "Matter border router required",
+        "125+ connected devices",
+        "Google Home, SmartThings, Tuya",
+        "OTA updates"
+      ],
+      "specList": [
+        {
+          "label": "Zigbee",
+          "value": "Gateway with antenna, 125+ devices"
+        },
+        {
+          "label": "Matter",
+          "value": "Works with Matter, border router required"
+        },
+        {
+          "label": "Platforms",
+          "value": "Tuya, Google Home, SmartThings"
+        },
+        {
+          "label": "Alexa",
+          "value": "Not currently supported"
+        },
+        {
+          "label": "Updates",
+          "value": "Automatic OTA updates"
+        },
+        {
+          "label": "Range",
+          "value": "Long-range signal stated for multi-storey homes"
+        },
+        {
+          "label": "Thread",
+          "value": "No border router stated"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.25 x 3.74 x 0.9 inches"
+        }
+      ],
+      "description": "The Blindsmart M6 is a Zigbee gateway with an antenna that plays nicely with Matter, and it needs a Matter border router elsewhere in the house, which Blindsmart states in its own feature line. That is a one-claim hub in the terms of this guide: it earns credit for a Zigbee bridge and for working with Matter platforms, and none for a Thread border router. It connects to Tuya, Google Home and SmartThings, and Alexa is not currently supported.\n\nThe stated capacity is 125 plus smart devices, and the antenna is the reason the maker promises long-range coverage in large or multi-storey homes, a claim given with no conditions. Automatic OTA updates keep the gateway current without a visit to the app. The Matter story is far weaker than the Aqara M200's and the Zigbee one wider, and unlike the M1 Pro there is no IR blaster and no Thread claim.\n\nWhat the cap makes it give up is the Matter roles themselves, since a border router must be bought elsewhere, plus Alexa and a wired port. A buyer who already has a Thread border router and wants a Zigbee gateway with Matter exposure is the audience. A buyer who starts from zero and wants Thread devices to join should pick an Aqara, and a buyer on Alexa should pick anything else.",
+      "bestFor": "A Google Home or SmartThings house with a border router already in place that wants a large Zigbee gateway.",
+      "pros": [
+        "Zigbee gateway with an antenna states 125 plus devices in total",
+        "Works with Tuya, Google Home and SmartThings through Matter",
+        "Automatic OTA updates keep the gateway current without effort",
+        "Honest about needing a Matter border router elsewhere in the home"
+      ],
+      "cons": [
+        "A Thread border router must be bought elsewhere, since none is claimed",
+        "Alexa is not currently supported by this gateway, per Blindsmart",
+        "Range is claimed for large homes with no stated conditions"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FGJ68497?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/416VYl0N4pL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Controller role and border router, separately",
+      "explanation": "Matter asks two things of a hub, and the cap decides how many it states. The Aqara M200, the Aqara M100 and the YEELIGHT E1 state both a controller and a Thread border router. The M1 Pro states a border router and tells you a compatible controller is required, and the M6 states neither and says a border router is required. Count the jobs a hub claims, then count the jobs your devices need, since a Thread sensor cannot join without the second. Only three of the five hubs here make both claims, and one of them, the YEELIGHT E1, confines them to one brand's devices."
+    },
+    {
+      "criterion": "Brand scope behind the Matter label",
+      "explanation": "Matter promises openness, and hubs at this cap often quietly limit it. The Aqara M200 and M100 take Aqara Zigbee devices only, the YEELIGHT E1 takes Yeelight Matter devices and colour lights, and the M1 Pro takes Tuya standard Zigbee devices. Only the M6 and the M1 Pro claim Zigbee breadth, and both limit it to Tuya. Read the scope note, because a hub that rebuilds a brand wall is solving an old problem."
+    },
+    {
+      "criterion": "Device ceilings and the conditions on them",
+      "explanation": "The YEELIGHT E1 states up to 150 sub-devices, the M1 Pro states 128 Tuya Zigbee sub-devices, the M6 states 125 plus, and the Aqara hubs state 40 and 20 per radio. A bigger number is not better unless it counts what you own. Twenty Thread devices is plenty for a flat and short for a house, and Thread counts in particular depend on mains-powered repeaters, as Aqara notes. Spread across a house, eight Thread sensors need at least a few plugged-in Thread devices between them to hold the mesh together."
+    },
+    {
+      "criterion": "Wired link against WiFi alone",
+      "explanation": "A border router that falls off WiFi takes every Thread sensor with it. The Aqara M200 offers PoE, the YEELIGHT E1 and the M1 Pro offer Ethernet, and the Aqara M100 and the M6 do not describe a wired port. The M1 Pro needs an Ethernet cable for its first activation, which is an odd step for a shelf. If your router is across the room, plan the cable or accept the WiFi risk. A flat-pack Ethernet cable under a door frame costs little and removes the failure that no firmware update fixes."
+    },
+    {
+      "criterion": "Local rules and what stays cloud",
+      "explanation": "Matter traffic is local, and the hub above it may not be. Aqara states that Zigbee and Matter rules run locally on both the M200 and the M100, with push notifications as the exception. Blindsmart states that hub-side scenes on the M1 Pro continue during an outage while cloud services and voice assistants may not. Ask which of your rules must survive the router, and check the vendor's own wording. A door lock rule and a smoke alarm rule are the two I would test first, because they are the ones a family notices within a day."
+    },
+    {
+      "criterion": "Setup that starts in someone else's app",
+      "explanation": "Two of these hubs begin life in an app that is not their own. The Blindsmart M1 Pro asks you to add the hub to Tuya Smart or Smart Life first, with an Ethernet connection for activation, and then share devices into Apple Home, Google Home, SmartThings or Alexa. The Blindsmart M6 connects to Tuya, Google Home and SmartThings. The Aqara hubs use the Aqara Home app and the YEELIGHT E1 its own. Count the accounts you must create, because each one is a login that can be closed."
+    },
+    {
+      "criterion": "What the cap makes each one give up",
+      "explanation": "Every pick here drops something. The Aqara M200 drops third-party Zigbee and a large ceiling, the M100 drops the wired port, the YEELIGHT E1 drops brands, the M1 Pro drops a clear controller role and the M6 drops the border router. A hub that states its own loss, as the M6 does, is easier to trust than one that hides it. Decide which loss your house can survive before you compare the rest. A house with no Thread devices can live without a border router, and a house with ten Thread sensors cannot, and that single fact removes two of the five picks at once."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Two Matter jobs scored apart",
+      "description": "For this guide we evaluated each hub on two separate claims, a Matter controller and a Thread border router. The Aqara M200, the Aqara M100 and the YEELIGHT E1 scored on both, the M1 Pro scored on the border router and was marked down for needing a controller, and the M6 scored on neither. A Matter badge on its own earned nothing, and a title that says controller over text that says bridge was scored on the text."
+    },
+    {
+      "title": "Scope notes read first",
+      "description": "We read every scope note before the capacity figure. A hub that accepts one brand's Zigbee or one maker's Matter devices loses ground for a mixed house and gains for a single-brand one. The YEELIGHT E1's colour-light clause and Aqara's third-party Zigbee exclusion were weighed that way."
+    },
+    {
+      "title": "What stays local",
+      "description": "We separated rules that run on the hub from cloud notifications, voice and remote access. Aqara's wording names its exception and Blindsmart's M1 Pro text names which services may need the internet. Hubs that said nothing about offline behaviour ranked below those that did, which is why the M6, whose text is silent on local rules, finished last."
+    },
+    {
+      "title": "Wired path",
+      "description": "A stated Ethernet or PoE port counted for more than a larger device ceiling. The Aqara M200 and the YEELIGHT E1 had one in the title or text, and the M1 Pro required one for activation, which we noted as a setup cost rather than a feature."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score weighs the two Matter claims, the brand scope and the wired path, and then subtracts for what the cap forces a hub to give up. It is an editorial judgement of what each hub states, so the numbers argue a case and measure nothing in a lab."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from Thread against WiFi",
+      "intro": "Whether your Matter devices run on Thread or WiFi decides how many of these hubs are even candidates.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Thread door sensors and Matter plugs",
+            "A controller and a border router",
+            "Aqara Smart Hub M200"
+          ],
+          [
+            "A handful of Thread devices in a flat",
+            "Both claims at the smallest size",
+            "Aqara Smart Hub M100"
+          ],
+          [
+            "Mostly Yeelight lighting",
+            "A wired border router for one brand",
+            "YEELIGHT E1"
+          ],
+          [
+            "Tuya Zigbee sensors with Thread",
+            "A border router and a Tuya gateway",
+            "Blindsmart Matter Hub M1 Pro"
+          ],
+          [
+            "Zigbee sensors and a border router already owned",
+            "A big Zigbee gateway",
+            "Blindsmart Matter Hub M6"
+          ]
+        ]
+      },
+      "note": "If none of your devices is Thread, you do not need a border router at all."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "Most Matter complaints at this cap trace to one of five causes.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "A Thread sensor will not pair",
+            "The hub has no border router",
+            "Aqara Smart Hub M200"
+          ],
+          [
+            "Another brand's lock is refused",
+            "The hub accepts one maker's devices",
+            "Blindsmart Matter Hub M1 Pro for Tuya devices"
+          ],
+          [
+            "The hub drops when the router changes",
+            "It is on WiFi alone",
+            "YEELIGHT E1 on its Ethernet port"
+          ],
+          [
+            "The hub says Matter but cannot add devices",
+            "It is a bridge, not a controller",
+            "Aqara Smart Hub M100"
+          ],
+          [
+            "Alexa will not see the hub",
+            "Alexa is not supported",
+            "Aqara Smart Hub M200"
+          ]
+        ]
+      },
+      "note": "A hub that is only a bridge is the complaint buyers discover after the first Matter plug."
+    },
+    {
+      "subheading": "Aqara M200 versus Aqara M100",
+      "intro": "The two Aqara hubs state the same two claims at different sizes.",
+      "cards": [
+        {
+          "label": "Capacity",
+          "text": "The Aqara M200 states 40 Zigbee and 40 Thread devices, and the Aqara M100 states 20 of each."
+        },
+        {
+          "label": "Wired port",
+          "text": "The Aqara M200 has PoE, while the Aqara M100 relies on 2.4GHz WiFi 6 alone."
+        },
+        {
+          "label": "Power",
+          "text": "The Aqara M100 runs from USB-A, and the Aqara M200 adds a USB-C socket for a mini-UPS."
+        },
+        {
+          "label": "Extras",
+          "text": "The Aqara M200 adds a built-in speaker and a larger 3.93 inch body, which the M100 skips."
+        }
+      ]
+    },
+    {
+      "subheading": "Controller, bridge or gateway",
+      "intro": "The labels on these boxes mean different jobs, and the difference shows up when you try to pair a device.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Add new Matter devices directly",
+            "A controller role stated",
+            "Aqara Smart Hub M200"
+          ],
+          [
+            "Share Tuya devices into Matter",
+            "A bridge with a controller elsewhere",
+            "Blindsmart Matter Hub M1 Pro"
+          ],
+          [
+            "Expose Zigbee to Google Home",
+            "A gateway that needs a border router",
+            "Blindsmart Matter Hub M6"
+          ],
+          [
+            "Run a lighting estate",
+            "A controller limited to one brand",
+            "YEELIGHT E1"
+          ]
+        ]
+      },
+      "note": "The M6 states its own limit, which is why it is easy to place."
+    },
+    {
+      "subheading": "What you give up at this cap",
+      "intro": "The cap costs each hub something specific.",
+      "cards": [
+        {
+          "label": "Aqara Smart Hub M200",
+          "text": "Third-party Zigbee and any ceiling above 40 devices are missing from the Aqara M200."
+        },
+        {
+          "label": "YEELIGHT E1",
+          "text": "The YEELIGHT E1 gives up every brand except Yeelight and a handful of colour lights."
+        },
+        {
+          "label": "Blindsmart Matter Hub M1 Pro",
+          "text": "The Blindsmart M1 Pro gives up a clear Matter controller role and starts in the Tuya app."
+        },
+        {
+          "label": "Blindsmart Matter Hub M6",
+          "text": "The Blindsmart M6 gives up the border router and Alexa support."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Matter controller",
+      "meaning": "Aqara and Yeelight state this role. In practice the hub can add Matter devices itself and command them across WiFi or Ethernet.",
+      "watchFor": "Matter in the title with the product text saying a controller is required."
+    },
+    {
+      "spec": "Thread border router functionality",
+      "meaning": "Blindsmart states this on the M1 Pro. It lets a Thread sensor reach the home network, but it does not make the hub a controller.",
+      "watchFor": "Border router described with no controller claim."
+    },
+    {
+      "spec": "Matter bridge",
+      "meaning": "The M1 Pro and the Aqara hubs bridge devices into Matter ecosystems. A bridge exposes non-Matter devices and cannot add Matter ones.",
+      "watchFor": "A bridge sold as a hub."
+    },
+    {
+      "spec": "Border router required",
+      "meaning": "Blindsmart says the M6 needs a Matter border router elsewhere. It means the hub cannot carry Thread devices alone, so the purchase is incomplete until a second device arrives.",
+      "watchFor": "Matter compatibility that depends on another purchase."
+    },
+    {
+      "spec": "Up to 150 sub-devices",
+      "meaning": "Yeelight states this ceiling for the E1. It counts Yeelight devices and some lights.",
+      "watchFor": "A large count on a narrow device list."
+    },
+    {
+      "spec": "Tuya standard Zigbee",
+      "meaning": "Blindsmart says the M1 hubs take Tuya standard Zigbee devices. Not every Zigbee sensor works, so verified devices are advised.",
+      "watchFor": "Zigbee with a verified device list in the small print."
+    },
+    {
+      "spec": "Hub-side scenes run locally",
+      "meaning": "Blindsmart states this for the M1 Pro. It names cloud services and voice assistants as the parts that may still need the internet.",
+      "watchFor": "Local scenes with no list of exceptions."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the Thread mesh after adding sensors",
+      "interval": "After each new device",
+      "why": "Aqara notes repeaters are needed for Thread devices, so a battery sensor in a far room needs a powered neighbour."
+    },
+    {
+      "task": "Keep the hub firmware current",
+      "interval": "Monthly",
+      "why": "The Blindsmart M6 updates over the air, and a gateway that falls behind is where new Matter device types fail to join."
+    },
+    {
+      "task": "Verify the Ethernet cable and link",
+      "interval": "Every six months",
+      "why": "The M1 Pro's first activation needs Ethernet, and a loose cable later leaves it on WiFi without telling you."
+    },
+    {
+      "task": "Test one local rule offline",
+      "interval": "Twice a year",
+      "why": "The Aqara M200 states local Zigbee and Matter rules, and a router unplug shows whether your own rules are among them."
+    },
+    {
+      "task": "Re-share devices after a controller change",
+      "interval": "After any controller swap",
+      "why": "The M1 Pro shares Tuya devices into Matter ecosystems, and a new Apple Home or Google Home must be re-linked by hand."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which hub under $100 does both Matter jobs?",
+      "a": "The Aqara M200, the Aqara M100 and the YEELIGHT E1 state both a Matter controller and a Thread border router. The M200 adds PoE and 40 devices per radio, the M100 is the compact entry at 20, and the E1 is the highest stated at 150 sub-devices for Yeelight devices. Pick on scope and wiring, since the stated device counts are close enough that they rarely decide a purchase."
+    },
+    {
+      "q": "Do I need a Thread border router for Matter?",
+      "a": "Only for Matter devices that run on Thread. A Matter plug on WiFi needs a controller alone. A battery contact sensor on Thread needs a border router within range. The Blindsmart M6 says a border router is required, and the M1 Pro states the border router role but needs a controller."
+    },
+    {
+      "q": "Is the Blindsmart M1 Pro a Matter controller?",
+      "a": "Its title says so, but the product text calls it a Matter bridge and says a compatible Matter controller or border router device is required. Treat it as a Thread border router and a Tuya Zigbee gateway with IR. If you want one box for Matter control, buy the Aqara M200, which states the controller role without a caveat."
+    },
+    {
+      "q": "Can these hubs run without the internet?",
+      "a": "The Aqara hubs state that Zigbee and Matter rules run locally, with push notifications needing the cloud. The Blindsmart M1 Pro says hub-side scenes continue during an outage. Voice and remote access depend on the cloud everywhere, so test your key rule with the router unplugged."
+    },
+    {
+      "q": "Why is there no SONOFF Bridge Max in this list?",
+      "a": "SONOFF states that it is a Matter bridge and cannot add Matter devices directly, so it is the wrong class for a guide about hubs for Matter devices. It is excellent as a local Zigbee gateway behind another controller, and it appears in our other hub guides on that axis."
+    },
+    {
+      "q": "How many Matter devices can these hubs hold?",
+      "a": "The stated figures are 150 sub-devices for the YEELIGHT E1, 128 Tuya Zigbee sub-devices for the M1 Pro, 125 plus for the M6, and 40 and 20 per radio for the two Aqara hubs. No figure counts Matter devices on WiFi, which are limited by the controller. A flat of thirty fits any of them, and a house of eighty fits the YEELIGHT E1, the M1 Pro and the M6 on their stated ceilings and neither Aqara hub."
+    },
+    {
+      "q": "Will a cheaper hub still get updates?",
+      "a": "No date is given for the end of updates on any hub here. Blindsmart states automatic OTA updates for the M6, and Aqara and Yeelight push updates through their apps, but none commits to a period. Prefer a maker that is still launching hardware on its platform, and keep a record of your pairings. If a hub does fail, re-pairing thirty devices takes an evening, which is why the wired, local hubs earn their place."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Laptop Stands Under $20",
+      "href": "/guide/best-laptop-stand-under-20"
+    },
+    {
+      "title": "Best Laptop Stands Under $30",
+      "href": "/guide/best-laptop-stand-under-30"
+    },
+    {
+      "title": "Best Laptop Stands Under $50",
+      "href": "/guide/best-laptop-stand-under-50"
+    },
+    {
+      "title": "Best Portable Laptop Stands",
+      "href": "/guide/best-portable-laptop-stand"
+    },
+    {
+      "title": "Best Smart Home Hubs for Beginners",
+      "href": "/guide/best-smart-home-hub-for-beginners"
+    },
+    {
+      "title": "Best Smart Home Hubs for Local Control",
+      "href": "/guide/best-smart-home-hub-for-local-control"
+    }
+  ],
+  "categorySlug": "smart-home",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/312FgT5vNML._SL500_.jpg"
+}

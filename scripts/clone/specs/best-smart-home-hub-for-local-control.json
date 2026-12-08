@@ -1,0 +1,735 @@
+{
+  "guideSlug": "best-smart-home-hub-for-local-control",
+  "mainKeyword": "smart home hub for local control",
+  "guideTitle": "Best Smart Home Hubs for Local Control (2026)",
+  "metaTitle": "Best Smart Home Hubs for Local Control",
+  "metaDescription": "Local control is a spectrum, not a checkbox. Which hubs run automations on device, what still needs the cloud, and where an Ethernet port matters.",
+  "introParagraphs": [
+    "Local control sounds like a yes or no feature and is not. A hub can run its automations on its own processor and still need a vendor server for remote access from your phone, for voice commands through an assistant, or for the first setup of the app. Each of those is a separate dependency, and a box that says local on the front may only mean the first of them.",
+    "The practical test is what stops when the internet goes away. If a motion light, a lock rule and a thermostat schedule keep working, the hub earns the word. If remote control and notifications stop, that is a smaller loss, and honest vendors say so. If everything stops, the hub is a cloud remote with a nice shell, and the router reboot that takes ten seconds becomes the reason the lights fail.",
+    "A wired connection is part of the same argument. A hub on WiFi alone can lose its network every time the router changes channel, which is local control with a weak link in it. The best answers pair on-device rules with an Ethernet port, a clear statement of what still needs the cloud, and a data policy that keeps the household's records under its own roof."
+  ],
+  "expertTake": "Split the question into three: do the rules run on the hub, does remote access need the vendor, and does first setup need an account. Rank hubs on the first and treat the other two as costs. Then look for an Ethernet port, because a local hub on a flaky WiFi link is not local in practice. Ignore the privacy adjectives on the box and read for what is stored where, since only a hub that keeps data on the unit has a concrete claim.",
+  "products": [
+    {
+      "asin": "B0CXVKSG19",
+      "badge": "Best overall for owning your data",
+      "name": "Home Assistant Green official hub, quad-core, 4GB RAM, Ethernet",
+      "specs": [
+        "Official Home Assistant hardware",
+        "Quad-core, 4GB RAM, 32GB",
+        "Ethernet cable included",
+        "Fanless, a couple of watts",
+        "Data kept on the unit"
+      ],
+      "specList": [
+        {
+          "label": "Software",
+          "value": "Home Assistant preinstalled"
+        },
+        {
+          "label": "Processor",
+          "value": "Quad-core"
+        },
+        {
+          "label": "Memory",
+          "value": "4GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "32GB"
+        },
+        {
+          "label": "Network",
+          "value": "Ethernet, cable included"
+        },
+        {
+          "label": "Radios",
+          "value": "None named, add a USB coordinator"
+        },
+        {
+          "label": "Power",
+          "value": "A couple of watts, fanless"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.41 x 4.41 x 1.26 inches, 0.75 pounds"
+        }
+      ],
+      "description": "Home Assistant Green is the anchor for this guide because it is the hub where local control is the product, not a feature. Nabu Casa builds it as the official Home Assistant hardware, with the software installed and an Ethernet cable and power supply in the box, and the quad-core processor, 4GB of RAM and 32GB of storage run in silence with no fan. The maker says your home's data is kept in the home on the Green, and that you can view, share and export it, which is a concrete data claim rather than an adjective.\n\nThere is a catch that decides who should buy it: no Zigbee, Z-Wave or Thread radio is named, so the Green is a brain without ears. Those radios arrive as a USB coordinator you buy separately, and that is a USB stick the hub does not ship with, so this is the hardest setup in this guide. More memory and a bigger community than the Hubitat come at the cost of the radios on the board that the Hubitat includes.\n\nSetup is the other cost, because Home Assistant rewards a reader who enjoys dashboards and YAML, and it will punish one who wants a pairing button. Remote access, voice and the first setup are not described as cloud-free, so I would not promise the reader a hub that never touches a server. Lights on tonight with no configuration means the Aeotec or the Aqara, and the Green can wait for later.",
+      "bestFor": "A tinkerer who wants automations, data and updates owned on a quiet box in the cupboard.",
+      "pros": [
+        "Data is kept on the unit, with export and sharing controls",
+        "Ethernet cable and power supply come in the box, nothing else to buy",
+        "Quad-core, 4GB RAM and 32GB suit a large integration list",
+        "Fanless, silent and running on only a couple of watts of power"
+      ],
+      "cons": [
+        "No Zigbee or Z-Wave radio is named, so a USB stick is extra",
+        "Home Assistant takes time to learn and punishes a rushed setup",
+        "Remote access and voice are not described as working offline"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0CXVKSG19?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41RSSYTqdVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CR4G1G8M",
+      "badge": "Best on-board radios with local rules",
+      "name": "Hubitat Elevation C-8 Pro local hub, Z-Wave 800, Zigbee, Matter",
+      "specs": [
+        "Local processing on hub",
+        "Z-Wave 800, Zigbee 3.0",
+        "Matter 1.5, Bluetooth",
+        "WiFi and Ethernet",
+        "No mandatory subscription"
+      ],
+      "specList": [
+        {
+          "label": "Processing",
+          "value": "2.0 GHz processor, 2 GB RAM, on the hub"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "800 Series with Long Range"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Zigbee 3.0"
+        },
+        {
+          "label": "Other",
+          "value": "Matter 1.5, Bluetooth, LAN integrations"
+        },
+        {
+          "label": "Network",
+          "value": "WiFi and Ethernet"
+        },
+        {
+          "label": "Subscription",
+          "value": "None mandatory for core features"
+        },
+        {
+          "label": "Cloud",
+          "value": "Remote control through the Hubitat app"
+        },
+        {
+          "label": "Dimensions",
+          "value": "2.95 x 3.23 x 0.67 inches, 0.16 pounds"
+        }
+      ],
+      "description": "Hubitat is the other anchor, and the difference from the Green is that the radios arrive on the board. Its automations execute on a 2.0 GHz processor with 2 GB of RAM, and Hubitat states locally connected lights, locks, thermostats and security automations continue working through an internet outage. The phrase to notice is locally connected, because it limits the claim to devices on the hub's own radios and LAN. A WiFi bulb that needs its maker's cloud is outside it.\n\nOf the three layers, rules run locally, and Hubitat does describe remote control through its mobile app, which means that layer leans on a server. Hubitat charges nothing mandatory for the basics, and the Ethernet port gives the wired link that the whole local argument needs. Compared with the Home Assistant Green it hands you Z-Wave 800 Series and Zigbee 3.0 radios without a stick, and it has the smaller community.\n\nThe cost is the rule builder, which rewards patience and Hubitat's Compatible Devices List, and which a household with no interest in automation logic will find hostile. No Z-Wave frequency is published, so a non-US buyer must confirm the region first. Anyone who wants voice assistants to do the heavy lifting will be better with the Aeotec, which is built around that kind of use.",
+      "bestFor": "A house of locks, lights and sensors on Z-Wave and Zigbee where rules must survive an outage.",
+      "pros": [
+        "Rules run on the hub, and linked devices work through an outage",
+        "Z-Wave 800 and Zigbee 3.0 radios are on the board, no stick needed",
+        "Ethernet port plus WiFi gives the wired link local control wants",
+        "No mandatory subscription is stated for any core feature"
+      ],
+      "cons": [
+        "Rule builder demands patience that a casual user may lack",
+        "Remote control through the Hubitat app still leans on a server",
+        "No Z-Wave frequency is published, so the region needs checking"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0CR4G1G8M?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/517X7B15XnL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G52DX5M3",
+      "badge": "Best local-first with a friendly editor",
+      "name": "Homey Pro (2026) local-first hub, Matter, Thread, Z-Wave, Zigbee",
+      "specs": [
+        "Everything processed on premise",
+        "Z-Wave Plus, Zigbee, Matter, Thread",
+        "WiFi, BLE and infrared",
+        "Doubled RAM over 2023",
+        "Over 70,000 devices"
+      ],
+      "specList": [
+        {
+          "label": "Processing",
+          "value": "On premise, data stored on the unit"
+        },
+        {
+          "label": "Cloud",
+          "value": "Dependency minimised, not removed"
+        },
+        {
+          "label": "Radios",
+          "value": "Z-Wave Plus, Zigbee, WiFi, BLE, infrared"
+        },
+        {
+          "label": "Matter",
+          "value": "Matter and Thread named"
+        },
+        {
+          "label": "Memory",
+          "value": "Double the earlier model's RAM"
+        },
+        {
+          "label": "Voice",
+          "value": "Siri, Alexa and Google Home"
+        },
+        {
+          "label": "Reach",
+          "value": "Over 70,000 devices, 2,000 brands"
+        },
+        {
+          "label": "Dimensions",
+          "value": "4.9 x 4.9 x 1.5 inches"
+        }
+      ],
+      "description": "Homey Pro says all seven of its technologies are controlled locally, with everything processed on premise and the data stored on the unit. The wording that matters is that cloud dependency is minimised, which is honest and also not zero, and Homey does not list which functions keep a cloud link. That makes it the friendliest route to a mostly local house: the Flow editor takes drag and drop rules instead of a configuration file.\n\nFor this guide the interesting piece is the split between the layers. Rules and device control sit on the hub, voice depends on Siri, Alexa or Google Home, which are cloud services in their own right, and remote access is not described. A prettier editor and Thread are what it adds to the Hubitat's offer, and the offline claim is less precise. The radios are on the board, unlike the Home Assistant Green, though the ceiling on customisation is lower.\n\nThe 2026 model has twice the RAM of its predecessor, which helps when a house stacks apps on it. Community-built apps fill gaps in the catalogue, but a volunteer-maintained driver is a local-control risk of its own, since an abandoned one stops updating. Anyone after a hub they can describe to a partner in one sentence will like it, while a documented list of what survives an outage is something you will not find here.",
+      "bestFor": "A household that wants mostly local rules and an editor that does not look like a developer tool.",
+      "pros": [
+        "Everything is processed on premise, with data stored on the unit",
+        "Flow editor offers drag and drop rules instead of config files",
+        "Z-Wave Plus, Zigbee, Matter and Thread on one local hub",
+        "Doubled RAM over the 2023 model leaves room for more apps"
+      ],
+      "cons": [
+        "Cloud dependency is minimised, but Homey does not list what stays",
+        "Community-built apps depend on volunteers to stay current",
+        "The offline claim is less precise than the Hubitat's wording"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0G52DX5M3?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31QEJGEaIfL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FLXXF4YW",
+      "badge": "Best precise offline wording",
+      "name": "Aqara Smart Hub M200 local Zigbee and Matter, Thread, PoE",
+      "specs": [
+        "Local Zigbee and Matter automations",
+        "Thread border router",
+        "PoE and dual-band WiFi",
+        "USB-C mini-UPS input",
+        "Built-in speaker"
+      ],
+      "specList": [
+        {
+          "label": "Local",
+          "value": "Zigbee and Matter automations, no WiFi needed"
+        },
+        {
+          "label": "Cloud",
+          "value": "Push notifications need the cloud"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Up to 40 Aqara devices"
+        },
+        {
+          "label": "Thread",
+          "value": "Border router, up to 40 devices"
+        },
+        {
+          "label": "Network",
+          "value": "Dual-band WiFi, PoE"
+        },
+        {
+          "label": "Backup",
+          "value": "USB-C for mini-UPS or power bank"
+        },
+        {
+          "label": "Matter",
+          "value": "Controller and bridge"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.93 x 3.93 x 1.21 inches, 0.29 pounds"
+        }
+      ],
+      "description": "The Aqara M200 is the unit whose offline claim is the most carefully worded in the lineup. Aqara says automations for Zigbee and Matter devices execute locally and keep working without WiFi or cloud access, and then names the exception: cloud push notifications still need the cloud. A vendor that states its own exception is more useful than one that does not, and that precision is why it ranks above units with broader but vaguer promises.\n\nThe power story belongs to local control as well. A PoE port gives a wired link, and the USB-C input accepts a mini-UPS or power bank, so a short outage need not stop the hub itself, which is the one dependency most local hubs ignore. It limits itself to 40 Aqara Zigbee devices and 40 Thread devices, which suits an apartment and not a house, and its Zigbee side does not take third-party sensors.\n\nSetup runs through the Aqara Home app, so the first pairing assumes an app and an account even though routines afterwards run on the hub. A simpler start and a narrower device world than the Hubitat come with fewer radios than the Homey Pro and a sharper offline wording. A buyer with Z-Wave locks is in the wrong place, since no Z-Wave radio is named, and should look at the Hubitat instead.",
+      "bestFor": "An apartment of Aqara sensors and Matter devices where the router sometimes reboots.",
+      "pros": [
+        "Zigbee and Matter automations run locally, even without WiFi",
+        "States its cloud exception, since push notifications need it",
+        "PoE port and a USB-C mini-UPS input protect against outages",
+        "Doubles as a Thread border router and Matter controller"
+      ],
+      "cons": [
+        "Zigbee side takes Aqara devices only, with a 40 device cap",
+        "No Z-Wave radio is named, so a house with Z-Wave locks is out",
+        "First setup runs through the Aqara Home app and an account"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0FLXXF4YW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/312FgT5vNML._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H7BQVT8F",
+      "badge": "Best no-app local web console",
+      "name": "SONOFF Bridge Max Bridge-M local Zigbee gateway, Matter bridge, RJ45",
+      "specs": [
+        "Local web console, no app",
+        "Zigbee gateway, Matter bridge",
+        "RJ45 Ethernet and WiFi",
+        "90 dB built-in alarm",
+        "Home Assistant via MQTT"
+      ],
+      "specList": [
+        {
+          "label": "Console",
+          "value": "Local web interface, no app or cloud needed"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Zigbee gateway with third-party devices"
+        },
+        {
+          "label": "Matter",
+          "value": "Matter bridge, not a Matter controller"
+        },
+        {
+          "label": "Network",
+          "value": "RJ45 Ethernet and WiFi"
+        },
+        {
+          "label": "Other",
+          "value": "BTHome and eWeLink devices"
+        },
+        {
+          "label": "Alarm",
+          "value": "90 dB built-in siren"
+        },
+        {
+          "label": "Integration",
+          "value": "Home Assistant through MQTT"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.23 x 3.23 x 1.1 inches, 0.18 pounds"
+        }
+      ],
+      "description": "SONOFF makes its local claim for the Bridge Max in the most concrete way possible: SONOFF says you configure it from a local web console reached over your LAN, with no app download and no cloud required. It is a Zigbee gateway for SONOFF and third-party devices, and it bridges Zigbee, BTHome and eWeLink devices to Matter platforms. SONOFF is also clear that it does not act as a Matter hub or controller, so it cannot add Matter devices directly.\n\nThat honesty defines its place in a local-control lineup. Local automations on Zigbee devices run on the unit, a 90 dB alarm sounds when a paired sensor detects an intrusion, and an MQTT link lets Home Assistant take over when you outgrow the bridge. Against the Home Assistant Green it is a far narrower product, with a bridge function and a siren but no automation platform of its own. Against the Aqara M200 it takes third-party Zigbee sensors, which the Aqara does not.\n\nAn Ethernet port plus WiFi means the wired link exists, and the web console is the right answer for a renter who dislikes accounts. Its limit is scope: it will not run Z-Wave locks, and it expects you to know what MQTT is if you want the Home Assistant route. A reader whose first need is a Thread border router should look at the Aqara hubs and not at the Bridge Max, since no Thread role is stated.",
+      "bestFor": "A Zigbee sensor house that wants a local console, a siren and a path to Home Assistant later.",
+      "pros": [
+        "Local web console works without an app or a cloud account",
+        "Zigbee gateway takes SONOFF and third-party Zigbee sensors",
+        "Ethernet port and WiFi give a wired link to the home router",
+        "A built-in 90 dB alarm adds a local response to intrusion"
+      ],
+      "cons": [
+        "It is a bridge, and cannot add Matter devices as a controller",
+        "No Z-Wave or Thread radio is named for this unit at all",
+        "Home Assistant integration through MQTT suits experienced users"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H7BQVT8F?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41QfKYY19nL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G3YCFLJT",
+      "badge": "Best easy start with local execution",
+      "name": "Aeotec Smart Home Hub2 V4 SmartThings, Matter, Zigbee, no Z-Wave",
+      "specs": [
+        "Local automation execution",
+        "Matter and Zigbee",
+        "WiFi or Ethernet",
+        "SmartThings app",
+        "No Z-Wave support"
+      ],
+      "specList": [
+        {
+          "label": "Local",
+          "value": "Local processing, many automations keep running offline"
+        },
+        {
+          "label": "Cloud",
+          "value": "SmartThings app and account for setup"
+        },
+        {
+          "label": "Matter",
+          "value": "Matter gateway"
+        },
+        {
+          "label": "Zigbee",
+          "value": "Zigbee supported"
+        },
+        {
+          "label": "Z-Wave",
+          "value": "Not supported"
+        },
+        {
+          "label": "Network",
+          "value": "WiFi or Ethernet"
+        },
+        {
+          "label": "Platform",
+          "value": "Samsung SmartThings"
+        },
+        {
+          "label": "Dimensions",
+          "value": "3.66 x 3.66 x 0.9 inches"
+        }
+      ],
+      "description": "The Aeotec Hub2 V4 is the easiest on-ramp to a hub that runs rules on its own processor. Aeotec states local processing capability, with automations executed on the hub, and says many local automations continue working even if your internet goes offline. The word many is doing real work: it does not promise all, and an unlisted rule that depends on a SmartThings cloud service will stop. WiFi or Ethernet is offered, and the wired choice is the one to take.\n\nIt ranks below the Hubitat and the Green on pure local control because the SmartThings app and account sit in front of everything, including first setup and remote control. Matter and Zigbee are stated, and Aeotec says plainly that Z-Wave is not supported, which makes it a Zigbee and Matter house hub only. The bigger platform is its strength over the Aqara M200, with no Thread border router stated, and it is cheaper to learn than the Homey and shallower to customise.\n\nIt suits a household that wants most rules local without writing any, and that is happy to treat the app account as a given. A buyer whose locks are Z-Wave should take the other Aeotec model instead, and one who wants a hub that works with no account at all should read the SONOFF Bridge Max. No device limit and no software support window are published, so the platform's long-term commitment is a judgement and not a figure.",
+      "bestFor": "A Zigbee and Matter household that wants most rules on the hub with the least configuration.",
+      "pros": [
+        "Many automations run on the hub, even if the internet goes offline",
+        "WiFi or Ethernet gives a choice, and the wired option is steadier",
+        "SmartThings app makes first setup quick for any newcomer here",
+        "Matter and Zigbee cover most of what a new house tends to buy"
+      ],
+      "cons": [
+        "No Z-Wave support, so a house with Z-Wave locks is excluded",
+        "SmartThings account and app sit in front of first setup",
+        "The word many means some rules still depend on the cloud"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0G3YCFLJT?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31KTZc0066L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Which layer stays local",
+      "explanation": "Split local control into rules, remote access and first setup, and ask which layer each hub keeps at home. The Hubitat C-8 Pro keeps rules on a 2.0 GHz processor but describes remote control through its app. The Aqara M200 keeps Zigbee and Matter rules local and names push notifications as the part that needs the cloud. The SONOFF Bridge Max goes furthest, with a local web console that needs no app. Ask for the exception, since a vendor that names one is usually honest."
+    },
+    {
+      "criterion": "Radios on board against a stick",
+      "explanation": "A hub that runs local rules but has no radio is a brain without ears. The Home Assistant Green names no Zigbee, Z-Wave or Thread radio, and a USB coordinator is a separate purchase, which also gives you a part that can fail. The Hubitat C-8 Pro has Z-Wave 800 and Zigbee 3.0 built in. If your devices are Zigbee, the SONOFF Bridge Max includes the gateway, and a single stick does not cover Z-Wave as well."
+    },
+    {
+      "criterion": "A wired link and a power path",
+      "explanation": "A hub on WiFi alone loses its network each time the router changes channel, which is a local hub failing in a non-local way. The Home Assistant Green ships with an Ethernet cable, the Aqara M200 offers PoE, and the Hubitat and the Aeotec Hub2 V4 offer Ethernet. Only the Aqara M200 states a USB-C input for a mini-UPS or power bank, which keeps the hub itself running through a short outage. A router with its own UPS is the cheaper half of the fix."
+    },
+    {
+      "criterion": "Where the data is kept",
+      "explanation": "Local control and data ownership are related, and only some hubs say where the data sits. Nabu Casa says the Green keeps your home's data on the unit and lets you export it, and Homey says it stores your data on the Pro. Aqara states 8GB encrypted storage on the M3 for device lists and automation configuration. Vague privacy claims that name no storage location are not evidence of anything, so rank the concrete ones higher."
+    },
+    {
+      "criterion": "How much configuration it asks",
+      "explanation": "Local hubs often pay for their independence in setup time. The Home Assistant Green gives the deepest control and asks the most, the Hubitat sits next with Rule Machine, and Homey's Flow editor is friendlier. The Aeotec Hub2 V4 and the Aqara M200 ask the least because the vendor app does the pairing. Buy for the effort you will actually spend in the first month, since an unconfigured hub is a hub running cloud defaults."
+    },
+    {
+      "criterion": "Cloud accounts you cannot avoid",
+      "explanation": "Several of these hubs still sit behind a vendor account for setup. The Aeotec Hub2 V4 needs the SmartThings app, and the Aqara M200 needs the Aqara Home app, while the SONOFF Bridge Max does not need an app to configure bridging. The Hubitat and Homey also have apps for remote use. An account is a smaller cost than a subscription, and none of the hubs here states a mandatory subscription for core features."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Three layers of local",
+      "description": "We evaluated each hub by splitting local control into rules, remote access and first setup. A hub that kept all three at home ranked above one that kept only rules. The Hubitat and the Aqara M200 both state local rules, and the SONOFF Bridge Max gains on setup because its console needs neither an app nor a cloud."
+    },
+    {
+      "title": "What the vendor admits",
+      "description": "Honest wording counted as evidence. The Aqara M200 names push notifications as a cloud exception, and the Aeotec says many automations run locally, not all. We marked down vague statements such as cloud dependency being minimised, since a figure-free claim cannot be tested by a reader."
+    },
+    {
+      "title": "Radios and the wired link",
+      "description": "We counted radios on the board and an Ethernet or PoE port, because a local hub that needs a USB stick or sits on WiFi is only partly local. The Home Assistant Green lost points for naming no radio, and the Aqara M200 gained for a USB-C power bank input."
+    },
+    {
+      "title": "Data location and export",
+      "description": "Where a vendor says where the data lives and whether you can take it out, we gave credit. Nabu Casa and Homey both do. We treated a general privacy adjective as no evidence at all, and ranked a concrete storage statement above an adjective."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The Performance Score is an editorial figure for this guide's axis: how much of the hub still works with the internet gone, adjusted for setup effort and the wired link. It reflects what each vendor states, not a bench test, so a hub with a precise offline wording can outrank one with more radios."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what must survive an outage",
+      "intro": "Decide which rules matter when the internet drops, since that sets how much local control you need.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Z-Wave locks and Zigbee sensors",
+            "Local rules and both radios on board",
+            "Hubitat Elevation C-8 Pro"
+          ],
+          [
+            "Full ownership of data and software",
+            "An open platform on a quiet box",
+            "Home Assistant Green"
+          ],
+          [
+            "Aqara sensors and Matter devices",
+            "A precisely worded offline claim",
+            "Aqara Smart Hub M200"
+          ],
+          [
+            "No app, no account",
+            "A local web console",
+            "SONOFF Bridge Max"
+          ],
+          [
+            "Zigbee and Matter, little tinkering",
+            "Rules on the hub with a simple app",
+            "Aeotec Smart Home Hub2 V4"
+          ]
+        ]
+      },
+      "note": "If one lock rule must work in an outage, test that rule first on the hub you pick."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "A hub that claims local control can still fail in recognisable ways.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Lights fail when the router reboots",
+            "The hub is on WiFi and not wired",
+            "Home Assistant Green on its included cable"
+          ],
+          [
+            "A rule stops after an app update",
+            "The rule lives in a vendor cloud",
+            "Hubitat Elevation C-8 Pro"
+          ],
+          [
+            "The hub dies in a power cut",
+            "No backup power input",
+            "Aqara Smart Hub M200 with a power bank"
+          ],
+          [
+            "You cannot configure without an account",
+            "Setup needs a vendor app",
+            "SONOFF Bridge Max web console"
+          ],
+          [
+            "A community driver stops working",
+            "A volunteer abandoned the app",
+            "Hubitat Elevation C-8 Pro native drivers"
+          ]
+        ]
+      },
+      "note": "The router reboot is the fault that separates a local hub from a cloud one."
+    },
+    {
+      "subheading": "Home Assistant Green versus Hubitat",
+      "intro": "The two anchors for this guide trade openness for convenience.",
+      "cards": [
+        {
+          "label": "Radios",
+          "text": "The Hubitat C-8 Pro has Z-Wave 800 and Zigbee 3.0 on the board, while the Home Assistant Green names no radio and needs a stick."
+        },
+        {
+          "label": "Platform",
+          "text": "Home Assistant Green runs the larger open ecosystem, and Hubitat runs a tighter one with a simpler, curated device list."
+        },
+        {
+          "label": "Hardware",
+          "text": "The Green has 4GB of RAM and 32GB of storage, where the Hubitat has 2 GB of RAM and a 2.0 GHz processor."
+        },
+        {
+          "label": "Data and subscription",
+          "text": "Nabu Casa keeps data on the unit, and Hubitat says nothing mandatory is billed for the basics."
+        }
+      ]
+    },
+    {
+      "subheading": "How much setup you will accept",
+      "intro": "Local control costs time at the start, and the picks differ on how much.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Plug in and pair in an evening",
+            "A vendor app that pairs for you",
+            "Aeotec Smart Home Hub2 V4"
+          ],
+          [
+            "A weekend to build rules",
+            "A flow editor, not a config file",
+            "Homey Pro (2026)"
+          ],
+          [
+            "A weekend plus learning YAML",
+            "A programmable platform",
+            "Home Assistant Green"
+          ],
+          [
+            "An afternoon at a web console",
+            "A configuration page on your LAN",
+            "SONOFF Bridge Max"
+          ]
+        ]
+      },
+      "note": "The SONOFF Bridge Max is the quickest from box to local Zigbee, and the narrowest."
+    },
+    {
+      "subheading": "What you give up going simpler",
+      "intro": "The simpler hubs each give something specific up for their lighter setup.",
+      "cards": [
+        {
+          "label": "Aeotec Smart Home Hub2 V4",
+          "text": "The Aeotec gives up Z-Wave entirely, and its statement that many automations run locally leaves some rules on a cloud."
+        },
+        {
+          "label": "Aqara Smart Hub M200",
+          "text": "Choosing the Aqara M200 means losing third-party Zigbee sensors and capping Zigbee at 40 Aqara devices."
+        },
+        {
+          "label": "SONOFF Bridge Max",
+          "text": "The SONOFF Bridge Max gives up controller status, since it is a Matter bridge and cannot add Matter devices."
+        },
+        {
+          "label": "Homey Pro (2026)",
+          "text": "Homey Pro gives up a precise list of what stays local, because it states only that cloud dependency is minimised."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Local processing",
+      "meaning": "The Hubitat C-8 Pro states a 2.0 GHz processor with 2 GB of RAM on the hub. Local processing means rules execute there, not in a vendor datacentre.",
+      "watchFor": "Local used without saying which layer, rules or remote access."
+    },
+    {
+      "spec": "Many automations run locally",
+      "meaning": "The Aeotec Hub2 V4 uses this wording. It means some rules still depend on the SmartThings cloud and Aeotec does not list which.",
+      "watchFor": "The word many in place of a named list."
+    },
+    {
+      "spec": "Cloud push notifications still need the cloud",
+      "meaning": "Aqara states this for the M200, while saying Zigbee and Matter automations run without WiFi. It is the clearest exception statement in the lineup.",
+      "watchFor": "Local claims with no stated exception."
+    },
+    {
+      "spec": "Local web console",
+      "meaning": "SONOFF says the Bridge Max is managed from a web interface on your LAN, with no app and no cloud. It is the only hub here with that setup.",
+      "watchFor": "A web console that is actually a cloud dashboard."
+    },
+    {
+      "spec": "Cloud dependency minimised",
+      "meaning": "Homey says this about the Pro. It signals that some function still contacts a server, but Homey does not list which.",
+      "watchFor": "Minimised in place of a list."
+    },
+    {
+      "spec": "Data kept in the home",
+      "meaning": "Nabu Casa says the Green keeps your data on the unit and lets you export it. A storage location is the only privacy claim a reader can check.",
+      "watchFor": "Privacy adjectives that name no storage."
+    },
+    {
+      "spec": "USB-C mini-UPS input",
+      "meaning": "The Aqara M200 accepts a mini-UPS or power bank, so the hub rides out a short outage. Power backup is part of local control.",
+      "watchFor": "A power adapter that is not included."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Back up the hub configuration",
+      "interval": "Monthly",
+      "why": "The Home Assistant Green holds your whole configuration on one 32GB unit, so a failed disk costs every rule."
+    },
+    {
+      "task": "Test one rule with the internet unplugged",
+      "interval": "Twice a year",
+      "why": "The Aeotec Hub2 V4 says many automations run locally, and an unplugged router shows which of yours are among them."
+    },
+    {
+      "task": "Update firmware through the hub's own app",
+      "interval": "Monthly",
+      "why": "The Aqara M200 migrates automations to local operation, and an old firmware may skip new device types."
+    },
+    {
+      "task": "Check the power bank on the USB-C input",
+      "interval": "Every six months",
+      "why": "The Aqara M200 depends on it for outage cover, and a bank that has drained quietly protects nothing."
+    },
+    {
+      "task": "Audit community apps and drivers",
+      "interval": "Quarterly",
+      "why": "Homey Pro relies on community-built apps, and an abandoned one is the common reason a local rule goes stale."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does local control actually mean on a smart hub?",
+      "a": "It means rules execute on the hub's own processor, so a motion light or lock rule works with the internet down. It does not mean remote access, voice commands or first setup are local. The Hubitat C-8 Pro and the Aqara M200 state local rules, and both still use an app or the cloud for some layers. Ask which layer each claim covers."
+    },
+    {
+      "q": "Is the Home Assistant Green a good first smart home hub?",
+      "a": "Not for most people. It keeps data and rules on the unit and it comes with an Ethernet cable, but it names no Zigbee, Z-Wave or Thread radio, so you buy a USB coordinator separately. The learning curve is real. A beginner is better served by the Aeotec Hub2 V4 or the Aqara M200, and can move to the Green later."
+    },
+    {
+      "q": "Do local hubs need a monthly subscription?",
+      "a": "None of the hubs here states a mandatory subscription for core features, and Hubitat says so directly. Remote access, cloud storage and some voice features may add their own plans on other products, so check each hub's account requirements. An app account is a smaller dependency than a subscription, but it is still a dependency."
+    },
+    {
+      "q": "Can a local hub work if the internet goes down?",
+      "a": "Rules on devices connected to the hub's own radios can, which is what Hubitat and Aqara describe. WiFi devices that need a vendor cloud, voice assistants and push notifications cannot. A power cut is a separate case, so the Aqara M200's USB-C power bank input and a UPS on the router both matter."
+    },
+    {
+      "q": "Is Homey Pro fully local?",
+      "a": "Homey says it processes everything on premise and stores data on the unit, with cloud dependency minimised. That wording stops short of fully local, and Homey does not list which functions still contact a server. Voice assistants such as Siri, Alexa and Google Home are cloud services in their own right."
+    },
+    {
+      "q": "Why is the SONOFF Bridge Max in a local control list?",
+      "a": "Because it states a local web console that needs no app and no cloud, which is the strongest offline setup claim here. It is a Zigbee gateway and a Matter bridge, not a controller, and it carries no Z-Wave or Thread role. Treat it as a quiet local Zigbee layer under a larger platform."
+    },
+    {
+      "q": "Does an Ethernet port really matter for local control?",
+      "a": "Yes. A hub on WiFi alone drops off whenever the router changes channel or reboots, and a local rule engine that cannot see its devices does nothing. The Home Assistant Green ships with a cable, the Hubitat and Aeotec offer Ethernet, and the Aqara M200 offers PoE. Wire the hub if you can."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Laptop Stands for Desk and Lap Use Under $30",
+      "href": "/guide/best-laptop-stand-for-desk-and-lap-use-under-30"
+    },
+    {
+      "title": "Best Laptop Stands for Neck Pain",
+      "href": "/guide/best-laptop-stand-for-neck-pain"
+    },
+    {
+      "title": "Best Laptop Stands for Neck Pain Under $20",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-20"
+    },
+    {
+      "title": "Best Laptop Stands for Neck Pain Under $30",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-30"
+    },
+    {
+      "title": "Best Laptop Stands for Standing Desks",
+      "href": "/guide/best-laptop-stand-for-standing-desks"
+    },
+    {
+      "title": "Best Laptop Stands Under $100",
+      "href": "/guide/best-laptop-stand-under-100"
+    }
+  ],
+  "categorySlug": "smart-home",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/41RSSYTqdVL._SL500_.jpg"
+}

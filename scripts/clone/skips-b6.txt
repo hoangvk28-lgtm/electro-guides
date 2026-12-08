@@ -1,0 +1,32 @@
+# Wave 6 skips, with the reason. A skip is recorded, never silent.
+best-smart-home-hub-for-zigbee-and-zwave-under-50
+#   No under-cap hub states a Z-Wave radio at all. The pool was retried twice
+#   on Z-Wave-shaped keywords (6 -> 25 items) and of the 10 under-cap items 9
+#   are Zigbee or Tuya gateways or Thread routers; the tenth is a SMLIGHT USB
+#   coordinator, which needs a computer and is not a hub. A Z-Wave radio costs
+#   money, so this is a thin market and not a thin pool. Padding with a
+#   Zigbee-only hub would break the promise in the slug itself. The base guide
+#   ships and carries the whole two-radio argument.
+best-smart-home-hub-for-zigbee-and-zwave-under-100
+#   One genuine under-cap Z-Wave hub, the Homey Bridge, against a floor of
+#   five. Same pool as the -under-50 slug plus that one unit. Writer B's call
+#   rather than a flagged one, and the right one: four of the five slots would
+#   have gone to hubs with no Z-Wave radio.
+best-smart-home-hub-for-local-control-under-50
+#   Three under-cap items state any local mode: Aqara M100, YEELIGHT E1 and
+#   SONOFF Zigbee Bridge Pro. The rest are Tuya, Smart Life or eWeLink cloud
+#   bridges and shade bridges with no offline statement anywhere in their
+#   records. Local control is the one axis a guide cannot fudge, so a pick with
+#   no local statement cannot fill a slot here. The base guide and the
+#   -under-100 cap both ship.
+best-smart-home-hub-for-matter-devices-under-50
+#   Four on-class picks against a floor of five, decided by the coordinator
+#   after reading two records rather than on the writer's count. The fifth slot
+#   held the THIRDREALITY Smart Bridge MZ1, whose own record says it converts
+#   THIRDREALITY Zigbee end devices to Matter: it cannot add a Matter device,
+#   which is the thing the slug promises. The other under-cap candidate, the
+#   Linkind Matter Smart Hub 2, converts Linkind BLE Mesh outdoor lights and is
+#   brand locked the same way. Labelling an off-class pick does not fix it: a
+#   reader scanning five picks reads five recommendations. The base guide and
+#   the -under-100 cap both ship, and under-100 is clean at five Matter
+#   controllers.
