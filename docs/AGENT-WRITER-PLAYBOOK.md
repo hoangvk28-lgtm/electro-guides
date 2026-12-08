@@ -312,3 +312,22 @@ to the raw total, not just "tokens per article".
 - **Both provenance gates carry a wider unit list than ChairAdviser's**, because
   this site spans watts, nits, decibels, gigahertz, megabits, millilitres and
   quarts. When one gate gains a unit, the other needs it in the same commit.
+
+
+## Owner decision, 2026-12-08: no wave-level style repair round
+
+See CLAUDE.md section 4a. In short: the coordinator still RUNS every gate, and
+still sends back anything that makes a guide WRONG (over-cap picks, provenance
+and claim hits that survive reading the record, packaging-sourced figures that
+decide a ranking, a sentence recommending a pick not in the lineup, a raw ASIN
+in prose, an unsupported safety or standard claim, cross-dupe above zero,
+selfcheck failures, a guide within 30 words of a word limit).
+
+It no longer sends writers back for style residue measured at wave level:
+template frames at threshold 4, `opening-repeat` failing because two clusters
+converged on one opening, or near-duplicate pairs that are the same product
+fact. Those numbers go into `docs/WAVE-STATE.md` as accepted residue.
+
+Writers should therefore get these right in the FIRST draft, because nobody is
+coming back for them: vary the grammatical subject rather than the adjective,
+and never reuse a sentence shape for a mandated thought.

@@ -330,6 +330,42 @@ rewrite is both dearer and worse.
 The coordinator then registers, links, runs typecheck, lint and build, checks
 sibling lineups do not share 4 or more of 6 picks, and commits.
 
+### Owner decision, 2026-12-08: no wave-level STYLE repair round
+
+The owner has dropped the final repair round as too slow for what it buys. It
+was the longest step in waves 6 to 9: one to four extra agent rounds per wave,
+spent almost entirely on `template-frame` and `opening-repeat` at wave level
+after every writer's own list already passed.
+
+**What is dropped.** The wave-level style round. Do not send writers back for:
+- `template-frame` residue at threshold 4 on the WAVE list,
+- `opening-repeat` failing only because writers in different clusters converged
+  on the same opening,
+- `near-dupe` pairs that are the same product fact on the same product line.
+
+Run those gates anyway, because they cost seconds, and **record the numbers in
+`docs/WAVE-STATE.md` as accepted residue instead of repairing them.** A wave
+now ships with frames and shared openings in it, and the backlog grows. That is
+the owner's call, taken with the cost stated.
+
+**What is NOT dropped, because it is correctness and not polish.** These still
+go back to the writer, and a wave does not register until they are clean:
+- a pick whose `underCap` is false, or any price over a cap,
+- `asin-provenance`, `numeric-provenance`, `claim-provenance` hits that survive
+  a read of the record,
+- `dimension-source` figures that decide a ranking,
+- a sentence recommending a pick that is not in its own lineup, or a raw ASIN
+  in prose,
+- any safety, standard or certification claim the record does not carry,
+- `cross-dupe` above zero, which is duplicate content and not a style matter,
+- `selfcheck` failures and any guide inside 30 words of a word limit.
+
+The distinction to hold on to: **the dropped gates make the writing worse; the
+kept gates make it wrong.** Waves 6, 7 and 8 each shipped a correctness defect
+that only the kept list caught: 5 over-cap picks in 4 guides, a page telling
+the reader to buy a product it does not rank, and 49 figures taken from the
+packaging dimensions field.
+
 ## 4b. What the sibling sites' waves 1 to 12 got wrong
 
 Every rule here was paid for once, on ChairAdviser or the sites before it. The
