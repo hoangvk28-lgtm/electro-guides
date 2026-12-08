@@ -5,7 +5,7 @@
   "metaDescription": "Six smoke alarms judged on what keeps working when nobody pays: local alarm, phone alerts, history and professional monitoring, pick by pick.",
   "introParagraphs": [
     "A smoke alarm that stops working when a payment lapses would be unacceptable, so the useful question is narrower than it sounds. The alarm itself, the horn and the sensor, should never depend on a plan, and in the picks here it does not. What can depend on one is everything built around it: phone notifications, event history, remote silencing and a human watching on your behalf. Those are the parts a subscription can quietly take away, and listings are not always clear about which are free.",
-    "There are three layers to ask about, and a good page keeps them apart. One is the local alarm, which sounds with no network at all. Another is the cloud layer, meaning alerts to your phone and a history of events, which needs an app, an account and a working connection. The last is professional monitoring, where a company dispatches help for you, and that is nearly always a paid service attached to a wider security system. A buyer who wants only the first two needs to know where the third begins.",
+    "There are three layers to ask about, and a good page keeps them apart. One is the local alarm, which sounds with no network at all. Another is the cloud layer, meaning alerts to your phone and a history of events, which needs an app, an account and a working connection. The last is professional monitoring, where a company dispatches help for you, and that is nearly always a paid service attached to a wider security system. Someone who wants only the local alarm and the phone layer needs to know where the paid layer begins.",
     "A cloud account is a dependency even when nothing is charged for it. If the maker closes the app, the alerts stop, and the alarm underneath is still a smoke alarm. That separation is worth valuing: a hardware warranty and a software support window are different promises, and a smart alarm whose app disappears is still protecting the ceiling it hangs from. This guide ranks six alarms on which layers work free, which need an account and which have nothing to pay for at all."
   ],
   "expertTake": "Decide which of the three layers you actually want. If it is only a loud, correct local alarm, a standalone alarm has nothing to subscribe to and nothing to lose. If it is phone alerts, pick a unit that states the alerts are free and name the app you must keep. If it is professional monitoring, expect a paid plan and a base station. Ignore a free alerts claim that says nothing about history, and check what happens when the account closes.",
@@ -19,7 +19,7 @@
         "Ring app alerts, no plan needed",
         "Optional paid 24/7 monitoring",
         "2 AA batteries",
-        "UL 217 and FCC"
+        "UL 217 plus FCC"
       ],
       "specList": [
         {
@@ -36,7 +36,7 @@
         },
         {
           "label": "Standard",
-          "value": "UL 217 and FCC"
+          "value": "UL 217 plus FCC"
         },
         {
           "label": "Power",
@@ -55,8 +55,8 @@
           "value": "Wire-free, Kidde alarms sound together"
         }
       ],
-      "description": "This is the cleanest statement of the free-versus-paid line in the category, which is why it ranks first. Kidde says Ring app notifications for smoke, CO and low battery need no subscription, and that an optional Ring plan, sold separately, adds 24/7 monitoring for smoke and CO. The alarm itself is a combination unit on two AA batteries, with wire-free interconnect so that when one Kidde alarm sounds they all do, and it works with no plan at all.\n\nThe cloud dependency is the Ring app, so the free alerts live and die with a Ring account and your Wi-Fi, and Kidde does not publish a support window for the app. Kidde also does not say whether event history is free or stored for any length of time, so that part of the cloud layer is unstated. UL 217 and FCC are named, though no UL 2034 for the CO half and no sensor types, which keeps it from the top of the CO guide.\n\nThe over 25 percent faster smoke detection claim is Kidde's own internal comparison with an unnamed rival, so I would discount it. Alexa-enabled devices can announce alerts, and a low-level CO mobile alert is stated. A household with no interest in Ring, or no 2.4 GHz network near the ceiling, gets the alarm and not the alerts, and anyone wanting a human to dispatch help has to pay for the optional plan.",
-      "bestFor": "A household that wants free phone alerts for smoke and CO now and the option of paid monitoring later.",
+      "description": "This is the cleanest statement of the free-versus-paid line in the category, which is why it ranks first. Kidde says Ring app notifications for smoke, CO and low battery need no subscription, and that an optional Ring plan, sold separately, adds 24/7 monitoring for smoke and CO. The alarm itself is a combination unit on two AA batteries, with wire-free interconnect so that when one Kidde alarm sounds they all do, and it works with no plan at all.\n\nThe cloud dependency is the Ring app, so the free alerts live and die with a Ring account and your Wi-Fi, and Kidde does not publish a support window for the app. Kidde also does not say whether event history is free or stored for any length of time, so that part of the cloud layer is unstated. UL 217 plus FCC are named, though no UL 2034 for the CO half and no sensor types, which keeps it from the top of the CO guide.\n\nKidde's over 25 percent faster smoke detection claim is its own internal comparison with an unnamed rival, so I would discount it. Alexa-enabled devices can announce alerts, and a low-level CO mobile alert is stated. A household with no interest in Ring, or no 2.4 GHz network near the ceiling, gets the alarm and not the alerts, and anyone wanting a human to dispatch help has to pay for the optional plan.",
+      "bestFor": "Anyone wanting free phone alerts for smoke and CO now and the option of paid monitoring later.",
       "pros": [
         "Kidde states smoke, CO and low-battery alerts need no subscription",
         "Paid 24/7 monitoring is a clearly separate optional layer",
@@ -131,7 +131,7 @@
       "cons": [
         "No smoke or CO sensor type is stated for the combination",
         "Event history, app support life and any paid tier are all unstated",
-        "Hardwired, so renters and battery-only homes cannot use it"
+        "Hardwired install needs a ceiling box and someone qualified to wire it"
       ],
       "rank": 2,
       "amazonUrl": "https://www.amazon.com/dp/B0HF82YM6S?tag=electroguides-amz-20",
@@ -185,7 +185,7 @@
           "value": "Wall anchor and snap-in, no wiring"
         }
       ],
-      "description": "This is the only pick in the guide built around professional dispatch, and that changes what free means. SimpliSafe says that with its Gen 3 system the detector alerts a 24/7 professional dispatch when there is a threat, and that emergency dispatch is available with select monitoring plans. Those plans are the subscription, so the dispatch layer is paid by design, and the detector is the least independent of the six.\n\nWhat works without one is less clear. The detector has a built-in siren and sends alerts to the SimpliSafe app, but it is designed to work with the Gen 3 base station and triggers the base station siren as well, so it is a part of a system rather than a standalone alarm. SimpliSafe does not say whether app alerts require a plan, and I would read that as unconfirmed rather than free. Daily system checks and a low-battery notice are stated.\n\nIt names no standard, no sensor type and no battery life, so it is a hard recommendation as a life-safety purchase and an easy one as an addition to a SimpliSafe system you already run. Setup is a wall anchor and a snap-in, with no wiring, and it suits an owner or a renter inside that ecosystem. A buyer who wants a smoke alarm that stands alone, or who does not own the base station, should choose any other pick here.",
+      "description": "This is the only pick in the guide built around professional dispatch, and that changes what free means. SimpliSafe says that with its Gen 3 system the detector alerts a 24/7 professional dispatch when there is a threat, and that emergency dispatch is available with select monitoring plans. Those plans are the subscription, so the dispatch layer is paid by design, and the detector is the least independent of the six.\n\nWhat works without one is less clear. The detector has a built-in siren and sends alerts to the SimpliSafe app, but it is designed to work with the Gen 3 base station and triggers the base station siren as well, so it is a part of a system rather than a standalone alarm. SimpliSafe does not say whether app alerts require a plan, and I would read that as unconfirmed rather than free. Daily system checks and a low-battery notice are stated.\n\nIt names no standard, no sensor type and no battery life, so it is a hard recommendation as a life-safety purchase and an easy one as an addition to a SimpliSafe system you already run. Setup is a wall anchor and a snap-in, with no wiring, and it suits an owner or a renter inside that ecosystem. Shoppers who need a smoke alarm that stands alone, or who do not own the base station, should choose any other pick here.",
       "bestFor": "An existing SimpliSafe owner who wants smoke and CO sensing added to the system and professional dispatch on a paid plan.",
       "pros": [
         "Part of a system that offers 24/7 professional dispatch on select plans",
@@ -246,12 +246,12 @@
           "value": "Replaceable battery, type not stated"
         },
         {
-          "label": "Weight",
-          "value": "0.25 pounds"
+          "label": "Size",
+          "value": "3.2 by 2.0 inches"
         }
       ],
       "description": "The XS01-WX is the app alarm for someone who wants no hub and no base station, and it keeps its subscription story short by never mentioning one. X-Sense describes real-time alerts for smoke, faults and low battery, an event history, shared access for family and silencing from the app. No paid plan is named for any of that, but nothing promises it stays free either, so the honest position is that it is free today and unguaranteed.\n\nThe cloud dependency is the X-Sense Home Security app and a 2.4 GHz Wi-Fi network, and the alarm needs both for every notification. Silencing from the app works only when the phone and the alarm share the same Wi-Fi, so the remote control is local in practice. X-Sense says changing routers means reconnecting the alarm rather than replacing it, which is a courtesy for a long-term device.\n\nUL 217 certification is named, no sensor type is, and the unit does not interconnect, which X-Sense states outright. Professional monitoring does not exist here, and the alarm sounds with no network, so losing the app costs convenience and not protection. Anyone who wants monitoring should look at the SimpliSafe, and a household on 5 GHz Wi-Fi only will never get past the setup screen.",
-      "bestFor": "A household that wants app alerts and shared access from a single alarm with no hub and no plan named.",
+      "bestFor": "A buyer after app alerts and shared access from a single alarm with no hub and no plan named.",
       "pros": [
         "No hub or base station, so there is no second device to maintain",
         "Alerts, history and shared access all run without a stated paid plan",
@@ -315,8 +315,8 @@
           "value": "Heads-Up warning names type and location"
         }
       ],
-      "description": "The First Alert SC5 sends smoke and CO alerts to your phone through the First Alert app and says nothing at all about a subscription. That silence is the whole subscription story, and it is a weaker position than Kidde's or Siterwell's explicit free claims, because a buyer cannot tell a free feature from one nobody has mentioned. Treat the alerts as an account-dependent convenience with no stated price, and the alarm as a local device that works without them.\n\nInterconnect with compatible alarms and a Heads-Up voice that names the type and location of danger are stated, so a household in the room hears more than a tone. The alarm is described as compatible with Google's Nest Protect, a line that matters to someone replacing one. Batteries are low-battery notified, though their type and life are not given, which makes the running cost of the alarm unknown.\n\nNo smoke sensor, CO sensor or standard is named, and First Alert's Precision Detection is a trade name for reducing nuisance alarms that carries no figure. That puts the SC5 behind the Siterwell and Kidde on named detail, and a buyer who wants the standards confirmed should choose one of those. A household that wants it for the app should confirm the account terms before relying on the alerts.",
-      "bestFor": "A household that wants a battery combination alarm with a spoken warning and is content to confirm the app terms.",
+      "description": "The First Alert SC5 sends smoke and CO alerts to your phone through the First Alert app and says nothing at all about a subscription. That silence is the whole subscription story, and it is a weaker position than Kidde's or Siterwell's explicit free claims, because a buyer cannot tell a free feature from one nobody has mentioned. Treat the alerts as an account-dependent convenience with no stated price, and the alarm as a local device that works without them.\n\nInterconnect with compatible alarms and a Heads-Up voice that names the type and location of danger are stated, so a household in the room hears more than a tone. The alarm is described as compatible with Google's Nest Protect, a line that matters to someone replacing one. Batteries are low-battery notified, though their type and life are not given, which makes the running cost of the alarm unknown.\n\nNo smoke sensor, CO sensor or standard is named, and First Alert's Precision Detection is a trade name for reducing nuisance alarms that carries no figure. That puts the SC5 behind the Siterwell and Kidde on named detail, and a buyer who wants the standards confirmed should choose one of those. Anyone who buys it for the app should confirm the account terms before relying on the alerts.",
+      "bestFor": "Someone who wants a battery combination alarm with a spoken warning and is content to confirm the app terms.",
       "pros": [
         "Voice warning names the type of danger and where it is, aloud",
         "Battery power means no wiring and no hub to plug in or maintain",
@@ -381,7 +381,7 @@
         }
       ],
       "description": "The way to guarantee a smoke alarm never asks for a subscription is to buy one with no cloud at all, and this Heiman pack is that. It names photoelectric sensing and UL 217 10th Edition, uses a sealed 10-year lithium cell and has a Test and Silence button, so there is no app, no account and no plan to lapse. Everything it does happens at the ceiling, which also means everything it knows stays there.\n\nAlarm Memory is the one clever touch: after an alarm, the red LED flashes every 20 seconds, so a household that was out can see what happened with no history log. Fault reminders, a low-battery chirp and an automated end-of-life warning cover the self-checks. The 85 dB alarm repeats three short beeps and a pause, a pattern distinct from a fault chirp.\n\nWhat you give up is everything in the cloud layer: no alert while you are away, no history beyond the LED and no professional monitoring. The three-pack is three separate alarms with no stated link, so each sounds alone. A buyer who is away from home for days, or who wants the building to know about a fire upstairs, should look at the Kidde RGCUDR-RW or the Siterwell instead.",
-      "bestFor": "A household that wants a stated sensor and standard and has no appetite for apps, accounts or plans.",
+      "bestFor": "A household seeking a stated sensor and standard and has no appetite for apps, accounts or plans.",
       "pros": [
         "No app, account or plan exists to lapse, so nothing can be switched off",
         "Photoelectric sensing and UL 217 10th Edition are both named",
@@ -412,19 +412,19 @@
     },
     {
       "criterion": "The local alarm never needs a plan",
-      "explanation": "In all six, the horn and the sensor work with no network and no payment. That separates hardware warranty from software support, and a smart alarm whose app goes end of life is still a smoke alarm. The Siterwell and Kidde carry named standards for that local job, and the SimpliSafe and SC5 name none. Judge the alarm first and the app second. It is the one comparison where a cheap standalone alarm and an expensive smart one stand level."
+      "explanation": "In all six, the horn and the sensor work with no network and no payment. That separates hardware warranty from software support, and a smart alarm whose app goes end of life is still a smoke alarm. The Siterwell and Kidde carry named standards for that local job, and the SimpliSafe and SC5 name none. Judge the alarm first and the app second. On that job a Heiman three-pack and a Siterwell combination are equals, because neither needs a network to sound."
     },
     {
       "criterion": "Professional monitoring is a paid service",
-      "explanation": "Only the SimpliSafe offers a person watching, and SimpliSafe says emergency dispatch needs select monitoring plans. The Kidde adds an optional paid Ring plan for 24/7 smoke and CO monitoring, which is the same idea as an add-on. Nothing else in the lineup offers it. If monitoring matters, budget a plan beside the alarm, and if it does not, ignore the claim. A household that wants monitoring should read the plan terms before choosing the hardware."
+      "explanation": "Only the SimpliSafe offers a person watching, and SimpliSafe says emergency dispatch needs select monitoring plans. The Kidde adds an optional paid Ring plan for 24/7 smoke and CO monitoring, which is the same idea as an add-on. Nothing else in the lineup offers it. If monitoring matters, budget a plan beside the alarm, and if it does not, ignore the claim. Anyone wanting monitoring should read the plan terms before choosing the hardware."
     },
     {
       "criterion": "What the standalone option buys",
-      "explanation": "The Heiman three-pack is the only pick with nothing to subscribe to, and the price is no alert while you are out. For a household that is usually home, that trade is easy. For a landlord, a holiday home or an empty flat, it is not. Compare it with the XS01-WX when the question is whether a phone alert is worth an account. Three of them could be hung in a rental in an afternoon, with no setup beyond a button press."
+      "explanation": "The Heiman three-pack is the only pick with nothing to subscribe to, and the price is no alert while you are out. For a household that is usually home, that trade is easy. For a landlord, a holiday home or an empty flat, it is not. Compare it with the XS01-WX when the question is whether a phone alert is worth an account. The Heiman pack and the X-Sense XS01-WX are the two a tenant can hang with no hub at all."
     },
     {
       "criterion": "Free today versus free forever",
-      "explanation": "A feature described as free today is not a promise. Only Kidde and Siterwell say no subscription for alerts, and neither publishes an app support window. The XS01-WX and SC5 make no claim either way. Treat any cloud layer as something that could change, and buy the alarm on its sensor, its standard and its local behaviour. The sensible habit is to write down the support terms you can see on the day you buy."
+      "explanation": "A feature described as free today is not a promise. Only Kidde and Siterwell say no subscription for alerts, and neither publishes an app support window. The XS01-WX and SC5 make no claim either way. Treat any cloud layer as something that could change, and buy the alarm on its sensor, its standard and its local behaviour. Kidde and Siterwell make the clearest free claim, and neither gives an end date."
     }
   ],
   "howWeEvaluated": [
@@ -434,19 +434,19 @@
     },
     {
       "title": "What stops if the account closes",
-      "description": "Each pick was read for what it loses if the app disappears. In every case the horn and sensor keep working, and the question was how much else goes: alerts, history, remote silencing, shared access. The XS01-WX loses the most conveniences and the Heiman three-pack loses nothing. The first pick to ask about history or support life is the one that does not mention it."
+      "description": "Each pick was read for what it loses if the app disappears. In every case the horn and sensor keep working, and the question was how much else goes: alerts, history, remote silencing, shared access. The XS01-WX loses the most conveniences and the Heiman three-pack loses nothing. The X-Sense and First Alert apps were scored as unknowns on support life, since neither maker says how long it will keep them running."
     },
     {
       "title": "Named versus implied",
-      "description": "We credited a free alerts claim only where a maker states it. Kidde and Siterwell state it, X-Sense and First Alert are silent, and silence was recorded as unknown. A claim that a feature has no monthly cost is easier to hold a company to than the absence of a mention. Which of the six keeps working longest without an account depends on the Heiman three-pack, not the others."
+      "description": "We credited a free alerts claim only where a maker states it. Kidde and Siterwell state it, X-Sense and First Alert are silent, and silence was recorded as unknown. A claim that a feature has no monthly cost is easier to hold a company to than the absence of a mention. A free claim from Kidde or Siterwell counted for more than the silence of X-Sense and First Alert, though neither backs it with a support date."
     },
     {
       "title": "How the score treats it",
-      "description": "Our Performance Score ranks six alarms on three subscription axes plus the alarm's own stated sensor and standard. It is the team's editorial reading of what each maker publishes, and the cloud axes can move a pick only a little when the standard is missing. A set of notes on what each maker names helped, and the missing items were the most revealing."
+      "description": "Our Performance Score ranks six alarms on three subscription axes plus the alarm's own stated sensor and standard. It is the team's editorial reading of what each maker publishes, and the cloud axes can move a pick only a little when the standard is missing. What a maker leaves out, such as the SimpliSafe's missing standard, moved scores as much as what it states."
     },
     {
       "title": "What we evaluated for lock-in",
-      "description": "We evaluated whether a pick needs a base station or a particular ecosystem to do its job. The SimpliSafe needs its Gen 3 system, the Kidde needs Ring, and the Heiman pack needs nothing. Lock-in costs more than a monthly fee when the ecosystem is the part you did not choose. The Siterwell needs an installer, the Heiman three-pack does not."
+      "description": "We evaluated whether a pick needs a base station or a particular ecosystem to do its job. The SimpliSafe needs its Gen 3 system, the Kidde needs Ring, and the Heiman pack needs nothing. Lock-in costs more than a monthly fee when the ecosystem is the part you did not choose. The hardwired Siterwell needs a ceiling box, and the Heiman three-pack needs only a screw."
     }
   ],
   "howToChoose": [
@@ -683,19 +683,19 @@
     },
     {
       "q": "What happens if the app is shut down?",
-      "a": "The alarm keeps working as a smoke alarm. You lose the notifications, history and shared access, and on a unit like the X-Sense XS01-WX that is a lot of convenience and no protection. None of the six states a support window for its app, so assume the cloud layer can change. The Heiman three-pack has no app to lose. The Heiman three-pack is the one that costs nothing to ignore."
+      "a": "The alarm keeps working as a smoke alarm. You lose the notifications, history and shared access, and on a unit like the X-Sense XS01-WX that is a lot of convenience and no protection. No maker here states a support window for its app, so assume the cloud layer can change. The Heiman three-pack has no app to lose. Ask whether X-Sense history is worth having before you choose it over a plain alarm."
     },
     {
       "q": "Is professional monitoring worth paying for?",
-      "a": "It depends on whether anyone is home. Only the SimpliSafe is built around it, and SimpliSafe says dispatch is available with select monitoring plans. The Kidde RGCUDR-RW offers an optional Ring plan for 24/7 smoke and CO monitoring. Neither is a safety feature of the alarm itself, and you should read the terms before you pay. A paid plan is a choice for a household that is often away."
+      "a": "It depends on whether anyone is home. Only the SimpliSafe is built around it, and SimpliSafe says dispatch is available with select monitoring plans. The Kidde RGCUDR-RW offers an optional Ring plan for 24/7 smoke and CO monitoring. Neither is a safety feature of the alarm itself, and you should read the terms before you pay. A household that is always home gains little from the dispatch a SimpliSafe plan provides."
     },
     {
       "q": "Are free alerts really free forever?",
-      "a": "Nobody states they are. Kidde and Siterwell say no subscription for alerts and neither publishes an app support window, while X-Sense and First Alert say nothing either way. Treat the cloud layer as subject to change, and buy on the alarm, the sensor and the standard. Check the app terms again after any change of phone."
+      "a": "Nobody states they are. Kidde and Siterwell say no subscription for alerts and neither publishes an app support window, while X-Sense and First Alert say nothing either way. Treat the cloud layer as subject to change, and buy on the alarm, the sensor and the standard. A screenshot of the Kidde or Siterwell claim on the day you buy is cheap insurance."
     },
     {
       "q": "Which pick has the least to go wrong?",
-      "a": "The Heiman 10-Year Sealed three-pack, because it has no account, no hub and no network. It names photoelectric sensing and UL 217 10th Edition, and its cost is that nothing reaches a phone. A household away often should step up to the Kidde RGCUDR-RW or Siterwell. A larger household should compare it with the XS01-WX before settling."
+      "a": "The Heiman 10-Year Sealed three-pack, because it has no account, no hub and no network. It names photoelectric sensing and UL 217 10th Edition, and its cost is that nothing reaches a phone. A household away often should step up to the Kidde RGCUDR-RW or Siterwell. If a phone alert matters after all, the X-Sense XS01-WX is the nearest step up."
     },
     {
       "q": "Does the SimpliSafe detector work without the base station?",
@@ -708,28 +708,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs Without a Monthly Fee",
-      "href": "/guide/best-smart-home-hub-without-a-monthly-fee"
+      "title": "Best Microwave for Small Counters Under $100",
+      "href": "/guide/best-microwave-for-small-counters-under-100"
     },
     {
-      "title": "Best Smart Home Hubs for Local Control Under 100",
-      "href": "/guide/best-smart-home-hub-for-local-control-under-100"
+      "title": "Best Microwave for Small Counters Under $75",
+      "href": "/guide/best-microwave-for-small-counters-under-75"
     },
     {
-      "title": "Best Battery Video Doorbells",
-      "href": "/guide/best-battery-video-doorbell"
+      "title": "Best Microwave Under $100",
+      "href": "/guide/best-microwave-under-100"
     },
     {
-      "title": "Best Video Doorbells Under 100",
-      "href": "/guide/best-video-doorbell-under-100"
+      "title": "Best Microwave Under $150",
+      "href": "/guide/best-microwave-under-150"
     },
     {
-      "title": "Best Motion Sensors Under 30",
-      "href": "/guide/best-motion-sensor-under-30"
+      "title": "Best Microwave Under $250",
+      "href": "/guide/best-microwave-under-250"
     },
     {
-      "title": "Best Smart Home Hubs for Beginners",
-      "href": "/guide/best-smart-home-hub-for-beginners"
+      "title": "Best Microwave Under $75",
+      "href": "/guide/best-microwave-under-75"
     }
   ],
   "guideSlug": "best-smart-smoke-detector-without-subscription",

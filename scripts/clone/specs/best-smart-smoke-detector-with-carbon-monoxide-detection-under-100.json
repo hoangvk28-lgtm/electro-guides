@@ -1,0 +1,740 @@
+{
+  "mainKeyword": "smart smoke detector with carbon monoxide detection under $100",
+  "guideTitle": "Best Smart Smoke Detector with Carbon Monoxide Detection Under $100 (2026)",
+  "metaTitle": "Best Smoke and CO Smart Alarms Under $100 (2026)",
+  "metaDescription": "Six smoke and CO combination alarms under $100 where phone alerts and voice arrive, and the one thing every pick still leaves unnamed: the CO sensor.",
+  "introParagraphs": [
+    "A mid-range cap changes what a combination alarm can include. Phone alerts, spoken hazard announcements and house-wide linking all become available, and the choice stops being about whether the alarm can do these things and starts being about how well the maker documents them. A smart alarm that sends a clear notification is useful, but the hazard it reports is still decided by two sensors in a plastic case, and the notification can only be as good as they are.",
+    "The split at this level is between alarms that talk to a phone and alarms that do not, and between hardwired and battery installs. Smart units usually depend on an account and a 2.4 GHz network, and the best of them separate a free alert layer from an optional paid one. Plain units spend the same money on sealed backups and standards. Each approach is sound, and which is right depends on whether anyone is ever away from the house.",
+    "There is also a gap that the cap does not close. Maker pages describe the CO half of a combination alarm in the vaguest terms, and a named CO sensor is rare at every price. That makes the standard the main thing to check, since it is the one claim about the CO side that has a number. Below, six combination alarms are ranked on the standards they state, the alerts they send and what each still fails to say."
+  ],
+  "expertTake": "Check the standards first, because they are the only stated evidence about the CO half. Then decide whether you want phone alerts, which on this list means a Ring, Kidde or Siterwell app on 2.4 GHz Wi-Fi, or a plain alarm with a sealed backup. Hardwired or battery comes next, and it follows the ceiling you have. Ignore the faster detection claim, which names no rival, and expect every pick to leave the CO sensor type unstated.",
+  "products": [
+    {
+      "asin": "B0F7JVW1TZ",
+      "badge": "Best smart combination under the cap",
+      "name": "Kidde 30CUAR-W Smart Smoke and CO Alarm, Hardwired, AA Backup",
+      "specs": [
+        "UL 217 10th and UL 2034 5th",
+        "Hardwired with 2 AA backup",
+        "Kidde app, no subscription",
+        "Alexa and Google Home",
+        "Voice names Fire or CO"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217 10th Edition, UL 2034 5th Edition, FCC, ETL listed"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with 2 AA backup batteries"
+        },
+        {
+          "label": "Alerts",
+          "value": "Kidde app over 2.4 GHz Wi-Fi, smoke, CO and low battery, no subscription"
+        },
+        {
+          "label": "Voice",
+          "value": "Announces Fire or Warning, Carbon Monoxide"
+        },
+        {
+          "label": "Warranty",
+          "value": "10-year limited on the alarm"
+        }
+      ],
+      "description": "Under a $100 cap, the 30CUAR-W is the alarm that stacks the most stated detail onto a smart combination unit. Kidde names UL 217 10th Edition and UL 2034 5th Edition with an ETL listing, sends smoke, CO and low-battery alerts through the Kidde app over 2.4 GHz Wi-Fi with no subscription, and works with Alexa-enabled devices and Google Home. A voice announces Fire or Warning, Carbon Monoxide, which turns an alert into a decision.\n\nHouse power feeds it with two AA cells as backup, and dropping one smart unit among existing hardwired Kidde alarms is said to carry the whole group's alerts to a phone, while any compatible alarm that detects smoke or CO sounds the rest. The wire does the linking and the Wi-Fi does the telling, which keeps the life-safety job independent of the router. The alarm carries a decade of limited warranty, though nothing is published about how long the app will be supported.\n\nThe cap does not buy a named CO sensor or a named smoke sensor, and that is the gap I would put in front of any buyer before the app screenshots. Kidde's faster-detection line rests on its own comparison with an unnamed rival, so it gives no reason to buy. A renter or a house without a ceiling box cannot use a hardwired unit, and anyone who wants the standards confirmed by edition year should look at the 911 EverGuard in this lineup.",
+      "bestFor": "A homeowner adding phone alerts to hardwired Kidde alarms who wants both standards stated and a spoken hazard.",
+      "pros": [
+        "Names UL 217 10th Edition and UL 2034 5th Edition for the two hazards",
+        "Free Kidde app alerts cover smoke, CO and low battery in one app",
+        "Voice announces Fire or Warning, Carbon Monoxide in the room",
+        "Wired link keeps the alarm group working when Wi-Fi is down"
+      ],
+      "cons": [
+        "Neither the smoke nor the CO sensor type is stated for the unit",
+        "Hardwired, so a renter or a ceiling without a box cannot use it",
+        "App support life is not published, though the alarm has a warranty"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0F7JVW1TZ?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41jwjC7n3xL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F7N7WGWY",
+      "badge": "Best for a Ring household with hardwired ceilings",
+      "name": "Kidde RGCUAR-RW Smart Smoke and CO Alarm with Ring, Hardwired",
+      "specs": [
+        "Hardwired with AA backup",
+        "Ring app alerts, no plan needed",
+        "Optional paid 24/7 monitoring",
+        "UL 217 and FCC",
+        "Wireless interconnect"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217 and FCC, UL 2034 not named"
+        },
+        {
+          "label": "Power",
+          "value": "Hardwired with AA battery backup"
+        },
+        {
+          "label": "Alerts",
+          "value": "Ring app: smoke, CO and low battery, no subscription"
+        },
+        {
+          "label": "Paid option",
+          "value": "Optional Ring plan with 24/7 smoke and CO monitoring"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Wireless, alerts for every hardwired Kidde alarm with one smart unit"
+        }
+      ],
+      "description": "The RGCUAR-RW is the Ring-branded sibling of the 30CUAR-W, and the choice between them is really a choice of app. Alerts for smoke, CO and a weak battery come through the Ring app with no plan, while round-the-clock monitoring of both hazards is a separate paid Ring option, which keeps free and paid layers cleanly apart. It is hardwired with an AA backup, and adding one smart unit is said to give mobile alerts for every hardwired alarm in the house.\n\nWhere it differs from its Kidde-app sibling is in the paperwork. UL 217 and FCC are named, but UL 2034 for the CO side is not, and no sensor types are given, so this is the less documented of the two. Alexa-enabled devices can announce notifications and voice alerts are stated. The over 25 percent faster claim is Kidde's own internal comparison with an unnamed competitor.\n\nIt makes sense if you already live inside Ring, because the alarm drops into the same app as your doorbell and cameras, and the optional plan then sits beside the others. Without that, the 30CUAR-W is the better-documented buy. A renter cannot use it, and a household that wants a standard named for the CO sensor should choose the Kidde-app unit or the Siterwell.",
+      "bestFor": "An owner with hardwired ceilings who already uses Ring and wants smoke and CO alerts in the same app.",
+      "pros": [
+        "Ring alerts for smoke, CO and battery come without a plan",
+        "Paid 24/7 monitoring is a separate optional plan, clearly labelled",
+        "One smart unit gives alerts for every hardwired Kidde alarm in the home",
+        "Fits into the Ring app beside doorbells and cameras already installed"
+      ],
+      "cons": [
+        "UL 2034 is not named, so the CO half has no stated standard",
+        "Neither the smoke nor the CO sensor is described in the combination",
+        "Hardwired, so renters and homes without ceiling boxes are excluded"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0F7N7WGWY?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31HOKtsmMvL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HF82YM6S",
+      "badge": "Best free-alert alternative to Kidde",
+      "name": "Siterwell Smart Smoke and CO Alarm, Hardwired, 10-Year Batteries",
+      "specs": [
+        "UL 217 10th and UL 2034 5th, ETL listed",
+        "Alerts at no monthly cost",
+        "Hardwired with 10-year batteries",
+        "Voice announces Fire or CO",
+        "Interconnects with Siterwell alarms"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm, 1-pack"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217 10th Edition, UL 2034 5th Edition, ETL listed"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with 10-year batteries"
+        },
+        {
+          "label": "Alerts",
+          "value": "Siterwell link app over 2.4 GHz Wi-Fi, no monthly cost"
+        },
+        {
+          "label": "Voice",
+          "value": "Fire or Warning, Carbon Monoxide"
+        },
+        {
+          "label": "Interconnect",
+          "value": "With compatible Siterwell alarms"
+        }
+      ],
+      "description": "The Siterwell smart alarm offers nearly the same statement as the Kidde 30CUAR-W at the same cap, with one important difference in the backup. It carries 10-year batteries instead of two AA cells, so the hardwired alarm keeps running in a power cut without a yearly cell change. Siterwell names UL 217 10th Edition and UL 2034 5th Edition with an ETL listing, sends smoke, CO and low-battery alerts through the Siterwell link app at no monthly cost, and announces Fire or Warning, Carbon Monoxide aloud.\n\nOne smart Siterwell unit added to existing hardwired Siterwell alarms is said to bring the whole house's alerts to a phone, with every compatible alarm sounding when one triggers. That means the group links by wire and the app is a layer on top. The app runs over 2.4 GHz Wi-Fi and takes minutes to set up, according to Siterwell, though the alarm and not the app is what the standards cover.\n\nWhat is not published is a sensor type, an app support window or whether event history is kept, so the cloud layer is a free service of unknown length. It is a newer name than Kidde, which matters to a buyer who values a long support record more than a spec line. Anyone who is not hardwired should skip it, and anyone who wants a named CO sensor will not find one here or anywhere else in the lineup.",
+      "bestFor": "A hardwired household that wants free app alerts, stated standards and a backup that never needs a swap.",
+      "pros": [
+        "States UL 217 10th Edition and UL 2034 5th Edition with an ETL listing",
+        "Phone alerts for both hazards and a weak battery cost nothing monthly",
+        "Ten-year batteries remove the AA swap that the Kidde backup needs",
+        "Voice announces the hazard aloud in the room, so nobody guesses"
+      ],
+      "cons": [
+        "Neither the smoke nor the CO sensor is described in the combination",
+        "App support window and event history are both left unstated here",
+        "Hardwired, and it links only with compatible Siterwell alarms"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0HF82YM6S?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41FomaGy6wL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CX6FVG83",
+      "badge": "Best sealed backup without an app",
+      "name": "Kidde 30CUA10 Hardwired Smoke and CO Alarm, 1-Pack",
+      "specs": [
+        "UL 217 10th and UL 2034 5th",
+        "Hardwired, sealed 10-year backup",
+        "85 dB with red LED",
+        "Interconnects with Kidde alarms",
+        "Not smart"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm, 1-pack"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217 10th Edition, UL 2034 5th Edition, FCC"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with built-in 10-year battery backup"
+        },
+        {
+          "label": "Alarm",
+          "value": "85 dB with red LED, test distance not stated"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Wired, with other Kidde alarms"
+        },
+        {
+          "label": "Cleaning alert",
+          "value": "3 short chirps a minute with a flashing amber light"
+        }
+      ],
+      "description": "This is the single-unit form of the 30CUA10, and under a $100 cap it is the way to add one hardwired combination alarm without buying a three-pack. Kidde names UL 217 10th Edition and UL 2034 5th Edition, uses a sealed 10-year battery backup and gives an 85 decibel alarm with a red LED, though no test distance is stated. Interconnection is wired with other Kidde alarms, so it can join a house that already has them.\n\nIt has no app and no voice, so the cap buys documentation and a long-life backup instead of connectivity. A triple chirp under an amber light means the alarm wants cleaning and a single chirp means a weak battery, and the cleaning code is the unit admitting that dust matters. Enhanced sensing is said to separate smoke from cooking or steam, yet no sensor is named, and the same blank sits under the CO side.\n\nCompared with the 30CUAR-W, you give up the app, the voice and the AA backup in return for a sealed one, and the alarm is the simpler of the two to live with. Anyone wanting a notification should move to the smart pair, and a renter cannot use a hardwired alarm at all. It is the choice for an owner who has Kidde alarms and wants a clean like-for-like replacement.",
+      "bestFor": "An owner adding one hardwired combination alarm to a Kidde house who wants a sealed backup and no app.",
+      "pros": [
+        "Names UL 217 10th Edition and UL 2034 5th Edition for both hazards",
+        "Sealed 10-year backup means no battery swap on a hardwired unit",
+        "Wired interconnect joins other Kidde alarms in the house",
+        "Cleaning and low-battery chirps follow clearly stated patterns"
+      ],
+      "cons": [
+        "No sensor type is stated for the smoke or the CO side at all",
+        "No app or voice, so nothing reaches a phone or names the hazard",
+        "The 85 dB alarm comes with no stated test distance whatsoever"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0CX6FVG83?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Q+nTdeKPL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GYVLBDRL",
+      "badge": "Best stated standards by edition",
+      "name": "911 EverGuard Hardwired Smoke and CO Alarm, ETL Listed",
+      "specs": [
+        "Photoelectric smoke",
+        "UL 217:2024 Ed.10, UL 2034:2024 Ed.5",
+        "Hardwired, sealed 10-year backup",
+        "Interconnects up to 18 alarms",
+        "Not smart"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Photoelectric"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217:2024 Ed.10, UL 2034:2024 Ed.5, CAN/ULC 531:2024 Ed.5, CSA 6.19:2017 Ed.2+U1"
+        },
+        {
+          "label": "Listing",
+          "value": "ETL listed by Intertek"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with sealed 10-year battery backup"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Hardwired, up to 18 alarms"
+        },
+        {
+          "label": "In the box",
+          "value": "Mounting bracket, wire harness, manual"
+        }
+      ],
+      "description": "If the standards line is what you will judge a combination alarm on, the 911 EverGuard writes it out in full: UL 217:2024 Edition 10, UL 2034:2024 Edition 5, CAN/ULC 531:2024 Edition 5 and CSA 6.19:2017, with an ETL listing by Intertek. It also names a photoelectric smoke sensor, which none of the smart alarms here do, so on documentation it is the strongest unit in the lineup. The CO sensor type is the one thing it still leaves out.\n\nIt is hardwired at 120V AC with a sealed 10-year battery backup, interconnects up to 18 alarms by wire and ships with a mounting bracket and wire harness for replacing a compatible alarm. It has no app and no voice, so the decision to buy it is a decision to value stated sensing over connectivity. A power cut leaves the alarm running on its sealed backup, which then retires the unit on its own date.\n\nCompared with the Kidde 30CUAR-W, this gives up the phone alert and the spoken hazard and gains a named smoke sensor and edition-level standards. The ETL listing is by Intertek, a body that the product names, which is more than most combination alarms say. A renter cannot use it, and a household that needs notifications must pick a smart unit and accept less detail.",
+      "bestFor": "An owner who wants the standards and the smoke sensor stated in detail and does not need an app.",
+      "pros": [
+        "States UL 217 and UL 2034 by 2024 edition, plus CAN/ULC 531 and CSA 6.19",
+        "Names a photoelectric smoke sensor, which no smart pick here does",
+        "Sealed 10-year backup keeps the alarm powered through an outage",
+        "Hardwired interconnect links up to 18 alarms in one group"
+      ],
+      "cons": [
+        "Which sensor does the CO work is never said, so half is left open",
+        "No app, voice or display, so it announces only with a tone",
+        "Hardwired only, so it needs a ceiling box before it can work"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0GYVLBDRL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31GeCNGZaRL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CLVRSC1Q",
+      "badge": "Best plug-in replacement with a 9V backup",
+      "name": "First Alert SMICO100-AC Hardwire Smoke and CO Alarm, 9V Backup",
+      "specs": [
+        "Quick Connect plug, no rewiring",
+        "9V battery backup",
+        "Early warning interconnect",
+        "Test and silence button",
+        "No standard or sensor named"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "None named"
+        },
+        {
+          "label": "Power",
+          "value": "Hardwired with 9V battery backup"
+        },
+        {
+          "label": "Install",
+          "value": "Quick Connect plug, no rewiring"
+        },
+        {
+          "label": "Interconnect",
+          "value": "With compatible alarms"
+        },
+        {
+          "label": "Dating",
+          "value": "Printed date is the manufacture date"
+        }
+      ],
+      "description": "The SMICO100-AC with a 9V backup is a plug-in swap for an existing First Alert hardwired alarm, and that is its entire pitch. Its Quick Connect plug avoids rewiring, a 9V battery covers outages and early warning interconnect sounds compatible alarms together. It is a plain combination alarm with no app and no voice, which makes it the least connected pick in a cap that otherwise buys connectivity.\n\nThe maker credits something called Precision Detection with fewer cooking trips and names no standard, no smoke sensor and no CO sensor, so the CO half is entirely unexplained. A test and silence button is the only control, and the date shown is the manufacture date rather than an expiry, so the replacement date has to be worked out by the owner.\n\nIt costs convenience and detail, and the 9V cell needs a yearly check where the sealed backups in this guide need none. It ranks last because the 911 EverGuard and Kidde 30CUA10 give you named standards for a similar job. A buyer replacing an old First Alert on the same plug might still choose it, and anyone wanting an app, a voice or a stated standard should choose any other pick here.",
+      "bestFor": "An owner replacing an existing First Alert hardwired alarm who wants the plug to match and nothing else.",
+      "pros": [
+        "Quick Connect plug allows a swap with no rewiring of the ceiling",
+        "9V backup keeps the alarm running through a mains cut at night",
+        "Early warning interconnect sounds other compatible alarms together",
+        "Test and silence button handles the monthly check in one press"
+      ],
+      "cons": [
+        "No standard, smoke sensor or CO sensor is named for the combination",
+        "9V backup is a replaceable cell that needs a yearly check",
+        "No app, voice or display, so it announces only with a tone"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0CLVRSC1Q?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Ox4ULeY5L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The CO half of the claim",
+      "explanation": "None of these six names a CO sensor, so the standard is the only stated evidence for that half. The Kidde 30CUAR-W, Kidde 30CUA10, Siterwell and 911 EverGuard name UL 2034 or a version of it, while the Kidde RGCUAR-RW and First Alert SMICO100-AC do not. That is four of six that state a CO standard and none that names a CO sensor. Anyone covering a gas appliance should treat a missing UL 2034 as disqualifying. The 911 EverGuard goes furthest and states the 2024 edition of UL 2034, which is the only place a CO claim is given a year."
+    },
+    {
+      "criterion": "Smart alerts and their price",
+      "explanation": "Three of the six send smoke and CO alerts through a free app, namely the 30CUAR-W, RGCUAR-RW and the Siterwell, with the Ring unit also offering a paid plan. Each needs a 2.4 GHz network and an account, and none publishes how long the app will be supported. The alarm sounds without the app, which is the part to hold onto. A plain alarm costs nothing to maintain and tells nobody when you are out. Check the 2.4 GHz band at the ceiling before ordering, because a 5 GHz-only router will leave a smart alarm as an expensive plain one."
+    },
+    {
+      "criterion": "Hardwired install and backup",
+      "explanation": "All six are hardwired, so each needs a ceiling box and either an electrician or confidence. The backups differ: two AA cells on the Kidde smart pair, 10-year batteries on the Siterwell, a sealed 10-year backup on the 911 EverGuard and Kidde 30CUA10, and a 9V on the First Alert. Sealed backups remove a yearly task and set a retirement date. Choose by whether you will remember a battery. A house with no existing hardwired alarms needs a fixture installed first, which adds a cost that the cap does not include."
+    },
+    {
+      "criterion": "A loudness figure with a distance",
+      "explanation": "A decibel figure is only useful with a distance. The Kidde 30CUA10 states 85 decibels and does not say at what distance, the Siterwell and First Alert units state none at all, and the 911 EverGuard states none either. That means no pick here gives a complete loudness figure, which is a difference from the cheaper smoke-only alarms that quote 85 dB at 10 feet. Do not choose on the number. The cleaner comparison is the 10 foot figure that cheaper smoke-only alarms give, and none of these six does."
+    },
+    {
+      "criterion": "Linking and voice",
+      "explanation": "Interconnect and a spoken hazard are the two features that separate this cap from the cheaper one. The 911 EverGuard links 18 alarms by wire, the Kidde pair link with other Kidde alarms and the Siterwell with other Siterwell alarms. Voice appears on the Kidde 30CUAR-W and Siterwell and announces the hazard by name. A tone makes you guess, and a voice does not. The First Alert links only with compatible alarms of its own, so check the family before mixing."
+    },
+    {
+      "criterion": "What retires and when",
+      "explanation": "A combination alarm retires when its first sensor or backup does. The 911 EverGuard and Kidde 30CUA10 state sealed 10-year backups and the Siterwell 10-year batteries, while the First Alert prints only a manufacture date. Both Kidde units carry a decade of limited warranty on the alarm itself. Write the date on the unit, since an app will not remember it for you. A sealed ten years is not unusual among battery alarms, but it is welcome on a hardwired unit."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The standard as the only CO evidence",
+      "description": "Because no pick names a CO sensor, we read the CO side through UL 2034 alone. Four picks state it, the RGCUAR-RW and SMICO100-AC do not, and the difference set the order in the lower half of the list."
+    },
+    {
+      "title": "Alerts as a separate layer",
+      "description": "We separated the alarm from the app. The Kidde 30CUAR-W, RGCUAR-RW and Siterwell state free alerts, the others have none, and no maker publishes an app support window. The alerts raised a pick's rank only when its standards were stated as well. Where a pick named UL 2034 and sent free alerts, as the Kidde 30CUAR-W and Siterwell do, it earned the most credit."
+    },
+    {
+      "title": "Install and backup",
+      "description": "All six are hardwired, so we compared their backups and their documentation of the swap. The 911 EverGuard ships a wire harness, the First Alert uses a quick connect plug and the Kidde and Siterwell units rely on their own wiring. The cap's hardwired-only lineup meant that renters were excluded from the start."
+    },
+    {
+      "title": "How the score reads",
+      "description": "Scores are editorial and built on the team's reading of what each maker publishes, weighted towards the stated CO standard, the alert layer and the backup. A score in this guide is a ranking of evidence and not a measured result from any exposure test."
+    },
+    {
+      "title": "What we evaluated against the cheaper cap",
+      "description": "We evaluated every pick against the cheaper cap's combination alarms, asking what the extra budget actually buys. Phone alerts and voice are the headline, and the answer was that only the Kidde and Siterwell smart pair deliver both with stated standards."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the alerts you want",
+      "intro": "The cap lets you choose between a smart alarm and a documented one.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Phone alerts and both standards stated",
+            "Free app and UL 2034 named",
+            "Kidde 30CUAR-W"
+          ],
+          [
+            "A Ring household with hardwired ceilings",
+            "Alerts in the Ring app",
+            "Kidde RGCUAR-RW"
+          ],
+          [
+            "Free alerts with a backup that never changes",
+            "10-year batteries",
+            "Siterwell Smart Smoke"
+          ],
+          [
+            "Standards by edition and a named smoke sensor",
+            "No app needed",
+            "911 EverGuard"
+          ],
+          [
+            "A like-for-like Kidde replacement",
+            "Wired link and sealed backup",
+            "Kidde 30CUA10"
+          ]
+        ]
+      },
+      "note": "Only the 911 EverGuard names a smoke sensor, so it is the one pick that is better documented than the smart alarms, and it also has the longest list of standards."
+    },
+    {
+      "subheading": "Match the alarm to the concern",
+      "intro": "The same cap answers different worries.",
+      "table": {
+        "headers": [
+          "What worries you",
+          "Why it matters",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Nobody home for days",
+            "Alerts are the only remote warning",
+            "Kidde 30CUAR-W"
+          ],
+          [
+            "A gas appliance in the house",
+            "UL 2034 must be named",
+            "911 EverGuard"
+          ],
+          [
+            "A yearly backup battery chore",
+            "A sealed backup removes it",
+            "Kidde 30CUA10"
+          ],
+          [
+            "A tone does not tell me which hazard",
+            "A voice names it",
+            "Siterwell Smart Smoke"
+          ],
+          [
+            "An existing First Alert on the ceiling",
+            "A matching plug",
+            "First Alert SMICO100-AC"
+          ]
+        ]
+      },
+      "note": "The Siterwell is the only smart pick with a backup that needs no yearly cell change."
+    },
+    {
+      "subheading": "Free alerts versus no app at all",
+      "intro": "A smart combination alarm is a convenience with a dependency.",
+      "cards": [
+        {
+          "label": "Free alerts",
+          "text": "The Kidde 30CUAR-W, RGCUAR-RW and Siterwell state alerts at no subscription, each tied to an account."
+        },
+        {
+          "label": "Optional paid layer",
+          "text": "The Kidde RGCUAR-RW adds an optional Ring plan for 24/7 monitoring of smoke and CO."
+        },
+        {
+          "label": "No app",
+          "text": "The 911 EverGuard and Kidde 30CUA10 sound locally and report to nothing."
+        },
+        {
+          "label": "The test",
+          "text": "If someone is always home, the 911 EverGuard's documentation is worth more than the alerts."
+        }
+      ]
+    },
+    {
+      "subheading": "Standards stated, pick by pick",
+      "intro": "The CO standard is the one stated claim about the CO sensor.",
+      "table": {
+        "headers": [
+          "What it states",
+          "Why it matters",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "UL 217 and UL 2034 by 2024 edition",
+            "The most complete statement",
+            "911 EverGuard"
+          ],
+          [
+            "UL 217 10th and UL 2034 5th, ETL",
+            "Both hazards by edition",
+            "Kidde 30CUAR-W"
+          ],
+          [
+            "The same two, with ETL listing",
+            "Both hazards by edition",
+            "Siterwell Smart Smoke"
+          ],
+          [
+            "UL 217 and FCC, no UL 2034",
+            "The CO half is unstated",
+            "Kidde RGCUAR-RW"
+          ],
+          [
+            "Nothing by name",
+            "The box must be checked",
+            "First Alert SMICO100-AC"
+          ]
+        ]
+      },
+      "note": "A combination alarm with no UL 2034 named should be treated as unproven for the CO half."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Every pick here drops something the next one keeps.",
+      "cards": [
+        {
+          "label": "Smart pair",
+          "text": "The Kidde RGCUAR-RW gives up UL 2034 for a Ring-native app."
+        },
+        {
+          "label": "Plain sealed",
+          "text": "The Kidde 30CUA10 gives up the app and voice for a sealed backup."
+        },
+        {
+          "label": "Documented",
+          "text": "The 911 EverGuard gives up alerts and voice for edition-level standards."
+        },
+        {
+          "label": "Plug-in",
+          "text": "The First Alert SMICO100-AC gives up every named detail for a matching plug."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "UL 2034 5th Edition",
+      "meaning": "Named by the Kidde 30CUAR-W, Kidde 30CUA10 and Siterwell. It is the CO alarm standard, and it says nothing about the app.",
+      "watchFor": "A combination alarm that names UL 217 and skips this one."
+    },
+    {
+      "spec": "UL 2034:2024 Ed.5",
+      "meaning": "The 911 EverGuard writes the standard with a year and an edition. It is the most precise statement in this guide.",
+      "watchFor": "A year with no edition."
+    },
+    {
+      "spec": "Free app alerts",
+      "meaning": "Kidde and Siterwell state no subscription for smoke and CO alerts. The alarm still sounds without them.",
+      "watchFor": "A free claim with no word on history."
+    },
+    {
+      "spec": "10-year battery backup",
+      "meaning": "The Kidde 30CUA10 and 911 EverGuard state a sealed cell and the Siterwell 10-year batteries. The unit retires with them.",
+      "watchFor": "A year printed as manufacture."
+    },
+    {
+      "spec": "Voice alerts",
+      "meaning": "The Kidde 30CUAR-W and Siterwell announce Fire or Warning, Carbon Monoxide. They remove guesswork at night. A voice is most useful when children or guests do not know the alarm.",
+      "watchFor": "A voice feature with no stated language."
+    },
+    {
+      "spec": "Interconnect up to 18",
+      "meaning": "The 911 EverGuard states this for wired alarms. The Kidde and Siterwell link only within their own family.",
+      "watchFor": "A group limit lower than your house needs."
+    },
+    {
+      "spec": "Quick Connect plug",
+      "meaning": "The First Alert SMICO100-AC swaps in with no rewiring. It suits an existing First Alert mounting.",
+      "watchFor": "A plug that matches only some brands."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test every alarm",
+      "interval": "Monthly",
+      "why": "Button tests work on the Kidde and Siterwell alarms, and on the smart ones the app also flags a unit that has failed."
+    },
+    {
+      "task": "Swap the AA backups",
+      "interval": "Yearly",
+      "why": "The Kidde 30CUAR-W and RGCUAR-RW lean on AA cells in a power cut."
+    },
+    {
+      "task": "Check the 9V in the First Alert",
+      "interval": "Yearly",
+      "why": "The SMICO100-AC uses a replaceable 9V cell that a sealed backup would not need. A fresh 9V costs little compared with a night spent listening to a chirp."
+    },
+    {
+      "task": "Record the manufacture date",
+      "interval": "On install day",
+      "why": "The SMICO100-AC prints a manufacture date, and the sealed backups on the 911 EverGuard run from install."
+    },
+    {
+      "task": "Confirm the app still connects",
+      "interval": "Quarterly",
+      "why": "The Kidde, Ring and Siterwell apps all depend on a 2.4 GHz network that a router change can break."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does this cap add over the cheaper combination alarms?",
+      "a": "Phone alerts and spoken hazards. The Kidde 30CUAR-W, RGCUAR-RW and Siterwell send smoke, CO and low-battery alerts to an app and, in two cases, announce the hazard aloud. The cheaper alarms have neither. The sensing and the standards are not necessarily better, and the 911 EverGuard shows that documentation does not depend on an app."
+    },
+    {
+      "q": "Which combination alarm names the CO sensor?",
+      "a": "None of these. The CO sensor type is missing from every page here, so the standard is the evidence. The Kidde 30CUAR-W, 30CUA10 and Siterwell name UL 2034 5th Edition, and the 911 EverGuard names the 2024 edition. To get the sensor named, read the broader CO guide, where X-Sense states an electrochemical one. Ask the maker which sensors are inside if the answer matters to you."
+    },
+    {
+      "q": "Are the Ring and Kidde app versions different?",
+      "a": "Mostly in the app and the paperwork. The RGCUAR-RW uses the Ring app and an optional Ring plan, and names UL 217 and FCC. The 30CUAR-W uses the Kidde app and names UL 217 10th and UL 2034 5th. If you already use Ring, the first is more convenient. If you want both standards stated, the second is better."
+    },
+    {
+      "q": "Do these alarms work without Wi-Fi?",
+      "a": "Yes. The horn, the sensors and the wired interconnect all work with no network. Wi-Fi only carries the phone alerts on the Kidde and Siterwell smart units, and the other three have none. A network outage costs notifications and nothing else. A smart alarm that has lost Wi-Fi is still a combination alarm."
+    },
+    {
+      "q": "Why are all six hardwired?",
+      "a": "Because that is what the cap yields among documented smart and combination alarms. Battery combinations exist in other guides, and under this cap the hardwired ones tend to carry the standards and the app. A renter should read the CO guide that covers battery units, since a hardwired alarm is not a rental option."
+    },
+    {
+      "q": "How long will a smart combination alarm last?",
+      "a": "The alarm and the app have separate lives. Sealed backups on the 911 EverGuard and Kidde 30CUA10 run to ten years and the Siterwell has ten-year batteries, while the Kidde smart pair carry a decade of warranty on the alarm. No maker states an app support window. Retire the alarm on its date, and treat the app as a convenience that can change. A sealed backup helps because the date is fixed, whereas AA cells hide the date inside a habit."
+    },
+    {
+      "q": "Is a 2024 edition better than a 10th Edition?",
+      "a": "They are the same family written two ways. UL 217 10th Edition and UL 217:2024 Edition 10 name a comparable generation, and Heiman, Kidde, Siterwell and the 911 EverGuard all use one or the other. The useful point is that a standard is written down at all. A phrase about industry standards is not."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Microwave With Inverter Technology",
+      "href": "/guide/best-microwave-with-inverter-technology"
+    },
+    {
+      "title": "Best Mini PCs for Digital Signage",
+      "href": "/guide/best-mini-pc-for-digital-signage"
+    },
+    {
+      "title": "Best Mini PCs for Home Server Use",
+      "href": "/guide/best-mini-pc-for-home-server-use"
+    },
+    {
+      "title": "Best Mini PCs for Home Server Use Under $200",
+      "href": "/guide/best-mini-pc-for-home-server-use-under-200"
+    },
+    {
+      "title": "Best Mini PCs for Home Server Use Under $300",
+      "href": "/guide/best-mini-pc-for-home-server-use-under-300"
+    },
+    {
+      "title": "Best Mini PCs for Office Work",
+      "href": "/guide/best-mini-pc-for-office-work"
+    }
+  ],
+  "guideSlug": "best-smart-smoke-detector-with-carbon-monoxide-detection-under-100",
+  "categorySlug": "smart-home",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/41jwjC7n3xL._SL500_.jpg"
+}

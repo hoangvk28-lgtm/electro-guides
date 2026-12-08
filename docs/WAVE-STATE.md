@@ -1020,3 +1020,149 @@ tool calls per article against a budget of 5, almost all of it `finish.mjs` fix
 rounds, and both drafted UNDER the 4,200 floor again, confirming wave 4's
 conversion of about 0.72 gate words per naive word. Four repair rounds each,
 all by hand, no scripted rewrites.
+
+## Waves 7 and 8 (2026-12-08)
+
+Wave 7: streaming devices and smart locks, 39 slugs, **32 registered, 7 skipped**.
+Wave 8: mini PCs, microwaves and smart smoke detectors, 49 slugs, **48
+registered, 1 skipped**. Three writers, never more than two at once until one
+finished.
+
+### Four tools were wrong, and three of them had been wrong for waves
+
+The writers were not the weak link in these two waves. The toolchain was.
+
+- **`frame-locate.mjs` could not do the one thing it exists for, since wave 4.**
+  `argv[3]` was read BOTH as the threshold and as the mode, so a numeric
+  threshold fell through to the per-guide count branch and never named a
+  sentence, while `guide <slug>` set `T = Number("guide") = NaN` and printed
+  nothing at all. CLAUDE.md had credited it with naming carrying sentences
+  since wave 4. **Two writers reported it as broken and both were right**; I
+  told one of them to use it anyway. Fixed: arguments parse by shape.
+- **The lean brief's word budgets were in the wrong unit, since wave 1.** The
+  heading said sections sum to about 4,700 words; the gate window is 4,200 to
+  6,000 and the gate counts 600 to 900 FEWER than a naive count. A spec written
+  exactly to brief landed near 3,900 to 4,100 and failed its own floor. **Five
+  consecutive waves reported first drafts under the floor** and every writer was
+  told to expand, which is three to four extra `finish.mjs` rounds per article
+  paid five times over for a defect in the instructions. Target is now 5,400
+  naive, with the arithmetic written out.
+- **`claim-provenance.mjs`, the gate I wrote in wave 7, checked ZERO claims
+  across 16 microwave guides.** Its list had no kitchen term in it. A gate with
+  nothing to say is not a pass. Twenty claims added.
+- **No gate enforced section 4b's packaging-dimensions rule.** See below.
+
+### The dimensions field, measured rather than assumed
+
+Section 4b has said since the predecessor site that a product's `dimensions`
+field is the packaging and the bullets are the specification. Both provenance
+gates accept a figure found anywhere in the record, so the rule existed only on
+paper. Writer E reported the gap after sourcing sizes that way itself.
+
+Measured over the wave 8 mini PC corpus, on the 23 products stating a dimension
+triple in BOTH places, after normalising millimetres and centimetres:
+
+```
+16 of 23 agree within 15 per cent     the field IS the product
+ 7 of 23 disagree, three ways:
+   GEEKOM Air12   bullets 1.35 x 4.40 x 4.60 in, field 5.27 x 6.92 x 8.94
+   MeLE Stick PC  bullets 0.52 x 2.00 x 5.10 in, field 2.60 x 3.20 x 6.60
+                  ^ both plainly the shipping box
+   Beelink S12    field reads 1.60 x 4.45 x 58.56     ^ corrupt
+   KAMRUI, ACEMAGIC, Sharevdi   field SMALLER than bullets ^ another variant
+```
+
+So a field-only figure is wrong about three in ten, in either direction. My
+first instinct was wrong: 49 flagged figures is not 49 fabrications, and
+ordering them all deleted is the mistake 4b warns about. I scoped the repair to
+the eight picks that ARE one of the seven disagreeing products plus the three
+guides where size decides the ranking; the writer then cleared all 49 on the
+tool's evidence, keeping bullet-sourced figures and asserting the absence in our
+own voice. `dimension-source.mjs` now enforces it. **Across the published set,
+1,003 of 3,762 size and weight figures come only from that field, 27 per cent.**
+
+### The fourth synonym, and the construction that keeps coming back
+
+**"the pool" is the fourth synonym for the banned sourcing construction.** Found
+by writer D reading its own sentences, not by a gate, in "the nearest thing in
+the pool". By then it had shipped about 60 times across six published clusters.
+The sequence is now on record four times: the listing banned, writers handed
+"the record" and shipped 456, gate learned it, writers reached for "feature
+text", gate learned it, writers reached for "the pool". Added, with "the search
+returns". **Tested and REJECTED from the gate: "the sample", whose every
+occurrence in the corpus is a real audio term.**
+
+### A defect class no gate can see
+
+`best-smart-lock-for-airbnb` told the reader to "buy the Yale or the DK027", a
+pick that had been swapped out of its own lineup. Every figure was sound, all
+three provenance gates passed, cross-dupe and near-dupe were zero, and the page
+recommended a product it does not rank. **A pick swap needs a grep over the
+writer's WHOLE list**, because a cross-reference lives in a sibling product's
+description as often as in its own. A raw ASIN printed in prose was found the
+same way.
+
+### My own audits produced seven first numbers and six were entirely false
+
+This is the lesson 4b records once and these waves repeated six times, always in
+the same mechanism: the record or the copy words it differently from my pattern.
+
+```
+audit                              first number   real
+excluded-user sentence (wave 6)     83 of 159       3
+non-numeric claims, PoE             7               0   hyphen: power-over-ethernet
+non-numeric claims, Dolby Vision    11              0   negations + "D. Vision"
+stale pick references               121             1   brand + next capitalised word
+raw ASIN in prose                   192             1   191 were amazonUrl fields
+kitchen claims (turntable, sensor)  2               0   "carousel", "Genius Technology"
+safety claims, smoke cluster        5               0   all five DISPUTING the claim
+voice gate, "the record"            43              9   34 were "the recording"
+```
+
+**Read four or five flagged entries before acting, every time.** Had I ordered
+the deletions, we would have removed dozens of true sentences. The two real
+finds in that table are worth the whole exercise, and both are invisible to
+every script we had.
+
+### opening-repeat fails at wave level in every wave that has writers in parallel
+
+Three waves running. Each writer's own list passes; the wave's fails, because
+writers read one brief and reach for one opening for one mandated thought.
+Wave 7: 10 guides on two openings. Wave 8: 12 guides on "None of the six",
+split 5-4-3 across three writers. This is a property of the brief, not of
+writer skill. The cheap fix is to measure at wave level early and divide the
+cut by share, which is what both waves did in ONE combined repair message per
+writer rather than wave 6's four.
+
+### Final gate results
+
+```
+                              wave 7        wave 8
+guides registered                 32            48
+cross-dupe, wave                   0             0
+cross-dupe, all guides             0 of 481      0 of 529
+near-dupe                          8 pairs       2 pairs
+asin-provenance                    0             0 of 286 products
+numeric-provenance                 0 fabricated  0 fabricated
+claim-provenance                 254, 0 unbacked 533, 0 unbacked
+dimension-source                   n/a           0 packaging-only
+template-frame                     0 at 4,5,6,8  0 at 4,5
+opening-repeat                     both pass     both pass at 5
+lineup-overlap                     0 pairs/303   0 pairs/351
+price-cap, SEO, page-compliance    0 issues      0 issues
+selfcheck                          clean         0 of 48 failing
+affiliate links                    1,401 own tag 2,098 own tag, 0 other
+build                              511/511       559/559 pages
+```
+
+### Backlog, carried not fixed
+
+```
+"the pool" and "the records"   29 guides, about 71 occurrences, waves 1-6
+packaging-only size figures    1,003 of 3,762 site wide, about 300 may be wrong
+template frames, site wide     523 at threshold 4, 51 at 8
+                               worst: "is the only pick here that" on 23 guides
+```
+
+The frame backlog grows every clean wave, because the brief mandates the
+sentences that template. Both remaining items need a repair round of their own.

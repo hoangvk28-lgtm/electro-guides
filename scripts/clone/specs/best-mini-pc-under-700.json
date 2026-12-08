@@ -178,7 +178,7 @@
           "value": "3-year limited warranty, 90-day return policy and 24/7 technical support"
         }
       ],
-      "description": "Ten terabytes of total storage across an NVMe slot, an extra M.2 2242 slot and a 2.5-inch drive bay is the unusual number here, and GEEKOM pairs it with two memory sockets that reach 64GB. The Ryzen 7 7730U is the same eight-core part as in the GMKtec M5 Ultra, and GEEKOM stresses that its memory is socketed and not soldered, which is exactly the right argument at this cap. Four 4K displays run from two HDMI ports and two USB-C ports.\n\nWhat it will not tell you is the network speed: Ethernet is mentioned without a rating, so a 2.5G port cannot be assumed. That omission is why it ranks below the two GMKtec machines in a guide about commitments. The warranty is a stated three years with a 90-day return window and round-the-clock support, which is the strongest cover in the guide. GEEKOM also lists ENERGY STAR among its certifications with no detail, and that standard covers energy use, not speed.\n\nA household that needs a documented 2.5G link should not buy it on faith. The storage and memory slots make it the right choice for a long-lived desk or a small file server, particularly one that will fill a 2.5-inch bay with a cheap spinning drive. For an office buyer who values the return window and the warranty, I would put it first.",
+      "description": "Ten terabytes of total storage across an NVMe slot, an extra M.2 2242 slot and a 2.5-inch drive bay is the unusual number here, and GEEKOM pairs it with two memory sockets that reach 64GB. The Ryzen 7 7730U is the same eight-core part as in the GMKtec M5 Ultra, and GEEKOM stresses that its memory is socketed and not soldered, which is exactly the right argument at this cap. Four 4K displays run from two HDMI ports and two USB-C ports.\n\nWhat it will not tell you is the network speed: Ethernet is mentioned without a rating, so a 2.5G port cannot be assumed. That omission is why it ranks below the two GMKtec machines in a guide about commitments. The warranty is a stated three years with a 90-day return window and round-the-clock support, which is the strongest cover in the guide. GEEKOM also lists ENERGY STAR among its certifications with no detail, and that standard covers energy use, not speed.\n\nAnyone needing a documented 2.5G link should not buy it on faith. The storage and memory slots make it the right choice for a long-lived desk or a small file server, particularly one that will fill a 2.5-inch bay with a cheap spinning drive. For an office buyer who values the return window and the warranty, I would put it first.",
       "bestFor": "A long-lived office or file-server box where socketed memory and 10TB of drive bays matter.",
       "pros": [
         "Socketed DDR4 to 64GB and 10TB of bays give the best expansion here",
@@ -302,7 +302,7 @@
           "value": "5.02 x 5 x 1.75 inches, 16.2 ounces"
         }
       ],
-      "description": "Soldered memory is the first thing to understand about this machine: GMKtec states 16GB of LPDDR5X at 8533MT/s and calls the soldered design a feature, because it raises bandwidth and cuts power. That is true, and it also means the 16GB is final. The second thing is storage, a Gen5 x4 slot and a Gen4 x2 slot each rated to 8TB, which is the fastest and largest storage plan here by some distance.\n\nUSB4 at 40Gbps with 100W power delivery turns one port into a dock, a charger and a display link, and two HDMI 2.1 ports and a VESA bracket are included. The weight of 16.2 ounces and a 5 by 5 inch footprint mean it travels well. The wired network is not described at all, so a 2.5G port is not something I can promise. Compared with the GEEKOM A5 2027, it has a newer platform and far faster storage and none of the memory expansion.\n\nIt is the wrong choice for a person who wants to add memory later, and a poor one for a router or a NAS where a stated wired port matters. The AI scores and gaming frame-rate claims in the description do nothing for a desk. As a travel workstation or a portable creative box with a docking cable, it is the most modern machine on the list.",
+      "description": "Soldered memory is the first thing to understand about this machine: GMKtec states 16GB of LPDDR5X at 8533MT/s and calls the soldered design a feature, because it raises bandwidth and cuts power. That is true, and it also means the 16GB is final. The second thing is storage, a Gen5 x4 slot and a Gen4 x2 slot each rated to 8TB, which is the fastest and largest storage plan here by some distance.\n\nUSB4 at 40Gbps with 100W power delivery turns one port into a dock, a charger and a display link, and two HDMI 2.1 ports and a VESA bracket are included. The weight of 16.2 ounces and a 5 by 5 inch footprint mean it travels well. The wired network is not described at all, so a 2.5G port is not something I can promise. Compared with the GEEKOM A5 2027, it has a newer platform and far faster storage and none of the memory expansion.\n\nAdding memory later is out of the question here, and a poor one for a router or a NAS where a stated wired port matters. The AI scores and gaming frame-rate claims in the description do nothing for a desk. As a travel workstation or a portable creative box with a docking cable, it is the most modern machine on the list.",
       "bestFor": "A portable workstation that docks through one USB4 cable and needs the fastest storage here.",
       "pros": [
         "A Gen5 x4 slot and a Gen4 x2 slot reach 16TB of very fast storage",
@@ -679,28 +679,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Docking Station Under 250",
-      "href": "/guide/best-docking-station-under-250"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best NVMe SSD Under 250",
-      "href": "/guide/best-nvme-ssd-under-250"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best UPS Battery Backup Under 300",
-      "href": "/guide/best-ups-battery-backup-under-300"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best Docking Station for Thunderbolt 4",
-      "href": "/guide/best-docking-station-for-thunderbolt-4"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best NVMe SSD for Gen 5 Boards",
-      "href": "/guide/best-nvme-ssd-for-gen-5-boards"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best UPS Battery Backup for a NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "Best Fanless Mini PCs",
+      "href": "/guide/best-fanless-mini-pc"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41dwSVDpdiL._SL500_.jpg"

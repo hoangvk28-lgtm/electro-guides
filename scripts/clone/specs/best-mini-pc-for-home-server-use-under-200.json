@@ -58,7 +58,7 @@
           "value": "1-year limited warranty, 30-day free replacement for defects"
         }
       ],
-      "description": "Dual gigabit with jumbo frames and Wake-on-LAN is the line that earns this the top slot, because MAGICNUC says plainly what the second port is for: a pfSense, OPNsense or OpenWrt firewall, a VPN gateway or a link-aggregation test. The Ryzen 5 3501U brings four cores and eight threads at a stated 15W TDP, which is the right size for a box that idles most of the day. Two DDR4 slots reach 32GB in dual channel, so the 8GB starting memory is a place to start and not a ceiling.\n\nWhat the cap takes away is the fast port and the second drive's speed. Both Ethernet ports stop at a gigabit, so a NAS link is no faster than the first cable, and the boot drive is a SATA M.2 module with an extra M.2 slot beside it. MAGICNUC claims noise below 25dB with no measurement condition, which is a statement of intent and not a reading. Warranty is one year with a 30-day replacement window, and the company says it covers return shipping.\n\nIt will not suit anyone running many containers, since eight gigabytes and four cores run short quickly, and nobody on a 2.5GbE network gets any benefit from its ports. A router box in a cupboard with a modest storage load is the sweet spot. For that job it is the most complete package I have found at the price, and the 15W chip keeps the bill and the heat low.",
+      "description": "Dual gigabit with jumbo frames and Wake-on-LAN is the line that earns this the top slot, because MAGICNUC says plainly what the second port is for: a pfSense, OPNsense or OpenWrt firewall, a VPN gateway or a link-aggregation test. The Ryzen 5 3501U brings four cores and eight threads at a stated 15W TDP, which is the right size for a box that idles most of the day. Two DDR4 slots reach 32GB in dual channel, so the 8GB starting memory is a place to start and not a ceiling.\n\nThe fast port and the second drive's speed are the casualties of the cap. Both Ethernet ports stop at a gigabit, so a NAS link is no faster than the first cable, and the boot drive is a SATA M.2 module with an extra M.2 slot beside it. MAGICNUC claims noise below 25dB with no measurement condition, which is a statement of intent and not a reading. Warranty is one year with a 30-day replacement window, and the company says it covers return shipping.\n\nIt will not suit anyone running many containers, since eight gigabytes and four cores run short quickly, and nobody on a 2.5GbE network gets any benefit from its ports. A router box in a cupboard with a modest storage load is the sweet spot. For that job it is the most complete package I have found at the price, and the 15W chip keeps the bill and the heat low.",
       "bestFor": "A small router, DNS and file-sharing box on a gigabit network that needs room to grow in memory.",
       "pros": [
         "Two gigabit ports with jumbo frames and Wake-on-LAN suit a firewall build",
@@ -302,7 +302,7 @@
           "value": "USB keyboard and mouse"
         }
       ],
-      "description": "This is the only renewed machine here that states a memory slot count: 16GB in two slots with a 32GB ceiling, which is double the starting memory of every new pick under the cap. It also states a minimum 90-day warranty from a certified refurbisher, the only stated cover among the renewed units. Six USB 3.0 ports across the front and rear and a USB Type-C port make it friendlier to external drives than any machine at this price.\n\nThe things you give up are age and speed. The i5-6500T is a sixth-generation part, the drive is a 240GB SSD and the network is a single RJ-45 with no speed given. Windows 10 Pro is the installed system, so plan either a Linux install or a deliberate decision about the operating system before it takes on a server role. Compared with the Lenovo M910q it has twice the memory and a stated warranty, and its chip is the same.\n\nA machine from this generation uses its fan hard when dust builds up, which makes a cupboard a questionable home without a clean. Anyone who needs two wired ports or a stated manufacturer warranty should look at the MAGICNUC instead, since memory is the one thing this machine wins on at this cap. I would still replace the boot drive before trusting it with the only copy of anything.",
+      "description": "Alone among the renewed machines here, it states a memory slot count: 16GB in two slots with a 32GB ceiling, which is double the starting memory of every new pick under the cap. It also states a minimum 90-day warranty from a certified refurbisher, the only stated cover among the renewed units. Six USB 3.0 ports across the front and rear and a USB Type-C port make it friendlier to external drives than any machine at this price.\n\nThe things you give up are age and speed. The i5-6500T is a sixth-generation part, the drive is a 240GB SSD and the network is a single RJ-45 with no speed given. Windows 10 Pro is the installed system, so plan either a Linux install or a deliberate decision about the operating system before it takes on a server role. Compared with the Lenovo M910q it has twice the memory and a stated warranty, and its chip is the same.\n\nA machine from this generation uses its fan hard when dust builds up, which makes a cupboard a questionable home without a clean. Anyone who needs two wired ports or a stated manufacturer warranty should look at the MAGICNUC instead, since memory is the one thing this machine wins on at this cap. I would still replace the boot drive before trusting it with the only copy of anything.",
       "bestFor": "A memory-hungry home lab or database box that can live with a renewed chassis.",
       "pros": [
         "Sixteen gigabytes in two slots with a 32GB ceiling is the most RAM here",
@@ -675,28 +675,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best UPS Battery Backup for a NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best UPS Battery Backup Under 100",
-      "href": "/guide/best-ups-battery-backup-under-100"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best NVMe SSD Under 50",
-      "href": "/guide/best-nvme-ssd-under-50"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best UPS Battery Backup for a Wi-Fi Router and Modem",
-      "href": "/guide/best-ups-battery-backup-for-wifi-router-and-modem"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best NVMe SSD Under 75",
-      "href": "/guide/best-nvme-ssd-under-75"
+      "title": "Best Fanless Mini PCs",
+      "href": "/guide/best-fanless-mini-pc"
     },
     {
-      "title": "Best Streaming Device for Plex",
-      "href": "/guide/best-streaming-device-for-plex"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41xBHp5KEBL._SL500_.jpg"

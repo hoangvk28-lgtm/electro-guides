@@ -402,7 +402,7 @@
     },
     {
       "criterion": "Warranty terms as written",
-      "explanation": "GMKtec states three years on the M5 Ultra and M2 Pro S, split into one year of replacement and two years of components or parts. Glorlin states one year with 24-hour technical support, and BOSGAME and the Dell units state no term for the machine. A longer cover is worth more on a machine you will keep for years, and the split between replacement and parts changes what year two and three actually pay for. None of the six states a firmware or BIOS update window, so cover on the hardware is all that is promised."
+      "explanation": "GMKtec states three years on the M5 Ultra and M2 Pro S, split into one year of replacement and two years of components or parts. Glorlin states one year with 24-hour technical support, and BOSGAME and the Dell units state no term for the machine. A longer cover is worth more on a machine you will keep for years, and the split between replacement and parts changes what year two and three actually pay for. No pick of the six states a firmware or BIOS update window, so cover on the hardware is all that is promised."
     },
     {
       "criterion": "Storage type and room to grow",
@@ -654,7 +654,7 @@
     },
     {
       "q": "Is a renewed OptiPlex a good idea at $500?",
-      "a": "It is a good idea if you accept the trade. The OptiPlex 3080 gives six cores, 16GB and a 512GB drive from a Microsoft Authorized Refurbisher, with free U.S.-based technical support. It is a different purchase from a new mini PC, with an aged fan and a seller warranty instead of a manufacturer one. Ask the seller whether the drive and memory were replaced in the refurbishment, since that affects both speed and wear."
+      "a": "It works if you accept the trade. The OptiPlex 3080 gives six cores, 16GB and a 512GB drive from a Microsoft Authorized Refurbisher, with free U.S.-based technical support. It is a different purchase from a new mini PC, with an aged fan and a seller warranty instead of a manufacturer one. Ask the seller whether the drive and memory were replaced in the refurbishment, since that affects both speed and wear."
     },
     {
       "q": "Why do the memory sticks matter?",
@@ -675,28 +675,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD Under 100",
-      "href": "/guide/best-nvme-ssd-under-100"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     },
     {
-      "title": "Best Docking Station Under 150",
-      "href": "/guide/best-docking-station-under-150"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best UPS Battery Backup Under 200",
-      "href": "/guide/best-ups-battery-backup-under-200"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best KVM Switch Under 200",
-      "href": "/guide/best-kvm-switch-under-200"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best NVMe SSD Under 150",
-      "href": "/guide/best-nvme-ssd-under-150"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best Docking Station for Dual 4K Monitors",
-      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41dwSVDpdiL._SL500_.jpg"

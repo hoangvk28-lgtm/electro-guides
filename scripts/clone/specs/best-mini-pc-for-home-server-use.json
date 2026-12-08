@@ -230,7 +230,7 @@
           "value": "5.16 x 3.19 x 0.95 inches, 0.63 pounds"
         }
       ],
-      "description": "This is the only pick that names the uptime features a server owner actually needs: Auto Power On after an outage, RTC Wake, Wake-on-LAN and PXE boot, all in an unlocked BIOS. The passive chassis has no fan to fail and no dust path, which on a machine that runs for years is a bigger advantage than any benchmark. MeLE quotes 7W for the N150 and a 256TBW minimum on the drive, and an always-on box at that scale costs very little to leave running.\n\nThe trade is plain. One gigabit port is a ceiling for file serving, and a quad-core N150 with passive cooling will throttle under a sustained load, so a Plex transcode with several clients is where it runs out. Memory is 16GB with no stated stick count, and there is a single wired port with Wi-Fi 5 as the only backup. Set against the BOSGAME E5, it loses two cores and one network port and gains silence and a chassis the size of a paperback.\n\nDo not buy this for a network that already has a 2.5GbE switch you want to use, because the port tops out at one gigabit. The VESA mount in the box means it can disappear behind a monitor or a cabinet door, which is where passive cooling needs watching: a sealed cupboard in a warm hallway will cost it sustained speed. For DNS, a file share, a Home Assistant box and similar light work, I would sooner leave that one in the corner.",
+      "description": "No other pick names the uptime features a server owner actually needs: Auto Power On after an outage, RTC Wake, Wake-on-LAN and PXE boot, all in an unlocked BIOS. The passive chassis has no fan to fail and no dust path, which on a machine that runs for years is a bigger advantage than any benchmark. MeLE quotes 7W for the N150 and a 256TBW minimum on the drive, and an always-on box at that scale costs very little to leave running.\n\nThe trade is plain. One gigabit port is a ceiling for file serving, and a quad-core N150 with passive cooling will throttle under a sustained load, so a Plex transcode with several clients is where it runs out. Memory is 16GB with no stated stick count, and there is a single wired port with Wi-Fi 5 as the only backup. Set against the BOSGAME E5, it loses two cores and one network port and gains silence and a chassis the size of a paperback.\n\nDo not buy this for a network that already has a 2.5GbE switch you want to use, because the port tops out at one gigabit. The VESA mount in the box means it can disappear behind a monitor or a cabinet door, which is where passive cooling needs watching: a sealed cupboard in a warm hallway will cost it sustained speed. For DNS, a file share, a Home Assistant box and similar light work, I would sooner leave that one in the corner.",
       "bestFor": "A silent, always-on box for DNS, Home Assistant and a modest file share where power draw matters.",
       "pros": [
         "Auto Power On, RTC Wake and WoL are stated, so outages recover themselves",
@@ -662,28 +662,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best UPS Battery Backup for a NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "2.5GbE vs 10GbE for Home Networks: WAN, LAN, NAS, Switch, and Cable Bottlenecks",
+      "href": "/guide/2-5gbe-vs-10gbe-home-network"
     },
     {
-      "title": "Best NVMe SSD for a Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+      "title": "6 GHz Wi-Fi Explained: Wi-Fi 6E/7 Coverage, Channel Width, PSC, Interference, and When It Helps",
+      "href": "/guide/6-ghz-wi-fi-explained"
     },
     {
-      "title": "Best NVMe SSD Under 100",
-      "href": "/guide/best-nvme-ssd-under-100"
+      "title": "8-Bit vs 10-Bit Colour and FRC Dithering Explained",
+      "href": "/guide/8-bit-vs-10-bit-color-frc-dithering"
     },
     {
-      "title": "Best UPS Battery Backup for a Wi-Fi Router and Modem",
-      "href": "/guide/best-ups-battery-backup-for-wifi-router-and-modem"
+      "title": "Air Fryer Capacity Explained: Quarts, Liters, Basket Area, and Usable Food Capacity",
+      "href": "/guide/air-fryer-capacity-quarts-liters-basket-area"
     },
     {
-      "title": "Best Streaming Device for Plex",
-      "href": "/guide/best-streaming-device-for-plex"
+      "title": "Air Fryer Wattage Explained: Heating Speed, Temperature Recovery, Circuit Load, and Efficiency",
+      "href": "/guide/air-fryer-wattage-heating-speed-circuit-load"
     },
     {
-      "title": "Best Docking Station for Ethernet and Power in One Cable",
-      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+      "title": "Air Purifier CADR Explained: Room Size, ACH, Smoke CADR and How to Size a Purifier",
+      "href": "/guide/air-purifier-cadr-room-size-ach"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41vyA6W1KWL._SL500_.jpg"

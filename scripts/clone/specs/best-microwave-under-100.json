@@ -400,7 +400,7 @@
     },
     {
       "criterion": "Cavity size above one cubic foot",
-      "explanation": "The three 1.1 cubic foot ovens here are a size step over the 0.7 units, and a cubic foot or more is where a dinner plate becomes plausible. None of the six states a turntable diameter, though, so the figure still means little without a measurement. Compare it with your plate before ordering. A Chefman 0.9 is the compromise when a shelf is the limit, at the cost of a smaller cavity. The 0.9 cubic foot Chefman and the 1.1 cubic foot siblings share a panel, so the capacity difference is the whole story between them. A shelf with 20 inches to spare can take either, and a shelf with 17 cannot take the larger. None of the brands states the external width on these pages."
+      "explanation": "The three 1.1 cubic foot ovens here are a size step over the 0.7 units, and a cubic foot or more is where a dinner plate becomes plausible. Not one of these ovens states a turntable diameter, though, so the figure still means little without a measurement. Compare it with your plate before ordering. A Chefman 0.9 is the compromise when a shelf is the limit, at the cost of a smaller cavity. The 0.9 cubic foot Chefman and the 1.1 cubic foot siblings share a panel, so the capacity difference is the whole story between them. A shelf with 20 inches to spare can take either, and a shelf with 17 cannot take the larger. None of the brands states the external width on these pages."
     },
     {
       "criterion": "Sensor claims at this price",
@@ -438,7 +438,7 @@
     },
     {
       "title": "How the Performance Score works",
-      "description": "The Performance Score is editorial. It combines stated wattage, cavity size, panel features and what the team made of each oven's layout. It is not a lab reading, and the unstated wattage on the Frigidaire digital oven cost it points. The Frigidaire digital oven lost the most ground on stated detail."
+      "description": "The Performance Score is editorial. It combines stated wattage, cavity size, panel features and what the team made of each oven's layout. No lab reading sits behind the score, and the unstated wattage on the Frigidaire digital oven cost it points. The Frigidaire digital oven lost the most ground on stated detail."
     }
   ],
   "howToChoose": [
@@ -508,7 +508,7 @@
           ]
         ]
       },
-      "note": "None of the six states a turntable diameter, so measure your plate first."
+      "note": "Measure your plate first, since no turntable diameter is stated by any of them."
     },
     {
       "subheading": "Handle versus push button",
@@ -528,7 +528,7 @@
         },
         {
           "label": "When it does not",
-          "text": "A buyer with a strong grip will find the Frigidaire 1.1 handle fine, and the 1.1 Chefman works just as well once the lock habit is learnt."
+          "text": "A strong grip will find the Frigidaire 1.1 handle fine, and the 1.1 Chefman works just as well once the lock habit is learnt."
         }
       ]
     },
@@ -685,28 +685,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Toaster Oven Under 100",
-      "href": "/guide/best-toaster-oven-under-100"
+      "title": "Best Laptop Stands for Neck Pain Under $30",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-30"
     },
     {
-      "title": "Best Toaster Oven Under 75",
-      "href": "/guide/best-toaster-oven-under-75"
+      "title": "Best Laptop Stands for Standing Desks",
+      "href": "/guide/best-laptop-stand-for-standing-desks"
     },
     {
-      "title": "Best Toaster Oven Under 50",
-      "href": "/guide/best-toaster-oven-under-50"
+      "title": "Best Laptop Stands Under $100",
+      "href": "/guide/best-laptop-stand-under-100"
     },
     {
-      "title": "Best Countertop Toaster Oven",
-      "href": "/guide/best-countertop-toaster-oven"
+      "title": "Best Laptop Stands Under $20",
+      "href": "/guide/best-laptop-stand-under-20"
     },
     {
-      "title": "Best Toaster Oven for Dorm Rooms",
-      "href": "/guide/best-toaster-oven-for-dorm-rooms"
+      "title": "Best Laptop Stands Under $30",
+      "href": "/guide/best-laptop-stand-under-30"
     },
     {
-      "title": "Best Toaster Oven for Small Kitchens",
-      "href": "/guide/best-toaster-oven-for-small-kitchens"
+      "title": "Best Laptop Stands Under $50",
+      "href": "/guide/best-laptop-stand-under-50"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31PkzqrQSkL._SL500_.jpg"

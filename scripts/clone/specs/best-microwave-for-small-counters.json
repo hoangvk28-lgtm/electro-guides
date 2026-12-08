@@ -392,7 +392,7 @@
     },
     {
       "criterion": "Door swing and where it opens",
-      "explanation": "A side hinged door sweeps an arc, a pull-down door drops flat and a push-button release works with one hand. The Panasonic pull-down door is the one built for a unit against a wall, while the BLACK+DECKER push-button release suits a hand carrying a mug. The Chefman handle lock needs you to pull up on the top edge, which wants headroom under a cabinet. None of the six publishes a swing clearance in inches, so check how much space the open door takes before you commit. The Chefman handle approach is the one to avoid under a low cabinet, since the lift at the handle's upper lip needs headroom."
+      "explanation": "A side hinged door sweeps an arc, a pull-down door drops flat and a push-button release works with one hand. The Panasonic pull-down door is the one built for a unit against a wall, while the BLACK+DECKER push-button release suits a hand carrying a mug. The Chefman handle lock needs you to pull up on the top edge, which wants headroom under a cabinet. No swing clearance is published in inches for any of these, so check how much space the open door takes before you commit. The Chefman handle approach is the one to avoid under a low cabinet, since the lift at the handle's upper lip needs headroom."
     },
     {
       "criterion": "Wattage and what it does to time",
@@ -600,7 +600,7 @@
     },
     {
       "spec": "Humidity sensor",
-      "meaning": "The Toshiba 1.2 reads steam from the food and decides the cook time itself. It is a different feature from a button labelled for popcorn.",
+      "meaning": "The Toshiba 1.2 reads steam from the food and decides the cook time itself. A button labelled for popcorn is a different feature.",
       "watchFor": "A preset called sensor that is really a fixed timer."
     },
     {
@@ -644,7 +644,7 @@
   "faq": [
     {
       "q": "Does cubic feet tell me if a plate fits?",
-      "a": "No. Capacity is the volume of the cavity, and a plate needs a turntable at least as wide as the plate. The BLACK+DECKER 0.7 has a 10 inch turntable, which cannot spin a standard dinner plate freely, while the Toshiba 1.2 has a 12.4 inch one. Hold your plate against a ruler before you trust a cubic foot figure. It is also the reason we placed the Panasonic first on door clearance."
+      "a": "No. Capacity is the volume of the cavity, and a plate needs a turntable at least as wide as the plate. The BLACK+DECKER 0.7 has a 10 inch turntable, which cannot spin a standard dinner plate freely, while the Toshiba 1.2 has a 12.4 inch one. Hold your plate against a ruler before you trust a cubic foot figure. That is why the Panasonic sits first on door clearance."
     },
     {
       "q": "Is a flatbed worth it on a small counter?",
@@ -668,33 +668,33 @@
     },
     {
       "q": "How long does a small microwave last?",
-      "a": "No brand here states a lifespan, and the warranty is only a year for the BLACK+DECKER and the Chefman. A 700 watt compact unit usually fails at the door latch or the turntable coupler first. Keep the receipt and treat a year of coverage as the figure you can count on. If it fails in year two, the cost of a replacement compact unit is often lower than a repair."
+      "a": "Lifespan is stated by no brand, and the warranty is only a year for the BLACK+DECKER and the Chefman. A 700 watt compact unit usually fails at the door latch or the turntable coupler first. Keep the receipt and treat a year of coverage as the figure you can count on. If it fails in year two, the cost of a replacement compact unit is often lower than a repair."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Best Toaster Oven for Small Kitchens",
-      "href": "/guide/best-toaster-oven-for-small-kitchens"
+      "title": "Best Laptop Stands for Neck Pain Under $20",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-20"
     },
     {
-      "title": "Best Toaster Oven for Dorm Rooms",
-      "href": "/guide/best-toaster-oven-for-dorm-rooms"
+      "title": "Best Laptop Stands for Neck Pain Under $30",
+      "href": "/guide/best-laptop-stand-for-neck-pain-under-30"
     },
     {
-      "title": "Best Countertop Toaster Oven",
-      "href": "/guide/best-countertop-toaster-oven"
+      "title": "Best Laptop Stands for Standing Desks",
+      "href": "/guide/best-laptop-stand-for-standing-desks"
     },
     {
-      "title": "Best Toaster Oven With Convection",
-      "href": "/guide/best-toaster-oven-with-convection"
+      "title": "Best Laptop Stands Under $100",
+      "href": "/guide/best-laptop-stand-under-100"
     },
     {
-      "title": "Best Toaster Oven Under 100",
-      "href": "/guide/best-toaster-oven-under-100"
+      "title": "Best Laptop Stands Under $20",
+      "href": "/guide/best-laptop-stand-under-20"
     },
     {
-      "title": "Best Toaster Oven for Small Kitchens Under 75",
-      "href": "/guide/best-toaster-oven-for-small-kitchens-under-75"
+      "title": "Best Laptop Stands Under $30",
+      "href": "/guide/best-laptop-stand-under-30"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31oezRiYf4L._SL500_.jpg"

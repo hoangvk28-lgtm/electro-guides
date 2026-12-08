@@ -50,7 +50,7 @@
           "value": "Dual 4K 60Hz via HDMI 2.0"
         }
       ],
-      "description": "A boot drive in the M.2 slot and a data drive in a 2.5-inch bay is the layout that makes this the only pick here that suits a mirrored volume or a drive plus a cheap spinning backup. KAMRUI states M.2 expansion to 2TB and a 2.5-inch SATA SSD or HDD to 2TB, which is 4TB across two paths. The N5095 has four cores and four threads at up to 2.9GHz and draws very little for a box left on all year.\n\nWhat the cap takes is memory growth and network speed. Sixteen gigabytes of LPDDR4X is built onto the board and no slot is described, so the 16GB is final, and the single gigabit port is the only wired link. Against the GMKtec G10 below, it trades the 2.5G port and the memory slots for a second drive bay and a simpler chip. KAMRUI states no warranty term.\n\nIt is not a router and it is not a virtual machine host, and a user who plans either should look at the G10. As a quiet file store with a mirrored pair of disks and a Home Assistant box on the side, it is the most sensible layout I could find at the price. Put the cheap disk in the bay and keep the SSD for the system.",
+      "description": "A boot drive in the M.2 slot and a data drive in a 2.5-inch bay is the layout that makes this the only pick here that suits a mirrored volume or a drive plus a cheap spinning backup. KAMRUI states M.2 expansion to 2TB and a 2.5-inch SATA SSD or HDD to 2TB, which is 4TB across two paths. The N5095 has four cores and four threads at up to 2.9GHz and draws very little for a box left on all year.\n\nMemory growth and network speed are what this cap costs it. Sixteen gigabytes of LPDDR4X is built onto the board and no slot is described, so the 16GB is final, and the single gigabit port is the only wired link. Against the GMKtec G10 below, it trades the 2.5G port and the memory slots for a second drive bay and a simpler chip. KAMRUI states no warranty term.\n\nA router role or a virtual machine host is beyond it, and a user who plans either should look at the G10. As a quiet file store with a mirrored pair of disks and a Home Assistant box on the side, it is the most sensible layout I could find at the price. Put the cheap disk in the bay and keep the SSD for the system.",
       "bestFor": "A file server or backup target that needs two drives, one fast and one bulk.",
       "pros": [
         "An M.2 slot plus a 2.5-inch bay give two drive paths for a mirror",
@@ -671,28 +671,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best UPS Battery Backup for a NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best NVMe SSD Under 100",
-      "href": "/guide/best-nvme-ssd-under-100"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     },
     {
-      "title": "Best UPS Battery Backup Under 200",
-      "href": "/guide/best-ups-battery-backup-under-200"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
-      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+      "title": "Best Fanless Mini PCs",
+      "href": "/guide/best-fanless-mini-pc"
     },
     {
-      "title": "Best UPS Battery Backup for Home Office",
-      "href": "/guide/best-ups-battery-backup-for-home-office"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     },
     {
-      "title": "Best NVMe SSD Under 150",
-      "href": "/guide/best-nvme-ssd-under-150"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg"

@@ -242,7 +242,7 @@
           "value": "Wi-Fi in a replaceable card slot"
         }
       ],
-      "description": "What this machine promises most clearly is recovery. wo-we states Wake-on-LAN and automatic power-on after a power loss, which are the two features a home gateway needs when the electricity blinks while nobody is home. It is described as a dual NIC machine for a home gateway, NAS, soft router or lightweight server, and the Wi-Fi card sits in a slot, so you can swap in a better one yourself.\n\nThe unknown is the speed of the two ports: wo-we never says whether they are gigabit or 2.5GbE, so assume gigabit until the spec on the box proves otherwise. Memory is 8GB across two SODIMM slots, upgradable to 32GB, and the 256GB NVMe drive is joined by a second M.2 slot for up to 8TB in total. Against the GMKtec G11 Plus it offers the same class of chip, a similar upgrade path and the better restart features, and it loses the stated 2.5GbE ports and the written warranty.\n\nThe warranty is described as full, with no term given, and that vagueness is a reason to ask the seller before buying one for a router. It is the wrong machine for anyone who knows they need 2.5GbE, since nothing in it says it has any. For a small house with a gigabit line and a power supply that drops out now and then, the restart behaviour is the point.",
+      "description": "What this machine promises most clearly is recovery. wo-we states Wake-on-LAN and automatic power-on after a power loss, which are the two features a home gateway needs when the electricity blinks while nobody is home. It is described as a dual NIC machine for a home gateway, NAS, soft router or lightweight server, and the Wi-Fi card sits in a slot, so you can swap in a better one yourself.\n\nThe unknown is the speed of the two ports: wo-we never says whether they are gigabit or 2.5GbE, so assume gigabit until the spec on the box proves otherwise. Memory is 8GB across two SODIMM slots, upgradable to 32GB, and the 256GB NVMe drive is joined by a second M.2 slot for up to 8TB in total. Against the GMKtec G11 Plus it offers the same class of chip, a similar upgrade path and the better restart features, and it loses the stated 2.5GbE ports and the written warranty.\n\nThe warranty is described as full, with no term given, and that vagueness is a reason to ask the seller before buying one for a router. Anyone who knows they need 2.5GbE should pass on it, since nothing in it says it has any. For a small house with a gigabit line and a power supply that drops out now and then, the restart behaviour is the point.",
       "bestFor": "A gigabit home gateway or small server that has to come back by itself after every power cut.",
       "pros": [
         "Wake-on-LAN and auto power-on after power loss are both stated",
@@ -302,7 +302,7 @@
           "value": "Dual heat pipes with a low-noise fan"
         }
       ],
-      "description": "A six-core Ryzen 6600H with LPDDR5 memory and two gigabit ports is a strong chip on a plain network, and the price of that speed is a fixed memory configuration. LPDDR5 is normally soldered, and Glorlin describes no upgrade slot, so the 16GB is what you get. Dual heat pipes and a low-noise fan keep the H-series chip in a manageable range, though no decibel figure is given.\n\nThe network side is the sort of thing you read twice: dual gigabit LAN, not 2.5GbE, so the second port matches the first at 1000Mbps. That is fine for a gigabit line, and the faster chip is useful when the machine does more than route, such as running containers or a media server beside the firewall. Compared with the wo-we P7, the Glorlin has a stronger chip and faster LPDDR5 memory but cannot be upgraded and states no warranty at all.\n\nThe missing warranty is the thing to push on, since a machine that runs all day should state its cover. Expanding memory later points to the wo-we P7 or the MINISFORUM NAB9, and a 2.5G link points to the GMKtec G11 Plus. It is a good pick if the processor is the priority and the network is a gigabit one.",
+      "description": "A six-core Ryzen 6600H with LPDDR5 memory and two gigabit ports is a strong chip on a plain network, and the price of that speed is a fixed memory configuration. LPDDR5 is normally soldered, and Glorlin describes no upgrade slot, so the 16GB is what you get. Dual heat pipes and a low-noise fan keep the H-series chip in a manageable range, though no decibel figure is given.\n\nThe network side is the sort of thing you read twice: dual gigabit LAN, not 2.5GbE, so the second port matches the first at 1000Mbps. That is fine for a gigabit line, and the faster chip is useful when the machine does more than route, such as running containers or a media server beside the firewall. Compared with the wo-we P7, the Glorlin has a stronger chip and faster LPDDR5 memory but cannot be upgraded and states no warranty at all.\n\nThe missing warranty is the thing to push on, since a machine that runs all day should state its cover. Expanding memory later points to the wo-we P7 or the MINISFORUM NAB9, and a 2.5G link points to the GMKtec G11 Plus. Take it when the processor is the priority and the network is a gigabit one.",
       "bestFor": "A gigabit network where the machine also runs services and needs a strong chip.",
       "pros": [
         "A six-core, twelve-thread Ryzen 6600H is strong for a gigabit machine",
@@ -518,7 +518,7 @@
         },
         {
           "label": "Mixed",
-          "text": "None of the six pairs a 2.5G port with a gigabit one, but a machine that does is a different buy from the GMKtec G11 Plus, so check any other dual LAN claim for exactly that."
+          "text": "No machine of the six pairs a 2.5G port with a gigabit one, but a machine that does is a different buy from the GMKtec G11 Plus, so check any other dual LAN claim for exactly that."
         }
       ]
     },
@@ -675,28 +675,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Docking Station for Ethernet and Power in One Cable",
-      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+      "title": "Air Purifier CADR Explained: Room Size, ACH, Smoke CADR and How to Size a Purifier",
+      "href": "/guide/air-purifier-cadr-room-size-ach"
     },
     {
-      "title": "Best UPS Battery Backup for a Wi-Fi Router and Modem",
-      "href": "/guide/best-ups-battery-backup-for-wifi-router-and-modem"
+      "title": "Air Purifier Ionizers and Ozone Explained: Electrostatic Cleaning, Bipolar Ionization, Ozone Risk, and When to Disable It",
+      "href": "/guide/air-purifier-ionizers-and-ozone-explained"
     },
     {
-      "title": "Best UPS Battery Backup for a NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "Air Purifier Noise vs CADR: Sleep Mode, Fan Speed, Bedroom Sizing, and Clean Air at the Noise Level You Can Tolerate",
+      "href": "/guide/air-purifier-noise-vs-cadr"
     },
     {
-      "title": "Best NVMe SSD Under 100",
-      "href": "/guide/best-nvme-ssd-under-100"
+      "title": "Air Purifier Placement Guide: Airflow, Walls, Corners, Bedrooms, Noise, and Open-Plan Rooms",
+      "href": "/guide/air-purifier-placement-noise-airflow"
     },
     {
-      "title": "Best Streaming Device for Plex",
-      "href": "/guide/best-streaming-device-for-plex"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     },
     {
-      "title": "Best Docking Station Under 250",
-      "href": "/guide/best-docking-station-under-250"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41LOpOfCLGL._SL500_.jpg"

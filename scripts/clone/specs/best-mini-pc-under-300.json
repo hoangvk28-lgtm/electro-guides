@@ -302,7 +302,7 @@
           "value": "Four USB 3.2 and a 3.5mm audio jack"
         }
       ],
-      "description": "Sixteen gigabytes of LPDDR4X and a 2.5-inch bay under the cap is an unusual pairing, and it makes this the right pick for someone who wants bulk storage and a lot of memory without paying for either at full size. KAMRUI states M.2 expansion to 2TB and a separate 2.5-inch SATA SSD or HDD to 2TB, so the machine can hold 4TB across two drives. The N5095 has four cores and four threads at up to 2.9GHz.\n\nLPDDR4X is built onto the board, and nothing in the description mentions a slot, so the 16GB is both the generous part and the final word. The chip is a two-generation-old Celeron, which shows in browser-heavy work, and the network is a single gigabit port. Against the Bmax B6 Turbo it has half the threads, no stated warranty and no memory upgrade, but it is the only pick that takes a bulk spinning drive.\n\nThe extra bay costs height, and KAMRUI publishes no body size. It is the wrong box for a person who wants fast single-thread performance, and it does not suit anyone who needs a wired link faster than gigabit. For a file store, a media library or a photo archive on a budget, it is a practical, no-nonsense pick.",
+      "description": "Sixteen gigabytes of LPDDR4X and a 2.5-inch bay under the cap is an unusual pairing, and it makes this the right pick for someone who wants bulk storage and a lot of memory without paying for either at full size. KAMRUI states M.2 expansion to 2TB and a separate 2.5-inch SATA SSD or HDD to 2TB, so the machine can hold 4TB across two drives. The N5095 has four cores and four threads at up to 2.9GHz.\n\nLPDDR4X is built onto the board, and nothing in the description mentions a slot, so the 16GB is both the generous part and the final word. The chip is a two-generation-old Celeron, which shows in browser-heavy work, and the network is a single gigabit port. Against the Bmax B6 Turbo it has half the threads, no stated warranty and no memory upgrade, but it is the only pick that takes a bulk spinning drive.\n\nThe extra bay costs height, and KAMRUI publishes no body size. Fast single-thread performance is not on offer here, and it does not suit anyone who needs a wired link faster than gigabit. For a file store, a media library or a photo archive on a budget, it is a practical, no-nonsense pick.",
       "bestFor": "A photo archive, media library or file store that needs bulk disks and generous memory.",
       "pros": [
         "A 2.5-inch bay plus an M.2 slot allow 4TB of mixed storage",
@@ -402,7 +402,7 @@
     },
     {
       "criterion": "Network ports at this price",
-      "explanation": "Most machines in the band stop at one gigabit port, and two ports are a feature. The origimagic C4 SE and DreamQuest state dual gigabit, while the Bmax B6 Turbo, KAMRUI AK1PLUS and GEEKOM Air12 carry one. None of the six states 2.5GbE, so a household with a faster switch has to look in a higher cap. Dual gigabit suits a small router and not a fast storage link. A single gigabit port is a fair limit for a desk, and the origimagic and DreamQuest pair are the only picks that can split a network."
+      "explanation": "Most machines in the band stop at one gigabit port, and two ports are a feature. The origimagic C4 SE and DreamQuest state dual gigabit, while the Bmax B6 Turbo, KAMRUI AK1PLUS and GEEKOM Air12 carry one. No pick of the six states 2.5GbE, so a household with a faster switch has to look in a higher cap. Dual gigabit suits a small router and not a fast storage link. A single gigabit port is a fair limit for a desk, and the origimagic and DreamQuest pair are the only picks that can split a network."
     },
     {
       "criterion": "Warranty term and who honours it",
@@ -574,7 +574,7 @@
         },
         {
           "label": "Network",
-          "text": "None of the six offers 2.5GbE, so a faster wired network means moving up a cap, and the Bmax B6 Turbo's single gigabit port is the typical ceiling here."
+          "text": "No pick of the six offers 2.5GbE, so a faster wired network means moving up a cap, and the Bmax B6 Turbo's single gigabit port is the typical ceiling here."
         },
         {
           "label": "Memory growth",
@@ -679,28 +679,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD Under 75",
-      "href": "/guide/best-nvme-ssd-under-75"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     },
     {
-      "title": "Best Docking Station Under 100",
-      "href": "/guide/best-docking-station-under-100"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     },
     {
-      "title": "Best KVM Switch Under 100",
-      "href": "/guide/best-kvm-switch-under-100"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best UPS Battery Backup Under 100",
-      "href": "/guide/best-ups-battery-backup-under-100"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best NVMe SSD for a Laptop Upgrade Under 75",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     },
     {
-      "title": "Best UPS Battery Backup for Home Office Under 100",
-      "href": "/guide/best-ups-battery-backup-for-home-office-under-100"
+      "title": "Balanced vs Unbalanced Headphone Outputs: 3.5mm, 4.4mm, XLR, Power, Crosstalk, and When Balanced Helps",
+      "href": "/guide/balanced-vs-unbalanced-headphone-outputs"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41F0nhxqMcL._SL500_.jpg"

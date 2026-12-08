@@ -246,7 +246,7 @@
           "value": "1-year limited warranty"
         }
       ],
-      "description": "Two cores and two threads is the honest limit of this machine, and Bmax is clear that the chip is a Jasper Lake N4500 at up to 2.8GHz. It is a small box, though Bmax publishes no body size, it has dual M.2 slots for up to 4TB and it drives two 4K 60Hz displays, which is a good set of numbers for the cap. Windows 11 Pro is installed, so a business desk gets a Pro tier operating system without paying for an upgrade.\n\nThe memory is 8GB of DDR4 with no stated slot arrangement or ceiling, so the dual-channel question is simply open. AV1 decoding is stated, which matters for modern video, and the Gigabit port covers a normal home. Against the MAGICNUC AS1 Plus it has half the threads and a one-year warranty, while it trims depth and weight.\n\nMulti-tasking is where it ends: a dozen browser tabs and a video call already stretch two cores. A student with a document, a browser and a video lecture will be fine, and a home worker with a heavy spreadsheet will not. It is a good fit for a signage player, a thin client or a kitchen terminal, and a poor fit for anyone who wants speed.",
+      "description": "Two cores and two threads is the honest limit of this machine, and Bmax is clear that the chip is a Jasper Lake N4500 at up to 2.8GHz. It is a small box, though Bmax publishes no body size, it has dual M.2 slots for up to 4TB and it drives two 4K 60Hz displays, which is a good set of numbers for the cap. Windows 11 Pro is installed, so a business desk gets a Pro tier operating system without paying for an upgrade.\n\nThe memory is 8GB of DDR4 with no stated slot arrangement or ceiling, so the dual-channel question is simply open. AV1 decoding is stated, which matters for modern video, and the Gigabit port covers a normal home. Against the MAGICNUC AS1 Plus it has half the threads and a one-year warranty, while it trims depth and weight.\n\nMulti-tasking is where it ends: a dozen browser tabs and a video call already stretch two cores. A student with a document, a browser and a video lecture will be fine, and a home worker with a heavy spreadsheet will not. A signage player, a thin client or a kitchen terminal suits it, and anyone who wants speed does not.",
       "bestFor": "A thin client, kiosk or light desk where slim size and two storage slots matter and speed does not.",
       "pros": [
         "Dual M.2 slots, one SATA and one NVMe, reach 4TB of storage",
@@ -370,7 +370,7 @@
           "value": "Wi-Fi in a replaceable card slot"
         }
       ],
-      "description": "Wake-on-LAN and auto power-on after power loss are written into the description, and for a machine that will sit under a TV or in a cupboard, that matters more than a faster clock. The chip is the same Ryzen 5 3501U as the MAGICNUC, four cores and eight threads, and wo-we adds a second M.2 slot for up to 8TB in total. A Wi-Fi card in a slot means a better one can be fitted later.\n\nThe unknown is the speed of the two Ethernet ports, which wo-we never states, so assume gigabit until proven otherwise. Memory is 8GB with two SODIMM slots up to 32GB, which is a stated upgrade path but not a stated dual-channel layout. The company says the machine is a freshly produced, fully warranted system and not old stock, though no term is given.\n\nA household that needs a documented warranty period should pick the G5S, which states three years. For a living room machine that has to come back by itself after a blackout, with a Vega 8 chip and a cheap path to 32GB, this one is the practical pick. Fit a second stick of memory first, and the whole machine feels different.",
+      "description": "Wake-on-LAN and auto power-on after power loss are written into the description, and for a machine that will sit under a TV or in a cupboard, that matters more than a faster clock. The chip is the same Ryzen 5 3501U as the MAGICNUC, four cores and eight threads, and wo-we adds a second M.2 slot for up to 8TB in total. A Wi-Fi card in a slot means a better one can be fitted later.\n\nThe unknown is the speed of the two Ethernet ports, which wo-we never states, so assume gigabit until proven otherwise. Memory is 8GB with two SODIMM slots up to 32GB, which is a stated upgrade path but not a stated dual-channel layout. The company says the machine is a freshly produced, fully warranted system and not old stock, though no term is given.\n\nAnyone needing a documented warranty period should pick the G5S, which states three years. For a living room machine that has to come back by itself after a blackout, with a Vega 8 chip and a cheap path to 32GB, this one is the practical pick. Fit a second stick of memory first, and the whole machine feels different.",
       "bestFor": "A set-and-forget machine that must return on its own after a power cut.",
       "pros": [
         "Wake-on-LAN and auto power-on after power loss are both stated",
@@ -683,28 +683,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best NVMe SSD Under 50",
-      "href": "/guide/best-nvme-ssd-under-50"
+      "title": "Air Purifier Placement Guide: Airflow, Walls, Corners, Bedrooms, Noise, and Open-Plan Rooms",
+      "href": "/guide/air-purifier-placement-noise-airflow"
     },
     {
-      "title": "Best NVMe SSD for a Laptop Upgrade Under 50",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-50"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     },
     {
-      "title": "Best Docking Station Under 50",
-      "href": "/guide/best-docking-station-under-50"
+      "title": "ANSI Lumens vs ISO Lumens vs LED Lumens: How to Compare Projector Brightness",
+      "href": "/guide/ansi-vs-iso-vs-led-lumens-projector-brightness"
     },
     {
-      "title": "Best KVM Switch Under 50",
-      "href": "/guide/best-kvm-switch-under-50"
+      "title": "Audio Bit Depth, Dither and Noise Shaping Explained",
+      "href": "/guide/audio-bit-depth-dither-noise-shaping"
     },
     {
-      "title": "Best UPS Battery Backup Under 50",
-      "href": "/guide/best-ups-battery-backup-under-50"
+      "title": "Audio Interface Buffer Size and Round Trip Latency Explained",
+      "href": "/guide/audio-interface-buffer-size-round-trip-latency"
     },
     {
-      "title": "Best Streaming Device for Plex",
-      "href": "/guide/best-streaming-device-for-plex"
+      "title": "Bagged vs Bagless Vacuums: Filtration, Suction Consistency, Dust Disposal, Running Cost, and Maintenance",
+      "href": "/guide/bagged-vs-bagless-vacuum"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41KSyA2coTL._SL500_.jpg"

@@ -181,7 +181,7 @@
           "value": "Wake On LAN, PXE Boot, RTC Wake and Auto Power On"
         }
       ],
-      "description": "The Azeyou states a 25W TDP for its N100, a figure that tells you what the chip is allowed to draw, and for a box in a warm pocket that is the number to watch. The VESA mount is described as the way to place it discreetly behind a monitor or HDTV, and the case is 4.52 by 4.01 by 1.54 inches. Two Type-C ports and three USB 3.2 Gen2 ports give it the best port mix of the small N100 boxes here.\n\nStorage is a 512GB SATA3 drive that can be replaced up to 2TB, with room for an extra 2.5-inch or M.2 drive, which is a more flexible arrangement than most. Azeyou lists Wake On LAN, PXE Boot, RTC Wake and Auto Power On as well. Compared with the Beelink S12 Pro it has the same chip, a slower drive and a gigabit port in place of 2.5G, and it states no warranty in its description.\n\nSkip it if the network matters, because the single gigabit port is the ceiling, and skip it if you expect a warranty you can quote. It is a good fit for a student or home desk with several USB-C devices where the machine will live behind the screen for years. A drive that is SATA and not NVMe will feel the difference in boot times, but behind a monitor you hardly ever see them.",
+      "description": "The Azeyou states a 25W TDP for its N100, a figure that tells you what the chip is allowed to draw, and for a box in a warm pocket that is the number to watch. The VESA mount is described as the way to place it discreetly behind a monitor or HDTV, and the case is 4.52 by 4.01 by 1.54 inches. Two Type-C ports and three USB 3.2 Gen2 ports give it the best port mix of the small N100 boxes here.\n\nStorage is a 512GB SATA3 drive that can be replaced up to 2TB, with room for an extra 2.5-inch or M.2 drive, which is a more flexible arrangement than most. Azeyou lists Wake On LAN, PXE Boot, RTC Wake and Auto Power On as well. Compared with the Beelink S12 Pro it has the same chip, a slower drive and a gigabit port in place of 2.5G, and it states no warranty in its description.\n\nSkip it if the network matters, because the single gigabit port is the ceiling, and skip it if you expect a warranty you can quote. A student or home desk with several USB-C devices where the machine will live behind the screen for years. A drive that is SATA and not NVMe will feel the difference in boot times, but behind a monitor you hardly ever see them.",
       "bestFor": "A home desk with USB-C peripherals where a hidden N100 is enough and the mount is the point.",
       "pros": [
         "Two Type-C ports and three USB 3.2 Gen2 ports give a flexible port mix",
@@ -241,7 +241,7 @@
           "value": "3 years: 1 year replacement and 2 years parts"
         }
       ],
-      "description": "This is the pick for someone who wants real processing power hidden behind the screen, and it comes with the one honest caveat about that: a 35W chip behind a monitor runs warmer than a 15W one. GMKtec ships a VESA mount with screws in the box, a stated dual-channel 16GB kit, a 1TB NVMe drive and a 2.5G port, so the hardware is genuinely generous for a chassis this small, though GMKtec publishes no body size. Three 4K screens at 60Hz are possible through two HDMI ports and a USB-C output.\n\nThe warranty is spelled out as three years: one year of replacement and two years of parts. That split is useful for a machine you will have to unscrew from a bracket to send back. Against the Beelink S12 Pro it gives up the small chip and the lower heat, and gains four cores with hyperthreading, a faster graphics engine and a much larger drive. Whether that trade makes sense depends on the display behind it.\n\nA monitor with deep vents and a gap of a few centimetres behind it suits this machine, and a flat, sealed panel does not, because the fan has nothing to draw from. Nobody should buy it for a simple browsing desk when a cooler pick exists. For someone who uses the monitor for photo work, spreadsheets with thousands of rows or a small local database, the extra chip is the reason to accept the heat.",
+      "description": "Real processing power hidden behind the screen is what this machine ranks on, and it comes with the one honest caveat about that: a 35W chip behind a monitor runs warmer than a 15W one. GMKtec ships a VESA mount with screws in the box, a stated dual-channel 16GB kit, a 1TB NVMe drive and a 2.5G port, so the hardware is genuinely generous for a chassis this small, though GMKtec publishes no body size. Three 4K screens at 60Hz are possible through two HDMI ports and a USB-C output.\n\nThe warranty is spelled out as three years: one year of replacement and two years of parts. That split is useful for a machine you will have to unscrew from a bracket to send back. Against the Beelink S12 Pro it gives up the small chip and the lower heat, and gains four cores with hyperthreading, a faster graphics engine and a much larger drive. Whether that trade makes sense depends on the display behind it.\n\nA monitor with deep vents and a gap of a few centimetres behind it suits this machine, and a flat, sealed panel does not, because the fan has nothing to draw from. Nobody should buy it for a simple browsing desk when a cooler pick exists. For someone who uses the monitor for photo work, spreadsheets with thousands of rows or a small local database, the extra chip is the reason to accept the heat.",
       "bestFor": "A hidden workstation with several screens where a real chip matters more than a cool chassis.",
       "pros": [
         "A VESA mount with screws is listed in the package, not implied",
@@ -301,7 +301,7 @@
           "value": "3 years: 1 year replacement and 2 years parts"
         }
       ],
-      "description": "The G3S has the VESA mount in its own title, which is the clearest statement in this group that a bracket is part of the purchase. It is the lowest-power chip here, an N95 with four cores at up to 3.4GHz, and that is the point: it adds the least heat to a panel's back. GMKtec backs it with a three-year limited warranty whose first year covers replacement and whose last two cover parts.\n\nThe weak spots are the memory and the drive. Eight gigabytes of DDR4 and a 256GB M.2 2242 SSD are the minimum for Windows today, and the short 2242 drive size narrows the upgrade market. Beside the Beelink MINI S12, the G3S has the same core count at a lower speed, a gigabit port instead of 2.5G, and Wi-Fi 5 where the Beelink has Wi-Fi 6, so it trails on every network line.\n\nYou should not buy it for a heavy desk or a family shared machine, because 8GB will struggle once the browser opens a dozen tabs. It is a good choice for a reception display, a kitchen terminal or a thin client, where the load is low and the machine is out of sight for years. Plan to add memory early if the slot allows, since GMKtec states no ceiling here.",
+      "description": "The G3S has the VESA mount in its own title, which is the clearest statement in this group that a bracket is part of the purchase. It is the lowest-power chip here, an N95 with four cores at up to 3.4GHz, and that is the point: it adds the least heat to a panel's back. GMKtec backs it with a three-year limited warranty whose first year covers replacement and whose last two cover parts.\n\nThe weak spots are the memory and the drive. Eight gigabytes of DDR4 and a 256GB M.2 2242 SSD are the minimum for Windows today, and the short 2242 drive size narrows the upgrade market. Beside the Beelink MINI S12, the G3S has the same core count at a lower speed, a gigabit port instead of 2.5G, and Wi-Fi 5 where the Beelink has Wi-Fi 6, so it trails on every network line.\n\nYou should not buy it for a heavy desk or a family shared machine, because 8GB will struggle once the browser opens a dozen tabs. A reception display, a kitchen terminal or a thin client, where the load is low and the machine is out of sight for years. Plan to add memory early if the slot allows, since GMKtec states no ceiling here.",
       "bestFor": "A reception, kitchen or classroom screen with a light workload and a machine nobody wants to see.",
       "pros": [
         "The VESA mount is named in the title, so the bracket is part of the buy",
@@ -673,28 +673,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Docking Station for Dual 4K Monitors",
-      "href": "/guide/best-docking-station-for-dual-4k-monitors"
+      "title": "Air Fryer Wattage Explained: Heating Speed, Temperature Recovery, Circuit Load, and Efficiency",
+      "href": "/guide/air-fryer-wattage-heating-speed-circuit-load"
     },
     {
-      "title": "Best KVM Switch for Dual Monitors",
-      "href": "/guide/best-kvm-switch-for-dual-monitors"
+      "title": "Air Purifier CADR Explained: Room Size, ACH, Smoke CADR and How to Size a Purifier",
+      "href": "/guide/air-purifier-cadr-room-size-ach"
     },
     {
-      "title": "Best Docking Station for Ethernet and Power in One Cable",
-      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+      "title": "Air Purifier Ionizers and Ozone Explained: Electrostatic Cleaning, Bipolar Ionization, Ozone Risk, and When to Disable It",
+      "href": "/guide/air-purifier-ionizers-and-ozone-explained"
     },
     {
-      "title": "Best NVMe SSD for a Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+      "title": "Air Purifier Noise vs CADR: Sleep Mode, Fan Speed, Bedroom Sizing, and Clean Air at the Noise Level You Can Tolerate",
+      "href": "/guide/air-purifier-noise-vs-cadr"
     },
     {
-      "title": "Best UPS Battery Backup for Home Office",
-      "href": "/guide/best-ups-battery-backup-for-home-office"
+      "title": "Air Purifier Placement Guide: Airflow, Walls, Corners, Bedrooms, Noise, and Open-Plan Rooms",
+      "href": "/guide/air-purifier-placement-noise-airflow"
     },
     {
-      "title": "Best NVMe SSD Under 75",
-      "href": "/guide/best-nvme-ssd-under-75"
+      "title": "ANC vs Passive Noise Isolation: What Each Blocks, Why Fit Matters, and How Transparency Mode Works",
+      "href": "/guide/anc-vs-passive-noise-isolation-transparency-mode"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/51c9JNio8lL._SL500_.jpg"

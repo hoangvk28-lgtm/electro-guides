@@ -185,7 +185,7 @@
           "value": "12-pack, also sold as a 6-pack"
         }
       ],
-      "description": "The SD19-W is the wire-free group for a house too big for a starter kit. X-Sense states that when one alarm detects smoke every interconnected alarm sounds, that up to 18 Link+ alarms can be paired, and that the group includes the SC07-W, SC01-W and SC06-W, so a later purchase has a named family to match. Photoelectric sensing and an ETL listing to UL 217 are both stated, and nothing about the link needs Wi-Fi or an app.\n\nThe sealed 10-year lithium cell means no battery changes, and an optional remote tests and silences connected alarms, which is the tool this group needs most. Twelve alarms is a pack for a large house or a block with several flats, and the six-pack is the same alarm for a smaller place. There is no app and no phone alert named for this model, so the group warns the building and tells nobody outside it.\n\nCompared with the Heiman group, you give up the gateway, the dual beam and the stated 24-alarm ceiling, and you gain a larger named family and a stated standard that does not depend on a hub. A false alarm anywhere sounds everywhere, so the alarm nearest a kitchen deserves a thought. A household that wants a notification on a phone should look at the Heiman kit or the Kidde 20SAR-W, because nothing here reports out.",
+      "description": "The SD19-W is the wire-free group for a house too big for a starter kit. X-Sense states that when one alarm detects smoke every interconnected alarm sounds, that up to 18 Link+ alarms can be paired, and that the group includes the SC07-W, SC01-W and SC06-W, so a later purchase has a named family to match. Photoelectric sensing and an ETL listing to UL 217 are both stated, and nothing about the link needs Wi-Fi or an app.\n\nThe sealed 10-year lithium cell means no battery changes, and an optional remote tests and silences connected alarms, which is the tool this group needs most. Twelve alarms is a pack for a large house or a block with several flats, and the six-pack is the same alarm for a smaller place. There is no app and no phone alert named for this model, so the group warns the building and tells nobody outside it.\n\nCompared with the Heiman group, you give up the gateway, the dual beam and the stated 24-alarm ceiling, and you gain a larger named family and a stated standard that does not depend on a hub. A false alarm anywhere sounds everywhere, so the alarm nearest a kitchen deserves a thought. For a notification on a phone, look at the Heiman kit or the Kidde 20SAR-W, because nothing here reports out.",
       "bestFor": "A large house or small block that wants a big wire-free group with a named sensor, a standard and no network.",
       "pros": [
         "Photoelectric sensing and ETL listing to UL 217 are both stated",
@@ -194,7 +194,7 @@
         "Sealed 10-year cells and no wiring keep the install simple"
       ],
       "cons": [
-        "No app or phone alert, so nothing reaches you when you are away",
+        "No app or phone alert exists, so nothing reaches you when you are away",
         "Twelve sealed alarms retire together at the end of their ten years",
         "Links only to X-Sense Link+ alarms, so the brand is locked in"
       ],
@@ -250,7 +250,7 @@
           "value": "10-year limited"
         }
       ],
-      "description": "The 20SDR-VRF is how you extend a Kidde group into a basement, loft or renovation that has no cable, and Kidde pitches it for exactly those spaces. It pairs wirelessly with other Kidde battery wire-free alarms, connects up to 12 compatible units and sounds all of them when one detects danger. Two AA batteries are included, the voice announces Fire, and UL 217 10th Edition plus an ETL listing are named, which makes it better documented than a plain battery alarm usually is.\n\nIt has no app, no Wi-Fi and no phone alert, so the group is audible and nothing else, and no sensor type is stated, which I would flag first. Kidde states the cleaning chirp pattern of three short chirps a minute and the low-battery pattern of one chirp a minute, so a household can tell dust from a tired cell by ear. The over 25 percent faster detection claim is Kidde's own testing against an unnamed rival, so discount it.\n\nCompared with the 20SAR-W, this is the battery partner rather than the smart one, and Kidde does not say whether its wired and wire-free families join each other, so ask before mixing them in one house. The replaceable AA cells need a yearly habit that the X-Sense and Heiman sealed alarms avoid. A household with no existing Kidde alarms gets a family with a named limit of 12, which is smaller than the groups on offer elsewhere in this guide.",
+      "description": "The 20SDR-VRF is how you extend a Kidde group into a basement, loft or renovation that has no cable, and Kidde pitches it for exactly those spaces. It pairs wirelessly with other Kidde battery wire-free alarms, connects up to 12 compatible units and sounds all of them when one detects danger. Two AA batteries are included, the voice announces Fire, and UL 217 10th Edition plus an ETL listing are named, which makes it better documented than a plain battery alarm usually is.\n\nIt has no app, no Wi-Fi and no phone alert, so the group is audible and nothing else, and no sensor type is stated, which I would flag first. Kidde states the cleaning chirp pattern of three short chirps a minute and the low-battery pattern of one chirp a minute, so a household can tell dust from a tired cell by ear. Discount the over 25 percent faster detection claim, which is Kidde's own testing against an unnamed rival.\n\nCompared with the 20SAR-W, this is the battery partner rather than the smart one, and Kidde does not say whether its wired and wire-free families join each other, so ask before mixing them in one house. The replaceable AA cells need a yearly habit that the X-Sense and Heiman sealed alarms avoid. A household with no existing Kidde alarms gets a family with a named limit of 12, which is smaller than the groups on offer elsewhere in this guide.",
       "bestFor": "An owner extending a Kidde system into a basement, loft or renovation with no cable.",
       "pros": [
         "Wire-free link suits spaces where no cable can possibly reach",
@@ -708,28 +708,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
-      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+      "title": "Best Microwave for Small Counters",
+      "href": "/guide/best-microwave-for-small-counters"
     },
     {
-      "title": "Best Smart Home Hubs for Matter Devices",
-      "href": "/guide/best-smart-home-hub-for-matter-devices"
+      "title": "Best Microwave for Small Counters Under $100",
+      "href": "/guide/best-microwave-for-small-counters-under-100"
     },
     {
-      "title": "Best Smart Home Hubs Under 150",
-      "href": "/guide/best-smart-home-hub-under-150"
+      "title": "Best Microwave for Small Counters Under $75",
+      "href": "/guide/best-microwave-for-small-counters-under-75"
     },
     {
-      "title": "Best Smart Home Hubs Under 50",
-      "href": "/guide/best-smart-home-hub-under-50"
+      "title": "Best Microwave Under $100",
+      "href": "/guide/best-microwave-under-100"
     },
     {
-      "title": "Best Motion Sensors for Zigbee Networks",
-      "href": "/guide/best-motion-sensor-for-zigbee-networks"
+      "title": "Best Microwave Under $150",
+      "href": "/guide/best-microwave-under-150"
     },
     {
-      "title": "Best Video Doorbells for Homes Without a Chime",
-      "href": "/guide/best-video-doorbell-for-homes-without-a-chime"
+      "title": "Best Microwave Under $250",
+      "href": "/guide/best-microwave-under-250"
     }
   ],
   "guideSlug": "best-smart-smoke-detector-for-interconnected-wiring",

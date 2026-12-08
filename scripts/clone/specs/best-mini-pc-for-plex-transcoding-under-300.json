@@ -234,7 +234,7 @@
           "value": "Four USB 3.2 and two HDMI 2.0"
         }
       ],
-      "description": "A 2.5-inch bay inside a Plex server is a practical thing to own, because a cheap spinning disk makes a multi-terabyte library affordable without any external box. KAMRUI states an M.2 slot and a 2.5-inch SATA SSD or HDD bay, each to 2TB, which makes this the only pick here with an internal path to bulk storage. The N5095 has four cores at up to 2.9GHz and 16GB of LPDDR4X.\n\nWhat the cap takes is video support and cover. KAMRUI does not state AV1 decoding or name a video block, and the N5095 is a Gemini Lake-era design, so conversions are the weak point, and no warranty term is stated. The memory is soldered LPDDR4X with no slot described. Against the GMKtec G3S it has more memory, a bulk bay and an older graphics part.\n\nIt makes sense as a direct-play server for a big H.264 library kept on its own disk, where conversion rarely happens. A household with remote viewers or HDR content should skip it, because four older cores will not carry a conversion. If your plan is a library on the machine and clients that play everything directly, nothing else in the cap makes that plan as tidy.",
+      "description": "A 2.5-inch bay inside a Plex server is a practical thing to own, because a cheap spinning disk makes a multi-terabyte library affordable without any external box. KAMRUI states an M.2 slot and a 2.5-inch SATA SSD or HDD bay, each to 2TB, which makes this the only pick here with an internal path to bulk storage. The N5095 has four cores at up to 2.9GHz and 16GB of LPDDR4X.\n\nVideo support and cover are the price of the cap here. KAMRUI does not state AV1 decoding or name a video block, and the N5095 is a Gemini Lake-era design, so conversions are the weak point, and no warranty term is stated. The memory is soldered LPDDR4X with no slot described. Against the GMKtec G3S it has more memory, a bulk bay and an older graphics part.\n\nIt makes sense as a direct-play server for a big H.264 library kept on its own disk, where conversion rarely happens. A household with remote viewers or HDR content should skip it, because four older cores will not carry a conversion. If your plan is a library on the machine and clients that play everything directly, nothing else in the cap makes that plan as tidy.",
       "bestFor": "A direct-play server with a multi-terabyte library kept on an internal 2.5-inch drive.",
       "pros": [
         "A 2.5-inch bay plus an M.2 slot give an internal path to 4TB",
@@ -667,28 +667,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Best Streaming Device for Plex",
-      "href": "/guide/best-streaming-device-for-plex"
+      "title": "Best Adjustable Laptop Stands",
+      "href": "/guide/best-adjustable-laptop-stand"
     },
     {
-      "title": "Best UPS Battery Backup for a NAS",
-      "href": "/guide/best-ups-battery-backup-for-nas"
+      "title": "Best Fanless Mini PCs",
+      "href": "/guide/best-fanless-mini-pc"
     },
     {
-      "title": "Best NVMe SSD Under 100",
-      "href": "/guide/best-nvme-ssd-under-100"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     },
     {
-      "title": "Best UPS Battery Backup Under 200",
-      "href": "/guide/best-ups-battery-backup-under-200"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
     },
     {
-      "title": "Best NVMe SSD for a Laptop Upgrade",
-      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $30",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-30"
     },
     {
-      "title": "Best Docking Station Under 150",
-      "href": "/guide/best-docking-station-under-150"
+      "title": "Best Laptop Stands for Cooling",
+      "href": "/guide/best-laptop-stand-for-cooling"
     }
   ],
   "heroImage": "https://m.media-amazon.com/images/I/41PaFac92QL._SL500_.jpg"

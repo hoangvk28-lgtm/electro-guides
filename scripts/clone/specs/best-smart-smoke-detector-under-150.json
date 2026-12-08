@@ -1,0 +1,740 @@
+{
+  "mainKeyword": "smart smoke detector under $150",
+  "guideTitle": "Best Smart Smoke Detector Under $150 (2026)",
+  "metaTitle": "Best Smart Smoke Detector Under $150 (2026)",
+  "metaDescription": "Six smart smoke alarms and kits under $150 judged on three things together: whether alarms interconnect, test themselves and carry a sealed ten-year cell.",
+  "introParagraphs": [
+    "A high cap is where a smoke alarm purchase stops being about a single alarm and starts being about a system. Kits with several alarms and a gateway appear, combination units that watch carbon monoxide join them and the maker's own app becomes a real part of the product. The risk is that the extra budget gets spent on the visible part, the app and the voice, while the three things that matter most in a house go unchecked.",
+    "Those three things are interconnection, self-testing and a battery that will outlast the alarm. Interconnection makes one alarm sound the others, which matters most when the fire is on a different floor from the sleeper. Self-testing replaces a monthly chore that people stop doing, and a sealed cell removes a chirp that people stop answering. A unit that has all three needs far less from its owner than one that has none.",
+    "Few alarms deliver all three, and a high cap does not guarantee it. Some interconnect and rely on a replaceable battery, some seal the cell and stand alone, and some talk to a phone and say little about either. The six alarms and kits under the cap below are ranked by how many of the three each one states, and says for every pick what it still leaves to you."
+  ],
+  "expertTake": "Score each alarm on three questions: does it link to other alarms, does it test itself, and is the battery sealed for ten years. One alarm in this lineup states all three, and the rest state one or two. Then check the sensor and the standard, and decide whether you want CO. Phone alerts come last, because they are the part most likely to change. Ignore claims of faster detection, and remember that a combination alarm retires on the earlier sensor.",
+  "products": [
+    {
+      "asin": "B0GS4QTC14",
+      "badge": "Best for all three, with a gateway",
+      "name": "Heiman S1 Smoke Alarm 3-Pack with Wi-Fi Gateway",
+      "specs": [
+        "Interconnects without Wi-Fi",
+        "Fault alerts and life-end warning",
+        "Sealed 10-year CR123A cell",
+        "Dual-beam photoelectric",
+        "UL 217 10th Edition"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Dual-beam photoelectric"
+        },
+        {
+          "label": "Standard",
+          "value": "UL 217 10th Edition, plus CSFM and FCC"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Wireless, works without Wi-Fi, up to 24 alarms"
+        },
+        {
+          "label": "Self-checks",
+          "value": "Low-battery chirp, fault alerts and life-end warnings"
+        },
+        {
+          "label": "Power",
+          "value": "10-year CR123A lithium battery"
+        },
+        {
+          "label": "Alerts",
+          "value": "Heiman Home app and email via a 2.4 GHz gateway"
+        },
+        {
+          "label": "Alarm",
+          "value": "85 dB siren with Test/Silence button"
+        }
+      ],
+      "description": "On the three questions that frame this cap, the Heiman S1 kit is the only pick that answers yes to each. The alarms interconnect wirelessly with no Wi-Fi, so when one detects smoke the others sound, and Heiman states that up to 24 can be grouped. Built-in low-battery chirps, fault alerts and life-end warnings do the job of a self-test without a monthly chore, and the 10-year CR123A lithium cell is sealed in for the alarm's life.\n\nUnderneath sits better paperwork than most kits manage, a dual-beam photoelectric sensor paired with UL 217 10th Edition, with CSFM and FCC listed alongside. On top of that, the gateway in the box sends phone and email notices over 2.4 GHz and can feed Home Assistant, IFTTT, Google Home or SmartThings, each of which needs its own setup. Each alarm is a small disc held up by magnetic pads or hardware, and the 85 dB siren has a Test/Silence button.\n\nWhat the cap does not buy is carbon monoxide, since this is smoke only, and a stated loudness distance, since 85 dB is given alone. The warranty is 10 years and covers hardware, and the app has no published support window. A 5 GHz-only router keeps the link and loses the alerts, and a household with a gas appliance needs a separate CO alarm that will not join this group. The sealed cells retire the kit on one date.",
+      "bestFor": "A multi-room home that wants alarms to sound together, report their own faults and need no battery changes.",
+      "pros": [
+        "Links up to 24 alarms with no Wi-Fi and reports faults itself",
+        "Sealed 10-year cells remove every battery change for a decade",
+        "Dual-beam photoelectric sensor with UL 217 10th Edition stated",
+        "Included gateway adds phone and email alerts without a separate hub"
+      ],
+      "cons": [
+        "Smoke only, so a gas appliance needs a CO alarm outside this group",
+        "Gateway joins 2.4 GHz only, so alerts fail on a 5 GHz-only router",
+        "The 85 dB figure is given with no stated test distance at all"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0GS4QTC14?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/417dRYHJBOL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GQY29Z1J",
+      "badge": "Best sealed combination pack",
+      "name": "Heiman Smoke and CO Combo Alarm, 10-Year Sealed, 3-Pack",
+      "specs": [
+        "Smoke and CO combination",
+        "UL 217 10th and UL 2034 5th",
+        "Sealed 10-year lithium cell",
+        "Fault reminders, end-of-life warning",
+        "Alarm Memory"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm, 3-pack"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Dual-beam photoelectric"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217 10th Edition and UL 2034 5th Edition"
+        },
+        {
+          "label": "Power",
+          "value": "Sealed 10-year lithium battery"
+        },
+        {
+          "label": "Self-checks",
+          "value": "Fault reminders, low-battery chirp, end-of-life warning"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Not stated"
+        },
+        {
+          "label": "Warranty",
+          "value": "10-year limited, with 24/7 support"
+        }
+      ],
+      "description": "The combination three-pack answers two of the three questions and adds a hazard the S1 kit lacks. A sealed 10-year lithium cell sits behind automated fault reminders, a low-battery chirp and an end-of-life warning, so the checking happens without anyone pressing anything. No interconnect is stated for these alarms, so each sounds on its own detection, and that is the missing third.\n\nTwo hazards are covered and both standards are stated, UL 217 10th Edition for smoke and UL 2034 5th Edition for CO, with a dual-beam photoelectric sensor on the smoke side. The CO sensor type is not named, which leaves half of the sensing to trust, and the alarm is 85 dB with a flashing LED and Alarm Memory that flashes every 20 seconds after a trip. Heiman backs the pack with a 10-year limited warranty and 24/7 support, a hardware promise only.\n\nThree combination alarms retire on one date, because the sensors and cell age together, and a household that wants alarms to link must step to a different pick. It is the choice for a house with a gas appliance and no wish for an app, where each bedroom needs its own alarm. Compared with the S1 kit, you gain CO and lose the link and the phone alerts.",
+      "bestFor": "A household with a gas appliance that wants both standards named and a sealed cell in every bedroom.",
+      "pros": [
+        "Names UL 217 10th Edition and UL 2034 5th Edition for both hazards",
+        "Sealed 10-year cells and automated fault reminders cut upkeep to nothing",
+        "Dual-beam photoelectric smoke sensing is named outright",
+        "Alarm Memory shows which of three alarms fired while you were out all day"
+      ],
+      "cons": [
+        "No link is stated between the three, so each alarm sounds alone",
+        "Which sensor handles the CO side is never said, leaving half unexplained",
+        "No app or phone alert exists, so a trip while you are out goes unreported"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0GQY29Z1J?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41U8UtNf63L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HF82YM6S",
+      "badge": "Best hardwired smart combination with long batteries",
+      "name": "Siterwell Smart Smoke and CO Alarm, Hardwired, 10-Year",
+      "specs": [
+        "Smoke and CO combination",
+        "UL 217 10th and UL 2034 5th, ETL listed",
+        "Hardwired with 10-year batteries",
+        "Interconnects with Siterwell alarms",
+        "Alerts at no monthly cost"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm, 1-pack"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standards",
+          "value": "UL 217 10th Edition, UL 2034 5th Edition, ETL listed"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with 10-year batteries"
+        },
+        {
+          "label": "Interconnect",
+          "value": "With compatible Siterwell alarms"
+        },
+        {
+          "label": "Alerts",
+          "value": "Siterwell link app over 2.4 GHz Wi-Fi, no monthly cost"
+        },
+        {
+          "label": "Self-test",
+          "value": "Not stated"
+        }
+      ],
+      "description": "The Siterwell smart combination answers the interconnect and the battery questions and says nothing about self-testing. Mains power feeds it with 10-year batteries behind, so a cut changes nothing for a decade, and every compatible Siterwell alarm is said to sound when one of them detects smoke or CO. Adding one smart alarm to a hardwired group is said to give phone alerts for the whole house at no monthly cost.\n\nThe standards are stated, UL 217 10th Edition and UL 2034 5th Edition with an ETL listing, and a voice announces Fire or Warning, Carbon Monoxide. No sensor type is named for either hazard, and a self-test function is not mentioned, so the alarm leaves the monthly press to the owner. The app runs over 2.4 GHz Wi-Fi and Siterwell does not publish a support window or say whether history is kept.\n\nBecause it is a single hardwired unit, it suits an owner replacing one alarm in a group of Siterwell alarms and not a tenant or a house with another brand on the ceiling. The 10-year batteries retire the unit on their own date, and the combination adds a second sensor with its own end of life. Hardwired homes could pair it with the Kidde 20SAR-W, though the two families will not link to each other.",
+      "bestFor": "A hardwired household that wants CO coverage, free alerts and a backup battery that never needs changing.",
+      "pros": [
+        "Names UL 217 10th Edition and UL 2034 5th Edition with an ETL listing",
+        "Ten-year batteries keep a hardwired alarm running with no swap",
+        "Wired link sounds every compatible Siterwell alarm at once",
+        "Phone alerts for both hazards and a weak battery cost nothing monthly"
+      ],
+      "cons": [
+        "No self-test function is stated, so the monthly press is yours",
+        "Neither the smoke nor the CO sensor is described for the combination",
+        "Hardwired and family-locked, so a tenant or mixed house cannot use it"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0HF82YM6S?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41FomaGy6wL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DS2W3794",
+      "badge": "Best battery smart alarm with a link",
+      "name": "First Alert SC5 Battery Smart Smoke and CO Alarm",
+      "specs": [
+        "Smoke and CO combination",
+        "First Alert app alerts",
+        "Interconnects with compatible alarms",
+        "Voice names danger and location",
+        "No standard or sensor stated"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm, model SMCO600NV"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standard",
+          "value": "None named"
+        },
+        {
+          "label": "Power",
+          "value": "Batteries, type not stated"
+        },
+        {
+          "label": "Interconnect",
+          "value": "With compatible alarms"
+        },
+        {
+          "label": "Alerts",
+          "value": "First Alert app and low-battery notices"
+        },
+        {
+          "label": "Voice",
+          "value": "Heads-Up warning names type and location"
+        }
+      ],
+      "description": "The SC5 delivers the link and the phone alert and leaves the other two questions open. First Alert says the alarm interconnects so that when one sounds all compatible alarms do, sends smoke and CO alerts to the First Alert app, notifies you when batteries are low and announces the type and location of danger by voice. Nothing is said about a self-test, the battery type or battery life, so a sealed cell is not on offer.\n\nMissing too is any sensor type or standard for either hazard, since Precision Detection is a brand label that comes with no figure. The alarm is described as compatible with Google's Nest Protect, a point that may matter to a household replacing one. The date printed on the alarm marks manufacture and not expiry, which leaves the owner to work out the replacement date.\n\nWith no subscription terms mentioned at all, the alerts are an unknown, and a buyer should confirm them before relying on the app. It is the pick for a household that cannot wire, wants a voice and a link and will accept an alarm that states little about itself. For named standards, choose the Siterwell or the Heiman combination instead.",
+      "bestFor": "A household that cannot hardwire and wants a linked, voiced combination alarm and will check the box for details.",
+      "pros": [
+        "Links with compatible alarms, so one sounding triggers the rest",
+        "Voice warning names the type of danger and where it is, aloud",
+        "First Alert app delivers smoke and CO alerts to a phone",
+        "Battery power means no wiring, so it suits a flat or a rental"
+      ],
+      "cons": [
+        "Not one sensor or standard is named for this combination",
+        "Battery type and life are not given, so a sealed cell is not stated",
+        "Says nothing on app terms or any self-test function at all"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0DS2W3794?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/21ycPNWEyDL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F7JNJ2CL",
+      "badge": "Best wired smart smoke alarm with an app",
+      "name": "Kidde 20SAR-W Smart Smoke Alarm, Hardwired, AA Backup",
+      "specs": [
+        "Hardwired with 2 AA backup",
+        "UL 217 10th Edition, ETL listed",
+        "Interconnects with Kidde alarms",
+        "Kidde app, no subscription",
+        "Alexa and Google Home"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standard",
+          "value": "UL 217 10th Edition, FCC, ETL listed"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with 2 AA backup batteries"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Hardwired, with compatible Kidde alarms"
+        },
+        {
+          "label": "Alerts",
+          "value": "Kidde app over 2.4 GHz Wi-Fi, smoke and low battery"
+        },
+        {
+          "label": "Self-test",
+          "value": "Cleaning and low-battery chirp patterns stated"
+        },
+        {
+          "label": "Warranty",
+          "value": "10-year limited on the alarm"
+        }
+      ],
+      "description": "The 20SAR-W answers the link question for a hardwired house and leaves the battery question to a pair of AA cells. One smart unit dropped among existing hardwired Kidde alarms is said to send the whole group's alerts to a phone, while any compatible alarm that detects smoke sets off the rest. The alerts need no subscription and run over 2.4 GHz Wi-Fi, with Alexa-enabled devices and Google Home supported.\n\nSelf-testing is partial, because the chirp codes for cleaning and a low battery are fault signals that fire on their own and are not scheduled tests. The paperwork covers UL 217 10th Edition, FCC and an ETL listing plus a 10-year limited warranty, though the sensor goes unnamed. The enhanced sensing is said to help with cooking and steam, though no mechanism is named.\n\nThe replaceable AA backup keeps a yearly chore on a hardwired unit, which the Siterwell avoids with 10-year batteries. It is smoke only, so a gas appliance needs a separate alarm. The over 25 percent faster claim comes from Kidde's own internal comparison, so it does not decide anything. A tenant cannot fit it, and a house with another brand on the ceiling cannot join its group.",
+      "bestFor": "An owner with hardwired Kidde alarms who wants one smart unit to bring phone alerts to the whole group.",
+      "pros": [
+        "One smart unit gives app alerts for a whole hardwired Kidde group",
+        "Names UL 217 10th Edition, FCC and an ETL listing together",
+        "Cleaning and low-battery chirp patterns are stated and distinct",
+        "Free app alerts work with Alexa-enabled devices and Google Home"
+      ],
+      "cons": [
+        "No sensor type is stated, and the AA backups need a yearly change",
+        "Smoke only, so a gas appliance needs a CO alarm that will not join it",
+        "Hardwired, and the link joins only compatible Kidde alarms"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0F7JNJ2CL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41sZ7TX2FwL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G4T8589S",
+      "badge": "Best for scheduled self-tests and offline linking",
+      "name": "YoLink Photoelectric Smoke Alarm, Hub Required",
+      "specs": [
+        "Scheduled self-tests from the app",
+        "Alarm-to-alarm interlink offline",
+        "Photoelectric, UL217 10th Edition",
+        "CAN/ULC S531 named",
+        "Up to 5-year battery"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Photoelectric"
+        },
+        {
+          "label": "Standards",
+          "value": "UL217 10th Edition and CAN/ULC S531"
+        },
+        {
+          "label": "Self-test",
+          "value": "Scheduled weekly or monthly, with completion notices"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Alarm-to-alarm, continues during outages"
+        },
+        {
+          "label": "Power",
+          "value": "Up to 5 years of battery life"
+        },
+        {
+          "label": "Alarm",
+          "value": "85 dB or higher at 10 feet"
+        },
+        {
+          "label": "Alerts",
+          "value": "Hub and internet needed: app, email, SMS"
+        }
+      ],
+      "description": "YoLink is the pick that does the most about self-testing, since the app schedules weekly or monthly tests and reports their completion, with a history of device events. It also interlinks alarm to alarm and keeps doing so through hub, Wi-Fi and internet outages, which answers the link question. Sealing the cell is the part it skips: battery life is stated as up to five years, which makes it two of three and a half.\n\nThe documentation is strong, with photoelectric sensing, UL217 10th Edition, CAN/ULC S531 and a loudness of 85 dB or higher at 10 feet. The hub is the catch: app, email and SMS alerts and remote silence all depend on it, and as a separate purchase it sits outside the cap. Compatible YoLink sirens and lights can be triggered locally, and a rapid temperature change alert gives a separate signal.\n\nThe 2034 foot range is quoted for open air, and a house with walls will see less. For a single system of sensors, sirens and alarms, YoLink is a coherent choice, and one that wants a sealed ten-year cell or CO coverage should look elsewhere. It suits an owner who already runs the hub and wants the alarms to join it.",
+      "bestFor": "A household that runs a YoLink hub and wants scheduled self-tests with alarms that link through an outage.",
+      "pros": [
+        "Schedules weekly or monthly self-tests and reports their completion",
+        "Interlinks alarm to alarm and keeps working through a network outage",
+        "Names photoelectric, UL217 10th Edition and CAN/ULC S531 together",
+        "States 85 dB or higher at 10 feet, a complete loudness figure"
+      ],
+      "cons": [
+        "Battery life is up to five years, not a sealed ten-year cell",
+        "Needs a hub sold separately for alerts, history and remote silence",
+        "Smoke only, so CO needs a separate alarm outside this system"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0G4T8589S?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Qn6vYSTAL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Alarms that sound together",
+      "explanation": "Interconnection is the first of three questions at this cap, and five of the six answer it. The Heiman S1 kit links up to 24 wirelessly with no Wi-Fi, the Siterwell and Kidde 20SAR-W link by wire within their own families, the SC5 links with compatible alarms and YoLink interlinks offline. Only the Heiman combination pack states nothing. In a house with more than one floor, this is worth more than any app feature. A two-storey house with bedrooms upstairs and a kitchen below is the plain case where linking pays for itself, and the Siterwell and Kidde need their own family on every ceiling to deliver it."
+    },
+    {
+      "criterion": "Self-testing that replaces a chore",
+      "explanation": "A self-test is worth having because a monthly press is the chore most people drop. YoLink schedules weekly or monthly tests and reports them, the Heiman S1 kit and combination pack report faults, low batteries and end of life by themselves, and the Kidde 20SAR-W states chirp patterns for cleaning and a low battery. The Siterwell and SC5 state nothing. A unit that reports its own faults needs less from its owner. Self-testing also helps a landlord or a busy household, because a unit that reports its own fault does not depend on anybody's memory."
+    },
+    {
+      "criterion": "A sealed ten-year cell",
+      "explanation": "A sealed cell removes the chirp and the ladder, and sets a retirement date. The Heiman S1 kit and combination pack state sealed 10-year cells and the Siterwell states 10-year batteries, while YoLink states up to five years and the Kidde uses AA backups. The SC5 states nothing. Only the Heiman S1 kit combines the cell with a link and fault alerts, which is why it leads. A sealed cell is also a lifespan claim about the whole alarm, so the date it goes up is the date its retirement starts counting."
+    },
+    {
+      "criterion": "A sensor, a standard and a hazard",
+      "explanation": "Beneath the three questions sit the basics. The Heiman S1 kit and YoLink name a sensor and a standard, the Heiman combination names a smoke sensor and two standards, the Siterwell and Kidde 20SAR-W name standards without sensors and the SC5 names neither. Three of the six are combination alarms, and none of those names a CO sensor. Read what the page states before you trust a feature list. The SC5's silence on all three is the reason it ranks below alarms that cost no more to run."
+    },
+    {
+      "criterion": "What the phone adds",
+      "explanation": "The phone is the part most likely to change. The Siterwell and Kidde offer free app alerts, the Heiman kit uses a gateway, YoLink a hub and the SC5 says nothing on terms. None publishes an app support window. The alarm sounds without any of them, so treat alerts as a convenience and put your attention on the three questions. The Heiman gateway is the only one included in the box, so the Heiman kit has the lowest hidden extra of the app-based picks. A household wanting CO as well should pair the Heiman kit with the combination pack, though the two will not link."
+    },
+    {
+      "criterion": "Install route and family lock-in",
+      "explanation": "Two of six are hardwired, the Siterwell and Kidde 20SAR-W, and each links only within its own family. The Heiman and YoLink kits are battery and radio, and the SC5 is battery. A hardwired alarm is a swap on an existing ceiling and a battery alarm is an addition, so the ceiling decides. The first brand you buy picks every later one. A mixed set of hardwired and battery alarms from different makers will sound separately, which is a poor trade for the saving."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Three questions, one answer each",
+      "description": "We scored every pick on the three questions that frame this cap: does it link, does it test itself, and is the cell sealed for ten years. The Heiman S1 kit answered yes to all three and the SC5 to one. A pick that states nothing on a question was recorded as unstated. The YoLink was counted as two and a half because its battery is stated at up to five years, not ten."
+    },
+    {
+      "title": "Basics beneath the features",
+      "description": "Below the three questions we read each alarm for a named sensor, a standard and the hazards it covers. The Heiman pair and YoLink were strongest, the Siterwell and Kidde stated standards, and the SC5 stated neither. A combination alarm with no named CO sensor kept a gap in this column even where both standards were stated."
+    },
+    {
+      "title": "What a combination adds",
+      "description": "The Heiman combination, Siterwell and SC5 add a CO sensor, which brings a second end of life and a second standard to check. We credited the standards where named and recorded the missing CO sensor types as gaps. The SC5 gained a hazard and lost every named detail, which left it low in the order."
+    },
+    {
+      "title": "How the score is built",
+      "description": "The Performance Score is editorial. It combines the team's reading of link, self-test, battery, sensor and standard disclosure with the figures each maker publishes, and no bench measurement stands behind it."
+    },
+    {
+      "title": "What we evaluated for the phone layer",
+      "description": "We evaluated the phone layer last and separately, noting the account, network and hub each pick needs. A pick that scored well on the three questions kept its rank even when its app terms were unstated. The Heiman gateway's 2.4 GHz limit was the one dependency that changed a rank."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the three questions",
+      "intro": "Link, self-test and a sealed cell are the order to ask in.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A multi-room home, battery alarms",
+            "Link, fault alerts and a sealed cell",
+            "Heiman S1"
+          ],
+          [
+            "A house with a gas appliance",
+            "Smoke and CO with a sealed cell",
+            "Heiman Smoke and CO"
+          ],
+          [
+            "Hardwired ceilings and CO",
+            "A combination with long batteries",
+            "Siterwell Smart Smoke"
+          ],
+          [
+            "Hardwired Kidde ceilings",
+            "One smart unit for the group",
+            "Kidde 20SAR-W"
+          ],
+          [
+            "Scheduled self-tests and offline linking",
+            "A hub system",
+            "YoLink Photoelectric"
+          ]
+        ]
+      },
+      "note": "Only the Heiman S1 kit states a link, fault reporting and a sealed cell together."
+    },
+    {
+      "subheading": "Match the alarm to your worry",
+      "intro": "Each pick suits a different household.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "You never test the alarms",
+            "The chore gets dropped",
+            "YoLink Photoelectric"
+          ],
+          [
+            "Nobody upstairs hears the kitchen",
+            "Alarms are not linked",
+            "Heiman S1"
+          ],
+          [
+            "A chirp at night",
+            "A replaceable cell is running down",
+            "Heiman Smoke and CO"
+          ],
+          [
+            "The power cuts out often",
+            "Mains-only alarms depend on a backup",
+            "Siterwell Smart Smoke"
+          ],
+          [
+            "No warning when you are away",
+            "Nothing reports to a phone",
+            "First Alert SC5"
+          ]
+        ]
+      },
+      "note": "YoLink is the only pick that runs its own scheduled tests and reports them."
+    },
+    {
+      "subheading": "Sealed cell versus a battery you change",
+      "intro": "The cell decides the chores.",
+      "cards": [
+        {
+          "label": "Sealed 10-year",
+          "text": "The Heiman S1 kit and combination pack remove battery changes and retire on one date."
+        },
+        {
+          "label": "10-year batteries, wired",
+          "text": "The Siterwell keeps a hardwired alarm running for a decade with no swap."
+        },
+        {
+          "label": "Up to five years",
+          "text": "YoLink states a shorter cell, so a change comes at about half the interval."
+        },
+        {
+          "label": "AA backups",
+          "text": "The Kidde 20SAR-W needs a yearly change on a hardwired unit."
+        }
+      ]
+    },
+    {
+      "subheading": "What the phone layer needs",
+      "intro": "Every alert has a precondition.",
+      "table": {
+        "headers": [
+          "What you want",
+          "What it needs",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Phone and email alerts, battery",
+            "A gateway on 2.4 GHz",
+            "Heiman S1"
+          ],
+          [
+            "App alerts, hardwired",
+            "The Kidde app and 2.4 GHz Wi-Fi",
+            "Kidde 20SAR-W"
+          ],
+          [
+            "App alerts, hardwired, free",
+            "The Siterwell link app",
+            "Siterwell Smart Smoke"
+          ],
+          [
+            "App, SMS and email",
+            "A separate hub",
+            "YoLink Photoelectric"
+          ],
+          [
+            "App alerts and a voice, battery",
+            "The First Alert app",
+            "First Alert SC5"
+          ]
+        ]
+      },
+      "note": "The Heiman kit is the only one that ships the hardware its alerts need."
+    },
+    {
+      "subheading": "What a high cap still makes you give up",
+      "intro": "Even at this level each pick drops something.",
+      "cards": [
+        {
+          "label": "Link",
+          "text": "The Heiman Smoke and CO pack gives up any stated link for CO and a sealed cell."
+        },
+        {
+          "label": "Self-test",
+          "text": "The Siterwell Smart Smoke gives up a stated self-test for 10-year batteries and a link."
+        },
+        {
+          "label": "Standards",
+          "text": "The First Alert SC5 gives up every named standard for a link and a voice."
+        },
+        {
+          "label": "Cell",
+          "text": "YoLink gives up a sealed ten-year cell for scheduled tests and offline linking."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Up to 24 wireless alarms",
+      "meaning": "The Heiman S1 kit states this group size with no Wi-Fi. It is the largest stated group in this guide.",
+      "watchFor": "A limit that applies only to the maker's own family."
+    },
+    {
+      "spec": "Scheduled self-test",
+      "meaning": "YoLink runs weekly or monthly tests from the app and reports completion. It replaces a chore.",
+      "watchFor": "A self-test that needs the hub to report, as YoLink's does."
+    },
+    {
+      "spec": "Fault reminders and end-of-life warning",
+      "meaning": "The Heiman alarms state these automated checks. They report a fault, a low battery and the end of the alarm's own life.",
+      "watchFor": "A warning with no stated date."
+    },
+    {
+      "spec": "10-year batteries",
+      "meaning": "The Siterwell states these behind a hardwired alarm. The Heiman states a sealed 10-year cell.",
+      "watchFor": "A battery that is called ten-year but replaceable."
+    },
+    {
+      "spec": "UL 217 10th Edition",
+      "meaning": "Named by the Heiman, YoLink, Siterwell and Kidde alarms. Makers cite it for residential smoke alarms.",
+      "watchFor": "The SC5 names no standard."
+    },
+    {
+      "spec": "UL 2034 5th Edition",
+      "meaning": "Named by the Heiman combination and the Siterwell for CO. It does not cover the app.",
+      "watchFor": "A combination alarm with no CO standard."
+    },
+    {
+      "spec": "Hub or gateway required",
+      "meaning": "YoLink needs a hub and the Heiman kit includes a gateway. Both are for alerts, not for sounding.",
+      "watchFor": "Alerts sold without the hardware."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the app shows every alarm",
+      "interval": "Monthly",
+      "why": "The Heiman gateway and YoLink hub report through the network, so a router change can leave an alarm unreported. A quick look takes seconds and catches a silent drop-out."
+    },
+    {
+      "task": "Press the test button",
+      "interval": "Monthly",
+      "why": "Button tests work on the Heiman, Siterwell and Kidde alarms, with scheduled tests an extra on YoLink."
+    },
+    {
+      "task": "Swap the AA backups",
+      "interval": "Yearly",
+      "why": "The Kidde 20SAR-W carries two AA cells that keep it alarming in a power cut."
+    },
+    {
+      "task": "Record the retirement dates",
+      "interval": "On install day",
+      "why": "The Heiman kit and pack and the Siterwell state ten-year cells, and a combination retires with its first sensor."
+    },
+    {
+      "task": "Vacuum the sensor slots",
+      "interval": "Twice a year",
+      "why": "The 20SAR-W's cleaning chirp is the maker admitting dust is a common cause of false trips."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Which alarm here links, tests itself and has a sealed cell?",
+      "a": "Only the Heiman S1 kit states all three. Its alarms link wirelessly with no Wi-Fi, report faults, low batteries and end of life by themselves and carry a sealed 10-year CR123A cell. YoLink does two and a half, with scheduled self-tests and offline linking but a battery stated at up to five years. The Heiman combination pack and the Siterwell each state a sealed cell or long batteries but not all three."
+    },
+    {
+      "q": "Do I need a combination alarm?",
+      "a": "If there is a gas appliance, yes. The Heiman combination pack and the Siterwell name UL 217 10th Edition and UL 2034 5th Edition, and the SC5 names neither. None names a CO sensor. A smoke alarm does not respond to CO, and a combination alarm retires when its first sensor does. A standalone CO alarm will not link to a smoke group."
+    },
+    {
+      "q": "Is hardwired better?",
+      "a": "It depends on the ceiling. The Siterwell and Kidde 20SAR-W link by wire and keep a backup, and each needs someone able to connect them. The Heiman, YoLink and First Alert alarms need only a screw or a pad. A tenant has only the battery route. A mixed house with a hardwired ceiling and a bare loft can use both routes in separate families."
+    },
+    {
+      "q": "What happens to the app if the maker stops supporting it?",
+      "a": "The alarms still sound and link, which is the part to hold onto. You lose notifications, history and remote tools. No maker here publishes an app support window, so assume the cloud layer can change and buy on the alarm. A warranty on hardware is a separate promise from software support."
+    },
+    {
+      "q": "How long will these alarms last?",
+      "a": "Heiman and Siterwell give ten years of cell or battery, Kidde offers a decade of warranty on the alarm itself, and YoLink quotes up to five years of battery. The SC5 states nothing. A warranty covers hardware and not the app, and a combination alarm retires with its first sensor."
+    },
+    {
+      "q": "Is the Heiman kit worth the extra gateway?",
+      "a": "If you want phone and email alerts, yes, because the gateway is included and the alarms link without it. Anyone who wants no network can buy the combination pack or a sealed pack of plain alarms. The gateway joins 2.4 GHz only. Heiman states its alarms link without Wi-Fi, so the gateway is an add-on to a working system."
+    },
+    {
+      "q": "Which pick is the weakest on paperwork?",
+      "a": "The First Alert SC5, which names no sensor, standard or battery type. It links, speaks and sends alerts, which is useful, but a safety device that states nothing about its own sensing is a hard recommendation. The Kidde and Siterwell name standards and no sensor. Buy it only if the link and the voice outweigh the paperwork."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Microwave Under $150",
+      "href": "/guide/best-microwave-under-150"
+    },
+    {
+      "title": "Best Microwave Under $250",
+      "href": "/guide/best-microwave-under-250"
+    },
+    {
+      "title": "Best Microwave Under $75",
+      "href": "/guide/best-microwave-under-75"
+    },
+    {
+      "title": "Best Microwave With Convection",
+      "href": "/guide/best-microwave-with-convection"
+    },
+    {
+      "title": "Best Microwave With Inverter Technology",
+      "href": "/guide/best-microwave-with-inverter-technology"
+    },
+    {
+      "title": "Best Mini PCs for Digital Signage",
+      "href": "/guide/best-mini-pc-for-digital-signage"
+    }
+  ],
+  "guideSlug": "best-smart-smoke-detector-under-150",
+  "categorySlug": "smart-home",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/417dRYHJBOL._SL500_.jpg"
+}
