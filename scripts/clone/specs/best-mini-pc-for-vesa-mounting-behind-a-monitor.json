@@ -149,7 +149,6 @@
       "specs": [
         "Intel N100, 25W TDP, 3.4GHz",
         "16GB DDR4, 512GB SATA3 SSD",
-        "VESA mount, 4.52 x 4.01 x 1.54 in",
         "Two USB-C, three USB 3.2 Gen2"
       ],
       "specList": [
@@ -170,10 +169,6 @@
           "value": "VESA mount for placement behind a monitor or HDTV"
         },
         {
-          "label": "Chassis",
-          "value": "4.52 x 4.01 x 1.54 inches, 1.1 pounds"
-        },
-        {
           "label": "Ports",
           "value": "Three USB 3.2 Gen2, two Type-C, two HDMI 2.0, one 1000M LAN"
         },
@@ -186,7 +181,7 @@
           "value": "Wake On LAN, PXE Boot, RTC Wake and Auto Power On"
         }
       ],
-      "description": "The Azeyou states a 25W TDP for its N100, a figure that tells you what the chip is allowed to draw, and for a box in a warm pocket that is the number to watch. The VESA mount is described as the way to place it discreetly behind a monitor or HDTV, and the case is 4.52 by 4.01 by 1.54 inches and weighs 1.1 pounds. Two Type-C ports and three USB 3.2 Gen2 ports give it the best port mix of the small N100 boxes here.\n\nStorage is a 512GB SATA3 drive that can be replaced up to 2TB, with room for an extra 2.5-inch or M.2 drive, which is a more flexible arrangement than most. Azeyou lists Wake On LAN, PXE Boot, RTC Wake and Auto Power On as well. Compared with the Beelink S12 Pro it has the same chip, a slower drive and a gigabit port in place of 2.5G, and it states no warranty in its description.\n\nSkip it if the network matters, because the single gigabit port is the ceiling, and skip it if you expect a warranty you can quote. It is a good fit for a student or home desk with several USB-C devices where the machine will live behind the screen for years. A drive that is SATA and not NVMe will feel the difference in boot times, but behind a monitor you hardly ever see them.",
+      "description": "The Azeyou states a 25W TDP for its N100, a figure that tells you what the chip is allowed to draw, and for a box in a warm pocket that is the number to watch. The VESA mount is described as the way to place it discreetly behind a monitor or HDTV, and the case is 4.52 by 4.01 by 1.54 inches. Two Type-C ports and three USB 3.2 Gen2 ports give it the best port mix of the small N100 boxes here.\n\nStorage is a 512GB SATA3 drive that can be replaced up to 2TB, with room for an extra 2.5-inch or M.2 drive, which is a more flexible arrangement than most. Azeyou lists Wake On LAN, PXE Boot, RTC Wake and Auto Power On as well. Compared with the Beelink S12 Pro it has the same chip, a slower drive and a gigabit port in place of 2.5G, and it states no warranty in its description.\n\nSkip it if the network matters, because the single gigabit port is the ceiling, and skip it if you expect a warranty you can quote. It is a good fit for a student or home desk with several USB-C devices where the machine will live behind the screen for years. A drive that is SATA and not NVMe will feel the difference in boot times, but behind a monitor you hardly ever see them.",
       "bestFor": "A home desk with USB-C peripherals where a hidden N100 is enough and the mount is the point.",
       "pros": [
         "Two Type-C ports and three USB 3.2 Gen2 ports give a flexible port mix",
@@ -242,15 +237,11 @@
           "value": "1 VESA mount with screws in the box"
         },
         {
-          "label": "Chassis",
-          "value": "4.47 x 4.17 x 1.67 inches"
-        },
-        {
           "label": "Warranty",
           "value": "3 years: 1 year replacement and 2 years parts"
         }
       ],
-      "description": "This is the pick for someone who wants real processing power hidden behind the screen, and it comes with the one honest caveat about that: a 35W chip behind a monitor runs warmer than a 15W one. GMKtec ships a VESA mount with screws in the box, a stated dual-channel 16GB kit, a 1TB NVMe drive and a 2.5G port, so the hardware is genuinely generous for a chassis that is 4.47 by 4.17 by 1.67 inches. Three 4K screens at 60Hz are possible through two HDMI ports and a USB-C output.\n\nThe warranty is spelled out as three years: one year of replacement and two years of parts. That split is useful for a machine you will have to unscrew from a bracket to send back. Against the Beelink S12 Pro it gives up the small chip and the lower heat, and gains four cores with hyperthreading, a faster graphics engine and a much larger drive. Whether that trade makes sense depends on the display behind it.\n\nA monitor with deep vents and a gap of a few centimetres behind it suits this machine, and a flat, sealed panel does not, because the fan has nothing to draw from. Nobody should buy it for a simple browsing desk when a cooler pick exists. For someone who uses the monitor for photo work, spreadsheets with thousands of rows or a small local database, the extra chip is the reason to accept the heat.",
+      "description": "This is the pick for someone who wants real processing power hidden behind the screen, and it comes with the one honest caveat about that: a 35W chip behind a monitor runs warmer than a 15W one. GMKtec ships a VESA mount with screws in the box, a stated dual-channel 16GB kit, a 1TB NVMe drive and a 2.5G port, so the hardware is genuinely generous for a chassis this small, though GMKtec publishes no body size. Three 4K screens at 60Hz are possible through two HDMI ports and a USB-C output.\n\nThe warranty is spelled out as three years: one year of replacement and two years of parts. That split is useful for a machine you will have to unscrew from a bracket to send back. Against the Beelink S12 Pro it gives up the small chip and the lower heat, and gains four cores with hyperthreading, a faster graphics engine and a much larger drive. Whether that trade makes sense depends on the display behind it.\n\nA monitor with deep vents and a gap of a few centimetres behind it suits this machine, and a flat, sealed panel does not, because the fan has nothing to draw from. Nobody should buy it for a simple browsing desk when a cooler pick exists. For someone who uses the monitor for photo work, spreadsheets with thousands of rows or a small local database, the extra chip is the reason to accept the heat.",
       "bestFor": "A hidden workstation with several screens where a real chip matters more than a cool chassis.",
       "pros": [
         "A VESA mount with screws is listed in the package, not implied",
@@ -261,7 +252,7 @@
       "cons": [
         "A 35W chip adds real heat to a pocket of air behind a display",
         "A flat sealed monitor back leaves the fan with little air to draw",
-        "At 1.67 inches deep it is the thickest of the group on the bracket"
+        "No body size is published, so check its depth before you hang it"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0C96FR8YC?tag=electroguides-amz-20",
@@ -332,12 +323,11 @@
     },
     {
       "asin": "B0DPMS565W",
-      "badge": "Best for the thinnest build",
+      "badge": "Best for a mount named in the title",
       "name": "Bmax B3 Pro N4500, 8GB, 256GB M.2, VESA mount, dual 4K",
       "specs": [
         "Intel N4500, 2 cores, 2.8GHz",
         "8GB DDR4, 256GB M.2 2280",
-        "VESA mount, 1.34 x 4.92 x 4.41 in",
         "Dual M.2 slots, 1-year warranty"
       ],
       "specList": [
@@ -358,10 +348,6 @@
           "value": "VESA mount named in the title"
         },
         {
-          "label": "Chassis",
-          "value": "1.34 x 4.92 x 4.41 inches, 0.6 pounds"
-        },
-        {
           "label": "Displays",
           "value": "Two HDMI 2.0 outputs, 4K 60Hz each"
         },
@@ -374,10 +360,10 @@
           "value": "1-year limited warranty"
         }
       ],
-      "description": "At 1.34 inches deep and 0.6 pounds this is the thinnest and lightest build in the guide, and the VESA mount is in the title. A chassis that thin hangs closer to the monitor than the others and clears a wall-hung bracket by the widest margin. The cost is a chip with only two cores and two threads, an N4500 at up to 2.8GHz, which is plain for modern Windows.\n\nBmax makes the best expansion promise of the cheap boxes, with dual M.2 slots, one SATA and one NVMe, for up to 4TB. Memory is 8GB of DDR4 and the drive starts at 256GB. The warranty is the shortest here at one year, and next to the GMKtec G3S, which has four cores and three years, the Bmax trades both for a slimmer case.\n\nTwo cores reach their limit fast, and a heavy tab load will show it, so keep expectations low for anything beyond a single fixed task. As a single-purpose box behind a screen, such as a signage player, a front desk terminal or a wall-mounted dashboard, it fits comfortably. The depth is the only reason to choose it over the G3S, so measure the gap behind the monitor before you decide.",
-      "bestFor": "A very tight gap behind a monitor or wall mount, running a light fixed task.",
+      "description": "Bmax names the VESA mount in the title, which is the clearest statement that a bracket is part of the purchase, and the rest of the machine is deliberately plain. Bmax publishes no body size, so I cannot rank it on thinness, and anyone with a tight gap should ask for the depth before buying. The chip is an N4500 with two cores and two threads at up to 2.8GHz, which is plain for modern Windows.\n\nBmax makes the best expansion promise of the cheap boxes, with dual M.2 slots, one SATA and one NVMe, for up to 4TB. Memory is 8GB of DDR4 and the drive starts at 256GB. The warranty is the shortest here at one year, and next to the GMKtec G3S, which has four cores and three years, the Bmax trades both for a larger storage path.\n\nTwo cores reach their limit fast, and a heavy tab load will show it, so keep expectations low for anything beyond a single fixed task. As a single-purpose box behind a screen, such as a signage player, a front desk terminal or a wall-mounted dashboard, it fits comfortably. The G3S is the better choice for most buyers, and the Bmax is for the one who needs the extra M.2 slots.",
+      "bestFor": "A light fixed task behind a monitor where the title's VESA mount is the whole bracket plan.",
       "pros": [
-        "A 1.34 inch deep, 0.6 pound body is the slimmest and lightest here",
+        "Windows 11 Pro is preinstalled, so a business desk needs no extra licence",
         "Dual M.2 slots, one SATA and one NVMe, reach 4TB of storage",
         "The VESA mount is named in the title so a bracket is part of it",
         "Two HDMI 2.0 outputs drive two 4K displays at 60Hz without adapters"
@@ -402,7 +388,7 @@
     },
     {
       "criterion": "Chassis depth and weight",
-      "explanation": "A mounted machine hangs off four screws, so depth decides how far the monitor sits from the wall or stand, and weight decides whether the bracket flexes. The Bmax B3 Pro is 1.34 inches deep and 0.6 pounds, the Beelink S12 Pro 1.54 inches, and the GMKtec M2 Pro S 1.67 inches. A difference of a third of an inch matters only if the monitor has a recessed back or a curved shell. Measure the gap behind the display first."
+      "explanation": "A mounted machine hangs off four screws, so depth decides how far the monitor sits from the wall or stand, and weight decides whether the bracket flexes. Beelink prints 1.54 inches deep for the S12 Pro and 41mm for the S12, and Azeyou 1.54 inches, but GMKtec and Bmax print no body size for the M2 Pro S or the B3 Pro. A difference of a third of an inch matters only if the monitor has a recessed back or a curved shell. Measure the gap behind the display first, and ask the maker for a depth where none is printed."
     },
     {
       "criterion": "Heat from the chip and the panel",
@@ -428,7 +414,7 @@
     },
     {
       "title": "Depth against the gap behind a panel",
-      "description": "Chassis depth was read against a typical monitor back, with the Bmax B3 Pro at 1.34 inches the slimmest and the GMKtec M2 Pro S at 1.67 inches the deepest. A third of an inch rarely decides a purchase, but it does for a monitor with a curved shell, so the entries state the figures."
+      "description": "Chassis depth was read against a typical monitor back wherever a maker prints it, as Beelink and Azeyou do at 1.54 inches. Where a maker prints no size, as GMKtec and Bmax do for these models, we said so and did not borrow a figure. A third of an inch rarely decides a purchase, but it does for a monitor with a curved shell."
     },
     {
       "title": "Wattage as a heat budget",
@@ -455,9 +441,9 @@
         ],
         "rows": [
           [
-            "A very tight gap or wall mount",
-            "A chassis around an inch and a third deep",
-            "Bmax B3 Pro"
+            "A tight gap with the depth published",
+            "A body size you can check against the gap",
+            "Beelink MINI S12"
           ],
           [
             "A standard stand with room behind",
@@ -466,7 +452,7 @@
           ],
           [
             "A deep monitor shell with vents",
-            "Room for a 1.67 inch case",
+            "Room for a case whose depth is not published",
             "GMKtec M2 Pro S"
           ],
           [
@@ -510,7 +496,7 @@
           ]
         ]
       },
-      "note": "The Bmax B3 Pro answers the depth complaint and none of the others, which puts it last."
+      "note": "The Bmax B3 Pro answers none of these on its own, which puts it last."
     },
     {
       "subheading": "A cool N100 against a hot i7",
@@ -574,7 +560,7 @@
       "cards": [
         {
           "label": "Processing",
-          "text": "The Bmax B3 Pro has two cores, which is the cheapest route to a slim mount and the slowest to use."
+          "text": "The Bmax B3 Pro has two cores, which is the cheapest route to a bracket named in the title and the slowest to use."
         },
         {
           "label": "Warranty",
@@ -674,7 +660,7 @@
     },
     {
       "q": "Is a thin chassis worth choosing?",
-      "a": "Only if your gap is tight. The Bmax B3 Pro at 1.34 inches is the slimmest and the GMKtec M2 Pro S at 1.67 inches the deepest, and a third of an inch seldom matters on a standard stand. Thin cases also pack ports closely and have less room for cooling, so choose depth for the monitor, not for fashion."
+      "a": "Only if your gap is tight, and only if the maker prints a size. Beelink states 41mm for the S12 and 1.54 inches for the S12 Pro, while GMKtec and Bmax print no body size for the M2 Pro S and B3 Pro, so measure before ordering. Thin cases also pack ports closely and have less room for cooling, so choose depth for the monitor, not for fashion."
     },
     {
       "q": "Which of these is best for a work desk?",

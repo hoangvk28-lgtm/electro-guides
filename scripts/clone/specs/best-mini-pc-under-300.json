@@ -300,13 +300,9 @@
         {
           "label": "Ports",
           "value": "Four USB 3.2 and a 3.5mm audio jack"
-        },
-        {
-          "label": "Size and weight",
-          "value": "5.04 x 5.04 x 2.05 inches, 1.1 pounds"
         }
       ],
-      "description": "Sixteen gigabytes of LPDDR4X and a 2.5-inch bay under the cap is an unusual pairing, and it makes this the right pick for someone who wants bulk storage and a lot of memory without paying for either at full size. KAMRUI states M.2 expansion to 2TB and a separate 2.5-inch SATA SSD or HDD to 2TB, so the machine can hold 4TB across two drives. The N5095 has four cores and four threads at up to 2.9GHz.\n\nLPDDR4X is built onto the board, and nothing in the description mentions a slot, so the 16GB is both the generous part and the final word. The chip is a two-generation-old Celeron, which shows in browser-heavy work, and the network is a single gigabit port. Against the Bmax B6 Turbo it has half the threads, no stated warranty and no memory upgrade, but it is the only pick that takes a bulk spinning drive.\n\nThe 2.05 inch body is taller than most for the extra bay. It is the wrong box for a person who wants fast single-thread performance, and it does not suit anyone who needs a wired link faster than gigabit. For a file store, a media library or a photo archive on a budget, it is a practical, no-nonsense pick.",
+      "description": "Sixteen gigabytes of LPDDR4X and a 2.5-inch bay under the cap is an unusual pairing, and it makes this the right pick for someone who wants bulk storage and a lot of memory without paying for either at full size. KAMRUI states M.2 expansion to 2TB and a separate 2.5-inch SATA SSD or HDD to 2TB, so the machine can hold 4TB across two drives. The N5095 has four cores and four threads at up to 2.9GHz.\n\nLPDDR4X is built onto the board, and nothing in the description mentions a slot, so the 16GB is both the generous part and the final word. The chip is a two-generation-old Celeron, which shows in browser-heavy work, and the network is a single gigabit port. Against the Bmax B6 Turbo it has half the threads, no stated warranty and no memory upgrade, but it is the only pick that takes a bulk spinning drive.\n\nThe extra bay costs height, and KAMRUI publishes no body size. It is the wrong box for a person who wants fast single-thread performance, and it does not suit anyone who needs a wired link faster than gigabit. For a file store, a media library or a photo archive on a budget, it is a practical, no-nonsense pick.",
       "bestFor": "A photo archive, media library or file store that needs bulk disks and generous memory.",
       "pros": [
         "A 2.5-inch bay plus an M.2 slot allow 4TB of mixed storage",

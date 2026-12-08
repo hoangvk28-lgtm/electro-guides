@@ -1,0 +1,740 @@
+{
+  "mainKeyword": "smart smoke detector for interconnected wiring",
+  "guideTitle": "Best Smart Smoke Detector for Interconnected Wiring (2026)",
+  "metaTitle": "Best Interconnected Smart Smoke Detectors (2026)",
+  "metaDescription": "Six interconnected smoke alarms, hardwired and wire-free, ranked on how they link, how many they join and why a phone alert is not interconnection.",
+  "introParagraphs": [
+    "Interconnection is the least glamorous feature on a smoke alarm and the one that matters most in a house with more than one floor. When one alarm detects smoke and the others stay quiet, a fire in the basement is heard only in the basement. Interconnected alarms solve that by passing the alarm signal between units, either along a wire run between ceilings or through a radio link, so the whole group sounds at once. It is a wiring and radio feature, and it has nothing to do with an app.",
+    "The confusion is deliberate in some listings. A phone notification tells one person, who is probably holding a phone, that an alarm somewhere has fired. Interconnection tells everyone in the building, with no phone and no network, in the same second. A product can offer one without the other, and the two are often blurred in titles that say smart and interconnected in the same breath. A smart alarm that does not link to its neighbours leaves the upstairs bedroom unwarned.",
+    "The choice then splits by house. Hardwired groups use the existing cable between ceilings and are limited by the wiring and the maker's family, while wire-free groups use a radio and can be dropped into a renovation, a basement or a loft with no cable at all. Either route only joins alarms from the same family, so the first alarm you buy picks the brand for every later one. This guide ranks six interconnected groups on how they link, how many they join and what they need."
+  ],
+  "expertTake": "Settle the link type before anything else: hardwired if the ceilings already carry the cable, wire-free if they do not. Then check how many alarms the group can hold and whether the maker states it. Treat phone alerts as a separate purchase decision, because a notification does not make one alarm sound another. Ignore claims of faster detection, and buy into a family you are happy to stay with, since later alarms must match.",
+  "products": [
+    {
+      "asin": "B0GS4R6CG2",
+      "badge": "Best wireless group with phone alerts",
+      "name": "Heiman S1-R Interconnected Smoke Alarm 6-Pack with Gateway",
+      "specs": [
+        "Dual-beam photoelectric",
+        "UL 217 10th Edition",
+        "Wireless link works without Wi-Fi",
+        "10-year CR123A cell",
+        "Gateway for phone alerts"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Dual-beam photoelectric"
+        },
+        {
+          "label": "Standard",
+          "value": "UL 217 10th Edition, plus CSFM and FCC"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Wireless, works without Wi-Fi"
+        },
+        {
+          "label": "Power",
+          "value": "10-year CR123A lithium battery"
+        },
+        {
+          "label": "Alerts",
+          "value": "Heiman Home app and email via a 2.4 GHz gateway"
+        },
+        {
+          "label": "Alarm",
+          "value": "85 dB siren with flashing LEDs"
+        },
+        {
+          "label": "Warranty",
+          "value": "10-year, hardware only"
+        }
+      ],
+      "description": "This is the interconnected kit that keeps the two ideas separate, which is why it leads. Heiman states that without Wi-Fi the alarms link locally, so when one detects smoke every linked unit triggers, and that the included gateway then adds phone and email notifications on top. Six alarms and one gateway ship together, the sensor is dual-beam photoelectric, and UL 217 10th Edition is named, so the link, the sensor and the standard are all written down.\n\nThe radio link needs no cable, and the alarms mount with magnetic pads or hardware, which makes it the easiest group in this guide to add to a house with no spare ceiling boxes. Heiman says you can group up to 24 wireless interlinked smoke detectors, the largest stated group in this lineup, and the gateway connects to other Heiman sensors too. It works with Home Assistant, IFTTT, Google Home and SmartThings, each needing its own hub or ecosystem setup, which is an optional layer and not part of the alarm job.\n\nEach alarm carries a 10-year CR123A lithium cell, so the group retires on schedule and cannot be topped up, and the 10-year warranty covers hardware only. The gateway joins 2.4 GHz and not 5 GHz, so a house on a 5 GHz-only router gets the interconnection and never the phone alert. Compared with the 3-pack kit it is the same system at twice the scale, and a one-floor flat that needs two alarms is buying more than it will use.",
+      "bestFor": "A multi-storey house with no spare cable runs that wants alarms to sound together and a phone alert on top.",
+      "pros": [
+        "Link works with no Wi-Fi, and the gateway adds alerts as a separate layer",
+        "Dual-beam photoelectric sensing and UL 217 10th Edition are both named",
+        "Groups up to 24 alarms, the largest stated group in this guide",
+        "Magnetic pads or hardware mean no cable between ceilings"
+      ],
+      "cons": [
+        "Gateway joins 2.4 GHz only, so alerts fail on a 5 GHz-only router",
+        "Sealed 10-year cells retire the whole group on one date",
+        "Six alarms and a gateway overshoot a flat that needs two"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0GS4R6CG2?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/513MRluIpCL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F7JNJ2CL",
+      "badge": "Best hardwired group with an app",
+      "name": "Kidde 20SAR-W Smart Smoke Alarm, Hardwired with AA Backup",
+      "specs": [
+        "Hardwired 120V with 2 AA backup",
+        "UL 217 10th Edition, ETL listed",
+        "Interconnects with Kidde alarms",
+        "Kidde app, no subscription",
+        "Alexa and Google Home"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standard",
+          "value": "UL 217 10th Edition, FCC, ETL listed"
+        },
+        {
+          "label": "Power",
+          "value": "120V AC with 2 AA backup batteries"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Hardwired, with compatible Kidde alarms"
+        },
+        {
+          "label": "Alerts",
+          "value": "Kidde app over 2.4 GHz Wi-Fi, smoke and low battery"
+        },
+        {
+          "label": "Alarm",
+          "value": "85 dB"
+        },
+        {
+          "label": "Warranty",
+          "value": "10-year limited on the alarm"
+        }
+      ],
+      "description": "The 20SAR-W is the answer for a house whose ceilings already carry Kidde alarms and whose owner wants a phone to know about them. Kidde says that adding a single smart alarm to existing hardwired alarms gives real-time mobile alerts for the whole home, and that when one compatible Kidde alarm detects smoke all the interconnected alarms sound. That sentence contains both ideas, and the useful point is that the wire does the interconnecting while the Wi-Fi only does the telling.\n\nIt connects to 120V AC and carries two AA backup batteries, sends smoke and low-battery alerts through the Kidde app over 2.4 GHz Wi-Fi with no subscription, and works with Alexa-enabled devices and Google Home. UL 217 10th Edition and an ETL listing are stated, and a 10-year limited warranty covers the alarm, though the app's support life is not published. No sensor type is named, which is the gap I would flag in a unit that otherwise states a good deal.\n\nThe wired group joins only compatible Kidde alarms, so a house with another brand on the ceiling needs the whole set replaced, not one added. Kidde says enhanced sensing helps reduce false alarms from cooking or steam, but it names no mechanism, and the over 25 percent faster claim comes from Kidde's own testing. A renter, or anyone without a ceiling box to wire into, cannot use it, and a house with no Kidde alarms already installed gets the app and little else.",
+      "bestFor": "An owner with existing hardwired Kidde alarms who wants one smart unit to add phone alerts to the group.",
+      "pros": [
+        "Wired link sounds every compatible Kidde alarm, with no Wi-Fi involved",
+        "One smart unit adds app alerts for a whole hardwired group",
+        "UL 217 10th Edition and an ETL listing are both named for it",
+        "Two AA backups keep it alarming through a power cut at night"
+      ],
+      "cons": [
+        "No sensor type is stated for the smoke sensor, which is a real gap",
+        "Joins only compatible Kidde alarms, so mixed brands fail to link",
+        "Needs mains wiring, which rules out renters and old plaster"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0F7JNJ2CL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41sZ7TX2FwL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09K4XXMP4",
+      "badge": "Best large wireless group, no app",
+      "name": "X-Sense SD19-W Wireless Interconnected Alarm, 12-Pack",
+      "specs": [
+        "Photoelectric, ETL listed to UL 217",
+        "Links up to 18 Link+ alarms",
+        "Sealed 10-year battery",
+        "No wiring, optional remote",
+        "One-button test and silence"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Photoelectric"
+        },
+        {
+          "label": "Standard",
+          "value": "ETL listed to UL 217"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Wireless, up to 18 Link+ alarms"
+        },
+        {
+          "label": "Compatible",
+          "value": "SC07-W, SC01-W and SC06-W Link+ alarms"
+        },
+        {
+          "label": "Power",
+          "value": "Sealed lithium battery, up to 10 years"
+        },
+        {
+          "label": "Remote",
+          "value": "Optional X-Sense remote tests and silences linked alarms"
+        },
+        {
+          "label": "Pack",
+          "value": "12-pack, also sold as a 6-pack"
+        }
+      ],
+      "description": "The SD19-W is the wire-free group for a house too big for a starter kit. X-Sense states that when one alarm detects smoke every interconnected alarm sounds, that up to 18 Link+ alarms can be paired, and that the group includes the SC07-W, SC01-W and SC06-W, so a later purchase has a named family to match. Photoelectric sensing and an ETL listing to UL 217 are both stated, and nothing about the link needs Wi-Fi or an app.\n\nThe sealed 10-year lithium cell means no battery changes, and an optional remote tests and silences connected alarms, which is the tool this group needs most. Twelve alarms is a pack for a large house or a block with several flats, and the six-pack is the same alarm for a smaller place. There is no app and no phone alert named for this model, so the group warns the building and tells nobody outside it.\n\nCompared with the Heiman group, you give up the gateway, the dual beam and the stated 24-alarm ceiling, and you gain a larger named family and a stated standard that does not depend on a hub. A false alarm anywhere sounds everywhere, so the alarm nearest a kitchen deserves a thought. A household that wants a notification on a phone should look at the Heiman kit or the Kidde 20SAR-W, because nothing here reports out.",
+      "bestFor": "A large house or small block that wants a big wire-free group with a named sensor, a standard and no network.",
+      "pros": [
+        "Photoelectric sensing and ETL listing to UL 217 are both stated",
+        "Links up to 18 Link+ alarms, with the compatible models named",
+        "Optional remote tests and silences the whole group from the floor",
+        "Sealed 10-year cells and no wiring keep the install simple"
+      ],
+      "cons": [
+        "No app or phone alert, so nothing reaches you when you are away",
+        "Twelve sealed alarms retire together at the end of their ten years",
+        "Links only to X-Sense Link+ alarms, so the brand is locked in"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B09K4XXMP4?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ADj2Mb4lL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GF3SXZN1",
+      "badge": "Best wire-free Kidde for retrofits",
+      "name": "Kidde 20SDR-VRF Wire-Free Interconnect Smoke Alarm, AA",
+      "specs": [
+        "Wire-free interconnect, up to 12",
+        "UL 217 10th Edition, ETL listed",
+        "2 AA batteries included",
+        "Voice announces Fire",
+        "85 dB with red LED"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Not stated"
+        },
+        {
+          "label": "Standard",
+          "value": "UL 217 10th Edition, FCC, ETL listed"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Wireless, up to 12 compatible Kidde alarms"
+        },
+        {
+          "label": "Power",
+          "value": "2 AA batteries, included"
+        },
+        {
+          "label": "Voice",
+          "value": "Announces Fire"
+        },
+        {
+          "label": "Alarm",
+          "value": "85 dB with red LED"
+        },
+        {
+          "label": "Warranty",
+          "value": "10-year limited"
+        }
+      ],
+      "description": "The 20SDR-VRF is how you extend a Kidde group into a basement, loft or renovation that has no cable, and Kidde pitches it for exactly those spaces. It pairs wirelessly with other Kidde battery wire-free alarms, connects up to 12 compatible units and sounds all of them when one detects danger. Two AA batteries are included, the voice announces Fire, and UL 217 10th Edition plus an ETL listing are named, which makes it better documented than a plain battery alarm usually is.\n\nIt has no app, no Wi-Fi and no phone alert, so the group is audible and nothing else, and no sensor type is stated, which I would flag first. Kidde states the cleaning chirp pattern of three short chirps a minute and the low-battery pattern of one chirp a minute, so a household can tell dust from a tired cell by ear. The over 25 percent faster detection claim is Kidde's own testing against an unnamed rival, so discount it.\n\nCompared with the 20SAR-W, this is the battery partner rather than the smart one, and Kidde does not say whether its wired and wire-free families join each other, so ask before mixing them in one house. The replaceable AA cells need a yearly habit that the X-Sense and Heiman sealed alarms avoid. A household with no existing Kidde alarms gets a family with a named limit of 12, which is smaller than the groups on offer elsewhere in this guide.",
+      "bestFor": "An owner extending a Kidde system into a basement, loft or renovation with no cable.",
+      "pros": [
+        "Wire-free link suits spaces where no cable can possibly reach",
+        "UL 217 10th Edition and an ETL listing are both named for it",
+        "Voice announces Fire, which is clearer than a bare tone",
+        "Two included AA batteries mean the first install needs nothing else"
+      ],
+      "cons": [
+        "No sensor type is stated, which a bedroom alarm should not leave open",
+        "Joins only 12 compatible Kidde alarms, fewer than other groups here",
+        "Replaceable AA cells bring back the chirp that sealed alarms avoid"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GF3SXZN1?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41oR4a3qUVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DNZB482W",
+      "badge": "Best hardwired smoke and CO group",
+      "name": "Siterlink Hardwired Smoke and CO Alarm 5-Pack, Voice Alerts",
+      "specs": [
+        "Photoelectric and electrochemical CO",
+        "Hardwired with 2 AA backup",
+        "Interconnects up to 18 units",
+        "Voice: Fire or Warning, Carbon Monoxide",
+        "10-hour mute on test button"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke and CO combination alarm, 5-pack"
+        },
+        {
+          "label": "Smoke sensor",
+          "value": "Photoelectric"
+        },
+        {
+          "label": "CO sensor",
+          "value": "Electrochemical"
+        },
+        {
+          "label": "Standard",
+          "value": "UL 217 named, UL 2034 not named"
+        },
+        {
+          "label": "Power",
+          "value": "Hardwired, 2 AA backup"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Hardwired, up to 18 units"
+        },
+        {
+          "label": "Voice",
+          "value": "Fire, Incendie or Warning, Carbon Monoxide"
+        },
+        {
+          "label": "Mute",
+          "value": "Test button mutes for 10 hours"
+        }
+      ],
+      "description": "The Siterlink five-pack is the one combination alarm in this guide, and it names both sensors: photoelectric for smoke and electrochemical for carbon monoxide. It is hardwired with two AA backup batteries, interconnects up to 18 two-in-one alarms so that one trigger sounds all of them, and announces Fire, Incendie or Warning, Carbon Monoxide, so the hazard is spoken in English and French. That is a stronger statement of what is inside than most hardwired packs make.\n\nThe test button mutes a false alarm or low-voltage alert for 10 hours, which lets a household delay the fix without a stool at midnight. UL 217 is named in the title, and UL 2034 is not named for this pack, so the CO half has a sensor but no stated standard. There is also no app, so the group sounds in the building and tells nothing outside it.\n\nBeing a smoke and CO combination, it must be judged as both, and a house that wants smoke only should look at the Siterwell GS562A instead. A renter or a house with no cable between ceilings cannot use a hardwired group, and a buyer who needs UL 2034 named should choose the X-Sense XP0H-WN kit in the CO guide. The pack of five suits a three-bedroom house with a hall and a landing, and a smaller place buys alarms it will not hang.",
+      "bestFor": "A homeowner wiring a house for combined smoke and CO alarms that all sound together, with no app involved.",
+      "pros": [
+        "Names both a photoelectric smoke sensor and an electrochemical CO sensor",
+        "Hardwired link joins up to 18 combination alarms in one group",
+        "Voice announces the hazard in English and French, not just a tone",
+        "A 10-hour mute lets a false alarm wait until the morning"
+      ],
+      "cons": [
+        "UL 2034 is not named, so the CO half has a sensor but no standard",
+        "No app or phone alert, so the group warns only inside the house",
+        "Hardwired, so renters and houses with no ceiling cable cannot use it"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0DNZB482W?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51NKQPpTOPL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DG5P6442",
+      "badge": "Best value hardwired photoelectric pack",
+      "name": "Siterwell GS562A Hardwired Photoelectric Alarm Multi-Pack",
+      "specs": [
+        "Photoelectric, UL217 listed",
+        "Hardwired with 9V backup",
+        "Interconnects up to 12 alarms",
+        "One test press tests all linked",
+        "Do Not Disturb mode of about 10 hours"
+      ],
+      "specList": [
+        {
+          "label": "Type",
+          "value": "Smoke alarm only, no CO sensing"
+        },
+        {
+          "label": "Sensor",
+          "value": "Photoelectric"
+        },
+        {
+          "label": "Standard",
+          "value": "UL217 listed"
+        },
+        {
+          "label": "Power",
+          "value": "Hardwired with 9V backup battery"
+        },
+        {
+          "label": "Interconnect",
+          "value": "Hardwired, up to 12 alarms"
+        },
+        {
+          "label": "Alarm",
+          "value": "More than 85 decibels"
+        },
+        {
+          "label": "Test",
+          "value": "One press tests the linked group"
+        },
+        {
+          "label": "Status LEDs",
+          "value": "Green always on, red flash every 40 seconds"
+        }
+      ],
+      "description": "The GS562A is the plainest route into a hardwired group, and what it states is clean enough to recommend. Siterwell names a photoelectric sensor and a UL217 listing, links up to 12 alarms by wire so one detection sounds them all, and runs on house power with a 9V backup for outages. The alarm sounds at more than 85 decibels, and a pack of several units is the practical purchase for a house.\n\nTwo behaviours are worth knowing. One press of the test button tests the other linked alarms at the same time, which turns the monthly check from a lap of the house into a single step. A Do Not Disturb mode for roughly ten hours follows a low-voltage or fault warning, so a chirp at night can wait for daylight. The status LEDs show a steady green when the alarm is healthy and a red flash every 40 seconds, so a glance up tells you which units are alive.\n\nThe edition of UL 217 is not stated, and there is no app, no voice and no CO sensing, so a household wanting any of those should move to the Siterlink or the Kidde. The pack title promises ten years of life, but the 9V backup is replaceable, so the cell needs a yearly habit that sealed units avoid. A renter cannot install it, and a buyer with another brand already on the ceiling cannot add it to that group, since the link is only between the family's own alarms.",
+      "bestFor": "A homeowner rewiring several rooms who wants a stated sensor, a listing and a one-press group test.",
+      "pros": [
+        "Names a photoelectric sensor and a UL217 listing in one clean statement",
+        "One test press checks every linked alarm at the same time",
+        "Do Not Disturb mode defers a night-time chirp until morning",
+        "Hardwired link joins up to 12 alarms with no radio involved"
+      ],
+      "cons": [
+        "UL 217 edition is not stated, which leaves the standard half answered",
+        "No voice, app or CO sensing, so it is a plain smoke group",
+        "Replaceable 9V backup needs a yearly change despite the ten-year title"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0DG5P6442?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41HNC4Z9MVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "How the alarms link",
+      "explanation": "There are two physical routes and they suit different houses. The Siterlink, Siterwell GS562A and Kidde 20SAR-W link by wire between ceilings, while the Heiman S1-R, X-Sense SD19-W and Kidde 20SDR-VRF link by radio. A wired group needs a cable run you may not have, and a radio group needs batteries you must keep alive. Decide by what is already in the ceilings, because retrofitting cable through finished plaster costs more than the alarms. A radio range quoted for open air is a best case, and a house full of walls will shorten it."
+    },
+    {
+      "criterion": "How many alarms the group holds",
+      "explanation": "Each family states its own ceiling. The Heiman S1-R states up to 24 wireless alarms, the X-Sense SD19-W and the Siterlink state up to 18, the Siterwell GS562A and the Kidde 20SDR-VRF state up to 12. A three-storey house with two alarms per floor and a loft needs well under any of those. The mistake is buying into a family whose limit you will hit in a larger extension. The Siterlink five-pack and the Siterwell GS562A state their limits as hardwired groups, which is a different number from a radio group's."
+    },
+    {
+      "criterion": "Same family only",
+      "explanation": "Interconnection joins alarms that speak the same signal, and the makers name their own families. X-Sense lists the SC07-W, SC01-W and SC06-W as Link+ partners, Kidde says compatible Kidde alarms, and Heiman groups its own S1 range. That means the first alarm you buy picks every later one. A replaced unit from another brand will sound on its own, so replace like with like or replace the whole group."
+    },
+    {
+      "criterion": "Phone alerts are separate",
+      "explanation": "A notification is not a link. The Kidde 20SAR-W sends app alerts over 2.4 GHz Wi-Fi, the Heiman S1-R adds them through a gateway, and the X-Sense SD19-W, Kidde 20SDR-VRF, Siterlink and Siterwell have none. Heiman states plainly that the alarms interconnect without Wi-Fi, which is the right shape. A listing that says smart and interconnected together deserves a second read."
+    },
+    {
+      "criterion": "Sensor and standard stated",
+      "explanation": "A linked group is only as good as its alarms. The SD19-W, S1-R, Siterlink and Siterwell GS562A name a sensor, while the two Kidde units name none. UL 217 10th Edition is stated for the Heiman and both Kidde alarms, with UL217 for the Siterwell and UL 217 for the X-Sense and Siterlink. A group of six identical alarms repeats a missing sensor six times."
+    },
+    {
+      "criterion": "Backup power and end of life",
+      "explanation": "Hardwired alarms need a backup for a power cut, and the Kidde 20SAR-W and Siterlink use two AA cells while the GS562A uses a 9V. The Heiman and X-Sense groups use sealed 10-year cells, which means the group retires together. A mixed group with some sealed and some replaceable alarms ends on several dates, so write them down when you install. The Kidde 20SDR-VRF sits between the two, with two AA cells that the owner must remember."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "How the link is made",
+      "description": "We started by separating wired from wireless links and checking whether each claim of interconnection depends on Wi-Fi. The Heiman S1-R states it does not, and the Kidde 20SAR-W gets its link from the wire. A listing that blends phone alerts into the word interconnect was marked down."
+    },
+    {
+      "title": "Group size and family lock-in",
+      "description": "Each pick was read for the number of alarms it can join and whether the compatible models are named. The Heiman S1-R at 24 and the X-Sense SD19-W at 18 sit above the Kidde 20SDR-VRF at 12, and the families are closed. A house that may later add an extension should weigh that ceiling more than the size of the starter pack."
+    },
+    {
+      "title": "What sits inside each alarm",
+      "description": "A linked group multiplies whatever the sensor does, so sensor type and standard were checked for every pick. The Siterlink names two sensors, and the two Kidde alarms name none."
+    },
+    {
+      "title": "Reading the Performance Score",
+      "description": "The Performance Score here is the team's weighing of link type, group size, stated sensor and what the phone adds, set against what each maker publishes. It is an editorial score built from those published figures, and it was not produced by a test rig."
+    },
+    {
+      "title": "What we evaluated at install",
+      "description": "We evaluated install effort as a separate question, because a wired pack asks for a ceiling box and a wire-free pack asks only for a screw. Houses with finished ceilings were treated as the harder case, which favours the radio groups. The Kidde 20SDR-VRF was treated as the retrofit specialist because Kidde itself pitches it for basements and lofts."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the ceilings already carry",
+      "intro": "Existing cable is the strongest guide to the first purchase.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Hardwired Kidde alarms already installed",
+            "One smart unit that joins the group",
+            "Kidde 20SAR-W"
+          ],
+          [
+            "Hardwired ceilings with no brand loyalty",
+            "A stated sensor and a listing",
+            "Siterwell GS562A"
+          ],
+          [
+            "Hardwired ceilings and gas appliances",
+            "Smoke and CO in one wired group",
+            "Siterlink Hardwired"
+          ],
+          [
+            "A house with no spare ceiling cable",
+            "Radio link and a stated sensor",
+            "X-Sense SD19-W"
+          ],
+          [
+            "A basement or loft with no cable",
+            "A Kidde alarm that links wire-free",
+            "Kidde 20SDR-VRF"
+          ]
+        ]
+      },
+      "note": "The Heiman S1-R is the only pick here that also gives a phone alert while the alarms link with no Wi-Fi."
+    },
+    {
+      "subheading": "Match the pick to your complaint",
+      "intro": "People come to interconnection with a specific failure in mind.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "You cannot hear upstairs alarms",
+            "Alarms are standalone",
+            "Heiman S1-R"
+          ],
+          [
+            "Alarms do not sound together",
+            "A mixed set of brands",
+            "X-Sense SD19-W"
+          ],
+          [
+            "A fault chirp wakes you",
+            "Backup battery low",
+            "Siterwell GS562A"
+          ],
+          [
+            "You test each alarm by ladder",
+            "Each one needs a press",
+            "Siterwell GS562A"
+          ],
+          [
+            "A phone says smoke but alarms are silent",
+            "A notification is not a link",
+            "Kidde 20SAR-W"
+          ]
+        ]
+      },
+      "note": "The Siterwell GS562A tests every linked alarm with one press, which is the strongest maintenance feature in this lineup."
+    },
+    {
+      "subheading": "Hardwired versus wire-free",
+      "intro": "Both routes work, and the house decides.",
+      "cards": [
+        {
+          "label": "Hardwired",
+          "text": "The Kidde 20SAR-W, Siterlink and Siterwell GS562A use house cable, which needs a ceiling box and an install you may not want to do."
+        },
+        {
+          "label": "Wire-free",
+          "text": "The Heiman S1-R, X-Sense SD19-W and Kidde 20SDR-VRF link by radio and mount with screws or pads."
+        },
+        {
+          "label": "Mixed",
+          "text": "Kidde does not say whether its wired 20SAR-W and wire-free 20SDR-VRF families join each other, so confirm before mixing them."
+        },
+        {
+          "label": "The test",
+          "text": "If the ceiling has no cable, choose the X-Sense SD19-W or the Heiman S1-R and skip the electrician."
+        }
+      ]
+    },
+    {
+      "subheading": "Interconnection versus a phone notification",
+      "intro": "These two are the most confused pair in the category.",
+      "table": {
+        "headers": [
+          "What you want",
+          "What delivers it",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Every alarm sounds at once",
+            "A wired or radio link",
+            "X-Sense SD19-W"
+          ],
+          [
+            "A phone buzz when smoke is detected",
+            "Wi-Fi or a gateway",
+            "Heiman S1-R"
+          ],
+          [
+            "Both, for a hardwired group",
+            "A smart unit on the wire",
+            "Kidde 20SAR-W"
+          ],
+          [
+            "Link only, with no app at all",
+            "A wired group",
+            "Siterwell GS562A"
+          ],
+          [
+            "Link and spoken hazard type",
+            "Voice with a wired group",
+            "Siterlink Hardwired"
+          ]
+        ]
+      },
+      "note": "The Kidde 20SDR-VRF gives a link and a voice but no phone alert, and Kidde states the link and the app as separate things."
+    },
+    {
+      "subheading": "What you give up on each route",
+      "intro": "Every interconnected group costs something.",
+      "cards": [
+        {
+          "label": "Radio group",
+          "text": "The X-Sense SD19-W gives up phone alerts and a hardwired backup for easy mounting."
+        },
+        {
+          "label": "Wired smart",
+          "text": "The Kidde 20SAR-W gives up renters and mixed brands for an app on a wired group."
+        },
+        {
+          "label": "Wired combination",
+          "text": "The Siterlink gives up a stated CO standard and an app for named sensors."
+        },
+        {
+          "label": "Plain wired",
+          "text": "The Siterwell GS562A gives up voice, CO and an app for a one-press group test."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Interconnected",
+      "meaning": "The alarms pass a signal to each other so that one detection sounds all of them. The Heiman S1-R, X-Sense SD19-W and Siterlink all state it.",
+      "watchFor": "A phone notification described as interconnection."
+    },
+    {
+      "spec": "Hardwired",
+      "meaning": "The alarm takes house power and links over cable, as on the Kidde 20SAR-W and Siterwell GS562A. A backup battery covers a power cut.",
+      "watchFor": "A hardwired alarm bought for a house with no ceiling box."
+    },
+    {
+      "spec": "Wire-free interconnect",
+      "meaning": "The Kidde 20SDR-VRF links by radio to other Kidde battery alarms, up to 12. The Heiman S1-R and X-Sense SD19-W use the same idea.",
+      "watchFor": "A link that only joins the maker's own family."
+    },
+    {
+      "spec": "Up to 24 alarms",
+      "meaning": "Heiman states this for the S1-R gateway group. X-Sense states 18 for Link+ and Siterlink 18 for its wired group.",
+      "watchFor": "A stated limit that is lower than your house needs."
+    },
+    {
+      "spec": "UL 217 10th Edition",
+      "meaning": "Named by the Heiman S1-R and both Kidde alarms. The X-Sense SD19-W and Siterlink name UL 217 only.",
+      "watchFor": "A certificate wording with no standard named."
+    },
+    {
+      "spec": "Photoelectric",
+      "meaning": "The SD19-W, S1-R, Siterlink and GS562A name it. The two Kidde alarms name no sensor at all.",
+      "watchFor": "A reduced false alarm claim with no sensor behind it."
+    },
+    {
+      "spec": "Do Not Disturb mode",
+      "meaning": "The Siterwell GS562A defers a fault chirp for about ten hours. The Siterlink mutes for 10 hours.",
+      "watchFor": "A mute that is permanent rather than timed."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test the whole group from one alarm",
+      "interval": "Monthly",
+      "why": "The Siterwell GS562A tests every linked unit with one press, so a lap of the house is not needed."
+    },
+    {
+      "task": "Check each alarm is still linked",
+      "interval": "After any battery change",
+      "why": "A replaced Kidde 20SDR-VRF or X-Sense SD19-W should be tested to confirm the group still sounds together."
+    },
+    {
+      "task": "Swap the AA and 9V backups",
+      "interval": "Yearly",
+      "why": "The Kidde 20SAR-W, Siterlink and Siterwell GS562A all lean on a replaceable backup cell."
+    },
+    {
+      "task": "List sealed alarm retirement dates",
+      "interval": "On install day",
+      "why": "The Heiman S1-R and X-Sense SD19-W have sealed 10-year cells, so the whole group ends on one date."
+    },
+    {
+      "task": "Vacuum the sensor slots",
+      "interval": "Twice a year",
+      "why": "Kidde states a cleaning chirp pattern, and dust on one alarm in a linked group sounds the whole group."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is a smart smoke alarm the same as an interconnected one?",
+      "a": "No. An interconnected alarm passes a signal to its neighbours so the whole group sounds, and a smart alarm sends a notification to a phone. The Heiman S1-R states that its alarms link without Wi-Fi and then adds phone alerts through a gateway, which is the right way to describe the two. The X-Sense SD19-W links with no app at all. A phone notification tells one person, and interconnection tells the building."
+    },
+    {
+      "q": "Can I mix brands in one interconnected group?",
+      "a": "Not on the evidence of these six. Kidde says compatible Kidde alarms, X-Sense lists its own Link+ models and Heiman groups its S1 range. A different brand on the ceiling will sound on its own. Plan to replace like with like, or replace the group, and do not assume two brands will link because both say interconnected."
+    },
+    {
+      "q": "Do I need to rewire to get interconnection?",
+      "a": "No. The Heiman S1-R, X-Sense SD19-W and Kidde 20SDR-VRF link by radio and need no cable. The Kidde 20SAR-W, Siterlink and Siterwell GS562A are hardwired and need ceiling boxes and cable between them. A house with finished ceilings is the usual reason to choose the wire-free route."
+    },
+    {
+      "q": "What happens to the link in a power cut?",
+      "a": "A hardwired alarm falls back to its backup battery, two AA cells on the Kidde 20SAR-W and Siterlink or a 9V on the Siterwell GS562A. The radio groups run on their own cells all the time, so a cut changes nothing. A Wi-Fi outage stops phone alerts on the Heiman S1-R and Kidde 20SAR-W, but the alarms still sound together."
+    },
+    {
+      "q": "How many alarms can one group hold?",
+      "a": "The Heiman S1-R states up to 24 wireless alarms, the X-Sense SD19-W and the Siterlink state up to 18, and the Siterwell GS562A and the Kidde 20SDR-VRF state up to 12. For most houses any of them is enough. The number matters in a large extension, a block of flats or an outbuilding."
+    },
+    {
+      "q": "Is a combination alarm worth it in a wired group?",
+      "a": "If a gas appliance is in the house, yes. The Siterlink five-pack names a photoelectric smoke sensor and an electrochemical CO sensor, and a wired combination group sounds for either hazard. It names UL 217 and not UL 2034. A smoke-only group such as the Siterwell GS562A needs a separate CO alarm, and that alarm will not join the smoke group."
+    },
+    {
+      "q": "Does the phone alert work if the router is off?",
+      "a": "No. The Heiman S1-R and Kidde 20SAR-W both need a network to notify a phone, and the alarms keep sounding without it. That is the right design, because the life-safety function never depends on the router. The X-Sense SD19-W has no phone alert to lose."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
+      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+    },
+    {
+      "title": "Best Smart Home Hubs for Matter Devices",
+      "href": "/guide/best-smart-home-hub-for-matter-devices"
+    },
+    {
+      "title": "Best Smart Home Hubs Under 150",
+      "href": "/guide/best-smart-home-hub-under-150"
+    },
+    {
+      "title": "Best Smart Home Hubs Under 50",
+      "href": "/guide/best-smart-home-hub-under-50"
+    },
+    {
+      "title": "Best Motion Sensors for Zigbee Networks",
+      "href": "/guide/best-motion-sensor-for-zigbee-networks"
+    },
+    {
+      "title": "Best Video Doorbells for Homes Without a Chime",
+      "href": "/guide/best-video-doorbell-for-homes-without-a-chime"
+    }
+  ],
+  "guideSlug": "best-smart-smoke-detector-for-interconnected-wiring",
+  "categorySlug": "smart-home",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "heroImage": "https://m.media-amazon.com/images/I/513MRluIpCL._SL500_.jpg"
+}

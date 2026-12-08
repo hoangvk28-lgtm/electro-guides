@@ -168,13 +168,9 @@
         {
           "label": "Warranty",
           "value": "3 years limited: 1 year replacement plus 2 years parts"
-        },
-        {
-          "label": "Size and weight",
-          "value": "6.43 x 6.14 x 4.13 inches, 3.3 pounds"
         }
       ],
-      "description": "For a family that keeps a large library and streams to several rooms, this is the machine I would trust. The i5-13500H pairs 12 cores with Iris Xe graphics, which is Intel's integrated engine and the part a media server relies on for conversions, though GMKtec does not use the words Quick Sync. Thirty-two gigabytes of DDR4 and a 1TB drive are generous starting points, and the 8TB ceiling plus a spare M.2 2242 slot mean the library has somewhere to go.\n\nThe network side is a single Intel I226-V 2.5G port, a good chip but only one of them. Set against the GMKtec K15, you give up the second port and the named video engine, and you gain double the memory and a larger drive. The three-year limited warranty, one year replacement plus two years of parts, is the longest stated of the Intel group apart from the GEEKOM's three.\n\nIt is a fan-cooled chassis at 3.3 pounds, so it is not a bedroom shelf box, and an H-series chip draws more at idle than the N100 does. Anyone running a Plex server for one person and one television is paying for capacity that will never be used. If you also want a few other services on the same machine, the memory and cores make that easy and the warranty covers the parts that fail first.",
+      "description": "For a family that keeps a large library and streams to several rooms, this is the machine I would trust. The i5-13500H pairs 12 cores with Iris Xe graphics, which is Intel's integrated engine and the part a media server relies on for conversions, though GMKtec does not use the words Quick Sync. Thirty-two gigabytes of DDR4 and a 1TB drive are generous starting points, and the 8TB ceiling plus a spare M.2 2242 slot mean the library has somewhere to go.\n\nThe network side is a single Intel I226-V 2.5G port, a good chip but only one of them. Set against the GMKtec K15, you give up the second port and the named video engine, and you gain double the memory and a larger drive. The three-year limited warranty, one year replacement plus two years of parts, is the longest stated of the Intel group apart from the GEEKOM's three.\n\nIt is a fan-cooled chassis with an H-series chip, so it is not a bedroom shelf box, and an H-series chip draws more at idle than the N100 does. Anyone running a Plex server for one person and one television is paying for capacity that will never be used. If you also want a few other services on the same machine, the memory and cores make that easy and the warranty covers the parts that fail first.",
       "bestFor": "A large library with several simultaneous viewers and other services sharing the same machine.",
       "pros": [
         "32GB of DDR4 and a 1TB drive give a library room from the first day",
@@ -232,13 +228,9 @@
         {
           "label": "Warranty",
           "value": "3 years"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.6 x 4.4 x 1.9 inches, 1.5 pounds"
         }
       ],
-      "description": "GEEKOM names Plex Media Server and 4K transcoding in the description of this machine, which is more directness than most brands manage, and then backs it with a copper heat module and three years of cover. The i3-12300HE has 8 cores and 12 threads on an Intel chip, so the conversion engine is the same family as the others here, though Quick Sync is not named. A noise figure under 38dB is quoted, with no measurement condition, so it reads as an aim and not a measurement.\n\nThe storage plan is unusual and practical: a 256GB NVMe boot drive and a SATA connection for up to 4TB of bulk storage, which fits a film library better than a second expensive M.2 drive. Memory expands to 96GB, the highest ceiling in this lineup short of the K15's 128GB. Beside the GMKtec M3 Pro it is smaller and quieter at 1.5 pounds and has a similar warranty length, but it starts with half the memory and a quarter of the drive.\n\nThere is a catch you only notice after unboxing: 256GB is small, so budget for a second drive on day one. Nobody should expect a ready-made library box from it, because the starting storage is the thinnest of the group. Plan the SATA bay early, and it works out better than its small drive suggests.",
+      "description": "GEEKOM names Plex Media Server and 4K transcoding in the description of this machine, which is more directness than most brands manage, and then backs it with a copper heat module and three years of cover. The i3-12300HE has 8 cores and 12 threads on an Intel chip, so the conversion engine is the same family as the others here, though Quick Sync is not named. A noise figure under 38dB is quoted, with no measurement condition, so it reads as an aim and not a measurement.\n\nThe storage plan is unusual and practical: a 256GB NVMe boot drive and a SATA connection for up to 4TB of bulk storage, which fits a film library better than a second expensive M.2 drive. Memory expands to 96GB, the highest ceiling in this lineup short of the K15's 128GB. Beside the GMKtec M3 Pro it is smaller and quieter by design and has a similar warranty length, but it starts with half the memory and a quarter of the drive.\n\nThere is a catch you only notice after unboxing: 256GB is small, so budget for a second drive on day one. Nobody should expect a ready-made library box from it, because the starting storage is the thinnest of the group. Plan the SATA bay early, and it works out better than its small drive suggests.",
       "bestFor": "A quiet living-room Plex server for a household that already owns spare SATA or USB storage.",
       "pros": [
         "Names Plex Media Server and 4K transcoding as an intended workload",
@@ -292,13 +284,9 @@
         {
           "label": "Expansion",
           "value": "Half-height PCIe 4.0 x16 slot running at up to x4"
-        },
-        {
-          "label": "Size and weight",
-          "value": "7.44 x 7.44 x 1.89 inches, 3 pounds"
         }
       ],
-      "description": "Three M.2 slots at up to 4TB each add up to 12TB of solid-state storage, which makes this the only machine here that can hold a large library entirely on fast disks. It also has a half-height PCIe slot that runs at up to x4, so a network card or a different expansion can go in. The i5-12600H and Iris Xe graphics are the conversion hardware, with no video engine named, and the pair is capable of several streams at once.\n\nTwo Intel 2.5GbE ports are present, one of which is an I226-LM with vPro for remote management, which is a feature a Plex owner rarely needs. Compared with the GMKtec K15 the MS-01 SE is bulkier at 7.44 inches square, runs an older chip, and lacks a named AV1 engine, but it has more storage and a physical expansion slot. It states no warranty and no memory layout, so you have to ask the seller about both.\n\nThe PCIe slot is the draw for tinkerers and the trap for everyone else, because it adds cost and heat for a job a Plex server does not need. A buyer who only wants to stream to two televisions should skip it entirely, since the N100 pick does that for a fraction of the draw. For a family archive that keeps growing, I would still choose it over the fanless boxes.",
+      "description": "Three M.2 slots at up to 4TB each add up to 12TB of solid-state storage, which makes this the only machine here that can hold a large library entirely on fast disks. It also has a half-height PCIe slot that runs at up to x4, so a network card or a different expansion can go in. The i5-12600H and Iris Xe graphics are the conversion hardware, with no video engine named, and the pair is capable of several streams at once.\n\nTwo Intel 2.5GbE ports are present, one of which is an I226-LM with vPro for remote management, which is a feature a Plex owner rarely needs. Compared with the GMKtec K15 the MS-01 SE is bulkier, runs an older chip, and lacks a named AV1 engine, but it has more storage and a physical expansion slot. It states no warranty and no memory layout, so you have to ask the seller about both.\n\nThe PCIe slot is the draw for tinkerers and the trap for everyone else, because it adds cost and heat for a job a Plex server does not need. A buyer who only wants to stream to two televisions should skip it entirely, since the N100 pick does that for a fraction of the draw. For a family archive that keeps growing, I would still choose it over the fanless boxes.",
       "bestFor": "An archive-sized Plex library that needs a lot of fast local storage and a network card slot.",
       "pros": [
         "Three M.2 slots at up to 4TB each reach 12TB of fast local storage",

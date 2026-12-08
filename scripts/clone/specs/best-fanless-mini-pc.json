@@ -52,10 +52,6 @@
         {
           "label": "Restart features",
           "value": "Auto Power On and Wake-on-LAN"
-        },
-        {
-          "label": "Size",
-          "value": "5.2 x 3.2 x 0.7 inches with a VESA mount"
         }
       ],
       "description": "The case for this machine starts with the number MeLE prints and most fanless makers hide: an 8W TDP on the N150. That is the budget a passive case this small can really lose, so the chip is matched to the shell and not squeezed into it. A pure copper heatsink and a surface pattern designed to enlarge the heat-shedding area do the work a fan would elsewhere, and the result is a machine intended for twenty-four hour service in offices, bedrooms and recording rooms.\n\nIt is also the best-equipped of the group for the money: 16GB of upgradeable DDR4, a 512GB NVMe drive, an empty second M.2 2280 slot and a microSD slot for cheap extra storage. Three 4K screens run from two HDMI 2.0 ports and a USB-C output, and Auto Power On with Wake-on-LAN covers a restart after an outage. Next to the MINIX Z300 it has half the cores and a slower network.\n\nThe weakness of every passive box is sustained load, and a four-core N150 will slow down under a long transcode or a compile. A small server for many users, or a gaming machine, belongs to a fan model. For a quiet home office, an astrophotography rig or a reception sign, it is the fanless machine I would buy first.",
@@ -116,19 +112,15 @@
         {
           "label": "Mounting",
           "value": "VESA mount"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.84 x 4.72 x 1.81 inches, 1.96 pounds"
         }
       ],
-      "description": "Eight cores and a 2.5G port in a fanless case makes this the most capable machine in the guide, and the heft shows it: at 1.96 pounds and 1.81 inches deep it is a proper heat sink, not a thin shell. The Alder Lake-N N300 has more cores than the N150 boxes, so a multi-threaded job such as a compile or several containers has somewhere to go. MINIX adds a 2.5G port, which no other fanless pick here offers, and 16GB of DDR4 that reaches 32GB.\n\nThe chip's wattage is the number MINIX does not print, and for a passive machine that is the figure I would most like to see. The top cover is warned to become warm, and the maker promises 24/7 operation and consistent performance under heavy loads, which is a claim without a measured condition behind it. Compared with the MeLE Cyber X1 it gives more cores and a faster network at a larger size, and in exchange it states no power budget and no restart features.\n\nA silent eight-core box is a pleasure for a home server that serves files and a few containers. MINIX lists no Auto Power On, so an unattended sign or hub should go to a MeLE instead, and the heavy case is no candidate for hiding behind a monitor. Put it where air can circulate and keep the warm lid away from children.",
+      "description": "Eight cores and a 2.5G port in a fanless case makes this the most capable machine in the guide, and the metal body shows it: it is a proper heat sink, not a thin shell. The Alder Lake-N N300 has more cores than the N150 boxes, so a multi-threaded job such as a compile or several containers has somewhere to go. MINIX adds a 2.5G port, which no other fanless pick here offers, and 16GB of DDR4 that reaches 32GB.\n\nThe chip's wattage is the number MINIX does not print, and for a passive machine that is the figure I would most like to see. The top cover is warned to become warm, and the maker promises 24/7 operation and consistent performance under heavy loads, which is a claim without a measured condition behind it. Compared with the MeLE Cyber X1 it gives more cores and a faster network at a larger size, and in exchange it states no power budget and no restart features.\n\nA silent eight-core box is a pleasure for a home server that serves files and a few containers. MINIX lists no Auto Power On, so an unattended sign or hub should go to a MeLE instead, and the heavy case is no candidate for hiding behind a monitor. Put it where air can circulate and keep the warm lid away from children.",
       "bestFor": "A silent small server or workstation that needs eight cores and a 2.5G wired link.",
       "pros": [
         "Eight cores give far more multi-thread headroom than the N150 boxes",
         "A 2.5G LAN port is the only one among the fanless picks here",
         "Memory reaches 32GB and an M.2 2280 slot reaches 4TB of storage",
-        "A 1.96 pound metal body is a real heat sink for a passive design"
+        "A solid metal body acts as a real heat sink for a passive design"
       ],
       "cons": [
         "No chip wattage is stated, so the passive heat budget is unknown",
@@ -300,13 +292,9 @@
         {
           "label": "In the box",
           "value": "Power supply, HDMI cable, two antennas, two SATA cables and screws"
-        },
-        {
-          "label": "Size and weight",
-          "value": "9.2 x 5.9 x 2 inches, 3.04 pounds"
         }
       ],
-      "description": "This is an industrial computer first and a desktop second, and the proof is two RS232 COM ports, a VGA output and an all-metal case more than nine inches long. An i7 of the eighth generation with a 4.6GHz maximum turbo is the strongest chip in the guide on paper, and a case this large and heavy at 3.04 pounds can shed more heat than any of the small MeLE boxes. KINGDEL includes two SATA cables in the box, which hints at an internal drive bay for bulk storage.\n\nWhat KINGDEL does not state matters. No TDP, no sustained speed, no Ethernet speed and no warranty are given, so the heat budget behind a 4.6GHz boost is unknown. The chip is 14nm and several generations old, and an eight-core MINIX N300 will do many jobs better. Compared with the MeLE Cyber X1 it is far bigger and far heavier and its chip is much older, and it offers legacy ports that the small boxes simply lack.\n\nThe buyer for this machine is someone with a serial device, a CNC controller or a point-of-sale peripheral that needs a COM port and a metal case that survives a workshop. A living room or bedroom desk is the wrong home for it, and a buyer who wants a modern chip, a modern network or a stated warranty should look at the MINIX. If you do need RS232, nothing else in this guide will do the job.",
+      "description": "This is an industrial computer first and a desktop second, and the proof is two RS232 COM ports, a VGA output and an all-metal case. An i7 of the eighth generation with a 4.6GHz maximum turbo is the strongest chip in the guide on paper, and a case this large and heavy can shed more heat than any of the small MeLE boxes. KINGDEL includes two SATA cables in the box, which hints at an internal drive bay for bulk storage.\n\nWhat KINGDEL does not state matters. No TDP, no sustained speed, no Ethernet speed and no warranty are given, so the heat budget behind a 4.6GHz boost is unknown. The chip is 14nm and several generations old, and an eight-core MINIX N300 will do many jobs better. Compared with the MeLE Cyber X1 it is far bigger and its chip is much older, and it offers legacy ports that the small boxes simply lack.\n\nThe buyer for this machine is someone with a serial device, a CNC controller or a point-of-sale peripheral that needs a COM port and a metal case that survives a workshop. A living room or bedroom desk is the wrong home for it, and a buyer who wants a modern chip, a modern network or a stated warranty should look at the MINIX. If you do need RS232, nothing else in this guide will do the job.",
       "bestFor": "A workshop, kiosk or machine controller that needs serial COM ports in a sealed metal case.",
       "pros": [
         "Two RS232 COM ports suit controllers and serial equipment directly",
@@ -317,7 +305,7 @@
       "cons": [
         "No chip wattage or Ethernet speed is stated, so the heat budget is unknown",
         "A 14nm eighth-generation chip is several generations behind the others",
-        "At 9.2 inches long and 3.04 pounds it is far larger than the rest"
+        "An industrial all-metal case is bulky and not made to hide"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B081L4M3HJ?tag=electroguides-amz-20",
@@ -338,7 +326,7 @@
     },
     {
       "criterion": "Sustained load, not peak speed",
-      "explanation": "A passive machine runs fast for a minute and then settles to what its case can shed. The MeLE N150 boxes have four cores at up to 3.6GHz and settle low, which is ideal for a desk and poor for a transcode. The MINIX NEO Z300 has eight cores and a heavier body, and the KINGDEL i7 has a 4.6GHz turbo in a 3.04 pound case, so both have more thermal mass. None states a sustained clock, so the only fair comparison is thermal mass against stated wattage. Where a maker gives neither, the entry says so."
+      "explanation": "A passive machine runs fast for a minute and then settles to what its case can shed. The MeLE N150 boxes have four cores at up to 3.6GHz and settle low, which is ideal for a desk and poor for a transcode. The MINIX NEO Z300 has eight cores in a larger body, and the KINGDEL i7 has a 4.6GHz turbo in a big all-metal case, so both have more thermal mass. None states a sustained clock, so the only fair comparison is thermal mass against stated wattage. Where a maker gives neither, the entry says so."
     },
     {
       "criterion": "Storage endurance for a box that never sleeps",
@@ -453,12 +441,12 @@
           "text": "The MeLE Cyber X1, Quieter 4C and SE-Grade weigh under a pound or so, run an 8W chip and vanish behind a monitor. They suit light work."
         },
         {
-          "label": "Heavy aluminium",
-          "text": "The MINIX NEO Z300-0dB at 1.96 pounds adds thermal mass for eight cores and a 2.5G port, and it is not a case to hide."
+          "label": "Heavy metal",
+          "text": "The MINIX NEO Z300-0dB adds thermal mass for eight cores and a 2.5G port, and it is not a case to hide."
         },
         {
           "label": "Industrial",
-          "text": "The KINGDEL at 3.04 pounds and 9.2 inches is the biggest, with legacy ports and a case built for a workshop."
+          "text": "The KINGDEL is the biggest, with legacy ports and a case built for a workshop."
         },
         {
           "label": "Surface heat",

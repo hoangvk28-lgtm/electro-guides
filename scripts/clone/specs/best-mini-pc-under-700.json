@@ -52,13 +52,9 @@
         {
           "label": "Warranty",
           "value": "3 years: free replacement in year one, major components after"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.5 x 4.9 x 1.8 inches, 1.1 pounds"
         }
       ],
-      "description": "Two facts matter most at this cap, and this is the pick that prints both in plain words: a memory kit of two 8GB sticks in dual channel, and two 2.5G network ports. That honesty is the reason it leads a guide about commitments. The Ryzen 7 7730U gives eight cores at a stated 15W, with a BIOS choice between a quiet mode and a performance mode, so the same box serves a silent desk or a router build.\n\nThe upgrade story is as clear: 64GB of memory and two M.2 slots of up to 8TB each. GMKtec attaches a three-year warranty, one year of free whole-unit replacement and two years of major components. Next to the M2 Pro S below it trades a faster four-core clock for double the threads and double the network, and the two machines suit different people.\n\nThe things it will not do are narrow. A 15W chip in a 1.1 pound case cannot hold a 4.50GHz boost for hours, and four USB ports is a thin allowance for a desk with many devices. Anyone running a long compile or render all day should look at the 35W part. For everyone else, a stated pair of sticks and two fast ports is the strongest case this budget can make.",
+      "description": "Two facts matter most at this cap, and this is the pick that prints both in plain words: a memory kit of two 8GB sticks in dual channel, and two 2.5G network ports. That honesty is the reason it leads a guide about commitments. The Ryzen 7 7730U gives eight cores at a stated 15W, with a BIOS choice between a quiet mode and a performance mode, so the same box serves a silent desk or a router build.\n\nThe upgrade story is as clear: 64GB of memory and two M.2 slots of up to 8TB each. GMKtec attaches a three-year warranty, one year of free whole-unit replacement and two years of major components. Next to the M2 Pro S below it trades a faster four-core clock for double the threads and double the network, and the two machines suit different people.\n\nThe things it will not do are narrow. A 15W chip in a case this small cannot hold a 4.50GHz boost for hours, and four USB ports is a thin allowance for a desk with many devices. Anyone running a long compile or render all day should look at the 35W part. For everyone else, a stated pair of sticks and two fast ports is the strongest case this budget can make.",
       "bestFor": "A router, a home server or a quiet desk where printed memory and two 2.5G ports are the priorities.",
       "pros": [
         "States 2x8GB dual-channel memory and a 64GB ceiling in plain terms",
@@ -187,7 +183,7 @@
       "pros": [
         "Socketed DDR4 to 64GB and 10TB of bays give the best expansion here",
         "A three-year warranty, a 90-day return window and 24/7 support are stated",
-        "The same eight-core 7730U as the best GMKtec pick, in a 1.44 pound body",
+        "The same eight-core 7730U as the best GMKtec pick, in a compact body",
         "Up to four 4K displays run from two HDMI and two USB-C ports"
       ],
       "cons": [

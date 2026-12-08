@@ -52,13 +52,9 @@
         {
           "label": "Warranty",
           "value": "3 years: 1 year replacement and 2 years parts"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.72 x 4.9 x 1.57 inches, 1.1 pounds"
         }
       ],
-      "description": "Two 2.5GbE ports, memory stated as a pair of 8GB sticks and a three-year warranty make this the most complete dual-port machine here, and for a router or a fast NAS link I would buy it ahead of the others. GMKtec sells it explicitly as a firewall and router box for pfSense or OPNsense, and the second port is a real NIC and not an adapter. The Ryzen 5 3500U is a modest 15W part, with a BIOS switch to a 35W Performance Mode when you want more multi-core speed.\n\nThe stated 2x8GB layout is the detail that sets it apart in this price band, because most machines with 16GB do not say whether they have one stick or two. Dual-channel memory also helps the integrated graphics, though a router will never use it. Two SSD slots mean a second drive can hold logs, a cache or a small file share, and the chassis is a compact 4.72 by 4.9 by 1.57 inches.\n\nCompared with the MINISFORUM NAB9 it has a fraction of the multi-core power, but also far less heat and noise for a cupboard. A 256GB drive is small for a NAS, so plan to add one. Heavy virtual machines will find four cores short, so that job goes elsewhere, and it suits a home router or a link to a fast network storage box better than anything else on this list.",
+      "description": "Two 2.5GbE ports, memory stated as a pair of 8GB sticks and a three-year warranty make this the most complete dual-port machine here, and for a router or a fast NAS link I would buy it ahead of the others. GMKtec sells it explicitly as a firewall and router box for pfSense or OPNsense, and the second port is a real NIC and not an adapter. The Ryzen 5 3500U is a modest 15W part, with a BIOS switch to a 35W Performance Mode when you want more multi-core speed.\n\nThe stated 2x8GB layout is the detail that sets it apart in this price band, because most machines with 16GB do not say whether they have one stick or two. Dual-channel memory also helps the integrated graphics, though a router will never use it. Two SSD slots mean a second drive can hold logs, a cache or a small file share, and the chassis is compact, though no body size is published.\n\nCompared with the MINISFORUM NAB9 it has a fraction of the multi-core power, but also far less heat and noise for a cupboard. A 256GB drive is small for a NAS, so plan to add one. Heavy virtual machines will find four cores short, so that job goes elsewhere, and it suits a home router or a link to a fast network storage box better than anything else on this list.",
       "bestFor": "A home router or firewall build, or a fast NAS link, in a small cupboard.",
       "pros": [
         "Two real 2.5GbE ports mean a firewall or NAS link needs no adapter",
@@ -122,7 +118,7 @@
           "value": "About 5 x 4.9 x 2 inches, 2.5 pounds"
         }
       ],
-      "description": "If the second port is for a virtual machine host or a busy router that also runs services, the processor matters, and the NAB9 has by far the strongest one in the guide. A 14-core, 20-thread i9-12900HK with up to 5.0GHz boost behind two 2.5-gigabit ports is the best fit for a firewall that also runs a proxy, an intrusion filter and a few containers. MINISFORUM names firewalls, multichannel aggregation and file storage servers as the intended uses of the dual ports.\n\nCooling is more serious than elsewhere: dual heat pipes, dual air vents and a separate solid-state heat sink that keeps the memory and drive from cooking, and at about 2 inches deep and 2.5 pounds it is the heaviest of the six. Memory is 16GB across two slots, so a pair of 8GB sticks is the likely layout, but MINISFORUM does not say. The ceiling of 32GB is lower than the GEEKOM's soldered 24GB can ever reach by upgrade, and lower than most here.\n\nThe cost of that power is fan noise, and an i9-12900HK is a hot part to leave running all day in a cupboard. No warranty is stated for the NAB9, which is a real gap on a machine that will run all day. For a simple home router, the G11 Plus does the same job with far less noise, and the NAB9 earns its place only in a lab that needs the cores.",
+      "description": "If the second port is for a virtual machine host or a busy router that also runs services, the processor matters, and the NAB9 has by far the strongest one in the guide. A 14-core, 20-thread i9-12900HK with up to 5.0GHz boost behind two 2.5-gigabit ports is the best fit for a firewall that also runs a proxy, an intrusion filter and a few containers. MINISFORUM names firewalls, multichannel aggregation and file storage servers as the intended uses of the dual ports.\n\nCooling is more serious than elsewhere: dual heat pipes, dual air vents and a separate solid-state heat sink that keeps the memory and drive from cooking, and the extra cooling hardware makes it the bulkiest of the six. Memory is 16GB across two slots, so a pair of 8GB sticks is the likely layout, but MINISFORUM does not say. The ceiling of 32GB is lower than the GEEKOM's soldered 24GB can ever reach by upgrade, and lower than most here.\n\nThe cost of that power is fan noise, and an i9-12900HK is a hot part to leave running all day in a cupboard. No warranty is stated for the NAB9, which is a real gap on a machine that will run all day. For a simple home router, the G11 Plus does the same job with far less noise, and the NAB9 earns its place only in a lab that needs the cores.",
       "bestFor": "A router or hypervisor that also runs services and needs many cores behind two fast ports.",
       "pros": [
         "Fourteen cores and twenty threads lead every other pick in this guide",
@@ -184,19 +180,15 @@
         {
           "label": "Warranty",
           "value": "3-year official warranty"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.6 x 4.4 x 1.9 inches, 1.44 pounds"
         }
       ],
-      "description": "This is the most expensive way to get two 2.5GbE ports in a palm-sized box, and the reason to pay is the stated three-year warranty and the newest platform in the guide. GEEKOM names dual Ethernet as a feature and pairs it with Wi-Fi 7, a 24GB LPDDR5 memory kit at 5600MT/s and an IceBlast 3.0 cooling system. At 4.6 by 4.4 by 1.9 inches and 1.44 pounds it is smaller than the NAB9 while carrying a newer chip.\n\nThe memory is the catch. LPDDR5 is a type that is normally built onto the board, and GEEKOM does not describe an upgrade slot, so treat 24GB as the final amount and not a starting point. For a router, that is more than enough, and for a hypervisor host it is a real limit when memory is the binding constraint. Against the GMKtec G11 Plus it offers far more compute and a longer-lasting platform, and it asks for much more money and heat.\n\nBuyers building a plain firewall will pay for performance that no router needs, and the AI marketing around it is no use here. It is for a person who wants a small, quiet-enough box that is also a capable workstation, with two fast ports for a NAS and a server at the same time. The warranty term is the best protection of the six for a machine that will run for years.",
+      "description": "This is the most expensive way to get two 2.5GbE ports in a palm-sized box, and the reason to pay is the stated three-year warranty and the newest platform in the guide. GEEKOM names dual Ethernet as a feature and pairs it with Wi-Fi 7, a 24GB LPDDR5 memory kit at 5600MT/s and an IceBlast 3.0 cooling system. It is a compact box carrying a newer chip than the NAB9.\n\nThe memory is the catch. LPDDR5 is a type that is normally built onto the board, and GEEKOM does not describe an upgrade slot, so treat 24GB as the final amount and not a starting point. For a router, that is more than enough, and for a hypervisor host it is a real limit when memory is the binding constraint. Against the GMKtec G11 Plus it offers far more compute and a longer-lasting platform, and it asks for much more money and heat.\n\nBuyers building a plain firewall will pay for performance that no router needs, and the AI marketing around it is no use here. It is for a person who wants a small, quiet-enough box that is also a capable workstation, with two fast ports for a NAS and a server at the same time. The warranty term is the best protection of the six for a machine that will run for years.",
       "bestFor": "A small workstation and network hub in one, where long cover and a newer platform matter.",
       "pros": [
         "Two 2.5GbE ports and Wi-Fi 7 give the newest connectivity of the six",
         "A stated three-year official warranty is the strongest cover here",
         "24GB of LPDDR5 at 5600MT/s is fast memory for integrated graphics",
-        "A 1.44 pound body fits in a cupboard or behind a display"
+        "A compact body fits in a cupboard or behind a display with ease"
       ],
       "cons": [
         "LPDDR5 with no stated slot means the 24GB is probably final",
@@ -308,10 +300,6 @@
         {
           "label": "Cooling",
           "value": "Dual heat pipes with a low-noise fan"
-        },
-        {
-          "label": "Size and weight",
-          "value": "5.12 x 5.12 x 1.77 inches, 1.15 pounds"
         }
       ],
       "description": "A six-core Ryzen 6600H with LPDDR5 memory and two gigabit ports is a strong chip on a plain network, and the price of that speed is a fixed memory configuration. LPDDR5 is normally soldered, and Glorlin describes no upgrade slot, so the 16GB is what you get. Dual heat pipes and a low-noise fan keep the H-series chip in a manageable range, though no decibel figure is given.\n\nThe network side is the sort of thing you read twice: dual gigabit LAN, not 2.5GbE, so the second port matches the first at 1000Mbps. That is fine for a gigabit line, and the faster chip is useful when the machine does more than route, such as running containers or a media server beside the firewall. Compared with the wo-we P7, the Glorlin has a stronger chip and faster LPDDR5 memory but cannot be upgraded and states no warranty at all.\n\nThe missing warranty is the thing to push on, since a machine that runs all day should state its cover. Expanding memory later points to the wo-we P7 or the MINISFORUM NAB9, and a 2.5G link points to the GMKtec G11 Plus. It is a good pick if the processor is the priority and the network is a gigabit one.",
@@ -320,7 +308,7 @@
         "A six-core, twelve-thread Ryzen 6600H is strong for a gigabit machine",
         "Two gigabit LAN ports suit a router or a separate management network",
         "Dual heat pipes and a low-noise fan keep an H-series chip in check",
-        "LPDDR5 memory is fast and the 5.12 inch body is compact"
+        "LPDDR5 memory is fast and the box stays a compact desktop"
       ],
       "cons": [
         "No warranty length is stated for a machine built for all-day use",
@@ -372,10 +360,6 @@
         {
           "label": "Operating systems",
           "value": "Windows 10, Linux, OPNsense, ESXi and OpenWrt compatible"
-        },
-        {
-          "label": "Weight",
-          "value": "2.31 pounds"
         }
       ],
       "description": "This is not a desktop, and the guide would be dishonest to rank it as one. It is an industrial fanless firewall box: two Realtek gigabit controllers named on the board, a 7.5W Celeron N2840, serial COM ports that can switch to RS485 and BIOS options for Auto Power On, Wake-on-LAN, GPIO and PXE. UDPTCP lists OPNsense, OpenWrt, Linux, Windows and ESXi compatibility, which is the right set of names for a router build.\n\nThe chip is the problem. A two-core N2840 with DDR3L memory is several generations old, and it will route a gigabit line and run a firewall and little else, so anyone hoping to add a media server or a VPN at full speed should look at the GMKtec G11 Plus instead. Storage sits on SATA 3Gb/s and mSATA sockets, not NVMe, and the memory is a single SO-DIMM socket of 1333MHz DDR3L. Compared with the wo-we P7 it is slower in every respect and quieter, since it has no fan to hear.\n\nNo warranty term is given, and the operating system listed is Windows 10, which is a support concern for anything exposed to the internet. For a closed cupboard, a workshop or an environment where no fan is acceptable, the passive design is the whole case. If you want a general-purpose computer, buy something else on this list.",

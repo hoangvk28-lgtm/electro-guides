@@ -176,10 +176,6 @@
         {
           "label": "Warranty",
           "value": "3 years: 1 year replacement and 2 years parts"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.1 x 3.8 x 1.7 inches, 2.09 pounds"
         }
       ],
       "description": "GMKtec writes Proxmox into this machine's title, but the useful facts are lower down: a 64GB memory ceiling, two M.2 slots that take up to 16TB, a 2.5G port and a configurable TDP that moves between 12W and 35W. That adjustable power limit is the interesting part for a lab, because it lets the same board idle cheaply and burst when guests are busy. The Ryzen 5 3500U offers four cores and eight threads, so the guest count is the limit well before storage is.\n\nThe 1TB drive is already roomy for virtual disks and a pair of M.2 slots means a second drive can hold backups or a ZFS mirror, if that is your plan. Compared with the Beelink SER3 it states the memory ceiling and the 2.5G port, which the Beelink does not, and it carries three years of cover, with the first year for replacement and the next two for parts. Against the M6 Ultra it is a generation behind and half the cores.\n\nAnd the NIC is single, so the same warning applies about a virtual firewall. Do not buy it for a lab that runs more than a handful of small guests, since four cores and a 64GB ceiling run out. If you want a cheap, storage-rich first host and you will not run a router guest, it is a well-equipped choice, and the Proxmox in the title is a hope, not a statement of support.",
@@ -253,7 +249,7 @@
       "cons": [
         "Four cores and eight threads limit how many guests can run at once",
         "A single 2.5G NIC means a firewall guest needs a USB adapter",
-        "A 35W chip in a 3.2 pound case is louder than the 15W picks"
+        "A 35W chip is louder than the 15W picks in a small case"
       ],
       "rank": 4,
       "amazonUrl": "https://www.amazon.com/dp/B0D79439GH?tag=electroguides-amz-20",
@@ -300,17 +296,13 @@
         {
           "label": "Cooling",
           "value": "Fan with dual heat tubes"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.9 x 4.4 x 1.7 inches, 0.77 pounds"
         }
       ],
-      "description": "A 3500U, 16GB of DDR4 and a 500GB NVMe drive is a perfectly good small lab, and the SER3 packages it in a case that weighs 0.77 pounds. Its storage plan is a real advantage for a beginner: an M.2 slot and a 2.5-inch bay, with up to 2TB, which means a spinning disk can hold backups and ISO images for little money. Beelink includes a VESA mount, so the machine can live behind a screen.\n\nWhat it does not say is the memory ceiling, and that is the key figure for a hypervisor. Without a stated maximum you are guessing whether a second stick will work and at what size. The network is a single gigabit port, the weakest of the group, and the chip is the same four-core part as the GMKtec G10, which states a 64GB ceiling and a 2.5G port. It is also the lightest and the smallest.\n\nAn older Zen+ chip with four cores will carry perhaps a handful of containers and a couple of small VMs, and no more. Anyone planning a firewall guest, a NAS guest and a media guest at once should buy elsewhere. For someone testing whether Proxmox suits them, it is a sensible first host to learn on before spending more.",
+      "description": "A 3500U, 16GB of DDR4 and a 500GB NVMe drive is a perfectly good small lab, and the SER3 packages it in a compact case. Its storage plan is a real advantage for a beginner: an M.2 slot and a 2.5-inch bay, with up to 2TB, which means a spinning disk can hold backups and ISO images for little money. Beelink includes a VESA mount, so the machine can live behind a screen.\n\nWhat it does not say is the memory ceiling, and that is the key figure for a hypervisor. Without a stated maximum you are guessing whether a second stick will work and at what size. The network is a single gigabit port, the weakest of the group, and the chip is the same four-core part as the GMKtec G10, which states a 64GB ceiling and a 2.5G port. It is also the lightest and the smallest.\n\nAn older Zen+ chip with four cores will carry perhaps a handful of containers and a couple of small VMs, and no more. Anyone planning a firewall guest, a NAS guest and a media guest at once should buy elsewhere. For someone testing whether Proxmox suits them, it is a sensible first host to learn on before spending more.",
       "bestFor": "A first Proxmox test machine for a handful of containers and a couple of small virtual machines.",
       "pros": [
         "A 2.5-inch bay and an M.2 slot allow cheap bulk disks up to 2TB",
-        "At 0.77 pounds and 4.9 inches wide it fits almost any shelf",
+        "At 4.9 inches wide and compact it fits almost any shelf",
         "Four USB 3.2 ports at 10Gbps suit external drives and passthrough tests",
         "A VESA mount is included for a tidy install behind a screen"
       ],

@@ -9,7 +9,7 @@
   "readTime": "15 min",
   "introParagraphs": [
     "Five hundred dollars is the first budget at which the chip name stops telling you the whole story. Below it, nearly everything is a low-power part in a small shell and the differences are about memory and slots. Here the same processor can show up in a chassis allowed fifteen watts or one allowed thirty-five, and the two behave like different products long before anyone opens a benchmark.",
-    "That power allowance is the figure to chase. A chip held to a low limit stays cool and quiet and settles at a modest speed, while the same chip given more room holds a higher clock for longer and makes more noise. Retail listings name the processor and bury the wattage, and the port list carries the other half of the decision, because two network ports at the right speed can matter more than another core.",
+    "That power allowance is the figure to chase. A chip held to a low limit stays cool and quiet and settles at a modest speed, while the same chip given more room holds a higher clock for longer and makes more noise. Retail titles name the processor and bury the wattage, and the port list carries the other half of the decision, because two network ports at the right speed can matter more than another core.",
     "So this guide ranks the options under the cap by sustained power allowance and by the ports that come with it. We read each machine for what it states about wattage, memory layout, wired speed and display outputs, and we are plain about where the maker says nothing. A pair of renewed business desktops are included and labelled, since this is the band where they begin to compete."
   ],
   "expertTake": "Find the wattage before you compare chips, because a 15W machine and a 35W machine with the same logo are different purchases. Next, count the network ports and their speed, then confirm the memory is a pair, then check the warranty. A renewed business desktop is a fair rival here, but treat it as its own category. Ignore AI scores, gaming labels and boost clocks that come with no sustained figure.",
@@ -52,13 +52,9 @@
         {
           "label": "Warranty",
           "value": "3 years: free replacement in year one, major components after"
-        },
-        {
-          "label": "Size and weight",
-          "value": "4.5 x 4.9 x 1.8 inches, 1.1 pounds"
         }
       ],
-      "description": "This is the machine that answers the wattage question out loud: a 15W TDP Ryzen 7 with eight cores, and a BIOS switch between a Power Saving Quiet Mode and a Performance Mode that reaches 4.50GHz. Two modes on one chassis is exactly what a person should want from a mini PC, because it lets the same box be a silent desk machine on Monday and a faster one on Tuesday. GMKtec states the memory as a 2x8GB dual-channel pair with a 64GB ceiling and two storage slots at up to 8TB each.\n\nPorts are where it pulls ahead of the group. Two 2.5G RJ45 ports plus Wi-Fi 6E suit a router, a NAS link or a plain fast desk, and a 1.1 pound body is small enough to disappear behind a screen. GMKtec writes a three-year warranty, with one year of free replacement of the complete unit and two years for major components, and beside the M2 Pro S below it has twice the threads at less than half the wattage.\n\nBe realistic about the 15W figure, because a 15W chip cannot sustain a high boost for long, so a long render or compile will settle at a modest speed while a 35W allowance holds more for longer. Nobody who wants peak single-thread speed should pay for this. For a quiet, flexible, well-ported office or home server box, I would buy it first.",
+      "description": "This is the machine that answers the wattage question out loud: a 15W TDP Ryzen 7 with eight cores, and a BIOS switch between a Power Saving Quiet Mode and a Performance Mode that reaches 4.50GHz. Two modes on one chassis is exactly what a person should want from a mini PC, because it lets the same box be a silent desk machine on Monday and a faster one on Tuesday. GMKtec states the memory as a 2x8GB dual-channel pair with a 64GB ceiling and two storage slots at up to 8TB each.\n\nPorts are where it pulls ahead of the group. Two 2.5G RJ45 ports plus Wi-Fi 6E suit a router, a NAS link or a plain fast desk, and the compact case disappears behind a screen easily. GMKtec writes a three-year warranty, with one year of free replacement of the complete unit and two years for major components, and beside the M2 Pro S below it has twice the threads at less than half the wattage.\n\nBe realistic about the 15W figure, because a 15W chip cannot sustain a high boost for long, so a long render or compile will settle at a modest speed while a 35W allowance holds more for longer. Nobody who wants peak single-thread speed should pay for this. For a quiet, flexible, well-ported office or home server box, I would buy it first.",
       "bestFor": "A quiet all-rounder that can serve as a desk, a router or a small server with two fast ports.",
       "pros": [
         "States a 15W TDP and two BIOS modes, so the heat budget is clear",
@@ -179,14 +175,14 @@
         },
         {
           "label": "Operating system",
-          "value": "Windows 11 Pro"
+          "value": "Pro edition of the operating system, preinstalled"
         },
         {
           "label": "Warranty",
           "value": "1-year warranty with 24-hour technical support"
         }
       ],
-      "description": "A configurable 15W to 25W TDP gives this its place in a guide about wattage, and it is the only pick that publishes both ends of a range for its chip. The Ryzen 5 3500U is an older four-core part, and Glorlin pairs it with 16GB of DDR4 that can reach 32GB, a 512GB NVMe drive and Windows 11 Pro. Wi-Fi 6 and Bluetooth 5.3 are newer than the wireless on several rivals.\n\nThree monitors run from two HDMI 2.0 ports and a USB-C port with DisplayPort, and the port list includes a second Type-C at USB 2.0 speed. What the machine does not say is the wired network speed, the stick arrangement or the number of memory slots, and for a purchase at this price those blanks matter. Compared with the BOSGAME E2 Plus it doubles the memory and the drive, and it also carries a shorter warranty than the GMKtec picks.\n\nThe 3500U is the same chip as in the budget picks at the lower caps, so a person paying this much for it is paying for the memory, the storage and the wireless, not for a faster processor. Anyone who wants more cores should step to the GMKtec M5 Ultra. For a desk, a home office or a study corner where the machine mostly browses, it is a calm, sensible choice.",
+      "description": "A configurable 15W to 25W TDP gives this its place in a guide about wattage, and it is the only pick that publishes both ends of a range for its chip. The Ryzen 5 3500U is an older four-core part, and Glorlin pairs it with 16GB of DDR4 that can reach 32GB, a 512GB NVMe drive and a preinstalled Pro edition of the operating system. Wi-Fi 6 and Bluetooth 5.3 are newer than the wireless on several rivals.\n\nThree monitors run from two HDMI 2.0 ports and a USB-C port with DisplayPort, and the port list includes a second Type-C at USB 2.0 speed. What the machine does not say is the wired network speed, the stick arrangement or the number of memory slots, and for a purchase at this price those blanks matter. Compared with the BOSGAME E2 Plus it doubles the memory and the drive, and it also carries a shorter warranty than the GMKtec picks.\n\nThe 3500U is the same chip as in the budget picks at the lower caps, so a person paying this much for it is paying for the memory, the storage and the wireless, not for a faster processor. Anyone who wants more cores should step to the GMKtec M5 Ultra. For a desk, a home office or a study corner where the machine mostly browses, it is a calm, sensible choice.",
       "bestFor": "A home office or study desk that wants 16GB, Wi-Fi 6 and a quiet 15W to 25W chip.",
       "pros": [
         "A published 15W to 25W TDP range lets you judge the heat and noise",
@@ -244,10 +240,6 @@
         {
           "label": "Support",
           "value": "Free U.S.-based technical support"
-        },
-        {
-          "label": "Size",
-          "value": "About 7 x 7 x 1.4 inches"
         }
       ],
       "description": "Six cores in a low-power T-series chip is the draw, and it is delivered in a business micro desktop that was built to be on for years. The i5-10500T carries a 35W rating on the family, which Dell does not print for this unit, so the sustained figure here is our reading of the part and not a stated number. A renewed unit from a Microsoft Authorized Refurbisher includes free U.S.-based technical support, which is a seller promise and not a manufacturer warranty.\n\nThe 16GB of memory and the 512GB drive are more than the shipping configuration of several new machines in this guide. No wired network speed is stated, no second drive slot is stated, and the Wi-Fi is described only as present. Against the GMKtec M5 Ultra it has three-quarters of the threads and no stated memory layout or 2.5G port, which is the trade for paying less.\n\nA renewed unit calls for a plan: clean the dust, consider fresh thermal paste, and treat the support as a seller service. A manufacturer warranty or a modern network means looking at the new machines. For an office desk, a family computer or a second home PC, a renewed OptiPlex is the least risky way to six cores for the money.",
@@ -368,13 +360,9 @@
         {
           "label": "Operating system",
           "value": "Windows 11 Pro, Ubuntu supported"
-        },
-        {
-          "label": "Size and weight",
-          "value": "About 6.3 x 6.3 x 3.9 inches, 0.74 pounds"
         }
       ],
-      "description": "Dual-channel memory is stated outright on this one, which is why it earns a place in a guide about getting the configuration right. BOSGAME fits 8GB of DDR4 in a stated dual-channel layout and allows 32GB, and the Ryzen 5 3501U, a four-core, eight-thread chip, handles ordinary desk work. Three screens run from two HDMI 2.0 ports and a USB-C output, and Gigabit Ethernet sits beside Wi-Fi 5.\n\nThe weak points are the 256GB SATA drive and the 8GB starting memory, both below the other picks, and a size of about 6.3 inches square and 3.9 inches tall that is chunkier than the GMKtec boxes. BOSGAME states no TDP, no noise figure and no warranty term here. Next to the Glorlin 3500U it has the same chip and half the memory and drive, and it is the one that tells you the layout.\n\nIt works best when you add a second memory stick and a bigger drive, at which point it becomes a very different machine. Anyone who wants a finished, well-appointed desktop out of the box should look at the GMKtec picks. For a secondary desk, a classroom machine or a project box that you plan to tune, it is a rational starting point.",
+      "description": "Dual-channel memory is stated outright on this one, which is why it earns a place in a guide about getting the configuration right. BOSGAME fits 8GB of DDR4 in a stated dual-channel layout and allows 32GB, and the Ryzen 5 3501U, a four-core, eight-thread chip, handles ordinary desk work. Three screens run from two HDMI 2.0 ports and a USB-C output, and Gigabit Ethernet sits beside Wi-Fi 5.\n\nThe weak points are the 256GB SATA drive and the 8GB starting memory, both below the other picks, and no published body size, so do not assume it is as small as the GMKtec boxes. BOSGAME states no TDP, no noise figure and no warranty term here. Next to the Glorlin 3500U it has the same chip and half the memory and drive, and it is the one that tells you the layout.\n\nIt works best when you add a second memory stick and a bigger drive, at which point it becomes a very different machine. Anyone who wants a finished, well-appointed desktop out of the box should look at the GMKtec picks. For a secondary desk, a classroom machine or a project box that you plan to tune, it is a rational starting point.",
       "bestFor": "A secondary desk or project box where a stated dual-channel layout and an upgrade path matter.",
       "pros": [
         "States dual-channel memory with an upgrade ceiling of 32GB",
@@ -385,7 +373,7 @@
       "cons": [
         "A 256GB SATA drive is slower than NVMe and fills up quickly",
         "No TDP, noise figure or warranty term is printed for this unit",
-        "A 6.3 inch square, 3.9 inch tall case is chunkier than the GMKtec boxes"
+        "No body size is published, so it may be bulkier than the GMKtec boxes"
       ],
       "rank": 6,
       "amazonUrl": "https://www.amazon.com/dp/B0DFWNT1NK?tag=electroguides-amz-20",
@@ -624,7 +612,7 @@
     },
     {
       "spec": "Windows 11 Pro",
-      "meaning": "The business tier of Windows, preinstalled on the Glorlin, both Dell units and the BOSGAME E2 Plus. It adds drive encryption and remote desktop.",
+      "meaning": "The business tier of Windows, preinstalled on both Dell units and the BOSGAME E2 Plus. It adds drive encryption and remote desktop.",
       "watchFor": "A licence that is not named, which may mean paying later."
     }
   ],

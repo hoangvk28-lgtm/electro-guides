@@ -8,7 +8,7 @@
   "lastUpdated": "2026-12-08",
   "readTime": "15 min",
   "introParagraphs": [
-    "Three hundred dollars is where an office mini PC can finally be chosen on merit and not on what it lacks. Sixteen gigabytes of memory turns up, ports get itemised, and a second monitor stops being an adventure in adapters. Yet the cap still asks you to give something up, and what it asks for is cover: the machines that look best on a spec sheet are often the ones with the thinnest promise behind them.",
+    "Three hundred dollars is where an office mini PC can finally be chosen on merit and not on what it lacks. Sixteen gigabytes of memory turns up, ports get itemised, and a second monitor stops being an adventure in adapters. Yet the cap still asks you to give something up, and what it asks for is cover: the machines that look best on paper are often the ones with the thinnest promise behind them.",
     "That trade shapes the whole shortlist. A renewed business desktop offers six cores and a proper port panel, and it comes with a seller's terms. A new box offers a printed warranty and a newer wireless card, and it ships eight gigabytes with a slot to fill. A bundle with a monitor in the box saves a second purchase and puts the money in a screen. Each is a reasonable answer to a different office.",
     "The base office guide in this range owns the argument about memory arrangement and ports, and this one owns the cost of the cap. We read each machine for how its memory is configured, what its ports are, how its wireless is built and what stands behind it, and we name the trade that each one makes. Gaming labels, AI claims and boost clocks stay out of a decision about spreadsheets."
   ],
@@ -112,10 +112,6 @@
         {
           "label": "Warranty",
           "value": "1 year on the entire device and 3-year support for key components"
-        },
-        {
-          "label": "Weight",
-          "value": "About 2 pounds"
         }
       ],
       "description": "BOSGAME prints the three things an office buyer should want to see on a new box: two SODIMM slots up to 64GB, an extra NVMe slot and a split warranty of a year on the whole device with three years of support for key components. The Ryzen 5400U has four cores and eight threads at up to 4.0GHz, and the two 2.5 Gigabit Ethernet ports are described as such here, unlike the sibling model whose title and description disagree. Three 4K monitors run from HDMI 2.0, DisplayPort and USB-C with PD 3.0.\n\nThe cap shows in the starting configuration: 8GB of memory in one stick, a 256GB SATA drive and Wi-Fi 5. A matched second stick fixes the memory for the price of a module, and the NVMe slot gives a fast second drive somewhere to go. Compared with the HP EliteDesk 800 G6 it gives up cores for a printed warranty, and none of the renewed machine's front-panel USB speed.\n\nThe second Ethernet port is wasted on a plain desk, and nobody should pay for it unless the network uses it. For a small office that wants a new, covered, quiet machine with a clear upgrade path and a pair of monitors, this is the one I would choose, and the three-year component cover is the bit that lets me recommend it for years. A desk that wants a faster processor than four cores at 4.0GHz will find this the ceiling, and should step up to the renewed HP.",

@@ -9,7 +9,7 @@
   "readTime": "15 min",
   "introParagraphs": [
     "A sign computer has a strange job. It must draw the same screen for sixteen or twenty-four hours a day, restart itself when the shop's power flickers, and do all of it behind a television where nobody will ever touch it. The test of a good one is how little you hear from it after the first month, which is the opposite of how most computers are judged.",
-    "That changes what matters. Raw speed hardly counts when the content is a looping video or a web page, while display outputs, the exact resolution and refresh rate they carry, and the machine's reaction to heat count for a great deal. A box tucked into a hot cabinet behind a panel behaves very differently from the same box on an open desk, and most listings are written as if the second case were the only one.",
+    "That changes what matters. Raw speed hardly counts when the content is a looping video or a web page, while display outputs, the exact resolution and refresh rate they carry, and the machine's reaction to heat count for a great deal. A box tucked into a hot cabinet behind a panel behaves very differently from the same box on an open desk, and most descriptions are written as if the second case were the only one.",
     "So this guide reads mini PCs as appliances. We care about the outputs and what they can drive, the storage that has to survive constant small writes, whether the machine can start itself without a person, and the cooling design that decides how it copes behind a screen. Gaming and creative labels have been ignored throughout, since they do nothing for a menu board."
   ],
   "expertTake": "Work out the resolution and the number of screens first, then check that the outputs can carry them at the refresh rate you need. After that, choose the cooling for the place the box will live, because an enclosed mount behind a warm panel is where a fanless design earns its keep or a fan design suffers. Finally, confirm the machine can power itself on after an outage. Ignore the processor generation: a sign does not need it.",
@@ -296,10 +296,6 @@
         {
           "label": "Warranty",
           "value": "3-year limited warranty"
-        },
-        {
-          "label": "Size and weight",
-          "value": "5.04 x 5 x 1.69 inches, 1.87 pounds"
         }
       ],
       "description": "The C3 names digital signage and 7x24 commercial use directly, and it backs that up with a three-year limited warranty. The chip is an older Intel Core i3-5005U with a 15W TDP, which is enough to loop video and web content and nowhere near what a 4K wall needs. Its two HDMI ports top out at 2560x1600 at 60Hz, so this is a 1080p or 1440p sign machine, not a 4K one.\n\nStorage is its strongest card: a 512GB M.2 drive plus a 2.5-inch SATA slot, for up to 4TB in total, and memory that goes to 32GB. A cooling fan is fitted and described as optimised for low-TDP chips, with no noise figure given. Beside the MeLE Quieter 4C it has a bigger drive and a longer warranty, a fan, and an older processor that struggles with modern 4K video codecs.\n\nThe resolution limit decides who should skip it. A buyer building a 4K menu board or a video wall will hit the 2560x1600 ceiling immediately, and a project that needs AV1 playback will find the older graphics unsuitable. For a standard 1080p information screen in a lobby it is entirely adequate, and the warranty and the double storage path make it a calm, boring choice.",
@@ -410,7 +406,7 @@
     },
     {
       "criterion": "Mounting and the heat behind a panel",
-      "explanation": "Most signs sit on the back of a television, where the panel's own warmth adds to the box's. The MeLE pair includes a VESA mount and measures 0.95 and 0.72 inches thick, the GEEKOM Air12 and NUC 14 Essential state no bracket, and the origimagic C3 at 1.69 inches is the thickest here. Leave an air gap behind any enclosure and prefer the thinnest passive box when the cabinet is tight."
+      "explanation": "Most signs sit on the back of a television, where the panel's own warmth adds to the box's. The MeLE pair includes a VESA mount and measures 0.95 and 0.72 inches thick, the GEEKOM Air12 and NUC 14 Essential state no bracket, and the origimagic C3 states no body size, so check its depth against the cabinet. Leave an air gap behind any enclosure and prefer the thinnest passive box when the cabinet is tight."
     }
   ],
   "howWeEvaluated": [
@@ -616,7 +612,7 @@
     },
     {
       "spec": "7x24 use",
-      "meaning": "A marketing phrase for continuous running, claimed by MeLE and origimagic. It is not a certification and carries no standard.",
+      "meaning": "A marketing phrase for continuous running, claimed by MeLE and origimagic. No certification or standard sits behind it.",
       "watchFor": "A continuous use claim with no warranty or endurance figure beside it."
     }
   ],

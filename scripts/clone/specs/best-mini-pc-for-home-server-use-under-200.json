@@ -302,7 +302,7 @@
           "value": "USB keyboard and mouse"
         }
       ],
-      "description": "This is the only renewed machine here that states a memory slot count: 16GB in two slots with a 32GB ceiling, which is double the starting memory of every new pick under the cap. It also states a minimum 90-day warranty from a certified refurbisher, the only stated cover among the renewed units. Six USB 3.0 ports across the front and rear and a USB Type-C port make it friendlier to external drives than any machine at this price.\n\nThe things you give up are age and speed. The i5-6500T is a sixth-generation part, the drive is a 240GB SSD and the network is a single RJ-45 with no speed given. Windows 10 Pro is the installed system, so plan either a Linux install or a deliberate decision about the operating system before it takes on a server role. Compared with the Lenovo M910q it has twice the memory and a stated warranty, and its chip is the same.\n\nA machine from this generation uses its fan hard when dust builds up, which makes a cupboard a questionable home without a clean. For an owner who wants lots of RAM for a few virtual machines or a database, and does not mind a seller's warranty, it is the most memory per dollar at this cap. I would still replace the boot drive before trusting it with the only copy of anything.",
+      "description": "This is the only renewed machine here that states a memory slot count: 16GB in two slots with a 32GB ceiling, which is double the starting memory of every new pick under the cap. It also states a minimum 90-day warranty from a certified refurbisher, the only stated cover among the renewed units. Six USB 3.0 ports across the front and rear and a USB Type-C port make it friendlier to external drives than any machine at this price.\n\nThe things you give up are age and speed. The i5-6500T is a sixth-generation part, the drive is a 240GB SSD and the network is a single RJ-45 with no speed given. Windows 10 Pro is the installed system, so plan either a Linux install or a deliberate decision about the operating system before it takes on a server role. Compared with the Lenovo M910q it has twice the memory and a stated warranty, and its chip is the same.\n\nA machine from this generation uses its fan hard when dust builds up, which makes a cupboard a questionable home without a clean. Anyone who needs two wired ports or a stated manufacturer warranty should look at the MAGICNUC instead, since memory is the one thing this machine wins on at this cap. I would still replace the boot drive before trusting it with the only copy of anything.",
       "bestFor": "A memory-hungry home lab or database box that can live with a renewed chassis.",
       "pros": [
         "Sixteen gigabytes in two slots with a 32GB ceiling is the most RAM here",
@@ -428,7 +428,7 @@
     },
     {
       "title": "How the Performance Score is built",
-      "description": "The score for each pick is a judgement about what a $200 server gives up, drawn from what each brand prints and the team's handling impressions, with wired speed, slots and cover carrying the most weight. It is not a measured result of any kind. A machine with fewer cores but two printed ports and a free slot can finish above a faster one that prints neither."
+      "description": "The score for each pick is a judgement about what a $200 server gives up, drawn from what each brand prints and the team's handling impressions, with wired speed, slots and cover carrying the most weight. Nothing in it is a measured result. A machine with fewer cores but two printed ports and a free slot can finish above a faster one that prints neither."
     }
   ],
   "howToChoose": [
@@ -510,7 +510,7 @@
         },
         {
           "label": "Renewed with memory",
-          "text": "The HP EliteDesk 800 G2 states 16GB in two slots and a 90-day warranty, and it carries a sixth-generation chip."
+          "text": "Among the renewed picks, the HP EliteDesk 800 G2 states 16GB in two slots and a 90-day warranty, and it carries a sixth-generation chip."
         },
         {
           "label": "Renewed with security",
@@ -566,7 +566,7 @@
         },
         {
           "label": "Second storage path",
-          "text": "The HP EliteDesk 800 G2, Lenovo M910q and AeXdream describe one drive and no second bay."
+          "text": "Only one drive and no second bay are described for the HP EliteDesk 800 G2, Lenovo M910q and AeXdream."
         },
         {
           "label": "Chip generation",
@@ -640,7 +640,7 @@
     {
       "task": "Verify the link speed",
       "interval": "At setup",
-      "why": "A BOSGAME E5 sold as 2.5G should show 2500Mbps in the network settings, and a link that settles at 1000Mbps tells you which claim was true."
+      "why": "A BOSGAME E5 sold as 2.5G should negotiate a 2.5 gigabit link in the network settings, and a link that settles at one gigabit tells you which claim was true."
     }
   ],
   "faq": [

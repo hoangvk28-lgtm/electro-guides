@@ -36,7 +36,7 @@ const CLAIMS=[
  ["HDR10+",[/hdr10\s*\+/i]],
  ["HLG",[/\bhlg\b/i]],
  ["AirPlay",[/air ?play/i]],
- ["Gigabit Ethernet",[/gigabit/i]],
+ ["Gigabit Ethernet",[/gigabit/i,/1000 ?m/i,/\bgbe\b/i,/1 ?gbps/i]],
  ["ANSI grade",[/ansi[ /]*(bhma)?[ ]*grade|bhma[ ]*(ansi)?[ ]*grade/i,/grade [123]\b/i]],
  ["BHMA",[/bhma/i]],
  ["Matter",[/\bmatter\b/i]],
@@ -64,7 +64,10 @@ const CLAIMS=[
  ["dual channel",[/dual.channel/i]],
  ["fanless",[/fanless/i,/passive(ly)? cool/i]],
  ["Windows Pro",[/windows 11 pro/i,/win ?11 ?pro/i]],
- ["2.5GbE",[/2\.5 ?g(be|b|igabit)/i,/2\.5g lan/i]],
+ // Wave 8: the records say "2.5G", "2.5G dual RJ45" and "1000M LAN" where copy
+ // says 2.5GbE and Gigabit Ethernet. Writer E called five flags false and was
+ // right on all five; the patterns were the fault.
+ ["2.5GbE",[/2\.5 ?g\b/i,/2\.5 ?gbe/i,/2\.5g lan/i,/2500 ?m/i]],
  ["photoelectric",[/photo ?electric/i]],
  ["ionisation",[/ioni[sz]ation/i]],
  ["UL 217",[/ul ?217/i]],

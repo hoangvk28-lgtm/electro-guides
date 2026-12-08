@@ -48,10 +48,6 @@
         {
           "label": "Displays",
           "value": "Dual 4K 60Hz via HDMI 2.0"
-        },
-        {
-          "label": "Size and weight",
-          "value": "5.04 x 5.04 x 2.05 inches, 1.1 pounds"
         }
       ],
       "description": "A boot drive in the M.2 slot and a data drive in a 2.5-inch bay is the layout that makes this the only pick here that suits a mirrored volume or a drive plus a cheap spinning backup. KAMRUI states M.2 expansion to 2TB and a 2.5-inch SATA SSD or HDD to 2TB, which is 4TB across two paths. The N5095 has four cores and four threads at up to 2.9GHz and draws very little for a box left on all year.\n\nWhat the cap takes is memory growth and network speed. Sixteen gigabytes of LPDDR4X is built onto the board and no slot is described, so the 16GB is final, and the single gigabit port is the only wired link. Against the GMKtec G10 below, it trades the 2.5G port and the memory slots for a second drive bay and a simpler chip. KAMRUI states no warranty term.\n\nIt is not a router and it is not a virtual machine host, and a user who plans either should look at the G10. As a quiet file store with a mirrored pair of disks and a Home Assistant box on the side, it is the most sensible layout I could find at the price. Put the cheap disk in the bay and keep the SSD for the system.",

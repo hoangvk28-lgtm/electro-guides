@@ -9,7 +9,7 @@
   "readTime": "15 min",
   "introParagraphs": [
     "Three hundred dollars is where a Plex server finally has a real choice to make, and the choice is between two kinds of machine. One is a renewed business desktop with six cores and a roomy drive, built years ago and carrying a seller's promise. The other is a new, tiny box with four cores, a recent video block and a manufacturer's warranty. Both are sold as media servers, and they fail in different ways.",
-    "The renewed machine copes with load and ages in the fan and the paste. The new one understands the newest formats and runs out of cores sooner, and it often arrives with a drive too small for a library. Which one suits you depends on what your clients ask the server to do, and on whether the library lives on the machine or somewhere else. The usual spec sheet makes neither point.",
+    "The renewed machine copes with load and ages in the fan and the paste. The new one understands the newest formats and runs out of cores sooner, and it often arrives with a drive too small for a library. Which one suits you depends on what your clients ask the server to do, and on whether the library lives on the machine or somewhere else. The usual headline specifications make neither point.",
     "The base Plex guide in this range owns the case for transcoding and for fixing the client first. This one owns what the cap forces you to give up, named for each pick. We read the graphics, the cores, the library storage and the cover, and we have kept out any machine whose chip could not convert video in hardware and any unit sold as a kit without memory or a drive."
   ],
   "expertTake": "Start by deciding where the library lives, because it changes the whole choice. If it sits on a NAS, the server needs only a reliable wired port and a good video block, and a new four-core box is enough. If it sits on the machine, you need a drive bay or a big first disk. Then pick between six renewed cores and a stated warranty, and expect to give up one of them.",
@@ -52,19 +52,15 @@
         {
           "label": "Support",
           "value": "Free U.S.-based technical support"
-        },
-        {
-          "label": "Size",
-          "value": "About 7 x 7 x 1.4 inches"
         }
       ],
-      "description": "A tenth-generation six-core chip and a 512GB drive is the newest, roomiest renewed combination at this cap, and it puts the Plex database and a good chunk of a library on one machine. The i5-10500T is a low-power part from a family of office desktops that stay on all day, and it is two generations newer than the sixth-generation chips on the cheaper end. A Microsoft Authorized Refurbisher renews it and attaches free U.S.-based technical support.\n\nThe support is a seller service and not a manufacturer warranty, and no wired speed, memory layout or bay count is printed. Those gaps are the price of paying less. Beside the HP EliteDesk 800 G4 it has the newer chip and the larger drive, and it states its refurbisher, which the HP does not. A 7 inch, 1.4 inch case fits behind a monitor or on a shelf.\n\nThe cap shows in what it leaves out: no AV1 decoding, because a tenth-generation chip predates it, and no stated place to add a second drive. A library that outgrows 512GB goes to a USB disk or a NAS. For a Plex server serving H.264 and HEVC to a handful of clients, it is the machine I would start from, and the refurbisher's support is more than most renewed sellers print.",
+      "description": "A tenth-generation six-core chip and a 512GB drive is the newest, roomiest renewed combination at this cap, and it puts the Plex database and a good chunk of a library on one machine. The i5-10500T is a low-power part from a family of office desktops that stay on all day, and it is two generations newer than the sixth-generation chips on the cheaper end. A Microsoft Authorized Refurbisher renews it and attaches free U.S.-based technical support.\n\nThe support is a seller service and not a manufacturer warranty, and no wired speed, memory layout or bay count is printed. Those gaps are the price of paying less. Beside the HP EliteDesk 800 G4 it has the newer chip and the larger drive, and it states its refurbisher, which the HP does not. A micro-desktop case fits behind a monitor or on a shelf.\n\nThe cap shows in what it leaves out: no AV1 decoding, because a tenth-generation chip predates it, and no stated place to add a second drive. A library that outgrows 512GB goes to a USB disk or a NAS. For a Plex server serving H.264 and HEVC to a handful of clients, it is the machine I would start from, and the refurbisher's support is more than most renewed sellers print.",
       "bestFor": "A Plex server with a mid-size local library and several clients, on a renewed six-core chassis.",
       "pros": [
         "A tenth-generation six-core chip is the newest renewed silicon here",
         "A 512GB SSD holds the database and a good part of a library",
         "A Microsoft Authorized Refurbisher includes free U.S.-based support",
-        "A 7 x 7 x 1.4 inch business chassis fits a shelf easily"
+        "A compact business chassis fits a shelf without any fuss"
       ],
       "cons": [
         "No wired speed, memory layout or bay count is printed at all",
@@ -236,10 +232,6 @@
         {
           "label": "Ports",
           "value": "Four USB 3.2 and two HDMI 2.0"
-        },
-        {
-          "label": "Size and weight",
-          "value": "5.04 x 5.04 x 2.05 inches, 1.1 pounds"
         }
       ],
       "description": "A 2.5-inch bay inside a Plex server is a practical thing to own, because a cheap spinning disk makes a multi-terabyte library affordable without any external box. KAMRUI states an M.2 slot and a 2.5-inch SATA SSD or HDD bay, each to 2TB, which makes this the only pick here with an internal path to bulk storage. The N5095 has four cores at up to 2.9GHz and 16GB of LPDDR4X.\n\nWhat the cap takes is video support and cover. KAMRUI does not state AV1 decoding or name a video block, and the N5095 is a Gemini Lake-era design, so conversions are the weak point, and no warranty term is stated. The memory is soldered LPDDR4X with no slot described. Against the GMKtec G3S it has more memory, a bulk bay and an older graphics part.\n\nIt makes sense as a direct-play server for a big H.264 library kept on its own disk, where conversion rarely happens. A household with remote viewers or HDR content should skip it, because four older cores will not carry a conversion. If your plan is a library on the machine and clients that play everything directly, nothing else in the cap makes that plan as tidy.",
@@ -360,17 +352,13 @@
         {
           "label": "Operating system",
           "value": "Windows 11 64-bit"
-        },
-        {
-          "label": "Size",
-          "value": "7 x 7 x 1.25 inches"
         }
       ],
-      "description": "The EliteDesk 800 G4 is the proven six-core business chassis, and in this guide it ranks last because the newer machines above it either cost the same and know more or add a stated cover. An i5-8500T with six cores and 16GB of DDR4 will hold several Plex conversions, and the 1.25 inch case is the thinnest here. A 256GB NVMe drive is the smallest first drive among the renewed picks.\n\nThe seller states no wired speed, no bay count, no warranty term and no refurbisher, so the buyer knows little beyond the chip and the memory. It is the same machine that ranks first in our cheaper Plex guide, and at this cap it competes with a tenth-generation Dell that costs a little more. Beside the Dell OptiPlex 3080 it has an older chip and half the drive.\n\nThe case for it at $300 is a lower price than the 3080 on the days it appears, and the proven chassis. Nobody who wants a stated support line should choose it over the Dell. Clean the dust, plan a repaste and keep the library off the boot drive, and it will serve a small household for years.",
+      "description": "The EliteDesk 800 G4 is the proven six-core business chassis, and in this guide it ranks last because the newer machines above it either cost the same and know more or add a stated cover. An i5-8500T with six cores and 16GB of DDR4 will hold several Plex conversions, and the business micro case is compact. A 256GB NVMe drive is the smallest first drive among the renewed picks.\n\nThe seller states no wired speed, no bay count, no warranty term and no refurbisher, so the buyer knows little beyond the chip and the memory. It is the same machine that ranks first in our cheaper Plex guide, and at this cap it competes with a tenth-generation Dell that costs a little more. Beside the Dell OptiPlex 3080 it has an older chip and half the drive.\n\nThe case for it at $300 is a lower price than the 3080 on the days it appears, and the proven chassis. Nobody who wants a stated support line should choose it over the Dell. Clean the dust, plan a repaste and keep the library off the boot drive, and it will serve a small household for years.",
       "bestFor": "A Plex server where the cheapest eighth-generation six-core chassis is the aim.",
       "pros": [
         "Six cores in an eighth-generation chip suit a few simultaneous conversions",
-        "A 1.25 inch chassis is the thinnest of the six picks here",
+        "A business micro chassis is compact and shelf friendly in size",
         "Sixteen gigabytes of DDR4 and an NVMe drive run the database well",
         "A proven business design built for long daily running hours"
       ],
