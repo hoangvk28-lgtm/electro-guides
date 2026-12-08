@@ -192,3 +192,43 @@ Report back with: slugs done, tool calls per article, first-draft words, the
 near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
 
+
+## Pool notes from Stage A, read before you start
+
+107 distinct products across the 17 pools. Under-cap counts, and `underCap` is
+the only price field you may act on:
+
+```
+under-75   17 items,  7 under cap     under-100  17 items, 11 under
+under-150  18 items, 16 under cap     under-250  16 items, 15 under
+dorm-rooms-under-75        21, 12 under   -under-100  19 items, 14 under
+small-counters-under-75    17,  6 under   -under-100  16 items, 10 under
+seniors-large-buttons-under-75  17, 6 under  -under-100  16 items, 9 under
+```
+
+Three caps sit at 6 or 7 under-cap items: `under-75`, `small-counters-under-75`
+and `seniors-with-large-buttons-under-75`. None is below the floor, but none has
+margin either, so check each candidate against the slug before you count it: a
+0.7 cubic foot oven is not automatically a small-counter pick, and a touch
+keypad is not a large-button control.
+
+What the filter caught, because it tells you what the pools are made of:
+
+- **Cookware is the largest false pool in this category.** Splatter covers,
+  guards and colanders, all naming a microwave in their titles.
+- **The "quiet microwave" keyword returned three novelty coffee mugs** with the
+  word quiet printed on them, plus a music album called Microwave Dreams, a
+  cookbook and a market research report. An adjective in a keyword searches the
+  whole catalogue. All filtered.
+- Mini fridge stands and microwave carts, from the dorm keywords.
+- Spare parts: oven light bulbs, a grease filter, a turntable motor.
+
+What the filter deliberately did NOT catch, and is therefore yours:
+
+- **"air fryer" is not a reject term here**, because a microwave with an air fry
+  mode is a real product in these pools and several Toshiba and BLACK+DECKER
+  combos are in your lineups' reach. You decide whether a unit is primarily a
+  microwave. A Nuwave Bravo toaster-oven-with-air-fryer is not.
+- **Over-the-range and built-in units are in every pool.** They are the product
+  in `best-over-the-range-microwave` and off class everywhere else, including a
+  24 inch built-in wall oven combination that is neither.

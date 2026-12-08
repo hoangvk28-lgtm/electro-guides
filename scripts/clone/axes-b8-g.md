@@ -195,3 +195,46 @@ Report back with: slugs done, tool calls per article, first-draft words, the
 near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
 
+
+## Pool notes from Stage A, read before you start
+
+62 distinct products across the 14 pools, the cleanest of wave 8. Under-cap
+counts, and `underCap` is the only price field you may act on:
+
+```
+under-50   17 items, 10 under cap     under-100  19 items, 16 under
+under-150  19 items, 18 under cap
+rentals-under-50            18, 11 under   -under-100  16 items, 13 under
+carbon-monoxide-under-50    17,  9 under   -under-100  15 items, 13 under
+false-alarms-under-50       18, 10 under   -under-100  18 items, 16 under
+```
+
+Two things from the corpus that bear directly on your hardest guides:
+
+- **UL 217 is named in a lot of these records**, including the tenth edition on
+  several Heiman, X-Sense and SITERLINK units, and UL 2034 on the CO side. So
+  the standard claim is often checkable here, which makes it all the more
+  important that you only state it where that product's own record names it.
+  `claim-provenance.mjs` checks every one.
+- **Photoelectric sensing is named by most of the pool**, and dual-beam
+  photoelectric by a couple of SITERLINK units. That gives
+  `that-stops-false-alarms` a real axis rather than a guessed one. Nothing in
+  the corpus names ionisation, so do not frame the guide as a choice between
+  the two unless a pick states it.
+
+What the filter caught, and one of them matters more than its count:
+
+- **Three hidden cameras disguised as smoke detectors**, sold as nanny cams.
+  Filtered, and worth knowing they exist in this market: if anything
+  camera-shaped reaches you, it is not an alarm.
+- A Tuya combustible gas and air quality monitor, which is a different device.
+
+What is yours by hand:
+
+- **CO-only units are in every pool**: several Kidde COPDW, COBD and Heiman CO
+  detectors. They belong in the CO guides only alongside a smoke sensor, and
+  nowhere else. In a smoke guide a CO-only alarm is padding however honestly
+  labelled, and in this category that is worse than untidy.
+- Multi-packs are common, from 1-pack to 12-pack of the same model. Rank the
+  model once and say what the pack options are rather than ranking two packs of
+  one alarm as two picks.

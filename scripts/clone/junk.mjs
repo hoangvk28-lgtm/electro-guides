@@ -361,6 +361,58 @@ const WRONG_CATEGORY = {
     "wifi router", "mesh wifi", "air purifier", "air fryer", "blender",
     "robot vacuum", "smart plug", "video doorbell",
   ],
+  // A mini PC pool is clean by the standards of this site: 135 distinct items
+  // and six contaminants. Every phrase below tested against all 135 kept
+  // titles. TESTED AND REJECTED: "vesa mount", which hit 8 items of which
+  // SEVEN are real mini PCs advertising VESA mounting as a feature they have.
+  // That is section 4b's rule exactly: a phrase naming a thing the product HAS
+  // always matches real products. Also rejected: "bay nas", because the
+  // AOOSTAR WTR PRO is a NAS-shaped mini PC and a legitimate candidate for the
+  // home server guides. "nas storage" was rejected for the same reason on the
+  // second try, because it hit the AOOSTAR too; "bay nas storage" matches the
+  // Asustor's "2 Bay NAS Storage" and not the AOOSTAR's "4+2 Bay NAS Mini PC".
+  "mini-pc": [
+    "server rack", "dummy plug", "bay nas storage", "back-to-back",
+    "wall mount or vesa", "smart tv box",
+    // Inherited from computers-laptops.
+    "soundbar", "wireless earbuds", "over ear headphones", "projector screen",
+    "wifi router", "mesh wifi", "air purifier", "air fryer", "blender",
+    "robot vacuum", "smart plug", "video doorbell",
+  ],
+  // A microwave pool is the accessory and cookware aisle, plus whatever the
+  // modifier in the slug drags in. "quiet microwave" returned three novelty
+  // COFFEE MUGS with the word quiet on them, which is wave 7's hiking-trousers
+  // lesson arriving in a kitchen: a keyword carrying an adjective searches the
+  // whole catalogue. All tested against the 107 kept titles.
+  "microwave": [
+    // Furniture a dorm microwave search returns.
+    "fridge stand", "microwave stand", "microwave organizer",
+    // Novelty goods the adjective pulled in, plus a book, a market report and
+    // a music album titled Microwave Dreams.
+    "coffee mug", "ceramic mug", "cookbook", "world outlook",
+    "microwave dreams",
+    // Cookware, which is the single largest false pool in this category.
+    "splatter cover", "splatter guard",
+    // Spare parts for the ovens themselves.
+    "light bulb", "grease filter", "turntable motor",
+    // Inherited from kitchen-electronics. NOT "air fryer": a microwave with an
+    // air fry mode is a real product here and the writer decides whether it is
+    // primarily a microwave.
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "wifi router", "mesh wifi", "external hard drive",
+    "air purifier", "robot vacuum", "keyboard", "computer mouse",
+  ],
+  // A smoke detector pool is the cleanest of the three: 62 distinct items and
+  // four contaminants, of which THREE are hidden cameras disguised as smoke
+  // detectors. Ranking one of those would be both off class and, in a safety
+  // category, materially misleading. All tested against the 62 kept titles.
+  "smart-smoke-detector": [
+    "nanny cam", "security camera", "detector camera", "air quality monitor",
+    // Inherited from smart-home.
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "external hard drive", "air fryer", "blender",
+    "robot vacuum", "keyboard", "computer mouse",
+  ],
   // A smart lock pool is the cleanest new category this site has fetched: 144
   // distinct items and five contaminants. Every phrase tested against all 144
   // kept titles. Not present because they matched NOTHING in this corpus, and

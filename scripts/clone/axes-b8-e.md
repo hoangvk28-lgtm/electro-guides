@@ -190,3 +190,41 @@ Report back with: slugs done, tool calls per article, first-draft words, the
 near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
 
+
+## Pool notes from Stage A, read before you start
+
+135 distinct products across the 18 pools, and the corpus is clean by this
+site's standards: six contaminants in all. Every pool holds 15 or more real
+items except the ones noted below. `underCap` is the only price field you may
+act on.
+
+```
+under-200        25 items, 20 under cap    under-300   23 items, 21 under
+under-500        20 items, 17 under cap    under-700   22 items, 21 under
+home-server-use-under-200   18, 13 under   -under-300  23 items, 21 under
+office-work-under-200       26, 21 under   -under-300  26 items, 24 under
+plex-transcoding-under-200  29,  6 under   -under-300  30 items, 12 under
+```
+
+- **`for-plex-transcoding` and its two caps were re-fetched** on Quick Sync and
+  media-server keywords, because the first fetch gave the base guide 15 items
+  and the under-200 cap only 4 under cap. They are now 34, 29 and 30 items.
+  Read those compact files fresh; they have changed since the brief was written.
+- `for-vesa-mounting-behind-a-monitor` was re-fetched for the same reason and is
+  now 29 items. Its first pool was half brackets, which is the collision this
+  profile exists for.
+- Two phrases were tested and REJECTED during Stage A, and both tell you
+  something about this category: `vesa mount` hit 8 items of which SEVEN were
+  real mini PCs advertising VESA mounting as a feature they have, and `bay nas`
+  hit the AOOSTAR WTR PRO, which is a NAS-shaped mini PC and a legitimate
+  candidate for your home server guides. Expect records to advertise the mount
+  and expect NAS-style machines to be real.
+- The corpus carries a lot of **barebones** units (AOOSTAR, msi Cubi and
+  others) that state no RAM and no SSD. In a capped guide they are not a pick,
+  because the buyer still has to buy parts the cap does not cover. Say so if you
+  mention one.
+- It also carries **stick PCs** (MeLE PCG02, HiGOLE and similar) and **used
+  enterprise micro desktops** (HP EliteDesk, Dell OptiPlex, Lenovo ThinkCentre).
+  Both are real and both are a different purchase; the stick ones will crowd
+  `best-fanless-mini-pc` in particular, so decide early whether that guide
+  ranks them and say which each pick is.
