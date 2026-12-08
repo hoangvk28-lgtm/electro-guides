@@ -12,6 +12,10 @@
 //  * A NEGATION IS NOT A CLAIM. "No Dolby Vision claim" and "HDR10+ named, no
 //    Dolby Vision" are the copy doing exactly the right thing. A first version
 //    flagged 11 products and every one was either a negation or the case below.
+//  * A RECORD MAY USE A VERB WHERE THE COPY USES AN ADJECTIVE. Wave 9: a record
+//    says "The HEPA filter can be washed and reused" where the copy says
+//    "washable", and another says "picking up small liquid spills" where the
+//    copy says wet/dry. Both correct, gate wrong. Eighth such round.
 //  * A RECORD MAY USE ANOTHER WORD ENTIRELY. Wave 8: a Nostalgia record says
 //    "rotating glass carousel" where the copy says "rotating carousel", and a
 //    Panasonic record says "Genius Technology" and "advanced sensor tech" where
@@ -74,6 +78,28 @@ const CLAIMS=[
  ["UL 2034",[/ul ?2034/i]],
  ["10-year sealed battery",[/10.?year/i,/ten.?year/i]],
  ["interconnect",[/interconnect/i]],
+ // Vacuum and air claims, added wave 9. The gate checked FIVE claims across 16
+ // handheld vacuum guides before these existed, while the brief told the writer
+ // the gate would check its HEPA claims. It would not have. Second time in two
+ // waves that this gate had nothing to say about a whole cluster: when a wave
+ // opens a category, add its claim words BEFORE the audit, not after.
+ ["HEPA",[/\bhepa\b/i,/h1[123]\b/i]],
+ ["washable filter",[/washable/i,/rinsable/i,/water.?washable/i,/can be washed/i,/wash(ed)? (and|&) reuse/i,/rinse/i]],
+ ["cyclonic",[/cyclon/i,/vortex/i]],
+ ["motorised brush",[/motori[sz]ed[\w ]{0,14}(brush|head|tool|roller)/i,/power(ed)? brush/i,/brushroll/i,/electric brush/i]],
+ ["brushless motor",[/brushless/i]],
+ ["multi-stage filtration",[/multi.?(stage|level|layer)/i,/triple.?(level|stage)/i,/[0-9].?stage filtration/i]],
+ ["wet and dry",[/wet (and|&|\/) ?dry/i,/wet.dry/i,/liquid/i,/spills?/i,/water pick/i]],
+ ["IPX / IP rating",[/\bipx?[0-9]{1,2}\b/i]],
+ ["UL / ETL listed",[/\bul\b/i,/\betl\b/i,/\bce\b/i,/fcc/i]],
+ // "750lm/m" has no word boundary between the digit and the l, so /\blm\b/
+ // missed a figure the record prints. Ninth false positive of this gate's
+ // career, same mechanism.
+ ["lumens",[/lumen/i,/\blm\b/i,/[0-9]\s*lm/i,/lm\s*\/\s*(m|ft)/i]],
+ ["CRI",[/\bcri\b/i,/\bra ?9[0-9]/i,/colou?r rendering/i]],
+ ["COB",[/\bcob\b/i,/dotless/i]],
+ ["RGBIC / addressable",[/rgb.?ic/i,/addressable/i,/\bic\b/i]],
+ ["kelvin",[/\b[0-9]{4} ?k\b/i,/kelvin/i]],
 ];
 const NEG=/\b(no|not|never|without|none|absent|silent|unstated|unpublished|lacks?|missing)\b[^.]{0,40}$|^[^.]{0,60}\b(no|not|never|without)\b/i;
 let checked=0,bad=0;

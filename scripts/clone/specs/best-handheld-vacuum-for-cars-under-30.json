@@ -59,12 +59,12 @@
       "bestFor": "A driveway or garage detail where the car is parked at the socket and the runtime must not matter.",
       "pros": [
         "A 16 foot cord on a 12V socket means the runtime is unlimited",
-        "An extension hose lets the body rest on a seat while the tip reaches",
+        "An extension hose parks the body on a seat while the tip reaches",
         "Crevice and brush tools cover seat rails, upholstery and floor mats",
         "The filter is washable and reusable, so there are no parts to buy"
       ],
       "cons": [
-        "At 2.47 pounds as shipped it is the heaviest body in the guide",
+        "Weightiest body in the guide at 2.47 pounds as shipped, corded or not",
         "No cup volume is printed, so the number of empties is a guess",
         "It needs a working 12V socket, so a self-serve bay is out of reach"
       ],
@@ -360,7 +360,7 @@
         },
         {
           "label": "Filter",
-          "value": "Metal filter plus washable HEPA-labelled"
+          "value": "Metal filter plus HEPA-labelled, washing not stated"
         },
         {
           "label": "Accessories",
@@ -375,16 +375,16 @@
           "value": "One-touch"
         }
       ],
-      "description": "AHNR keeps its kit together in a dedicated storage bag and backs it with a dual filter, a metal stage for larger particles and a washable one labelled HEPA for fine dust, which is the best filter stack and the best tool storage at this cap in one box. It prints 30 minutes of continuous use from a 5200 mAh battery that charges in about 3 hours over Type-C, and the body is 1.01 pounds. A built-in LED helps with the dark gaps under seats, and the one-touch cleaning design drops the cup contents without a hand in them.\n\nThe maker prints 16000 PA and 84000 rpm, both its own numbers, and lists 6 accessories for four functions: vacuuming, blowing, inflating and vacuum compression. No cup volume is printed, which is the figure that would let you set it against the 170 mL cups of the Voice-tank and HAUSMEISTER. The runtime has no mode, so read it as the gentle setting, which makes it comparable with the stated Eco figures of the others.\n\nThe bag is the feature I would remember, because a vacuum in a boot is only as useful as the kit that travels with it. The metal filter's seal against the cup is where wear shows. A stated Max runtime is missing, and someone who needs a cord should buy the Shop-Vac. A buyer after a motorised tool should look at the HAUSMEISTER instead, whose pet tool is claimed.",
+      "description": "AHNR keeps its kit together in a dedicated storage bag and backs it with a dual filter, a metal stage for larger particles and one labelled HEPA for fine dust, though the maker does not say whether either can be washed, which is a consumable-cost question; it is still the best filter stack and the best tool storage at this cap in one box. It prints 30 minutes of continuous use from a 5200 mAh battery that charges in about 3 hours over Type-C, and the body is 1.01 pounds. A built-in LED helps with the dark gaps under seats, and the one-touch cleaning design drops the cup contents without a hand in them.\n\nThe maker prints 16000 PA and 84000 rpm, both its own numbers, and lists 6 accessories for four functions: vacuuming, blowing, inflating and vacuum compression. No cup volume is printed, which is the figure that would let you set it against the 170 mL cups of the Voice-tank and HAUSMEISTER. The runtime has no mode, so read it as the gentle setting, which makes it comparable with the stated Eco figures of the others.\n\nThe bag is the feature I would remember, because a vacuum in a boot is only as useful as the kit that travels with it. The metal filter's seal against the cup is where wear shows. A stated Max runtime is missing, and someone who needs a cord should buy the Shop-Vac. A buyer after a motorised tool should look at the HAUSMEISTER instead, whose pet tool is claimed.",
       "bestFor": "A car owner who wants the tools in a bag, a two-stage filter and a stated 30 minutes.",
       "pros": [
         "Accessories travel in a dedicated storage bag, so none go missing",
-        "A metal filter plus a washable HEPA-labelled one form a stack",
+        "A metal filter plus a HEPA-labelled one form a two-stage stack",
         "States 30 minutes from a 5200 mAh battery, charged over Type-C quickly",
         "A built-in LED shows dust in the dark gaps under the seats"
       ],
       "cons": [
-        "No cup volume is printed, so trips to the bin are unknown",
+        "Cup volume is not printed, so the number of empties is a guess",
         "The 30 minute runtime has no mode, and Max will be shorter",
         "The 16000 PA and 84000 rpm figures are the brand's own claims"
       ],
@@ -694,37 +694,37 @@
     },
     {
       "q": "Are the filters HEPA?",
-      "a": "The best they claim is a HEPA label, and none names a grade. Voice-tank claims 95.99 percent with no particle size, and the AHNR and HAUSMEISTER say washable HEPA. Treat the label as dust protection for the motor. A car vacuum is not an air quality device. Rinse and dry any washable filter fully."
+      "a": "The best they claim is a HEPA label, and none names a grade. Voice-tank claims 95.99 percent with no particle size, and the AHNR and HAUSMEISTER say washable HEPA. The label means a dust filter that shields the motor. A car vacuum is not an air quality device. Rinse and dry any washable filter fully."
     },
     {
       "q": "What about warranty?",
-      "a": "Neither the corded nor the cordless picks print a warranty term. Assume a sealed battery that loses capacity over a couple of years and keep the receipt. The corded units have no battery to age, which is a quiet advantage. A cheap car vacuum is a consumable."
+      "a": "Neither the corded nor the cordless picks print a warranty term. The sealed cells fade with age, so keep the receipt. The corded units have no battery to age, which is a quiet advantage. A cheap car vacuum is a consumable."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums Under $30",
+      "href": "/guide/best-handheld-vacuum-under-30"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums Under $50",
+      "href": "/guide/best-handheld-vacuum-under-50"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums Under $75",
+      "href": "/guide/best-handheld-vacuum-under-75"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums with Wet and Dry Pickup",
+      "href": "/guide/best-handheld-vacuum-with-wet-and-dry-pickup"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     },
     {
-      "title": "Best Robot Mops for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
     }
   ],
   "categorySlug": "home-appliances",

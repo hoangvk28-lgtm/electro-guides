@@ -59,12 +59,12 @@
       "bestFor": "The longest stated runtime in the lightest body, with an unknown cup accepted.",
       "pros": [
         "States up to 40 minutes on a 6000 mAh battery, the longest here",
-        "At 0.44 pounds as shipped it is the lightest body in the guide",
+        "Lightest body in the guide, at 0.44 pounds as shipped, by far",
         "A 2 hour USB-C charge is the quickest stated in this lineup",
         "Blower mode clears a keyboard or spindle before vacuuming it"
       ],
       "cons": [
-        "No bin volume or filter type is named, so trips to the bin are unknown",
+        "Bin volume and filter type go unnamed, so how often you empty it is unknown",
         "The 40 minutes has no power mode attached, so the top setting is shorter",
         "No motorised head, so pet hair in fabric will need extra passes"
       ],
@@ -128,7 +128,7 @@
         "FAOGO itself says spot cleaning only, which is an honest scope here"
       ],
       "cons": [
-        "No weight, bin volume or battery capacity is printed for this unit",
+        "Weight, bin size and battery capacity are all missing for this unit",
         "The 30 plus figure has no mode attached, so max will be shorter",
         "No motorised head, and FAOGO says it is not a full-size replacement"
       ],
@@ -192,7 +192,7 @@
         "A washable bowl and filter rinse clean, and a charging base is supplied"
       ],
       "cons": [
-        "At 3.67 pounds as shipped it is the heaviest body in the guide",
+        "Heaviest body in the guide at 3.67 pounds as shipped, a real burden",
         "The 16.5 minute runtime is the shortest stated in the lineup",
         "No bowl volume is printed, and there is no hose or motorised head"
       ],
@@ -690,7 +690,7 @@
     },
     {
       "q": "Are the washable filters really HEPA?",
-      "a": "They are labelled HEPA at best, and none names a grade. FAOGO and the Wansimoo describe washable HEPA-labelled filters, and the BLACK+DECKER pair describe washable filters only. IYOFINE and LYFUHUI name none. Treat any of them as dust protection for the motor. The Wansimoo's spare filter is the one convenience that lowers the wait after a wash."
+      "a": "They are labelled HEPA at best, and none names a grade. FAOGO and the Wansimoo describe washable HEPA-labelled filters, and the BLACK+DECKER pair describe washable filters only. IYOFINE and LYFUHUI name none. Any of them is best read as motor protection from dust. The Wansimoo's spare filter is the one convenience that lowers the wait after a wash."
     },
     {
       "q": "Is a household brand worth it?",
@@ -698,33 +698,33 @@
     },
     {
       "q": "What about warranty and battery life?",
-      "a": "Only the Reveal states a warranty term, two years limited, and it covers the hardware and not battery capacity over time. Assume any of these sealed batteries will lose capacity over a couple of years. Keep the receipt and charge regularly. The IYOFINE and Wansimoo both use 6000 mAh cells, so capacity is not the guide."
+      "a": "Only the Reveal states a warranty term, two years limited, and it covers the hardware and not battery capacity over time. Expect any of these sealed cells to fade with age. Keep the receipt and charge regularly. The IYOFINE and Wansimoo both use 6000 mAh cells, so capacity is not the guide."
     }
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Stairs Under $30",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-30"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Stairs Under $50",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-50"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums Under $100",
+      "href": "/guide/best-handheld-vacuum-under-100"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums Under $30",
+      "href": "/guide/best-handheld-vacuum-under-30"
     },
     {
-      "title": "Best Robot Mops Under $250",
-      "href": "/guide/best-robot-mop-under-250"
+      "title": "Best Handheld Vacuums Under $50",
+      "href": "/guide/best-handheld-vacuum-under-50"
     },
     {
-      "title": "Best Robot Mops for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
+      "title": "Best Handheld Vacuums with Wet and Dry Pickup",
+      "href": "/guide/best-handheld-vacuum-with-wet-and-dry-pickup"
     }
   ],
   "categorySlug": "home-appliances",

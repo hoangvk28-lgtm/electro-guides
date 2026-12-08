@@ -55,7 +55,7 @@
           "value": "Battery level light"
         }
       ],
-      "description": "A staircase is a job where the arm tires before the battery does, and the Gxzsk is the only pick here that prints a runtime and a bin volume together: 30 minutes and 520 mL at 1.52 pounds. That makes it the heaviest body in this lineup, and the only one that tells you what you are getting for the extra ounces. The brand quotes 15 kPa of suction, which is its own number with no shared test behind it, so I would set it aside and judge the unit on weight and bin.\n\nThe extension hose is the useful stair feature, because it lets the body rest on a tread or the rail post while the nozzle reaches the corner where tread meets riser, so the arm is not holding the whole weight out in front of you. A 520 mL cup holds roughly twice what the 0.26 litre mini vacuums manage, which on a full flight with pets means fewer climbs back to the bin. USB-C charging in about 3 hours means a power bank at the foot of the stairs will top it up, but there is no dock, so it lives on a shelf and not on a landing.\n\nThe washable filter is labelled HEPA with a steel mesh in front, and no grade is named, so read it as protection for the motor. The 30 minute runtime has no power mode attached, so the figure probably belongs to the lowest setting and a full staircase on high will take less. Anyone with a weak wrist should choose the lighter SERVOMASTER or Wansimoo instead, and a household that wants a charging dock on the landing should look at the BLACK+DECKER HNVC215B10.",
+      "description": "A staircase is a job where the arm tires before the battery does, and the Gxzsk is the only pick here that prints a runtime and a bin volume together: 30 minutes and 520 mL at 1.52 pounds. That makes it the heaviest body in this lineup, and the only one that tells you what you are getting for the extra ounces. The brand quotes 15 kPa of suction, which is its own number with no shared test behind it, so I would set it aside and judge the unit on weight and bin.\n\nThe extension hose is the useful stair feature, because it lets the body rest on a tread or the rail post while the nozzle reaches the corner where tread meets riser, so the arm is not holding the whole weight out in front of you. A 520 mL cup holds roughly twice what the 0.26 litre mini vacuums manage, which on a full flight with pets means fewer climbs back to the bin. USB-C charging in about 3 hours means a power bank at the foot of the stairs will top it up, but there is no dock, so it lives on a shelf and not on a landing.\n\nThe washable filter is labelled HEPA with a steel mesh in front, and no grade is named, so read it as protection for the motor. Thirty minutes is printed with no mode named, so the figure probably belongs to the lowest setting and a full staircase on high will take less. Anyone with a weak wrist should choose the lighter SERVOMASTER or Wansimoo instead, and a household that wants a charging dock on the landing should look at the BLACK+DECKER HNVC215B10.",
       "bestFor": "A staircase plus a hall where a stated runtime and a real bin matter more than the last few ounces.",
       "pros": [
         "Prints runtime, bin volume and weight together, which most minis skip",
@@ -141,10 +141,10 @@
     },
     {
       "asin": "B0G18RKV78",
-      "badge": "Best light, with a clear display",
-      "name": "Wansimoo foldable mini vacuum, 0.7 lb, 6000 mAh, digital display",
+      "badge": "Best fold and display",
+      "name": "Wansimoo foldable mini vacuum, 6000 mAh, digital display",
       "specs": [
-        "0.7 lb body",
+        "Folds small, weight not published",
         "6000 mAh battery",
         "Digital display",
         "Foldable body"
@@ -152,7 +152,7 @@
       "specList": [
         {
           "label": "Weight",
-          "value": "0.7 pounds as shipped"
+          "value": "Not published"
         },
         {
           "label": "Battery",
@@ -183,10 +183,10 @@
           "value": "Suction, blowing, inflation"
         }
       ],
-      "description": "At 0.7 pounds as shipped, Wansimoo's foldable mini vacuum is lighter than anything else in this guide, and it folds to fit a stair basket or a car pocket; the weight claim is the feature, and the brand pitches it at people for whom a heavier unit would be tiring, a buyer I would take seriously on a steep flight. A digital display shows power consumption and sets one of three levels, so you can see what the battery is doing on the landing. Wansimoo quotes 25000PA, which is the brand's own number with no test behind it, so ignore it.\n\nA 6000 mAh battery charges over USB-C in about 3 hours, and no runtime in minutes is printed, which is the gap that matters on a staircase. A spare filter is supplied alongside the washable HEPA-labelled one, so the consumable cost is low, and the unit also blows and inflates, though those functions use the same cell. Against the KMM at 0.72 pounds, it has a larger stated battery and a display, so it is the more informative of the two to live with. A folding body adds a hinge, and hinges are where small tools wear first.\n\nExpect to empty a small cup often on a full flight, because the bin volume is not stated and the body is a mini. This is not the choice for someone who wants a dock on the stairs, because it charges by cable, and it is the wrong one for a flight of deep pile where a motorised head would help.",
+      "description": "Wansimoo's foldable mini vacuum folds to fit a stair basket or a car pocket and is pitched at people for whom a heavier unit would be tiring, but no weight is published, so the fold is the feature and the arm cost is unknown. A digital display shows power consumption and sets one of three levels, so you can see what the battery is doing on the landing. Wansimoo quotes 25000PA, which is the brand's own number with no test behind it, so ignore it.\n\nA 6000 mAh battery charges over USB-C in about 3 hours, and no runtime in minutes is printed, which is the gap that matters on a staircase. A spare filter is supplied alongside the washable HEPA-labelled one, so the consumable cost is low, and the unit also blows and inflates, though those functions use the same cell. Against the KMM at 0.72 pounds, it has a larger stated battery and a display, so it is the more informative of the two to live with. A folding body adds a hinge, and hinges are where small tools wear first.\n\nExpect to empty a small cup often on a full flight, because the bin volume is not stated and the body is a mini. This is not the choice for someone who wants a dock on the stairs, because it charges by cable, and it is the wrong one for a flight of deep pile where a motorised head would help.",
       "bestFor": "A steep or narrow flight where the lightest body wins and a display tells you the battery state.",
       "pros": [
-        "Lightest unit here by far, at 0.7 pounds as shipped, for steep flights",
+        "Folds small for a stair basket, though no weight is published for it",
         "Digital display shows power use and sets three levels directly",
         "Folds small enough for a stair basket, a pocket or a car door bin",
         "A spare washable filter is supplied, so the first swap costs nothing"
@@ -270,9 +270,9 @@
     {
       "asin": "B07KG2X2GZ",
       "badge": "Best dock with a wall mount",
-      "name": "BLACK+DECKER dustbuster HNVC215B10, 1.4 lb, wall mount",
+      "name": "BLACK+DECKER dustbuster HNVC215B10, wall mount, built-in tool",
       "specs": [
-        "1.4 lb as shipped",
+        "Wall mount, weight not published",
         "Wall mount and base",
         "Built-in crevice tool",
         "Washable filter and bowl"
@@ -280,7 +280,7 @@
       "specList": [
         {
           "label": "Weight",
-          "value": "1.4 pounds as shipped"
+          "value": "Not published"
         },
         {
           "label": "Mount",
@@ -311,10 +311,10 @@
           "value": "Home and car"
         }
       ],
-      "description": "The HNVC215B10 is the household-brand answer in this lineup: a 1.4 pound body as shipped that lives on a wall mount, which makes it the easiest to keep at the bottom of a staircase where it will be used. The built-in crevice tool does not detach, so a stair corner is reached by turning the body, and nothing can be lost on the way up. A transparent, bagless bowl shows when it is full, and the washable filter and bowl go under the tap. BLACK+DECKER calls it the number one brand in hand vacuums, which is a sales claim with a footnote and does not bear on stairs.\n\nNo runtime, battery capacity or bowl volume is printed, so plan on a short job per charge. It is a simple tool in the best sense, with a body you can find and charge without a cable, which matters when stairs are a daily chore.\n\nThe bowl is the wear point, since a bagless bowl scratches and clouds with use, and the filter must be dry before it goes back. No runtime or bin volume is stated, and a tight spiral staircase where a wall mount cannot go near the steps is a poor setting for it. Anyone who prefers USB-C charging should look at the SERVOMASTER.",
+      "description": "The HNVC215B10 is the household-brand answer in this lineup: a body, with no weight published, that lives on a wall mount, which makes it the easiest to keep at the bottom of a staircase where it will be used. The built-in crevice tool does not detach, so a stair corner is reached by turning the body, and nothing can be lost on the way up. A transparent, bagless bowl shows when it is full, and the washable filter and bowl go under the tap. BLACK+DECKER calls it the number one brand in hand vacuums, which is a sales claim with a footnote and does not bear on stairs.\n\nNo runtime, battery capacity or bowl volume is printed, so plan on a short job per charge. It is a simple tool in the best sense, with a body you can find and charge without a cable, which matters when stairs are a daily chore.\n\nThe bowl is the wear point, since a bagless bowl scratches and clouds with use, and the filter must be dry before it goes back. No runtime or bin volume is stated, and a tight spiral staircase where a wall mount cannot go near the steps is a poor setting for it. Anyone who prefers USB-C charging should look at the SERVOMASTER.",
       "bestFor": "A stair run in a family home where a wall-mounted vac at the foot of the stairs actually gets used.",
       "pros": [
-        "1.4 pounds as shipped keeps the weight low on a full flight",
+        "A wall mount keeps it charged and ready at the foot of the stairs",
         "Wall mount keeps it charged and in view at the foot of the stairs",
         "The built-in crevice tool cannot be lost on the way up the stairs",
         "Washable bowl and filter rinse clean under a running tap"
@@ -333,7 +333,7 @@
     },
     {
       "asin": "B0DGQ7Y5ZC",
-      "badge": "Best stated runtime, lightest",
+      "badge": "Best stated runtime",
       "name": "IYOFINE 4-in-1 vacuum and air duster, 40 min, 6000 mAh",
       "specs": [
         "40 minute runtime",
@@ -344,7 +344,7 @@
       "specList": [
         {
           "label": "Weight",
-          "value": "0.44 pounds as shipped"
+          "value": "Not published"
         },
         {
           "label": "Runtime",
@@ -375,16 +375,16 @@
           "value": "Storage case, washable accessories"
         }
       ],
-      "description": "At 0.44 pounds as shipped, IYOFINE's 4-in-1 unit is the lightest body in this guide, and it is also the one that states 40 minutes of runtime on a 6000 mAh battery. That pairing is rare in a class where light bodies usually come with no figure at all, and it means the arm is not the limit on a long flight. IYOFINE does not say which of its three power levels the 40 minutes belongs to, so I would assume the lowest; it also quotes 21000PA and 80000RPM, which are the brand's own numbers and which I ignore.\n\nThe kit includes three suction tips and three spray tips, a storage case, and a USB-C cable that charges it in about 2 hours, the quickest of any charger in this guide. It is a vacuum and an air duster in one, so it blows dust off a spindle before sucking it up, and it can also inflate and boost a campfire, which has no bearing on stairs. The accessories are washable, but the vacuum body itself is not, so the filter path is not described. Against the KMM it is lighter and states a runtime that the KMM does not.\n\nNo bin volume is printed, and a body this small implies a cup that fills quickly on a pet-hair stair runner; the wear point is the spray tips and the seal between the body and the cup, which loosen if the unit is dropped on a hard tread. On a staircase with deep pile it has no agitating head to help, so a family wanting a dock should buy the BLACK+DECKER HNVC215B10; anyone who wants a stated filter type will also find none named.",
+      "description": "IYOFINE's 4-in-1 unit is a compact body that states 40 minutes of runtime on a 6000 mAh battery. A stated runtime is rare in a class where small bodies usually come with no figure at all, though no weight is published either, so the arm cost is unknown. IYOFINE does not say which of its three power levels the 40 minutes belongs to, so I would assume the lowest; it also quotes 21000PA and 80000RPM, which are the brand's own numbers and which I ignore.\n\nThe kit includes three suction tips and three spray tips, a storage case, and a USB-C cable that charges it in about 2 hours, the quickest of any charger in this guide. It is a vacuum and an air duster in one, so it blows dust off a spindle before sucking it up, and it can also inflate and boost a campfire, which has no bearing on stairs. The accessories are washable, but the vacuum body itself is not, so the filter path is not described. Against the KMM it is lighter and states a runtime that the KMM does not.\n\nNo bin volume is printed, and a body this small implies a cup that fills quickly on a pet-hair stair runner; the wear point is the spray tips and the seal between the body and the cup, which loosen if the unit is dropped on a hard tread. On a staircase with deep pile it has no agitating head to help, so a family wanting a dock should buy the BLACK+DECKER HNVC215B10; anyone who wants a stated filter type will also find none named.",
       "bestFor": "A narrow or steep flight where a light body that also states 40 minutes of runtime wins.",
       "pros": [
-        "At 0.44 pounds as shipped it is the lightest body in this guide",
+        "A compact body that states 40 minutes of runtime on a 6000 mAh cell",
         "States up to 40 minutes on a 6000 mAh battery, the longest here",
         "USB-C charging in about 2 hours is the quickest in the lineup",
         "Blower mode clears a spindle or skirting board before vacuuming"
       ],
       "cons": [
-        "No bin volume or filter type is named, so trips to the bin are unknown",
+        "Bin volume and filter type are both unnamed, so the number of trips is a guess",
         "The 40 minutes has no mode attached, so a high setting will be shorter",
         "A tool this small has no agitating head and skims carpet pile"
       ],
@@ -399,7 +399,7 @@
   "buyingCriteria": [
     {
       "criterion": "Weight at arm's length on a slope",
-      "explanation": "On stairs you hold the body out in front of you with one hand while the other grips the rail, so weight is felt within a few treads. The published range here runs from 0.7 pounds on the Wansimoo to 1.52 pounds on the Gxzsk, with the BLACK+DECKER HNVC215B10 at 1.4 pounds as shipped, the IYOFINE at 0.44 as shipped and the SERVOMASTER at 0.42 kg. A reviewer's point stands that a buyer with limited strength should compare weight before anything else. Treat about 1.5 pounds as the comfortable ceiling for a long flight."
+      "explanation": "On stairs you hold the body out in front of you with one hand while the other grips the rail, so weight is felt within a few treads. Published weights are scarce: the Gxzsk is 1.52 pounds, the KMM 0.72 pounds and the SERVOMASTER 0.42 kg, while the Wansimoo, the BLACK+DECKER HNVC215B10 and the IYOFINE publish none. A reviewer's point stands that a buyer with limited strength should compare weight before anything else. Treat about 1.5 pounds as the comfortable ceiling for a long flight."
     },
     {
       "criterion": "Dock or cable, and where it lives",
@@ -425,7 +425,7 @@
   "howWeEvaluated": [
     {
       "title": "Weight as the first sort",
-      "description": "Every pick was lined up by body weight, from 0.44 pounds as shipped on the IYOFINE and 0.7 on the Wansimoo to 1.52 pounds on the Gxzsk. A lighter body ranked higher unless it gave up reach. Weight as shipped was marked as such."
+      "description": "Every pick was lined up by published body weight, which covered the KMM's 0.72 pounds, the SERVOMASTER's 0.42 kg and the Gxzsk's 1.52 pounds. The Wansimoo, HNVC215B10 and IYOFINE publish none, so they were ranked on what they do state. A shipping weight was never used."
     },
     {
       "title": "Dock and storage",
@@ -457,8 +457,8 @@
         "rows": [
           [
             "Weak wrist or steep flight",
-            "The lightest body",
-            "Wansimoo foldable"
+            "The lightest published body",
+            "SERVOMASTER cordless"
           ],
           [
             "One hand on the rail, long flight",
@@ -466,9 +466,9 @@
             "Gxzsk 15000PA"
           ],
           [
-            "Very light but a plain tool",
-            "Under a pound",
-            "SERVOMASTER cordless"
+            "Very light mini that folds",
+            "A folding body, weight unpublished",
+            "Wansimoo foldable"
           ],
           [
             "Dark corners on a spiral flight",
@@ -590,7 +590,7 @@
       "cards": [
         {
           "label": "Wansimoo foldable",
-          "text": "The Wansimoo foldable gives up a dock and a stated bin to reach 0.7 pounds as shipped."
+          "text": "The Wansimoo foldable gives up a dock, a stated bin and a published weight for a body that folds."
         },
         {
           "label": "KMM handheld",
@@ -614,8 +614,8 @@
       "watchFor": "Check whether the shipping weight is quoted instead."
     },
     {
-      "spec": "1.4 pounds as shipped",
-      "meaning": "The BLACK+DECKER HNVC215B10 is 1.4 pounds as shipped, which means the packed weight and not a bare body weight.",
+      "spec": "No published weight",
+      "meaning": "The BLACK+DECKER HNVC215B10, the Wansimoo and the IYOFINE publish no body weight, so any figure you meet for them is a shipping weight and not a bare body weight.",
       "watchFor": "Packed weight can include the base and tools."
     },
     {
@@ -674,7 +674,7 @@
   "faq": [
     {
       "q": "What is the best weight for a stair vacuum?",
-      "a": "About 1.5 pounds or less for a long flight. The Gxzsk is 1.52 pounds, the BLACK+DECKER HNVC215B10 1.4 as shipped, and the minis are well below that. Beyond it, a stick vacuum with a floor head carries its own weight on the stair. Choose the lighter body if your wrist is the limit."
+      "a": "About 1.5 pounds or less for a long flight. The Gxzsk is 1.52 pounds, the KMM 0.72 and the SERVOMASTER 0.42 kg, and three other picks publish no weight. Beyond it, a stick vacuum with a floor head carries its own weight on the stair. Choose the lighter body if your wrist is the limit."
     },
     {
       "q": "Do I need strong suction for stairs?",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Cars Under $50",
+      "href": "/guide/best-handheld-vacuum-for-cars-under-50"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Crumbs Under a High Chair",
+      "href": "/guide/best-handheld-vacuum-for-crumbs-under-a-high-chair"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $30",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-30"
     },
     {
-      "title": "Best Robot Mops Under $250",
-      "href": "/guide/best-robot-mop-under-250"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $50",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-50"
     },
     {
-      "title": "Best Robot Mops for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
+      "title": "Best Handheld Vacuums for Stairs Under $30",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-30"
     }
   ],
   "categorySlug": "home-appliances",

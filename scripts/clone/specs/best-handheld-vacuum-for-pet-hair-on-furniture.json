@@ -64,7 +64,7 @@
         "CleanTouch ejector frees compacted hair without a hand in the bin"
       ],
       "cons": [
-        "No runtime, bin volume or battery capacity is printed for it at all",
+        "None of runtime, bin size or battery capacity is stated for it at all",
         "The brush bristles will flatten on abrasive fabrics over time",
         "A 2.8 pound body is still a load for a weak grip across a sofa"
       ],
@@ -192,8 +192,8 @@
         "A three year free parts promise covers brushes and filters"
       ],
       "cons": [
-        "At 4 pounds as shipped it is the heaviest unit in the guide",
-        "The 20000PA figure is the brand's own and cannot be compared",
+        "Heaviest unit in the guide at 4 pounds as shipped, felt in the wrist",
+        "The 20000PA figure is a brand claim that cannot be compared",
         "How the roller copes with wrapped long hair is not stated"
       ],
       "rank": 3,
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Cars Under $30",
+      "href": "/guide/best-handheld-vacuum-for-cars-under-30"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums for Cars Under $50",
+      "href": "/guide/best-handheld-vacuum-for-cars-under-50"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Crumbs Under a High Chair",
+      "href": "/guide/best-handheld-vacuum-for-crumbs-under-a-high-chair"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $30",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-30"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $50",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-50"
     },
     {
-      "title": "Best Robot Mops for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
+      "title": "Best Handheld Vacuums for Stairs",
+      "href": "/guide/best-handheld-vacuum-for-stairs"
     }
   ],
   "categorySlug": "home-appliances",

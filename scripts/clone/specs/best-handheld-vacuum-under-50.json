@@ -66,7 +66,7 @@
       "cons": [
         "At 1.7 pounds it is the heaviest unit here that states a runtime",
         "Charging takes about 3.5 hours, which is an overnight job at best",
-        "The 30 minute runtime has no power mode attached to the figure"
+        "The 30 minutes comes without a power mode, so treat it as a ceiling"
       ],
       "rank": 1,
       "amazonUrl": "https://www.amazon.com/dp/B0DSJ4MXYY?tag=electroguides-amz-20",
@@ -250,7 +250,7 @@
       "description": "The HNVC215B10 is the plainest pick in this guide and the lightest of the dock models, a 1.4 pound body as shipped with a built-in crevice tool that cannot be lost. Its filter stack is the simplest here, a single washable filter and a washable transparent bowl, so the filter question is answered with a rinse and nothing more. Nothing is printed about runtime, bowl volume or battery capacity, which is the cost of buying a household name at this cap. A wall mount stores and charges it in one place.\n\nAgainst the CHV1410L it is 1.2 pounds lighter as shipped and has one tool where the CHV1410L has three, a crevice tool built in and no brush or rotating nozzle. The washable bowl is bagless and see-through, so you know when it is full, and the filter must be dry before it goes back. BLACK+DECKER's number one brand claim is a sales line, so ignore it.\n\nThe wall mount is the real benefit for a household that wants a vacuum within arm's reach of the kitchen or the stairs. Clouding and scratches mark the transparent bowl over time, and the charging contacts need a dry wipe. Skip it if you want a hose or a brush, because it has neither, and look at the CKIKH for a fuller set; anyone wanting a stated runtime should look elsewhere.",
       "bestFor": "A kitchen or stairs where a light wall-mounted dust buster with one built-in tool is enough.",
       "pros": [
-        "At 1.4 pounds as shipped it is the lightest dock model in the guide",
+        "Lightest dock model in the guide, at 1.4 pounds as shipped here",
         "The built-in crevice tool cannot be left on the landing by accident",
         "A wall mount keeps it charged and in reach of the kitchen counter",
         "Washable filter and bowl rinse clean under a running tap at home"
@@ -690,7 +690,7 @@
     },
     {
       "q": "Do I need a hose?",
-      "a": "For under-seat reach, yes. The CKIKH ships an extended hose and the MONOZEL an extension tube, and the rest rely on a nozzle. A hose lets the body rest on a seat while the tip reaches. Skip it for desks and keyboards. A flexible hose also lets you hold the body in the middle of the seat instead of at the edge."
+      "a": "For under-seat reach, yes. The CKIKH ships an extended hose and the MONOZEL an extension tube, and the rest rely on a nozzle. With a hose, the body can sit on the seat while the tip does the reaching. Skip it for desks and keyboards. A flexible hose also lets you hold the body in the middle of the seat instead of at the edge."
     },
     {
       "q": "Dock or USB-C charging?",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Stairs",
+      "href": "/guide/best-handheld-vacuum-for-stairs"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Stairs Under $30",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-30"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums for Stairs Under $50",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-50"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums Under $100",
+      "href": "/guide/best-handheld-vacuum-under-100"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Handheld Vacuums Under $30",
+      "href": "/guide/best-handheld-vacuum-under-30"
     },
     {
-      "title": "Best Robot Mops for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
+      "title": "Best Handheld Vacuums Under $75",
+      "href": "/guide/best-handheld-vacuum-under-75"
     }
   ],
   "categorySlug": "home-appliances",

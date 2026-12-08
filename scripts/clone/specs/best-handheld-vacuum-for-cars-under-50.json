@@ -65,7 +65,7 @@
       ],
       "cons": [
         "At 1.52 pounds it is heavier than the PEGOVO's 0.88 pounds",
-        "The 30 minute runtime has no power mode attached to the figure",
+        "No mode is named for the 30 minutes, so the strong setting runs less",
         "No bag is supplied, so the loose tools can vanish in a drawer here"
       ],
       "rank": 1,
@@ -194,7 +194,7 @@
       "cons": [
         "3.5 hours to charge is the slowest stated in this guide for a pick",
         "At 1.7 pounds it is the heaviest single-battery unit here",
-        "The 30 minute runtime has no power mode attached to the figure itself"
+        "No mode is named for the 30 minutes, so the strong setting runs less itself"
       ],
       "rank": 3,
       "amazonUrl": "https://www.amazon.com/dp/B0DSJ4MXYY?tag=electroguides-amz-20",
@@ -678,7 +678,7 @@
     },
     {
       "q": "Do I need a hose?",
-      "a": "For under-seat reach, yes. The Gxzsk and CKIKH ship hoses, and the others rely on nozzles. A hose lets the body rest on a seat while the tip reaches the rail, which a rigid tool cannot do around a seat base. For a light clean of mats and seat tops, a nozzle is enough. A hose also lets you hold the body in the middle of the seat."
+      "a": "For under-seat reach, yes. The Gxzsk and CKIKH ship hoses, and the others rely on nozzles. A hose frees the body to sit on a seat while the tip reaches the rail, which a rigid tool cannot do around a seat base. For a light clean of mats and seat tops, a nozzle is enough. A hose also lets you hold the body in the middle of the seat."
     },
     {
       "q": "Is the ONAVOT's 60 minutes real?",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums Under $50",
+      "href": "/guide/best-handheld-vacuum-under-50"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums Under $75",
+      "href": "/guide/best-handheld-vacuum-under-75"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums with Wet and Dry Pickup",
+      "href": "/guide/best-handheld-vacuum-with-wet-and-dry-pickup"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     },
     {
-      "title": "Best Robot Mops Under $250",
-      "href": "/guide/best-robot-mop-under-250"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $20",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-20"
     },
     {
-      "title": "Best Robot Mops for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
+      "title": "Best Laptop Stands for 17 Inch Laptops Under $30",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops-under-30"
     }
   ],
   "categorySlug": "home-appliances",

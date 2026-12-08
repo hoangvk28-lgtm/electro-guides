@@ -65,7 +65,7 @@
       ],
       "cons": [
         "Tops the lineup for weight at 2.1 pounds as shipped, a real cost",
-        "The 45 percent stronger suction claim is the brand's own and untested",
+        "The 45 percent stronger suction claim comes from the brand and is untested",
         "The warranty only extends to five years through terms in a manual"
       ],
       "rank": 1,
@@ -252,7 +252,7 @@
       "pros": [
         "Floor nozzle gives a wide mouth that sweeps a ring of crumbs fast",
         "At 1.1 pounds it is the lightest body here with a stated bin",
-        "Flexible hose lets the body rest on the tray while the tip reaches",
+        "A flexible hose parks the body on the tray while the tip reaches",
         "A 400 mL bin is a stated size, so you know what you are getting"
       ],
       "cons": [
@@ -320,7 +320,7 @@
         "The one-touch release keeps a hand out of the debris on emptying"
       ],
       "cons": [
-        "No cup volume is printed, so trips to the bin are unknown",
+        "The cup volume goes unprinted, so how often you empty it is a guess",
         "The 35 minutes has no power mode attached, so stronger modes shorten it",
         "A moisture claim for the 2-in-1 nozzle has no wet function behind it"
       ],
@@ -690,7 +690,7 @@
     },
     {
       "q": "Do the filters stop allergens?",
-      "a": "Not in a way anyone can check. Mecanto says 99.97 percent and Antaha says up to 98 percent, with no test conditions, and others say HEPA with no grade. Treat them as dust protection for the motor. An allergy household should not rely on a handheld for air quality."
+      "a": "Not in a way anyone can check. Mecanto says 99.97 percent and Antaha says up to 98 percent, with no test conditions, and others say HEPA with no grade. Think of them as a guard for the motor's airflow. An allergy household should not rely on a handheld for air quality."
     },
     {
       "q": "What about the warranty?",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $30",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-30"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $50",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-50"
     },
     {
-      "title": "Best Robot Mops for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
+      "title": "Best Handheld Vacuums for Stairs",
+      "href": "/guide/best-handheld-vacuum-for-stairs"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Handheld Vacuums for Stairs Under $30",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-30"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums for Stairs Under $50",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-50"
     }
   ],
   "categorySlug": "home-appliances",

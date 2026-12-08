@@ -1166,3 +1166,101 @@ template frames, site wide     523 at threshold 4, 51 at 8
 
 The frame backlog grows every clean wave, because the brief mandates the
 sentences that template. Both remaining items need a repair round of their own.
+
+## Wave 9, LED strip lights and handheld vacuums (2026-12-08)
+
+34 slugs, **34 registered, 0 skipped**. Two writers in parallel. **First wave
+run under the owner's decision to drop the wave-level style repair round**
+(CLAUDE.md 4a), so the frame and opening numbers below are accepted residue
+rather than defects.
+
+### A third prediction question: what does the product point AT
+
+The collision procedure had two questions, what the class is CALLED and WHAT
+SHIPS IN ITS BOX. Neither reached the biggest collision of this wave.
+
+**"keyboard" dropped TEN real handheld vacuums.** The house style of the class
+is "for Desk, Keyboard, Car & Crumbs", because a keyboard is what you point one
+at, and the home-appliances list rejects the word. The Fanttik Slim V8 and V10,
+the FAOGO and seven others were gone before the profile existed. So the third
+question is: **what does this product act ON?** A phrase naming that matches
+real products exactly as surely as one naming a thing the product HAS.
+
+Two more, both dropping real products: "smart tv" killed the Govee RGBIC TV
+backlight, which is the mirror image of the streaming-device collision (there
+the sticks make a TV smart, here the strips stick to one), and the global
+"cleaning kit" caught the Torlaist car vacuum, which calls its bundle one.
+
+### The gates were wrong three more times, and one of them had nothing to say
+
+```
+claim-provenance, handheld vacuums   5 claims checked before the fix
+```
+
+That is the second consecutive wave where this gate was silent about a whole
+cluster: it did not know the word HEPA, while writer I's brief told it the gate
+would check its HEPA claims. **When a wave opens a category, add its claim words
+BEFORE the audit runs, not after.** Fourteen claim types added; the count went
+5 to 156 and found exactly one real defect.
+
+Three false-positive rounds, taking the tally of my own first numbers to eleven
+checks and nine entirely false:
+
+- `dimension-source` flagged a screen-size range the record's own TITLE states
+  ("LED Lights for 32-65 Inch TV") because it read only the bullets and the
+  packaging field. 20 became 17. The gate now reads the title.
+- `claim-provenance` flagged a washable filter against a record reading "The
+  HEPA filter can be washed and reused", a wet/dry claim against "picking up
+  small liquid spills", and a motorised tool against "motorized pet hair tool".
+  The records used a verb or an extra word where the patterns wanted the
+  adjective. 7 flagged in the vacuum cluster, 6 of them mine.
+- `claim-provenance` flagged "750lm/m" because `\blm\b` finds no word boundary
+  between a digit and a letter.
+
+**The one real defect in 352 asserted claims:** an AHNR filter row reading
+"washable HEPA-labelled" where the record says nothing about washing anything.
+
+### Packaging weights, and why the axis decides
+
+`dimension-source` found 86 of 209 size figures in the vacuum cluster sourced
+from the packaging field, against 20 of 141 in the strips. The difference is
+not writer care, it is the corpus: these vacuums print no weight in their
+bullets and the strips print lengths in their titles.
+
+Only the weight-led guides were repaired, because that is what the kept list
+asks: a packaging figure matters where it decides a ranking. The three
+`for-stairs` guides and `best-cordless-handheld-vacuum` lost every
+packaging-sourced weight, and with them two badges that had claimed "lightest"
+on a shipping figure. The remaining 64 are detail in guides where weight ranks
+nothing. In the strip cluster all 17 remaining are reel weights, which decide
+nothing at all.
+
+### Accepted residue, the first wave under the new policy
+
+```
+template-frame, wave list   48 at threshold 4, 4 at 6, 0 at 8
+opening-repeat              FAIL at 8 guides, both sections
+near-dupe                   4 pairs, all shared product facts
+```
+
+Writer I reached 42 frames at 4 by hand from a start of 65 and stopped there.
+Writer H reached 0 on its own 18. The wave figure of 48 is mostly cross-writer.
+Under the old process this would have cost one to four more agent rounds; the
+owner has judged that not worth paying, with the cost stated.
+
+### Final gate results
+
+```
+guides registered                 34
+cross-dupe, wave                   0
+cross-dupe, all guides             0 of 563
+asin-provenance                    0 of 204 products
+numeric-provenance                 0 fabricated
+claim-provenance                 352 asserted, 0 unbacked after the fix
+dimension-source                 0 in any weight-led guide
+price-cap                          0 over cap
+selfcheck                          0 failures, none brittle
+page-compliance                    34 pages, 0 issues
+affiliate links                1,496 own tag, 0 other
+build                            593/593 pages
+```

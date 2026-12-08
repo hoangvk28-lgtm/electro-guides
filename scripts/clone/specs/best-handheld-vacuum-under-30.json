@@ -183,7 +183,7 @@
           "value": "Battery level light"
         }
       ],
-      "description": "Gxzsk prints a runtime, a cup volume and a weight, so it is one of three picks in this guide that tell you the three figures that count, and it adds an extension hose that the others lack. The hose is what makes it useful in a car, because the body can rest on a seat while the nozzle reaches under it, and a 520 mL cup is enough for one interior. Thirty minutes of runtime has no power mode attached, so read it as the gentle setting.\n\nThe 6000 mAh battery charges in about 3 hours over USB-C, which is slower than the PEGOVO's 2.5 hours, and a battery light shows the level. The steel mesh in front of the washable HEPA-labelled filter catches large debris, and no grade is named for the filter. Gxzsk's 15 kPa is the brand's own number and has no bearing on the ranking.\n\nAt 1.52 pounds it is the heaviest body of the picks that print a cup, 0.52 pounds more than the DBHAL as shipped, and the weight will be felt in a long upholstery pass. A household that wants a lighter body should look at the PEGOVO, and one that cares about a stated runtime per mode should look elsewhere, since none is given. The filter is the part to rinse and dry between jobs. The extension hose also stows flat, so the whole kit fits a boot organiser, which is the only storage claim any pick here can make about its tools.",
+      "description": "Gxzsk prints a runtime, a cup volume and a weight, so it is one of three picks in this guide that tell you the three figures that count, and it adds an extension hose that the others lack. The hose is what makes it useful in a car, because the body can rest on a seat while the nozzle reaches under it, and a 520 mL cup is enough for one interior. Thirty minutes comes with no mode named, so read it as the gentle setting.\n\nThe 6000 mAh battery charges in about 3 hours over USB-C, which is slower than the PEGOVO's 2.5 hours, and a battery light shows the level. The steel mesh in front of the washable HEPA-labelled filter catches large debris, and no grade is named for the filter. Gxzsk's 15 kPa is the brand's own number and has no bearing on the ranking.\n\nAt 1.52 pounds it is the heaviest body of the picks that print a cup, 0.52 pounds more than the DBHAL as shipped, and the weight will be felt in a long upholstery pass. A household that wants a lighter body should look at the PEGOVO, and one that cares about a stated runtime per mode should look elsewhere, since none is given. The filter is the part to rinse and dry between jobs. The extension hose also stows flat, so the whole kit fits a boot organiser, which is the only storage claim any pick here can make about its tools.",
       "bestFor": "A car or a small flat where an extension hose and a stated cup are worth some weight.",
       "pros": [
         "Prints runtime, cup volume and weight, which cheap units rarely do",
@@ -193,7 +193,7 @@
       ],
       "cons": [
         "At 1.52 pounds it is heavier than the DBHAL and the PEGOVO",
-        "The 30 minute runtime has no power mode attached to the figure",
+        "No power mode is named for the 30 minute figure on the box",
         "No dock is supplied, so it lives in a drawer between jobs here"
       ],
       "rank": 3,
@@ -321,8 +321,8 @@
       ],
       "cons": [
         "The 48 minute figure has no power mode, so it is only a ceiling",
-        "No cup volume is printed, so trips to the bin are unknown here",
-        "The 23000Pa claim is the brand's own and cannot be compared"
+        "Cup volume is unprinted here, so empties are anyone's guess",
+        "The 23000Pa claim is a brand claim that cannot be compared"
       ],
       "rank": 5,
       "amazonUrl": "https://www.amazon.com/dp/B0GHP8TKCK?tag=electroguides-amz-20",
@@ -694,7 +694,7 @@
     },
     {
       "q": "What about warranty?",
-      "a": "None of the six states a warranty term here. Assume a sealed battery that will lose capacity over a couple of years of partial charges, and keep the receipt. A cheap unit is a consumable. Treat a $30 handheld as a consumable and buy a spare filter set when the first one tears."
+      "a": "None of the six states a warranty term here. Expect the sealed cell to fade with partial charges, and keep the receipt. A cheap unit is a consumable. Treat a $30 handheld as a consumable and buy a spare filter set when the first one tears."
     },
     {
       "q": "Which one for a desk or keyboard?",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $50",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-50"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Stairs",
+      "href": "/guide/best-handheld-vacuum-for-stairs"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums for Stairs Under $30",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-30"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums for Stairs Under $50",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-50"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Handheld Vacuums Under $100",
+      "href": "/guide/best-handheld-vacuum-under-100"
     },
     {
-      "title": "Best Robot Mops for Tile Floors",
-      "href": "/guide/best-robot-mop-for-tile-floors"
+      "title": "Best Handheld Vacuums Under $50",
+      "href": "/guide/best-handheld-vacuum-under-50"
     }
   ],
   "categorySlug": "home-appliances",

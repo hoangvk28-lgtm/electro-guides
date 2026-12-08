@@ -64,7 +64,7 @@
         "USB-C charging tops up from a power bank in a boot or glovebox"
       ],
       "cons": [
-        "The 30 minute runtime has no power mode attached to the figure",
+        "Thirty minutes is quoted with no mode, so max will give less here",
         "One filter only, where the CKIKH ships three in the box",
         "No dock, no warranty term and no motorised head are supplied"
       ],
@@ -690,11 +690,11 @@
     },
     {
       "q": "Are the filters real HEPA?",
-      "a": "They are labelled HEPA at best and none names a grade. The Gxzsk, CKIKH and Antaha describe washable or replaceable HEPA-labelled filters, and the Antaha says up to 98 percent with no condition. Read them as dust protection for the motor. Allergy sufferers are better served by a sealed full-size machine. The BLACK+DECKER pair label their filters washable and name no grade at all."
+      "a": "They are labelled HEPA at best and none names a grade. The Gxzsk, CKIKH and Antaha describe washable or replaceable HEPA-labelled filters, and the Antaha says up to 98 percent with no condition. Read them as filters that shield the motor from dust. Allergy sufferers are better served by a sealed full-size machine. The BLACK+DECKER pair label their filters washable and name no grade at all."
     },
     {
       "q": "What does the warranty cover?",
-      "a": "Only the BLACK+DECKER XL prints a term, two years limited, and it covers the hardware and not battery capacity over time. The others print none. Assume any sealed battery will lose capacity over a couple of years of partial charges, and keep the receipt. The IYOFINE and Antaha batteries are small cells, so a flat one should be topped up soon."
+      "a": "Only the BLACK+DECKER XL prints a term, two years limited, and it covers the hardware and not battery capacity over time. The others print none. Any sealed cell fades with partial charges, so keep the receipt. The IYOFINE and Antaha batteries are small cells, so a flat one should be topped up soon."
     },
     {
       "q": "Which is best for stairs?",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Stairs Under $50",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-50"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums Under $30",
+      "href": "/guide/best-handheld-vacuum-under-30"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums Under $50",
+      "href": "/guide/best-handheld-vacuum-under-50"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums Under $75",
+      "href": "/guide/best-handheld-vacuum-under-75"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Handheld Vacuums with Wet and Dry Pickup",
+      "href": "/guide/best-handheld-vacuum-with-wet-and-dry-pickup"
     },
     {
-      "title": "Best Robot Mops for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
+      "title": "Best Laptop Stands for 17 Inch Laptops",
+      "href": "/guide/best-laptop-stand-for-17-inch-laptops"
     }
   ],
   "categorySlug": "home-appliances",

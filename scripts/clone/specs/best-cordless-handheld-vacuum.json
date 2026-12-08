@@ -61,7 +61,7 @@
         "States runtime, bin volume and weight together, which most picks here skip",
         "The 520 mL cup is about double the MONOZEL's, so fewer trips to the bin",
         "USB-C charging works from a power bank, a laptop or a car socket",
-        "Extension hose lets the body rest on the seat while the nozzle reaches"
+        "Extension hose parks the body on the seat while the nozzle reaches"
       ],
       "cons": [
         "The 30 minute runtime has no power mode attached, so max mode will be shorter",
@@ -247,7 +247,7 @@
           "value": "Home, auto, stairs and pet hair"
         }
       ],
-      "description": "This is the only model in the lineup that ships a motorised brush tool alongside an upholstery and a crevice tool, and that is a mechanism, not a suction number. A spinning brush lifts pet hair out of fabric, which a plain upholstery nozzle cannot do however large the claimed pascals are. The price of that mechanism is weight: at 3 pounds it is more than double the Shark's 1.4 pounds, and by hour two of cleaning a sofa and a staircase the wrist notices. A 14V lithium-ion battery is named, but no runtime is published, so a big job with the brush spinning is the one to charge for beforehand.\n\nBissell describes triple-level filtration, and that is all it says, so do not read it as HEPA. The dirt bin is called easy-empty and designed to trap pet hair, though no volume is printed, which makes it hard to compare against the Gxzsk's 520 mL. Hair that wraps the brush roller is the real upkeep job, and the habit is to snip it free after every sofa session or the brush stalls and the motor strains. Compared with the BLACK+DECKER CHV1410L at 2.6 pounds, it costs 0.4 pounds more and buys the motorised head.\n\nA weak grip or a stairwell to climb makes 3 pounds at arm's length a real load.",
+      "description": "This is the only model in the lineup that ships a motorised brush tool alongside an upholstery and a crevice tool, and that is a mechanism, not a suction number. A spinning brush lifts pet hair out of fabric, which a plain upholstery nozzle cannot do however large the claimed pascals are. The price of that mechanism is weight: at 3 pounds it is more than double the Shark's 1.4 pounds, and by hour two of cleaning a sofa and a staircase the wrist notices. A 14V lithium-ion battery is named, but no runtime is published, so a big job with the brush spinning is the one to charge for beforehand.\n\nBissell describes triple-level filtration, and that is all it says, so do not read it as HEPA. The dirt bin is called easy-empty and designed to trap pet hair, though no volume is printed, which makes it hard to compare against the Gxzsk's 520 mL. Hair that wraps the brush roller is the real upkeep job, and the habit is to snip it free after every sofa session or the brush stalls and the motor strains. Compared with the BLACK+DECKER CHV1410L, which publishes no weight, it adds a motorised head, and the weight is the price.\n\nA weak grip or a stairwell to climb makes 3 pounds at arm's length a real load.",
       "bestFor": "A household with a dog or cat that sheds into sofa fabric and wants a brush that agitates.",
       "pros": [
         "A motorised brush tool agitates fabric where a plain nozzle only skims",
@@ -270,7 +270,7 @@
     {
       "asin": "B006LXOJC0",
       "badge": "Best for a large bowl",
-      "name": "BLACK+DECKER dustbuster CHV1410L, 16V MAX, 2.6 lb",
+      "name": "BLACK+DECKER dustbuster CHV1410L, 16V MAX, rotating nozzle",
       "specs": [
         "16V MAX lithium-ion",
         "Large dust bowl",
@@ -280,7 +280,7 @@
       "specList": [
         {
           "label": "Weight",
-          "value": "2.6 pounds"
+          "value": "Not published"
         },
         {
           "label": "Battery",
@@ -321,7 +321,7 @@
       ],
       "cons": [
         "No runtime or bowl volume is published, so a long job is a gamble",
-        "At 2.6 pounds it is heavy for one-handed stair carrying",
+        "No weight is published, so one-handed stair carrying is a guess",
         "Charges from its own dock only, with no USB-C top-up option"
       ],
       "rank": 5,
@@ -403,7 +403,7 @@
     },
     {
       "criterion": "Weight at arm's length",
-      "explanation": "A handheld is held out in front of you, and that makes weight matter more than the same figure on a stick vacuum. The Shark WANDVAC and MONOZEL are 1.4 pounds, the Gxzsk 1.52, the CKIKH 1.7, the BLACK+DECKER 2.6 and the Bissell 3. The jump from 1.7 to 3 pounds is the point at which a stairwell or an overhead dusting job turns into a chore. A buyer with a weak wrist should sort by this figure before anything else, and should read a motorised brush as a weight cost."
+      "explanation": "A handheld is held out in front of you, and that makes weight matter more than the same figure on a stick vacuum. The Shark WANDVAC and MONOZEL are 1.4 pounds, the Gxzsk 1.52, the CKIKH 1.7, the Bissell 3, while the BLACK+DECKER publishes none. The jump from 1.7 to 3 pounds is the point at which a stairwell or an overhead dusting job turns into a chore. A buyer with a weak wrist should sort by this figure before anything else, and should read a motorised brush as a weight cost."
     },
     {
       "criterion": "Bin volume and how often you stop",
@@ -703,28 +703,28 @@
   ],
   "relatedGuides": [
     {
-      "title": "Vacuum Suction: Pa, kPa and Air Watts Explained",
-      "href": "/guide/vacuum-suction-airflow-air-watts"
+      "title": "Best Handheld Vacuums for Pet Hair on Furniture Under $50",
+      "href": "/guide/best-handheld-vacuum-for-pet-hair-on-furniture-under-50"
     },
     {
-      "title": "Sealed HEPA Vacuum Filtration Explained",
-      "href": "/guide/sealed-hepa-vacuum-filtration"
+      "title": "Best Handheld Vacuums for Stairs",
+      "href": "/guide/best-handheld-vacuum-for-stairs"
     },
     {
-      "title": "Bagged vs Bagless Vacuums",
-      "href": "/guide/bagged-vs-bagless-vacuum"
+      "title": "Best Handheld Vacuums for Stairs Under $30",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-30"
     },
     {
-      "title": "Robot Vacuum Suction, Airflow and Navigation",
-      "href": "/guide/robot-vacuum-suction-pa-airflow-navigation"
+      "title": "Best Handheld Vacuums for Stairs Under $50",
+      "href": "/guide/best-handheld-vacuum-for-stairs-under-50"
     },
     {
-      "title": "Best Robot Mops for Hardwood",
-      "href": "/guide/best-robot-mop-for-hardwood"
+      "title": "Best Handheld Vacuums Under $100",
+      "href": "/guide/best-handheld-vacuum-under-100"
     },
     {
-      "title": "Best Robot Mops Under $150",
-      "href": "/guide/best-robot-mop-under-150"
+      "title": "Best Handheld Vacuums Under $30",
+      "href": "/guide/best-handheld-vacuum-under-30"
     }
   ],
   "categorySlug": "home-appliances",
