@@ -1,6 +1,11 @@
 import re,csv,glob,os,html,collections
 B='guide infor/New 8.12/ElectroGuides_Batch9_30_SERP_Researched_Rewrite_FINAL/'
-rows=list(csv.DictReader(open(B+'Content-summary.csv',encoding='utf-8')))
+DROPPED={
+ # Dropped on 2026-12-08: each duplicates a page already published.
+ 'nas-snapshot-replication-vs-backup',        # vs nas-snapshots-explained, nas-raid-vs-backup-3-2-1, nas-3-2-1-backup-snapshots-sync
+ 'matter-commissioning-fabrics-factory-reset',# vs matter-fabrics-and-multi-admin-explained
+}
+rows=[r for r in csv.DictReader(open(B+'Content-summary.csv',encoding='utf-8')) if r['Slug'] not in DROPPED]
 gap={r['Slug']:r for r in csv.DictReader(open(B+'SERP-content-gap-and-rewrite-action.csv',encoding='utf-8'))}
 DROP_BOILER={'What the current SERP explains well','Where this guide goes deeper','Evidence matrix for this topic',
  'Repeatable verification workflow','Common wrong turns','Decision checklist','Sources reviewed'}

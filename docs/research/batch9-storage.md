@@ -15,47 +15,6 @@ as a sequence, and write the sentences yourself.
 
 ---
 
-## NAS Snapshot Replication vs Backup: Recovery Design Explained
-
-- slug: `nas-snapshot-replication-vs-backup`
-- cluster: storage
-
-**Coordinator note.** DO NOT WRITE AS PLANNED. Three published pages already argue this: nas-snapshots-explained ('why snapshots are not backups'), nas-raid-vs-backup-3-2-1 and nas-3-2-1-backup-snapshots-sync. Either drop the topic or re-angle it onto REPLICATION only: remote target choice, replication schedule versus snapshot schedule, retention asymmetry between source and target, and what a replicated snapshot cannot recover. Read all three published pages first.
-
-**SERP content gap to close.** Vendor pages describe features separately. The rewrite models failure domains, deletion propagation, credential separation, retention, restore time, and source-loss testing.
-
-**What ranking pages already do well.** Synology maps tools to destinations, QNAP compares independence, and CISA emphasizes isolated recovery copies.
-
-**Facts to build the page on.**
-
-1. A local snapshot is a point-in-time filesystem reference that still depends on its storage system.
-2. Replication can move snapshot history to another system but may also propagate unwanted changes.
-3. A remote replica becomes stronger when the destination has separate credentials and retention controls.
-4. An offline or immutable copy protects against failure of both live administration planes.
-5. Restore testing must include the case where the source NAS and its configuration are unavailable.
-
-**Sources reviewed.**
-
-- https://kb.synology.com/en-af/DSM/tutorial/How_to_back_up_your_Synology_NAS
-- https://www.qnap.com/en-us/reference/snapshots-or-backups-the-difference-between-snapshots-and-backups
-- https://kb.synology.com/en-uk/DSM/tutorial/What_tools_can_I_use_to_replicate_data_on_my_Synology_NAS
-- https://www.cisa.gov/stopransomware/ransomware-guide
-
-**Section outline.**
-
-1. What a filesystem snapshot preserves
-2. Incremental replication between systems
-3. Why replication can copy deletion and corruption
-4. Retention schedules and recovery points
-5. Credentials and isolation from ransomware
-6. Local snapshots, remote replicas, and offline copies
-7. Sizing changed data and replication windows
-8. File restore versus full-system recovery
-9. Testing a destination after source loss
-10. A layered recovery design for a home NAS
-
----
-
 ## ZFS Compression vs Deduplication: Space Savings and Resource Cost
 
 - slug: `zfs-compression-vs-deduplication`
