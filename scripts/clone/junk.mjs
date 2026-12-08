@@ -361,6 +361,28 @@ const WRONG_CATEGORY = {
     "wifi router", "mesh wifi", "air purifier", "air fryer", "blender",
     "robot vacuum", "smart plug", "video doorbell",
   ],
+  // A handheld vacuum pool inherits home-appliances minus "keyboard", for the
+  // reason in the exemption above.
+  "handheld-vacuum": [
+    // A stick vacuum is not a handheld, and 8 are in these pools. One of the
+    // eight is a 3-in-1 that converts, named stick first, and it goes with
+    // them: the briefs note the loss. A pet hair removal TOOL is a lint brush.
+    "stick vacuum", "hair removal tool",
+    "laptop", "desktop computer", "soundbar", "wireless earbuds", "smart tv",
+    "projector", "wifi router", "mesh wifi", "external hard drive",
+    "air fryer", "blender", "coffee maker", "computer mouse",
+  ],
+  // An LED strip pool inherits smart-home minus "smart tv", because a TV
+  // backlight strip names the set it sticks to.
+  "led-strip-lights": [
+    // A light BAR is a rigid fixture, not tape on a reel, and 6 are in these
+    // pools including two Govee gaming bars. TESTED AND REJECTED: "shelf
+    // light", which hit the real PAUTIX COB strip.
+    "light bar",
+    "laptop", "desktop computer", "soundbar", "wireless earbuds",
+    "projector", "external hard drive", "air fryer", "blender",
+    "robot vacuum", "keyboard", "computer mouse",
+  ],
   // A mini PC pool is clean by the standards of this site: 135 distinct items
   // and six contaminants. Every phrase below tested against all 135 kept
   // titles. TESTED AND REJECTED: "vesa mount", which hit 8 items of which
@@ -715,11 +737,24 @@ const ACCESSORY_EXEMPT = {
   // "extension cord" are all global, and "extension" is the word these kits
   // use for the extra strip you join on.
   "led-strip-lights": ["mounting bracket", "wall mount bracket", "ac adapter for", "extension cord"],
+  // "smart tv" also has to go, and for the mirror image of the streaming
+  // reason: a TV backlight strip is sold FOR a smart TV and says so, so the
+  // Govee RGBIC backlight was dropped by the smart-home list. The streaming
+  // profile cannot use the phrase because the sticks make a TV smart; this one
+  // cannot use it because the strips stick to one.
   // A handheld vacuum ships a crevice tool, a brush head and a washable
   // filter, and the house style is "with HEPA filter for pet hair". That
   // contains the global phrase "filter for", which names a filter sold alone.
   // Same shape as the Roku "extension cord" bug: the bundle names the part.
-  "handheld-vacuum": ["filter for", "replacement brush", "charger for", "mounting bracket"],
+  // "keyboard" is the one the box question did not reach, and it was the
+  // biggest: a handheld vacuum advertises "for Desk, Keyboard, Car & Crumbs"
+  // because a keyboard is what you point it at, and home-appliances rejects
+  // the word. TEN real vacuums dropped, including the Fanttik Slim V8 and V10
+  // and the FAOGO. The rule it belongs to is 4b's: a phrase naming a thing the
+  // product acts ON matches real products, exactly like a phrase naming a thing
+  // it HAS. "cleaning kit" is global and the Torlaist car vacuum calls its
+  // bundle one.
+  "handheld-vacuum": ["filter for", "replacement brush", "charger for", "mounting bracket", "cleaning kit"],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.

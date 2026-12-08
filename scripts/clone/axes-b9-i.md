@@ -196,3 +196,57 @@ near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
 
 
+
+## Pool notes from Stage A, read before you start
+
+111 distinct products across the 16 pools, and every pool holds 16 or more real
+items. Under-cap counts, and `underCap` is the only price field you may act on:
+
+```
+under-30   24 items, 18 under cap    under-50   19 items, 18 under
+under-75   18 items, 17 under cap    under-100  18 items, 18 under
+cars-under-30      23, 17 under   -under-50  19 items, 18 under
+pet-hair-under-30  24, 17 under   -under-50  22 items, 21 under
+stairs-under-30    19, 10 under   -under-50  17 items, 16 under
+```
+
+`for-stairs-under-30` at 10 under-cap items is the thinnest and still well above
+the floor, so nothing here is a skip candidate on pool size.
+
+The biggest collision of the wave was in this cluster:
+
+- **"keyboard" dropped TEN real handheld vacuums**, because the house style is
+  "for Desk, Keyboard, Car & Crumbs" and the home-appliances list rejects the
+  word. The Fanttik Slim V8 and V10, the FAOGO and seven others were gone before
+  the profile was written. The rule is the familiar one from a new direction: a
+  phrase naming a thing the product acts ON matches real products, exactly like
+  a phrase naming a thing it HAS.
+- **"filter for", "charger for" and "replacement brush" are exempt**, because
+  "with HEPA filter for pet hair" is the house style. So a filter, a brush head
+  or a dock sold alone is YOUR rejection, not the filter's, and the pools hold
+  them.
+- **Eight stick vacuums are filtered**, and you should know that one of the
+  eight is a 3-in-1 that converts to a handheld but names itself a stick first.
+  If a guide ends up short, that is the one candidate the filter cost you.
+- A pet hair removal TOOL, which is a lint brush, is filtered.
+
+What the corpus is made of:
+
+- **Suction claims are everywhere and they are enormous**: 9,000Pa, 15,000Pa,
+  18,000Pa, 20,000, 25,000, 36,000 and one at 50,000Pa, plus an 80,000 RPM
+  figure on an air duster. Nobody measures these the same way and no independent
+  source publishes a comparable figure for this class. **Treat every Pa number
+  as the brand's claim, attribute it to the brand, and rank on runtime, weight,
+  bin size and filtration.** A guide that sorts by Pa is sorting by marketing.
+- **Weight figures ARE published and they are the useful end of the range**:
+  the Shark WANDVAC at 1.4 lb, an Antaha at 1.2 lb, a XenonLab at 1.1 lb. That
+  makes `for-stairs` a guide with real numbers behind it.
+- **Named brands with real spec text** are BLACK+DECKER dustbuster (several
+  models including furbuster with a motorised pet brush), Shark (WANDVAC,
+  Cyclone PET, UltraCyclone Pet Pro Plus), Bissell Pet Hair Eraser and Dirt
+  Devil Scorpion. The motorised-brush claim concentrates in those.
+- **Many 2-in-1 vacuum-and-blower units** are in the car pools, and an air
+  duster function is not suction. Say which picks are also blowers and what that
+  costs in runtime where a record says.
+- `with-wet-and-dry-pickup` is the one guide to watch: most of this corpus is
+  dry only. Read the records before assuming five picks exist.

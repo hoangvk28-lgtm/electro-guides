@@ -202,3 +202,52 @@ near-duplicates you kept and why, anything you rejected as off class, and any
 slug you believe is a skip with its reason.
 
 
+
+## Pool notes from Stage A, read before you start
+
+118 distinct products across the 18 pools, and every pool holds 16 or more real
+items. No cap in your list is tight: the cheapest, `under-20`, has 21 under-cap
+items of 23. That means the work is in the arguments, not the lineups.
+
+```
+under-20   23 items, 21 under cap    under-30   24 items, 24 under
+under-50   24 items, 24 under cap    under-80   23 items, 23 under
+behind-a-tv-under-20     19, 17 under   -under-30  19 items, 19 under
+under-cabinets-under-20  18, 16 under   -under-30  20 items, 20 under
+gaming-rooms-under-20    21, 19 under   -under-30  23 items, 23 under
+```
+
+Three collisions were caught in Stage A and two of them shape your work:
+
+- **"smart tv" could not be a filter term here**, because a TV backlight strip
+  is sold FOR a smart TV and says so in its title. The Govee RGBIC backlight was
+  dropped by it before the profile was written. The mirror image of the
+  streaming-device problem, where the sticks make a TV smart.
+- **"mounting bracket", "ac adapter for" and "extension cord" are exempt**,
+  because a strip kit ships clips and an adapter and calls the extra strip you
+  join on an extension. So controllers, adapters and connector packs sold alone
+  are YOUR rejection, not the filter's.
+- **Six light BARS are filtered** (two Govee gaming bars among them), because a
+  rigid fixture is not tape on a reel. "shelf light" was tested and rejected
+  because it hit a real PAUTIX COB strip.
+
+What the corpus is actually made of, which decides how you write:
+
+- **The TV pools are nearly all backlight kits cut to a screen size range**
+  (40-50 inch, 55-65 inch, 70-100 inch). That range IS the spec in those guides:
+  a kit for the wrong size is the commonest mis-purchase, and several picks
+  publish a length in feet without a matching screen range.
+- **COB strips are a substantial part of this corpus** (Olaholii, Lamomo, PAUTIX,
+  XINGZHI, BENLUN, JUSJUBR). A COB strip is dotless and that is a real visual
+  difference under a cabinet or behind a TV, so it belongs in your criteria.
+  Several publish a CRI (Ra93+) and a kelvin figure, which most RGB strips do not.
+- **The outdoor pools are dominated by "permanent outdoor lights" for eaves** at
+  100 to 600 feet, which are a different install from a 16.4 ft reel: they are
+  semi-permanent, app controlled and often IP67. Rank them as what they are, and
+  do not let `for-outdoor-eaves` and `best-waterproof-led-strip-lights` converge.
+- **The stairs pool is motion-sensor strips**, several of them rechargeable and
+  battery operated with the sensor built in, which is the opposite of the
+  hub-plus-sensor assumption. Read each record for where the sensor lives.
+- Under-cabinet pools mix strips with puck and bar kits; the bars are filtered,
+  but multi-piece kits of flexible strips (Litever, WOBANE, maylit) are real and
+  are a different product from one continuous reel. Say which each pick is.
