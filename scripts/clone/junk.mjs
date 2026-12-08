@@ -108,6 +108,13 @@ const NOT_A_PRODUCT = [
   // Media, software and services. These match a search for the device and are
   // never the device.
   "user manual", "instruction book", "activation card", "gift card",
+  // Wave 6: the smart home hub pools returned six Kindle and paperback guides,
+  // because a book about a hub is titled after the hub. Tested over all 2,004
+  // kept titles of the whole corpus: 4 hits for "user guide" and 2 for "for
+  // beginners 20", every one a book, zero real products. "for beginners 20"
+  // carries the year on purpose: a bare "for beginners" is a real product's
+  // marketing.
+  "user guide", "for beginners 20",
   "subscription card", "license key", "software only",
   // Furniture and fixtures that a device search returns.
   "tv stand", "monitor arm", "monitor stand", "laptop stand", "desk pad",
@@ -271,6 +278,64 @@ const WRONG_CATEGORY = {
   // a luminaire, never a sensor. NOT tested as a global phrase, because
   // "ceiling light" and "garage light" belong in their own categories, and NOT
   // including "lumens" or "lm," which match real projectors.
+  // A laptop stand pool is three product classes wearing one keyword, and only
+  // a dimension or a mechanism separates them. Every phrase below was tested
+  // against all 97 kept titles of the wave 6 stand pools. REJECTED there:
+  // "laptop table" (hit the real ElfAnt stand, whose title reads "Laptop
+  // Tablet"), "standing desk converter" and "desk converter" (both hit the
+  // real Urmust rotating stand), "printer stand" (hit the real GleYo stand)
+  // and "monitor riser" (hit the WALI, which does state a laptop riser and is
+  // the writer's call, not the filter's).
+  "laptop-stand": [
+    // Lap desks and bed tables. A padded board does not raise a screen, which
+    // is the entire mechanism this category exists for. 16 hits on "lap desk"
+    // alone, which is a sixth of the pool.
+    "lap desk", "lap table", "bed desk", "bed table", "bed tray",
+    "serving tray", "tv tray", "overbed", "rolling laptop",
+    "rolling standing desk", "desktop riser sit stand",
+    // Cooling pads. A powered pad is a product class this site already ranks in
+    // 14 published laptop-cooling-pad guides, so one here both mis-sorts the
+    // reader and collides with those lineups. "quiet fans" is needed as well
+    // as "cooling pad": the YICOSUN calls itself a cooling STAND.
+    "cooling pad", "quiet fans",
+    // Vehicle mounts and a projector tripod, 1 hit each, all correct.
+    "car mount", "truck laptop mount", "projector stand",
+    // Inherited from computers-laptops, minus nothing: a stand names no
+    // appliance.
+    "soundbar", "wireless earbuds", "over ear headphones", "projector screen",
+    "wifi router", "mesh wifi", "air purifier", "air fryer", "blender",
+    "robot vacuum", "smart plug", "video doorbell",
+  ],
+  // A smart home hub names in its own title every device class it controls:
+  // "works with Alexa, smart plugs, robot vacuum, TV". Inheriting smart-home
+  // would reject it on those words, so the list keeps only the classes a hub
+  // is never itself. Note what is absent: "smart plug", "robot vacuum" and
+  // "smart tv" cannot be here for that reason, so a smart plug returned by a
+  // hub search is a hand reject named in the brief.
+  "smart-home-hub": [
+    "soundbar", "wireless earbuds", "air purifier", "air fryer", "blender",
+    "coffee maker", "electric blanket", "projector",
+    // Every phrase below tested against all 81 kept titles of the wave 6 hub
+    // pools: zero real hubs hit by any of them.
+    // The devices a hub controls, returned by a hub search because their own
+    // titles say "hub required". That phrase is the best of them, 9 hits and
+    // all nine a plug, bulb, button, siren or sensor: a product declaring in
+    // its own title that it is not the product.
+    "hub required", "smart plug", "smart outlet", "wifi outlet",
+    "light bulbs", "smart dimmer", "smart switch", "smart button",
+    "scene button", "smart siren", "door sensor", "window contact",
+    "zigbee repeater", "starter kit",
+    // USB radio coordinators. A stick has no processor and no automation
+    // engine: it needs a computer, so it is not a hub.
+    "dongle", "usb adapter", "usb stick", "z-stick", "zi-stick",
+    // Speakers, clocks and displays. An Echo Hub wall panel is a legitimate
+    // Matter controller and survives all of these on purpose; an Echo Dot sold
+    // as a "compact smart speaker" and a Nest Mini do not.
+    "smart speaker", "bluetooth speaker", "smart clock", "smart display",
+    // Camera and alarm bases that call themselves a hub and control only
+    // their own brand, plus a wall calendar that a hub search returns.
+    "security camera", "alarm system", "ptz", "digital calendar",
+  ],
   "motion-sensor": [
     "night light", "stair light", "ceiling light", "garage light",
     "closet light", "under cabinet", "cabinet lighting", "wall light",
@@ -444,6 +509,29 @@ const ACCESSORY_EXEMPT = {
   "wired-headphones": [],
   "nvme-ssd": [],
   "toaster-oven": [],
+
+  // ── Wave 6 profiles. ───────────────────────────────────────────────────────
+  // A laptop stand IS the thing the global "laptop stand" phrase throws away,
+  // and that phrase sits in NOT_A_PRODUCT because a device search returns desk
+  // furniture. Predicted from the phrase list before the fetch, the third time
+  // this site has done that (kvm found late, surge protector predicted). Real
+  // riser titles also call themselves a monitor stand or riser and name the
+  // desk pad they sit on, so those go too. The line a phrase CANNOT draw, and
+  // which the brief must therefore carry: a monitor-only riser with no laptop
+  // fit stated, and a cooling pad with fans, are both a different purchase
+  // from a passive laptop riser.
+  // "mount compatible with" is the tenth instance of 4b's one gate shape, found
+  // in the drop reasons rather than the counts: it is a doorbell-mount phrase
+  // and the house style of this whole class is "Notebook Riser, Laptop Mount
+  // Compatible with Air, Pro, Dell, HP". It dropped 11 items across the wave 6
+  // pools, including the BESIGN LS03, which is a real stand. Profile scoped,
+  // because it still has to drop doorbell mounts everywhere else.
+  "laptop-stand": ["laptop stand", "monitor stand", "monitor arm", "desk pad", "tv stand", "mount compatible with"],
+  // A smart home hub exists for its WRONG_CATEGORY list, which has to keep
+  // rejecting the appliances a hub's title lists as things it controls while
+  // not rejecting the hub itself. The key must be present or the profile is
+  // not recognised at all.
+  "smart-home-hub": [],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.
@@ -463,6 +551,8 @@ const PROFILE_CATEGORY = {
   "wired-headphones": "audio-video",
   "nvme-ssd": "networking-storage",
   "toaster-oven": "kitchen-electronics",
+  "laptop-stand": "computers-laptops",
+  "smart-home-hub": "smart-home",
 };
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
