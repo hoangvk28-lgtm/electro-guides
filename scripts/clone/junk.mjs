@@ -532,6 +532,16 @@ const ACCESSORY_EXEMPT = {
   // not rejecting the hub itself. The key must be present or the profile is
   // not recognised at all.
   "smart-home-hub": [],
+
+  // ── Wave 7 profiles. ───────────────────────────────────────────────────────
+  // Both exist for their own WRONG_CATEGORY lists. Note what is NOT in either,
+  // and why, because each is a collision the lists would otherwise cause:
+  // "smart tv" cannot filter a streaming device pool, since half of these
+  // sticks sell themselves as the thing that turns a TV into a smart TV; and
+  // "keyboard" stays out of the lock list because a keypad lock is one letter
+  // away from it in a careless phrase.
+  "streaming-device": [],
+  "smart-lock": [],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.
@@ -553,6 +563,8 @@ const PROFILE_CATEGORY = {
   "toaster-oven": "kitchen-electronics",
   "laptop-stand": "computers-laptops",
   "smart-home-hub": "smart-home",
+  "streaming-device": "audio-video",
+  "smart-lock": "smart-home",
 };
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");

@@ -272,11 +272,28 @@ about 30 words of 4,200 or 6,000 is brittle, because the next edit breaks its ow
 gate. Report any guide that lands there.
 
 ## Budget topics ("under-N", "budget", "cheap")
-- `-under-N` slugs: every pick must actually sit at or below the cap. `$N` may
-  appear in guideTitle, metaTitle, metaDescription and prose. No other dollar
-  figure anywhere, ever, and never a product's own price.
-- Add a sentence that prices move and the cap is a ceiling, not a quote, and
-  make it specific: name the pick that sits closest to the line.
+- `-under-N` slugs: **the field that decides this is `underCap` in your compact
+  file, and nothing else.** `priceTier` is a relative label inside a pool that
+  was never price filtered, so a pick can be the "lower" tier of its pool and
+  still sit above the cap. Reading `priceTier` as a cap put 50 over-cap picks
+  into 17 guides on one wave, in the worst case every pick in a guide titled
+  "under $50", and 5 more into 4 guides on a later one. A pick whose `underCap`
+  is `false` cannot ship. A pick whose `underCap` is `"unknown"` is not known to
+  be over the cap and may stay.
+- Audit every capped guide against `underCap` yourself before you call it done,
+  including the ones no gate has complained about.
+- If a capped slug cannot reach five picks that are both under the cap AND able
+  to do the thing in the slug, report it as a skip with the reason. Five picks
+  is the floor; six with one over the cap is worse than five.
+- `$N` may appear in guideTitle, metaTitle, metaDescription and prose. No other
+  dollar figure anywhere, ever, and never a product's own price.
+- You will want to tell the reader that prices move and a cap is not a quote.
+  **Write that thought only as arithmetic about a named pick**, in the shape of
+  "the ANVOR sits closest to the line here, so if anything drifts above the cap
+  it is that one". The general version of the sentence is a portable closer, it
+  has had to be rewritten after the fact on two sites, and one writer put it on
+  12 of its 25 guides because an earlier version of this brief asked for it in
+  general terms.
 - Sibling caps (under-200 / under-300) must not be copies: favour the upper band
   of your cap and give each guide its own angle on what the extra budget buys
   (a second 2.5 Gbps port, a longer support window, a replaceable battery).
@@ -489,6 +506,24 @@ was run on the same 300 megabit line for a fortnight" is fine when that is what
 happened. What is not fine is a protocol nobody described to you: do not invent
 a rig, a room, a route or an instrument. If you were given no test notes, say
 what we compared rather than what we did.
+
+## Gates print more than one answer, so read all of it
+
+Two ways a gate report has been misread here, both of which cost a round.
+
+- **`opening-repeat` prints TWO sections**, one for product descriptions and one
+  for all prose fields, each with its own pass or fail. One wave's writers both
+  read the first, saw it pass and reported the gate as clean while the second
+  was failing at 9 guides. A gate's answer is the whole answer.
+- **Never pipe a gate through `tail`.** `template-frame`, `cross-dupe`,
+  `near-dupe` and both provenance gates sort the worst findings to the TOP and
+  print a variable number of them. A coordinator once read the seven findings
+  that survived a `tail` as the whole report, when the count was 34, and told a
+  writer to stop work with 25 frames left. Count with `grep -c`, sweep the
+  thresholds, then read from the top or `head` it.
+- A gate that prints nothing has ANSWERED. `lineup-overlap.mjs` prints only
+  pairs at or above the trigger, so silence for your slug is a pass, not a
+  failed measurement. Do not redo work because a gate was quiet.
 
 ## Final report per slug
 Picks kept out of the candidates, word count, metaTitle and metaDescription
