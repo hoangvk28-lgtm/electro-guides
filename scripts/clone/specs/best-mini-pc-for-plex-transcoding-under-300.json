@@ -1,0 +1,707 @@
+{
+  "guideSlug": "best-mini-pc-for-plex-transcoding-under-300",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "mini pc for plex transcoding under 300",
+  "guideTitle": "Best Mini PCs for Plex Transcoding Under $300 (2026)",
+  "metaTitle": "Best Mini PCs for Plex Under $300",
+  "metaDescription": "Six mini PCs for a Plex server under $300, splitting a renewed six-core business desktop from a new four-core box with AV1 decode, and what each costs you.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Three hundred dollars is where a Plex server finally has a real choice to make, and the choice is between two kinds of machine. One is a renewed business desktop with six cores and a roomy drive, built years ago and carrying a seller's promise. The other is a new, tiny box with four cores, a recent video block and a manufacturer's warranty. Both are sold as media servers, and they fail in different ways.",
+    "The renewed machine copes with load and ages in the fan and the paste. The new one understands the newest formats and runs out of cores sooner, and it often arrives with a drive too small for a library. Which one suits you depends on what your clients ask the server to do, and on whether the library lives on the machine or somewhere else. The usual spec sheet makes neither point.",
+    "The base Plex guide in this range owns the case for transcoding and for fixing the client first. This one owns what the cap forces you to give up, named for each pick. We read the graphics, the cores, the library storage and the cover, and we have kept out any machine whose chip could not convert video in hardware and any unit sold as a kit without memory or a drive."
+  ],
+  "expertTake": "Start by deciding where the library lives, because it changes the whole choice. If it sits on a NAS, the server needs only a reliable wired port and a good video block, and a new four-core box is enough. If it sits on the machine, you need a drive bay or a big first disk. Then pick between six renewed cores and a stated warranty, and expect to give up one of them.",
+  "products": [
+    {
+      "asin": "B0FGDT5CKQ",
+      "badge": "Best overall under the cap",
+      "name": "Dell OptiPlex 3080 Micro i5-10500T, 16GB, 512GB SSD, renewed",
+      "specs": [
+        "Core i5-10500T, 10th gen, 6 cores",
+        "16GB RAM, 512GB SSD",
+        "Wi-Fi and Bluetooth, Windows 11 Pro",
+        "Free U.S.-based technical support"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed by a Microsoft Authorized Refurbisher"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-10500T, 10th generation, 6 cores"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Pro"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        },
+        {
+          "label": "Support",
+          "value": "Free U.S.-based technical support"
+        },
+        {
+          "label": "Size",
+          "value": "About 7 x 7 x 1.4 inches"
+        }
+      ],
+      "description": "A tenth-generation six-core chip and a 512GB drive is the newest, roomiest renewed combination at this cap, and it puts the Plex database and a good chunk of a library on one machine. The i5-10500T is a low-power part from a family of office desktops that stay on all day, and it is two generations newer than the sixth-generation chips on the cheaper end. A Microsoft Authorized Refurbisher renews it and attaches free U.S.-based technical support.\n\nThe support is a seller service and not a manufacturer warranty, and no wired speed, memory layout or bay count is printed. Those gaps are the price of paying less. Beside the HP EliteDesk 800 G4 it has the newer chip and the larger drive, and it states its refurbisher, which the HP does not. A 7 inch, 1.4 inch case fits behind a monitor or on a shelf.\n\nThe cap shows in what it leaves out: no AV1 decoding, because a tenth-generation chip predates it, and no stated place to add a second drive. A library that outgrows 512GB goes to a USB disk or a NAS. For a Plex server serving H.264 and HEVC to a handful of clients, it is the machine I would start from, and the refurbisher's support is more than most renewed sellers print.",
+      "bestFor": "A Plex server with a mid-size local library and several clients, on a renewed six-core chassis.",
+      "pros": [
+        "A tenth-generation six-core chip is the newest renewed silicon here",
+        "A 512GB SSD holds the database and a good part of a library",
+        "A Microsoft Authorized Refurbisher includes free U.S.-based support",
+        "A 7 x 7 x 1.4 inch business chassis fits a shelf easily"
+      ],
+      "cons": [
+        "No wired speed, memory layout or bay count is printed at all",
+        "Support is a seller service and not a manufacturer warranty",
+        "A tenth-generation video block cannot decode AV1 in hardware"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0FGDT5CKQ?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41PaFac92QL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B08JQFLJ5F",
+      "badge": "Best new box with a long warranty",
+      "name": "Beelink MINI S12 N95, 8GB, 480GB SSD, gigabit, 3-year warranty",
+      "specs": [
+        "Intel N95, 4 cores, 3.4GHz",
+        "8GB DDR4, 480GB SSD",
+        "Gigabit RJ45, four USB 3.2 Gen2",
+        "WoL, PXE, RTC Wake, Auto Power On"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel N95, 4 cores, up to 3.4GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4"
+        },
+        {
+          "label": "Storage",
+          "value": "480GB SSD"
+        },
+        {
+          "label": "Wired network",
+          "value": "One gigabit RJ45 port"
+        },
+        {
+          "label": "Ports",
+          "value": "Four USB 3.2 Gen2 at 10Gbps, two HDMI at 4K 60Hz"
+        },
+        {
+          "label": "Restart features",
+          "value": "Wake On LAN, PXE Boot, RTC Wake and Auto Power On"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 year warranty and lifetime technical support"
+        },
+        {
+          "label": "Size",
+          "value": "115 x 102 x 41mm with a wall-mounted bracket"
+        }
+      ],
+      "description": "A new machine with a stated three-year warranty, a 480GB drive and four restart features is the case for this one, and it is the longest cover among the picks that carry a manufacturer's name. The N95 has four cores and states 4K playback, and Beelink lists Wake On LAN, PXE Boot, RTC Wake and Auto Power On, which a server that must return after a blackout will be glad of. Four USB 3.2 Gen2 ports at 10Gbps are the right kind of ports for a library disk.\n\nThe cap's cost is cores and headroom: four cores are the whole processor budget and a software fallback with two viewers will crowd them, while 8GB of memory, a lone gigabit port and a modest drive complete the list. Beside the Dell OptiPlex 3080 it has two fewer cores and a newer chip generation, along with the warranty the Dell lacks. Beelink states no AV1 decoding for this unit, so a hardware answer for that codec is unconfirmed.\n\nPlan the library on a USB disk through one of the 10Gbps ports and let the N95's video block handle the conversions, with a bracket in the box to hang it behind a screen. A full 4K HDR library points to the Dell instead, and a normal mix of files with a wish for a new, covered, silent box points here. Several remote viewers on 4K HDR files will find four cores short, and the six-core renewed boxes suit them better.",
+      "bestFor": "A quiet living-room Plex server with a library on a USB disk and a wish for a long manufacturer warranty.",
+      "pros": [
+        "A three-year warranty with lifetime technical support is stated",
+        "Wake On LAN, PXE, RTC Wake and Auto Power On are all listed",
+        "Four USB 3.2 Gen2 ports at 10Gbps suit a fast library disk",
+        "A 115 x 102 x 41mm body with a bracket hangs behind a screen"
+      ],
+      "cons": [
+        "Four cores run short if two viewers need software conversion",
+        "Only 8GB of memory and a single gigabit wired port for networking",
+        "A 480GB drive holds little of a library, so a disk is needed"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B08JQFLJ5F?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41S0PAmpbUL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GD7NRS93",
+      "badge": "Best for AV1 and a VESA mount",
+      "name": "GMKtec G3S N95, 8GB, 256GB M.2, dual HDMI 2.0, VESA mount, 3-year",
+      "specs": [
+        "Intel N95, 4 cores, 3.4GHz",
+        "8GB DDR4, 256GB M.2 2242",
+        "AV1 decoding, gigabit LAN",
+        "VESA mount, 3-year limited warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel N95, 4 cores, 4 threads, 6MB cache, up to 3.4GHz"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel Graphics up to 1000MHz with 4K playback and AV1 decoding"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 2242 SSD"
+        },
+        {
+          "label": "Wired network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 5 and Bluetooth 5.0"
+        },
+        {
+          "label": "Mounting",
+          "value": "VESA mount named in the title"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years: 1 year replacement and 2 years parts"
+        }
+      ],
+      "description": "GMKtec says plainly that the G3S decodes AV1 in its graphics, and that single sentence puts it ahead of every renewed machine here on the newest streaming codec. The N95 has four cores at up to 3.4GHz, a small body with a VESA mount in the title and a three-year limited warranty that starts with a year of replacement. It is the cheaper new alternative to the Beelink.\n\nThe cap shows in the drive and the memory. A 256GB M.2 2242 SSD is short and the 2242 length narrows the choice of replacement drives, and 8GB of DDR4 has no stated ceiling. The wired port is gigabit and the Wi-Fi is version 5. Beside the Beelink MINI S12 it has a smaller drive and no listed restart features, and it states its AV1 decoding where the Beelink does not.\n\nA library has to live on a disk or a NAS, and a two-viewer software fallback will strain four cores. The machine does not suit a household with a lot of local storage needs. For a small house with a smart television or two that play modern streams, and a library on a network disk, it is neat and sensible.",
+      "bestFor": "A small house with modern clients and a library on a NAS or an external disk.",
+      "pros": [
+        "AV1 decoding is stated, which the renewed machines cannot claim",
+        "A three-year limited warranty is stated, with replacement in year one",
+        "A VESA mount named in the title lets it hide behind a screen",
+        "Four cores at up to 3.4GHz are plenty when hardware does the work"
+      ],
+      "cons": [
+        "A 256GB M.2 2242 drive is short and narrows replacement choices",
+        "No restart features are listed for an unattended server",
+        "Eight gigabytes of DDR4 has no stated ceiling or slot count"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0GD7NRS93?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41GXgTEjx0L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B099KSJN8P",
+      "badge": "Best for a bulk library drive",
+      "name": "KAMRUI AK1PLUS Celeron N5095, 16GB, 256GB M.2, 2.5-inch bay, dual HDMI",
+      "specs": [
+        "Celeron N5095, 4C/4T, 2.9GHz",
+        "16GB LPDDR4X, 256GB M.2",
+        "M.2 to 2TB plus 2.5-inch to 2TB",
+        "Gigabit, four USB 3.2"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Celeron N5095, 4 cores, 4 threads, up to 2.9GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB LPDDR4X"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 2280 SSD, M.2 to 2TB, plus a 2.5-inch SATA SSD or HDD to 2TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Ports",
+          "value": "Four USB 3.2 and two HDMI 2.0"
+        },
+        {
+          "label": "Size and weight",
+          "value": "5.04 x 5.04 x 2.05 inches, 1.1 pounds"
+        }
+      ],
+      "description": "A 2.5-inch bay inside a Plex server is a practical thing to own, because a cheap spinning disk makes a multi-terabyte library affordable without any external box. KAMRUI states an M.2 slot and a 2.5-inch SATA SSD or HDD bay, each to 2TB, which makes this the only pick here with an internal path to bulk storage. The N5095 has four cores at up to 2.9GHz and 16GB of LPDDR4X.\n\nWhat the cap takes is video support and cover. KAMRUI does not state AV1 decoding or name a video block, and the N5095 is a Gemini Lake-era design, so conversions are the weak point, and no warranty term is stated. The memory is soldered LPDDR4X with no slot described. Against the GMKtec G3S it has more memory, a bulk bay and an older graphics part.\n\nIt makes sense as a direct-play server for a big H.264 library kept on its own disk, where conversion rarely happens. A household with remote viewers or HDR content should skip it, because four older cores will not carry a conversion. If your plan is a library on the machine and clients that play everything directly, nothing else in the cap makes that plan as tidy.",
+      "bestFor": "A direct-play server with a multi-terabyte library kept on an internal 2.5-inch drive.",
+      "pros": [
+        "A 2.5-inch bay plus an M.2 slot give an internal path to 4TB",
+        "Sixteen gigabytes of memory is generous for a Plex database",
+        "Four USB 3.2 ports add external disks as the library grows",
+        "A low-power N5095 keeps a box that never sleeps cheap to run"
+      ],
+      "cons": [
+        "No AV1 decoding or named video block is stated for conversions",
+        "Soldered LPDDR4X means the 16GB can never be expanded later",
+        "Cover is unstated, and the wired port stops at one gigabit"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B099KSJN8P?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F74NFKG4",
+      "badge": "Best renewed with a large drive",
+      "name": "Dell OptiPlex 3070 Micro i5-9500, 16GB, 500GB SSD, renewed",
+      "specs": [
+        "Core i5-9500, 6 cores, 9th gen",
+        "16GB DDR4, 500GB SSD",
+        "Windows 11 Pro, 5G Wi-Fi",
+        "Renewed micro desktop"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed micro desktop"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-9500, 9th generation, 6 cores"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4"
+        },
+        {
+          "label": "Storage",
+          "value": "500GB SSD"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Pro"
+        },
+        {
+          "label": "Wireless",
+          "value": "5G Wi-Fi and Bluetooth adapter included"
+        },
+        {
+          "label": "Mounting",
+          "value": "Supports a variety of mounting and placement options"
+        }
+      ],
+      "description": "A ninth-generation six-core chip and a 500GB drive sit one step behind the OptiPlex 3080, and the seller gives no reason to pick the older one beyond the drive. Dell's description calls it energy efficient with quiet operation and says nothing about a wattage, a decibel level or a warranty. The wireless is an included adapter, which suggests the board has no radio of its own.\n\nA six-core chip handles Plex conversions with some room to spare, and 16GB is generous. The silence is on the page: no wired speed, no bay count, no refurbisher named and no support terms. Compared with the Dell OptiPlex 3080 it is older, unnamed in its refurbishment and lacks the free support, though its drive is nearly the same size.\n\nIt earns a place only at the right price, or when the 3080 is not available. Someone who wants a named refurbisher and a stated support line should take the 3080. Check the seller's return window, plan a dust clean and keep the library on a separate disk. I would not leave it unattended without a backup of the Plex database.",
+      "bestFor": "A basic Plex server where the lowest price on a six-core renewed chassis is the aim.",
+      "pros": [
+        "Six cores handle several conversions with room to spare",
+        "A 500GB SSD holds the database and a modest local library",
+        "Windows 11 Pro is installed and a wireless adapter is included",
+        "A micro form factor with mounting options fits most shelves"
+      ],
+      "cons": [
+        "No refurbisher, warranty or support terms are stated for this unit",
+        "A ninth-generation chip trails the 3080's tenth generation",
+        "The wireless adapter is an add-on and the wired speed is unstated"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0F74NFKG4?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/414drMm+jcL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CHWPQNGF",
+      "badge": "Best eighth-generation six-core",
+      "name": "HP EliteDesk 800 G4 Mini i5-8500T, 16GB, 256GB NVMe, renewed",
+      "specs": [
+        "Core i5-8500T, six cores, 3.5GHz",
+        "16GB DDR4, 256GB NVMe SSD",
+        "Dual monitor, Wi-Fi, Bluetooth",
+        "Windows 11, renewed"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed business micro desktop"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-8500T, hexa-core, up to 3.5GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB NVMe SSD"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI and DisplayPort, dual monitor support"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 64-bit"
+        },
+        {
+          "label": "Size",
+          "value": "7 x 7 x 1.25 inches"
+        }
+      ],
+      "description": "The EliteDesk 800 G4 is the proven six-core business chassis, and in this guide it ranks last because the newer machines above it either cost the same and know more or add a stated cover. An i5-8500T with six cores and 16GB of DDR4 will hold several Plex conversions, and the 1.25 inch case is the thinnest here. A 256GB NVMe drive is the smallest first drive among the renewed picks.\n\nThe seller states no wired speed, no bay count, no warranty term and no refurbisher, so the buyer knows little beyond the chip and the memory. It is the same machine that ranks first in our cheaper Plex guide, and at this cap it competes with a tenth-generation Dell that costs a little more. Beside the Dell OptiPlex 3080 it has an older chip and half the drive.\n\nThe case for it at $300 is a lower price than the 3080 on the days it appears, and the proven chassis. Nobody who wants a stated support line should choose it over the Dell. Clean the dust, plan a repaste and keep the library off the boot drive, and it will serve a small household for years.",
+      "bestFor": "A Plex server where the cheapest eighth-generation six-core chassis is the aim.",
+      "pros": [
+        "Six cores in an eighth-generation chip suit a few simultaneous conversions",
+        "A 1.25 inch chassis is the thinnest of the six picks here",
+        "Sixteen gigabytes of DDR4 and an NVMe drive run the database well",
+        "A proven business design built for long daily running hours"
+      ],
+      "cons": [
+        "No wired speed, bay count, refurbisher or warranty term is stated",
+        "A 256GB first drive is the smallest among the renewed units",
+        "An older chip than the Dell 3080 and no AV1 decode in hardware"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0CHWPQNGF?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31IxLk1-T3L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Where the library lives",
+      "explanation": "This is the first decision at this cap, because it changes which machine fits. The KAMRUI AK1PLUS states a 2.5-inch bay and an M.2 slot to 4TB, the Dell OptiPlex 3080 a 512GB drive, and the Dell 3070 a 500GB one. The Beelink MINI S12 and GMKtec G3S have small drives and fast USB ports. A library on a NAS needs only a reliable gigabit port. Decide before you shop. A library of a few terabytes on a cheap spinning disk costs far less than the same space on NVMe, which is the KAMRUI's whole argument."
+    },
+    {
+      "criterion": "Cores against newer codecs",
+      "explanation": "The renewed Dell and HP machines have six cores and older video blocks, and the new Beelink and GMKtec N95 boxes have four cores and AV1 decoding. Six cores help if conversion falls back to the processor. AV1 decode helps if your files are AV1, which few libraries are yet. Match the choice to the files you actually own and not the ones you may own. The Beelink MINI S12 and GMKtec G3S can both lean on a hardware block, which keeps their four cores out of trouble on ordinary files."
+    },
+    {
+      "criterion": "Cover that matches the hours",
+      "explanation": "A server runs every hour, so cover counts. The Beelink MINI S12 states a three-year warranty with lifetime technical support, the GMKtec G3S three years with the first for replacement and the rest for parts, and the Dell OptiPlex 3080 free U.S.-based support from a refurbisher. The HP EliteDesk 800 G4, Dell 3070 and KAMRUI state no term. Cover is the real price of a renewed unit. Lifetime technical support, which Beelink also mentions, is advice by email and not a replacement unit."
+    },
+    {
+      "criterion": "Restart features after an outage",
+      "explanation": "A Plex server that does not come back is a chore, and only the Beelink MINI S12 states Wake On LAN, PXE Boot, RTC Wake and Auto Power On. The renewed business PCs often carry BIOS options for it, but none states them. Look through the BIOS at setup for an AC power restore setting, then pull the plug once to test it. A small battery backup also protects the Plex database from a dirty shutdown."
+    },
+    {
+      "criterion": "Video block, as named",
+      "explanation": "Hardware conversion needs a named engine, and sellers rarely give one. The GMKtec G3S states AV1 decoding and 4K playback, the Dell OptiPlex 3080 names only a tenth-generation i5, and the KAMRUI names no video block at all. Look up the chip's graphics part before buying, and remember that hardware conversion in Plex needs a paid Plex Pass. The Beelink MINI S12 and Dell OptiPlex 3070 name no graphics part, so the same lookup applies to them."
+    },
+    {
+      "criterion": "Memory is not the bottleneck",
+      "explanation": "Plex uses little memory, so 8GB on the Beelink MINI S12 and the GMKtec G3S is enough for the server itself. The renewed Dell and HP units carry 16GB and the KAMRUI 16GB of soldered LPDDR4X. Memory matters if the same machine will run other services. Put your money into the video block, the library storage and the cover before the memory. A server that also hosts a few other services is the case for the 16GB machines."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The library question first",
+      "description": "Our first step was where the files sit, since a small drive and a NAS are a fine pair and a large local library is not. The KAMRUI AK1PLUS's 2.5-inch bay earned its place on that logic, and the Dell OptiPlex 3080's 512GB and 3070's 500GB drive on a smaller version of it. Where a seller printed no drive detail, we recorded it as unknown and did not infer a bay."
+    },
+    {
+      "title": "Cores weighed against codecs",
+      "description": "We compared the six-core renewed chips with the four-core new ones as a trade and not a ladder. Six cores buy resilience under software fallback, and the N95 buys AV1 decode. Which side wins depends on the library, so each entry says what it assumes."
+    },
+    {
+      "title": "Cover and restart behaviour",
+      "description": "Warranty terms were taken as printed. The Beelink's three years, the GMKtec's three years and the Dell 3080's refurbisher support sat ahead of the machines that state none. Restart features were credited only where named, which meant the Beelink alone. Lifetime support lines sat outside the cover comparison, because they promise advice and not parts."
+    },
+    {
+      "title": "Renewed and new kept apart",
+      "description": "The three renewed units were judged as seller-supported products with an aged fan, and the three new ones as warranted products with smaller chips. We did not let a warranty stand in for a codec or the reverse, and we said which axis each ranking rested on."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "These scores weigh the trade this cap forces: library storage, core count against codec support, restart features and cover, informed by the team's handling impressions and what each brand prints. No score came from a bench. The renewed six-core with a named refurbisher can outrank a newer box with a longer warranty, depending on the files."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from where the library sits",
+      "intro": "The location of your files decides most of the choice, so settle it before you compare chips.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A library on a NAS",
+            "A reliable gigabit port and AV1 decode",
+            "GMKtec G3S"
+          ],
+          [
+            "A library on a USB disk",
+            "Fast USB ports and a restart feature",
+            "Beelink MINI S12"
+          ],
+          [
+            "A big library on the machine",
+            "An internal 2.5-inch bay",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A mid-size library on the boot drive",
+            "A 512GB SSD and six cores",
+            "Dell OptiPlex 3080"
+          ]
+        ]
+      },
+      "note": "The HP EliteDesk 800 G4 and Dell OptiPlex 3070 fit the same roles at lower cost with weaker documentation. Keep a second copy of the library whichever you choose."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "Plex problems at this cap fall into a few repeating patterns, each tied to a design choice.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Two remote viewers stutter",
+            "Four cores handling a software fallback",
+            "Dell OptiPlex 3080"
+          ],
+          [
+            "An AV1 file will not play smoothly",
+            "A video block that predates AV1",
+            "GMKtec G3S"
+          ],
+          [
+            "The library fills the boot drive",
+            "A single small internal drive",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "The server is off after a blackout",
+            "No restart feature stated",
+            "Beelink MINI S12"
+          ]
+        ]
+      },
+      "note": "The HP EliteDesk 800 G4 answers the first complaint at a lower cost, and none of the others. The Dell OptiPlex 3070 answers the first complaint at a slightly lower price."
+    },
+    {
+      "subheading": "Renewed six-core against new four-core",
+      "intro": "The real choice at this cap is between two kinds of machine, and each is right for a different library.",
+      "cards": [
+        {
+          "label": "Renewed, newest",
+          "text": "The Dell OptiPlex 3080 has a tenth-generation six-core chip, a 512GB drive and refurbisher support, with no AV1 decode."
+        },
+        {
+          "label": "Renewed, older",
+          "text": "The Dell OptiPlex 3070 and HP EliteDesk 800 G4 give six cores for less and state almost nothing about cover."
+        },
+        {
+          "label": "New with AV1",
+          "text": "The GMKtec G3S states AV1 decoding and a three-year warranty, with four cores and a small drive."
+        },
+        {
+          "label": "New with restarts",
+          "text": "The Beelink MINI S12 states four restart features and a three-year warranty on a 480GB drive."
+        }
+      ]
+    },
+    {
+      "subheading": "Ports and bays for a library",
+      "intro": "A library lives on its disks, so match the ports and bays to where the disks will sit.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A fast USB library disk",
+            "USB 3.2 Gen2 at 10Gbps",
+            "Beelink MINI S12"
+          ],
+          [
+            "An internal spinning disk",
+            "A 2.5-inch bay",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A second NVMe drive",
+            "A free M.2 slot",
+            "GMKtec G3S"
+          ],
+          [
+            "A NAS over a wired port",
+            "A stated gigabit RJ45",
+            "Dell OptiPlex 3080"
+          ]
+        ]
+      },
+      "note": "The Dell OptiPlex 3080 prints no port speed, so confirm the wired link with the seller first. The HP EliteDesk 800 G4 offers dual monitor outputs and no itemised ports."
+    },
+    {
+      "subheading": "What you give up under $300",
+      "intro": "Every pick leaves something out at this cap, and for Plex it is usually storage or cover.",
+      "cards": [
+        {
+          "label": "Library storage",
+          "text": "The Beelink MINI S12, GMKtec G3S and HP EliteDesk 800 G4 have small first drives and no stated bay for a library."
+        },
+        {
+          "label": "A manufacturer warranty",
+          "text": "The three renewed units state none, and the KAMRUI states no term either."
+        },
+        {
+          "label": "Modern codecs",
+          "text": "The Dell OptiPlex 3080 and 3070 and the HP EliteDesk 800 G4 cannot decode AV1 in hardware."
+        },
+        {
+          "label": "Cores",
+          "text": "The Beelink MINI S12 and GMKtec G3S have four cores, against six on the renewed units."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "AV1 decoding",
+      "meaning": "Hardware decode of the newest streaming codec, stated for the GMKtec G3S. The renewed units here predate it.",
+      "watchFor": "A claim of 4K playback with no codec named. A named codec is worth more than a resolution claim."
+    },
+    {
+      "spec": "10th-generation i5-10500T",
+      "meaning": "The Dell OptiPlex 3080's chip, a low-power six-core part. It is two generations newer than the i5-8500T in the HP EliteDesk 800 G4.",
+      "watchFor": "A hexa-core i5 listed with no generation or model."
+    },
+    {
+      "spec": "Microsoft Authorized Refurbisher",
+      "meaning": "The Dell OptiPlex 3080's stated source, which carries free U.S.-based technical support. It is a seller service, not a manufacturer warranty.",
+      "watchFor": "A renewed unit with no named refurbisher. Ask the seller what the support covers and for how long."
+    },
+    {
+      "spec": "Wake On LAN, PXE, RTC Wake, Auto Power On",
+      "meaning": "Four BIOS features that start a machine after an outage or from the network, stated for the Beelink MINI S12 only.",
+      "watchFor": "A server with no restart feature listed."
+    },
+    {
+      "spec": "2.5-inch SATA SSD or HDD",
+      "meaning": "A bay for a cheap bulk disk, stated for the KAMRUI AK1PLUS. It is the cheap way to a library of several terabytes.",
+      "watchFor": "An expansion claim that names no bay."
+    },
+    {
+      "spec": "USB 3.2 Gen2",
+      "meaning": "A 10Gbps USB standard, stated for the Beelink MINI S12 and suited to a library disk. USB 3.2 Gen1 and USB 2.0 are far slower.",
+      "watchFor": "A USB claim with no generation named."
+    },
+    {
+      "spec": "LPDDR4X",
+      "meaning": "Soldered low-power memory, stated for the KAMRUI AK1PLUS. Its 16GB cannot be changed.",
+      "watchFor": "A memory upgrade claim beside a soldered memory type."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Dust the fan and heat sink",
+      "interval": "Every six months",
+      "why": "The renewed Dell OptiPlex 3080 and HP EliteDesk 800 G4 have years of dust behind their fans, and a clogged heat sink is how a quiet box starts to throttle a conversion."
+    },
+    {
+      "task": "Check the library disk",
+      "interval": "Every three months",
+      "why": "A spinning disk in the KAMRUI AK1PLUS's 2.5-inch bay fails without warning, so read its SMART report and keep a second copy of the library."
+    },
+    {
+      "task": "Test the restart behaviour",
+      "interval": "At setup",
+      "why": "The Beelink MINI S12 states Auto Power On and the renewed units state nothing, so pull the plug once and watch which boxes return."
+    },
+    {
+      "task": "Update the graphics driver",
+      "interval": "After each Plex release",
+      "why": "The G3S's AV1 decode and every other hardware conversion depend on a current driver, and a bad update is the usual reason conversion falls back to software."
+    },
+    {
+      "task": "Back up the Plex database",
+      "interval": "Monthly",
+      "why": "Watch history on the Dell OptiPlex 3070's 500GB drive is the part of the library you cannot rebuild, and a copy takes seconds."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Should I buy a renewed six-core or a new four-core?",
+      "a": "It depends on the library. The renewed Dell OptiPlex 3080 handles software fallback better with six cores, and the new GMKtec G3S decodes AV1 and carries a three-year warranty. For a household whose clients direct play, the new box is quieter and covered, and for a mixed library the renewed machine has more reserve. Neither answer is permanent, since both kinds can be replaced when the library changes."
+    },
+    {
+      "q": "Does the library have to live on the server?",
+      "a": "No. A library on a NAS works well if the server has a reliable wired port, and a library on a USB disk works with the Beelink MINI S12's 10Gbps ports. A library on the machine suits the KAMRUI AK1PLUS's internal bay. Decide this first, because it changes what you need. A NAS over a wired link is the cleanest plan for a library that keeps growing."
+    },
+    {
+      "q": "Do any of these decode AV1 in hardware?",
+      "a": "The GMKtec G3S states AV1 decoding. The Beelink MINI S12's N95 is the same chip family, though Beelink does not state it. The renewed Dell and HP machines predate the codec, and the KAMRUI names no video block. Few libraries hold AV1 files yet, so check what you own. Do not buy for AV1 unless your files are AV1, since the codec is still uncommon in personal libraries."
+    },
+    {
+      "q": "Is a three-year warranty worth paying for?",
+      "a": "For a machine that runs all year, yes. The Beelink MINI S12 and GMKtec G3S state three years, and the Dell OptiPlex 3080 states refurbisher support. The renewed HP and Dell 3070 state nothing. Cover is the main thing a renewed unit trades away, so weigh it against the extra cores."
+    },
+    {
+      "q": "What does hardware transcoding need besides the chip?",
+      "a": "A paid Plex Pass subscription, a current graphics driver and a supported operating system. The machine alone does not unlock it. Direct play and software conversion work without the subscription, which is another reason to fix a client before buying a faster server. A free utility reports whether a stream is converting in hardware or in software."
+    },
+    {
+      "q": "Will these restart after a power cut?",
+      "a": "Only the Beelink MINI S12 says so, listing Wake On LAN, PXE Boot, RTC Wake and Auto Power On. The others may have the option in their BIOS, and none states it. Test by pulling the plug once, and consider a small UPS for any server whose database matters."
+    },
+    {
+      "q": "How long will one of these last as a Plex server?",
+      "a": "Years, if the fan stays clean and the drive stays healthy. A renewed business PC is built for long hours and has a fan to maintain. A new N95 box has less to wear and fewer cores to grow into. Neither is a promise, and the library disk is the part most likely to fail first. Budget for a clean in year two."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Streaming Device for Plex",
+      "href": "/guide/best-streaming-device-for-plex"
+    },
+    {
+      "title": "Best UPS Battery Backup for a NAS",
+      "href": "/guide/best-ups-battery-backup-for-nas"
+    },
+    {
+      "title": "Best NVMe SSD Under 100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best UPS Battery Backup Under 200",
+      "href": "/guide/best-ups-battery-backup-under-200"
+    },
+    {
+      "title": "Best NVMe SSD for a Laptop Upgrade",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade"
+    },
+    {
+      "title": "Best Docking Station Under 150",
+      "href": "/guide/best-docking-station-under-150"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41PaFac92QL._SL500_.jpg"
+}

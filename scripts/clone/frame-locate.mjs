@@ -12,8 +12,30 @@ import { readFileSync, readdirSync } from "fs";
 // Run it at threshold 4 only. At lower thresholds it flags most of a guide and
 // most of that is noise. The greedy hitting set at the end names the guides to
 // clear first: on both clusters the first few did most of the work.
+// ── Argument parsing, rewritten 2026-12-08 (wave 8). ─────────────────────────
+// THE BUG THIS FIXES, because it made the tool useless in both of its modes and
+// two writers reported it as "it only prints per-guide counts":
+// argv[3] was read BOTH as the threshold and as the mode. So
+//   frame-locate <list> 4          -> T=4, mode="4", falls through to the
+//                                     per-guide count branch and never names a
+//                                     sentence, which is the tool's whole point
+//   frame-locate <list> guide <s>  -> mode="guide" but T=Number("guide")=NaN,
+//                                     so `s.size >= T` is false for every
+//                                     window and it prints nothing at all
+// CLAUDE.md has credited this script with naming the carrying sentences plus a
+// greedy hitting set since wave 4. That capability has been unreachable.
+//
+// Usage now, with the threshold always a flag-free number and the mode a word:
+//   node scripts/clone/frame-locate.mjs <list> [threshold]            counts +
+//                                                                     sentences
+//   node scripts/clone/frame-locate.mjs <list> [threshold] guide <slug>
+//   node scripts/clone/frame-locate.mjs <list> [threshold] greedy
 const listPath = process.argv[2];
-if (!listPath) { console.error("Usage: node scripts/clone/frame-locate.mjs <list file> [threshold]"); process.exit(1); }
+if (!listPath) { console.error("Usage: node scripts/clone/frame-locate.mjs <list file> [threshold] [guide <slug> | greedy]"); process.exit(1); }
+const rest = process.argv.slice(3);
+const T = Number(rest.find((a) => /^[0-9]+$/.test(a)) ?? 4);
+const mode = rest.find((a) => a === "guide" || a === "greedy") || "all";
+const onlySlug = mode === "guide" ? rest[rest.indexOf("guide") + 1] : null;
 const list=new Set(readFileSync(listPath,"utf8").split(/\s+/).filter(Boolean));
 const SKIP=new Set(["asin","amazonUrl","imageUrl","heroImage","href","slug","id","ctaLabel","shortCtaLabel","price","priceTier","label","value","metaTitle","metaDescription","guideTitle","title","name","badge","criterion","subheading","q","categorySlug","mainKeyword","headers"]);
 function* strings(node,key,path){
@@ -22,7 +44,6 @@ function* strings(node,key,path){
   else if(node&&typeof node==="object") for(const [k,v] of Object.entries(node)) yield* strings(v,k,path+"."+k);
 }
 const frameOf=s=>s.replace(/[^A-Za-z0-9 ]/g," ").split(/\s+/).filter(Boolean).map(w=>/^[0-9.]+$/.test(w)?"#":(/^[A-Z]/.test(w)&&w.length>2?"@":w.toLowerCase())).filter(w=>w!=="@");
-const T=Number(process.argv[3]||4);
 const frames=new Map(); const occ=new Map(); // slug -> [{sentence,path,keys}]
 for(const slug of list){
   const spec=JSON.parse(readFileSync(`scripts/clone/specs/${slug}.json`,"utf8"));
@@ -38,13 +59,27 @@ for(const slug of list){
   occ.set(slug,o);
 }
 const bad=new Set([...frames].filter(([k,s])=>s.size>=T).map(([k])=>k));
-const mode=process.argv[3];
+
 if(mode==="guide"){
-  const slug=process.argv[4];
-  for(const o of occ.get(slug)){ const h=o.keys.filter(k=>bad.has(k)); if(h.length) console.log(`[${o.path}] (${h.length}w: ${[...new Set(h.map(k=>frames.get(k).size))].join(",")}) ${o.raw}\n`); }
-} else {
-  const per={}; for(const [slug,o] of occ){ per[slug]=o.filter(x=>x.keys.some(k=>bad.has(k))).length; }
-  console.log("windows>=T:",bad.size); console.log(per);
+  const o=occ.get(onlySlug);
+  if(!o){ console.error(`${onlySlug} is not in ${listPath}`); process.exit(1); }
+  for(const x of o){ const h=x.keys.filter(k=>bad.has(k)); if(h.length) console.log(`[${x.path}] (${h.length}w, shared by ${[...new Set(h.map(k=>frames.get(k).size))].join(",")} guides) ${x.raw}\n`); }
+} else if(mode==="all"){
+  const per={}; for(const [slug,o] of occ){ const n=o.filter(x=>x.keys.some(k=>bad.has(k))).length; if(n) per[slug]=n; }
+  console.log(`windows shared by >= ${T} guides: ${bad.size}`);
+  console.log(`\nsentences carrying one, per guide (guides at 0 omitted):`);
+  console.log(per);
+  // The point of the tool: name the sentences, worst window first.
+  const byWindow=[...frames].filter(([k,s])=>s.size>=T).sort((a,b)=>b[1].size-a[1].size);
+  console.log(`\nTHE CARRYING SENTENCES, worst window first:`);
+  for(const [k,slugs] of byWindow.slice(0,12)){
+    console.log(`\nx${slugs.size}  "${k}"`);
+    for(const slug of slugs){
+      const hit=(occ.get(slug)||[]).find(x=>x.keys.includes(k));
+      if(hit) console.log(`   ${slug}\n     [${hit.path}] ${hit.raw.trim().slice(0,150)}`);
+    }
+  }
+  if(byWindow.length>12) console.log(`\n... ${byWindow.length-12} more windows. Narrow the list or raise the threshold.`);
 }
 if(mode==="greedy"){
   const W=new Map([...frames].filter(([k,s])=>s.size>=T).map(([k,s])=>[k,new Set(s)]));

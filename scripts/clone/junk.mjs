@@ -395,6 +395,12 @@ const WRONG_CATEGORY = {
     "splatter cover", "splatter guard",
     // Spare parts for the ovens themselves.
     "light bulb", "grease filter", "turntable motor",
+    // Accessibility aids, found in the seniors-with-large-buttons pools where
+    // they were four of the six under-cap items and so the difference between
+    // a lineup and a skip: large-character stickers, a braille overlay for
+    // appliance controls, a caregiver wrist pager and a toilet flush helper.
+    // The modifier in the slug fetched the whole mobility-aid aisle.
+    "character stickers", "control stickers", "wrist call", "flush assistant",
     // Inherited from kitchen-electronics. NOT "air fryer": a microwave with an
     // air fry mode is a real product here and the writer decides whether it is
     // primarily a microwave.

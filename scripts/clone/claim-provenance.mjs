@@ -12,6 +12,12 @@
 //  * A NEGATION IS NOT A CLAIM. "No Dolby Vision claim" and "HDR10+ named, no
 //    Dolby Vision" are the copy doing exactly the right thing. A first version
 //    flagged 11 products and every one was either a negation or the case below.
+//  * A RECORD MAY USE ANOTHER WORD ENTIRELY. Wave 8: a Nostalgia record says
+//    "rotating glass carousel" where the copy says "rotating carousel", and a
+//    Panasonic record says "Genius Technology" and "advanced sensor tech" where
+//    the copy says "Genius sensor". Both were correct and the gate was not.
+//    This is the fifth time this gate or its hand-run predecessor has produced
+//    a first number that was entirely false positives.
 //  * A RECORD MAY ABBREVIATE. One Roku record reads "Stream in 4K, D. Vision,
 //    and HDR10+", so the writer expanding it to Dolby Vision was correct and
 //    the gate was wrong. The same shape cost an Echo Hub claim a false flag,
@@ -40,6 +46,31 @@ const CLAIMS=[
  ["IP rating",[/\bip[46][0-9]\b/i,/ipx?[0-9]\b/i]],
  ["UL / ETL",[/\bul listed\b|\bul certified\b|\betl\b/i]],
  ["Energy Star",[/energy ?star/i]],
+ // Kitchen and appliance claims, added wave 8. The gate checked ZERO claims
+ // across 16 microwave guides before these existed, which is the same failure
+ // as a provenance gate that does not know a unit: a gate with nothing to say
+ // is not a pass.
+ ["inverter",[/inverter/i]],
+ ["sensor cooking",[/sensor cook/i,/smart sensor/i,/genius/i,/humidity sensor/i,/sensor tech/i]],
+ ["convection",[/convection/i]],
+ ["air fry",[/air ?fry/i]],
+ ["child lock",[/child ?lock/i,/child safety lock/i]],
+ ["flatbed",[/flatbed/i]],
+ ["turntable",[/turntable/i,/carousel/i,/rotating (glass )?(plate|tray|dish)/i]],
+ ["mute / sound off",[/mute/i,/sound on\/off/i,/sound off/i]],
+ // Mini PC and smoke alarm claims, same wave.
+ ["Quick Sync",[/quick ?sync/i]],
+ ["Thunderbolt",[/thunderbolt/i]],
+ ["dual channel",[/dual.channel/i]],
+ ["fanless",[/fanless/i,/passive(ly)? cool/i]],
+ ["Windows Pro",[/windows 11 pro/i,/win ?11 ?pro/i]],
+ ["2.5GbE",[/2\.5 ?g(be|b|igabit)/i,/2\.5g lan/i]],
+ ["photoelectric",[/photo ?electric/i]],
+ ["ionisation",[/ioni[sz]ation/i]],
+ ["UL 217",[/ul ?217/i]],
+ ["UL 2034",[/ul ?2034/i]],
+ ["10-year sealed battery",[/10.?year/i,/ten.?year/i]],
+ ["interconnect",[/interconnect/i]],
 ];
 const NEG=/\b(no|not|never|without|none|absent|silent|unstated|unpublished|lacks?|missing)\b[^.]{0,40}$|^[^.]{0,60}\b(no|not|never|without)\b/i;
 let checked=0,bad=0;

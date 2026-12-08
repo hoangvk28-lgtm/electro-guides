@@ -1,0 +1,719 @@
+{
+  "guideSlug": "best-mini-pc-with-dual-ethernet",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "mini pc with dual ethernet",
+  "guideTitle": "Best Mini PCs with Dual Ethernet (2026)",
+  "metaTitle": "Best Mini PCs with Dual Ethernet",
+  "metaDescription": "Six mini PCs with two wired ports built in, ranked by the speed of each port, the memory layout and what the second port is for: a router, firewall or NAS.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A second Ethernet port is what turns a small desktop into network equipment. With one port a computer is a client. With two it can sit between a modem and a switch and act as the router, or hold one cable to the home network and another straight to a storage box, keeping bulk traffic off everything else. People hunt for the second port because nothing else on a mini PC changes what the machine can be.",
+    "The trap is that the label hides the detail that matters. Two ports can both run at a gigabit, both at two and a half, or one of each, and a USB adapter that turns a single port into two is not the same thing at all. The adapter shares a bus, adds a failure point and dangles from the case, which is why a firewall built on one is a different, weaker project than one with two ports on the board.",
+    "This guide is about the machines that really have two ports built in. We read the speed of each, the chip behind the network controllers where it is named, how the memory is arranged, and what each machine is sensible for. Display counts, gaming claims and AI scores have been set aside, because a router does not need any of them."
+  ],
+  "expertTake": "Decide what the second port is for before you pick a machine. A router or firewall needs two ports of the same speed as your internet line or better, while a NAS link wants 2.5GbE on both ends. Then check the ports are on the board and not on an adapter, look for a stated dual-channel memory layout, and weigh the fan against the closet it will sit in. A machine with two gigabit ports is not a bargain version of one with two 2.5GbE ports.",
+  "products": [
+    {
+      "asin": "B0HJ1XNX5P",
+      "badge": "Best overall dual 2.5GbE",
+      "name": "GMKtec G11 Plus Ryzen 5 3500U, dual 2.5GbE, 16GB dual-channel",
+      "specs": [
+        "Ryzen 5 3500U, 15W, 35W mode",
+        "Dual 2.5GbE NICs",
+        "16GB as 2x8GB dual-channel",
+        "Dual SSD slots, 3-year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3500U, quad-core, 15W TDP, 35W Performance Mode in the BIOS"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4 as 2x8GB, stated dual-channel"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB NVMe SSD, dual SSD slots"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two 2.5GbE ports"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6E and Bluetooth 5.2"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI 2.0 and one USB-C with DisplayPort Alt Mode, 4K 60Hz each"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years: 1 year replacement and 2 years parts"
+        },
+        {
+          "label": "Size and weight",
+          "value": "4.72 x 4.9 x 1.57 inches, 1.1 pounds"
+        }
+      ],
+      "description": "Two 2.5GbE ports, memory stated as a pair of 8GB sticks and a three-year warranty make this the most complete dual-port machine here, and for a router or a fast NAS link I would buy it ahead of the others. GMKtec sells it explicitly as a firewall and router box for pfSense or OPNsense, and the second port is a real NIC and not an adapter. The Ryzen 5 3500U is a modest 15W part, with a BIOS switch to a 35W Performance Mode when you want more multi-core speed.\n\nThe stated 2x8GB layout is the detail that sets it apart in this price band, because most machines with 16GB do not say whether they have one stick or two. Dual-channel memory also helps the integrated graphics, though a router will never use it. Two SSD slots mean a second drive can hold logs, a cache or a small file share, and the chassis is a compact 4.72 by 4.9 by 1.57 inches.\n\nCompared with the MINISFORUM NAB9 it has a fraction of the multi-core power, but also far less heat and noise for a cupboard. A 256GB drive is small for a NAS, so plan to add one. Heavy virtual machines will find four cores short, so that job goes elsewhere, and it suits a home router or a link to a fast network storage box better than anything else on this list.",
+      "bestFor": "A home router or firewall build, or a fast NAS link, in a small cupboard.",
+      "pros": [
+        "Two real 2.5GbE ports mean a firewall or NAS link needs no adapter",
+        "Memory is stated as 2x8GB dual-channel, which most rivals leave blank",
+        "A three-year warranty splits into one replacement and two parts",
+        "A BIOS Performance Mode lifts the chip to 35W when you need it"
+      ],
+      "cons": [
+        "Only 256GB of NVMe storage as shipped, which is thin for a NAS",
+        "Four older Zen+ cores run short for several virtual machines",
+        "The 35W mode raises fan noise and heat inside a closed cupboard"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJ1XNX5P?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41LOpOfCLGL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HFJ9CNCN",
+      "badge": "Best for heavy workloads",
+      "name": "MINISFORUM NAB9 Core i9-12900HK, dual 2.5G, 16GB DDR4, 512GB",
+      "specs": [
+        "Core i9-12900HK, 14C/20T",
+        "Dual 2.5G Ethernet",
+        "16GB DDR4, two slots to 32GB",
+        "512GB PCIe 4.0, four displays"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core i9-12900HK, 14 cores, 20 threads, up to 5.0GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4, dual memory slots, up to 32GB"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB PCIe 4.0 M.2 2280 SSD, expandable to 2TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two 2.5-gigabit Ethernet ports"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6 and Bluetooth 5.2"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI and two USB-C, four 4K screens"
+        },
+        {
+          "label": "Cooling",
+          "value": "Dual heat pipes, dual air vents and a solid-state heat sink for the memory and drive"
+        },
+        {
+          "label": "Size and weight",
+          "value": "About 5 x 4.9 x 2 inches, 2.5 pounds"
+        }
+      ],
+      "description": "If the second port is for a virtual machine host or a busy router that also runs services, the processor matters, and the NAB9 has by far the strongest one in the guide. A 14-core, 20-thread i9-12900HK with up to 5.0GHz boost behind two 2.5-gigabit ports is the best fit for a firewall that also runs a proxy, an intrusion filter and a few containers. MINISFORUM names firewalls, multichannel aggregation and file storage servers as the intended uses of the dual ports.\n\nCooling is more serious than elsewhere: dual heat pipes, dual air vents and a separate solid-state heat sink that keeps the memory and drive from cooking, and at about 2 inches deep and 2.5 pounds it is the heaviest of the six. Memory is 16GB across two slots, so a pair of 8GB sticks is the likely layout, but MINISFORUM does not say. The ceiling of 32GB is lower than the GEEKOM's soldered 24GB can ever reach by upgrade, and lower than most here.\n\nThe cost of that power is fan noise, and an i9-12900HK is a hot part to leave running all day in a cupboard. No warranty is stated for the NAB9, which is a real gap on a machine that will run all day. For a simple home router, the G11 Plus does the same job with far less noise, and the NAB9 earns its place only in a lab that needs the cores.",
+      "bestFor": "A router or hypervisor that also runs services and needs many cores behind two fast ports.",
+      "pros": [
+        "Fourteen cores and twenty threads lead every other pick in this guide",
+        "Two 2.5G ports suit a firewall, link aggregation or a NAS connection",
+        "A separate heat sink cools the memory and drive as well as the chip",
+        "Four 4K outputs and a PCIe 4.0 drive suit a mixed workstation job"
+      ],
+      "cons": [
+        "No warranty length is stated, and this box is meant to run all day",
+        "A 32GB memory ceiling is modest for a machine with this much chip",
+        "High-power H-series chip runs warm and loud in a closed cupboard"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0HFJ9CNCN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31yeJ3YBIOL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CHF3DY7S",
+      "badge": "Best premium dual 2.5GbE",
+      "name": "GEEKOM IT13 MAX Core Ultra 9 185H, 24GB LPDDR5, dual 2.5GbE",
+      "specs": [
+        "Core Ultra 9 185H",
+        "24GB LPDDR5 5600MT/s",
+        "Dual 2.5GbE, Wi-Fi 7",
+        "Quad display, 3-year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core Ultra 9 185H"
+        },
+        {
+          "label": "Memory",
+          "value": "24GB LPDDR5 at 5600MT/s"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB M.2 NVMe SSD"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two 2.5GbE ports"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 7"
+        },
+        {
+          "label": "Displays",
+          "value": "Up to four through HDMI and USB-C"
+        },
+        {
+          "label": "Cooling",
+          "value": "IceBlast 3.0"
+        },
+        {
+          "label": "Warranty",
+          "value": "3-year official warranty"
+        },
+        {
+          "label": "Size and weight",
+          "value": "4.6 x 4.4 x 1.9 inches, 1.44 pounds"
+        }
+      ],
+      "description": "This is the most expensive way to get two 2.5GbE ports in a palm-sized box, and the reason to pay is the stated three-year warranty and the newest platform in the guide. GEEKOM names dual Ethernet as a feature and pairs it with Wi-Fi 7, a 24GB LPDDR5 memory kit at 5600MT/s and an IceBlast 3.0 cooling system. At 4.6 by 4.4 by 1.9 inches and 1.44 pounds it is smaller than the NAB9 while carrying a newer chip.\n\nThe memory is the catch. LPDDR5 is a type that is normally built onto the board, and GEEKOM does not describe an upgrade slot, so treat 24GB as the final amount and not a starting point. For a router, that is more than enough, and for a hypervisor host it is a real limit when memory is the binding constraint. Against the GMKtec G11 Plus it offers far more compute and a longer-lasting platform, and it asks for much more money and heat.\n\nBuyers building a plain firewall will pay for performance that no router needs, and the AI marketing around it is no use here. It is for a person who wants a small, quiet-enough box that is also a capable workstation, with two fast ports for a NAS and a server at the same time. The warranty term is the best protection of the six for a machine that will run for years.",
+      "bestFor": "A small workstation and network hub in one, where long cover and a newer platform matter.",
+      "pros": [
+        "Two 2.5GbE ports and Wi-Fi 7 give the newest connectivity of the six",
+        "A stated three-year official warranty is the strongest cover here",
+        "24GB of LPDDR5 at 5600MT/s is fast memory for integrated graphics",
+        "A 1.44 pound body fits in a cupboard or behind a display"
+      ],
+      "cons": [
+        "LPDDR5 with no stated slot means the 24GB is probably final",
+        "A premium chip is wasted if the machine is only a simple router",
+        "AI and creative marketing fills the description with no use here"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0CHF3DY7S?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41dGaLARKJL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F9FJGSQG",
+      "badge": "Best for recovery after power loss",
+      "name": "wo-we P7 Ryzen 5 3501U, dual NIC, 8GB, 256GB NVMe, WoL",
+      "specs": [
+        "Ryzen 5 3501U, 4C/8T, 3.7GHz",
+        "Dual NIC, speed not stated",
+        "8GB, two SODIMM slots to 32GB",
+        "Wake-on-LAN and auto power-on"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3501U, 4 cores, 8 threads, boost up to 3.7GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4, two SODIMM slots, upgradable to 32GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 NVMe SSD plus a second M.2 slot, up to 8TB in total"
+        },
+        {
+          "label": "Wired network",
+          "value": "Dual Ethernet, port speed not stated"
+        },
+        {
+          "label": "Restart features",
+          "value": "Wake-on-LAN and auto power-on after power loss"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI 2.0, DisplayPort and USB-C with power delivery, 4K 60Hz each"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi in a replaceable card slot"
+        }
+      ],
+      "description": "What this machine promises most clearly is recovery. wo-we states Wake-on-LAN and automatic power-on after a power loss, which are the two features a home gateway needs when the electricity blinks while nobody is home. It is described as a dual NIC machine for a home gateway, NAS, soft router or lightweight server, and the Wi-Fi card sits in a slot, so you can swap in a better one yourself.\n\nThe unknown is the speed of the two ports: wo-we never says whether they are gigabit or 2.5GbE, so assume gigabit until the spec on the box proves otherwise. Memory is 8GB across two SODIMM slots, upgradable to 32GB, and the 256GB NVMe drive is joined by a second M.2 slot for up to 8TB in total. Against the GMKtec G11 Plus it offers the same class of chip, a similar upgrade path and the better restart features, and it loses the stated 2.5GbE ports and the written warranty.\n\nThe warranty is described as full, with no term given, and that vagueness is a reason to ask the seller before buying one for a router. It is the wrong machine for anyone who knows they need 2.5GbE, since nothing in it says it has any. For a small house with a gigabit line and a power supply that drops out now and then, the restart behaviour is the point.",
+      "bestFor": "A gigabit home gateway or small server that has to come back by itself after every power cut.",
+      "pros": [
+        "Wake-on-LAN and auto power-on after power loss are both stated",
+        "Two SODIMM slots reach 32GB and a second M.2 slot reaches 8TB",
+        "The Wi-Fi card sits in a slot, so a better one can be fitted later",
+        "HDMI, DisplayPort and USB-C each carry a 4K 60Hz screen"
+      ],
+      "cons": [
+        "The speed of the two Ethernet ports is not stated anywhere",
+        "The warranty is called full with no stated length in years",
+        "Only 8GB of memory and 256GB of storage ship as standard"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0F9FJGSQG?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ePAxscKHL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GX162BBY",
+      "badge": "Best for CPU speed on gigabit",
+      "name": "Glorlin Ryzen 5 6600H, 16GB LPDDR5, 512GB NVMe, dual gigabit",
+      "specs": [
+        "Ryzen 5 6600H, 6C/12T",
+        "16GB LPDDR5, 512GB NVMe",
+        "Dual gigabit LAN, Wi-Fi 6",
+        "Dual heat pipes, triple display"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 6600H, 6 cores, 12 threads, up to 4.5GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB LPDDR5"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB NVMe SSD"
+        },
+        {
+          "label": "Wired network",
+          "value": "Dual gigabit LAN"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6 and Bluetooth 5.3"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI, DisplayPort and USB-C, up to three displays"
+        },
+        {
+          "label": "Cooling",
+          "value": "Dual heat pipes with a low-noise fan"
+        },
+        {
+          "label": "Size and weight",
+          "value": "5.12 x 5.12 x 1.77 inches, 1.15 pounds"
+        }
+      ],
+      "description": "A six-core Ryzen 6600H with LPDDR5 memory and two gigabit ports is a strong chip on a plain network, and the price of that speed is a fixed memory configuration. LPDDR5 is normally soldered, and Glorlin describes no upgrade slot, so the 16GB is what you get. Dual heat pipes and a low-noise fan keep the H-series chip in a manageable range, though no decibel figure is given.\n\nThe network side is the sort of thing you read twice: dual gigabit LAN, not 2.5GbE, so the second port matches the first at 1000Mbps. That is fine for a gigabit line, and the faster chip is useful when the machine does more than route, such as running containers or a media server beside the firewall. Compared with the wo-we P7, the Glorlin has a stronger chip and faster LPDDR5 memory but cannot be upgraded and states no warranty at all.\n\nThe missing warranty is the thing to push on, since a machine that runs all day should state its cover. Expanding memory later points to the wo-we P7 or the MINISFORUM NAB9, and a 2.5G link points to the GMKtec G11 Plus. It is a good pick if the processor is the priority and the network is a gigabit one.",
+      "bestFor": "A gigabit network where the machine also runs services and needs a strong chip.",
+      "pros": [
+        "A six-core, twelve-thread Ryzen 6600H is strong for a gigabit machine",
+        "Two gigabit LAN ports suit a router or a separate management network",
+        "Dual heat pipes and a low-noise fan keep an H-series chip in check",
+        "LPDDR5 memory is fast and the 5.12 inch body is compact"
+      ],
+      "cons": [
+        "No warranty length is stated for a machine built for all-day use",
+        "LPDDR5 with no stated slot means memory cannot be expanded later",
+        "Both ports are gigabit, so there is no 2.5GbE link for a NAS"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0GX162BBY?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31mahtb30OL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F9WTT4PY",
+      "badge": "Best fanless firewall appliance",
+      "name": "UDPTCP Fanless Mini PC N2840, two Realtek gigabit LAN, 8GB, 128GB",
+      "specs": [
+        "Celeron N2840, 2 cores, 7.5W TDP",
+        "Two Realtek 1000M LAN",
+        "8GB DDR3L, 128GB SSD",
+        "Fanless, Auto Power On, WoL, PXE"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Celeron N2840, 2 cores, 2 threads, up to 2.58GHz, 7.5W TDP"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR3L 1333MHz, one SO-DIMM socket"
+        },
+        {
+          "label": "Storage",
+          "value": "128GB SSD, one SATA 3Gb/s socket and one mSATA socket"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two 1000M Realtek ports, RTL8106E and RTL8111H"
+        },
+        {
+          "label": "Restart features",
+          "value": "Auto Power On, Wake-on-LAN, GPIO and PXE in the BIOS"
+        },
+        {
+          "label": "Other ports",
+          "value": "One USB 3.0, five USB 2.0, HDMI, VGA and two RS232 COM ports"
+        },
+        {
+          "label": "Operating systems",
+          "value": "Windows 10, Linux, OPNsense, ESXi and OpenWrt compatible"
+        },
+        {
+          "label": "Weight",
+          "value": "2.31 pounds"
+        }
+      ],
+      "description": "This is not a desktop, and the guide would be dishonest to rank it as one. It is an industrial fanless firewall box: two Realtek gigabit controllers named on the board, a 7.5W Celeron N2840, serial COM ports that can switch to RS485 and BIOS options for Auto Power On, Wake-on-LAN, GPIO and PXE. UDPTCP lists OPNsense, OpenWrt, Linux, Windows and ESXi compatibility, which is the right set of names for a router build.\n\nThe chip is the problem. A two-core N2840 with DDR3L memory is several generations old, and it will route a gigabit line and run a firewall and little else, so anyone hoping to add a media server or a VPN at full speed should look at the GMKtec G11 Plus instead. Storage sits on SATA 3Gb/s and mSATA sockets, not NVMe, and the memory is a single SO-DIMM socket of 1333MHz DDR3L. Compared with the wo-we P7 it is slower in every respect and quieter, since it has no fan to hear.\n\nNo warranty term is given, and the operating system listed is Windows 10, which is a support concern for anything exposed to the internet. For a closed cupboard, a workshop or an environment where no fan is acceptable, the passive design is the whole case. If you want a general-purpose computer, buy something else on this list.",
+      "bestFor": "A silent, dust-proof firewall or serial gateway in a cupboard, workshop or similar enclosed space.",
+      "pros": [
+        "Two named Realtek gigabit controllers sit on the board, not on adapters",
+        "Fanless with a 7.5W TDP, so nothing spins and nothing clogs",
+        "Auto Power On, Wake-on-LAN, GPIO and PXE are all listed",
+        "Two RS232 COM ports that can switch to RS485 suit industrial use"
+      ],
+      "cons": [
+        "A two-core N2840 with DDR3L memory is far too slow for anything beyond routing",
+        "SATA 3Gb/s and mSATA storage are several generations behind NVMe",
+        "No warranty length is stated and Windows 10 is the listed system"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0F9WTT4PY?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51q8XmTnFoL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "The speed of each port",
+      "explanation": "Dual Ethernet can mean two gigabit ports, two 2.5GbE ports or one of each, and the label rarely says. The GMKtec G11 Plus, the MINISFORUM NAB9 and the GEEKOM IT13 MAX all state two 2.5G ports, while the Glorlin 6600H and the UDPTCP fanless box state two gigabit ports, and the wo-we P7 names a dual NIC without any speed. A 2.5GbE port pays off only when the switch and the peer device run at 2.5G as well. Buy for the network you own or will own within a year."
+    },
+    {
+      "criterion": "Ports on the board, not adapters",
+      "explanation": "A USB adapter that adds a second port shares a bus, adds a failure point and dangles from the case. Every machine here has two ports on the board, and the UDPTCP lists two named Realtek controllers. A router that loses its second port when a cable is knocked, or when a USB device sleeps, is not a router. If a listing says dual LAN, check the port list for two RJ45 jacks before you trust it."
+    },
+    {
+      "criterion": "What the second port is for",
+      "explanation": "A router or firewall uses one port for the modem and one for the home network, so both need to match the line. A NAS link uses the second port for a direct cable to a storage box, which needs 2.5GbE on both ends to beat gigabit. The GMKtec G11 Plus is sold as a firewall and NAS hub, and the MINISFORUM NAB9 lists multichannel aggregation. Decide the role first, since the roles want different things."
+    },
+    {
+      "criterion": "Memory layout and ceiling",
+      "explanation": "A firewall rarely needs much memory, but a machine that also runs containers does. The GMKtec G11 Plus states 2x8GB dual-channel, the wo-we P7 and the MINISFORUM NAB9 both take two sticks up to 32GB. The GEEKOM IT13 MAX and Glorlin 6600H use LPDDR5 with no stated slot, so their memory is fixed. Pick fixed memory only when you are sure of the capacity you need."
+    },
+    {
+      "criterion": "Cooling and noise in a cupboard",
+      "explanation": "Network equipment lives in closets and under desks, so heat and noise are practical limits. A 15W chip, like the Ryzen in the GMKtec G11 Plus, runs cool and quiet, while the i9 in the MINISFORUM NAB9 needs dual heat pipes and vents. The UDPTCP is fanless at 7.5W TDP. Check ventilation in the space you plan to use, and avoid sealing a hot chip in a box."
+    },
+    {
+      "criterion": "Warranty on an always-on box",
+      "explanation": "A router runs every hour of the year, so a warranty term counts for more than on a desk machine. GEEKOM states three years on the IT13 MAX, GMKtec states three years with replacement in the first and parts after, wo-we says only that the machine has a full warranty, and MINISFORUM, Glorlin and UDPTCP state no term in their descriptions. The uncovered ones are fine for a spare, but not for the box that carries the household."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Ports first, and their speed",
+      "description": "We started by checking that a machine has two Ethernet ports on the board and then recorded the speed of each. The G11 Plus, NAB9 and IT13 MAX state two 2.5G ports, the 6600H box and UDPTCP state gigabit, and the wo-we P7 names no speed. A machine whose title says dual LAN without a speed was marked unknown and ranked below one that says."
+    },
+    {
+      "title": "Memory as a layout",
+      "description": "We looked for a stated stick arrangement and for a slot, and treated soldered LPDDR as a fixed quantity. The G11 Plus states dual-channel and the wo-we P7 offers two slots, while the Glorlin 6600H and IT13 MAX state no slot. A firewall rarely uses much, but a box that runs services does."
+    },
+    {
+      "title": "Heat in a cupboard",
+      "description": "Network gear is rarely in the open, so we read cooling and chip wattage together. The G11 Plus at 15W and the fanless UDPTCP at 7.5W suit a closed space, and the NAB9 and the Glorlin 6600H need ventilation. No noise figure is published by any of them."
+    },
+    {
+      "title": "Role fit",
+      "description": "Each machine was judged against the roles a second port serves: a firewall, a router, a NAS link or a lab host. A machine strong in one role but weak in another, such as the NAB9, ranked on the role it suits best. The UDPTCP was read as an appliance and not a desktop."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "Think of each score as a judgement on network gear: port speed and memory layout counted most, heat and stated warranty next, all set against what each brand prints and what the team made of the hardware. Nobody here measured a packet. A machine can rank lower despite faster silicon if its second port is the slower one."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what the second port does",
+      "intro": "The role decides the port speed, so write down the job before you compare machines.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A gateway that must restart after power cuts",
+            "Wake-on-LAN and auto power-on",
+            "wo-we P7"
+          ],
+          [
+            "A router plus a fast NAS link",
+            "Two 2.5GbE ports on the board",
+            "GMKtec G11 Plus"
+          ],
+          [
+            "A firewall that also runs services",
+            "Many cores behind two fast ports",
+            "MINISFORUM NAB9"
+          ],
+          [
+            "An industrial or silent appliance",
+            "Fanless with two gigabit ports",
+            "UDPTCP fanless firewall PC"
+          ]
+        ]
+      },
+      "note": "The GEEKOM IT13 MAX covers the first three roles at once, at a higher cost and with fixed memory."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "Network problems on a small router box have recognisable causes, each traced to a design choice.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "The second link tops out at a gigabit",
+            "A gigabit port facing a 2.5G device",
+            "GMKtec G11 Plus"
+          ],
+          [
+            "The box is loud in a cupboard",
+            "A high-power chip with limited airflow",
+            "GMKtec G11 Plus"
+          ],
+          [
+            "The router drops when a cable moves",
+            "An adapter standing in for a port",
+            "Glorlin 6600H"
+          ],
+          [
+            "The machine runs out of memory",
+            "A fixed or low memory ceiling",
+            "wo-we P7"
+          ]
+        ]
+      },
+      "note": "The UDPTCP fanless PC avoids the noise complaint entirely, at the cost of a very old chip."
+    },
+    {
+      "subheading": "2.5GbE against gigabit",
+      "intro": "The two classes of port serve different networks, and the cheaper class is not a worse choice for the right house.",
+      "cards": [
+        {
+          "label": "Two 2.5GbE",
+          "text": "The GMKtec G11 Plus, MINISFORUM NAB9 and GEEKOM IT13 MAX suit a household with a 2.5GbE switch, a fast NAS or an internet line above a gigabit."
+        },
+        {
+          "label": "Two gigabit",
+          "text": "The Glorlin 6600H is enough for a gigabit line and carries a fast chip, while the wo-we P7 names a dual NIC without a speed, so confirm it before assuming either."
+        },
+        {
+          "label": "Industrial gigabit",
+          "text": "The UDPTCP fanless PC offers two Realtek gigabit ports and serial COM ports for a very different job, with a chip several generations old."
+        },
+        {
+          "label": "Mixed",
+          "text": "None of the six pairs a 2.5G port with a gigabit one, but a machine that does is a different buy from the GMKtec G11 Plus, so check any other dual LAN claim for exactly that."
+        }
+      ]
+    },
+    {
+      "subheading": "Cooling for the space it lives in",
+      "intro": "Where the machine sits changes which cooling design works, so match the chassis to the cupboard.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A sealed cupboard with little airflow",
+            "A low-power chip or no fan at all",
+            "UDPTCP fanless firewall PC"
+          ],
+          [
+            "A shelf with open air",
+            "A 15W chip and a small fan",
+            "GMKtec G11 Plus"
+          ],
+          [
+            "A rack or well-ventilated closet",
+            "Dual heat pipes and vents",
+            "MINISFORUM NAB9"
+          ],
+          [
+            "A desk beside you",
+            "A low-noise fan on an H-series chip",
+            "Glorlin 6600H"
+          ]
+        ]
+      },
+      "note": "The GEEKOM IT13 MAX sits in the middle with a stated IceBlast cooling system and no noise figure."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The cheaper two-port machines trade away specific things, and a router box shows each trade.",
+      "cards": [
+        {
+          "label": "Port speed",
+          "text": "The Glorlin 6600H gives up 2.5GbE for gigabit, which suits a gigabit line and no faster network, and the wo-we P7 does not say what it offers."
+        },
+        {
+          "label": "Memory growth",
+          "text": "The Glorlin 6600H and GEEKOM IT13 MAX use LPDDR5 with no stated slot, so the capacity at purchase is the capacity for good."
+        },
+        {
+          "label": "Warranty",
+          "text": "The MINISFORUM NAB9, Glorlin 6600H and UDPTCP state no term, which makes a failed router a purchase and not a claim."
+        },
+        {
+          "label": "Modern silicon",
+          "text": "The UDPTCP fanless PC uses a Celeron N2840 with two cores, enough for routing and nothing else."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Dual 2.5G LAN",
+      "meaning": "Two ports that each run at 2.5 gigabits, as on the GMKtec G11 Plus, the MINISFORUM NAB9 and the GEEKOM IT13 MAX. It matters only with matching switches and devices.",
+      "watchFor": "Dual LAN with no speed, or a speed given for only one port."
+    },
+    {
+      "spec": "Dual Gigabit",
+      "meaning": "Two 1000Mbps ports, as on the Glorlin 6600H and the UDPTCP. Fine for a gigabit internet line, and no faster than a single gigabit between devices.",
+      "watchFor": "Dual gigabit sold as a premium network feature."
+    },
+    {
+      "spec": "2x8GB dual-channel",
+      "meaning": "Two matched memory sticks working together, which the GMKtec G11 Plus states. The wo-we P7 offers two SODIMM slots, which allow the same arrangement.",
+      "watchFor": "A bare 16GB that does not say how many sticks it is."
+    },
+    {
+      "spec": "LPDDR5",
+      "meaning": "A fast memory type usually built onto the board, as on the GEEKOM IT13 MAX and Glorlin 6600H. Neither describes a slot, so treat the capacity as fixed.",
+      "watchFor": "A claim of upgradability next to LPDDR with no slot named."
+    },
+    {
+      "spec": "TDP 15W and 7.5W",
+      "meaning": "The heat budget of the chip: 15W for the G11 Plus, 7.5W for the UDPTCP's Celeron. It sets how hard a closed cupboard is on the machine.",
+      "watchFor": "A fast chip with no wattage stated, which hides its heat."
+    },
+    {
+      "spec": "pfSense and OPNsense",
+      "meaning": "Free firewall operating systems that run on x86 hardware. The GMKtec G11 Plus names both, and the UDPTCP names OPNsense and OpenWrt. Naming them is not a certification.",
+      "watchFor": "A claim of compatibility with no named operating system."
+    },
+    {
+      "spec": "3-year warranty",
+      "meaning": "GEEKOM states it outright, GMKtec as one year replacement and two parts, and wo-we says only that the machine has a full warranty. The three statements cover different things.",
+      "watchFor": "A headline term whose later years are left undefined."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the cable seating",
+      "interval": "After any move of the unit",
+      "why": "A network cable on a small chassis like the GMKtec G11 Plus levers against its port when the box is nudged, and a half-seated jack drops the link at the worst time."
+    },
+    {
+      "task": "Update the firewall software",
+      "interval": "Every month",
+      "why": "A router built on a wo-we P7 or the UDPTCP is exposed to the internet, and its pfSense or OPNsense updates are the security patches."
+    },
+    {
+      "task": "Clear the vents",
+      "interval": "Every six months",
+      "why": "The MINISFORUM NAB9 pulls cupboard dust through two heat pipes and two vents, and a clogged one is how an i9 starts to throttle."
+    },
+    {
+      "task": "Export the configuration",
+      "interval": "After each change",
+      "why": "A firewall rebuilt from nothing on a Glorlin 6600H takes an afternoon, and a saved configuration file takes a minute to restore."
+    },
+    {
+      "task": "Test the link speed",
+      "interval": "Every year",
+      "why": "A cable that negotiates down on a GEEKOM IT13 MAX's 2.5GbE port still works, and the only sign is a NAS link that is slower than it should be."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is dual Ethernet on a mini PC worth paying for?",
+      "a": "Only if you have a job for the second port. A router, a firewall or a direct NAS link all need one, and a single port plus a USB adapter is a weaker version of any of them. If you simply want a desktop, the second port adds cost and nothing else. The wo-we P7 and the UDPTCP show how little a second port adds on a modest machine."
+    },
+    {
+      "q": "Can I use a mini PC as a router?",
+      "a": "Yes, with software such as pfSense or OPNsense, and the GMKtec G11 Plus names both as intended uses. You need two ports on the board and an access point or Wi-Fi radio of your own for wireless. The result is more flexible than a consumer router, and more work to set up and keep patched."
+    },
+    {
+      "q": "Do I need 2.5GbE or is gigabit enough?",
+      "a": "Gigabit is enough for a gigabit internet line and most home traffic. A 2.5GbE port pays off when the other end matches it, such as a NAS or a switch that supports it. The GMKtec G11 Plus, MINISFORUM NAB9 and GEEKOM IT13 MAX offer two, while the Glorlin 6600H and UDPTCP stop at gigabit."
+    },
+    {
+      "q": "Is a USB Ethernet adapter as good as a second port?",
+      "a": "Not for a router. An adapter shares a USB bus, adds a connection that can drop, and varies in driver support. It is fine for a spare or a test, and a poor foundation for the box that carries the household. Every machine in this guide has two ports on the board for that reason."
+    },
+    {
+      "q": "Which of these is quietest?",
+      "a": "The fanless UDPTCP is silent, though its Celeron N2840 is very old. Among the fan machines, the 15W chip in the GMKtec G11 Plus stays quiet in a cupboard, while the i9 in the MINISFORUM NAB9 is the loudest. None of the brands publish a decibel figure, so these are readings from the chip wattage."
+    },
+    {
+      "q": "Can one of these run Proxmox or a virtual router?",
+      "a": "The machines with enough memory and cores can, and the MINISFORUM NAB9 with 14 cores is the best equipped. No brand here states hypervisor support, so the fit is a judgement from the hardware alone. The UDPTCP names ESXi compatibility but is far too slow, and the LPDDR5 machines are limited by fixed memory."
+    },
+    {
+      "q": "What about a used enterprise machine with two ports?",
+      "a": "Some refurbished business desktops have two ports or a spare PCIe slot for a network card, and they are a legitimate, cheaper route. They are a different purchase, with an older chip and a seller warranty. The machines in this guide have two ports built in and a stated spec, which is the reason they are listed."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Station for Ethernet and Power in One Cable",
+      "href": "/guide/best-docking-station-for-ethernet-and-power-in-one-cable"
+    },
+    {
+      "title": "Best UPS Battery Backup for a Wi-Fi Router and Modem",
+      "href": "/guide/best-ups-battery-backup-for-wifi-router-and-modem"
+    },
+    {
+      "title": "Best UPS Battery Backup for a NAS",
+      "href": "/guide/best-ups-battery-backup-for-nas"
+    },
+    {
+      "title": "Best NVMe SSD Under 100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best Streaming Device for Plex",
+      "href": "/guide/best-streaming-device-for-plex"
+    },
+    {
+      "title": "Best Docking Station Under 250",
+      "href": "/guide/best-docking-station-under-250"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41LOpOfCLGL._SL500_.jpg"
+}

@@ -220,7 +220,26 @@ and say who it excludes. The figure changes by category.
   a real worktop, and whether the gasket, carafe, basket or blade is sold
   separately.
 
-## Spec JSON, budgets sum to about 4,700 words
+## Spec JSON, budgets sum to about 5,400 words
+
+**Read this arithmetic before you draft, because the figures below were wrong
+for five waves running and every writer paid for it in expansion rounds.**
+
+The gate counts about 600 to 900 words FEWER than a naive word count of the
+same spec. The window it enforces is 4,200 to 6,000 **gate** words. So a spec
+whose sections sum to 4,700 naive words lands near 3,900 to 4,100 by the gate,
+which is under the floor. Five consecutive waves reported first drafts under the
+floor, every one of them following the old figures, and the fix is not your
+diligence: it is these numbers.
+
+Aim for **about 5,400 naive words**, which lands near 4,500 to 4,700 by the
+gate and leaves margin at both ends. Where a section below gives a range, work
+at the TOP of it, and take product descriptions to 285 to 300 words rather than
+250 to 275. Nine sentences each, not ten: longer sentences, not more of them.
+
+A guide that lands within about 30 words of either limit is brittle, because the
+next edit anyone makes breaks its own gate. Flag it rather than leaving it there.
+
 ```
 { "guideSlug","categorySlug":"<one of audio-video, computers-laptops, networking-storage, smart-home, home-appliances, kitchen-electronics>","mainKeyword" (from compact),
   "guideTitle": "Best X (2026)", "metaTitle": "<=48 chars", "metaDescription": "120-160 chars",

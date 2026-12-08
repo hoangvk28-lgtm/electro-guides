@@ -1,0 +1,699 @@
+{
+  "guideSlug": "best-mini-pc-for-plex-transcoding",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "mini pc for plex transcoding",
+  "guideTitle": "Best Mini PCs for Plex Transcoding (2026)",
+  "metaTitle": "Best Mini PCs for Plex Transcoding",
+  "metaDescription": "Which mini PCs make a good Plex server: Quick Sync or equivalent graphics, memory layout, 2.5GbE and drive slots, and when direct play makes it moot.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Plex is the rare home server job where the processor can matter a great deal and also not matter at all. When a TV, phone or streaming stick can play a file as it is stored, the server simply hands it over and does almost no work. When the client cannot, the server has to convert the video on the fly, and that is the moment a weak chip stutters while a strong one barely notices.",
+    "That split is why buying advice for this job is so often wrong. People fixate on core counts, when what does the conversion is usually a dedicated block inside the graphics part of an Intel or AMD chip, and whether the operating system and the media server are allowed to use it. A machine with a respectable CPU and no usable hardware block will happily hit the wall on a single tone-mapped 4K stream.",
+    "The ranking below follows the things that decide a media server's life: the video engine, the memory layout, how fast the network and the drive slots are, and how many files you can keep local before the library outgrows the box. It also says plainly when the right answer is to spend nothing on transcoding at all and fix the client instead."
+  ],
+  "expertTake": "Start by finding out whether you need to transcode at all, because direct play costs the server almost nothing and the client side is cheaper to fix. If you do need it, pick an Intel chip with a graphics engine that the media server supports, make sure the memory is two sticks, and buy the network port and drive slots your library will need. Ignore the AI and gaming labels. Hardware transcoding in Plex also needs a paid Plex Pass.",
+  "products": [
+    {
+      "asin": "B0H7JFVGFK",
+      "badge": "Best for hardware transcoding",
+      "name": "GMKtec K15 Core Ultra 5 125U, dual 2.5GbE, 16GB DDR5, 512GB",
+      "specs": [
+        "Core Ultra 5 125U, 12 cores",
+        "Quick Sync and AV1 named",
+        "16GB DDR5-4800 dual channel",
+        "Three M.2 slots, dual 2.5GbE"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core Ultra 5 125U, 12 cores, turbo up to 4.3GHz"
+        },
+        {
+          "label": "Video engine",
+          "value": "Quick Sync Video with hardware AV1 encode and decode"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR5-4800 dual channel, up to 128GB"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD, three PCIe 4.0 x4 M.2 2280 slots"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two 2.5GbE ports"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6E and Bluetooth 5.2"
+        },
+        {
+          "label": "Expansion",
+          "value": "Oculink port for an external GPU or 10G network card"
+        }
+      ],
+      "description": "This is the only pick here that names Quick Sync Video and hardware AV1 encode and decode in its own words, and for a Plex server those are the two phrases that count. Quick Sync is the Intel block that Plex uses to convert video on a chip's graphics side, and a machine that states it spares you the guessing. The Core Ultra 5 125U is a low-power part with 12 cores, so the box can convert several streams without the fan ever becoming the main event.\n\nMemory is stated as dual-channel DDR5-4800 and the board takes up to 128GB, which is far more than a media server will use but means no future bottleneck. Three PCIe 4.0 x4 M.2 slots allow a library to grow without external disks, and two 2.5GbE ports mean one can feed the client network while the other talks to a NAS. Compared with the GMKtec M3 Pro it has the newer video engine and the second network port, and it gives up a larger starting drive and 32GB of memory.\n\nThe weakness is the marketing wrapped around it: AI boost figures and gaming claims are irrelevant to Plex and should not influence you. GMKtec does not state a warranty length for this model, so check the seller before buying. It is a bad fit for a buyer who only streams to modern clients that direct play everything, since the extra engine would never be used, and an N100 box costs far less.",
+      "bestFor": "A Plex server that must convert several 4K and AV1 streams for remote or older clients.",
+      "pros": [
+        "Names Quick Sync Video and AV1 hardware decode in its own description",
+        "Dual-channel DDR5-4800 means the graphics engine is never starved",
+        "Three M.2 slots let the library grow without any external drives",
+        "Two 2.5GbE ports keep clients and a NAS on separate links"
+      ],
+      "cons": [
+        "No warranty length is stated, so the seller terms need checking",
+        "Costs far more than needed if every client direct plays its files",
+        "Gaming and AI marketing adds nothing to a media server buyer"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0H7JFVGFK?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41b8UhNf5tL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0D5QXTFHH",
+      "badge": "Best low-power value",
+      "name": "Beelink Mini S12 Pro N100, 16GB DDR4, 512GB, 2.5G LAN, WOL",
+      "specs": [
+        "Intel N100, 4C/4T, 15W TDP",
+        "16GB DDR4 3200MHz",
+        "512GB M.2, 2.5-inch bay base",
+        "2.5G LAN, WOL, PXE, Auto Power On"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel N100, 4 cores, 4 threads, up to 3.4GHz, 15W TDP"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4 3200MHz SO-DIMM"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB M.2 SSD, expandable to 2TB, detachable base for a 2.5-inch drive"
+        },
+        {
+          "label": "Wired network",
+          "value": "One 2.5G Ethernet port"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6 and Bluetooth 5.2"
+        },
+        {
+          "label": "Ports",
+          "value": "Two HDMI 4K 60Hz outputs, four USB 3.2 Gen2"
+        },
+        {
+          "label": "Size",
+          "value": "4.5 x 4 x 1.6 inches"
+        }
+      ],
+      "description": "The case for this one is that most Plex households do not need much, and it does that much for the least energy of the lot. The N100 is a four-core, 15W TDP chip with Intel graphics, which is the kind of engine a media server can lean on for a few simultaneous conversions. Beelink also names Wake-on-LAN, PXE boot and Auto Power On, which is the uptime trio a server wants and which no other Intel pick here states.\n\nThe design leaves room for a library. A detachable base takes a 2.5-inch drive for bulk storage, which is the cheap way to hold a film collection, and the M.2 SSD can be swapped for something larger. Next to the GEEKOM IT12 it has half the cores and a single 2.5G port instead of the GEEKOM's wider ports, and it carries a far smaller price of entry and a smaller footprint at 4.5 by 4 inches.\n\nThe things to weigh are modest. Beelink prints no video engine name for the N100, so its Quick Sync status is a general property of the chip family and not a stated feature of this machine. Several 4K HDR streams to clients that cannot direct play would exhaust its four cores quickly, so look higher up this list for that job. For a pair of TVs and a phone, I would buy this before anything dearer.",
+      "bestFor": "A small household library with a couple of clients and an overriding wish to keep power use low.",
+      "pros": [
+        "Wake-on-LAN, PXE and Auto Power On are all named for always-on use",
+        "A detachable base fits a 2.5-inch drive for cheap bulk storage",
+        "The 15W TDP chip keeps an always-on server cheap to leave running",
+        "A 2.5G port gives a library more headroom than a gigabit one"
+      ],
+      "cons": [
+        "Four cores run short with several simultaneous 4K HDR conversions",
+        "Memory layout is not stated, so dual channel is unconfirmed here",
+        "Only one wired port, so a separate NAS link needs a USB adapter"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0D5QXTFHH?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51YEIQNBb9L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FLJSB6KC",
+      "badge": "Best all-round Plex server",
+      "name": "GMKtec M3 Pro Core i5-13500H, 32GB DDR4, 1TB NVMe, 2.5G LAN",
+      "specs": [
+        "Core i5-13500H, 12C/16T",
+        "32GB DDR4, up to 64GB",
+        "1TB NVMe, up to 8TB",
+        "Intel I226-V 2.5G, 3-year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-13500H, 12 cores (4 performance, 8 efficient), 16 threads, up to 4.7GHz"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel Iris Xe, up to 1.45GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "32GB DDR4, expandable to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "1TB M.2 NVMe, up to 8TB, plus a spare M.2 2242 slot"
+        },
+        {
+          "label": "Wired network",
+          "value": "Intel I226-V 2.5G Ethernet"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years limited: 1 year replacement plus 2 years parts"
+        },
+        {
+          "label": "Size and weight",
+          "value": "6.43 x 6.14 x 4.13 inches, 3.3 pounds"
+        }
+      ],
+      "description": "For a family that keeps a large library and streams to several rooms, this is the machine I would trust. The i5-13500H pairs 12 cores with Iris Xe graphics, which is Intel's integrated engine and the part a media server relies on for conversions, though GMKtec does not use the words Quick Sync. Thirty-two gigabytes of DDR4 and a 1TB drive are generous starting points, and the 8TB ceiling plus a spare M.2 2242 slot mean the library has somewhere to go.\n\nThe network side is a single Intel I226-V 2.5G port, a good chip but only one of them. Set against the GMKtec K15, you give up the second port and the named video engine, and you gain double the memory and a larger drive. The three-year limited warranty, one year replacement plus two years of parts, is the longest stated of the Intel group apart from the GEEKOM's three.\n\nIt is a fan-cooled chassis at 3.3 pounds, so it is not a bedroom shelf box, and an H-series chip draws more at idle than the N100 does. Anyone running a Plex server for one person and one television is paying for capacity that will never be used. If you also want a few other services on the same machine, the memory and cores make that easy and the warranty covers the parts that fail first.",
+      "bestFor": "A large library with several simultaneous viewers and other services sharing the same machine.",
+      "pros": [
+        "32GB of DDR4 and a 1TB drive give a library room from the first day",
+        "An i5-13500H with 12 cores leaves headroom for several viewers at once",
+        "Three years of warranty is split as one for replacement and two for parts",
+        "A spare M.2 2242 slot and an 8TB ceiling let storage grow in place"
+      ],
+      "cons": [
+        "A single 2.5G port means a NAS link needs an adapter or a switch",
+        "The video engine is described as Iris Xe, with no Quick Sync named",
+        "Idle draw and fan noise are higher than the N100 boxes in this guide"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0FLJSB6KC?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/413UDsG6pHL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C85YVQLW",
+      "badge": "Best warranty and quiet running",
+      "name": "GEEKOM IT12 Core i3-12300HE, 16GB DDR4, 256GB, 2.5GbE, USB4",
+      "specs": [
+        "Core i3-12300HE, 8C/12T",
+        "16GB DDR4, up to 96GB",
+        "256GB NVMe, SATA bay to 4TB",
+        "2.5GbE, Wi-Fi 6E, 3-year cover"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core i3-12300HE, 8 cores, 12 threads"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4, expandable to 96GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB NVMe SSD, plus up to 4TB of SATA or HDD storage"
+        },
+        {
+          "label": "Wired network",
+          "value": "2.5GbE LAN"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6E and Bluetooth 5.4"
+        },
+        {
+          "label": "Noise",
+          "value": "Below 38dB, condition not stated"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years"
+        },
+        {
+          "label": "Size and weight",
+          "value": "4.6 x 4.4 x 1.9 inches, 1.5 pounds"
+        }
+      ],
+      "description": "GEEKOM names Plex Media Server and 4K transcoding in the description of this machine, which is more directness than most brands manage, and then backs it with a copper heat module and three years of cover. The i3-12300HE has 8 cores and 12 threads on an Intel chip, so the conversion engine is the same family as the others here, though Quick Sync is not named. A noise figure under 38dB is quoted, with no measurement condition, so it reads as an aim and not a measurement.\n\nThe storage plan is unusual and practical: a 256GB NVMe boot drive and a SATA connection for up to 4TB of bulk storage, which fits a film library better than a second expensive M.2 drive. Memory expands to 96GB, the highest ceiling in this lineup short of the K15's 128GB. Beside the GMKtec M3 Pro it is smaller and quieter at 1.5 pounds and has a similar warranty length, but it starts with half the memory and a quarter of the drive.\n\nThere is a catch you only notice after unboxing: 256GB is small, so budget for a second drive on day one. Nobody should expect a ready-made library box from it, because the starting storage is the thinnest of the group. Plan the SATA bay early, and it works out better than its small drive suggests.",
+      "bestFor": "A quiet living-room Plex server for a household that already owns spare SATA or USB storage.",
+      "pros": [
+        "Names Plex Media Server and 4K transcoding as an intended workload",
+        "A three-year warranty is the longest stated among the Intel boxes here",
+        "A SATA connection allows up to 4TB of cheap bulk library storage",
+        "Memory expansion to 96GB leaves a lot of room for later use"
+      ],
+      "cons": [
+        "The 256GB starter drive is the smallest here and fills quickly",
+        "The sub-38dB noise claim has no stated measurement condition",
+        "Quick Sync is not named, so the video engine is a family trait"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0C85YVQLW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41tJXga9PxL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HJQZWH8T",
+      "badge": "Best for a growing library",
+      "name": "MINISFORUM MS-01 SE Core i5-12600H, 32GB, 1TB, dual 2.5GbE",
+      "specs": [
+        "Core i5-12600H, 12C/16T",
+        "32GB RAM, 1TB SSD",
+        "Three M.2 slots, up to 12TB",
+        "Dual 2.5GbE, PCIe x16 slot"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-12600H, 12 cores, 16 threads, up to 4.5GHz"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel Iris Xe"
+        },
+        {
+          "label": "Memory",
+          "value": "32GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "1TB SSD, three M.2 2280 slots at up to 4TB each, 12TB in total"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two Intel 2.5GbE ports, one I226-LM with vPro"
+        },
+        {
+          "label": "Expansion",
+          "value": "Half-height PCIe 4.0 x16 slot running at up to x4"
+        },
+        {
+          "label": "Size and weight",
+          "value": "7.44 x 7.44 x 1.89 inches, 3 pounds"
+        }
+      ],
+      "description": "Three M.2 slots at up to 4TB each add up to 12TB of solid-state storage, which makes this the only machine here that can hold a large library entirely on fast disks. It also has a half-height PCIe slot that runs at up to x4, so a network card or a different expansion can go in. The i5-12600H and Iris Xe graphics are the conversion hardware, with no video engine named, and the pair is capable of several streams at once.\n\nTwo Intel 2.5GbE ports are present, one of which is an I226-LM with vPro for remote management, which is a feature a Plex owner rarely needs. Compared with the GMKtec K15 the MS-01 SE is bulkier at 7.44 inches square, runs an older chip, and lacks a named AV1 engine, but it has more storage and a physical expansion slot. It states no warranty and no memory layout, so you have to ask the seller about both.\n\nThe PCIe slot is the draw for tinkerers and the trap for everyone else, because it adds cost and heat for a job a Plex server does not need. A buyer who only wants to stream to two televisions should skip it entirely, since the N100 pick does that for a fraction of the draw. For a family archive that keeps growing, I would still choose it over the fanless boxes.",
+      "bestFor": "An archive-sized Plex library that needs a lot of fast local storage and a network card slot.",
+      "pros": [
+        "Three M.2 slots at up to 4TB each reach 12TB of fast local storage",
+        "Two Intel 2.5GbE ports give separate links for clients and a NAS",
+        "A half-height PCIe slot allows a network or storage card to be added",
+        "A 12-core i5-12600H has plenty of headroom for several viewers"
+      ],
+      "cons": [
+        "No warranty length is stated, which matters for a box left running",
+        "The PCIe slot runs at up to x4, so a card does not get full width",
+        "Bulkier and warmer than the small boxes, with no AV1 engine named"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJQZWH8T?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31clWLbfwuL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FM7R2QH9",
+      "badge": "Best for 10G networking",
+      "name": "Beelink EQi Wildcat Lake 304, 24GB DDR5, 10G and 2.5G LAN",
+      "specs": [
+        "Wildcat Lake 304, 5C/5T",
+        "24GB DDR5, up to 64GB",
+        "10G and 2.5G Ethernet",
+        "Dual M.2 PCIe 4.0, 3-year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Wildcat Lake 304, 5 cores, 5 threads, up to 4.3GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "24GB DDR5, one SO-DIMM slot to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "500GB UFS 3.1 on board, two PCIe 4.0 M.2 slots up to 8TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "One 10G port and one 2.5G port"
+        },
+        {
+          "label": "Ports",
+          "value": "Two Thunderbolt 4, HDMI 4K 60Hz, USB 3.2 10Gbps"
+        },
+        {
+          "label": "Power",
+          "value": "Built-in 85W power supply"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 year warranty with lifetime technical support"
+        }
+      ],
+      "description": "A 10G Ethernet port beside a 2.5G one is the unusual feature, and it points at the owner who has already upgraded the network and wants the server to keep up. The five-core Wildcat Lake chip is very new and Beelink names Plex as an intended use, but this is a chip without a long record in media servers, so treat compatibility as something to confirm. Dual Thunderbolt 4 ports and an internal 85W power supply keep the cable count low.\n\nStorage is a mix: 500GB of on-board UFS 3.1 flash that cannot be replaced, and two PCIe 4.0 M.2 slots that take up to 8TB. Memory is a single SO-DIMM slot, so the 24GB is likely a soldered portion or one stick, which means no dual-channel upgrade path to count on. Against the GEEKOM IT12 it has a faster network and a newer chip and a three-year warranty of its own, and less proven software behaviour.\n\nBe honest about the buyer. Anyone on a gigabit network should not pay for the 10G port, because the benefit is invisible there, and a household that relies on an operating system update to unlock hardware conversion should wait a release. A homelab owner with a 10G switch and a large library has a good reason to take the risk, and the three-year warranty softens it.",
+      "bestFor": "A 10G-equipped homelab that wants a very fast link between the Plex server and a NAS.",
+      "pros": [
+        "A 10G port plus a 2.5G port gives the fastest wired layout in this guide",
+        "Two PCIe 4.0 M.2 slots reach 8TB of internal storage for a library",
+        "A built-in 85W power supply removes the external brick and its clutter",
+        "A three-year warranty is stated alongside lifetime technical support"
+      ],
+      "cons": [
+        "The chip is very new, so media server support should be confirmed",
+        "A single SO-DIMM slot limits memory to a single stick configuration",
+        "500GB of on-board flash cannot be swapped if it wears out"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0FM7R2QH9?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31VqVQuu60L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Whether you transcode at all",
+      "explanation": "Direct play hands a file to the client untouched and costs the server almost nothing, so a client that supports the format makes the whole transcoding question moot. The Beelink Mini S12 Pro, with four cores and a 15W TDP, is plenty for a house where every television direct plays. Transcoding becomes real when you stream remotely over a limited upload, serve a client with a codec gap, or tone-map HDR to an SDR screen. Fix the client first: our guide to streaming devices for Plex covers the cheap way to avoid the problem."
+    },
+    {
+      "criterion": "A named video engine",
+      "explanation": "Hardware conversion happens on a dedicated block, and Intel's is called Quick Sync. The GMKtec K15 is the only pick that names Quick Sync Video and hardware AV1 encode and decode, which is the reason it leads this guide. The GMKtec M3 Pro and MINISFORUM MS-01 SE name only Iris Xe graphics, and the Beelink S12 Pro names Intel graphics, so their video engine is a family fact and not a stated feature. Check that your server software supports the engine before buying, and note that hardware conversion in Plex needs a paid Plex Pass."
+    },
+    {
+      "criterion": "Memory as two sticks",
+      "explanation": "Integrated graphics shares system memory with the processor, so a single stick starves the video engine in a way a dual-channel pair does not. The GMKtec K15 states dual-channel DDR5-4800, which is a real advantage. The M3 Pro, the MS-01 SE and the GEEKOM IT12 give a capacity and an upgrade ceiling without saying whether the shipped RAM is one stick or two, and the Beelink EQi has a single SO-DIMM slot. Open the case and look, because the same chip with one stick runs noticeably slower."
+    },
+    {
+      "criterion": "Library size and drive slots",
+      "explanation": "A film collection grows by hundreds of gigabytes at a time, so drive slots decide how long the box stays useful. The MINISFORUM MS-01 SE offers three M.2 slots at up to 4TB each, the GMKtec K15 has three PCIe 4.0 x4 slots, and the Beelink S12 Pro adds a 2.5-inch drive base for cheap bulk storage. The GEEKOM IT12 ships with only 256GB but provides a SATA path to 4TB. Count the slots, not the starting capacity, and decide whether you want a NAS instead."
+    },
+    {
+      "criterion": "Network speed to the clients",
+      "explanation": "A 4K remux can peak well above a gigabit's comfortable limit, so a gigabit link between server and NAS or between server and a wired television can be the actual bottleneck. The Beelink EQi offers 10G and 2.5G ports, the GMKtec K15 and MS-01 SE have two 2.5GbE each, and the M3 Pro and S12 Pro have a single 2.5G port. If the library lives on a NAS rather than inside the server, a second fast port matters more than a faster chip."
+    },
+    {
+      "criterion": "Idle draw and fan noise",
+      "explanation": "A Plex server idles for most of the day, so the chip's resting power matters more than its peak. The Beelink Mini S12 Pro's N100 carries a 15W TDP, while the GMKtec M3 Pro's H-series chip and the MS-01 SE's i5-12600H run hotter and louder. GEEKOM quotes a figure below 38dB for the IT12 without naming the condition, and no other pick publishes a noise number at all. A living-room box should be chosen as much on its fan behaviour at idle as on its transcode ceiling."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The video engine and its support",
+      "description": "The first question for any Plex server is what converts the video. We read each machine for a named engine, which only the GMKtec K15 gives with Quick Sync and AV1, and marked down machines that leave the engine to inference. Chips that are newer than the media server's support list, such as the Beelink EQi's Wildcat Lake, were flagged as something to confirm."
+    },
+    {
+      "title": "Memory configuration",
+      "description": "Integrated graphics borrows system memory, so we looked for a stated dual-channel layout and a sensible ceiling. The GMKtec K15 states dual-channel DDR5-4800, while the others state a capacity and leave the stick count open. We treated the open ones as unknown rather than assuming the better case and said so in each entry."
+    },
+    {
+      "title": "Storage that follows the library",
+      "description": "We compared drive slots and upgrade paths against how fast a film collection grows. The MS-01 SE with 12TB of M.2 capacity and the S12 Pro with a 2.5-inch drive base represent two ways to answer it. A machine with a fixed small drive and no stated expansion was ranked below one that could grow in place."
+    },
+    {
+      "title": "Network and warranty",
+      "description": "Port speeds were read as stated, so 10G beside 2.5G on the Beelink EQi counts differently from a single 2.5G port on the S12 Pro. Warranty lengths were kept separate from software support: the GEEKOM IT12 and M3 Pro state three years, the K15 and MS-01 SE state none, and nothing here promises a firmware window."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "These scores rank the machines for one job, and the number carries our judgement about a media server's needs, written next to what each brand states. What went into each one is the video engine, the memory arrangement, the library storage and the wired network. A different job would reorder the list, and no stopwatch was involved in any of it."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from whether the clients need a conversion",
+      "intro": "The cheapest Plex server is the one that never converts anything, so find out what your players can direct play before you buy a faster chip.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Two modern televisions and a phone",
+            "Direct play and a modest chip",
+            "Beelink Mini S12 Pro"
+          ],
+          [
+            "Older clients and remote viewers",
+            "Hardware conversion by a named engine",
+            "GMKtec K15"
+          ],
+          [
+            "Four or more simultaneous viewers",
+            "Many cores and plenty of memory",
+            "GMKtec M3 Pro"
+          ],
+          [
+            "A mixed household and a quiet room",
+            "Moderate cores and low noise",
+            "GEEKOM IT12"
+          ]
+        ]
+      },
+      "note": "If every client direct plays, the Beelink S12 Pro does the job for the least power and the lowest outlay."
+    },
+    {
+      "subheading": "Match the complaint to its cause",
+      "intro": "Plex problems have a small number of root causes, and each points to a different part of the machine.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Buffering when two remote users watch",
+            "The CPU converts in software",
+            "GMKtec K15"
+          ],
+          [
+            "The library fills the drive",
+            "One M.2 slot and no bulk storage",
+            "MINISFORUM MS-01 SE"
+          ],
+          [
+            "A NAS copy takes all night",
+            "One gigabit link between server and NAS",
+            "Beelink EQi"
+          ],
+          [
+            "The server vanishes after a power cut",
+            "No power-on after outage setting",
+            "Beelink Mini S12 Pro"
+          ]
+        ]
+      },
+      "note": "The GEEKOM IT12 solves none of these by itself, but its SATA path is the cheapest fix for a full drive."
+    },
+    {
+      "subheading": "Small N100 against a big H-series chip",
+      "intro": "The real choice in this guide is between a frugal chip and a powerful one, and the right answer depends on how many people watch at once.",
+      "cards": [
+        {
+          "label": "Frugal",
+          "text": "The Beelink Mini S12 Pro runs a 15W TDP chip that handles one or two conversions and idles cheaply. It is the right size for a flat with two televisions."
+        },
+        {
+          "label": "Balanced",
+          "text": "The GEEKOM IT12 with an 8-core i3 sits between them and states a quiet design, which suits a living room better than a hot H-series box."
+        },
+        {
+          "label": "Powerful",
+          "text": "The GMKtec M3 Pro and the MS-01 SE use 12-core H-series chips for several simultaneous streams, with the fan noise and idle draw that implies."
+        },
+        {
+          "label": "Newest",
+          "text": "The GMKtec K15 uses a low-power Core Ultra chip with a named AV1 engine, so it converts efficiently, and its price reflects it."
+        }
+      ]
+    },
+    {
+      "subheading": "Library storage: where the files will live",
+      "intro": "Where the library lives changes which machine you should buy, because a server with a NAS behind it needs a different set of ports.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Everything stored on the server",
+            "Several fast M.2 slots",
+            "MINISFORUM MS-01 SE"
+          ],
+          [
+            "Cheap bulk disks on SATA",
+            "A 2.5-inch bay or SATA path",
+            "GEEKOM IT12"
+          ],
+          [
+            "A NAS holds the library",
+            "Two fast ports, one to the NAS",
+            "GMKtec K15"
+          ],
+          [
+            "A 10G NAS and a 10G switch",
+            "A 10G port on the server",
+            "Beelink EQi"
+          ]
+        ]
+      },
+      "note": "The Beelink S12 Pro's 2.5-inch base is the cheapest route to a few terabytes of library storage."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Each saving in this lineup costs something specific, and Plex makes some of those costs very visible.",
+      "cards": [
+        {
+          "label": "No named engine",
+          "text": "Skipping the GMKtec K15 for the M3 Pro or the S12 Pro means relying on the chip family's graphics engine, which is generally fine but unstated."
+        },
+        {
+          "label": "Fewer cores",
+          "text": "The Beelink Mini S12 Pro's four cores handle one or two conversions comfortably, and the third viewer is where they start to struggle."
+        },
+        {
+          "label": "Small starting drive",
+          "text": "The GEEKOM IT12 ships with 256GB, so the saving is spent again on a second drive within the first month of a real library."
+        },
+        {
+          "label": "No stated warranty",
+          "text": "The GMKtec K15 and the MINISFORUM MS-01 SE state none, so the seller's terms are all you have if a fan or a board fails in year two."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Quick Sync Video",
+      "meaning": "Intel's hardware block for video conversion, named in the GMKtec K15's description alongside AV1 encode and decode. The other Intel boxes here carry the same family of engine without naming it.",
+      "watchFor": "A listing that says transcoding but names no engine and no codec list."
+    },
+    {
+      "spec": "Dual-channel DDR5-4800",
+      "meaning": "Two matched memory sticks working in parallel, which the GMKtec K15 states. A single stick of the same capacity runs at lower bandwidth and slows the integrated graphics.",
+      "watchFor": "A capacity such as 32GB that never says one stick or two, as on the MS-01 SE."
+    },
+    {
+      "spec": "Wake-on-LAN, PXE, Auto Power On",
+      "meaning": "BIOS features that let a server start from the network or return after an outage. The Beelink Mini S12 Pro names all three, which is rare among Intel mini PCs.",
+      "watchFor": "A machine that lists none, leaving the option to be discovered in firmware."
+    },
+    {
+      "spec": "2.5GbE and 10G",
+      "meaning": "Wired port speeds. The Beelink EQi has one of each, the GMKtec K15 and MS-01 SE have two 2.5GbE ports, and the S12 Pro has one 2.5G port.",
+      "watchFor": "Dual LAN claims that do not give the speed of each port."
+    },
+    {
+      "spec": "15W TDP",
+      "meaning": "A thermal design power figure for the Beelink S12 Pro's N100, which sets cooling needs and not idle draw. It is a ceiling, not a typical reading.",
+      "watchFor": "A TDP quoted with no mention of the power limit the machine actually runs."
+    },
+    {
+      "spec": "Up to 12TB",
+      "meaning": "The MS-01 SE's three M.2 slots at up to 4TB each. It is a ceiling of what the board accepts and not what ships, which is a 1TB drive.",
+      "watchFor": "Storage ceilings that assume the most expensive drives available."
+    },
+    {
+      "spec": "UFS 3.1 on board",
+      "meaning": "Soldered flash storage as on the Beelink EQi, which cannot be replaced or upgraded. It sits beside two normal M.2 slots that can.",
+      "watchFor": "A storage figure that lumps soldered flash and replaceable drives together."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Clean the fan and vents",
+      "interval": "Every six months",
+      "why": "The GMKtec M3 Pro and MS-01 SE pull dust through a small fin stack, and a clogged one turns a quiet box into a throttling one when it converts video."
+    },
+    {
+      "task": "Update the graphics driver",
+      "interval": "After each Plex release",
+      "why": "A hardware conversion engine such as the K15's Quick Sync depends on a current driver, and a bad update is the usual reason hardware conversion silently falls back to software."
+    },
+    {
+      "task": "Scan and trim the library",
+      "interval": "Every quarter",
+      "why": "A film collection on the GEEKOM IT12's 256GB boot drive or the Beelink S12 Pro's 512GB one fills silently, and a full drive stops the database from writing."
+    },
+    {
+      "task": "Check drive wear",
+      "interval": "Twice a year",
+      "why": "A Plex database and transcode cache write constantly, so look at the wear percentage on the MS-01 SE's M.2 drives before one fails."
+    },
+    {
+      "task": "Back up the Plex database",
+      "interval": "Monthly",
+      "why": "Watch history and collections live in a database on the boot drive, and the soldered 500GB flash in the Beelink EQi cannot be cloned out of the machine easily."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a powerful mini PC for Plex?",
+      "a": "Not unless you transcode. If your televisions and phones can play your files directly, even a four-core N100 such as the Beelink Mini S12 Pro will serve them without effort. Power matters when clients cannot decode a codec, when remote viewers have limited upload, or when HDR must be mapped to an SDR screen. Decide which of those you have before you buy."
+    },
+    {
+      "q": "What is Quick Sync and do I need it?",
+      "a": "Quick Sync is Intel's built-in hardware block for converting video, and it is what lets a small chip handle several streams with little load. The GMKtec K15 names it along with AV1 support. Without a hardware engine the processor does the conversion in software, which a single 4K stream can overwhelm on a small chip."
+    },
+    {
+      "q": "Does hardware transcoding cost extra?",
+      "a": "In Plex it does: hardware conversion requires a paid Plex Pass subscription, so the machine alone does not unlock it. That is a recurring or one-off cost separate from the hardware, and it is worth pricing before you choose a chip. Direct play and software conversion work without it, which is another reason to fix the clients first."
+    },
+    {
+      "q": "Is an N100 enough for 4K?",
+      "a": "For direct play of 4K files to a capable television, yes, because the server only reads and sends the file. For converting a 4K HDR file for a different screen, the Beelink Mini S12 Pro's four cores are marginal, and a step up to a GEEKOM IT12 or a GMKtec M3 Pro is the safer purchase."
+    },
+    {
+      "q": "How much storage does a Plex server need?",
+      "a": "More than you expect, because a film library grows in large steps. A 4K file runs to tens of gigabytes, so a few hundred films fills a 1TB drive. The MS-01 SE holds up to 12TB on three M.2 slots, and the Beelink S12 Pro takes a 2.5-inch drive for cheap bulk storage. Plan the expansion path before you fill the first drive."
+    },
+    {
+      "q": "Should the library live on the mini PC or a NAS?",
+      "a": "If the library is under a few terabytes, keeping it on the mini PC is simpler and faster. Past that, a NAS is cheaper per terabyte and the server needs a fast link to it, which is where the Beelink EQi's 10G port or the K15's second 2.5GbE port earns its place. A wireless link to a NAS is the one arrangement to avoid."
+    },
+    {
+      "q": "Can a mini PC replace a dedicated streaming device?",
+      "a": "It can serve the files, but the television still needs a client to play them. A mini PC is the server in this arrangement, and a separate streaming stick or a built-in app is the player. Our streaming-device guide for Plex ranks the client side, and choosing a good one removes most of the need for the server to convert anything."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Streaming Device for Plex",
+      "href": "/guide/best-streaming-device-for-plex"
+    },
+    {
+      "title": "Best UPS Battery Backup for a NAS",
+      "href": "/guide/best-ups-battery-backup-for-nas"
+    },
+    {
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+    },
+    {
+      "title": "Best NVMe SSD Under 150",
+      "href": "/guide/best-nvme-ssd-under-150"
+    },
+    {
+      "title": "Best Docking Station Under 250",
+      "href": "/guide/best-docking-station-under-250"
+    },
+    {
+      "title": "Best UPS Battery Backup for Home Office",
+      "href": "/guide/best-ups-battery-backup-for-home-office"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41b8UhNf5tL._SL500_.jpg"
+}

@@ -1,0 +1,711 @@
+{
+  "guideSlug": "best-mini-pc-under-300",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "mini pc under 300",
+  "guideTitle": "Best Mini PCs Under $300 (2026)",
+  "metaTitle": "Best Mini PCs Under $300",
+  "metaDescription": "Six mini PCs under $300 where 16GB, free M.2 slots and two memory slots start to appear, ranked on memory layout, storage room, cores and warranty.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Three hundred dollars is the band where a mini PC stops being a compromise you apologise for. Machines in it start to ship sixteen gigabytes instead of eight, a second drive slot that is actually empty, and memory sockets that let you fix a weak configuration yourself. The change is gradual, and the marketing does not announce it, so the shopper has to find it in the small print.",
+    "The things to look for are small and specific. A free M.2 slot turns a drive upgrade into a screwdriver job. Two memory sockets turn a single stick into a dual-channel pair for the price of one more module. A processor offering four cores and eight threads handles a browser, a call and a document together, where the cheaper two-thread chips fall behind. None of that is glamorous, and all of it is what the extra money buys.",
+    "This guide ranks the options under the cap on exactly those features. We check the memory arrangement and ceiling, the storage slots, the thread count, the ports and the warranty, and we say where a claim has no figure behind it. Gaming and AI wording has been ignored, because it never decides whether a desk machine is pleasant to use."
+  ],
+  "expertTake": "Spend the extra money on slots, not on a faster clock. A machine with two memory sockets and a free M.2 slot at sixteen gigabytes will outlast a faster one that is sealed shut. Check the thread count against your browser habits, confirm the memory is a pair or can become one, and read the warranty term as a real part of the price. Ignore boost clocks and graphics claims entirely.",
+  "products": [
+    {
+      "asin": "B0GHNYKKD5",
+      "badge": "Best slots and 16GB under the cap",
+      "name": "Bmax B6 Turbo Core i5-8257U, 16GB, 512GB, dual SODIMM, dual M.2",
+      "specs": [
+        "Core i5-8257U, 4C/8T, 3.9GHz",
+        "16GB DDR4, dual SO-DIMM slots",
+        "512GB M.2, dual M.2 slots",
+        "Wi-Fi 6, HDMI and DisplayPort"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-8257U, 4 cores, 8 threads, 6MB cache, burst up to 3.90GHz"
+        },
+        {
+          "label": "Graphics",
+          "value": "Intel Iris Plus Graphics 655"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4, dual SO-DIMM slots, up to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB SSD, dual M.2 slots for NVMe or SATA, up to 4TB"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI and DisplayPort 1.2, 4K at 60Hz"
+        },
+        {
+          "label": "Network",
+          "value": "Gigabit Ethernet and Wi-Fi 6"
+        },
+        {
+          "label": "Ports",
+          "value": "Two USB 3.2 and two USB 2.0"
+        },
+        {
+          "label": "Size and weight",
+          "value": "125 x 112 x 33mm, 300g"
+        }
+      ],
+      "description": "Two memory sockets, two M.2 slots and a 16GB starting kit under the cap make this the best-equipped pick for anyone planning to keep the machine for years. The Core i5-8257U is an older mobile chip, but it carries four cores and eight threads at up to 3.90GHz, which is the thread count this price band should be chasing. Bmax pairs it with Iris Plus 655 graphics, a 512GB drive and Wi-Fi 6.\n\nThe upgrade story is the draw. A 64GB ceiling and a second M.2 slot mean the machine can grow without a replacement drive, and the 33mm, 300g body hangs behind a monitor with room to spare. What Bmax does not say is whether the 16GB is one stick or two, so the dual-channel question stays open until you open the case. The SATA boot drive is also slower than NVMe, though a stated NVMe slot is available for a second one.\n\nTwo USB 3.2 and two USB 2.0 ports are the whole list, and the network is a single gigabit port. Buyers who need a 2.5GbE link or a second Ethernet jack will find neither, and nobody should expect a long warranty, because none is stated. For a desk, a small server or a living room machine that has to be tweakable, it is the strongest value in the guide.",
+      "bestFor": "A long-term desk or utility machine where free slots and a four-core, eight-thread chip matter most.",
+      "pros": [
+        "Dual SO-DIMM slots up to 64GB and dual M.2 slots up to 4TB allow growth",
+        "Four cores and eight threads at up to 3.90GHz suit browser-heavy work",
+        "A 33mm, 300g body hides behind a monitor with little effort",
+        "Wi-Fi 6 and two modern display outputs come as standard"
+      ],
+      "cons": [
+        "No warranty term is stated, which is a real gap on a long-lived box",
+        "Whether the 16GB is one stick or two is not stated by Bmax",
+        "A single gigabit port and only four USB ports limit expansion"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0GHNYKKD5?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41F0nhxqMcL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GQM8QJDL",
+      "badge": "Best for a router or soft gateway",
+      "name": "origimagic C4 SE Ryzen 5 3500U, 8GB, 256GB NVMe, dual gigabit LAN",
+      "specs": [
+        "Ryzen 5 3500U, 4C/8T, 3.7GHz",
+        "8GB DDR4-2400, slots to 32GB",
+        "256GB NVMe plus a spare M.2 slot",
+        "Dual RTL8111H gigabit, 3 displays"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3500U, 4 cores, 8 threads, boost up to 3.7GHz, Radeon Vega 8"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4 2400MT/s SO-DIMM, dual slots up to 32GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 2280 PCIe 3.0 NVMe, one extra M.2 2280 x1 slot"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two RTL8111H gigabit Ethernet ports"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 5 and Bluetooth 5.0"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI 2.0, DisplayPort and USB-C, three 4K 60Hz screens"
+        },
+        {
+          "label": "Warranty",
+          "value": "1-year limited warranty with 24/7 support"
+        }
+      ],
+      "description": "Dual RTL8111H gigabit ports named on the controller make this the pick for a soft router or a network monitoring box, and the extra M.2 slot is the ordinary-use bonus. The Ryzen 5 3500U has four cores and eight threads with Vega 8 graphics, and origimagic states the memory plainly as 8GB DDR4 2400MT/s across dual slots to 32GB. A reserved M.2 2280 slot leaves storage expansion to the buyer.\n\nThe memory speed of 2400MT/s is slower than some rivals, a detail only this listing prints. That is a small honesty worth noticing, because most brands leave the speed out. Three 4K displays run from HDMI, DisplayPort and USB-C, and the warranty is one year with a 24 hour support line. Compared with the Bmax B6 Turbo it has half the memory and the same thread count, and it adds a second Ethernet port.\n\nA second Ethernet port at gigabit speed is the point, and it is not the 2.5GbE that an upgraded network would want. Buyers with a 2.5GbE switch should look elsewhere in the cap. Single-stick memory at 8GB will feel tight under a browser and a call together, so plan to add a stick early, since the second slot is there for it.",
+      "bestFor": "A home gateway, a soft router or a network monitor that doubles as a desk machine.",
+      "pros": [
+        "Two Ethernet ports, named as RTL8111H gigabit controllers, suit routing",
+        "States the memory speed and a 32GB slot ceiling, which most skip",
+        "A spare M.2 2280 slot is reserved for storage expansion",
+        "Three 4K 60Hz outputs cover HDMI, DisplayPort and USB-C"
+      ],
+      "cons": [
+        "Eight gigabytes of 2400MT/s memory is thin for heavy browser use",
+        "Both ports are gigabit, so there is no 2.5GbE link for a NAS",
+        "Wi-Fi 5 and a one-year warranty are modest for the price band"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0GQM8QJDL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/415f0+qelkL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DTHT8GZG",
+      "badge": "Best warranty with 16GB",
+      "name": "Huidun H80 Ryzen 5 3500U, 16GB, 512GB M.2, 3-year warranty",
+      "specs": [
+        "Ryzen 5 3500U, 4C/8T, 3.7GHz",
+        "16GB DDR4, 512GB M.2 2280",
+        "Snap-in storage, VESA mount",
+        "3-year warranty, under 30 decibels"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3500U, 4 cores, 8 threads, up to 3.7GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4, upgrade ceiling not stated"
+        },
+        {
+          "label": "Storage",
+          "value": "512GB M.2 2280 SSD with snap-in expansion"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI and DisplayPort, two monitors at 4K 60Hz"
+        },
+        {
+          "label": "Noise",
+          "value": "Below 30 decibels, condition not stated"
+        },
+        {
+          "label": "Mounting",
+          "value": "VESA wall mounting supported"
+        },
+        {
+          "label": "Warranty",
+          "value": "3-year warranty and lifetime technical support"
+        },
+        {
+          "label": "Size",
+          "value": "10 x 10 x 3.3 centimetres"
+        }
+      ],
+      "description": "A three-year warranty with lifetime technical support on a 16GB machine is the angle here, and in this cap it is the longest stated term among the 16GB picks. Huidun fits the same four-core, eight-thread Ryzen 5 3500U as the origimagic and pairs it with a 512GB M.2 drive. The body is a 10 by 10 by 3.3 centimetre cube with VESA mounting, and the description claims it handles over twenty browser tabs.\n\nWhat the page leaves out is telling: no memory ceiling, no stated number of slots, no Ethernet speed. The snap-in storage design suggests an easy drive upgrade, but how many slots there are is not printed. The under 30 decibel noise claim has no distance behind it. Against the Bmax B6 Turbo it has a longer warranty and a similar chip, and it loses the stated dual slots and the Wi-Fi 6 radio.\n\nThat missing detail is why it ranks third, behind two machines that publish their slots. A buyer who needs to plan memory growth cannot do it from what Huidun prints, and anyone with a 2.5GbE network has no way to confirm a port. For a person who wants a small quiet machine with a long cover and who will use it as shipped, the three years are a real comfort.",
+      "bestFor": "A small quiet desk machine used as shipped, where a three-year warranty is the priority.",
+      "pros": [
+        "A three-year warranty with lifetime technical support is stated",
+        "16GB and 512GB give a comfortable first configuration at this level",
+        "Four cores and eight threads handle many tabs and a video call",
+        "A 10 x 10 x 3.3 centimetre case supports VESA wall mounting"
+      ],
+      "cons": [
+        "No memory ceiling, slot count or Ethernet speed is stated",
+        "The under 30 decibel claim names no distance or load condition",
+        "Only two monitors are described, with HDMI and DisplayPort"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0DTHT8GZG?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41Z7A07+YmL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HJCBYKLW",
+      "badge": "Best for restart control and dual LAN",
+      "name": "DreamQuest N95 12GB DDR5, 256GB, dual gigabit LAN, three HDMI",
+      "specs": [
+        "Intel N95, 15W, 3.4GHz",
+        "12GB DDR5, 256GB SSD to 2TB",
+        "Dual gigabit, link aggregation",
+        "WoL, RTC Wake, Auto Power On"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Alder Lake N95, 15W, up to 3.4GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "12GB DDR5"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 SSD, upgradeable to 2TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "Dual gigabit Ethernet with link aggregation"
+        },
+        {
+          "label": "Displays",
+          "value": "Three HDMI ports, 4K 60Hz, up to three displays"
+        },
+        {
+          "label": "Restart features",
+          "value": "Wake on LAN, RTC Wake and Auto Power On"
+        },
+        {
+          "label": "Cooling",
+          "value": "Fan starts when the CPU reaches 55 degrees C"
+        },
+        {
+          "label": "Size and weight",
+          "value": "5.45 x 5.45 x 1.45 inches, 500g"
+        }
+      ],
+      "description": "Restart control and a fan that waits are the two things this machine does better than its price tier. DreamQuest states Wake on LAN, RTC Wake and Auto Power On, and its intelligent fan only starts when the CPU reaches 55 degrees Celsius, which is a stated trigger and not a vague promise of quiet. Dual gigabit Ethernet with link aggregation and failover suit a small firewall, and the 15W low-power chip keeps heat down.\n\nThe memory is 12GB of DDR5, an unusual figure that suggests a soldered or mixed arrangement, and DreamQuest does not describe a memory slot or a ceiling. The drive is 256GB and upgradeable to 2TB, and three HDMI ports give a three-screen desk at 4K 60Hz. Next to the origimagic C4 SE it has fewer threads, a newer memory standard and a better restart story.\n\nThe N95 has four cores and four threads, and that is the limit of this machine: a heavy browser load will find it. Warranty is one year, claimed through the Amazon orders page. Adding memory later has no stated path, so the 12GB is best treated as final.",
+      "bestFor": "An unattended gateway or sign that must restart itself and wants two Ethernet ports.",
+      "pros": [
+        "Wake on LAN, RTC Wake and Auto Power On are all stated for restarts",
+        "A fan that starts at 55 degrees keeps light tasks silent",
+        "Dual gigabit Ethernet with link aggregation suits a small firewall",
+        "Three HDMI outputs run a triple 4K 60Hz desk without any adapters"
+      ],
+      "cons": [
+        "No memory slot or ceiling is stated for the 12GB of DDR5",
+        "Four cores and four threads limit heavy multitasking loads",
+        "A one-year warranty is claimed through the seller's page only"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0HJCBYKLW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31unHXjOI-L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B099KSJN8P",
+      "badge": "Best for bulk storage on a budget",
+      "name": "KAMRUI AK1PLUS Celeron N5095, 16GB LPDDR4X, 256GB, 2.5-inch bay",
+      "specs": [
+        "Celeron N5095, 4C/4T, 2.9GHz",
+        "16GB LPDDR4X, 256GB M.2",
+        "M.2 to 2TB plus 2.5-inch to 2TB",
+        "Dual HDMI 2.0, gigabit"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Celeron N5095, 4 cores, 4 threads, up to 2.9GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB LPDDR4X"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 2280 SSD, M.2 expansion to 2TB, 2.5-inch SATA SSD or HDD to 2TB"
+        },
+        {
+          "label": "Displays",
+          "value": "Two HDMI 2.0, 4K 60Hz each"
+        },
+        {
+          "label": "Network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Ports",
+          "value": "Four USB 3.2 and a 3.5mm audio jack"
+        },
+        {
+          "label": "Size and weight",
+          "value": "5.04 x 5.04 x 2.05 inches, 1.1 pounds"
+        }
+      ],
+      "description": "Sixteen gigabytes of LPDDR4X and a 2.5-inch bay under the cap is an unusual pairing, and it makes this the right pick for someone who wants bulk storage and a lot of memory without paying for either at full size. KAMRUI states M.2 expansion to 2TB and a separate 2.5-inch SATA SSD or HDD to 2TB, so the machine can hold 4TB across two drives. The N5095 has four cores and four threads at up to 2.9GHz.\n\nLPDDR4X is built onto the board, and nothing in the description mentions a slot, so the 16GB is both the generous part and the final word. The chip is a two-generation-old Celeron, which shows in browser-heavy work, and the network is a single gigabit port. Against the Bmax B6 Turbo it has half the threads, no stated warranty and no memory upgrade, but it is the only pick that takes a bulk spinning drive.\n\nThe 2.05 inch body is taller than most for the extra bay. It is the wrong box for a person who wants fast single-thread performance, and it does not suit anyone who needs a wired link faster than gigabit. For a file store, a media library or a photo archive on a budget, it is a practical, no-nonsense pick.",
+      "bestFor": "A photo archive, media library or file store that needs bulk disks and generous memory.",
+      "pros": [
+        "A 2.5-inch bay plus an M.2 slot allow 4TB of mixed storage",
+        "16GB of LPDDR4X is generous for a machine at this level",
+        "Dual HDMI 2.0 outputs run two 4K screens at 60Hz each, no adapter needed",
+        "Four USB 3.2 ports suit external drives and a docking setup"
+      ],
+      "cons": [
+        "LPDDR4X with no slot described means the 16GB cannot grow",
+        "Four threads and an older Celeron lag in heavy multitasking",
+        "Cover is unstated, and the network stops at a single gigabit"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B099KSJN8P?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CLXQ6KW5",
+      "badge": "Best for a long warranty and two memory slots",
+      "name": "GEEKOM Air12 Pentium Gold 7505, 8GB dual-slot, 256GB, 3-year warranty",
+      "specs": [
+        "Pentium Gold 7505, 48-EU graphics",
+        "8GB, two SODIMM slots to 64GB",
+        "256GB SSD, SD card slot",
+        "3-year warranty, 90-day returns"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Pentium Gold 7505 with 48-EU Intel UHD Graphics"
+        },
+        {
+          "label": "Video",
+          "value": "AV1 hardware decoding"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4, two SODIMM slots up to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB SSD with a full-size SD card reader"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI 2.0, Mini DisplayPort 1.4 and USB-C, three 4K screens"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6 and Bluetooth"
+        },
+        {
+          "label": "Warranty",
+          "value": "3-year limited warranty and a 90-day return policy"
+        },
+        {
+          "label": "Size",
+          "value": "4.6 x 4.4 x 1.35 inches"
+        }
+      ],
+      "description": "The Air12 pairs a stated pair of SODIMM slots with three years of cover plus a 90-day return window, which is the most reassuring protection under the cap. Its Pentium Gold 7505 is a two-core chip with 48 execution units of graphics and AV1 hardware decoding, so it plays modern video efficiently and falls behind on heavy multitasking. IceBlast 3.0 cooling uses dual copper heat pipes and a quiet fan.\n\nMemory is 8GB across two slots to 64GB, so a second stick is the first upgrade and a pair is the finished state. A full-size SD card reader is a useful extra for photographers. Against the Huidun H80 it has half the memory as shipped and a stronger network of Wi-Fi 6, though not a faster chip, and the storage is the thinnest here at 256GB.\n\nThe chip is a real limit. Two cores handle email, documents and a browser but strain under a call and a spreadsheet. Anyone who needs sustained multi-thread speed should look at the Bmax B6 Turbo, and a person who values a long cover and a tidy upgrade path will be happy. A relative who just wants it to keep working is who I would give it to.",
+      "bestFor": "A family or small-office machine where cover, a clear upgrade path and a clean finish matter.",
+      "pros": [
+        "A three-year limited warranty and a 90-day return window are stated",
+        "Two SODIMM slots to 64GB give a clear and cheap upgrade path",
+        "AV1 hardware decoding and 48-EU graphics play modern video well",
+        "A full-size SD card reader helps photographers move files directly"
+      ],
+      "cons": [
+        "Two cores strain under a call plus a spreadsheet at the same time",
+        "Eight gigabytes and 256GB are the smallest configuration here",
+        "Dual-channel is unconfirmed until a second stick is fitted"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0CLXQ6KW5?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41TfBOAKJzL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Two memory slots, and what is in them",
+      "explanation": "A pair of sticks runs the memory at twice the width of one, and under $300 the machines that have two slots finally let you fix a weak configuration for a few dollars. The Bmax B6 Turbo has dual SO-DIMM slots to 64GB, the origimagic C4 SE a pair of slots to 32GB, and the GEEKOM Air12 a pair to 64GB. The KAMRUI AK1PLUS and DreamQuest use soldered-type memory with no slot described. Buy slots first and capacity second. The Bmax's 64GB ceiling is far beyond what a desk will use, so the real value is the second socket and not the headline capacity."
+    },
+    {
+      "criterion": "A free M.2 slot",
+      "explanation": "A boot drive that fills is the usual reason a cheap machine is retired, and a free M.2 slot postpones that for years. The origimagic C4 SE reserves a spare M.2 2280 slot, the Bmax B6 Turbo has dual M.2 slots to 4TB, and the KAMRUI AK1PLUS adds a 2.5-inch bay for bulk disks. The GEEKOM Air12 and Huidun H80 state no slot count. A stated empty slot is worth more than a larger first drive. A SATA boot drive, such as the Bmax B6 Turbo's, is slower than NVMe for big copies but invisible in daily use."
+    },
+    {
+      "criterion": "Threads for a modern browser",
+      "explanation": "Four cores with eight threads is the comfortable floor for a browser, a call and a document together. The Bmax B6 Turbo, origimagic C4 SE and Huidun H80 all offer eight threads, while the KAMRUI AK1PLUS and DreamQuest N95 have four cores and four threads, and the GEEKOM Air12 has two cores. A higher boost clock on fewer threads is the wrong trade for desk work. The origimagic C4 SE's Radeon Vega 8 also helps a browser, since graphics work moves off the processor."
+    },
+    {
+      "criterion": "Network ports at this price",
+      "explanation": "Most machines in the band stop at one gigabit port, and two ports are a feature. The origimagic C4 SE and DreamQuest state dual gigabit, while the Bmax B6 Turbo, KAMRUI AK1PLUS and GEEKOM Air12 carry one. None of the six states 2.5GbE, so a household with a faster switch has to look in a higher cap. Dual gigabit suits a small router and not a fast storage link. A single gigabit port is a fair limit for a desk, and the origimagic and DreamQuest pair are the only picks that can split a network."
+    },
+    {
+      "criterion": "Warranty term and who honours it",
+      "explanation": "A stated term is part of the price. GEEKOM gives three years and a 90-day return window on the Air12, Huidun three years with lifetime technical support, origimagic one year, and DreamQuest one year through the seller. Bmax and KAMRUI state no term in their descriptions. A three-year cover is not the same as three years of replacement, so read what it covers in year two and three. The GEEKOM Air12 also gives a 90-day return window, which is useful for a gift you are not sure about."
+    },
+    {
+      "criterion": "Claims with no figure behind them",
+      "explanation": "Noise and speed claims at this level often have no number or condition. Huidun says under 30 decibels with no distance, DreamQuest says its fan starts at 55 degrees, which is at least a figure, and none of the others print a noise value. The word quiet is a feeling and not a measurement. Where a figure is missing, judge the box on its chip wattage and its cooling design. Treat any claim that cannot be checked as marketing, and any that names a figure as worth a second look."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Slots before specs",
+      "description": "The first read was for memory and M.2 slots, since they decide whether a cheap machine can be repaired by its owner. The Bmax B6 Turbo, origimagic C4 SE and GEEKOM Air12 lead on stated memory slots. A machine with soldered-type memory and no slot description, like the KAMRUI AK1PLUS, ranked on its other merits. Where a slot count was missing, we recorded it as missing and did not assume the better case."
+    },
+    {
+      "title": "Thread count against use",
+      "description": "Next we compared threads, because a desk machine runs several things at once. Eight threads on the Bmax, origimagic and Huidun picks counted for more than a higher boost clock on fewer threads. The two-core GEEKOM Air12 earned its place on cover and upgrade path and not on speed."
+    },
+    {
+      "title": "Network and restart behaviour",
+      "description": "Ports were read as stated, so dual gigabit on the origimagic C4 SE and DreamQuest counted and an unstated Ethernet speed on the Huidun did not. Restart features were rare: only the DreamQuest N95 lists Wake on LAN, RTC Wake and Auto Power On. No pick states a throughput figure for its ports, so we compared the stated speeds only."
+    },
+    {
+      "title": "Cover and what is claimed",
+      "description": "Warranty terms were taken as printed. Three years on the Huidun and GEEKOM sits ahead of one on the origimagic and DreamQuest, and nothing stated for Bmax and KAMRUI sits behind. Unconditional noise claims were treated as aims, and so were any speed claims without a condition."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "A Performance Score under this cap is a view about value you can live with. Free slots, thread count, cover and stated ports moved the order, the team's impressions sat alongside what each brand prints, and nothing came from a lab. A machine with eight threads and two memory sockets can outrank a faster-looking one that is sealed shut."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how long you plan to keep it",
+      "intro": "A machine you will keep for five years should be chosen for repairability, while a three-year machine can be chosen for cover.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Keep it five years or more",
+            "Two memory slots and two M.2 slots",
+            "Bmax B6 Turbo"
+          ],
+          [
+            "Use it as shipped for three years",
+            "A long stated warranty",
+            "Huidun H80"
+          ],
+          [
+            "Give it to a relative",
+            "A warranty, returns and easy upgrades",
+            "GEEKOM Air12"
+          ],
+          [
+            "Run it as a small gateway",
+            "Two Ethernet ports on the board",
+            "origimagic C4 SE"
+          ]
+        ]
+      },
+      "note": "The KAMRUI AK1PLUS is the pick when the machine must hold bulk files and nothing else."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "Cheap machines disappoint in predictable ways, and each one traces to a design compromise.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Tabs reload on switching",
+            "Memory too small or single-channel",
+            "Bmax B6 Turbo"
+          ],
+          [
+            "The drive fills within a year",
+            "No free storage slot",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A call stutters with a spreadsheet open",
+            "Two cores under load",
+            "origimagic C4 SE"
+          ],
+          [
+            "The box is off after a blackout",
+            "No auto power on in the firmware",
+            "DreamQuest N95"
+          ]
+        ]
+      },
+      "note": "The Huidun H80 answers none of the four on its own, since it states no slots and no restart features."
+    },
+    {
+      "subheading": "Soldered memory against two sockets",
+      "intro": "The memory type decides whether the cheapest fix exists, and the six picks split into two groups.",
+      "cards": [
+        {
+          "label": "Two sockets",
+          "text": "The Bmax B6 Turbo, origimagic C4 SE and GEEKOM Air12 can take a second stick, and a stated 32GB or 64GB ceiling shows how far."
+        },
+        {
+          "label": "Soldered type",
+          "text": "The KAMRUI AK1PLUS uses LPDDR4X with no slot described, and the DreamQuest N95 carries 12GB of DDR5 with none either."
+        },
+        {
+          "label": "Unstated",
+          "text": "The Huidun H80 gives 16GB and no ceiling, so the first upgrade is a gamble."
+        },
+        {
+          "label": "The rule",
+          "text": "Choose a socketed machine such as the Bmax B6 Turbo when you expect to keep it, and a soldered one such as the KAMRUI AK1PLUS only when the shipped capacity is plainly enough."
+        }
+      ]
+    },
+    {
+      "subheading": "Ports and displays for the desk you have",
+      "intro": "Ports are a specification and not a count, so match the connector types to the equipment you own.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Three monitors",
+            "HDMI, DisplayPort and USB-C outputs",
+            "origimagic C4 SE"
+          ],
+          [
+            "Three HDMI screens",
+            "Three HDMI ports",
+            "DreamQuest N95"
+          ],
+          [
+            "Two monitors and USB drives",
+            "Dual HDMI and four USB 3.2",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A card reader on the box",
+            "A full-size SD card slot",
+            "GEEKOM Air12"
+          ]
+        ]
+      },
+      "note": "The Bmax B6 Turbo covers HDMI and DisplayPort with Wi-Fi 6 for a two-monitor desk."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "Within the cap, every saving lands in a different place, and each one can be named.",
+      "cards": [
+        {
+          "label": "Speed",
+          "text": "The GEEKOM Air12's two cores and the KAMRUI AK1PLUS's older Celeron are the price of their cover and storage."
+        },
+        {
+          "label": "Warranty",
+          "text": "Bmax and KAMRUI state no term, so the longer cover on the Huidun H80 and Air12 is the real saving to weigh."
+        },
+        {
+          "label": "Network",
+          "text": "None of the six offers 2.5GbE, so a faster wired network means moving up a cap, and the Bmax B6 Turbo's single gigabit port is the typical ceiling here."
+        },
+        {
+          "label": "Memory growth",
+          "text": "The DreamQuest N95 and KAMRUI AK1PLUS give a generous capacity now and no route to more later."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Dual SO-DIMM slots",
+      "meaning": "Two memory sockets, as on the Bmax B6 Turbo and origimagic C4 SE. They allow a dual-channel pair and a later upgrade.",
+      "watchFor": "A capacity with no slot count, as on the Huidun H80."
+    },
+    {
+      "spec": "LPDDR4X",
+      "meaning": "Low-power memory fixed on the board itself, which is the KAMRUI AK1PLUS arrangement. It cannot be upgraded, though it can be fast.",
+      "watchFor": "A memory upgrade claim beside LPDDR with no slot named."
+    },
+    {
+      "spec": "4C/8T",
+      "meaning": "Four cores and eight threads, as on the Bmax B6 Turbo and origimagic C4 SE. It is the comfortable floor for desk multitasking.",
+      "watchFor": "A fast boost clock quoted on a two-thread chip. Thread count tells you more about a desk machine than the clock does."
+    },
+    {
+      "spec": "Link aggregation",
+      "meaning": "Combining two Ethernet ports for redundancy or bandwidth, stated for the DreamQuest N95. It needs a switch that supports it.",
+      "watchFor": "A dual LAN claim with no port speed."
+    },
+    {
+      "spec": "Wake on LAN, RTC Wake, Auto Power On",
+      "meaning": "BIOS features that start the machine from the network, a timer or after an outage, listed for the DreamQuest N95.",
+      "watchFor": "A machine that lists none and leaves restarts to chance."
+    },
+    {
+      "spec": "Under 30 decibels",
+      "meaning": "Huidun's quoted noise level for the H80. It names no distance or load, so it is an aim and not a reading.",
+      "watchFor": "A noise number with no condition attached. The 55 degree fan trigger on the DreamQuest N95 is a better sign of quiet than a decibel claim."
+    },
+    {
+      "spec": "3-year warranty",
+      "meaning": "Stated by GEEKOM for the Air12 and Huidun for the H80. The terms differ in what year two and three cover.",
+      "watchFor": "Long terms that never say what year two covers."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Fit a matched memory pair",
+      "interval": "In the first month",
+      "why": "The Bmax B6 Turbo or GEEKOM Air12 shipped as a single stick gains most from a second one, so check the slots and fit a pair if they allow. The warranty text also differs in who handles a claim: DreamQuest points to the seller's order page, and GEEKOM offers brand-direct support."
+    },
+    {
+      "task": "Clean the fan intake",
+      "interval": "Every six months",
+      "why": "The origimagic C4 SE and Bmax B6 Turbo pull dust through a narrow heat sink, and a clogged fin shows first as fan noise. A storage claim of up to 4TB assumes the most expensive drives available, so read it as a ceiling and not a plan."
+    },
+    {
+      "task": "Check the firmware restart option",
+      "interval": "After each BIOS update",
+      "why": "The DreamQuest N95 depends on Auto Power On for an unattended box, and an update can quietly reset it. The same chip can appear in a plain box and in a heavily marketed one, so compare the slot list before the name."
+    },
+    {
+      "task": "Look at drive health",
+      "interval": "Every three months",
+      "why": "A 256GB drive on the KAMRUI AK1PLUS or GEEKOM Air12 fills fastest, and a quarter-full free-space check avoids a stalled update."
+    },
+    {
+      "task": "Back up before upgrading",
+      "interval": "Before any hardware change",
+      "why": "Swapping a drive in a Huidun H80 or adding a second M.2 to a Bmax B6 Turbo is easy, and a copy of the files is the cheap insurance."
+    }
+  ],
+  "faq": [
+    {
+      "q": "What does a mini PC under $300 add over a cheaper one?",
+      "a": "Mostly slots and threads. The cap brings 16GB starting memory, free M.2 slots and chips offering four cores and eight threads, as on the Bmax B6 Turbo and origimagic C4 SE. It is the band where a machine can be repaired and extended by its owner, which the cheaper picks often cannot. The step up is real but modest, and the Bmax B6 Turbo shows it best."
+    },
+    {
+      "q": "Is 16GB necessary at this price?",
+      "a": "It is the comfortable level for a browser-heavy desk. The Bmax B6 Turbo, Huidun H80 and KAMRUI AK1PLUS ship with it, while the origimagic C4 SE and GEEKOM Air12 ship with 8GB and can be extended through a free slot. A machine with 8GB and a free slot is a better buy than a soldered 12GB."
+    },
+    {
+      "q": "Do I need two Ethernet ports?",
+      "a": "Only for a gateway role or a split network. The origimagic C4 SE and DreamQuest N95 state two gigabit ports, and DreamQuest adds link aggregation. For a desk machine a single port is enough, and none of the six here offers 2.5GbE for a faster link."
+    },
+    {
+      "q": "Which of these is the quietest?",
+      "a": "None publishes a measured figure. Huidun claims under 30 decibels with no condition, and DreamQuest states its fan starts at 55 degrees Celsius, which means light work should be silent. A low-wattage chip is the better predictor of quiet, so the N95 and N5095 boxes are the likely candidates."
+    },
+    {
+      "q": "Can I upgrade the processor later?",
+      "a": "Not on these machines. Every chip here is soldered to the board, so the upgrade path is memory and storage only. A socketed processor is rare in a mini PC and does not appear in this cap. Plan the chip as permanent and spend on the slots that can change. Memory and the second drive slot are the only upgrades worth planning."
+    },
+    {
+      "q": "Is a three-year warranty worth chasing?",
+      "a": "It is worth reading carefully. GEEKOM and Huidun state three years, but the cover in years two and three is often parts and not replacement units. It still beats one year or none, and for a machine given to a relative the long term is a real comfort. The Huidun H80 also adds lifetime technical support, which is a service promise and not a hardware one."
+    },
+    {
+      "q": "What should I avoid at this price?",
+      "a": "Soldered memory with no slot, an unstated warranty and a two-thread chip are the three to avoid together. The KAMRUI AK1PLUS and DreamQuest N95 combine fixed memory with four threads, which is acceptable if the shipped capacity suits you. A machine that lacks all three advantages is best left on the shelf."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best NVMe SSD Under 75",
+      "href": "/guide/best-nvme-ssd-under-75"
+    },
+    {
+      "title": "Best Docking Station Under 100",
+      "href": "/guide/best-docking-station-under-100"
+    },
+    {
+      "title": "Best KVM Switch Under 100",
+      "href": "/guide/best-kvm-switch-under-100"
+    },
+    {
+      "title": "Best UPS Battery Backup Under 100",
+      "href": "/guide/best-ups-battery-backup-under-100"
+    },
+    {
+      "title": "Best NVMe SSD for a Laptop Upgrade Under 75",
+      "href": "/guide/best-nvme-ssd-for-laptop-upgrade-under-75"
+    },
+    {
+      "title": "Best UPS Battery Backup for Home Office Under 100",
+      "href": "/guide/best-ups-battery-backup-for-home-office-under-100"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41F0nhxqMcL._SL500_.jpg"
+}

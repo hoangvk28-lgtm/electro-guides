@@ -1,0 +1,703 @@
+{
+  "guideSlug": "best-mini-pc-for-office-work-under-300",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "mini pc for office work under 300",
+  "guideTitle": "Best Mini PCs for Office Work Under $300 (2026)",
+  "metaTitle": "Best Mini PCs for Office Work Under $300",
+  "metaDescription": "Six mini PCs for office work under $300, ranked by memory layout and ports, and by the warranty the cap forces you to trade for a bundle or a faster chip.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Three hundred dollars is where an office mini PC can finally be chosen on merit and not on what it lacks. Sixteen gigabytes of memory turns up, ports get itemised, and a second monitor stops being an adventure in adapters. Yet the cap still asks you to give something up, and what it asks for is cover: the machines that look best on a spec sheet are often the ones with the thinnest promise behind them.",
+    "That trade shapes the whole shortlist. A renewed business desktop offers six cores and a proper port panel, and it comes with a seller's terms. A new box offers a printed warranty and a newer wireless card, and it ships eight gigabytes with a slot to fill. A bundle with a monitor in the box saves a second purchase and puts the money in a screen. Each is a reasonable answer to a different office.",
+    "The base office guide in this range owns the argument about memory arrangement and ports, and this one owns the cost of the cap. We read each machine for how its memory is configured, what its ports are, how its wireless is built and what stands behind it, and we name the trade that each one makes. Gaming labels, AI claims and boost clocks stay out of a decision about spreadsheets."
+  ],
+  "expertTake": "Choose the cover first and the chip second. At this cap the difference between a machine that is warranted and one that is not matters more than the difference between two four-core chips. Then look for sixteen gigabytes or a free slot to reach it, count the display outputs against your screens, and check how the wireless is fitted. A bundle that includes a monitor is a real saving only if you need the monitor.",
+  "products": [
+    {
+      "asin": "B0GP6L9NFR",
+      "badge": "Best overall under the cap",
+      "name": "HP EliteDesk 800 G6 Mini i5-10500T, 16GB, 256GB SSD, USB-C 20Gbps, renewed",
+      "specs": [
+        "Core i5-10500T, 6C/12T, 3.8GHz",
+        "16GB DDR4, 256GB SSD",
+        "USB-C at 20Gbps, USB-A at 10Gbps",
+        "Windows 11 Pro, Wi-Fi, renewed"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed business micro desktop"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-10500T, 6 cores, 12 threads, 2.30GHz up to 3.80GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB SSD"
+        },
+        {
+          "label": "Ports",
+          "value": "Front USB-C at 20Gbps, two USB-A at 10Gbps, headset jack; rear DisplayPort and an external antenna connector"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Pro, clean install"
+        }
+      ],
+      "description": "Six cores with twelve threads, sixteen gigabytes and a port panel that includes a front USB-C at 20Gbps is the best office hardware under the cap, and HP's description itemises it plainly. The i5-10500T is a tenth-generation low-power part, and the 800 G6 is the newest business generation among the renewed machines here. Windows 11 Pro is installed clean, and a headset jack and two USB-A ports at 10Gbps sit on the front, where a desk actually uses them.\n\nWhat the cap takes is cover and some detail. The seller states no warranty term, no memory layout, no Ethernet speed and no second drive slot, and the 256GB SSD fills quickly under a mail cache. An external antenna connector suggests a proper wireless card fitted with an aerial. Against the Dell OptiPlex 7050 bundle below it has a much newer chip and no monitor.\n\nA new-box buyer who wants a printed warranty should look at the BOSGAME or GMKtec picks. Plan a dust clean and a repaste in the first year, since the fan is as old as the unit. For an admin or finance desk with heavy workbooks and a pair of monitors, I would choose it before anything else here, and the front USB-C is the quiet extra that people appreciate every day.",
+      "bestFor": "A heavy-spreadsheet or finance desk that wants six cores, 16GB and fast front-panel ports.",
+      "pros": [
+        "Six cores and twelve threads in a tenth-generation low-power chip",
+        "A front USB-C at 20Gbps and two USB-A at 10Gbps serve a busy desk",
+        "Sixteen gigabytes of DDR4 suits large workbooks and many tabs",
+        "Windows 11 Pro is installed clean, with no bloatware in the way"
+      ],
+      "cons": [
+        "No warranty term, Ethernet speed or memory layout is stated",
+        "A 256GB drive fills with mail caches and Windows updates",
+        "Renewed, so the fan and paste are aged and need a clean"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0GP6L9NFR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31aw0iY-cBL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DNT28BV1",
+      "badge": "Best new box for slots and cover",
+      "name": "BOSGAME E5 Plus Ryzen 5400U, 8GB, 256GB SATA, 2.5G dual LAN, two SODIMM slots",
+      "specs": [
+        "Ryzen 5400U, 4C/8T, 4.0GHz",
+        "8GB DDR4, two SODIMM slots to 64GB",
+        "256GB SATA plus a free M.2 NVMe slot",
+        "Dual 2.5G LAN, 1-year plus 3-year parts"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5400U, 4 cores, 8 threads, up to 4.0GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4, two SODIMM slots upgradable to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB SATA SSD plus an additional M.2 NVMe PCIe 3.0 slot"
+        },
+        {
+          "label": "Wired network",
+          "value": "Two 2.5 Gigabit Ethernet ports"
+        },
+        {
+          "label": "Wireless",
+          "value": "Dual-band Wi-Fi 5 and Bluetooth 5.0"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI 2.0, DisplayPort and USB-C with PD 3.0, triple 4K at 60Hz"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year on the entire device and 3-year support for key components"
+        },
+        {
+          "label": "Weight",
+          "value": "About 2 pounds"
+        }
+      ],
+      "description": "BOSGAME prints the three things an office buyer should want to see on a new box: two SODIMM slots up to 64GB, an extra NVMe slot and a split warranty of a year on the whole device with three years of support for key components. The Ryzen 5400U has four cores and eight threads at up to 4.0GHz, and the two 2.5 Gigabit Ethernet ports are described as such here, unlike the sibling model whose title and description disagree. Three 4K monitors run from HDMI 2.0, DisplayPort and USB-C with PD 3.0.\n\nThe cap shows in the starting configuration: 8GB of memory in one stick, a 256GB SATA drive and Wi-Fi 5. A matched second stick fixes the memory for the price of a module, and the NVMe slot gives a fast second drive somewhere to go. Compared with the HP EliteDesk 800 G6 it gives up cores for a printed warranty, and none of the renewed machine's front-panel USB speed.\n\nThe second Ethernet port is wasted on a plain desk, and nobody should pay for it unless the network uses it. For a small office that wants a new, covered, quiet machine with a clear upgrade path and a pair of monitors, this is the one I would choose, and the three-year component cover is the bit that lets me recommend it for years. A desk that wants a faster processor than four cores at 4.0GHz will find this the ceiling, and should step up to the renewed HP.",
+      "bestFor": "A small office desk that wants a new machine with printed slots, a free NVMe slot and a stated warranty.",
+      "pros": [
+        "Two SODIMM slots reach 64GB and an extra NVMe slot is stated",
+        "A year on the device plus three years on key components are printed",
+        "Two 2.5 Gigabit Ethernet ports give a fast wired link to a server",
+        "Triple 4K monitors run from HDMI, DisplayPort and USB-C with PD 3.0"
+      ],
+      "cons": [
+        "Eight gigabytes in a single stick is the weak point until upgraded",
+        "A 256GB SATA drive is slower than NVMe and fills up quickly",
+        "Wi-Fi 5 is the wireless limit on a machine at this price"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0DNT28BV1?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/4145pTVwVPL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GF61F12S",
+      "badge": "Best three-year cover with 16GB",
+      "name": "GMKtec G10 Ryzen 5 3500U, 16GB, 256GB, 2.5G LAN, 3-year warranty",
+      "specs": [
+        "Ryzen 5 3500U, 4C/8T, 3.7GHz",
+        "16GB single stick, to 64GB",
+        "256GB SSD, dual M.2 to 16TB",
+        "2.5G LAN, 3-year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3500U, 4 cores, 8 threads, up to 3.7GHz, Radeon Vega 8"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4, factory configuration one 16GB stick, expandable to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 SSD, dual SSD expansion to 16TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "2.5G wired LAN"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI 2.1, DisplayPort 1.4 and USB-C, triple 4K at 60Hz"
+        },
+        {
+          "label": "Ports",
+          "value": "Two USB 3.2, one USB 2.0, a USB-C with PD, DP, data, and audio"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years: 1 year replacement and 2 years parts"
+        }
+      ],
+      "description": "GMKtec states the factory memory as one 16GB stick, which is both a plain statement and a clear to-do: add a second stick and the machine runs dual channel and reaches 64GB. A 2.5G wired port, three 4K outputs through HDMI 2.1, DisplayPort 1.4 and USB-C, and a USB-C that carries power, display and data make it a tidy desk machine. The three-year warranty is the longest stated among the new picks here.\n\nWhat the cap costs is a modest chip and a small drive. The Ryzen 5 3500U is an older four-core part, and the 256GB SSD holds a mailbox and not much more, though two M.2 slots can reach 16TB. Wi-Fi 5 and Bluetooth 5.0 are the wireless, and only three USB ports are stated beside the USB-C. Beside the BOSGAME E5 Plus it has double the memory, a longer warranty and fewer USB ports.\n\nA desk that needs many peripherals should count its USB devices against three. The 65W USB-C power delivery means a power bank or a laptop charger can run it, a convenience when the desk moves. For an office that wants sixteen gigabytes, a long cover and a fast wired port with no fuss, it is a very balanced pick.",
+      "bestFor": "A fixed office desk that wants 16GB, a 2.5G port and a three-year warranty from a new machine.",
+      "pros": [
+        "A three-year warranty is the longest stated among the new machines",
+        "Sixteen gigabytes ships with a stated 64GB ceiling for later growth",
+        "A 2.5G wired port and three 4K outputs suit a modern desk",
+        "Two M.2 slots reach 16TB, which is far more than an office needs"
+      ],
+      "cons": [
+        "Ships as one 16GB stick, so dual channel needs a second module",
+        "Only three USB ports are stated beside the USB-C and audio",
+        "An older Zen+ chip has four cores and trails the renewed six-core"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0GF61F12S?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/419AqADp4-L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FD9Z48VL",
+      "badge": "Best complete desk with a monitor",
+      "name": "Dell OptiPlex 7050 Mini i5-6500, 16GB, 256GB, 24-inch FHD monitor, renewed",
+      "specs": [
+        "Core i5-6500, 4 cores, 3.6GHz",
+        "16GB RAM, 256GB SSD",
+        "24-inch Full HD monitor included",
+        "Keyboard, mouse, Wi-Fi, Windows 11 Pro"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed mini desktop"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-6500, 4 cores, up to 3.6GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB SSD"
+        },
+        {
+          "label": "Monitor",
+          "value": "24-inch Full HD (1920x1080) display included"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi and Bluetooth"
+        },
+        {
+          "label": "In the box",
+          "value": "Keyboard, mouse and Windows 11 Pro pre-installed"
+        }
+      ],
+      "description": "This is the only bundle here with a monitor in the box, a 24-inch Full HD screen, so the money goes into a complete desk and not just a chassis. The i5-6500 has four cores at up to 3.6GHz, and sixteen gigabytes and a 256GB SSD sit beside it. A keyboard and mouse are included, Windows 11 Pro is installed and Wi-Fi and Bluetooth are stated, so a new hire can sit down and work.\n\nThe cost is the processor generation and the cover. The processor generation, the sixth, is the oldest in the guide, and the renewed seller states no warranty, port list or memory layout. Beside the HP EliteDesk 800 G6 it has a far older chip, and it brings a monitor that the HP does not. Next to the BOSGAME E5 Plus it has double the memory, no stated cover and no stated upgrade slots.\n\nIf a desk already has a monitor, the bundle's main point is gone, and a person who needs two screens will still buy a second. For a new hire's first desk, a home office that needs everything or a classroom, it saves a shopping trip and a cable. A sixth-generation chip is fine for mail and documents and will show its age on heavy workbooks.",
+      "bestFor": "A first desk or classroom that needs a screen, a keyboard and a mouse as well as the computer.",
+      "pros": [
+        "A 24-inch Full HD monitor is in the box, so the desk is complete",
+        "A keyboard, mouse and Windows 11 Pro need nothing else on day one",
+        "Sixteen gigabytes and a 256GB SSD are a sound office baseline",
+        "Wi-Fi and Bluetooth are stated, so no dongle is mentioned"
+      ],
+      "cons": [
+        "A sixth-generation i5 is the oldest chip among the six picks",
+        "No warranty term, port list or memory layout is stated for the bundle",
+        "The monitor is a saving only if you need one, and is one screen"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0FD9Z48VL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51QC5ksyu8L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CTGXNW2Z",
+      "badge": "Best for a 2.5-inch bay and quiet fan",
+      "name": "Beelink Ryzen 5 3500U, 8GB, 256GB PCIe SSD, 2.5-inch bay, VESA, four USB 3.2",
+      "specs": [
+        "Ryzen 5 3500U, 4C/8T, 3.7GHz",
+        "8GB DDR4, upgradable to 32GB",
+        "256GB SSD, M.2 and 2.5-inch to 2TB",
+        "Dual HDMI 4K, four USB 3.2"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3500U, 4 cores, 8 threads, 2.1GHz to 3.7GHz, Radeon Vega 8"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4, upgraded up to 32GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB PCIe 3.0 x4 SSD, M.2 2280 and 2.5-inch HDD slots up to 2TB"
+        },
+        {
+          "label": "Displays",
+          "value": "Dual HDMI at 4K 60Hz"
+        },
+        {
+          "label": "Ports",
+          "value": "Four USB 3.2, audio jack and a gigabit Ethernet port"
+        },
+        {
+          "label": "Wireless",
+          "value": "Dual-band Wi-Fi 5 and Bluetooth 5.0"
+        },
+        {
+          "label": "Mounting",
+          "value": "VESA mount, 4.9 x 4.4 x 1.7 inches"
+        }
+      ],
+      "description": "Beelink pairs a Ryzen 5 3500U with 8GB of upgradeable DDR4, a 256GB PCIe drive and both an M.2 slot and a 2.5-inch bay, which is a flexible storage plan for a small desk. Four USB 3.2 ports, a gigabit Ethernet port, dual HDMI at 4K 60Hz and dual-band Wi-Fi 5 are itemised, and the 4.9 by 4.4 by 1.7 inch body hangs behind a monitor on the VESA mount. An intelligent fan keeps noise down under load.\n\nThe cap's price is cover and speed. Beelink states no warranty term in the description, the memory is 8GB with a printed ceiling of 32GB and the wired port is gigabit. Compared with the GMKtec G10 it has half the memory, a longer drive plan and no stated cover. Next to the BOSGAME E5 Plus it has fewer slots described and one fewer network port.\n\nFor an office that wants to hide the computer, keep the cables short and add a cheap bulk disk for archives, this layout is unusually tidy. A desk that needs three monitors will find only two outputs. I would fit a second memory stick on the first evening and treat the 2.5-inch bay as the place for a backup disk.",
+      "bestFor": "A tidy desk with the box behind the monitor, a bulk disk for archives and two screens.",
+      "pros": [
+        "An M.2 slot and a 2.5-inch bay both reach 2TB for a flexible plan",
+        "Four USB 3.2 ports are itemised for peripherals and drives",
+        "Dual HDMI at 4K 60Hz and a VESA mount make a clean two-screen desk",
+        "A 32GB memory ceiling is printed, so the upgrade path is clear"
+      ],
+      "cons": [
+        "No warranty term is stated in the description for this unit",
+        "Only two HDMI outputs, so a third monitor needs an adapter",
+        "Eight gigabytes ships as the starting amount, with a stick to add"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0CTGXNW2Z?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31OPCYO1jpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F9DX21HM",
+      "badge": "Best for returns and lifetime support",
+      "name": "wo-we P7 Ryzen 5 3501U, 8GB, 256GB NVMe, dual gigabit, VESA, triple display",
+      "specs": [
+        "Ryzen 5 3501U, 4C/8T, 3.7GHz",
+        "8GB, two slots to 32GB (16GB x 2)",
+        "256GB NVMe plus a second M.2 slot",
+        "Dual gigabit, 1-year warranty, 30-day returns"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3501U, 4 cores, 8 threads, up to 3.7GHz, 4MB cache"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR4, upgradeable up to 32GB (16GB x 2)"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 2280 NVMe PCIe SSD, a second M.2 slot supports up to 4TB each"
+        },
+        {
+          "label": "Displays",
+          "value": "HDMI 2.0 and a USB-C with DisplayPort, 4K at 60Hz each"
+        },
+        {
+          "label": "Wired network",
+          "value": "Dual gigabit Ethernet, up to 125MB/s"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 5 and Bluetooth 5.0"
+        },
+        {
+          "label": "Mounting",
+          "value": "VESA mount compatibility"
+        },
+        {
+          "label": "Support",
+          "value": "1-year warranty, 30-day return policy and lifetime 24/7 technical support"
+        }
+      ],
+      "description": "A one-year warranty, a 30-day return window and lifetime round-the-clock technical support are stated for this machine, and the combination is the most reassuring package of the new boxes with a bargain price. The Ryzen 5 3501U has four cores and eight threads, and two SODIMM slots reach 32GB as two 16GB sticks. A second M.2 slot supports drives up to 4TB each, and a VESA mount lets the box vanish behind a monitor.\n\nDual gigabit Ethernet is stated at up to 125MB/s, which is the honest figure for a gigabit link, and an office with a single cable has no use for the second port. Display outputs are one HDMI 2.0 and one USB-C with DisplayPort, so two monitors, not three. Next to the BOSGAME E5 Plus it has a shorter component cover, a longer return window and gigabit ports instead of 2.5G.\n\nLifetime support gives you advice on call, and the one-year warranty is the real cover. For a desk where a returns window matters, a first-time upgrader will find a gentle, well-documented box. Anyone who plans to run a large workbook all day should fit the second memory stick on arrival.",
+      "bestFor": "A first mini PC for an office or home desk where a long return window and lifetime support reassure.",
+      "pros": [
+        "A one-year warranty and a 30-day return policy are both stated",
+        "Two SODIMM slots reach 32GB and a second M.2 slot reaches 4TB",
+        "A VESA mount and a small body let the box hide behind a monitor",
+        "Dual gigabit ports are rated at a realistic 125MB/s each"
+      ],
+      "cons": [
+        "Only two display outputs, so a third screen needs an adapter",
+        "Eight gigabytes ships as the starting amount, with a stick to add",
+        "Lifetime support is a help line and not a replacement unit"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0F9DX21HM?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41xnasSs0WL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Memory as shipped and as upgradable",
+      "explanation": "Sixteen gigabytes ships on three of these six: the HP EliteDesk 800 G6, the Dell OptiPlex 7050 bundle and the GMKtec G10, whose factory kit is a single 16GB stick. The BOSGAME E5 Plus, Beelink and wo-we P7 ship 8GB with printed ceilings of 64GB, 32GB and 32GB. A printed pair of slots is a better office purchase than a larger unstated kit. Check the stick count on arrival, since a pair of matched sticks runs at twice the width. A second stick also protects against the odd program that wants more than one stick's worth of headroom."
+    },
+    {
+      "criterion": "Ports on the front of the box",
+      "explanation": "A desk uses its front ports daily, so see what faces you. The HP EliteDesk 800 G6 itemises a front USB-C at 20Gbps, two USB-A at 10Gbps and a headset jack, which is the best front panel in the guide. The Beelink lists four USB 3.2 ports without placement, and the GMKtec G10 three USB ports beside a USB-C. A box behind a monitor loses its front panel, so extension leads matter. Ask the seller of either renewed machine what sits on the back, since a hidden box needs its connectors reachable."
+    },
+    {
+      "criterion": "The cover the cap lets you keep",
+      "explanation": "Cover is what the cap forces you to trade. The GMKtec G10 states three years, the BOSGAME E5 Plus a year on the device and three years on key components, and the wo-we P7 a year with a 30-day return window. The HP, the Dell bundle and the Beelink state none. A renewed machine saves memory and cores at the expense of cover, so decide which one an office can live without. A return window is part of cover too, which is the wo-we P7's quiet advantage over a longer but narrower warranty."
+    },
+    {
+      "criterion": "Display outputs and the bundle",
+      "explanation": "The BOSGAME E5 Plus and GMKtec G10 drive three 4K screens, the Beelink and wo-we P7 two, and the HP EliteDesk 800 G6 states a DisplayPort and no count. The Dell OptiPlex 7050 includes a 24-inch Full HD monitor, which is a saving only if you need one screen. A second monitor is the most useful upgrade a desk can get, so check the connector types you own. A laptop on a docking station adds outputs, so a two-output box can still serve three screens."
+    },
+    {
+      "criterion": "Wired network speed",
+      "explanation": "An office rarely saturates a gigabit link, and a 2.5G port matters when a file server or a fast switch is in the building. The BOSGAME E5 Plus has two 2.5 Gigabit ports and the GMKtec G10 one, while the wo-we P7 has two gigabit ports and the Beelink one. The HP and Dell state no speed. Pay for 2.5G only if the rest of the network can use it. A 2.5G port also futureproofs a desk against a later switch upgrade, which costs the buyer nothing today."
+    },
+    {
+      "criterion": "Chip generation and cores",
+      "explanation": "The HP EliteDesk 800 G6's tenth-generation i5-10500T has six cores and twelve threads, the Ryzen 3500U and 3501U boxes four cores and eight threads, and the Dell OptiPlex 7050's sixth-generation i5-6500 four cores and four threads. Office work does not need many cores, but a heavy workbook with a call open does. The newest generation ages the most gracefully. The Ryzen 3500U boxes share the same chip, so the choice between them is about slots and cover, not speed."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Memory layout and slots",
+      "description": "The first read was how each machine's memory is configured and whether it can grow. The GMKtec G10 stated a single 16GB stick and a 64GB ceiling, the BOSGAME E5 Plus two slots to 64GB, and the HP and Dell units a bare capacity. A printed slot count counted for more than an unstated larger kit. An unstated layout counted as unknown, never as a matched pair."
+    },
+    {
+      "title": "Cover as the thing the cap trades",
+      "description": "At this price the cover varies more than the chip, so we read it carefully and named it per pick. Three years on the GMKtec G10, one plus three on the BOSGAME E5 Plus and one plus a return window on the wo-we P7 ranked above the renewed units that state nothing."
+    },
+    {
+      "title": "Ports against a working desk",
+      "description": "We compared display outputs and front-panel ports with a typical two-monitor desk. The HP EliteDesk 800 G6's front USB-C at 20Gbps stood out, and the Beelink's four USB 3.2 ports and the GMKtec G10's triple outputs followed. Counts that were not printed were marked as unknown. Where no port list was printed we did not infer one."
+    },
+    {
+      "title": "Renewed against new, kept apart",
+      "description": "The HP EliteDesk 800 G6 and Dell OptiPlex 7050 bundle were judged as renewed products with seller terms, credited for cores, memory and in the Dell's case a monitor. The four new machines were judged on their printed warranties and slots."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "Each score under this cap argues about an office desk: memory arrangement, ports, cover and the bundle carry the weight, with the team's impressions and each brand's printed claims set beside them, and nothing came from a bench. A covered four-core machine can outrank a faster renewed one if your office values the promise."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what you can live without",
+      "intro": "The cap forces a trade, so decide whether cover, cores or a bundled monitor matters least to you.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Heavy workbooks and many tabs",
+            "Six cores and 16GB",
+            "HP EliteDesk 800 G6"
+          ],
+          [
+            "A new machine with a long cover",
+            "A printed three-year warranty",
+            "GMKtec G10"
+          ],
+          [
+            "A new machine with upgrade slots",
+            "Two SODIMM slots and a free NVMe slot",
+            "BOSGAME E5 Plus"
+          ],
+          [
+            "A first desk with a screen",
+            "A bundled monitor, keyboard and mouse",
+            "Dell OptiPlex 7050"
+          ]
+        ]
+      },
+      "note": "The wo-we P7 is the pick when a long return window matters more than a long warranty. The Beelink is the choice when the box must vanish behind a screen."
+    },
+    {
+      "subheading": "Match the annoyance to its cause",
+      "intro": "Office complaints at this cap trace to specific gaps, each of which can be checked before you buy.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Tabs reload when you switch",
+            "Eight gigabytes in one stick",
+            "GMKtec G10"
+          ],
+          [
+            "A failed unit means a new purchase",
+            "No stated cover",
+            "GMKtec G10"
+          ],
+          [
+            "A second monitor needs an adapter",
+            "Only two display outputs",
+            "BOSGAME E5 Plus"
+          ],
+          [
+            "The headset jack is out of reach",
+            "Ports on the back of a hidden box",
+            "HP EliteDesk 800 G6"
+          ]
+        ]
+      },
+      "note": "The Beelink answers none of these on its own, though its bay layout is the tidiest of the six."
+    },
+    {
+      "subheading": "Renewed six-core against new four-core",
+      "intro": "The cap sets a renewed business machine beside new boxes, and the choice depends on what an office values. The right side depends on how much an office values a promise.",
+      "cards": [
+        {
+          "label": "Renewed, newest",
+          "text": "The HP EliteDesk 800 G6 has six cores, 16GB and a 20Gbps front USB-C, with no stated cover."
+        },
+        {
+          "label": "Renewed bundle",
+          "text": "The Dell OptiPlex 7050 adds a 24-inch monitor to a sixth-generation chip and no stated cover."
+        },
+        {
+          "label": "New with cover",
+          "text": "The GMKtec G10 and BOSGAME E5 Plus state three-year cover on whole units or key parts."
+        },
+        {
+          "label": "New and simple",
+          "text": "The Beelink and wo-we P7 offer a tidy layout and a return window, and a short cover."
+        }
+      ]
+    },
+    {
+      "subheading": "Slots and drives for a long life",
+      "intro": "A desk that must last years should be chosen for what can be added, not for what ships.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A second memory stick soon",
+            "A printed second slot",
+            "BOSGAME E5 Plus"
+          ],
+          [
+            "A bulk disk for archives",
+            "A 2.5-inch bay",
+            "Beelink Ryzen 5 3500U"
+          ],
+          [
+            "A second fast drive",
+            "A free M.2 slot",
+            "wo-we P7"
+          ],
+          [
+            "A huge future library",
+            "Dual M.2 slots to 16TB",
+            "GMKtec G10"
+          ]
+        ]
+      },
+      "note": "The two renewed units state no slot count, so ask the seller before you plan an upgrade. The Beelink and the wo-we P7 each print a 32GB ceiling."
+    },
+    {
+      "subheading": "What you give up under $300",
+      "intro": "Every pick leaves something out at this cap, and an office should know what before it buys.",
+      "cards": [
+        {
+          "label": "Cover",
+          "text": "The HP EliteDesk 800 G6, Dell OptiPlex 7050 and Beelink state no warranty, which is the principal price of their value."
+        },
+        {
+          "label": "Chip generation",
+          "text": "The Dell OptiPlex 7050 and the two Ryzen boxes use older chips than the HP EliteDesk 800 G6."
+        },
+        {
+          "label": "Memory as shipped",
+          "text": "The BOSGAME E5 Plus, Beelink and wo-we P7 ship 8GB where the HP, Dell and GMKtec G10 ship 16GB."
+        },
+        {
+          "label": "Network",
+          "text": "The wo-we P7 and Beelink stop at gigabit where the BOSGAME E5 Plus and G10 offer 2.5G."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "1 x 16GB factory stick",
+      "meaning": "The GMKtec G10's stated memory layout, a single stick. A second stick turns on dual channel and reaches a stated 64GB.",
+      "watchFor": "A dual-channel promise sitting beside a one-stick factory kit. A single stick is the cheaper arrangement."
+    },
+    {
+      "spec": "USB-C at 20Gbps",
+      "meaning": "The HP EliteDesk 800 G6's front USB-C speed, twice a 10Gbps port. It suits a fast external drive or a dock.",
+      "watchFor": "A USB-C port with no speed or display role named."
+    },
+    {
+      "spec": "1 year plus 3-year component support",
+      "meaning": "The BOSGAME E5 Plus's split: a year on the whole device and three years of support for key parts. It is not a three-year replacement promise.",
+      "watchFor": "A term in years with no word on what the later years pay for. Ask for the cover in writing."
+    },
+    {
+      "spec": "2.5 Gigabit Ethernet",
+      "meaning": "A 2.5 gigabit port, stated twice on the BOSGAME E5 Plus and once on the GMKtec G10. It needs a matching switch to matter.",
+      "watchFor": "A dual LAN claim with no port speed."
+    },
+    {
+      "spec": "30-day return policy",
+      "meaning": "The wo-we P7's stated window, separate from its one-year warranty. It lets you try the machine and send it back.",
+      "watchFor": "A warranty promise with no return window beside it."
+    },
+    {
+      "spec": "24-inch FHD monitor included",
+      "meaning": "The Dell OptiPlex 7050 bundle's screen at 1920x1080. It is a saving for a new desk and a duplicate for one that has a monitor.",
+      "watchFor": "A bundle that does not name the monitor's size or resolution."
+    },
+    {
+      "spec": "Renewed, clean install",
+      "meaning": "How the HP EliteDesk 800 G6 is sold: a refurbished unit with Windows 11 Pro installed without bloatware.",
+      "watchFor": "A renewed listing that names no return window."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Fit a matched second memory stick",
+      "interval": "In the first week",
+      "why": "The GMKtec G10 ships as a single 16GB stick and the BOSGAME E5 Plus as a single 8GB one, and a matched second module turns on dual channel. A mismatched second stick can slow both, so buy one that matches the first."
+    },
+    {
+      "task": "Clean the fan and heat sink",
+      "interval": "Every six months",
+      "why": "The renewed HP EliteDesk 800 G6 has years of dust behind its fan, and a clogged heat sink makes a quiet desk audible during a long call. Compressed air in short bursts clears most of it."
+    },
+    {
+      "task": "Seat the monitor cable",
+      "interval": "After any desk move",
+      "why": "A DisplayPort lead on the Dell OptiPlex 7050 bundle loosens when the monitor is tilted, and the usual symptom is a screen that drops out."
+    },
+    {
+      "task": "Check free drive space",
+      "interval": "Every quarter",
+      "why": "A 256GB drive on the BOSGAME E5 Plus, Beelink or wo-we P7 fills with mail caches and updates, and a nearly full drive slows the whole desk."
+    },
+    {
+      "task": "Back up local files",
+      "interval": "Weekly",
+      "why": "A renewed SSD in a Dell OptiPlex 7050 has an unknown history, and a weekly copy to a cloud or an external disk is the plain protection."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does cover matter more than the chip under $300?",
+      "a": "Because the chips are close and the cover varies widely. The GMKtec G10 states three years and the BOSGAME E5 Plus a year plus three years on key components, while the renewed HP and Dell units state nothing. For an office, a dead desk costs more than a few percent of speed. The cap rewards the buyer who reads the cover before the clock speed."
+    },
+    {
+      "q": "Is the Dell OptiPlex 7050 bundle a good deal?",
+      "a": "If you need a monitor, yes. A 24-inch Full HD screen, a keyboard, a mouse and Windows 11 Pro come with a renewed i5-6500 and 16GB. If you already own a monitor, you are paying for a duplicate, and its sixth-generation i5 is the oldest chip in the guide."
+    },
+    {
+      "q": "How much memory should an office desk have?",
+      "a": "Sixteen gigabytes is the comfortable level for a browser-heavy desk. The HP EliteDesk 800 G6, Dell OptiPlex 7050 and GMKtec G10 ship with it. The BOSGAME E5 Plus, Beelink and wo-we P7 ship 8GB with printed slots, which is a better buy if you add a second stick. Check the stick count when the box arrives, since an unstated layout is the usual surprise."
+    },
+    {
+      "q": "Do I need a 2.5G port for an office?",
+      "a": "Rarely. A gigabit link carries mail, web apps and shared documents easily. The BOSGAME E5 Plus has two 2.5 Gigabit ports and the GMKtec G10 one, which matters if the office has a fast file server. Without one, the gigabit ports on the wo-we P7 and Beelink are fine."
+    },
+    {
+      "q": "Which of these is the best for a laptop dock setup?",
+      "a": "The GMKtec G10, with a USB-C that carries power, display and data and a 2.5G port. The HP EliteDesk 800 G6's 20Gbps front USB-C also suits a dock. A docking station adds ports to either, and our dock guides cover the choice. A dock also gives the laptop an Ethernet port, which the mini PC does not need."
+    },
+    {
+      "q": "Will these run quietly on a desk?",
+      "a": "Mostly. The Beelink describes an intelligent fan, the wo-we P7 a small body, and the renewed HP is built for offices. No seller prints a measured noise figure for these, so dust and workload decide what you hear. A clean twice a year keeps a calm machine calm."
+    },
+    {
+      "q": "How long will an office mini PC last?",
+      "a": "Several years, if the fan stays clean and the drive stays under about ninety percent full. The cover is the shorter horizon, from the three years on the GMKtec G10 down to nothing stated on the renewed units. The tenth-generation chip in the HP EliteDesk 800 G6 will keep pace with office software longest. A fan clean in year two is part of the ownership cost."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Docking Station Under 150",
+      "href": "/guide/best-docking-station-under-150"
+    },
+    {
+      "title": "Best KVM Switch for Dual Monitors",
+      "href": "/guide/best-kvm-switch-for-dual-monitors"
+    },
+    {
+      "title": "Best NVMe SSD Under 75",
+      "href": "/guide/best-nvme-ssd-under-75"
+    },
+    {
+      "title": "Best UPS Battery Backup for Home Office",
+      "href": "/guide/best-ups-battery-backup-for-home-office"
+    },
+    {
+      "title": "Best Docking Station for Dual 4K Monitors Under 100",
+      "href": "/guide/best-docking-station-for-dual-4k-monitors-under-100"
+    },
+    {
+      "title": "Best KVM Switch Under 100",
+      "href": "/guide/best-kvm-switch-under-100"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31aw0iY-cBL._SL500_.jpg"
+}

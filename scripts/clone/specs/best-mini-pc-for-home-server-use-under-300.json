@@ -1,0 +1,703 @@
+{
+  "guideSlug": "best-mini-pc-for-home-server-use-under-300",
+  "categorySlug": "computers-laptops",
+  "mainKeyword": "mini pc for home server use under 300",
+  "guideTitle": "Best Mini PCs for Home Server Use Under $300 (2026)",
+  "metaTitle": "Best Mini PCs for Home Server Use Under $300",
+  "metaDescription": "Six mini PCs for a home server under $300, judged on the drive paths and memory ceilings the cap leaves you, and which can hold a mirrored pair of disks.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Three hundred dollars is the first budget where a home server stops being a single drive and a hope. The extra money buys sixteen gigabytes of memory, a faster chip and, if you choose well, a second place to put a disk. That second place matters more than any benchmark, because a server that holds one copy of your files is a server that will eventually lose them.",
+    "The cap also makes you give something up, and what you give up is mostly storage layout and memory headroom. Some machines at this price carry a second slot and a spinning-drive bay, and some carry a single boot drive and a long list of display ports that a headless server will never use. The headlines look similar. The inside does not.",
+    "The base home server guide argues the uptime case, and this guide argues the cost of it at this cap. We read each machine for how many drives it can hold, whether the memory can grow past what ships, and what is stated about restarts and cover, and we name the thing each one leaves out. Triple-monitor claims and gaming labels have been ignored throughout."
+  ],
+  "expertTake": "Count drive paths before you count cores. A server that can hold two disks can mirror them, and a mirror is the cheapest insurance in computing. After that, check the memory ceiling, then the wired port, then the restart features and the warranty. Reject any pick that cannot hold a second drive unless you plan to back up to a separate box. Ignore everything about displays and gaming.",
+  "products": [
+    {
+      "asin": "B099KSJN8P",
+      "badge": "Best for two drives and a mirror",
+      "name": "KAMRUI AK1PLUS Celeron N5095, 16GB, 256GB M.2, 2.5-inch bay, gigabit",
+      "specs": [
+        "Celeron N5095, 4C/4T, 2.9GHz",
+        "16GB LPDDR4X, 256GB M.2",
+        "M.2 to 2TB plus 2.5-inch to 2TB",
+        "Gigabit, four USB 3.2, dual HDMI"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Celeron N5095, 4 cores, 4 threads, up to 2.9GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB LPDDR4X"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 2280 SSD, M.2 expansion to 2TB, plus a 2.5-inch SATA SSD or HDD to 2TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "Gigabit Ethernet"
+        },
+        {
+          "label": "Ports",
+          "value": "Four USB 3.2, two HDMI 2.0 and a 3.5mm audio jack"
+        },
+        {
+          "label": "Displays",
+          "value": "Dual 4K 60Hz via HDMI 2.0"
+        },
+        {
+          "label": "Size and weight",
+          "value": "5.04 x 5.04 x 2.05 inches, 1.1 pounds"
+        }
+      ],
+      "description": "A boot drive in the M.2 slot and a data drive in a 2.5-inch bay is the layout that makes this the only pick here that suits a mirrored volume or a drive plus a cheap spinning backup. KAMRUI states M.2 expansion to 2TB and a 2.5-inch SATA SSD or HDD to 2TB, which is 4TB across two paths. The N5095 has four cores and four threads at up to 2.9GHz and draws very little for a box left on all year.\n\nWhat the cap takes is memory growth and network speed. Sixteen gigabytes of LPDDR4X is built onto the board and no slot is described, so the 16GB is final, and the single gigabit port is the only wired link. Against the GMKtec G10 below, it trades the 2.5G port and the memory slots for a second drive bay and a simpler chip. KAMRUI states no warranty term.\n\nIt is not a router and it is not a virtual machine host, and a user who plans either should look at the G10. As a quiet file store with a mirrored pair of disks and a Home Assistant box on the side, it is the most sensible layout I could find at the price. Put the cheap disk in the bay and keep the SSD for the system.",
+      "bestFor": "A file server or backup target that needs two drives, one fast and one bulk.",
+      "pros": [
+        "An M.2 slot plus a 2.5-inch bay give two drive paths for a mirror",
+        "Sixteen gigabytes of memory suits a file server with a few containers",
+        "A low-power N5095 keeps an always-on box cheap to leave running",
+        "Four USB 3.2 ports add external drives without needing a hub"
+      ],
+      "cons": [
+        "Memory is soldered LPDDR4X with no slot described, so it cannot grow",
+        "A single gigabit port is the whole of the wired network",
+        "No warranty term is stated, though the box is meant to run all year"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B099KSJN8P?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GF61F12S",
+      "badge": "Best 2.5G port and memory slots",
+      "name": "GMKtec G10 Ryzen 5 3500U, 16GB, 256GB, 2.5G LAN, dual M.2 to 16TB",
+      "specs": [
+        "Ryzen 5 3500U, 4C/8T, 3.7GHz",
+        "16GB, to 64GB, 1 x 16GB stick",
+        "256GB SSD, dual M.2 to 16TB",
+        "2.5G LAN, 3-year cover"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "AMD Ryzen 5 3500U, 4 cores, 8 threads, up to 3.7GHz, Radeon Vega 8"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4, factory configuration one 16GB stick, expandable to 64GB"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 SSD, dual SSD storage expansion to 16TB"
+        },
+        {
+          "label": "Wired network",
+          "value": "2.5G wired LAN"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 5 and Bluetooth 5.0"
+        },
+        {
+          "label": "Power",
+          "value": "USB-C Power Delivery, 65W charger or power bank"
+        },
+        {
+          "label": "Warranty",
+          "value": "3 years: 1 year replacement and 2 years parts"
+        }
+      ],
+      "description": "The G10 is the one machine here that prints the factory memory layout, and what it prints is a single 16GB stick, which is an honest and slightly awkward fact for a page that also says dual channel. Add a second stick and the machine can run dual channel and reach 64GB, and the 2.5G wired port means a NAS link is not stuck at a gigabit. Two M.2 slots reach 16TB, so a mirrored pair of NVMe drives is possible.\n\nThe cap shows in the starting drive, a 256GB SSD, and in the older Zen+ chip with four cores. USB-C Power Delivery lets it run from a 65W charger or a power bank, which is a quirky bonus for a machine that may sit near a battery backup. GMKtec's three-year warranty gives a replacement year and two parts years, the longest cover among the new picks. Beside the KAMRUI it adds a faster port and growth, and gives up the 2.5-inch bay.\n\nA server that needs SATA bulk storage will find no bay here, only M.2 slots, and NVMe capacity at 4TB and above costs more than a spinning disk. Anyone who plans to run many virtual machines should look at the base home server guide's larger machines. As a quiet, expandable and well-covered mid-size server for the money, I would buy it first.",
+      "bestFor": "A mid-size file and media server on a 2.5GbE network with room to add memory and a second SSD.",
+      "pros": [
+        "A 2.5G wired port keeps a NAS link from stopping at a gigabit",
+        "Two M.2 slots reach 16TB and allow a mirrored pair of NVMe drives",
+        "A 64GB memory ceiling is stated, with a single 16GB stick installed",
+        "A three-year warranty is spelled out for the whole machine"
+      ],
+      "cons": [
+        "Ships with a single 16GB stick, so dual channel needs a second one",
+        "No 2.5-inch bay, so bulk spinning disks need an external enclosure",
+        "Four older Zen+ cores run short for many virtual machines"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0GF61F12S?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/419AqADp4-L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C5G26QYG",
+      "badge": "Best memory and cores, renewed",
+      "name": "HP EliteDesk 800 G4 Mini i5-8500T, 32GB, 256GB NVMe, renewed",
+      "specs": [
+        "Core i5-8500T, 6C/6T, 2.1GHz",
+        "32GB RAM installed",
+        "256GB NVMe PCIe SSD",
+        "Windows 11 Pro, Wi-Fi, USB-C"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed business micro desktop, fresh Windows 11 install"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-8500T, 2.1GHz, 6 cores, 6 threads"
+        },
+        {
+          "label": "Memory",
+          "value": "32GB installed"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB NVMe PCIe SSD"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Pro, activated with a digital licence"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi included"
+        },
+        {
+          "label": "Ports",
+          "value": "USB Type-C, plus others not itemised"
+        },
+        {
+          "label": "In the box",
+          "value": "Keyboard, mouse and monitor not included"
+        }
+      ],
+      "description": "Thirty-two gigabytes and six cores is the most server hardware per dollar at this cap, and the price is that it is a renewed unit with an aged fan. The i5-8500T is a low-power six-core part, and the seller installs Windows 11 fresh with a digital licence and no bloatware. For a server that runs a handful of virtual machines or a Plex database and a file share, 32GB is the figure that matters.\n\nThe things it does not say are the things a server buyer needs: no wired network speed, no second drive bay, no warranty term and no stick layout. A single 256GB NVMe drive is the storage, so a data volume means an external enclosure or a swapped drive. Next to the GMKtec G10 it has twice the memory and half again the cores, and none of the stated slots or the stated cover.\n\nPlan the first week around it: a dust clean, a fresh look at the paste and a data drive on USB. It is not for anyone who needs a documented warranty, and the missing keyboard, mouse and monitor are a small tax on a first setup. For a person who wants to run several guests on a small, proven chassis, it is the strongest pick on raw capacity.",
+      "bestFor": "A virtual machine or media database host where 32GB and six cores matter more than cover.",
+      "pros": [
+        "Thirty-two gigabytes is double the memory of any other pick here",
+        "Six cores in a low-power i5-8500T suit several guests at once",
+        "A fresh Windows 11 Pro install is activated with a digital licence",
+        "A business micro chassis is built for years of continuous running"
+      ],
+      "cons": [
+        "No wired network speed, drive bay count or warranty term is stated",
+        "A single 256GB NVMe drive leaves no stated place for a data disk",
+        "Renewed, so the fan and paste are old and a clean is part of the price"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0C5G26QYG?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31A2w0FVXyL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HMW2NTX3",
+      "badge": "Best for restart control and link aggregation",
+      "name": "DreamQuest N95 8GB DDR5, 256GB, dual gigabit, 2.5-inch SSD expansion",
+      "specs": [
+        "Intel N95, 15W, 3.4GHz",
+        "8GB DDR5, 256GB to 2TB",
+        "Dual gigabit, link aggregation",
+        "WoL, RTC Wake, Auto Power On"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel Alder Lake N95, 15W, up to 3.4GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "8GB DDR5"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 SSD upgradeable to 2TB, 2.5-inch SSD expansion"
+        },
+        {
+          "label": "Wired network",
+          "value": "Dual gigabit Ethernet with link aggregation and failover"
+        },
+        {
+          "label": "Restart features",
+          "value": "Wake on LAN, RTC Wake and Auto Power On"
+        },
+        {
+          "label": "Cooling",
+          "value": "Fan starts when the CPU reaches 55 degrees C"
+        },
+        {
+          "label": "Size and weight",
+          "value": "5.45 x 5.45 x 1.45 inches, 500g, VESA mount"
+        }
+      ],
+      "description": "Three restart features and two network ports are the whole argument for this machine. DreamQuest states Wake on LAN, RTC Wake and Auto Power On, and dual gigabit Ethernet with link aggregation and failover, which makes it the only pick here designed to ride out a bad day. The fan waits until the CPU hits 55 degrees Celsius, so a light server idles silent, and the N95 is a 15W part.\n\nThe cap's cost is memory: 8GB of DDR5 with no slot described, so there is no path to more. The title mentions 2.5-inch SSD expansion, so a second drive appears to have a home, though the bay is not itemised. The warranty is one year, claimed through the seller's order page. Compared with the KAMRUI it has the restart features and the second Ethernet port, and half the memory.\n\nFour cores and four threads mean it will not serve many users at once. A household with a router role and a modest file store gets the best out of it, and a person who will add containers should look at the G10. The honest line on the 2.5-inch bay is to confirm it before you count on it.",
+      "bestFor": "An unattended gateway or backup box that must restart itself and has two network links.",
+      "pros": [
+        "Wake on LAN, RTC Wake and Auto Power On are all stated for restarts",
+        "Dual gigabit with link aggregation and failover suits a small firewall",
+        "The fan waits until the CPU reaches 55 degrees, so idle is silent",
+        "A VESA mount and a 500g body let it hide behind a screen"
+      ],
+      "cons": [
+        "Eight gigabytes of DDR5 has no described slot, so memory is final",
+        "The 2.5-inch bay is mentioned in the title but not itemised",
+        "A one-year warranty is claimed through the seller's page only"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0HMW2NTX3?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31unHXjOI-L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F74NFKG4",
+      "badge": "Best renewed with a large drive",
+      "name": "Dell OptiPlex 3070 Micro i5-9500, 16GB, 500GB SSD, renewed",
+      "specs": [
+        "Core i5-9500, 6 cores, 9th gen",
+        "16GB DDR4, 500GB SSD",
+        "Windows 11 Pro, 5G Wi-Fi",
+        "Renewed micro desktop"
+      ],
+      "specList": [
+        {
+          "label": "Condition",
+          "value": "Renewed micro desktop"
+        },
+        {
+          "label": "Processor",
+          "value": "Intel Core i5-9500, 9th generation, 6 cores"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB DDR4"
+        },
+        {
+          "label": "Storage",
+          "value": "500GB SSD"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Pro"
+        },
+        {
+          "label": "Wireless",
+          "value": "5G Wi-Fi and Bluetooth adapter included"
+        },
+        {
+          "label": "Mounting",
+          "value": "Supports a variety of mounting and placement options"
+        }
+      ],
+      "description": "A 500GB SSD and 16GB of memory on a six-core ninth-generation chip makes this the roomiest first drive among the renewed picks, and the business chassis is built to sit on a shelf for years. Dell's description credits low power usage and quiet operation without a wattage or a decibel figure. A wireless adapter is included, though a server should live on a cable.\n\nThe omissions are the ones to expect from a renewed unit. No wired port speed is printed, no memory slot count, no second drive bay and no warranty term, so a data disk means a USB enclosure. Beside the HP EliteDesk 800 G4 it has an older chip, less than half the memory and a drive twice the size, which is a different kind of value. The mounting note suggests a bracket, with none stated in the box.\n\nBuy it for a straightforward file share and a backup target where 500GB is the starting library. It is not the pick for anyone who needs virtual machines or a documented restart feature. Clean the dust and check the thermal paste before you leave it alone for a year.",
+      "bestFor": "A simple file share or backup target where a 500GB first drive and a business chassis are enough.",
+      "pros": [
+        "A 500GB SSD is the largest first drive among the renewed picks",
+        "Six cores and 16GB handle a file share and a few containers",
+        "Windows 11 Pro is installed, with a wireless adapter included",
+        "A micro chassis with mounting options fits a shelf or a wall"
+      ],
+      "cons": [
+        "No wired speed, slot count, bay count or warranty term is stated",
+        "An older ninth-generation chip trails the other picks on efficiency",
+        "Wireless comes from an add-on adapter and not a board-level card"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0F74NFKG4?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/414drMm+jcL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HD72CCQ8",
+      "badge": "Best simple wired box with 16GB",
+      "name": "AeXdream mini desktop i7, 16GB, 256GB M.2, gigabit, seven USB ports",
+      "specs": [
+        "i7 CPU up to 3.4GHz",
+        "16GB RAM, 256GB M.2 SSD",
+        "Gigabit Ethernet, wired only",
+        "Seven USB ports, 1-year warranty"
+      ],
+      "specList": [
+        {
+          "label": "Processor",
+          "value": "Intel i7, up to 3.4GHz"
+        },
+        {
+          "label": "Memory",
+          "value": "16GB RAM"
+        },
+        {
+          "label": "Storage",
+          "value": "256GB M.2 SSD"
+        },
+        {
+          "label": "Wired network",
+          "value": "Gigabit Ethernet, wired connection required"
+        },
+        {
+          "label": "Ports",
+          "value": "Five USB 2.0, two USB 3.0, HDMI, VGA and audio in and out"
+        },
+        {
+          "label": "Operating system",
+          "value": "Windows 11 Home"
+        },
+        {
+          "label": "Warranty",
+          "value": "1-year manufacturer warranty"
+        },
+        {
+          "label": "Size",
+          "value": "7.87 x 7.87 x 1.18 inches"
+        }
+      ],
+      "description": "Sixteen gigabytes, an i7 and seven USB ports on a wired-only box is the least complicated machine in the guide, and it is last because it is the least documented. The description says wired connection required, a one-year manufacturer warranty and a footprint of 7.87 inches square. Nothing is stated about memory slots, a second drive or the core count.\n\nFive of the seven USB ports are USB 2.0, which means an external data drive runs slowly through most of them, and only two ports run at USB 3.0 speed. Windows 11 Home has no remote desktop host, so a headless server needs a third-party tool. Against the KAMRUI it has the faster chip class and no drive bay, and against the Dell OptiPlex it has a stated warranty.\n\nThe ordinary uses suit it: a print server, a small file share on one cable, a place to plug ageing USB gear. Anyone planning a mirrored volume or a container stack should pick one of the machines above. I would use it only where its limits cannot hurt, and I would not rely on it for the only copy of anything.",
+      "bestFor": "A single-cable print or file server for ageing USB equipment, with no growth plans.",
+      "pros": [
+        "Sixteen gigabytes and an i7 are a generous base for a wired box",
+        "Seven USB ports suit a crowd of printers, scanners and old drives",
+        "A stated one-year manufacturer warranty comes with the machine",
+        "A wired-only design avoids any wireless radio and its interference"
+      ],
+      "cons": [
+        "Five of the seven USB ports are USB 2.0, which is slow for drives",
+        "No memory slot, drive bay or core count is stated anywhere",
+        "Windows 11 Home has no built-in remote desktop host for headless use"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0HD72CCQ8?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31SGpUIpVoL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "How many drives it can hold",
+      "explanation": "A mirror needs two disks, and a server with one drive is a server with one copy. The KAMRUI AK1PLUS states an M.2 slot and a 2.5-inch bay, the GMKtec G10 two M.2 slots reaching 16TB, and the DreamQuest N95 mentions 2.5-inch SSD expansion. The HP EliteDesk 800 G4, the Dell OptiPlex 3070 and the AeXdream state one drive and no second path. Count drive paths before you count cores. A spinning disk in a 2.5-inch bay is the cheapest way to keep a second copy, and the KAMRUI is the only pick that says it takes one."
+    },
+    {
+      "criterion": "A memory ceiling that is printed",
+      "explanation": "At this cap sixteen gigabytes is normal and the ceiling is what separates a server from an appliance. The GMKtec G10 states 64GB with a single 16GB stick installed, and the HP EliteDesk 800 G4 ships 32GB with no ceiling given. The KAMRUI and DreamQuest use soldered-type memory with no slot described, and the AeXdream and Dell state only a capacity. A printed ceiling lets you plan the next two years. The HP EliteDesk 800 G4's 32GB is the largest figure here, and without a printed ceiling it is a finished configuration and not a starting one."
+    },
+    {
+      "criterion": "Wired speed and a second port",
+      "explanation": "The GMKtec G10 states a 2.5G port, the DreamQuest N95 two gigabit ports with link aggregation, and the KAMRUI and AeXdream a single gigabit port. The HP and Dell renewed units print no speed. A 2.5G port only helps if the switch and the other device match it. For a router role the DreamQuest's pair is the stated answer. Link aggregation also needs a managed switch on the other end, so check the hardware you already own."
+    },
+    {
+      "criterion": "Restart features after an outage",
+      "explanation": "A server that does not come back is a chore. The DreamQuest N95 states Wake on LAN, RTC Wake and Auto Power On, and no other pick names any of them. Check the firmware at setup for an AC power restore option on the rest, then test it by pulling the plug once. A small battery backup prevents the dirty shutdowns that corrupt a drive. The same advice applies to a machine that offers a restart option in the BIOS but never mentions it, since the feature may exist unlisted."
+    },
+    {
+      "criterion": "Renewed against new at $300",
+      "explanation": "The HP EliteDesk 800 G4 and Dell OptiPlex 3070 give six cores and 16GB to 32GB of memory, with a fan and paste that are years old and a seller's support in place of a manufacturer warranty. The new machines give a stated term and a newer chip with less memory. For capacity, renewed wins, and for cover, new wins. Pick on which you will miss more. A renewed machine's seller usually offers a return window, which is worth confirming before the purchase."
+    },
+    {
+      "criterion": "Cover that matches the hours",
+      "explanation": "A server runs every hour of the year. GMKtec states three years on the G10, replacement first and parts after, DreamQuest and AeXdream one year, and KAMRUI, the HP and the Dell state no term. A year of cover on a machine that runs 8,760 hours is thin. Longer cover is worth paying for when the machine holds the only copy of your files. The Dell and HP renewed units name no term, so assume only the seller's return period."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Drive paths first",
+      "description": "Our first pass counted places to put a disk, since a server without a second one cannot mirror. The KAMRUI's M.2 and 2.5-inch pair and the GMKtec G10's two M.2 slots led, and the three picks that describe one drive ranked behind them whatever their chips. Unstated bays were recorded as unknown. A drive path that was only implied, such as the DreamQuest's 2.5-inch mention, was recorded as unconfirmed."
+    },
+    {
+      "title": "Memory as printed",
+      "description": "We recorded installed capacity, whether slots were described and whether a ceiling was printed. The G10 printed all three, including its single-stick factory configuration. The HP printed a capacity only, and the KAMRUI and DreamQuest were marked as fixed. A single stick stated honestly scored above a silent pair."
+    },
+    {
+      "title": "Network and restarts",
+      "description": "Ports were read as stated. A 2.5G port on the G10 and dual gigabit with aggregation on the DreamQuest were credited, and Wake on LAN, RTC Wake and Auto Power On were credited to the DreamQuest alone. Machines that print no speed were assumed gigabit at best. Where a seller states no wired speed, we assumed no better than a gigabit."
+    },
+    {
+      "title": "New and renewed kept apart",
+      "description": "The HP EliteDesk 800 G4 and Dell OptiPlex 3070 were judged as renewed products with seller support, not against manufacturer warranties, and marked down for undocumented network speeds and an aged cooling system. They were credited for memory, cores and drive size."
+    },
+    {
+      "title": "How the Performance Score is built",
+      "description": "The score is an argument about a $300 server: drive paths, memory headroom, wired speed and cover carry the weight, joined by the team's impressions of this class and the facts each brand prints, and no lab produced any of it. A modest chip with two drive paths can sit above a faster one that can only ever hold a single disk."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how much data you cannot lose",
+      "intro": "The value of your files sets the storage layout you need, and the layout sets the machine.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Irreplaceable photos and documents",
+            "Two drive paths for a mirror",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A growing media library",
+            "Dual M.2 slots up to 16TB",
+            "GMKtec G10"
+          ],
+          [
+            "Several virtual machines",
+            "32GB and six cores",
+            "HP EliteDesk 800 G4"
+          ],
+          [
+            "A router that must self-restart",
+            "Dual ports and power-restore features",
+            "DreamQuest N95"
+          ]
+        ]
+      },
+      "note": "The Dell OptiPlex 3070 is the quiet choice when a 500GB first drive covers the library. The AeXdream is for a very light wired role only."
+    },
+    {
+      "subheading": "Match the failure to its cause",
+      "intro": "Server problems at this cap come from a few specific gaps, and each can be checked before you buy.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "A disk fails and the data is gone",
+            "A single drive with no mirror",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A NAS copy stops at a gigabit",
+            "A gigabit port facing a faster device",
+            "GMKtec G10"
+          ],
+          [
+            "Guests swap to disk",
+            "Too little memory for the stack",
+            "HP EliteDesk 800 G4"
+          ],
+          [
+            "The box is off after a blackout",
+            "No power-on after outage setting",
+            "DreamQuest N95"
+          ]
+        ]
+      },
+      "note": "The AeXdream answers none of the four, so it takes the last slot. The Dell OptiPlex 3070 sits in the middle, answering the first complaint only if a data drive is added."
+    },
+    {
+      "subheading": "Soldered memory against a stated ceiling",
+      "intro": "Memory growth splits the six picks into two groups, and the split decides how long each stays useful.",
+      "cards": [
+        {
+          "label": "Printed ceiling",
+          "text": "The GMKtec G10 states 64GB and a single 16GB stick, so a second stick is the first upgrade."
+        },
+        {
+          "label": "Large and fixed",
+          "text": "The HP EliteDesk 800 G4 ships 32GB with no ceiling printed, which is plenty and unconfirmed."
+        },
+        {
+          "label": "Soldered type",
+          "text": "The KAMRUI AK1PLUS and DreamQuest N95 carry LPDDR4X and DDR5 with no slot described, so the capacity is final."
+        },
+        {
+          "label": "Capacity only",
+          "text": "The Dell OptiPlex 3070 and AeXdream state a capacity and nothing more, so ask before assuming an upgrade."
+        }
+      ]
+    },
+    {
+      "subheading": "Network layout for the role",
+      "intro": "A file share, a router and a NAS link want different ports, so match the layout to the job.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A 2.5GbE switch and a NAS",
+            "A stated 2.5G port",
+            "GMKtec G10"
+          ],
+          [
+            "A firewall or split network",
+            "Two ports with aggregation",
+            "DreamQuest N95"
+          ],
+          [
+            "A single cable file share",
+            "One gigabit port and a bulk drive bay",
+            "KAMRUI AK1PLUS"
+          ],
+          [
+            "A wired-only office closet",
+            "Gigabit with no wireless radio",
+            "AeXdream mini desktop"
+          ]
+        ]
+      },
+      "note": "The HP and Dell renewed units print no port speed, so confirm it with the seller. The DreamQuest also mentions a 2.5-inch SSD expansion that should be confirmed with the seller."
+    },
+    {
+      "subheading": "What you give up under $300",
+      "intro": "Each pick leaves out something at this cap, and the omission is where a server shows its limits.",
+      "cards": [
+        {
+          "label": "Memory growth",
+          "text": "The KAMRUI AK1PLUS and DreamQuest N95 give up any path to more memory in exchange for storage and restart features."
+        },
+        {
+          "label": "Bulk drive bay",
+          "text": "The GMKtec G10 gives up a 2.5-inch bay and relies on M.2 slots for its 16TB ceiling."
+        },
+        {
+          "label": "Cover",
+          "text": "The renewed HP and Dell units and the KAMRUI state no warranty term, where the G10 states three years."
+        },
+        {
+          "label": "Modern silicon",
+          "text": "The renewed Dell OptiPlex 3070 gives up a current-generation chip for a larger drive and a lower cost."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "M.2 plus 2.5-inch bay",
+      "meaning": "Two storage paths on one machine, stated for the KAMRUI AK1PLUS. One holds a boot SSD and the other a cheap bulk drive or a mirror partner.",
+      "watchFor": "Expansion to a large capacity through a single slot only. A second path described only in a title should be confirmed with the seller."
+    },
+    {
+      "spec": "Factory 1 x 16GB",
+      "meaning": "The GMKtec G10's stated memory arrangement, one stick. Dual channel needs a second stick, which the 64GB ceiling allows.",
+      "watchFor": "A dual-channel boast next to a single-stick factory kit."
+    },
+    {
+      "spec": "Link aggregation",
+      "meaning": "Combining two Ethernet ports for bandwidth or failover, stated for the DreamQuest N95. It needs a switch that supports it.",
+      "watchFor": "A dual LAN claim that does not name aggregation or speed."
+    },
+    {
+      "spec": "Wake on LAN, RTC Wake, Auto Power On",
+      "meaning": "Three BIOS features that start a machine from the network, a timer or after an outage, listed for the DreamQuest N95 only.",
+      "watchFor": "A server that lists none and leaves the restart to chance. The DreamQuest is the only pick that lists any of the three."
+    },
+    {
+      "spec": "Renewed, fresh install",
+      "meaning": "How the HP EliteDesk 800 G4 is sold: a refurbished unit with Windows 11 installed and activated by a digital licence.",
+      "watchFor": "A renewed unit with no warranty length stated."
+    },
+    {
+      "spec": "LPDDR4X, DDR5",
+      "meaning": "Memory types stated for the KAMRUI and DreamQuest. With no slot described, treat both capacities as fixed.",
+      "watchFor": "An upgrade promise next to LPDDR or soldered DDR5."
+    },
+    {
+      "spec": "Wired connection required",
+      "meaning": "The AeXdream's description of its network: it has no wireless to fall back on. A cable is a rule and not a suggestion.",
+      "watchFor": "A Wi-Fi 6 title on a machine whose text says wired only."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test the mirror",
+      "interval": "Twice a year",
+      "why": "A KAMRUI AK1PLUS with a drive in the 2.5-inch bay only protects you if you have pulled one disk and confirmed the other still boots and serves files. Pull a disk while the machine is off and confirm the volume still mounts."
+    },
+    {
+      "task": "Fit the second memory stick",
+      "interval": "In the first month",
+      "why": "The GMKtec G10 ships with one 16GB stick, and a matched second stick turns on dual channel for the price of a single module. Use a matched module so the two channels run at one speed."
+    },
+    {
+      "task": "Clean a renewed chassis",
+      "interval": "In the first year",
+      "why": "The HP EliteDesk 800 G4 carries years of dust behind its fan, and a repaste is the cheap fix when its six cores begin to throttle. Hold the fan still with a toothpick while you blow the dust out."
+    },
+    {
+      "task": "Pull the power plug once",
+      "interval": "At setup",
+      "why": "The DreamQuest N95 names Auto Power On and the others do not, so find out which are true before the first real outage. A UPS keeps the test from being the real thing."
+    },
+    {
+      "task": "Read the drive wear",
+      "interval": "Every three months",
+      "why": "A server's boot SSD on the Dell OptiPlex 3070 or the AeXdream takes constant small writes, and SMART shows how fast it is spending its life. Compare the percentage used against the date you bought it."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Why does the second drive matter so much?",
+      "a": "Because a drive failure is when a server stops being a convenience and becomes a loss. With two drive paths, as on the KAMRUI AK1PLUS and GMKtec G10, you can mirror or back up internally. A single drive means every file lives in one place, and an external disk is the only protection. The cheapest mirror is a second drive of the same size in the bay or the second M.2 slot."
+    },
+    {
+      "q": "Is a renewed business PC a good server at $300?",
+      "a": "For capacity, yes. The HP EliteDesk 800 G4 ships 32GB and six cores, and the Dell OptiPlex 3070 a 500GB drive, in chassis built for years of use. The cost is an aged fan, a seller's support in place of a manufacturer warranty and unstated port speeds. Clean and repaste in year one. Treat a renewed fan as a consumable and budget a clean for it."
+    },
+    {
+      "q": "Do I need 2.5GbE at this price?",
+      "a": "Only if the other end matches it. The GMKtec G10 is the one pick with a stated 2.5G port, which pays off against a 2.5GbE switch or NAS. For a household on gigabit, the DreamQuest N95's two aggregated ports or the KAMRUI's single port are enough."
+    },
+    {
+      "q": "Which of these restarts after a power cut?",
+      "a": "Only the DreamQuest N95 says so, with Wake on LAN, RTC Wake and Auto Power On. The others name nothing, which does not mean they lack the setting, only that it is not stated. Test each by pulling the plug once, and consider a small UPS for the drive's sake. The restart setting should be tested again after every BIOS update."
+    },
+    {
+      "q": "Can I run virtual machines on any of these?",
+      "a": "On the HP EliteDesk 800 G4, comfortably, with 32GB and six cores. On the GMKtec G10, a few, once you add a second stick. The N95 and N5095 boxes are appliances and not hosts. No brand states hypervisor support for these, so treat it as a judgement made from the parts. A hypervisor needs more memory than anything else, which favours the HP above the rest."
+    },
+    {
+      "q": "What about the memory type?",
+      "a": "Soldered memory such as the KAMRUI's LPDDR4X is fine if the shipped capacity suits you forever. Socketed DDR4, as on the GMKtec G10, can grow. The DreamQuest's DDR5 has no slot described. If you expect your needs to rise, pick the printed ceiling. A larger ceiling matters most for guests and databases, and least for a plain file share."
+    },
+    {
+      "q": "What would I get if I spent less?",
+      "a": "Below this cap the machines are 8GB boxes with one or two gigabit ports and little stated cover, and they cannot be relied on to hold a mirrored pair of disks. The money above it buys memory, a faster chip, a second drive path in some cases and a longer warranty on the GMKtec G10. For a gateway and a file share, the cheaper range is enough."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best UPS Battery Backup for a NAS",
+      "href": "/guide/best-ups-battery-backup-for-nas"
+    },
+    {
+      "title": "Best NVMe SSD Under 100",
+      "href": "/guide/best-nvme-ssd-under-100"
+    },
+    {
+      "title": "Best UPS Battery Backup Under 200",
+      "href": "/guide/best-ups-battery-backup-under-200"
+    },
+    {
+      "title": "Best NVMe SSD for Sustained Writes Without a DRAM Cache",
+      "href": "/guide/best-nvme-ssd-for-sustained-writes-without-a-dram-cache"
+    },
+    {
+      "title": "Best UPS Battery Backup for Home Office",
+      "href": "/guide/best-ups-battery-backup-for-home-office"
+    },
+    {
+      "title": "Best NVMe SSD Under 150",
+      "href": "/guide/best-nvme-ssd-under-150"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31B9Glv3nXL._SL500_.jpg"
+}
