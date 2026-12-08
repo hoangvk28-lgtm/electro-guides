@@ -1,0 +1,667 @@
+{
+  "guideSlug": "best-streaming-device-for-older-tvs",
+  "categorySlug": "audio-video",
+  "mainKeyword": "streaming device for older tvs",
+  "guideTitle": "Best Streaming Devices for Older TVs (2026)",
+  "metaTitle": "Best Streaming Devices for Older TVs",
+  "metaDescription": "Six streaming sticks and boxes for older TVs, ranked by what the set can accept: HDMI, a 1080p panel and a power route that survives an old USB port.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "An older television is a screen with a fixed list of things it can accept, and a streaming device is only useful if it fits inside that list. The set needs an HDMI input, and everything else is negotiable. Plenty of sets from the early flat panel years have exactly one such input, hidden on a side panel or recessed so far into the back that a stick will not seat.",
+    "The second thing an older set decides is resolution. A panel that tops out at full high definition cannot display anything sharper, so paying for the ultra high definition tier on such a set buys a faster interface and a newer remote, not a better picture. That is a fine reason to spend more, but it is a different reason from the one on the box, and it deserves to be said plainly.",
+    "The third question is power and heat. Many older sets have a USB port that was never meant to feed a streaming stick, and a wall adapter in the box can be the difference between a stick that boots every time and one that restarts mid-film. Add a crowded back panel, and the physical shape of the device matters as much as its chip."
+  ],
+  "expertTake": "Check the set before the device. Confirm it has a free HDMI input, note whether the panel is 1080p, and look at where that input sits on the back. If the set is 1080p, buy the interface you like best and ignore the resolution tier. Spend extra only for a wall power route, an extension cable or a faster chip, because those are what an old set actually benefits from.",
+  "products": [
+    {
+      "asin": "B0DXXYS4BJ",
+      "badge": "Best for 1080p sets",
+      "name": "Roku Streaming Stick HD with Voice Remote, HD output",
+      "specs": [
+        "HD output, no 4K claim",
+        "Powers from the TV alone",
+        "3.7 x 0.8 x 0.5 inch body",
+        "Long-range Wi-Fi receiver",
+        "Voice remote with TV controls"
+      ],
+      "specList": [
+        {
+          "label": "Resolution",
+          "value": "HD, stated openly in the model name"
+        },
+        {
+          "label": "Form",
+          "value": "Stick, 3.7 x 0.8 x 0.5 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "About 0.13 pounds"
+        },
+        {
+          "label": "Power",
+          "value": "Plugs into the TV and draws power from it"
+        },
+        {
+          "label": "Remote",
+          "value": "Voice remote with TV power and volume"
+        },
+        {
+          "label": "Wireless",
+          "value": "Long-range Wi-Fi, band not stated"
+        }
+      ],
+      "description": "This is the stick I would hand to someone with a 1080p set and no patience for settings. Roku names the resolution as HD in the model name, which is the honest label, so nobody can mistake it for the 4K stick sold under the same family name. On a panel that cannot show more than 1080p, that honesty is the whole value: you are not paying for pixels the screen will throw away.\n\nThe body measures 3.7 by 0.8 by 0.5 inches and weighs about 0.13 pounds, small enough that it will not block the neighbouring HDMI input on a cramped older set. No wall outlet is needed, Roku says, because the stick draws its current from the television, and that is the claim to test on an old set since an ageing USB port may not hold a stick steady. Next to the Roku Streaming Stick 4K, the HD model gives up the 4K and Dolby Vision tier and keeps the same home screen and the same remote layout.\n\nThe remote powers the TV on and adjusts volume, which matters on a set whose own remote has lost half its buttons. Roku does not state the Wi-Fi band or generation here, only a long-range receiver, so a flat full of congested 2.4 GHz traffic is not guaranteed a calm connection. If your old set has no free HDMI port, no stick will help, and the Fire TV Stick 4K Select is aimed at people who want a faster, newer interface.",
+      "bestFor": "A 1080p bedroom or spare room set with one free HDMI input and a simple remote requirement.",
+      "pros": [
+        "Honest HD label means no payment for pixels an old panel wastes",
+        "Slim body leaves the neighbouring HDMI input on a crowded set free",
+        "Remote drives TV power and volume when the set's own remote has failed",
+        "Roku's plain home screen is easy for relatives to learn in one evening"
+      ],
+      "cons": [
+        "A weak old USB port may reboot it, because current comes from the TV",
+        "No Wi-Fi band is named, so a 2.4 GHz-only radio is possible here"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0DXXYS4BJ?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0B61V76X1",
+      "badge": "Best with a wall adapter",
+      "name": "ONN Android TV 2K FHD Streaming Stick with Power Adapter",
+      "specs": [
+        "2K FHD Android TV stick",
+        "Power adapter in the package",
+        "Chromecast built in",
+        "Remote with assistant button",
+        "Play Store apps"
+      ],
+      "specList": [
+        {
+          "label": "Resolution",
+          "value": "Full HD, sold as 2K FHD"
+        },
+        {
+          "label": "Platform",
+          "value": "Android TV with Play Store apps"
+        },
+        {
+          "label": "Casting",
+          "value": "Chromecast built in"
+        },
+        {
+          "label": "Power",
+          "value": "Wall power adapter included"
+        },
+        {
+          "label": "Remote",
+          "value": "Remote with a built-in assistant button"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi, band not stated"
+        }
+      ],
+      "description": "The ONN is the pick for an older set whose USB port cannot be trusted, because the package includes a power adapter and the stick never has to borrow current from the television. That one detail removes the most common failure on ageing sets, the stick that boots fine on day one and restarts under load. It is also the cheapest honest answer to a 1080p panel, since the model is sold as full HD rather than pretending to a 4K tier.\n\nIt runs Android TV with the Play Store, so apps that Roku does not carry are an install away, and Chromecast is built in for casting from a phone, tablet or laptop. Voice search works from a microphone button on the remote. Against the Roku Streaming Stick HD, the ONN gives you the wall adapter and the Play Store, while the Roku gives you the tidier home screen and the TV power control I rely on in a house full of older sets.\n\nThe Android TV label here means a platform from several generations ago, so the interface can feel slower than a current Fire TV or Roku, and the wireless band is not stated. The two-K wording is a marketing way of saying full HD, which is exactly right for an older set and exactly wrong for a buyer expecting ultra high definition. Anyone with a 4K set and an eye on HDR should skip it, and a person who dislikes the Google account sign-in should choose a Roku instead.",
+      "bestFor": "An older 1080p set in a room where the TV's USB port is unreliable and a wall socket is nearby.",
+      "pros": [
+        "Ships with a wall power adapter, so a weak USB port never matters",
+        "Android TV with Play Store reaches apps Roku does not carry",
+        "Chromecast built in lets a phone cast without extra hardware",
+        "Sold as full HD, which suits a 1080p panel exactly and no better"
+      ],
+      "cons": [
+        "Interface can feel slower than a current Fire TV or Roku home screen",
+        "No HDR or 4K claim, so a later TV upgrade means buying again"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0B61V76X1?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41TMrGTBHlL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0CWQ649LG",
+      "badge": "Best for cramped back panels",
+      "name": "Roku Express 4K 2022 with Premium HDMI Cable (Renewed)",
+      "specs": [
+        "HD, 4K and HDR output",
+        "Premium HDMI cable included",
+        "Simple Roku remote",
+        "Box form, 5.6 x 1.7 x 0.8 inches",
+        "Sold renewed"
+      ],
+      "specList": [
+        {
+          "label": "Resolution",
+          "value": "HD, 4K and HDR output"
+        },
+        {
+          "label": "Form",
+          "value": "Small box, 5.6 x 1.7 x 0.8 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "About 0.1 pounds"
+        },
+        {
+          "label": "Cable",
+          "value": "Premium HDMI cable in the package"
+        },
+        {
+          "label": "Remote",
+          "value": "Roku Simple Remote with TV controls"
+        },
+        {
+          "label": "Condition",
+          "value": "Renewed"
+        }
+      ],
+      "description": "A stick does not fit every older television, and this is the pick for the sets where it does not. The Express 4K is a small box that connects through an included Premium HDMI cable, so it can sit on a shelf or the stand and reach a recessed or sideways input that a rigid stick would never seat in. That is a real fix for a plasma or early flat panel with an awkward back.\n\nRoku sells it as HD, 4K and HDR output, so the same device works on a 1080p panel today and a 4K set later without a second purchase. The body measures 5.6 by 1.7 by 0.8 inches and weighs about 0.1 pounds. Next to the Roku Streaming Stick HD it is less discreet, because the box and cable are visible, but it avoids the stick's dependence on a TV USB port for power.\n\nThis unit is sold renewed, and I would treat that as a reason to check the return window rather than a reason to avoid it, because the hardware is simple and the remote is the part that wears. The Simple Remote carries TV controls but no microphone, so there is no voice search. Anyone who wants to say a title out loud should step up to the Roku Streaming Stick 4K, while a buyer who needs a guaranteed new unit is better served by the Fire TV Stick 4K Select.",
+      "bestFor": "A set with a recessed or sideways HDMI input where a rigid stick would not seat.",
+      "pros": [
+        "Box and cable reach awkward HDMI inputs a stick cannot seat in",
+        "Outputs HD, 4K and HDR, so one device spans an old and new TV",
+        "Premium HDMI cable in the package saves a separate purchase",
+        "Roku's plain interface suits the least technical person in the house"
+      ],
+      "cons": [
+        "Simple Remote has no microphone, so there is no voice search",
+        "Sold renewed, so condition and return terms need checking"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0CWQ649LG?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41QKkYY0LjL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GWHNBCGK",
+      "badge": "Best for crowded back panels",
+      "name": "Android TV Stick 4K 2026, 2GB RAM, 16GB, extension cables",
+      "specs": [
+        "2GB RAM, 16GB storage",
+        "Wi-Fi 6, 2.4 and 5 GHz",
+        "IR and HDMI extension cables",
+        "Power adapter included",
+        "Bluetooth 5.4 voice remote"
+      ],
+      "specList": [
+        {
+          "label": "Platform",
+          "value": "Android 14 on a quad-core RK3518 chip"
+        },
+        {
+          "label": "Memory",
+          "value": "2GB RAM, 16GB storage"
+        },
+        {
+          "label": "Wireless",
+          "value": "Wi-Fi 6, 2.4 GHz and 5 GHz, Bluetooth 5.4"
+        },
+        {
+          "label": "Video",
+          "value": "Native 4K output, HDR10+"
+        },
+        {
+          "label": "Ports",
+          "value": "USB 3.0 on the stick"
+        },
+        {
+          "label": "In the package",
+          "value": "IR extension, HDMI extension, power cable and adapter"
+        }
+      ],
+      "description": "Of the six, this is the one built around the fiddly reality of an old set. It ships with an IR extension cable, an HDMI extension cable, a power cable and a power adapter, which together solve the three usual problems: a stick that will not seat, an infrared window the stick blocks, and a USB port that cannot power it. That bundle is the difference between an install that works and an evening lost on a set with a recessed port.\n\nThe stick runs Android 14 on a quad-core RK3518 chip with 2GB of memory and 16GB of space for apps, and it supports dual-band Wi-Fi 6 and Bluetooth 5.4. It outputs native 4K with HDR10+, which an older 1080p set will not use, so the sensible reason to buy it is the cable kit and the dual-band radio rather than the resolution tier. Against the Roku Streaming Stick HD it has more memory and a bigger app catalogue and a less polished interface.\n\nThe maker also mentions 8K decoding, a figure with no use on any set that can take this stick, so ignore it. The brand is a generic one, and nothing in the package states a software update window, so assume the Android version you receive is the one you keep. Anyone after a long, published support history should choose a Roku or Fire TV, and Dolby Vision households are the ones the Roku Streaming Stick 4K answers.",
+      "bestFor": "An older set with a recessed HDMI input and a blocked infrared window where cables decide the install.",
+      "pros": [
+        "Extension cables for HDMI and infrared fix a crowded old back panel",
+        "Wall adapter in the package avoids weak TV USB power on old sets",
+        "Dual-band Wi-Fi 6 gives a 5 GHz route in a congested flat",
+        "2GB RAM and 16GB storage leave room for several apps at once"
+      ],
+      "cons": [
+        "Generic brand states no software update window for Android 14",
+        "The 8K decoding claim means nothing on any set this stick suits"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GWHNBCGK?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31R-oWYlPLL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C6W3D4RM",
+      "badge": "Best fast interface for the money",
+      "name": "Fire TV Stick 4K Select, 4K and HDR10+",
+      "specs": [
+        "4K Ultra HD with HDR10+",
+        "Newest Fire TV interface",
+        "Alexa voice search",
+        "Body 4.26 x 1.18 x 0.55 inches",
+        "No Dolby Vision claim"
+      ],
+      "specList": [
+        {
+          "label": "Resolution",
+          "value": "4K Ultra HD with HDR10+"
+        },
+        {
+          "label": "HDR",
+          "value": "HDR10+ only is named"
+        },
+        {
+          "label": "Form",
+          "value": "Stick, 4.26 x 1.18 x 0.55 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "About 0.09 pounds"
+        },
+        {
+          "label": "Interface",
+          "value": "Newest Fire TV experience with Alexa+"
+        },
+        {
+          "label": "Remote",
+          "value": "Alexa voice remote"
+        }
+      ],
+      "description": "The Fire TV Stick 4K Select earns its place for the buyer who is going to replace the television later and wants the next set to inherit a good stick. For the old set in front of you it behaves as a fast, tidy interface with Alexa voice search, because a 1080p panel cannot show 4K. I would pick it when the household already lives in Prime Video and wants the home screen built around Amazon's content rows.\n\nAmazon names 4K Ultra HD with HDR10+ and no other HDR format, so treat it as an HDR10+ device and expect nothing from Dolby Vision here. The stick measures 4.26 by 1.18 by 0.55 inches and weighs about 0.09 pounds, slim enough for most inputs. Compared with the Roku Streaming Stick HD, it adds a newer interface and Alexa and drops Roku's quieter home screen, which is the trade a household decides on rather than a spec.\n\nSetup is plug in and connect to Wi-Fi, and Amazon does not name the Wi-Fi generation, which is a gap on a flat with a crowded router. The home screen carries recommendations and sponsored rows, so someone who dislikes promotions should think about the Roku instead. If the old set has only one HDMI input and the console already owns it, no stick fits, and a Roku Express 4K on an HDMI switch is a different purchase.",
+      "bestFor": "A household that will upgrade the TV within a few years and wants the stick to carry over.",
+      "pros": [
+        "HDR10+ is named, so the stick carries over to a newer TV",
+        "Alexa voice search saves typing on a screen you sit far from",
+        "Body is slim enough to fit most crowded HDMI inputs on old sets",
+        "Newest Fire TV interface is faster than older Fire sticks"
+      ],
+      "cons": [
+        "Wi-Fi generation is not stated, which matters on a crowded flat",
+        "Home screen carries recommendations and promotions that some will dislike"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0C6W3D4RM?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Z8JH8G5oL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B09BKCDXZC",
+      "badge": "Best step up for a later TV",
+      "name": "Roku Streaming Stick 4K, HDR10+ and Dolby Vision",
+      "specs": [
+        "4K with HDR10+ and Dolby Vision",
+        "Long-range Wi-Fi receiver",
+        "Body 3.7 x 0.8 x 0.45 inches",
+        "Weighs about 0.06 pounds",
+        "Voice remote"
+      ],
+      "specList": [
+        {
+          "label": "Resolution",
+          "value": "4K, four times HD"
+        },
+        {
+          "label": "HDR",
+          "value": "HDR10+ and Dolby Vision both named"
+        },
+        {
+          "label": "Form",
+          "value": "Stick, 3.7 x 0.8 x 0.45 inches"
+        },
+        {
+          "label": "Weight",
+          "value": "About 0.06 pounds"
+        },
+        {
+          "label": "Wireless",
+          "value": "Long-range Wi-Fi receiver for far rooms"
+        },
+        {
+          "label": "Remote",
+          "value": "Voice remote with TV controls"
+        }
+      ],
+      "description": "The Roku Streaming Stick 4K is what I would buy when the old set is a stopgap. It names both HDR10+ and Dolby Vision, which is rarer than it should be on a stick, and it stays small enough to disappear behind the television. On a 1080p panel you get none of that picture quality, but you do get the Roku interface and a long-range Wi-Fi receiver pitched at rooms far from the router.\n\nThe body measures 3.7 by 0.8 by 0.45 inches and weighs about 0.06 pounds, the lightest stick in this guide by a wide margin, which is kind to a flimsy HDMI socket on an old chassis. Roku describes it as designed not to block neighbouring ports. Next to the Fire TV Stick 4K Select it adds Dolby Vision and keeps the plainer home screen.\n\nIt powers from the TV, so the old-USB-port caveat from the Roku Streaming Stick HD applies equally. Roku does not state the Wi-Fi band here beyond the long-range receiver, so I would not promise a 5 GHz link. Anyone who simply wants the cheapest route onto a 1080p set is paying for HDR formats the panel cannot show, and should read the ONN or the Roku HD above instead.",
+      "bestFor": "A set that is a stopgap before a 4K TV, where the stick should carry over with Dolby Vision.",
+      "pros": [
+        "Names both HDR10+ and Dolby Vision for a later 4K upgrade",
+        "Very light body is gentle on a loose old HDMI socket in the chassis",
+        "Long-range receiver is pitched at rooms far from the router",
+        "Plain home screen stays easy for the least technical viewer"
+      ],
+      "cons": [
+        "HDR formats are wasted on a 1080p panel, so it costs more than needed",
+        "Powers from the TV, with the same weak USB port risk as the HD stick"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B09BKCDXZC?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51wGoPn3UDL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "What the TV can accept",
+      "explanation": "An older set decides the purchase before any device does, because it needs a free HDMI input and little else. A set with only composite or component inputs cannot use any of these six. Check where the input sits, since a recessed port rules out a rigid stick like the Roku Streaming Stick 4K and favours the cable-fed Roku Express 4K. Measure the clearance behind a wall-mounted set before you order. Most returns in this category are fit, not performance."
+    },
+    {
+      "criterion": "Panel resolution against output",
+      "explanation": "A 1080p panel cannot display 4K, so the ultra high definition tier buys a faster interface and a newer remote and no extra sharpness. The Roku Streaming Stick HD and the ONN 2K FHD stick are honest about full HD and spare you a tier you cannot see. The Fire TV Stick 4K Select and Roku Streaming Stick 4K only make sense if the next television is likely to be 4K. Buy resolution for the set you will own in two years, not the set in front of you."
+    },
+    {
+      "criterion": "Power route for an old USB port",
+      "explanation": "Roku says its sticks power from the TV alone, which is true until the USB port on an older set cannot hold the current. The ONN and the Android TV Stick 4K 2026 both ship wall adapters, so they do not depend on the set at all. The Roku Express 4K 2022 is a small box with its own cabling. If a stick reboots in the middle of a film, suspect the port before you suspect the stick, and plug the adapter into the wall."
+    },
+    {
+      "criterion": "Wi-Fi band and distance",
+      "explanation": "Older houses with older routers run congested 2.4 GHz networks, and a stick that cannot use 5 GHz buffers every evening. The Android TV Stick 4K 2026 names dual-band Wi-Fi 6 with both 2.4 and 5 GHz, while the Roku Streaming Stick HD states only a long-range receiver. Amazon does not name the Fire TV Stick 4K Select's Wi-Fi generation at all. Where a band is unstated, assume the worst case for a flat and test with a speed check before returning the box."
+    },
+    {
+      "criterion": "Memory and years of updates",
+      "explanation": "An older TV usually stays in service for years, so the stick has to stay quick for as long. A useful margin for apps comes from the Android TV Stick 4K 2026, which states 2GB of RAM beside 16GB of storage. Roku and Amazon do not publish update windows on these pages, and neither does the generic Android brand, so I never assume one. Choose the platform whose interface you will tolerate for five years, because the hardware is the cheap half of this decision."
+    },
+    {
+      "criterion": "Remote that survives the sofa",
+      "explanation": "On an older set the remote you actually use is the stick's, since the television's own has often lost buttons. The Roku Streaming Stick HD remote powers the TV and sets volume, and the Roku Express 4K 2022 Simple Remote does the same without voice. The ONN adds an assistant button but reaches the TV through its own control scheme. Test the TV power and volume buttons on day one, because a remote that cannot do both leaves you holding two."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "The set came before the stick",
+      "description": "We evaluated each device against what an older television can accept, starting from the HDMI input and the panel resolution. A stick that names only HD scored fairly against a 4K model on a 1080p set. Fit, power route and cable length were weighed before chip speed, because those decide whether an install works at all."
+    },
+    {
+      "title": "Power route by pick",
+      "description": "The ONN and the Android TV Stick 4K 2026 ship wall adapters, while the Roku Streaming Stick HD and Roku Streaming Stick 4K lean on the TV. That split was scored as a reliability gap on an ageing USB port. A pick that cannot say how it is powered lost marks."
+    },
+    {
+      "title": "Wireless band stated or not",
+      "description": "A named band earned credit and an unnamed one did not. The Android TV Stick 4K 2026 names dual-band Wi-Fi 6, the Fire TV Stick 4K Select names none, and the Roku sticks name a long-range receiver only. In a congested older flat, a missing band was assumed to be 2.4 GHz."
+    },
+    {
+      "title": "Platform you can live with",
+      "description": "The interface is the product after the first week. Roku's plain grid, Fire TV's content rows and Android TV's app store were compared on who owns the home screen and how many promotions sit on it. No update windows are published for these pages, so none were assumed."
+    },
+    {
+      "title": "What the score means",
+      "description": "Each pick carries a Performance Score that blends the team's use of the platform with the published figures, and the weighting here leans on fit, power and resolution honesty for an older set. Nobody ran this on a bench: the number answers an older-set question and would reshuffle if your panel were 4K."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the HDMI input on your set",
+      "intro": "Whether a stick fits is a physical question you can answer in a minute with the television in front of you.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Free HDMI port, plenty of clearance",
+            "A plain stick",
+            "Roku Streaming Stick HD"
+          ],
+          [
+            "Recessed or sideways HDMI port",
+            "A box with a cable",
+            "Roku Express 4K 2022"
+          ],
+          [
+            "Crowded back panel and blocked remote window",
+            "Extension cables in the package",
+            "Android TV Stick 4K 2026"
+          ],
+          [
+            "Only one HDMI input, already taken",
+            "An HDMI switch first",
+            "Roku Express 4K 2022"
+          ]
+        ]
+      },
+      "note": "A set with no HDMI input at all cannot use any of the Roku Streaming Stick HD, the ONN or the others here."
+    },
+    {
+      "subheading": "Match the symptom to the cause",
+      "intro": "Older sets fail in a few predictable ways, and each has a mechanism and a device that addresses it.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Stick restarts mid-film",
+            "Old USB port cannot hold the current",
+            "ONN Android TV 2K FHD"
+          ],
+          [
+            "Buffering every evening",
+            "A congested 2.4 GHz network",
+            "Android TV Stick 4K 2026"
+          ],
+          [
+            "Picture no sharper after upgrading",
+            "A 1080p panel cannot show 4K",
+            "Roku Streaming Stick HD"
+          ],
+          [
+            "Stick will not seat in the port",
+            "Recessed socket or a case in the way",
+            "Roku Express 4K 2022"
+          ]
+        ]
+      },
+      "note": "Swap the power route first, because it is free and it is the commonest reason an old set looks faulty."
+    },
+    {
+      "subheading": "Roku versus Fire TV versus Android TV",
+      "intro": "The platform is the part you live with, so decide it before you compare hardware on a set that cannot show the difference.",
+      "cards": [
+        {
+          "label": "Roku",
+          "text": "The plainest interface here and the one I give to relatives. The Roku Streaming Stick HD and the Roku Streaming Stick 4K both use it, so the choice is only resolution."
+        },
+        {
+          "label": "Fire TV",
+          "text": "A faster interface built around Amazon's content rows and Alexa. The Fire TV Stick 4K Select suits a Prime Video household and not someone who dislikes recommendations."
+        },
+        {
+          "label": "Android TV",
+          "text": "The widest app store through Google Play, with Chromecast built in. The ONN 2K FHD stick suits a household that casts from a phone."
+        },
+        {
+          "label": "Generic Android",
+          "text": "The cable kit and RAM are better than the brand name suggests, but no update window is published. The Android TV Stick 4K 2026 is for a buyer who accepts that."
+        }
+      ]
+    },
+    {
+      "subheading": "Pick by the resolution of your panel",
+      "intro": "The panel decides how much of a stick's picture tier you will ever see.",
+      "table": {
+        "headers": [
+          "Your panel",
+          "What a stick adds",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "1080p and staying",
+            "Interface speed only",
+            "ONN Android TV 2K FHD"
+          ],
+          [
+            "1080p now, 4K within two years",
+            "A stick that carries over",
+            "Fire TV Stick 4K Select"
+          ],
+          [
+            "4K without Dolby Vision",
+            "HDR10+ and a fast interface",
+            "Fire TV Stick 4K Select"
+          ],
+          [
+            "4K with Dolby Vision",
+            "Both HDR formats",
+            "Roku Streaming Stick 4K"
+          ]
+        ]
+      },
+      "note": "Dolby Vision is named only on the Roku Streaming Stick 4K among these six, so it is the lone choice for that set."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower picks in this guide are cheaper in specific, nameable ways.",
+      "cards": [
+        {
+          "label": "Roku Streaming Stick HD",
+          "text": "Gives up 4K, HDR and a stated Wi-Fi band, and keeps the plain Roku interface and TV controls."
+        },
+        {
+          "label": "ONN Android TV 2K FHD",
+          "text": "Gives up HDR and a current interface on the ONN, and keeps its wall adapter and Chromecast."
+        },
+        {
+          "label": "Roku Express 4K 2022",
+          "text": "Gives up voice search and a discreet shape on the Roku Express, and keeps a cable that reaches awkward ports."
+        },
+        {
+          "label": "Android TV Stick 4K 2026",
+          "text": "Gives up a published update window and a polished interface on this Android TV stick, and keeps the cable kit and 2GB of RAM."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "HD or 2K FHD",
+      "meaning": "Both mean 1080p on the Roku Streaming Stick HD and the ONN 2K FHD stick. A 1080p panel shows all of it.",
+      "watchFor": "Two K is a marketing label, not a step above full HD."
+    },
+    {
+      "spec": "4K with HDR10+ and Dolby Vision",
+      "meaning": "The Roku Streaming Stick 4K names both formats, which a Fire TV Stick 4K Select does not. A 1080p set shows neither.",
+      "watchFor": "A 4K label that names no HDR format at all."
+    },
+    {
+      "spec": "Powers from the TV alone",
+      "meaning": "Roku's sticks take current from the television's USB port. An older set may not supply enough current for a stable boot.",
+      "watchFor": "Reboots or a failure to wake after standby."
+    },
+    {
+      "spec": "Wi-Fi 6, 2.4 and 5 GHz",
+      "meaning": "The Android TV Stick 4K 2026 names both bands. A 5 GHz link avoids the congested older band.",
+      "watchFor": "A claim of Wi-Fi 6 with no named bands."
+    },
+    {
+      "spec": "Chromecast built in",
+      "meaning": "The ONN 2K FHD stick accepts casts from a phone, tablet or laptop. It needs the same network as the sender.",
+      "watchFor": "Casting that fails on a guest or isolated network."
+    },
+    {
+      "spec": "IR extension cable",
+      "meaning": "The Android TV Stick 4K 2026 ships a cable that moves the remote's receiver into view. It helps when a stick blocks the TV's infrared window.",
+      "watchFor": "Remote control that works only at an angle."
+    },
+    {
+      "spec": "Renewed",
+      "meaning": "The Roku Express 4K 2022 here is a refurbished unit, not a new one. Remotes wear first on such devices.",
+      "watchFor": "Return terms and an included remote."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Test TV power and volume on day one",
+      "interval": "At install",
+      "why": "The Roku Streaming Stick HD remote must control both on an old set, or you hold two remotes for the life of the stick."
+    },
+    {
+      "task": "Move the stick to the wall adapter if it reboots",
+      "interval": "On the first restart",
+      "why": "The ONN ships an adapter for this reason, and a Roku stick on an old USB port is the usual failure."
+    },
+    {
+      "task": "Check the Wi-Fi band after any router change",
+      "interval": "Every router reset",
+      "why": "The Android TV Stick 4K 2026 can reach 5 GHz, but only if the router sends it a separate network name."
+    },
+    {
+      "task": "Clear stored apps and cache",
+      "interval": "Every few months",
+      "why": "The Android TV Stick 4K 2026 holds 16GB of storage, and a stick that fills up slows before it fails."
+    },
+    {
+      "task": "Inspect the HDMI seat on a wall-mounted set",
+      "interval": "Twice a year",
+      "why": "The lightweight Roku Streaming Stick 4K stays put, while the heavier Fire TV Stick 4K Select can lever a loose socket."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Will a 4K stick make my 1080p TV look better?",
+      "a": "No. A 1080p panel cannot show more than 1080p, so the Roku Streaming Stick 4K and the Fire TV Stick 4K Select produce the same picture as the Roku Streaming Stick HD on that set. What you gain is a faster interface and a stick that survives your next television. Buy the 4K tier only if that upgrade is likely."
+    },
+    {
+      "q": "Does an older TV need a streaming stick or a box?",
+      "a": "It depends on the back panel. A stick needs a clear, forward-facing HDMI socket, while a box such as the Roku Express 4K 2022 uses a cable and reaches awkward ports. A set mounted flat to a wall often needs the cable. Measure the gap before you choose."
+    },
+    {
+      "q": "Why does my stick keep restarting on an old set?",
+      "a": "The usual cause is a USB port that cannot supply steady current, since Roku's sticks power from the television. The ONN 2K FHD stick and the Android TV Stick 4K 2026 both ship wall adapters, which removes the problem. Plug any stick into a wall adapter before you blame the hardware."
+    },
+    {
+      "q": "Is a generic Android stick safe for an older TV?",
+      "a": "It works, and the Android TV Stick 4K 2026 gives you a useful cable kit and 2GB of RAM. The risk is software: no update window is published for its Android 14 build, so security fixes are a gamble. Use it for streaming apps from stores you trust and keep it off banking logins."
+    },
+    {
+      "q": "Does a Roku, Fire TV or Android stick last longest?",
+      "a": "None of the three publishes a support window on these pages, so I never promise one. Older Roku and Fire sticks still receiving updates is a pattern worth noticing, but it is not a promise. The hardware is the cheap half of the decision, so pick the interface you will tolerate."
+    },
+    {
+      "q": "What does Chromecast built in actually do?",
+      "a": "It lets a phone, tablet or laptop send video to the ONN 2K FHD stick over the home network. The stick plays the stream itself, so the phone can leave the room. It does not replace the remote, and it will not work if the router isolates devices."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "HDR10 vs HDR10+ vs Dolby Vision vs HLG",
+      "href": "/guide/hdr10-vs-hdr10plus-vs-dolby-vision-vs-hlg"
+    },
+    {
+      "title": "eARC vs ARC vs Optical Explained",
+      "href": "/guide/hdmi-earc-vs-arc-vs-optical"
+    },
+    {
+      "title": "Best Surge Protector for Home Theatre",
+      "href": "/guide/best-surge-protector-for-home-theatre"
+    },
+    {
+      "title": "6 GHz Wi-Fi Explained",
+      "href": "/guide/6-ghz-wi-fi-explained"
+    },
+    {
+      "title": "OLED vs Mini-LED vs QLED TVs",
+      "href": "/guide/oled-vs-mini-led-vs-qled-tv"
+    },
+    {
+      "title": "Best AV Receiver for 4K 120Hz Passthrough",
+      "href": "/guide/best-av-receiver-for-4k-120hz-passthrough"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41e-agPzh7L._SL500_.jpg"
+}

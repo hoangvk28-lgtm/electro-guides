@@ -294,6 +294,18 @@ const WRONG_CATEGORY = {
     "capture card", "video capture", "video streaming hdmi device", "streameez",
     // Remotes, cases, mounts and power leads for the devices themselves.
     "universal remote", "remote control replacement", "replacement tv remote",
+    // Second pass, found by writer C: four accessories sat in the under-30
+    // pool, where they are the difference between a lineup and a skip, because
+    // none of the first-pass phrases reaches the way these title themselves.
+    // "voice remote control" was TESTED AND REJECTED: it matches the ONN, the
+    // Xiaomi Mi TV Stick and two Android sticks, all real, which name the
+    // remote they ship with. The phrases that work name the direction of the
+    // compatibility instead: a remote FOR a device is not the device.
+    "remote control for", "voice replacement", "cover for", "6-device",
+    "backlit voice remote", "replacement voice remote", "remote fit for",
+    "mounting kit",
+    // TESTED AND REJECTED in the same pass: "ir extender", which matched
+    // "Fire TV Cube with Amazon IR Extender Cable", a real Cube bundle.
     "remote cover", "silicone case", "usb power cable", "power supply cable",
     "otg cable", "device holder", "totalmount", "universal mount",
     "mount for apple", "cables & adapters",

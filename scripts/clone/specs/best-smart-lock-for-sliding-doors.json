@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-for-sliding-doors",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock for sliding doors",
+  "guideTitle": "Best Smart Locks for Sliding Doors (2026)",
+  "metaTitle": "Best Smart Locks for Sliding Doors",
+  "metaDescription": "Smart locks for patio sliders are mortise hook locks, not deadbolts. Six picks compared on pocket depth, frame width and door thickness before apps.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A sliding patio door does not take a deadbolt. The leaf runs on a track, the frame is a narrow aluminium or vinyl extrusion, and the closing hardware is a mortise lock with a hook that catches a keeper in the opposite frame. Search for a smart lock for a slider and most of the answers are front door deadbolts that cannot physically be fitted to one.",
+    "What does fit is a short list of mortise hook locks with a smart panel bolted to the handle. They are bought on three measurements that rarely appear in the headline: the depth of the pocket the lock body sits in, the width of the door frame it has to fit inside, and the thickness of the glass leaf or frame. A wrong guess on any of the three means a lock that arrives and cannot be used.",
+    "The electronics are secondary, and they are also the part that varies least, since most of these use the same app platforms. That makes mechanics the honest basis for a ranking. Six sliding door locks follow, ordered on how clearly they state their fit, how they cope with weather, and what they do when the batteries quit."
+  ],
+  "expertTake": "Measure the frame width and the mortise pocket before anything else, because a lock that does not fit the pocket cannot be returned by software. Then match thickness against the range each lock prints. Treat the app platform as a detail: most of these share a Tuya or TTLock back end. Ignore the fingerprint speed claims and ask what the lock does when the cells fail on a door that leads to the garden.",
+  "products": [
+    {
+      "asin": "B0DYJ8B9MC",
+      "badge": "Best overall for stated weather and cycle limits",
+      "name": "Eseesmart 2885 Deep Pocket Sliding Door Smart Lock",
+      "specs": [
+        "Deep pocket 2885, frame 1.8 inches or wider",
+        "Thickness 7/8 to 4-3/4 inches",
+        "-13 to 149 F operating range",
+        "Tested to 15,000 cycles",
+        "24-month warranty"
+      ],
+      "specList": [
+        {
+          "label": "Mortise",
+          "value": "2885 deep pocket"
+        },
+        {
+          "label": "Minimum frame width",
+          "value": "1.8 inches (45 mm)"
+        },
+        {
+          "label": "Door thickness",
+          "value": "7/8 to 4-3/4 inches"
+        },
+        {
+          "label": "Operating range",
+          "value": "-13 to 149 F"
+        },
+        {
+          "label": "Cycle test",
+          "value": "15,000 lock and unlock cycles"
+        },
+        {
+          "label": "Static load",
+          "value": "250 pounds"
+        },
+        {
+          "label": "Users",
+          "value": "Up to 300"
+        },
+        {
+          "label": "Warranty",
+          "value": "24 months"
+        }
+      ],
+      "description": "Eseesmart is the only sliding lock in this guide that prints a temperature range, a cycle test and a static load together, and for a door that lives outdoors that makes it the best documented. It states -13 to 149 F, 15,000 lock and unlock cycles and a 250 pound static load, with an IP65 housing. The 2885 deep pocket version needs a door frame at least 1.8 inches (45 mm) wide, and Eseesmart sells a standard 2085 variant for narrower frames.\n\nBoth variants fit thicknesses from 7/8 to 4-3/4 inches, a wide window that covers most aluminium and vinyl sliders, and the reversible handle suits left and right opening doors. A paper drilling template ships in the box, so no chiselling is needed and you only need a screwdriver. The lock stores up to 300 users and issues temporary codes remotely, through fingerprint, passcode, app, RFID card or backup key.\n\nBatteries are quoted at up to 8 months with low-power alerts and an emergency power-bank connection. The warranty is 24 months and Eseesmart offers free help confirming the size before purchase, which is worth using. A frame narrower than 1.8 inches rules out the 2885 and a buyer with no pocket measurement should not guess. Anyone who wants built-in WiFi should look at the eLinkSmart, and nobody should read the 250 pound figure as a break-in rating.",
+      "bestFor": "An aluminium or vinyl patio slider with a frame 1.8 inches or wider, where stated weather limits matter.",
+      "pros": [
+        "Prints -13 to 149 F, 15,000 cycles and a 250 pound static load",
+        "Fits thicknesses from 7/8 to 4-3/4 inches with a paper drilling template",
+        "Stores up to 300 users with remotely issued temporary codes",
+        "24-month warranty is longer than most rivals here state"
+      ],
+      "cons": [
+        "The 2885 version needs a frame at least 1.8 inches wide",
+        "Eight months of battery is quoted with no stated openings per day",
+        "The 250 pound load is a mechanical figure, not a break-in rating"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0DYJ8B9MC?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51uLqU-pnDL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FH3QTFTV",
+      "badge": "Best for built-in WiFi and adapter sets",
+      "name": "eLinkSmart 2885 Sliding Door Lock with Built-in WiFi",
+      "specs": [
+        "Built-in WiFi, no hub",
+        "5 adapter sets, 22 to 110 mm thickness",
+        "Lock width 36 mm, frame 40 mm minimum",
+        "All-steel dual hook",
+        "4 AAA, up to 12 months"
+      ],
+      "specList": [
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, Tuya app, no hub"
+        },
+        {
+          "label": "Adapter sets",
+          "value": "5, covering 22 to 110 mm thickness"
+        },
+        {
+          "label": "Lock width",
+          "value": "36 mm (1.42 inches)"
+        },
+        {
+          "label": "Minimum frame width",
+          "value": "40 mm (1.57 inches)"
+        },
+        {
+          "label": "Latch",
+          "value": "All-steel dual hook"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AAA, up to 12 months"
+        },
+        {
+          "label": "Install time",
+          "value": "10 to 15 minutes"
+        },
+        {
+          "label": "Returns",
+          "value": "30 days, 180 day replacement"
+        }
+      ],
+      "description": "eLinkSmart is the pick for a narrow frame, because the lock is only 36 mm wide and needs a door frame of just 40 mm, the slimmest requirement here. It ships with five adapter sets that cover door thicknesses from 22 to 110 mm in five steps, which means a buyer does not have to guess a single figure. That is a thoughtful solution to the fit problem this category suffers from.\n\nThe all-steel dual-hook mechanism is described as resisting forced entry far better than standard latches, a comparison with no baseline, so judge it on the steel and the keeper instead. Built-in WiFi connects directly to the Tuya app with no hub, with one-time, temporary and scheduled access, and the reversible handle fits left and right doors. It is designed for aluminium frame patio and balcony glass doors, and installs in 10 to 15 minutes with only a screwdriver and no drilling.\n\nFour AAA cells are quoted at up to 12 months, with no use rate, and no weather range or cycle test is printed. That leaves the Eseesmart ahead for a door that faces the weather. Returns are accepted within 30 days and defects are replaced within 180 days. Anyone with a vinyl or wooden slider should confirm the lock's fit with the seller, and anyone who needs a stated temperature range should choose the Eseesmart.",
+      "bestFor": "A narrow aluminium balcony or patio frame where the lock must fit in 40 mm and WiFi must be built in.",
+      "pros": [
+        "Needs only a 40 mm frame, the slimmest requirement in this guide",
+        "Five adapter sets cover 22 to 110 mm without a guess on thickness",
+        "Built-in WiFi reaches the Tuya app with no hub or bridge needed",
+        "Quoted at up to 12 months from 4 AAA cells, the longest claim here"
+      ],
+      "cons": [
+        "No temperature range or cycle test is printed for the weather side",
+        "Dual-hook strength claim has no baseline to check it against",
+        "Built for aluminium frames, so vinyl and wood need confirming"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0FH3QTFTV?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41LflOXlrpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HM7KNV69",
+      "badge": "Best for both mortise sizes in the box",
+      "name": "Zenivolt Slim Sliding Door Lock, 2085 and 2885 Mortise",
+      "specs": [
+        "2085 or 2885 mortise in the package",
+        "Operating range -13 to 149 F",
+        "IP65 protection",
+        "Over 8 months from 4 AAA",
+        "TTLock app, gateway sold separately"
+      ],
+      "specList": [
+        {
+          "label": "Mortise",
+          "value": "2085 or 2885, both in the package"
+        },
+        {
+          "label": "Backset",
+          "value": "20 mm or 28 mm"
+        },
+        {
+          "label": "Operating range",
+          "value": "-13 to 149 F"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AAA, over 8 months"
+        },
+        {
+          "label": "Emergency power",
+          "value": "Power port plus backup keys"
+        },
+        {
+          "label": "Remote access",
+          "value": "TTLock WiFi Gateway, sold separately"
+        },
+        {
+          "label": "Weight",
+          "value": "4 pounds"
+        }
+      ],
+      "description": "Zenivolt puts both a 2085 and a 2885 mortise in the package, with backsets of 20 mm and 28 mm, so a buyer unsure of the pocket depth does not have to choose before ordering. That removes the commonest failure in this category, and it is the reason this lock ranks above the Dhiedas and Keylesslife. Like the Eseesmart, it prints an operating range of -13 to 149 F and an IP65 rating.\n\nFingerprint, a TTLock app, authorised access, a fob card, a code or backup keys all open the door, and a 360 degree fingerprint reader is quoted at 0.5 seconds. Unlimited one-time codes, duration codes and recurring codes can be issued, which suits a rental with a patio. An app battery monitor, low battery alerts and an emergency power port add some insurance.\n\nBluetooth carries the app link, with over 8 months from four AAA cells, and remote access, voice control and logs need the TTLock WiFi Gateway sold separately. So the lock is a Bluetooth unit with a second purchase for remote reach. Frame width is not given as a number in the figures I could find, so measure it and compare with the pocket depth. A buyer who wants built-in WiFi should choose the eLinkSmart, and one who wants a stated load or cycle test should choose the Eseesmart.",
+      "bestFor": "A slider whose pocket depth you are unsure of, where both mortise sizes in the box remove a guess.",
+      "pros": [
+        "Ships with both 2085 and 2885 mortises, so pocket depth is no gamble",
+        "Prints -13 to 149 F and IP65 for an outdoor patio door exposure",
+        "Fingerprint, fob, code, app and backup keys all open the door",
+        "Emergency power port and low battery alerts back up the cells"
+      ],
+      "cons": [
+        "Remote access, voice and logs need the TTLock WiFi Gateway, sold separately",
+        "No frame width figure is printed beside the mortise sizes",
+        "Bluetooth link means the app only works nearby without the gateway"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0HM7KNV69?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41JE9nKG3CL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FPC79L1P",
+      "badge": "Best for a stated thickness and spindle",
+      "name": "JNZCH Sliding Glass Door Smart Mortise Lock",
+      "specs": [
+        "Door thickness 1-3/16 to 2-3/16 inches",
+        "Trimmable square spindle",
+        "IP65 waterproof housing",
+        "4 AA, up to 6 months",
+        "Remote unlock after a doorbell ring"
+      ],
+      "specList": [
+        {
+          "label": "Door thickness",
+          "value": "1-3/16 to 2-3/16 inches (30 to 55 mm)"
+        },
+        {
+          "label": "Spindle",
+          "value": "Square, 3-5/32 inches, trimmable"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA, up to 6 months"
+        },
+        {
+          "label": "Unlock methods",
+          "value": "Fingerprint, IC card, PIN, app, keys"
+        },
+        {
+          "label": "App",
+          "value": "Tuya"
+        },
+        {
+          "label": "Remote",
+          "value": "Unlock from anywhere after a doorbell ring"
+        },
+        {
+          "label": "PIN privacy",
+          "value": "Random digits before or after the code"
+        }
+      ],
+      "description": "JNZCH states a door thickness of 1-3/16 to 2-3/16 inches and tells you the square spindle starts at 3-5/32 inches and can be trimmed, which is the kind of mechanical detail that decides whether a handle set will close. That narrower thickness window than the Eseesmart's makes it a specialist for a standard slider, and a warning for a thick one. A sensor that glows green on a good scan and red on a failed one is a nice touch at the door.\n\nFingerprint, an IC card, a PIN, the companion app and keys all work, and the Tuya app supports remote unlock after a doorbell ring, plus one-time codes. A peek-proof PIN lets you add random digits before or after the real code. The housing is IP65 waterproof and the lock runs on four AA cells for up to 6 months, which is the shortest battery claim here.\n\nNo temperature range, frame width or cycle test is printed, so the weather and fit limits are partly unknown. Six months from four AA cells is a heavier refill than the Zenivolt's AAAs. A buyer with a thick vinyl door beyond 2-3/16 inches should choose the Eseesmart, and a buyer who needs a stated range for a frost-prone patio should choose the Zenivolt.",
+      "bestFor": "A standard thickness aluminium slider where a trimmable spindle and a stated thickness window are the fit data you need.",
+      "pros": [
+        "States 1-3/16 to 2-3/16 inch thickness and a trimmable spindle length",
+        "Sensor glows green on a good scan and red on a failed one at the door",
+        "Peek-proof PIN adds random digits around the real code to hide it",
+        "IP65 housing covers dust and water jets on a patio door"
+      ],
+      "cons": [
+        "No temperature range, frame width or cycle test is printed",
+        "Up to 6 months from 4 AA is the shortest battery claim here",
+        "Thickness window ends at 2-3/16 inches, so thick doors are out"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0FPC79L1P?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41j97Gs74PL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GJD7ZLKJ",
+      "badge": "Best for a large user list",
+      "name": "Keylesslife Sliding Door Smart Lock, 300 Users, 2085",
+      "specs": [
+        "300 users, 9 administrators",
+        "Thickness 22 to 120 mm",
+        "Frame width 38 mm or wider",
+        "4 AAA, 8 months standby",
+        "5 wrong entries lock it for 90 seconds"
+      ],
+      "specList": [
+        {
+          "label": "Users",
+          "value": "300, including 9 administrators"
+        },
+        {
+          "label": "Door thickness",
+          "value": "22 to 120 mm"
+        },
+        {
+          "label": "Minimum frame width",
+          "value": "38 mm (1.5 inches)"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AAA, 8 months standby"
+        },
+        {
+          "label": "Lockout",
+          "value": "90 seconds after 5 wrong entries"
+        },
+        {
+          "label": "Mortise",
+          "value": "Double hook 2085"
+        },
+        {
+          "label": "Warranty",
+          "value": "12 months"
+        },
+        {
+          "label": "Emergency power",
+          "value": "Mobile power bank"
+        }
+      ],
+      "description": "Keylesslife supports 300 users, with 9 administrators and 291 ordinary users, which is the clearest user hierarchy in this guide for a shared building or a small office with a patio door. It fits thicknesses from 22 to 120 mm and needs a door frame at least 38 mm wide, the second narrowest frame requirement here. The 2085 double hook mortise suits a standard US slider, but the pocket depth is yours to check.\n\nFingerprint, passcode, mobile app, RFID card and a backup key all open it, and the lock can be unlocked remotely by pressing 9 and then the pound key on the keypad or by using the Tuya app. Five invalid entries close the lock for 90 seconds and a tamper alarm sounds for forced attempts. Battery standby is quoted at 8 months from four AAA cells, with a mobile power source for emergencies.\n\nNo temperature range, weather rating or cycle test is printed, which leaves the outdoor questions open. The 12 month warranty and lifetime technical support are stated terms, and the warranty covers hardware, not the app. A buyer with a deep pocket 2885 door should choose the Eseesmart, and anyone who wants a stated range should look at the Zenivolt.",
+      "bestFor": "A shared patio door, small office or rental unit that needs many users and a clear admin hierarchy.",
+      "pros": [
+        "Holds 300 users with 9 administrators for shared access",
+        "Fits thicknesses from 22 to 120 mm with a 38 mm frame minimum",
+        "90 second lockout after 5 wrong entries slows a code guesser",
+        "Mobile power source gives an emergency route in when cells fail"
+      ],
+      "cons": [
+        "No temperature range, weather rating or cycle test is printed",
+        "Standby life of 8 months is not a use-rate figure, so it is a best case",
+        "The 2085 pocket only suits shallow pockets, so deep ones are out"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0GJD7ZLKJ?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41aVg1XmRoL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G19VGFDS",
+      "badge": "Best for the widest thickness window",
+      "name": "Dhiedas Fingerprint Sliding Glass Door Mortise Lock",
+      "specs": [
+        "Thickness 7/8 to 4-1/3 inches",
+        "Up to 300 users",
+        "Double hook mortise, reversible handle",
+        "4 AAA, up to 8 months typical",
+        "2 backup keys"
+      ],
+      "specList": [
+        {
+          "label": "Door thickness",
+          "value": "7/8 to 4-1/3 inches (22 to 110 mm)"
+        },
+        {
+          "label": "Users",
+          "value": "Up to 300"
+        },
+        {
+          "label": "Latch",
+          "value": "Double hook mortise"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AAA, up to 8 months of typical use"
+        },
+        {
+          "label": "Low battery",
+          "value": "Alert on the keypad and in the app"
+        },
+        {
+          "label": "Lockout",
+          "value": "90 seconds after 5 invalid entries"
+        },
+        {
+          "label": "Backup",
+          "value": "2 keys"
+        },
+        {
+          "label": "Warranty",
+          "value": "12 months"
+        }
+      ],
+      "description": "Dhiedas prints a door thickness of 7/8 to 4-1/3 inches, tied with the eLinkSmart's range for the widest here, and tells you to confirm three dimensions before ordering, which is the correct instruction for this category. The reversible handle fits left and right opening doors, and a double hook mortise does the closing. It supports 300 users, which is plenty for a family or a small shared space.\n\nFingerprint, RFID, passcodes, the app and two backup keys all open the door, and the app can generate one-time PIN codes. Dhiedas says a visitor entering 9 then the pound key lets you unlock remotely from the app with no WiFi or gateway, a claim I would not rely on, since a phone away from the door needs some path to the internet. Judge it as a Bluetooth lock with a code-driven prompt, and test it before you trust it.\n\nFour AAA cells give up to 8 months of typical use, with a low-battery alert on the keypad and in the app, and five invalid entries shut the lock for 90 seconds with a tamper alarm. A 12 month warranty is stated, and it covers hardware only. No temperature range, weather rating or cycle test is printed, so a patio in a hard climate is the weak case. A buyer who wants a stated range should choose the Eseesmart or Zenivolt, and one who wants built-in WiFi should choose the eLinkSmart.",
+      "bestFor": "A door of unknown thickness where the widest printed window and a long user list matter more than weather figures.",
+      "pros": [
+        "States 7/8 to 4-1/3 inch thickness, the widest window in this guide",
+        "Holds up to 300 users with fingerprint, card, code and app access",
+        "Low-battery alert shows on the keypad as well as in the app",
+        "Two backup keys come in the box for a flat-battery morning"
+      ],
+      "cons": [
+        "No temperature range, weather rating or cycle test is printed",
+        "Remote unlock with no WiFi or gateway is a claim that needs testing",
+        "The 12 month warranty is shorter than the Eseesmart's 24 months"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0G19VGFDS?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/51lt34jg+lL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Pocket depth, 2085 or 2885",
+      "explanation": "A sliding door lock body sits in a mortise pocket, and the two common depths are called 2085 and 2885, with backsets of 20 mm and 28 mm. The Eseesmart 2885 needs a frame at least 1.8 inches (45 mm) wide, the Keylesslife is built around a 2085, and the Zenivolt ships both in one box. A wrong depth leaves the lock body hanging out of the frame. Measure the pocket in the door edge before you order and buy the pocket you have. Two of the 6 picks, the Zenivolt and the Eseesmart family, address the 2085 and 2885 split directly, and the other 4 leave it to you. A tape measure and a photo of the door edge sent to the seller settles it before any money moves. Ignore any listing that says only fits most sliding doors."
+    },
+    {
+      "criterion": "Frame width and thickness",
+      "explanation": "Frame width is the narrowest number to clear: the eLinkSmart needs 40 mm, the Keylesslife 38 mm and the Eseesmart 2885 45 mm. Door thickness is the second: the JNZCH covers 1-3/16 to 2-3/16 inches, the Eseesmart 7/8 to 4-3/4 inches and the Keylesslife 22 to 120 mm. The eLinkSmart's five adapter sets cover 22 to 110 mm in steps. A lock that prints one range and not the other leaves you to find out. Frames narrower than 38 mm exclude all six, so very slim aluminium sliders may need a different mechanism altogether. Count the figures each lock prints: the eLinkSmart prints 4 fit numbers and the Zenivolt prints 2."
+    },
+    {
+      "criterion": "Weather and the outdoor face",
+      "explanation": "A slider lock sits on an outer face exposed to sun, frost and rain. The Eseesmart and Zenivolt print -13 to 149 F, and the JNZCH, Zenivolt and Eseesmart carry IP65. The Keylesslife and eLinkSmart print neither range nor rating in the figures I could find. A lock with a range is not a lock that will survive a mistake in the install, so seal the faceplate to the frame. Sun on a south-facing slider heats a dark handle well above the air temperature, so the 149 F ceiling is not a theoretical figure for every roof."
+    },
+    {
+      "criterion": "Battery, cells and emergency power",
+      "explanation": "Cell counts range from four AAA in the Keylesslife, Zenivolt and eLinkSmart to four AA in the JNZCH. Quoted lives are up to 12 months for the eLinkSmart, over 8 for the Zenivolt, 8 for the Eseesmart and 6 for the JNZCH. None attaches a use rate. The Eseesmart, Keylesslife and Zenivolt name a power-bank route in for a dead lock, and that matters on a patio door you rarely open. A slider is opened a few times a day at most, so the standby number is the one that matters and any claim with no use rate is a best case."
+    },
+    {
+      "criterion": "App platform and remote reach",
+      "explanation": "Most of these share a Tuya or TTLock back end, so features look alike. The eLinkSmart has built-in WiFi, the JNZCH and Keylesslife reach remote unlock through the Tuya app, and the Zenivolt needs a gateway sold separately for remote use. The Dhiedas claims remote unlock with no WiFi or gateway, which I would not rely on. Ask what the app does if the platform is retired, and keep the key route. Count the platforms: the 6 locks sit on 2 app families, so a platform shutdown would hit several brands at once. The key route is the part that survives. Of the 6, only the eLinkSmart prints a built-in WiFi radio, and 1 of 6 is a thin base for a remote feature."
+    },
+    {
+      "criterion": "Mechanism and who can force it",
+      "explanation": "A sliding door is as secure as its hook, keeper and track, whatever the smart panel says. The eLinkSmart describes an all-steel dual hook, the Keylesslife and Eseesmart name double hook mortises, and none states a grade or a pull-out figure. Eseesmart's 250 pound static load is a mechanical figure and not a break-in rating. A secondary bar in the track is still the cheapest upgrade a slider can have. The keeper screws into the opposite frame, and a stripped keeper screw is the real weak point on an old aluminium slider."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Fit information first",
+      "description": "Pocket depth, frame width and thickness were read for every lock, because a sliding lock that does not fit cannot be used. The Eseesmart, eLinkSmart and Keylesslife print a frame width, the Zenivolt prints both pockets, and the JNZCH prints a thickness window. A lock with fewer printed measurements scored lower, since the buyer carries the risk."
+    },
+    {
+      "title": "Weather and mechanical limits",
+      "description": "We read the temperature range, IP rating, cycle test and load for each lock. Only the Eseesmart prints all of them and the Zenivolt prints a range and IP65. No lock here was frozen, soaked or loaded by us, and the guide says so wherever a figure is missing."
+    },
+    {
+      "title": "What the cells do on a patio door",
+      "description": "Cell type, count, stated life and emergency power route were compared. A patio slider is opened rarely, so standby life matters more than openings per day. The eLinkSmart's 12 months and the Zenivolt's over 8 sit above the JNZCH's 6, and a lock with no emergency route would have lost points."
+    },
+    {
+      "title": "App platform honesty",
+      "description": "Remote claims were checked against what each lock needs. The eLinkSmart has built-in WiFi, the Zenivolt needs a gateway, and the Dhiedas claim of remote unlock with no WiFi or gateway was discounted. Platform sameness across Tuya and TTLock locks was treated as a reason to rank on mechanics."
+    },
+    {
+      "title": "How scores are built",
+      "description": "The Performance Score is an editorial judgement of fit data, weather limits, power and app honesty, informed by hands-on comparison of the published figures. It is not a lab result, and no load, cycle or temperature reading here is ours. A lock that prints more of its mechanical limits ranks above one with a longer feature list."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the pocket and frame",
+      "intro": "Open the door edge, measure the mortise pocket and the frame width, and let those two figures cut the list.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Deep pocket, frame 1.8 inches or wider",
+            "A 2885 mortise",
+            "Eseesmart 2885"
+          ],
+          [
+            "Unsure of pocket depth",
+            "Both mortises in the box",
+            "Zenivolt slim lock"
+          ],
+          [
+            "Frame as narrow as 40 mm",
+            "A 36 mm lock body",
+            "eLinkSmart 2885"
+          ],
+          [
+            "Frame 38 mm and a 2085 pocket",
+            "A shallow pocket mortise",
+            "Keylesslife 2085"
+          ],
+          [
+            "Standard 30 to 55 mm door",
+            "A stated thickness window",
+            "JNZCH smart mortise lock"
+          ]
+        ]
+      },
+      "note": "If none of the pockets matches yours, the lock is not for your door, and no app changes that."
+    },
+    {
+      "subheading": "Match the lock to the complaint",
+      "intro": "Patio owners complain about a few recurring things, each with a cause in the figures.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Lock body does not fit the pocket",
+            "Wrong mortise depth",
+            "Zenivolt, both 2085 and 2885"
+          ],
+          [
+            "Handle will not clear the door",
+            "Spindle length wrong",
+            "JNZCH, trimmable spindle"
+          ],
+          [
+            "Cells flat on a rarely used door",
+            "Low standby life or no port",
+            "eLinkSmart, up to 12 months"
+          ],
+          [
+            "Frost stops the panel",
+            "No printed cold range",
+            "Eseesmart, -13 F floor"
+          ],
+          [
+            "Cannot unlock from the office",
+            "Gateway sold separately",
+            "eLinkSmart, built-in WiFi"
+          ]
+        ]
+      },
+      "note": "Most sliding lock complaints are fit problems in disguise, so recheck the measurements first."
+    },
+    {
+      "subheading": "Built-in WiFi versus Bluetooth with a gateway",
+      "intro": "The radio sets how much extra hardware the patio door needs, and these cards compare the designs.",
+      "cards": [
+        {
+          "label": "eLinkSmart, built-in WiFi",
+          "text": "The eLinkSmart reaches the Tuya app directly, with one-time, temporary and scheduled codes and no hub."
+        },
+        {
+          "label": "Zenivolt, Bluetooth plus gateway",
+          "text": "The Zenivolt links by Bluetooth and needs the TTLock WiFi Gateway, sold separately, for remote access and voice."
+        },
+        {
+          "label": "JNZCH and Keylesslife, Tuya",
+          "text": "The JNZCH and Keylesslife both use the Tuya app and describe remote unlock, which still needs a route to the internet."
+        },
+        {
+          "label": "Eseesmart, app and codes",
+          "text": "The Eseesmart issues temporary codes remotely through its app and keeps fingerprint, card and key behind it."
+        }
+      ]
+    },
+    {
+      "subheading": "Door material and weather",
+      "intro": "Aluminium, vinyl and wood differ in how they take a mortise lock, and the weather side differs by pick.",
+      "table": {
+        "headers": [
+          "Your door",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Aluminium patio frame",
+            "A lock designed for aluminium",
+            "eLinkSmart 2885"
+          ],
+          [
+            "Aluminium, vinyl or wood",
+            "Adjustable spindles",
+            "Eseesmart 2885"
+          ],
+          [
+            "Frost-prone climate",
+            "A printed floor near -13 F",
+            "Zenivolt slim lock"
+          ],
+          [
+            "Covered balcony, mild climate",
+            "IP65 and a thickness window",
+            "JNZCH smart mortise lock"
+          ],
+          [
+            "Shared door, many users",
+            "A large user list",
+            "Keylesslife 2085"
+          ]
+        ]
+      },
+      "note": "A printed range tells you what the electronics are rated for, not how the frame ages."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower priced locks here print fewer limits, shown pick by pick.",
+      "cards": [
+        {
+          "label": "eLinkSmart",
+          "text": "The eLinkSmart gives up a printed weather range and cycle test, in exchange for built-in WiFi and five adapter sets."
+        },
+        {
+          "label": "Keylesslife",
+          "text": "The Keylesslife gives up a weather rating and a deep pocket option, in exchange for 300 users and a narrow frame fit."
+        },
+        {
+          "label": "JNZCH",
+          "text": "The JNZCH gives up a printed range and the shortest battery claim, in exchange for a trimmable spindle and green-red scan light."
+        },
+        {
+          "label": "Eseesmart and Zenivolt",
+          "text": "The Eseesmart and Zenivolt cost more and print a range, with the Eseesmart adding a cycle test and load."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "2085 or 2885 mortise",
+      "meaning": "These codes name the lock body size, with backsets of 20 mm and 28 mm. The Zenivolt ships both and the Eseesmart sells each as a variant.",
+      "watchFor": "A lock that names a code and no frame width."
+    },
+    {
+      "spec": "Frame width 40 mm minimum",
+      "meaning": "The eLinkSmart needs this width, the slimmest here, while the Eseesmart 2885 needs 45 mm. It is the figure that decides fit on a thin frame.",
+      "watchFor": "A lock with no frame width printed."
+    },
+    {
+      "spec": "Thickness 22 to 110 mm in 5 adapters",
+      "meaning": "The eLinkSmart covers this range with five adapter sets, which removes the thickness guess. Pick the set that matches your leaf.",
+      "watchFor": "A wide thickness range that needs parts you do not get."
+    },
+    {
+      "spec": "-13 to 149 F",
+      "meaning": "The Eseesmart and Zenivolt print this range for the electronics. It is a rating for operation, not a promise about the finish.",
+      "watchFor": "Locks that print IP65 and no temperature."
+    },
+    {
+      "spec": "15,000 cycles and 250 lb static load",
+      "meaning": "The Eseesmart prints these mechanical figures. A cycle test is a durability claim and a static load is a stress claim, not a break-in rating.",
+      "watchFor": "A load figure treated as security."
+    },
+    {
+      "spec": "Double hook",
+      "meaning": "The mortise throws a hook into the keeper on the opposite frame. It resists a pry better than a latch, and its value depends on the keeper.",
+      "watchFor": "Strength claims with no baseline."
+    },
+    {
+      "spec": "Remote unlock",
+      "meaning": "The Keylesslife and JNZCH describe it through the Tuya app, and the Zenivolt needs a gateway. Any remote claim needs an internet path.",
+      "watchFor": "A claim of remote unlock with no WiFi or gateway."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Clean the track and the keeper",
+      "interval": "Every season",
+      "why": "Grit in the track stops the Eseesmart's hook from seating in the keeper, and a lock that does not engage is only a handle. A vacuum and a dry brush are enough."
+    },
+    {
+      "task": "Check the faceplate seal",
+      "interval": "Every autumn",
+      "why": "The IP65 housing of the JNZCH and Zenivolt keeps out spray only if the seal against the frame is intact, and a gap lets water to the cells."
+    },
+    {
+      "task": "Test the power-bank route",
+      "interval": "Twice a year",
+      "why": "The Keylesslife and Zenivolt rely on an emergency power route for a flat lock, and a cable you cannot find is a locked patio. Keep the cable in the same drawer as the keys."
+    },
+    {
+      "task": "Change the AAA or AA cells together",
+      "interval": "At the first alert",
+      "why": "The eLinkSmart quotes 12 months and the JNZCH 6, so a mixed set triggers a second alert soon after the first."
+    },
+    {
+      "task": "Tighten the handle fixings",
+      "interval": "Once a year",
+      "why": "A trimmed spindle on the JNZCH loosens with use, and a handle that wobbles will strain the mortise."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Can I use a normal smart deadbolt on a sliding door?",
+      "a": "Almost never. A slider has a narrow frame and a hook mortise, and a deadbolt needs a bore through a thick door. The locks here replace the handle and mortise instead. Measure the pocket, the frame and the thickness before you order. Two of these locks sell a variant for each pocket size."
+    },
+    {
+      "q": "What do 2085 and 2885 mean?",
+      "a": "They name the mortise body size, with backsets of 20 mm and 28 mm. The Eseesmart 2885 needs a frame at least 1.8 inches wide and the Keylesslife is a 2085. The Zenivolt ships both in the box. Choose the depth your pocket has. A 2085 pocket cannot take the 2885 body, and a 2885 pocket leaves a 2085 body loose."
+    },
+    {
+      "q": "Will it work with a vinyl or wooden slider?",
+      "a": "The eLinkSmart is designed for aluminium frames and the Eseesmart names adjustable spindles for aluminium, vinyl and other frames. Others do not say. Ask the seller before you buy. A wood leaf may need extra chiselling. The eLinkSmart's five adapters help with thickness, not with material."
+    },
+    {
+      "q": "Do I need WiFi on a patio door lock?",
+      "a": "Only for remote unlock, and only the eLinkSmart has it built in. The Zenivolt needs a gateway for remote access and the Tuya locks route through an internet path. The fingerprint, code and card work locally on all of them. A patio door rarely needs a remote feature. Treat any remote claim with no stated route as unproven."
+    },
+    {
+      "q": "How secure is a smart sliding lock?",
+      "a": "As secure as the hook, keeper and track. None of these states a grade. The eLinkSmart describes an all-steel dual hook and the Eseesmart a 250 pound static load, neither of which is a break-in rating. A bar in the track is still worth fitting. Check that the keeper is screwed into solid metal on the opposite frame."
+    },
+    {
+      "q": "What happens when the batteries die?",
+      "a": "The Eseesmart, Keylesslife and Zenivolt name a power-bank route in, and every lock here has a backup key. The Eseesmart quotes 8 months and the eLinkSmart up to 12. Test the key and the power route when you install. A patio door is the one that nobody checks until the first frost."
+    },
+    {
+      "q": "Can it survive winter?",
+      "a": "The Eseesmart and Zenivolt print -13 to 149 F and IP65. The others print no range. A printed floor rates the electronics. Keep the track clear of ice, since a frozen hook is more likely than a failed panel. Wipe the track before each season starts."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
+      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+    },
+    {
+      "title": "Best Smart Home Hubs for Beginners",
+      "href": "/guide/best-smart-home-hub-for-beginners"
+    },
+    {
+      "title": "Best Smart Home Hubs for Local Control",
+      "href": "/guide/best-smart-home-hub-for-local-control"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    },
+    {
+      "title": "Best Video Doorbells Without a Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
+    },
+    {
+      "title": "Best Video Doorbells Without Wi-Fi",
+      "href": "/guide/best-video-doorbell-without-wifi"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/51uLqU-pnDL._SL500_.jpg"
+}

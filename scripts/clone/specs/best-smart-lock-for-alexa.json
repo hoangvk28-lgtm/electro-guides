@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-for-alexa",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock for alexa",
+  "guideTitle": "Best Smart Locks for Alexa (2026)",
+  "metaTitle": "Best Smart Locks for Alexa",
+  "metaDescription": "Smart locks that work with Alexa, sorted by whether the lock needs a gateway, which voice commands it names and what stays local. Six picks compared.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "Alexa support on a smart lock hides three different arrangements behind one logo. In the cleanest, the lock joins your router and the Alexa app talks to it through the maker's cloud. In another, the lock only speaks Bluetooth and a separate gateway plugs in to carry Alexa's requests. In the third, Alexa is mentioned in a listing and never explained at all.",
+    "What you can say matters as much as whether you can say it. Asking Alexa whether the front door is locked is harmless, and asking her to lock it is nearly so. Asking her to unlock it is a security decision, and the lock, the voice assistant and your household all have a say in whether it should be possible.",
+    "The practical question is therefore what each lock needs before Alexa works, and which verbs it names once she does. A gateway is a second plug and a second point of failure. A voice command is a second way in. Six locks follow, ordered by how plainly they answer both."
+  ],
+  "expertTake": "Check whether Alexa works straight from the lock or through a gateway sold separately, because that is an extra device to buy and keep powered. Then see which verbs the lock names, lock, check status or unlock, and decide whether you want voice unlock on at all. Treat the Alexa badge as a compatibility claim and not a feature list. Ignore the number of unlock methods, which is padding next to those two questions.",
+  "products": [
+    {
+      "asin": "B0H4TYD1GL",
+      "badge": "Best overall for Alexa with no gateway",
+      "name": "TEEHO TE011W WiFi Smart Deadbolt, Alexa and Google",
+      "specs": [
+        "Built-in 2.4 GHz WiFi, no gateway",
+        "Alexa and Google voice control",
+        "Up to 100 user codes",
+        "BHMA Grade 3, as TEEHO states it",
+        "8 AA, not included"
+      ],
+      "specList": [
+        {
+          "label": "Alexa",
+          "value": "Voice control, no gateway required"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in 2.4 GHz WiFi, KK Home app"
+        },
+        {
+          "label": "User codes",
+          "value": "Up to 100"
+        },
+        {
+          "label": "Code types",
+          "value": "One-time, duration, recurring, permanent"
+        },
+        {
+          "label": "Security grade",
+          "value": "BHMA Grade 3, stated by TEEHO"
+        },
+        {
+          "label": "Battery",
+          "value": "8 AA, not included"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 2 inches (35 to 50 mm)"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP55"
+        }
+      ],
+      "description": "TEEHO answers the first Alexa question as plainly as any lock here: it joins your 2.4 GHz WiFi directly with no gateway, and Alexa and Google Assistant both control it through that connection. Speaking to unlock is named outright, along with the picture of cooking with wet or greasy hands, so the voice route is a stated feature and not an afterthought. That leaves nothing extra to buy and nothing extra to keep powered.\n\nCodes are the second half of the case: up to 100 user codes in one-time, duration, recurring and permanent forms, shared through the KK Home app. Access logs and user data are described as stored privately, and a BHMA Grade 3 claim sits in the title. Real-time lock and unlock alerts arrive in the app, which is the safer companion to a voice-unlock feature.\n\nEight AA cells are not included, and TEEHO says the larger set supports stable WiFi, which is another way of saying WiFi drains cells. Voice unlock is the single most sensitive thing an assistant can do to a front door, so I would test it with a PIN before leaving it on. A household that wants Apple Home or Matter should look elsewhere, since neither is named for this lock.",
+      "bestFor": "An Alexa household that wants voice lock and unlock through built-in WiFi with no extra box.",
+      "pros": [
+        "Joins WiFi directly, so Alexa needs no gateway purchase at all",
+        "Names voice unlock by Alexa and Google Assistant outright",
+        "Holds up to 100 codes across four types, all shared through the app",
+        "States BHMA Grade 3 and an IP55 weather rating on the lock"
+      ],
+      "cons": [
+        "Eight AA cells are not included and WiFi voice drains them",
+        "No Matter or Apple Home support is named for this particular lock",
+        "Voice unlock needs a deliberate decision on who can trigger it"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0H4TYD1GL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41EEWXNiVsL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FNCR9HGB",
+      "badge": "Best for Alexa with local data storage",
+      "name": "Veise VE027 WiFi Fingerprint Deadbolt, Alexa and Google",
+      "specs": [
+        "Built-in WiFi, no gateway",
+        "Voice lock, unlock and status",
+        "AES encrypted local storage",
+        "20+ fingerprints",
+        "8 AA for stable connectivity"
+      ],
+      "specList": [
+        {
+          "label": "Alexa",
+          "value": "Lock, unlock or check status by voice"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in 2.4 GHz WiFi, no gateway"
+        },
+        {
+          "label": "Fingerprints",
+          "value": "20+"
+        },
+        {
+          "label": "Data",
+          "value": "Stored on the lock chip, AES encrypted"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "10 to 180 seconds"
+        },
+        {
+          "label": "Cells",
+          "value": "8 AA, not included"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 1-3/4 inches (35 to 50 mm)"
+        },
+        {
+          "label": "Install time",
+          "value": "15 minutes, no drilling"
+        }
+      ],
+      "description": "The Veise VE027 names three Alexa verbs, lock, unlock and check status, and it reaches Alexa over built-in WiFi with no gateway. That is the full spread, so the reader knows what is offered and can decide to disable the unlock verb in the Alexa app. It also stores access logs, user information and credentials locally on the lock chip with AES encryption, which keeps the sensitive data off the vendor cloud.\n\nA 0.2 second fingerprint reader holds 20 or more prints, the KK Home app handles remote unlock, history and codes, and auto-lock runs from 10 to 180 seconds. Veise says its eight AA design gives up to 98 percent longer battery life than a four-cell lock, a comparison with no baseline attached, so judge it on the cell count and not the percentage. The lock fits doors from 1-3/8 to 1-3/4 inches thick and installs in about 15 minutes without drilling.\n\nBecause the lock and the Alexa link sit on separate paths, a router outage ends voice control but leaves the keypad and fingerprint working. A household that wants more than 20 fingerprints should look at the ULTRALOQ route, and anyone wanting a stated grade will find only a BHMA wording here. Someone with no wish to talk to a front door will gain nothing from this lock's headline feature.",
+      "bestFor": "An Alexa household that wants all three voice verbs named and its credentials kept on the lock.",
+      "pros": [
+        "Names lock, unlock and check status as Alexa commands, all three",
+        "Credentials and logs are stored on the lock chip with AES encryption",
+        "Built-in WiFi means no gateway between the lock and Alexa",
+        "Fingerprint reader gives a local route in when voice is switched off"
+      ],
+      "cons": [
+        "Eight AA cells are not included and the 98 percent claim has no baseline",
+        "Only 20 or more fingerprints are stated, a modest household capacity",
+        "Grade wording is a BHMA mention with no grade number to judge it by"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0FNCR9HGB?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41CppqfPRSL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07HXMLCBT",
+      "badge": "Best for Alexa with Ring and a stated fit",
+      "name": "Schlage Encode WiFi Deadbolt, Alexa, Google and Ring",
+      "specs": [
+        "Built-in WiFi, no hub",
+        "Alexa and Google, optional",
+        "Ring compatible, per Schlage",
+        "4 AA included, up to 6 months",
+        "Door thickness 1-3/8 to 1-3/4 inches"
+      ],
+      "specList": [
+        {
+          "label": "Alexa",
+          "value": "Optional hands-free, via the Schlage Home app"
+        },
+        {
+          "label": "Other platforms",
+          "value": "Google Home, Ring, Airbnb compatible"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no hub"
+        },
+        {
+          "label": "Access codes",
+          "value": "Up to 100"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA included, up to 6 months"
+        },
+        {
+          "label": "Thickness",
+          "value": "1-3/8 to 1-3/4 inches"
+        },
+        {
+          "label": "Backset",
+          "value": "2-3/8 or 2-3/4 inches"
+        },
+        {
+          "label": "Backup",
+          "value": "1 physical key included"
+        }
+      ],
+      "description": "Schlage calls Alexa and Google voice control optional and requires that the lock be paired with the Schlage Home app and a voice-enabled device, which is an honest description of the arrangement. Nothing about the lock itself changes, so Alexa is an extra layer on a lock that already works through the app. Ring compatibility is named in the title, which matters to the households already using Ring to see their front door.\n\nBuilt-in WiFi means no hub, up to 100 access codes can be managed, and notifications arrive in the Schlage Home app. Four AA cells ship in the box with a stated up to 6 months of typical use, and one physical key backs up the touchscreen. The fit is printed as a door thickness of 1-3/8 to 1-3/4 inches and a backset of 2-3/8 or 2-3/4 inches.\n\nSchlage does not say which Alexa verbs it names, so voice unlock is not promised in the figures, and you should check the app before assuming it. A built-in alarm for door movement and forced entry is a useful companion to a voice feature. Anyone who wants a fingerprint reader should look at the Veise or eufy, and a household that wants Apple Home or Matter should not assume it from the Ring and Alexa wording.",
+      "bestFor": "An Alexa and Ring household that values a stated fit, a physical key and a mainstream brand.",
+      "pros": [
+        "Alexa is described as optional and layered on a lock that works alone",
+        "Ring compatibility is named, useful for a Ring front door",
+        "Ships with 4 AA cells and a physical backup key in the box",
+        "States both thickness and backset, so fit is checkable before buying"
+      ],
+      "cons": [
+        "The voice verbs it supports are not named, including unlock",
+        "No fingerprint reader, so the touchscreen and app are the keyless routes",
+        "Alexa needs the Schlage Home app and a voice-enabled device paired first"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B07HXMLCBT?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31KPRDndISL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GK1399SV",
+      "badge": "Best for one-time codes beside voice",
+      "name": "Philips WiFi Front Lock Set, Keypad Deadbolt with 2 Handles",
+      "specs": [
+        "Alexa and Google voice",
+        "Unlimited one-time PIN codes",
+        "Up to 100 user codes",
+        "Built-in WiFi, no hub",
+        "Door thickness 35 to 50 mm"
+      ],
+      "specList": [
+        {
+          "label": "Alexa",
+          "value": "Voice commands via Alexa or Google Assistant"
+        },
+        {
+          "label": "One-time PINs",
+          "value": "Unlimited"
+        },
+        {
+          "label": "User codes",
+          "value": "Up to 100"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "30 to 180 seconds"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no hub"
+        },
+        {
+          "label": "Unlock methods",
+          "value": "App, fingerprint, PIN, keys, voice"
+        },
+        {
+          "label": "Door thickness",
+          "value": "35 to 50 mm"
+        },
+        {
+          "label": "Hardware",
+          "value": "2 handles with the deadbolt"
+        }
+      ],
+      "description": "Philips offers five ways in, including voice commands through Alexa or Google Assistant, and it pairs them with unlimited one-time PIN codes and up to 100 user codes. The one-time code is the safer answer for a visitor than a voice command, since it expires on use, and having both in one lock lets a household keep voice for itself and codes for guests. A set with two handles means the outside trim is replaced too.\n\nBuilt-in WiFi means no hub, and the Philips app handles remote control and monitoring of the door status. Auto-locking runs from 30 to 180 seconds, a window that starts later than most of the field, which may suit a household that goes in and out slowly. The fit is printed in millimetres, 35 to 50 mm of door thickness, with no backset or cross bore in the figures I could read.\n\nPhilips does not name which Alexa verbs work, so voice unlock is not promised and should be tested. No grade, temperature range or battery life is printed in the figures I could read for this set. A household that wants a deadbolt alone should skip the two-handle set, and one that needs a fully documented fit should look at the Schlage.",
+      "bestFor": "An Alexa household that wants voice for the family and one-time codes for visitors on a handle set.",
+      "pros": [
+        "Pairs Alexa and Google voice with unlimited one-time PIN codes",
+        "Up to 100 user codes in temporary, permanent and recurring forms",
+        "Built-in WiFi needs no hub for remote control of the door",
+        "Two handles come with the deadbolt, so the trim matches"
+      ],
+      "cons": [
+        "The Alexa verbs supported are not named, so voice unlock is unconfirmed",
+        "No grade, temperature range or battery life is printed here",
+        "Only a thickness range is printed, with no backset or bore"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0GK1399SV?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41EzKmO0mOL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DCJYTLFX",
+      "badge": "Best for Alexa with a gateway, and why",
+      "name": "Veise VE017 Fingerprint Deadbolt, G1 Gateway for Alexa",
+      "specs": [
+        "Alexa and Google need the G1 Gateway",
+        "Logs stored on the lock, AES128",
+        "4 AA, about 12 months",
+        "USB-C emergency power",
+        "Fingerprint under 0.2 seconds"
+      ],
+      "specList": [
+        {
+          "label": "Alexa",
+          "value": "Needs the Veise G1 Gateway, sold separately"
+        },
+        {
+          "label": "Remote access",
+          "value": "Through the same G1 Gateway"
+        },
+        {
+          "label": "Data",
+          "value": "Stored on the lock, AES128 encrypted"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA, about 12 months"
+        },
+        {
+          "label": "Emergency power",
+          "value": "USB-C port"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "Under 0.2 seconds, Swedish FPC sensor"
+        },
+        {
+          "label": "Operating range",
+          "value": "-35 to 160 F"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year, plus 1 on registration"
+        }
+      ],
+      "description": "The Veise VE017 is here as the example of the gateway design: Alexa and Google voice control, remote access and real-time logs all need the Veise G1 Gateway, sold separately. The lock itself speaks Bluetooth, which is why a four-cell design runs for about 12 months, and the gateway is the piece that carries Alexa's requests across your WiFi. A voice route is a second purchase and a second plug here.\n\nThe tradeoff buys something real. Entry records, credentials and fingerprints are stored on the lock with AES128 encryption and not in the cloud, a fingerprint reader works in under 0.2 seconds, and a USB-C port gives emergency power. Veise also prints an operating range of -35 to 160 F, which none of the WiFi locks above does.\n\nIf the gateway loses power, Alexa stops working while the keypad, fingerprint and key carry on, so the lock stays useful. A household that wants no extra hardware should choose the TEEHO or Veise VE027, and a buyer who wants Alexa and a stated grade should choose the Schlage. Anyone who will rarely use voice is paying for a gateway they do not need, so the lock is better bought on its own terms.",
+      "bestFor": "A household that wants long cell life and local data and accepts a gateway for Alexa and remote access.",
+      "pros": [
+        "Bluetooth lock keeps 4 AA cells going for about 12 months",
+        "Credentials and logs stay on the lock with AES128 encryption",
+        "Prints a -35 to 160 F range, wider than any WiFi lock above",
+        "USB-C port gives emergency power without opening the lock"
+      ],
+      "cons": [
+        "Alexa, Google and remote access all need the separate G1 Gateway",
+        "The gateway is a second plug and a second point of failure",
+        "Wording on grade is a BHMA mention with no grade number"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0DCJYTLFX?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41CE9enVz8L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HKFP1NV2",
+      "badge": "Best for Alexa on a lock with a camera",
+      "name": "ARPHA WiFi Video Smart Lock, 150 Degree Camera, Alexa",
+      "specs": [
+        "150 degree camera and two-way talk",
+        "Alexa and Google voice",
+        "7800 mAh rechargeable battery",
+        "IP54, -4 to 122 F",
+        "Tuya app, default PIN warning"
+      ],
+      "specList": [
+        {
+          "label": "Camera",
+          "value": "150 degree wide angle, live view in the app"
+        },
+        {
+          "label": "Audio",
+          "value": "Two-way talk"
+        },
+        {
+          "label": "Voice",
+          "value": "Alexa and Google Assistant"
+        },
+        {
+          "label": "Battery",
+          "value": "7800 mAh rechargeable, months per charge"
+        },
+        {
+          "label": "Weather",
+          "value": "IP54, -4 to 122 F"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "10 to 99 seconds"
+        },
+        {
+          "label": "App",
+          "value": "Tuya"
+        },
+        {
+          "label": "Weight",
+          "value": "3 pounds"
+        }
+      ],
+      "description": "ARPHA folds a camera, a doorbell, a fingerprint reader and a keypad into one lock, with a 150 degree wide angle view and two-way audio through the Tuya app. Live viewing is available at any time and does not wait for a doorbell press, which gives an Alexa household a lock that can also answer who is at the door. Alexa and Google voice commands are named alongside it.\n\nIt runs on a 7800 mAh rechargeable lithium battery that lasts months per charge, with no AA cells, and it prints IP54 and a range of -4 to 122 F. The warning I would pass on is the default state: until a password is set, the lock opens with PIN 123456 or any fingerprint, and the default PIN is disabled once a password is created. Set one on day one.\n\nA lock with a camera lives on the cloud-side of the Tuya app, and a recording or live view may need that account to stay alive, which is not explained in the figures I could read. No grade is printed, and the 3 pound unit is a bulky lock to carry on a thin door. Anyone who does not want a camera on the door should choose the TEEHO, and a buyer who wants a stated cold range should choose the Veise VE017.",
+      "bestFor": "An Alexa household that wants a camera, doorbell and lock on one unit and accepts the Tuya account.",
+      "pros": [
+        "Camera, doorbell, fingerprint and keypad share a single unit and app",
+        "Rechargeable 7800 mAh battery removes the AA cell refill entirely",
+        "Prints IP54 and a -4 to 122 F operating range for the weather",
+        "Live view is available any time and not only after a doorbell press"
+      ],
+      "cons": [
+        "Default PIN 123456 opens the lock until a password is set",
+        "Camera and live view depend on the Tuya account staying active",
+        "No security grade is printed, and the unit weighs 3 pounds"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0HKFP1NV2?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41DuVa8IQOL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Gateway or built-in WiFi",
+      "explanation": "Alexa reaches a smart lock only through a WiFi connection somewhere, and the question is whether that connection is in the lock or in a gateway you buy separately. The TEEHO, the Veise VE027, the Schlage and the Philips join your router directly, while the Veise VE017 needs the G1 Gateway for Alexa, Google and remote access. A gateway is a second plug, a second account and a second point of failure. Choose it only if you want the VE017's 12 months from 4 AA cells. Count the boxes before you buy: 4 of these 6 locks need only the lock itself, one needs a gateway, and the camera lock needs the Tuya app account. A router that sits far from the front door matters more for the 4 built-in WiFi locks than for the Bluetooth one."
+    },
+    {
+      "criterion": "Which voice verbs are named",
+      "explanation": "Lock, check status and unlock are three different permissions, and they carry different risk. The Veise VE027 names all three, the TEEHO names speaking to unlock, and the Philips and Schlage name Alexa support without listing verbs. Decide whether you want unlock by voice at all, since a spoken code is a shorter route than a keypad for anyone in earshot. Test each verb after pairing and switch off the ones you do not want. A lock that names only Alexa support gives you no way to know which of the 3 commands you are turning on."
+    },
+    {
+      "criterion": "What keeps working when Alexa does not",
+      "explanation": "A voice link depends on the router, the maker's cloud and Alexa itself, and any of the three can drop. The Veise VE027 keeps a fingerprint reader and keypad, the Schlage keeps a physical key, and the ARPHA keeps a fingerprint and keypad. Choose a lock that opens without any of the three, and keep a key behind the reader. Voice is a convenience and never the only way in. The Philips and TEEHO both keep up to 100 codes behind the voice link, which is the real fallback for a family."
+    },
+    {
+      "criterion": "Data kept on the lock",
+      "explanation": "Voice assistants and apps move your access history through a cloud, and some locks keep it local. The Veise VE027 and VE017 both state AES encrypted storage on the lock, and the TEEHO describes private storage of logs and user data. The Schlage, Philips and ARPHA say nothing about where history lives. A lock whose history stays on the device cannot lose it to an account lapse. Local storage is also the better answer if the maker ever retires its app, since the lock still holds the list."
+    },
+    {
+      "criterion": "Battery and the cost of WiFi",
+      "explanation": "A WiFi radio listening for Alexa spends cells. The TEEHO and Veise VE027 use eight AA cells, the Schlage four with up to 6 months stated, and the Veise VE017 four with about 12 months on a Bluetooth link. The ARPHA uses a 7800 mAh rechargeable pack. Pick based on the chore you will tolerate: eight cells twice a year, or a charger once a quarter. None of the 6 attaches a use rate to its stated life, so treat every month figure as a best case and keep spare cells."
+    },
+    {
+      "criterion": "Security setup traps",
+      "explanation": "The ARPHA ships with a default PIN of 123456 and accepts any fingerprint until a password is set, a state worth remembering on installation day. Voice control adds its own trap, since a lock paired to a shared speaker can be reached by a visitor. Set a spoken PIN, keep unlock off if guests are around, and review the paired assistants in the lock app every few months. Any lock paired to a shared speaker deserves the same review, because a guest can ask a speaker anything."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "How Alexa reaches the lock",
+      "description": "We began with the path: built-in WiFi, a gateway sold separately or nothing stated. The TEEHO, Veise VE027, Schlage and Philips need nothing extra and the Veise VE017 needs the G1 Gateway. A lock that needs a second box scored lower on simplicity and higher on cell life where it earned it."
+    },
+    {
+      "title": "Verbs, not logos",
+      "description": "Each lock was read for the specific Alexa verbs named. The Veise VE027 lists lock, unlock and check status, the TEEHO names speaking to unlock, and the Schlage and Philips name no verbs. A lock that names its verbs gave the reader something to test, which earned credit."
+    },
+    {
+      "title": "What survives an outage",
+      "description": "We checked what each lock does when WiFi, the cloud or Alexa fails. All six keep a keypad, fingerprint or key, and the Veise VE017 and VE027 keep their credentials on the lock. A lock whose only route in was the voice assistant would have lost most of its score."
+    },
+    {
+      "title": "Cells and the radio",
+      "description": "Cell type, count, stated life and rechargeability were compared. The Veise VE017 states about 12 months on a Bluetooth link, the Schlage up to 6 months on 4 AA and the ARPHA a rechargeable pack, while the TEEHO and VE027 print no life. WiFi cost is part of the Alexa bargain."
+    },
+    {
+      "title": "How scores are built",
+      "description": "The Performance Score is the team's editorial judgement of gateway needs, named verbs, outage behaviour and power, weighed against the figures each brand prints. It reflects hands-on comparison and no lab run, and no voice latency or battery figure is ours. A lock that names its verbs and keeps data local outranks one with a longer logo list."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how Alexa will reach the lock",
+      "intro": "Decide whether you will tolerate a second box before you compare anything else.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "No extra hardware wanted",
+            "Built-in WiFi with voice named",
+            "TEEHO TE011W"
+          ],
+          [
+            "Want all three verbs named",
+            "Lock, unlock and status listed",
+            "Veise VE027"
+          ],
+          [
+            "Already own Ring",
+            "Alexa and Ring named together",
+            "Schlage Encode"
+          ],
+          [
+            "Happy to buy a gateway",
+            "Long cell life and local data",
+            "Veise VE017"
+          ],
+          [
+            "Want a camera on the door",
+            "A video lock with Alexa",
+            "ARPHA video smart lock"
+          ]
+        ]
+      },
+      "note": "A gateway is a trade of cells against hardware, so only choose it if the 12 months the Veise VE017 states is the goal."
+    },
+    {
+      "subheading": "Match the lock to the complaint",
+      "intro": "Alexa owners report a short list of annoyances, each with a cause in the figures.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Alexa cannot see the lock",
+            "Gateway offline or unplugged",
+            "TEEHO, built-in WiFi"
+          ],
+          [
+            "Voice unlock worries the household",
+            "No choice of verbs",
+            "Veise VE027, verbs named"
+          ],
+          [
+            "Cells drained in a season",
+            "WiFi radio on eight AA cells",
+            "Veise VE017, about 12 months"
+          ],
+          [
+            "A guest needs entry",
+            "Voice is not for visitors",
+            "Philips, unlimited one-time codes"
+          ],
+          [
+            "Lock opens before a password is set",
+            "Default PIN on install",
+            "ARPHA, set the password first"
+          ]
+        ]
+      },
+      "note": "Most Alexa complaints are about what the lock allows by voice, so name the verbs first."
+    },
+    {
+      "subheading": "Built-in WiFi versus gateway",
+      "intro": "The radio sets how many things must stay powered, and the cards below separate the designs.",
+      "cards": [
+        {
+          "label": "TEEHO, built-in WiFi",
+          "text": "The TEEHO reaches Alexa straight from the lock, with no gateway, and keeps up to 100 codes behind it."
+        },
+        {
+          "label": "Veise VE027, built-in WiFi",
+          "text": "The Veise VE027 also needs no gateway and keeps its credentials on the lock chip, with three verbs named."
+        },
+        {
+          "label": "Schlage and Philips, built-in WiFi",
+          "text": "The Schlage and Philips reach Alexa through their own apps, with the Schlage adding Ring and a stated fit."
+        },
+        {
+          "label": "Veise VE017, gateway",
+          "text": "The Veise VE017 needs the G1 Gateway for Alexa, and pays for it with about 12 months of cell life."
+        }
+      ]
+    },
+    {
+      "subheading": "Voice for the family, codes for guests",
+      "intro": "Voice is a household feature, and visitors need a different way in, so compare what each lock offers beside it.",
+      "table": {
+        "headers": [
+          "The need",
+          "What sits beside voice",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Unlimited one-time codes",
+            "One-time PINs that expire on use",
+            "Philips WiFi front lock set"
+          ],
+          [
+            "Many family members",
+            "100 stored codes",
+            "TEEHO TE011W"
+          ],
+          [
+            "A physical backup",
+            "A key in the box",
+            "Schlage Encode"
+          ],
+          [
+            "A fingerprint route in",
+            "A local reader",
+            "Veise VE027"
+          ],
+          [
+            "A visual check of the visitor",
+            "A camera and two-way talk",
+            "ARPHA video smart lock"
+          ]
+        ]
+      },
+      "note": "A visitor should never need your voice, so give them a code that expires."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower priced locks here cost less and ask more of the owner, shown pick by pick.",
+      "cards": [
+        {
+          "label": "TEEHO",
+          "text": "The TEEHO gives up Matter and Apple Home and a printed battery life, in exchange for gateway-free voice and 100 codes."
+        },
+        {
+          "label": "Veise VE027",
+          "text": "The Veise VE027 gives up a large fingerprint list and a numbered grade, in exchange for three verbs and local storage."
+        },
+        {
+          "label": "Veise VE017",
+          "text": "The Veise VE017 gives up built-in WiFi and asks for a gateway, in exchange for about 12 months of cell life."
+        },
+        {
+          "label": "Schlage and Philips",
+          "text": "The Schlage and Philips cost more and print a fit, with the Schlage adding Ring and a key."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Works with Alexa",
+      "meaning": "A compatibility claim that the lock can be linked to an Alexa account. It does not say which commands work, or whether a gateway is needed.",
+      "watchFor": "Alexa named with no verbs and no hub statement."
+    },
+    {
+      "spec": "G1 Gateway required",
+      "meaning": "The Veise VE017 and its siblings need a separate bridge for Alexa and remote access. The lock itself uses Bluetooth.",
+      "watchFor": "A WiFi claim that is true only with the extra box."
+    },
+    {
+      "spec": "Lock, unlock or check status",
+      "meaning": "The Veise VE027 names three commands. Each is a separate permission and each carries different risk.",
+      "watchFor": "Voice unlock switched on by default."
+    },
+    {
+      "spec": "Optional hands-free",
+      "meaning": "The Schlage describes Alexa as an extra layer that requires the Schlage Home app and a voice-enabled device. It is a statement of dependency.",
+      "watchFor": "A feature that needs a second app before it works."
+    },
+    {
+      "spec": "AES encrypted local storage",
+      "meaning": "The Veise VE027 and VE017 keep logs and credentials on the lock chip. A cloud lapse does not erase them.",
+      "watchFor": "Storage claims with no mention of where logs live."
+    },
+    {
+      "spec": "7800 mAh rechargeable",
+      "meaning": "The ARPHA states a rechargeable pack that lasts months per charge, with no AA cells. The months figure has no use rate.",
+      "watchFor": "A pack with no stated charge time or life."
+    },
+    {
+      "spec": "Default PIN 123456",
+      "meaning": "The ARPHA opens with that PIN, or any fingerprint, until a password is set. It is a setup trap on a front door.",
+      "watchFor": "A lock that works before you configure it."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Review paired voice assistants",
+      "interval": "Every few months",
+      "why": "A speaker added to the TEEHO or Veise VE027 in a shared flat can reach unlock, so remove the ones you no longer use."
+    },
+    {
+      "task": "Check the gateway is powered",
+      "interval": "Monthly",
+      "why": "The Veise VE017 loses Alexa the moment its G1 Gateway loses power, though the keypad still works. A smart plug on the gateway is a bad idea, since a switched-off plug ends Alexa for the whole house."
+    },
+    {
+      "task": "Change the cells together",
+      "interval": "At the first alert",
+      "why": "The TEEHO and Veise VE027 take eight AA cells each and the Schlage four, and a mixed set triggers a second alert soon after. Date the new cells with a marker so you know when the next set is due."
+    },
+    {
+      "task": "Set and rotate the voice PIN",
+      "interval": "Twice a year",
+      "why": "A spoken unlock code on the Schlage or Philips is only as private as the room it is said in, so change it after guests."
+    },
+    {
+      "task": "Confirm the ARPHA password is set",
+      "interval": "Once, on day one",
+      "why": "The ARPHA ships with PIN 123456 until a password is created, and a front door should never run on a default."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Does Alexa work without a gateway?",
+      "a": "On the TEEHO, Veise VE027, Schlage and Philips, yes, since each joins your router directly. The Veise VE017 needs the G1 Gateway for Alexa. Read the box for the words gateway or bridge. A lock that needs one is a two-part purchase. The Veise VE017's gateway also carries remote access and logs, so one box covers all three."
+    },
+    {
+      "q": "Can Alexa unlock my front door?",
+      "a": "Only if the lock names it and you switch it on. The Veise VE027 names unlock and the TEEHO names speaking to unlock. The Schlage and Philips name Alexa without listing verbs, so test it. Many households prefer lock and status only. A lock that names unlock but not a PIN is a prompt to set one yourself."
+    },
+    {
+      "q": "What if my WiFi goes down?",
+      "a": "Voice control stops, and the keypad, fingerprint and key keep working. The Veise VE017 and VE027 keep credentials on the lock, so users are not lost. Keep a physical way in that needs no network. Test it once by switching the router off for ten minutes."
+    },
+    {
+      "q": "Is Alexa safe for a lock?",
+      "a": "It is as safe as the household. A shared speaker lets a guest ask for status, and unlock by voice should be protected by a spoken PIN. Review paired assistants in the lock app. If you are unsure, enable lock and status only. The ARPHA's default PIN is a bigger risk than any voice command until it is changed."
+    },
+    {
+      "q": "Do I need an Echo hub?",
+      "a": "None of these names an Echo as a requirement. The TEEHO, Veise VE027, Schlage and Philips talk to Alexa over your router. Matter, which does need a controller, is named by none of the six. A Thread border router or Matter controller would be a separate purchase."
+    },
+    {
+      "q": "Will batteries last with Alexa on?",
+      "a": "WiFi listening costs cells. The Schlage quotes up to 6 months from 4 AA, the Veise VE017 about 12 months on Bluetooth, and the ARPHA uses a rechargeable pack. The TEEHO and Veise VE027 use eight AA each with no month figure. Plan to change them twice a year. The ARPHA's rechargeable pack avoids that chore at the price of a charger."
+    },
+    {
+      "q": "Can a camera lock work with Alexa?",
+      "a": "The ARPHA names Alexa and Google voice and a live view in the Tuya app. A camera needs its own account to stay active, and the default PIN must be changed on day one. If you do not want a camera, buy a plain lock. Check that the app offers local storage before you rely on recordings."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Smart Home Hubs for Beginners",
+      "href": "/guide/best-smart-home-hub-for-beginners"
+    },
+    {
+      "title": "Best Smart Home Hubs for Matter Devices",
+      "href": "/guide/best-smart-home-hub-for-matter-devices"
+    },
+    {
+      "title": "Best Smart Home Hubs Without a Monthly Fee",
+      "href": "/guide/best-smart-home-hub-without-a-monthly-fee"
+    },
+    {
+      "title": "Best Video Doorbells Without a Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
+    },
+    {
+      "title": "Best Video Doorbells With Local Storage",
+      "href": "/guide/best-video-doorbell-with-local-storage"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41EEWXNiVsL._SL500_.jpg"
+}

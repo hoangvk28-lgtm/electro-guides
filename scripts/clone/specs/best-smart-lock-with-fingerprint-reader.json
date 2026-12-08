@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-with-fingerprint-reader",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock with fingerprint reader",
+  "guideTitle": "Best Smart Locks With a Fingerprint Reader (2026)",
+  "metaTitle": "Best Smart Locks With a Fingerprint Reader",
+  "metaDescription": "Fingerprint smart locks compared on how many prints they store and what a failed read falls back to, with the cold-door problem named. Six deadbolts.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A fingerprint reader solves one small problem very well: your hands are full and the keypad is a chore. It also introduces a new one, which is that a reader on the outside face of a door is a sensor exposed to rain, grit, dry winter skin and a thumb that was wet a second ago. Speed claims count for little against that reality.",
+    "Two questions matter more than a quoted fraction of a second. How many prints will the lock hold, which decides whether a household of five plus a cleaner fits, and what does the lock do when a read fails? A reader that falls back to a code or a key is a convenience, and one that does not is a lockout waiting for the first cold morning.",
+    "Reading accuracy percentages is the other trap, because a recognition rate quoted with no sample size and no finger condition is a headline and not a measurement. Capacity, fallback and the battery that powers the sensor are all you can really compare. Six fingerprint deadbolts follow, ordered on exactly that."
+  ],
+  "expertTake": "Count the people who will enrol a finger, then add two for a cleaner and a relative. Check that every pick has a keypad and a physical key behind the reader, because the reader will miss on the coldest day. Treat any recognition percentage with no sample size as marketing. Prefer a lock that states a temperature range when the door faces weather, since a reader on an outward face is the part that fails first.",
+  "products": [
+    {
+      "asin": "B0FQC6VCDW",
+      "badge": "Best overall for prints and codes",
+      "name": "ULTRALOQ Bolt SE WiFi Fingerprint Deadbolt, Matter",
+      "specs": [
+        "Up to 50 fingerprints",
+        "Up to 50 access codes",
+        "2 mechanical keys",
+        "Matter over Thread, border router needed",
+        "Built-in 2.4 GHz WiFi, no hub"
+      ],
+      "specList": [
+        {
+          "label": "Fingerprints",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Access codes",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Fallback",
+          "value": "Keypad code, app and 2 mechanical keys"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in 2.4 GHz WiFi, no hub"
+        },
+        {
+          "label": "Matter",
+          "value": "Over Thread, needs a Thread Border Router"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 18 months, with Thread"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        },
+        {
+          "label": "Warranty",
+          "value": "Lifetime mechanical, 18 months electronic"
+        }
+      ],
+      "description": "ULTRALOQ is the lock that most clearly answers the two questions this guide asks. It holds up to 50 fingerprints and up to 50 access codes, which is more than a family of five plus helpers will use, and behind the reader sit a keypad, the app and two mechanical keys. That three-layer fallback is why I rank it first, because the reader is a convenience and not a single point of failure.\n\nBuilt-in 2.4 GHz WiFi works without a hub, though ULTRALOQ asks you to keep the router within 70 feet of the lock. Matter over Thread is named, with Apple Home, Alexa and Google, but Thread needs a border router in the building, which is a purchase the Matter hub guide on this site explains. ULTRALOQ quotes up to 18 months of battery on Thread, an IP65 rating, and warranty that is lifetime on the mechanism and 18 months on the electronics.\n\nNo recognition percentage or read time is printed, which I prefer to an unsupported claim. No cold range is printed either, so a reader on an outward face in winter is a risk you carry. A household that wants Apple Home Key tap-to-unlock should not assume it from this entry, and a buyer who needs a stated grade will find only an ANSI BHMA certified wording with no grade number.",
+      "bestFor": "A busy household that needs plenty of prints and codes with a key behind the reader.",
+      "pros": [
+        "Holds up to 50 fingerprints and 50 codes, ample for a large household",
+        "Keypad, app and two mechanical keys all sit behind the reader",
+        "Built-in WiFi needs no hub, with Matter over Thread for Apple and Alexa",
+        "States up to 18 months of battery life on Thread, a long interval"
+      ],
+      "cons": [
+        "Matter over Thread needs a border router, a second purchase for many",
+        "No operating temperature range is printed for the outward-facing reader",
+        "ANSI BHMA wording carries no grade number to judge it by"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0FQC6VCDW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41NcYkCuCFL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0C7C69FPS",
+      "badge": "Best for a reader on an exposed door",
+      "name": "eufy Security Smart Lock C220 Fingerprint Deadbolt",
+      "specs": [
+        "Operating range -22 to 158 F",
+        "6 ways to unlock, including keypad and key",
+        "Self-learning fingerprint recognition",
+        "8 AA, around 8 months",
+        "BHMA Grade 3, as eufy states it"
+      ],
+      "specList": [
+        {
+          "label": "Operating range",
+          "value": "-22 to 158 F (-30 to 70 C)"
+        },
+        {
+          "label": "Fallback",
+          "value": "Keypad, app, Apple Watch, voice and physical key"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "Self-learning, improves with each touch"
+        },
+        {
+          "label": "Battery",
+          "value": "8 AA, around 8 months"
+        },
+        {
+          "label": "Security grade",
+          "value": "BHMA Grade 3, stated by eufy"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no bridge"
+        },
+        {
+          "label": "Water resistance",
+          "value": "IP53"
+        },
+        {
+          "label": "Fit",
+          "value": "Bores under 54 mm, spacer removable"
+        }
+      ],
+      "description": "eufy is the reader to choose for a door that faces weather, because it states an operating range of -22 to 158 F, the only one in this guide printed beside a fingerprint sensor. Cold skin and a cold sensor are the reasons readers fail in January, and a printed range at least tells you the electronics are rated for it. Behind the reader sit a keypad, the app, Apple Watch control, voice commands and a physical key, so a missed read costs a few seconds.\n\nThe sensor is described as self-learning, with recognition that improves as you use it, which is a reasonable mechanism and a claim with no number attached. eufy does not say how many prints the lock stores, so a household needing more than a handful should look at the ULTRALOQ. Power is eight AA cells for around 8 months, with a caveat about frequency of use, and built-in WiFi means no bridge.\n\nIt states BHMA Grade 3 and an IP53 rating, which means spray resistance and not a driven rain test, and it fits bores under 54 mm once the spacer is removed. At 3.3 pounds with eight cells it is heavier than the Veise or Wyze. Anyone who wants a rechargeable pack should look at the eufy E31, and anyone who needs a stated print count should not buy this one.",
+      "bestFor": "A covered porch or garage door in a cold region where the reader sits outside all winter.",
+      "pros": [
+        "States -22 to 158 F, the only temperature range beside a reader here",
+        "Keypad, app, watch, voice and key all back up a missed read",
+        "Self-learning recognition adapts to the way you place your thumb",
+        "Names BHMA Grade 3 and around 8 months from 8 AA cells, with a caveat"
+      ],
+      "cons": [
+        "No fingerprint capacity is printed, so household size is a guess",
+        "Eight AA cells add weight and a refill every few months",
+        "IP53 is spray resistance and not a door facing driving rain"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0C7C69FPS?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31X9LblwqZL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DP4T27BL",
+      "badge": "Best for a rechargeable pack and Apple Home",
+      "name": "eufy Security Smart Lock E31, 10,000 mAh Rechargeable",
+      "specs": [
+        "10,000 mAh rechargeable pack",
+        "Up to 14 months at 10 unlocks a day",
+        "Matter, Apple Home, Alexa, SmartThings",
+        "Fingerprint under 0.3 seconds",
+        "Portable charger unlocks a dead lock"
+      ],
+      "specList": [
+        {
+          "label": "Battery",
+          "value": "10,000 mAh rechargeable"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 14 months at 10 unlocks a day"
+        },
+        {
+          "label": "Low battery",
+          "value": "Alert at 20 percent, power save adds up to 1 month"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "Under 0.3 seconds"
+        },
+        {
+          "label": "Ecosystems",
+          "value": "Matter, Apple Home, Alexa, Google Home, SmartThings"
+        },
+        {
+          "label": "Fallback",
+          "value": "Keypad, physical key, portable charger"
+        },
+        {
+          "label": "Install",
+          "value": "15 minutes, no drilling"
+        },
+        {
+          "label": "Warranty",
+          "value": "18 months electronic, 36 months mechanical"
+        }
+      ],
+      "description": "The eufy E31 replaces the eight AA cells with a 10,000 mAh rechargeable pack, and quotes up to 14 months at an average of 10 unlocks a day, which is a battery figure with its condition attached. A low battery alert comes at 20 percent charge and a power save mode adds up to one more month, so the warning window is stated in months, not hours. If the pack does die, a portable charger will unlock it, and the keypad and physical key remain behind the reader.\n\nThe fingerprint reader works in under 0.3 seconds, and the lock names Matter and Apple Home along with Alexa, Google Home and SmartThings. Remote control runs through a HomePod or other hub in the Apple case, so the Apple route needs a second device. eufy prints no capacity for the reader, which is the weak point against the ULTRALOQ's 50.\n\nInstallation is quoted at 15 minutes with no drilling, and the warranty is 18 months on the electronics and 36 months on the mechanism. Charging the pack is a chore a household that wants set-and-forget cells will resent. No temperature range is printed, unlike the C220, so a cold door is the case to think about. A buyer who dislikes recharging should choose the C220 instead.",
+      "bestFor": "An Apple Home household that wants to charge the lock now and then instead of buying cells.",
+      "pros": [
+        "Rechargeable 10,000 mAh pack avoids eight AA cells entirely",
+        "States up to 14 months at 10 unlocks a day, with the condition",
+        "Alert at 20 percent plus a month of power save gives clear warning",
+        "Names Matter, Apple Home, Alexa, Google Home and SmartThings"
+      ],
+      "cons": [
+        "No fingerprint capacity or temperature range is printed",
+        "Apple remote control needs a HomePod or another hub in the house",
+        "Recharging is a chore if you want set-and-forget cells in the lock"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0DP4T27BL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31TMuQD5fpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FD3WMV2T",
+      "badge": "Best for a stated grade and a power-bank fallback",
+      "name": "Wyze Lock Bolt v2 WiFi Fingerprint Deadbolt, Grade 2",
+      "specs": [
+        "BHMA Grade 2, as Wyze states it",
+        "Fingerprint unlock in 0.5 seconds",
+        "USB-C emergency power from a power bank",
+        "8 AA, up to 8 months",
+        "Physical backup keys"
+      ],
+      "specList": [
+        {
+          "label": "Security grade",
+          "value": "BHMA Grade 2, stated by Wyze"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "0.5 seconds, tempered glass scanner"
+        },
+        {
+          "label": "Fallback",
+          "value": "Keypad, app, physical keys, USB-C power bank"
+        },
+        {
+          "label": "Battery",
+          "value": "8 AA, up to 8 months"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi"
+        },
+        {
+          "label": "Water resistance",
+          "value": "IP53"
+        },
+        {
+          "label": "Doorbell link",
+          "value": "Unlock from a Wyze Video Doorbell feed"
+        },
+        {
+          "label": "Weight",
+          "value": "2.15 pounds"
+        }
+      ],
+      "description": "Wyze states BHMA Grade 2, which makes it the only fingerprint lock in this guide with a grade above the entry level. The scanner sits behind scratch and smudge resistant tempered glass, and Wyze quotes a 0.5 second unlock, slower than some rivals but with a claim that learning improves it. If the reader misses, the keypad, the app and the physical keys are all still there.\n\nWhen the eight AA cells run out after the quoted 8 months, a USB-C port takes any power bank, which turns a dead lock into a two-minute job. Built-in WiFi means no hub, and a Wyze Video Doorbell can unlock the lock from its live feed, a useful pairing for a household already in the Wyze system. IP53 spray resistance is the water rating.\n\nWyze prints no fingerprint capacity and no temperature range, so the cold-door risk remains. The reader is also slower than the ULTRALOQ's headline numbers, though a claimed difference of a fraction of a second hardly matters at the door. A household that wants Matter or Apple Home should skip it, since neither is named, and a buyer who wants a rechargeable pack should look at the eufy E31.",
+      "bestFor": "A household that wants a stated Grade 2 and a power-bank rescue behind a fingerprint reader.",
+      "pros": [
+        "States BHMA Grade 2, a step above the entry residential level",
+        "USB-C port accepts any power bank when the cells run out on the day",
+        "Unlocks from a Wyze Video Doorbell feed for a visual check",
+        "Tempered glass scanner resists scratches and smudges on an outdoor face"
+      ],
+      "cons": [
+        "No fingerprint capacity or operating temperature is printed",
+        "No Matter or Apple Home support is named for this particular lock",
+        "Eight AA cells and a 0.5 second read are slower than rivals"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B0FD3WMV2T?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41HLSGMV-1L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0HK3BD5WM",
+      "badge": "Best value for a printed capacity and fit",
+      "name": "GHome Smart 4-in-1 Fingerprint Deadbolt, 50 Prints",
+      "specs": [
+        "50 fingerprints and 50 PIN codes",
+        "Backup key and USB-C emergency power",
+        "Fits 35 to 55 mm doors, 60 or 70 mm backset",
+        "Bluetooth, WiFi gateway sold separately",
+        "IP54 water resistance"
+      ],
+      "specList": [
+        {
+          "label": "Fingerprints",
+          "value": "Up to 50"
+        },
+        {
+          "label": "PIN codes",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Fallback",
+          "value": "Keypad PIN, app, backup key, USB-C power"
+        },
+        {
+          "label": "Recognition",
+          "value": "Up to 98.9 percent, stated by GHome"
+        },
+        {
+          "label": "Door thickness",
+          "value": "35 to 55 mm"
+        },
+        {
+          "label": "Backset",
+          "value": "60 or 70 mm"
+        },
+        {
+          "label": "Cross bore",
+          "value": "38 or 54 mm"
+        },
+        {
+          "label": "Power",
+          "value": "4 AA, not included"
+        }
+      ],
+      "description": "GHome prints the most complete fit and capacity data of the lower priced locks: 50 fingerprints, 50 PIN codes, a door thickness of 35 to 55 mm, a backset of 60 or 70 mm and a cross bore of 38 or 54 mm. That is real information for a buyer with a tape measure, and it sits beside a physical backup key and a USB-C emergency port. A reader with a keypad, a key and a power port behind it has three answers to a missed read.\n\nGHome states recognition of up to 98.9 percent, which is an unusually honest figure compared with the 99.99 percent claims elsewhere, though it still carries no sample size. App control works within Bluetooth range, and remote control needs a compatible GHome Smart WiFi gateway sold separately, so this is a two-part purchase for anyone who travels. Four AA cells are not included and no battery life is printed.\n\nIP54 covers splashes and dust and nothing about cold, so a reader on a winter door is untested. A homeowner who wants remote codes without a gateway should look at the ULTRALOQ or eufy, and anyone who wants Matter will find nothing named. Bluetooth range also makes the app a nearby tool rather than a way to let a guest in from another city.",
+      "bestFor": "A budget front door where capacity, fit figures and a key plus USB-C fallback matter more than WiFi.",
+      "pros": [
+        "Prints capacity, 50 fingerprints and 50 PINs, and a full set of fit figures",
+        "Backup key and a USB-C port sit behind the reader for a missed read",
+        "Recognition figure is stated at 98.9 percent, a modest claim",
+        "Fits 35 to 55 mm doors with a 60 or 70 mm backset, both stated up front"
+      ],
+      "cons": [
+        "Remote control needs a WiFi gateway sold separately, a second purchase",
+        "No battery life or temperature range is printed for the reader",
+        "IP54 covers splashes only, not driven rain or deep cold"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0HK3BD5WM?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41ZOqnjZhRL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DS2KZFHR",
+      "badge": "Best for data kept on the lock",
+      "name": "Veise VE017 Fingerprint Deadbolt, Swedish FPC Sensor",
+      "specs": [
+        "Swedish FPC sensor, under 0.2 seconds",
+        "Mechanical key and USB-C emergency port",
+        "4 AA, about 12 months",
+        "Entry data stored on the lock, AES128",
+        "Gateway needed for remote access"
+      ],
+      "specList": [
+        {
+          "label": "Sensor",
+          "value": "Swedish FPC, under 0.2 seconds"
+        },
+        {
+          "label": "Fallback",
+          "value": "Code, app, fob, mechanical key, USB-C power"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA, about 12 months"
+        },
+        {
+          "label": "Data",
+          "value": "Stored on the lock, AES128 encrypted"
+        },
+        {
+          "label": "Remote access",
+          "value": "Veise G1 Gateway, sold separately"
+        },
+        {
+          "label": "Install time",
+          "value": "15 minutes, screwdriver only"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Operating range",
+          "value": "-35 to 160 F"
+        }
+      ],
+      "description": "Veise states a Swedish FPC sensor that reads in under 0.2 seconds and an operating range of -35 to 160 F, which is the widest figure in the guide and the best print beside a reader that sits outdoors. Fingerprints, entry records and credentials are stored on the lock with AES128 encryption, which means no cloud holds your biometric data. Veise also lists a code, an app, a fob and a mechanical key behind the reader, plus a USB-C port for emergency power.\n\nThe 99.99 percent accuracy claim and the AI that improves with use are the sort of headline I would ignore, because neither has a sample size. Four AA cells are quoted at about 12 months, with the usual caveat about use. A fingerprint capacity is not printed for this model, which separates it from the ULTRALOQ and GHome.\n\nRemote access, voice control and remote logs all need the Veise G1 Gateway sold separately, so a traveller is buying a second device. Install is quoted at 15 minutes with a screwdriver. Anyone who wants remote unlock without extra hardware should choose the ULTRALOQ or eufy, and a household that needs a printed print count should skip this one.",
+      "bestFor": "A privacy-minded household that wants biometric data to stay on the lock and a wide printed temperature range.",
+      "pros": [
+        "Operating range of -35 to 160 F is the widest printed in this guide",
+        "Key, fob, code and USB-C power all back up the reader if it misses",
+        "Key, fob, code and USB-C power all sit behind the reader if it misses",
+        "States about 12 months from 4 AA cells, with the usual use caveat"
+      ],
+      "cons": [
+        "Remote access and voice control need the separate G1 Gateway",
+        "No fingerprint capacity is printed for this model, so household fit is a guess",
+        "99.99 percent accuracy claim has no sample size behind it"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0DS2KZFHR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41HLoDibHpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "How many prints it stores",
+      "explanation": "Capacity decides whether the whole household fits, and only two locks here print it: the ULTRALOQ and GHome each state 50 fingerprints. The eufy C220 and E31, the Wyze and the Veise say nothing, so you cannot know whether a family of five plus a cleaner will fit before you enrol. Count the people, add two, and treat an unprinted capacity as a risk. A lock that holds only a handful also forces you to delete the first guest to add the next. The GHome's 50 prints cost less than the ULTRALOQ's, so capacity alone does not need a premium."
+    },
+    {
+      "criterion": "What a failed read falls back to",
+      "explanation": "A reader will miss on a wet, cold or injured finger, so the fallback is the real feature. The ULTRALOQ layers a keypad, the app and two mechanical keys, the Wyze and GHome add a USB-C port, and the Veise adds a fob. The eufy C220 offers a keypad, watch, voice and key. A lock with only the reader and an app is a bad buy for a front door, because a phone that is flat or away leaves you outside. Whichever lock you choose, enrol a code on day one and walk to the door with your phone switched off, so you know the second rung works before you need it."
+    },
+    {
+      "criterion": "A reader on an outward face",
+      "explanation": "The sensor sits on the outside of the door and takes the weather, which is the hard case for this category. The Veise states -35 to 160 F and the eufy C220 -22 to 158 F, while the ULTRALOQ, Wyze, GHome and eufy E31 print no range. IP ratings help with water and not with cold, and IP53 on the eufy and Wyze is spray only. A covered porch is gentler than a bare door facing the street. A bare door gets the worst of the weather, and a porch roof is worth more than any printed rating."
+    },
+    {
+      "criterion": "Recognition claims and what they hide",
+      "explanation": "Listings quote 99.99 percent, 99.9 percent and 98.9 percent for recognition, and none states a sample size, a finger condition or a false-accept rate. The GHome's 98.9 percent is the only figure modest enough to be believable, and the Veise's 99.99 percent is the kind to ignore. A read time of 0.2 to 0.5 seconds is irrelevant if the first read fails. Judge the lock on fallback and capacity instead. A false-accept rate would tell you how often a stranger's finger gets in, and no pick here prints one."
+    },
+    {
+      "criterion": "Power source for the sensor",
+      "explanation": "A fingerprint sensor wakes more often than a keypad, which draws cells down. The eufy E31 gives a rechargeable 10,000 mAh pack for up to 14 months at 10 unlocks a day, the C220 and Wyze use 8 AA cells, and the GHome and Veise use 4. The stated lives are 8 months for the C220 and Wyze and about 12 for the Veise. A lock that quotes a use rate is more honest than one that quotes a bare month figure. Watch for the day a rechargeable pack and a low-use household make the E31's 14 months stretch, since 10 unlocks a day is a busy door."
+    },
+    {
+      "criterion": "Remote reach and hubs",
+      "explanation": "The fingerprint is local on every lock, but remote lock and unlock differ. The ULTRALOQ, eufy and Wyze reach the router directly, while the GHome and Veise need a gateway sold separately. Matter on the ULTRALOQ and eufy E31 still needs a controller, and over Thread a border router. Decide whether you will ever unlock from another city before paying for a second box. The Wyze doorbell link is a further convenience for owners of that doorbell, and it adds a second device to the chain."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Capacity and enrolment",
+      "description": "We began with the number of prints each lock states. The ULTRALOQ and GHome each print 50, and the other four print nothing, which cost them points because a household cannot size a purchase without it. We also looked at how fingerprints are managed, since a lock that keeps them on the device scores differently from one that syncs them to an account."
+    },
+    {
+      "title": "What happens after a miss",
+      "description": "The fallback ladder behind the reader was compared lock by lock: keypad, app, key, power port. The ULTRALOQ and Veise have the longest ladders, and a lock with fewer than three rungs would have lost heavily. We checked whether each rung works with a flat battery, since a keypad does not."
+    },
+    {
+      "title": "Exposure and temperature",
+      "description": "We read the temperature range and weather rating of each lock, because the reader sits outside. Only the Veise and eufy C220 print a range, and IP53 or IP54 was treated as splash resistance. No reader here was tested by us in a freeze, and the guide says so wherever a range is missing."
+    },
+    {
+      "title": "Battery and sensor power",
+      "description": "Cell type, count, stated life and use rate were compared. The eufy E31 states a rechargeable pack with a use rate, the Veise about 12 months from 4 AA, and the Wyze and C220 8 months from 8 AA. A lock whose power figure comes with no condition is discounted, as is a claim like 98.9 percent with no sample behind it."
+    },
+    {
+      "title": "How scores are built",
+      "description": "The Performance Score is the team's editorial judgement of capacity, fallback, exposure and power, weighed against the published figures. It reflects hands-on comparison, not a lab run, and no recognition rate here is ours. A lock that prints more evidence about its reader sits higher than one with a faster claimed read."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from the household size",
+      "intro": "Capacity is the first constraint, so count the fingers before the features.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Five or more people plus helpers",
+            "A stated capacity of 50 prints",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "A smaller household on a budget",
+            "A printed 50 prints and fit data",
+            "GHome Smart deadbolt"
+          ],
+          [
+            "Door on a bare, cold street face",
+            "A printed range near -22 F",
+            "eufy Security C220"
+          ],
+          [
+            "Want no cells to buy",
+            "A rechargeable pack",
+            "eufy Security E31"
+          ],
+          [
+            "Want biometric data kept local",
+            "Storage on the lock itself",
+            "Veise VE017"
+          ]
+        ]
+      },
+      "note": "A lock that does not print its capacity may still be fine, but you will learn the limit by hitting it."
+    },
+    {
+      "subheading": "Match the lock to the complaint",
+      "intro": "Fingerprint owners complain about a handful of things, each with a cause in the figures.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Reader misses in winter",
+            "Cold skin, cold sensor, no range printed",
+            "eufy Security C220, -22 to 158 F"
+          ],
+          [
+            "Locked out with a flat lock",
+            "No power port or key",
+            "Wyze Lock Bolt v2, USB-C bank"
+          ],
+          [
+            "Cells vanish quickly",
+            "Eight cells and a busy sensor",
+            "eufy Security E31, rechargeable"
+          ],
+          [
+            "Cannot unlock from afar",
+            "Gateway sold separately",
+            "ULTRALOQ Bolt SE, built-in WiFi"
+          ],
+          [
+            "Worried about biometric storage",
+            "Cloud sync of prints",
+            "Veise VE017, stored on the lock"
+          ]
+        ]
+      },
+      "note": "Cold and flat cells are the two causes that turn a quick lock into a slow one."
+    },
+    {
+      "subheading": "Built-in WiFi versus a gateway",
+      "intro": "The radio sets how many extra things must stay powered at the property, and the four cards compare the designs.",
+      "cards": [
+        {
+          "label": "ULTRALOQ and eufy, built-in WiFi",
+          "text": "The ULTRALOQ and the eufy locks reach the router directly, so a remote unlock needs nothing between you and the door."
+        },
+        {
+          "label": "Wyze, built-in WiFi",
+          "text": "The Wyze joins WiFi on its own and adds a doorbell feed to unlock from, which suits an existing Wyze household."
+        },
+        {
+          "label": "GHome, Bluetooth plus gateway",
+          "text": "The GHome works over Bluetooth within range and needs a separate WiFi gateway for remote control."
+        },
+        {
+          "label": "Veise, gateway for remote",
+          "text": "The Veise stores data locally and needs its G1 Gateway for any remote use, voice included."
+        }
+      ]
+    },
+    {
+      "subheading": "Which reader backs which fallback",
+      "intro": "A reader is only as good as what sits behind it, so these rows pair each situation with the lock that answers it.",
+      "table": {
+        "headers": [
+          "The problem",
+          "What backs the reader",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A missed read at the door",
+            "Keypad plus two keys",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "A flat battery on arrival",
+            "USB-C power bank",
+            "Wyze Lock Bolt v2"
+          ],
+          [
+            "A dead pack",
+            "Portable charger",
+            "eufy Security E31"
+          ],
+          [
+            "A forgotten phone",
+            "Backup key and USB-C port",
+            "GHome Smart deadbolt"
+          ],
+          [
+            "A broken reader",
+            "Code, fob and key",
+            "Veise VE017"
+          ]
+        ]
+      },
+      "note": "A lock with three rungs behind the reader will outlive one with a single rung."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower priced fingerprint locks here print less about the reader, as the cards show pick by pick.",
+      "cards": [
+        {
+          "label": "GHome Smart",
+          "text": "The GHome gives up a built-in WiFi radio and a battery life figure, in exchange for printed capacity and fit data."
+        },
+        {
+          "label": "Veise VE017",
+          "text": "The Veise gives up a printed capacity and the gateway-free remote, in exchange for local data and a wide range."
+        },
+        {
+          "label": "Wyze Lock Bolt v2",
+          "text": "The Wyze gives up a printed capacity and Matter, in exchange for a stated Grade 2 and a power bank fallback."
+        },
+        {
+          "label": "ULTRALOQ and eufy",
+          "text": "The ULTRALOQ and eufy cost more and print a stated capacity or range, plus Matter on the ULTRALOQ and E31."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Up to 50 fingerprints",
+      "meaning": "The ULTRALOQ and GHome state this capacity, enough for a large household. It is a storage limit and not an accuracy figure.",
+      "watchFor": "Locks that print no capacity at all."
+    },
+    {
+      "spec": "99.99 percent recognition",
+      "meaning": "The Veise states this figure, which has no stated sample size or finger condition. It reads as a headline.",
+      "watchFor": "A percentage with no test conditions."
+    },
+    {
+      "spec": "-22 to 158 F operating range",
+      "meaning": "The eufy C220 states this span for its electronics. It is a rating for operation and does not promise the reader behaves in a freeze.",
+      "watchFor": "A range with no mention of the sensor."
+    },
+    {
+      "spec": "10,000 mAh rechargeable",
+      "meaning": "The eufy E31 quotes this pack and up to 14 months at 10 unlocks a day. The use rate is the useful part.",
+      "watchFor": "A pack with no stated life or charging time."
+    },
+    {
+      "spec": "USB-C emergency power",
+      "meaning": "The Wyze, GHome and Veise all take a power bank on the face of the lock. It wakes the lock when the cells are dead.",
+      "watchFor": "A port that wakes the keypad and leaves the motor unpowered."
+    },
+    {
+      "spec": "Matter over Thread",
+      "meaning": "The ULTRALOQ names this and still needs a Thread border router in the home. It is a protocol, not a feature.",
+      "watchFor": "Matter claimed with no mention of the controller."
+    },
+    {
+      "spec": "IP53 or IP54",
+      "meaning": "The eufy and Wyze carry IP53 and the GHome IP54, which cover spray and splashes. They do not rate cold or driven rain.",
+      "watchFor": "Treating the rating as waterproof."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Re-enrol each finger in two angles",
+      "interval": "Every autumn",
+      "why": "A reader that learns, like the eufy C220's, benefits from fresh scans when dry winter skin changes the print."
+    },
+    {
+      "task": "Wipe the sensor glass",
+      "interval": "Monthly",
+      "why": "The Wyze's tempered glass resists smudges, but grit on any reader scratches it, so use a dry cloth."
+    },
+    {
+      "task": "Test the key and the port",
+      "interval": "Every six months",
+      "why": "The GHome and Wyze both rely on a key or a USB-C bank as the fallback, and a cable that has gone missing is found on the bad day."
+    },
+    {
+      "task": "Recharge or replace the cells",
+      "interval": "At the first alert",
+      "why": "The eufy E31 warns at 20 percent and the ULTRALOQ alerts through the app, so act on the first warning and not the last."
+    },
+    {
+      "task": "Prune unused fingerprints",
+      "interval": "Twice a year",
+      "why": "The ULTRALOQ holds 50, and a former contractor's finger left enrolled is a quiet liability."
+    }
+  ],
+  "faq": [
+    {
+      "q": "How many fingerprints should a lock hold?",
+      "a": "Count every resident, then add two for a cleaner and a relative. The ULTRALOQ and GHome each state 50, which suits most households. The eufy, Wyze and Veise locks print no capacity, so you will learn the limit when enrolment fails. Choose a printed figure when the household is large. A lock that prints no capacity should be tested by enrolling your whole household on day one."
+    },
+    {
+      "q": "Will a fingerprint lock work in the cold?",
+      "a": "Only the Veise and eufy C220 print a range, at -35 to 160 F and -22 to 158 F. A printed range rates the electronics, not your skin, and cold dry fingers read poorly on any sensor. Keep a keypad or key behind the reader. No reader here was tested by us in a freeze. A covered porch helps more than any rating, so consider where the door sits before buying."
+    },
+    {
+      "q": "Is a faster read worth paying for?",
+      "a": "Not much. A read of 0.2 seconds against 0.5 seconds is imperceptible at a door, and neither matters if the first attempt fails. Spend the difference on a lock with a longer fallback ladder. The ULTRALOQ and Veise offer the most rungs. Read time matters mainly in rain, when you want to be inside quickly."
+    },
+    {
+      "q": "Where are my fingerprints stored?",
+      "a": "The Veise states that fingerprints, entry records and credentials stay on the lock, AES128 encrypted. The others print nothing on storage, so assume the app account may hold related data. Read the privacy terms of the app before enrolling. A lock with local storage cannot lose prints to a cloud lapse. Delete the prints of anyone who leaves the household, because enrolment is the weak point."
+    },
+    {
+      "q": "What if the reader stops working?",
+      "a": "Use the keypad, the app or the key. The ULTRALOQ has all three, the Veise adds a fob, and the Wyze, GHome and Veise take a power bank. A lock with only a reader and an app is a poor choice for a front door. Test each rung once after installation, with the phone switched off."
+    },
+    {
+      "q": "Do I need WiFi for a fingerprint lock?",
+      "a": "No. The reader is local on every lock here. WiFi adds remote unlock, logs and guest codes, and the GHome and Veise need a gateway for it. Choose built-in WiFi only if you will use those features. A router that sits far from the front door can also make WiFi locks slow, so check signal at the door first."
+    },
+    {
+      "q": "How should I read the Matter claims?",
+      "a": "The ULTRALOQ and eufy E31 name Matter, which lets one lock appear in several ecosystems. It still needs a controller, and over Thread a border router in the building. The Matter hub guide on this site covers that. Without a hub, Matter adds nothing at the door."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Smart Home Hubs for Matter Devices",
+      "href": "/guide/best-smart-home-hub-for-matter-devices"
+    },
+    {
+      "title": "Best Smart Home Hubs for Local Control",
+      "href": "/guide/best-smart-home-hub-for-local-control"
+    },
+    {
+      "title": "Best Smart Home Hubs for Zigbee and Z-Wave",
+      "href": "/guide/best-smart-home-hub-for-zigbee-and-zwave"
+    },
+    {
+      "title": "Best Video Doorbells With Local Storage",
+      "href": "/guide/best-video-doorbell-with-local-storage"
+    },
+    {
+      "title": "Best Video Doorbells for Packages on the Porch",
+      "href": "/guide/best-video-doorbell-for-packages-on-the-porch"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41NcYkCuCFL._SL500_.jpg"
+}

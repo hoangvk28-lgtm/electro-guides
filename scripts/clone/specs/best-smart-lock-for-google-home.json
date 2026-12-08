@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-for-google-home",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock for google home",
+  "guideTitle": "Best Smart Locks for Google Home (2026)",
+  "metaTitle": "Best Smart Locks for Google Home",
+  "metaDescription": "Smart locks for Google Home compared on Matter over Thread, the Nest hub it needs, the cloud link it uses and what Nest cameras add. Six picks ranked.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A voice assistant reaches a smart lock in two distinct ways, and the difference is the whole buying decision. One is the older cloud link, in which the lock maker's servers pass commands to the assistant. The other is Matter, in which the lock speaks a shared standard and a speaker or display inside the house acts as the controller.",
+    "The second route changes what the home has to contain. A Matter lock that joins over Thread needs a border router, and in a household built around a smart display that job often falls to a device already in the room. A lock bought for Matter into a house without one will pair, then stop talking to anything away from the front door.",
+    "Cameras add a third consideration, because a lock that appears alongside them in the same app is simpler to live with. What follows ranks six locks by how plainly they say which route they use, which device they need and what happens at the front door when that device is off."
+  ],
+  "expertTake": "Decide first whether your home already has a Nest display or Google TV that can act as a Thread border router, because that decides whether Matter over Thread is a feature or a stranded protocol. Then check where the lock's own app limits you, such as a US and Canada region lock. Treat the Google Assistant badge as a cloud link and Matter as the local route. Ignore unlock method counts, which are padding beside the controller question.",
+  "products": [
+    {
+      "asin": "B0BCGH7D8H",
+      "badge": "Best overall for Matter on Google Home",
+      "name": "Yale Smart Lock Deadbolt with Matter for Google Home",
+      "specs": [
+        "Matter over Thread",
+        "Designed for Google Home and Matter hubs",
+        "BHMA Grade 2, as Yale states it",
+        "-22 to 140 F operating range",
+        "Keypad, phone tap, voice and backup key"
+      ],
+      "specList": [
+        {
+          "label": "Protocol",
+          "value": "Matter over Thread"
+        },
+        {
+          "label": "Google devices named",
+          "value": "Google TV, Nest Hub"
+        },
+        {
+          "label": "Remote access",
+          "value": "Needs a Matter hub"
+        },
+        {
+          "label": "Security grade",
+          "value": "BHMA Grade 2, stated by Yale"
+        },
+        {
+          "label": "Operating range",
+          "value": "-22 to 140 F"
+        },
+        {
+          "label": "Unlock methods",
+          "value": "Phone tap, keypad code, voice, backup key"
+        },
+        {
+          "label": "App region",
+          "value": "Yale Access and Google Home, US and Canada only"
+        },
+        {
+          "label": "Weight",
+          "value": "3 pounds"
+        }
+      ],
+      "description": "Yale is the lock built for the Google Home arrangement this guide cares about: it is designed for Google Home and Matter hubs, sold separately, and it joins over Thread. Yale names Google TV and Nest Hub among the devices it connects to, which tells you which household device does the border router job. It also prints BHMA Grade 2 and an operating range of -22 to 140 F, which no other Matter lock in this lineup states.\n\nThe Thread link is what stretches the cells, since Yale says the energy-efficient mesh minimises power drain, though it prints no month figure. Remote access is available with a Matter hub, so a house without a Nest display or similar device gets a lock that works at the door and nowhere else. Voice commands through Google Assistant, a phone tap, a keypad code and a backup key are the routes in.\n\nBoth the Yale Access app and Google Home control are limited to the US and Canada, which rules the lock out for anyone outside that region. Yale does not print a fingerprint reader or a battery cell count, so the keypad and key are the keyless options. A household with no Google display should look at the eufy or Schlage instead, and a buyer who wants Apple Home Key should look at the SMONET.",
+      "bestFor": "A US or Canadian Google Home house that already has a Nest display or Google TV acting as the Thread border router.",
+      "pros": [
+        "Joins Google Home over Matter and Thread, with a Nest Hub named",
+        "States BHMA Grade 2 and a -22 to 140 F operating range up front",
+        "Thread keeps cell drain down, which stretches the interval between changes",
+        "Backup key and keypad sit behind the phone tap for a missed link"
+      ],
+      "cons": [
+        "Remote access needs a Matter hub, so a house without one is stranded",
+        "Yale Access and Google Home control are limited to the US and Canada",
+        "No fingerprint reader and no stated battery cell count or months"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0BCGH7D8H?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31Y7yllXshL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FQC6VCDW",
+      "badge": "Best for Matter with a fingerprint reader",
+      "name": "ULTRALOQ Bolt SE WiFi Fingerprint Deadbolt, Matter, Google",
+      "specs": [
+        "Matter over Thread, border router needed",
+        "Works with Google, Apple Home and Alexa",
+        "Up to 50 fingerprints, 50 codes",
+        "Built-in 2.4 GHz WiFi, no hub",
+        "Up to 18 months on Thread"
+      ],
+      "specList": [
+        {
+          "label": "Protocol",
+          "value": "Matter over Thread, plus built-in WiFi"
+        },
+        {
+          "label": "Border router",
+          "value": "Thread Border Router required"
+        },
+        {
+          "label": "Fingerprints",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Access codes",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 18 months on Thread"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP65"
+        },
+        {
+          "label": "Fallback",
+          "value": "2 mechanical keys"
+        },
+        {
+          "label": "Warranty",
+          "value": "Lifetime mechanical, 18 months electronic"
+        }
+      ],
+      "description": "ULTRALOQ gives a Google Home house both routes in one lock: built-in 2.4 GHz WiFi for the cloud link and Matter over Thread for the local one. It states that remote management through Matter requires a compatible Thread Border Router, which in a Google household means a Nest display or Google TV device that you may already own. That clarity about the requirement is the best argument for it.\n\nUp to 50 fingerprints and 50 access codes put it ahead of the Yale on household capacity, and two mechanical keys back the reader. ULTRALOQ quotes up to 18 months on Thread, an IP65 rating and a warranty that is lifetime on the mechanism and 18 months on the electronics. The WiFi radio is useful as a fallback for anyone whose border router is not yet in place.\n\nNo temperature range is printed, and the grade wording is an ANSI BHMA certified mention with no grade number, which leaves the Yale ahead on stated durability. The lock supports 2.4 GHz WiFi only and asks you to keep the router within 70 feet. A household without a Thread border router should treat the Matter route as unused, and a buyer who needs a stated grade should choose the Yale.",
+      "bestFor": "A Google Home house that wants Matter over Thread, a fingerprint reader and a WiFi fallback in one lock.",
+      "pros": [
+        "Offers both built-in WiFi and Matter over Thread on one lock",
+        "Up to 50 fingerprints and 50 codes suit a large busy household",
+        "States up to 18 months of battery life on Thread, a long interval",
+        "Two mechanical keys back up the reader and the keypad at the door"
+      ],
+      "cons": [
+        "Matter remote management needs a separate Thread Border Router",
+        "No temperature range or grade number is printed for this lock",
+        "2.4 GHz WiFi only, with the router within 70 feet of the door"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0FQC6VCDW?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41NcYkCuCFL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0GHS5PLGP",
+      "badge": "Best for Matter with a fingerprint and no bridge",
+      "name": "eufy Security FamiLock E32 Fingerprint Deadbolt, Matter",
+      "specs": [
+        "Matter, Apple Home, Google Home, Alexa",
+        "8 AA, up to 8 months",
+        "Built-in WiFi, no bridge",
+        "Self-learning fingerprint reader",
+        "Single cylinder deadbolts only"
+      ],
+      "specList": [
+        {
+          "label": "Ecosystems",
+          "value": "Matter, Apple Home, Google Home, Alexa"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no bridge"
+        },
+        {
+          "label": "Battery",
+          "value": "8 AA, up to 8 months"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "Self-learning, improves with each use"
+        },
+        {
+          "label": "App features",
+          "value": "Access control, real-time notifications, event history"
+        },
+        {
+          "label": "Fit",
+          "value": "US and Canadian single cylinder deadbolts"
+        },
+        {
+          "label": "Not compatible",
+          "value": "Round or non-standard faceplates, mortise locks"
+        },
+        {
+          "label": "Install",
+          "value": "No drilling for most doors"
+        }
+      ],
+      "description": "The eufy E32 names Google Home alongside Matter, Apple Home and Alexa, and it does so over built-in WiFi with no bridge, which makes it the simplest way into a Google Home house without a border router. Because the Matter route is not mandatory for remote access, the lock works away from home through the eufy app even where no Nest display is on the network. That is a practical advantage over the Yale.\n\neufy quotes up to 8 months from eight AA cells with a caveat about frequency of use, and states that the fingerprint reader gets more precise with each use. Access control, real-time notifications and event history live in the app. The fit is limited to standard US and Canadian single cylinder deadbolts, and eufy says round or non-standard faceplates and mortise locks are not compatible.\n\nNo security grade, temperature range or fingerprint capacity is printed, so the durability case rests on the build. Eight cells in a WiFi lock is a bigger refill than the Yale's Thread design implies. A household that wants a stated grade should choose the Yale, and one whose door has a mortise lock cannot use this lock at all.",
+      "bestFor": "A Google Home house with no Thread border router that still wants Matter, a fingerprint reader and remote access.",
+      "pros": [
+        "Names Matter and Google Home over built-in WiFi with no bridge",
+        "Remote access works through the eufy app with no Nest display",
+        "Self-learning reader improves recognition with each use over time",
+        "Names Apple Home and Alexa too, so a mixed household is covered"
+      ],
+      "cons": [
+        "No grade, temperature range or fingerprint capacity is printed",
+        "Eight AA cells give up to 8 months, a larger refill than Thread",
+        "Only standard single cylinder deadbolts fit, never mortise locks"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0GHS5PLGP?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31VwSPX7brL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07HXNBWVV",
+      "badge": "Best for the cloud link with a stated fit",
+      "name": "Schlage Encode WiFi Deadbolt with Camelot Trim",
+      "specs": [
+        "Google Home voice, optional",
+        "Built-in WiFi, no hub",
+        "4 AA included, up to 6 months",
+        "Up to 100 access codes",
+        "Thickness 1-3/8 to 1-3/4 inches"
+      ],
+      "specList": [
+        {
+          "label": "Google Home",
+          "value": "Optional hands-free, via the Schlage Home app"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no hub"
+        },
+        {
+          "label": "Access codes",
+          "value": "Up to 100"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA included, up to 6 months"
+        },
+        {
+          "label": "Thickness",
+          "value": "1-3/8 to 1-3/4 inches"
+        },
+        {
+          "label": "Trim",
+          "value": "Camelot, aged bronze"
+        },
+        {
+          "label": "Alarm",
+          "value": "Door movement and forced entry"
+        },
+        {
+          "label": "Weight",
+          "value": "2.8 pounds"
+        }
+      ],
+      "description": "Schlage reaches Google Home through the older cloud link: it works with Google Home for optional, hands-free control when paired with the Schlage Home app and a voice-enabled device. That makes it the Google pick for a household that has no Thread border router and does not want to buy one. The Camelot trim is a styled escutcheon, so this version suits a traditional door.\n\nBuilt-in WiFi means no hub, and Schlage's app handles up to 100 access codes, lock history and notifications. Four AA cells ship in the box with a stated life of up to 6 months, and a physical key sits behind the touchscreen. Fit is printed as a thickness of 1-3/8 to 1-3/4 inches, and Schlage words its security rating as the highest residential rating with no grade number.\n\nBecause the link goes through the maker's cloud, Google commands stop when the Schlage service or your router is down, while the keypad and key keep working. No Matter support is named, so this lock cannot join a local Thread mesh. A household that wants Matter should choose the Yale or ULTRALOQ, and a buyer who wants a fingerprint reader should choose the eufy.",
+      "bestFor": "A Google Home house on the cloud link that values a printed fit, four included cells and a physical key.",
+      "pros": [
+        "Reaches Google Home over the cloud link with no border router needed",
+        "Ships with 4 AA cells and a physical key in the box on day one",
+        "States a 1-3/8 to 1-3/4 inch thickness and holds up to 100 codes",
+        "Built-in alarm warns of door movement and forced entry attempts"
+      ],
+      "cons": [
+        "No Matter support is named, so it cannot join a local Thread mesh",
+        "Google control stops when the Schlage cloud or router is down",
+        "No fingerprint reader and no stated temperature range for winter"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B07HXNBWVV?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/315u6C8PfWL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0H71HQXNF",
+      "badge": "Best for a mixed Google and Apple household",
+      "name": "SMONET WiFi Front Door Lock Set, Apple Home Key and Google",
+      "specs": [
+        "Apple Home Key, tap to unlock",
+        "Works with Apple Home, Alexa and Google",
+        "Up to 50 fingerprints, 50 codes, 50 cards",
+        "Built-in WiFi, Type-C emergency power",
+        "IP64 weather resistance"
+      ],
+      "specList": [
+        {
+          "label": "Ecosystems",
+          "value": "Apple Home, Siri, Alexa, Google Assistant"
+        },
+        {
+          "label": "Apple Home Key",
+          "value": "Tap an iPhone or Apple Watch to unlock"
+        },
+        {
+          "label": "Fingerprints",
+          "value": "Up to 50"
+        },
+        {
+          "label": "Codes and cards",
+          "value": "50 passcodes, 50 IC cards"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no gateway"
+        },
+        {
+          "label": "Emergency power",
+          "value": "Type-C port"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP64"
+        },
+        {
+          "label": "Weight",
+          "value": "4.5 pounds"
+        }
+      ],
+      "description": "SMONET is the lock for a household that holds an iPhone and an Android phone, because Apple Home Key tap to unlock sits beside Google Assistant control in the same unit. Built-in WiFi works with no gateway, and the lock states that it works with Apple Home, Siri, Alexa and Google Assistant. That breadth matters in a Google Home house with an iPhone user in it.\n\nUp to 50 fingerprints, 50 passcodes and 50 IC cards make it the largest capacity in this guide, and a Type-C port provides emergency power for a flat unit. It arrives as a handle set with an exterior pull handle and an interior lever, so the trim changes along with the deadbolt. An IP64 rating and a durable metal body are printed, with no temperature range or grade.\n\nAt 4.5 pounds it is the heaviest lock here, and the thin brand means the support and update story is unproven. SMONET prints no battery life, and no Matter support is named. A household that wants Matter on Google should choose the Yale, and a buyer who wants a proven brand should look at the Schlage.",
+      "bestFor": "A Google Home house with iPhone users in it that wants Home Key tap to unlock and a large user list.",
+      "pros": [
+        "Combines Apple Home Key tap to unlock with Google Assistant control",
+        "Up to 50 fingerprints, 50 codes and 50 cards for a large household",
+        "Built-in WiFi needs no gateway for remote control of the door",
+        "Type-C emergency power covers a flat lock without opening it"
+      ],
+      "cons": [
+        "No battery life, grade or temperature range is printed for it",
+        "Matter support is not named, so the Google link is cloud based",
+        "At 4.5 pounds it is the heaviest lock here and the brand is new"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0H71HQXNF?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41BqfIYsDHL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07BH6Y6LL",
+      "badge": "Best for a Nest camera and doorbell household",
+      "name": "Google Nest x Yale Lock, Keypad Deadbolt",
+      "specs": [
+        "Works with Nest Hello and Nest Cams",
+        "Scheduled passcodes",
+        "Privacy Mode disables the keypad",
+        "Tamper and lock alerts",
+        "Replaces the existing deadbolt"
+      ],
+      "specList": [
+        {
+          "label": "Nest pairing",
+          "value": "Nest Hello video doorbell and Nest Cams"
+        },
+        {
+          "label": "Passcodes",
+          "value": "Unique codes with schedules"
+        },
+        {
+          "label": "Privacy Mode",
+          "value": "Disables the keypad"
+        },
+        {
+          "label": "Alerts",
+          "value": "Lock, unlock and tamper alerts"
+        },
+        {
+          "label": "Keypad",
+          "value": "LED keypad with confirming chimes"
+        },
+        {
+          "label": "Remote",
+          "value": "Unlock from the phone"
+        },
+        {
+          "label": "Install",
+          "value": "Replaces the deadbolt, or a Nest Pro"
+        },
+        {
+          "label": "Weight",
+          "value": "4 pounds"
+        }
+      ],
+      "description": "The Nest x Yale lock is the one whose argument is the Google family itself: it works with the Nest Hello video doorbell and Nest Cams, so the lock, the camera and the doorbell share one app and one set of alerts. Passcodes can be scheduled, an LED keypad chimes to confirm locking and unlocking, and Privacy Mode disables the keypad when you do not want to be disturbed. Tamper alerts and lock activity arrive on the phone.\n\nIt replaces the existing deadbolt, and Google offers a Nest Pro install for anyone who does not want to do it. The figures stop there: no protocol, battery life, grade or temperature range is printed, so it is bought on its Nest pairing and not on its specifications. That is an honest reason to buy it, and a reason to hold the others to a higher standard.\n\nThe lock gives you no fingerprint reader and does not name Matter. A household without Nest devices gains nothing from the pairing and should choose the Yale Matter model. Anyone who needs to know the cell type or life before buying should choose the Schlage or the eufy.",
+      "bestFor": "A house already running Nest Hello and Nest Cams that wants the lock in the same app and alert stream.",
+      "pros": [
+        "Works with Nest Hello and Nest Cams, so alerts share one stream",
+        "Scheduled passcodes and Privacy Mode give fine control of visitors",
+        "LED keypad chimes confirm each lock and unlock without a phone",
+        "Tamper alerts warn when someone tries to force the lock open"
+      ],
+      "cons": [
+        "No protocol, battery life, grade or temperature range is printed",
+        "No Matter or fingerprint reader is named for this lock at all",
+        "The pairing is only worth having if you already use Nest devices"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B07BH6Y6LL?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41VfslUzXGL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Cloud link or Matter",
+      "explanation": "Google Home reaches a lock either through the maker's cloud, as the Schlage and SMONET do, or through Matter, as the Yale, ULTRALOQ and eufy E32 name. The cloud link works with built-in WiFi alone and stops when the maker's servers do. Matter runs locally and survives an outage, but needs a controller and, over Thread, a border router. Choose by what your house already contains, not by which acronym sounds newer. A house with a Nest display and a patchy router should lean towards the local route, and a house with neither should take the cloud link."
+    },
+    {
+      "criterion": "The Nest display that makes Thread work",
+      "explanation": "A Thread lock needs a border router, and in a Google house the Nest Hub or a Google TV device often does that job. The Yale names both, and ULTRALOQ says remote management requires a compatible Thread Border Router. A house with neither buys the Yale for its grade and finds remote access missing. The Matter hub guide on this site covers the controller side. Of the 6 picks, 2 name a Thread route and both say what it needs, so count the devices you own before you pay for Thread."
+    },
+    {
+      "criterion": "Region locks and app limits",
+      "explanation": "The Yale states that the Yale Access app and Google Home control are limited to the US and Canada, a restriction that is easy to miss in a title. The Schlage and eufy make no such statement. A lock that works only in one region will not follow you on a move or a second home. Read the region line before the feature lines. The Yale prints 1 region limit and the other 5 print none, which is not the same as having none."
+    },
+    {
+      "criterion": "Battery and the radio in use",
+      "explanation": "Thread is a low-power mesh, which is why the Yale and ULTRALOQ talk about longer intervals, and the ULTRALOQ states up to 18 months on it. The eufy E32 quotes up to 8 months from 8 AA cells on WiFi, and the Schlage up to 6 months from 4 AA. The Nest x Yale prints nothing. A Thread lock with no border router has no benefit, since it falls back to a heavier radio. A lock that lists Thread and prints no life figure, like the Yale, gives you the benefit and no number to hold it to."
+    },
+    {
+      "criterion": "Fingerprint and capacity",
+      "explanation": "Google Home does not care how the door opens, but the household does. The SMONET and ULTRALOQ each state up to 50 fingerprints, the eufy states none, and the Yale, Schlage and Nest x Yale have no reader. Count the people and add two helpers, then match the lock to the count. Apple Home Key on the SMONET is a separate ecosystem feature for iPhone users. The SMONET and ULTRALOQ cover the most prints, 50 each, and the Yale and Schlage cover none."
+    },
+    {
+      "criterion": "Nest devices already at the door",
+      "explanation": "The Nest x Yale is built around Nest Hello and Nest Cams, which is a real benefit for a household with both. It also prints no protocol or battery figure, so judge it as an ecosystem pick. For a household without Nest hardware, the Yale Matter or the ULTRALOQ is the better route. Camera pairing is a convenience, and the lock should be bought for the bolt first. Of the 6 picks, only 1 is built around Nest devices, and the other 5 sit in Google Home beside any camera."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "How Google Home reaches the lock",
+      "description": "We started with the route: Matter over Thread, Matter over WiFi or a cloud link. The Yale and ULTRALOQ name Thread, the eufy names Matter over WiFi, and the Schlage and SMONET use a cloud link. A lock that names the controller it needs earned more than one that named only the logo. The route also decides what survives a router outage, which is why it comes first in the order."
+    },
+    {
+      "title": "What the house must contain",
+      "description": "The border router and hub requirements were compared pick by pick. The Yale names Google TV and Nest Hub, the ULTRALOQ names a Thread Border Router and the eufy names nothing. A lock that fails to say what else you must own scored lower, since the reader finds out after buying. A house with no display or hub can still use 3 of the 6 through WiFi, and the guide says which."
+    },
+    {
+      "title": "Region and account limits",
+      "description": "We read each lock for region locks and app dependencies. The Yale's US and Canada limit is stated and the others make no claim. Account-based features, such as scheduled codes and logs, were treated as dependent on the maker's cloud and noted in each pick. A region line that only appears in one title was weighted as a hard limit."
+    },
+    {
+      "title": "Power and radio cost",
+      "description": "Cell type, count and stated life were compared against the radio. ULTRALOQ states up to 18 months on Thread, the eufy 8 months on 8 AA and the Schlage up to 6 on 4 AA. A lock that prints no life, like the Yale, SMONET and Nest x Yale, lost points on honesty. Thread's low drain is stated by the ULTRALOQ only as a month figure, so the others were judged on the cell count alone."
+    },
+    {
+      "title": "How scores are built",
+      "description": "The Performance Score is the team's editorial judgement of route, house requirements, region limits and power, weighed against the published figures. It reflects hands-on comparison and not a lab test, and no Thread range or battery reading here is ours. A lock that states its controller and its grade outranks one with a longer logo list."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from what your home already has",
+      "intro": "The Nest or Google TV devices on your network decide which Google Home route is real. A Thread lock bought for a house with neither device behaves like a lock with no remote at all, and that is the commonest regret in this category.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Nest Hub or Google TV already in place",
+            "A Thread lock that names them",
+            "Yale Matter deadbolt"
+          ],
+          [
+            "A Thread border router and a big household",
+            "Matter plus a fingerprint list",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "No border router and no wish for one",
+            "Matter over WiFi, no bridge",
+            "eufy Security E32"
+          ],
+          [
+            "Cloud link is fine",
+            "A lock with a stated fit",
+            "Schlage Encode"
+          ],
+          [
+            "Nest Hello and Nest Cams installed",
+            "A Nest-branded lock",
+            "Google Nest x Yale"
+          ]
+        ]
+      },
+      "note": "Buying Matter into a house with no border router leaves the lock working only at the door."
+    },
+    {
+      "subheading": "Match the lock to the complaint",
+      "intro": "Google Home owners report a short list of faults, each with a cause in the figures. Each row names the cause before the pick, since the cause is what you can check at home.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "Lock shows offline away from home",
+            "No border router for Thread",
+            "eufy E32, Matter over WiFi"
+          ],
+          [
+            "Commands fail when the maker is down",
+            "Cloud link only",
+            "Yale Matter deadbolt"
+          ],
+          [
+            "The app will not install",
+            "Region lock",
+            "eufy E32, no region statement"
+          ],
+          [
+            "Cells flat within a season",
+            "Eight cells on WiFi",
+            "ULTRALOQ Bolt SE, 18 months on Thread"
+          ],
+          [
+            "An iPhone user cannot tap in",
+            "No Home Key",
+            "SMONET Home Key lock"
+          ]
+        ]
+      },
+      "note": "Most Google Home complaints are about what the house lacks, so audit the house first."
+    },
+    {
+      "subheading": "Matter over Thread versus a cloud link",
+      "intro": "The two routes differ in what they need and what they survive, and the cards below separate them.",
+      "cards": [
+        {
+          "label": "Yale, Matter over Thread",
+          "text": "The Yale talks locally through a Nest display or Google TV and states a grade and range, with remote access through a Matter hub."
+        },
+        {
+          "label": "ULTRALOQ, both routes",
+          "text": "The ULTRALOQ carries WiFi and Matter over Thread, so a missing border router leaves the cloud route as a fallback."
+        },
+        {
+          "label": "eufy, Matter over WiFi",
+          "text": "The eufy names Matter and Google Home on built-in WiFi, with no bridge and no border router named."
+        },
+        {
+          "label": "Schlage, cloud link",
+          "text": "The Schlage reaches Google through its own app and a voice-enabled device, which stops when the cloud does."
+        }
+      ]
+    },
+    {
+      "subheading": "What sits beside Google at the door",
+      "intro": "Google Home is the control layer, and these rows compare what each lock keeps for the door itself. The Yale and ULTRALOQ each add a Thread life or grade, the Schlage adds a key, and the Nest x Yale adds its cameras.",
+      "table": {
+        "headers": [
+          "The need",
+          "What sits beside Google",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "A stated grade",
+            "BHMA Grade 2 printed",
+            "Yale Matter deadbolt"
+          ],
+          [
+            "A fingerprint reader",
+            "Up to 50 prints stated",
+            "ULTRALOQ Bolt SE"
+          ],
+          [
+            "A key in the box",
+            "Four AA and a physical key",
+            "Schlage Encode"
+          ],
+          [
+            "A camera at the door",
+            "Nest Hello and Nest Cams",
+            "Google Nest x Yale"
+          ],
+          [
+            "Apple tap to unlock",
+            "Home Key on iPhone",
+            "SMONET WiFi front door set"
+          ]
+        ]
+      },
+      "note": "A voice assistant is a control layer, so the bolt and the backup route still decide the lock."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower priced locks print less, and each card names what.",
+      "cards": [
+        {
+          "label": "eufy E32",
+          "text": "The eufy gives up a stated grade, range and capacity, in exchange for Matter on WiFi with no border router."
+        },
+        {
+          "label": "SMONET",
+          "text": "The SMONET gives up a stated battery life and Matter, in exchange for Home Key, 50 fingerprints and a handle set."
+        },
+        {
+          "label": "Nest x Yale",
+          "text": "The Nest x Yale gives up every printed figure, in exchange for a place beside Nest cameras and a doorbell."
+        },
+        {
+          "label": "Yale and ULTRALOQ",
+          "text": "The Yale and ULTRALOQ cost more and state a grade or a Thread life, plus the controller they need."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Matter over Thread",
+      "meaning": "The Yale and ULTRALOQ name this local route, which needs a border router such as a Nest Hub. It survives a cloud outage.",
+      "watchFor": "Matter named with no mention of the controller. A house with no border router cannot use it."
+    },
+    {
+      "spec": "Designed for Google Home and Matter hubs, sold separately",
+      "meaning": "The Yale states plainly that the hub is not in the box. It is the line that decides whether remote access exists.",
+      "watchFor": "Remote claims that depend on a second purchase."
+    },
+    {
+      "spec": "US and Canada only",
+      "meaning": "The Yale limits its app and Google control to those regions. A move abroad ends the smart features.",
+      "watchFor": "A region line buried in the middle of a long bullet."
+    },
+    {
+      "spec": "Optional hands-free",
+      "meaning": "The Schlage describes Google as an extra layer that needs its own app and a voice-enabled device. It is a cloud dependency.",
+      "watchFor": "Voice features gated behind a separate maker app."
+    },
+    {
+      "spec": "Up to 18 months on Thread",
+      "meaning": "The ULTRALOQ ties its longest life to the low-power mesh. On WiFi alone the figure would be shorter.",
+      "watchFor": "A life figure with no named radio."
+    },
+    {
+      "spec": "Apple Home Key",
+      "meaning": "The SMONET lets an iPhone or Apple Watch tap to unlock. It is an Apple feature that sits beside Google control.",
+      "watchFor": "Home Key claimed with no Apple Home support named."
+    },
+    {
+      "spec": "Works with Nest Hello and Nest Cams",
+      "meaning": "The Nest x Yale shares alerts with Nest devices. It is a pairing claim and not a protocol.",
+      "watchFor": "A pairing claim with no figures behind it."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Check the border router is online",
+      "interval": "Monthly",
+      "why": "The Yale and ULTRALOQ Thread routes depend on a Nest display or similar device, and one that has lost power ends remote access quietly. Plug it into a socket that no one switches off at the wall."
+    },
+    {
+      "task": "Replace the cells together",
+      "interval": "At the first alert",
+      "why": "The eufy E32 takes eight AA and the Schlage four, and a mixed set causes a second low-battery warning within weeks. Write the date inside the battery cover so the next change is on a calendar."
+    },
+    {
+      "task": "Re-link the Google Home integration",
+      "interval": "After any router change",
+      "why": "The Schlage and SMONET cloud links break when WiFi credentials change, and the Google Home app reports it only when you open it. Keep the old network name for a day while you move devices across."
+    },
+    {
+      "task": "Review who has access",
+      "interval": "Every few months",
+      "why": "The Nest x Yale schedules and the ULTRALOQ's 50 codes accumulate dead entries, and a contractor's code left live is a quiet risk. Delete anything with an expiry date that has passed."
+    },
+    {
+      "task": "Test the backup key",
+      "interval": "Each autumn",
+      "why": "The Yale and Schlage keep a key behind the keypad as the flat-battery answer, and a cylinder that has seized is found on the bad day. A drop of graphite in the cylinder is better than oil, which gums in cold."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a Nest Hub for a Google Home lock?",
+      "a": "Only for Matter over Thread. The Yale names Google TV and Nest Hub, and ULTRALOQ names a Thread Border Router. The Schlage and eufy reach Google through the cloud or WiFi and need none. Check which route your lock uses. A smart display that is unplugged ends remote access for every Thread device in the house."
+    },
+    {
+      "q": "Is Matter better than the cloud link?",
+      "a": "Matter runs locally and survives a maker outage, but needs a controller and a border router. The cloud link needs only WiFi. For a house with a Nest display, Matter is the stronger route. Expect more setup steps with Matter and fewer surprises afterwards."
+    },
+    {
+      "q": "Will Google Home unlock my door by voice?",
+      "a": "The Yale names Google Assistant voice commands and the Schlage names optional hands-free control. Neither prints the verbs. Test lock, unlock and status separately and switch off unlock if guests are around. Review the paired assistants after every houseguest."
+    },
+    {
+      "q": "Can I use Google Home outside the US?",
+      "a": "Not with the Yale, which states a US and Canada limit on its app and Google control. The eufy and Schlage make no such statement. Check the region line first. A second home or a move is when the region line bites."
+    },
+    {
+      "q": "How long will the cells last on Thread?",
+      "a": "ULTRALOQ states up to 18 months on Thread, and the Yale prints no figure. WiFi locks run shorter, with eufy at 8 months and Schlage at 6. Plan on the shorter figures. Both radios benefit from fresh cells fitted together."
+    },
+    {
+      "q": "Does a Nest camera pair with any lock?",
+      "a": "Only the Nest x Yale names Nest Hello and Nest Cams. The others sit in Google Home beside any camera, without sharing alerts. If you already own Nest devices the pairing is a real convenience. The same alerts can be sent to a phone by every other lock here."
+    },
+    {
+      "q": "What if my WiFi or Nest display fails?",
+      "a": "The keypad, fingerprint and key keep working on each lock. Remote access and voice stop. A Thread lock with a dead border router loses remote use but keeps local entry. Test the key once a year."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Smart Home Hubs for Matter Devices",
+      "href": "/guide/best-smart-home-hub-for-matter-devices"
+    },
+    {
+      "title": "Best Smart Home Hubs for Matter Devices Under $100",
+      "href": "/guide/best-smart-home-hub-for-matter-devices-under-100"
+    },
+    {
+      "title": "Best Smart Home Hubs for Beginners",
+      "href": "/guide/best-smart-home-hub-for-beginners"
+    },
+    {
+      "title": "Best Smart Home Hubs for Local Control",
+      "href": "/guide/best-smart-home-hub-for-local-control"
+    },
+    {
+      "title": "Best Video Doorbells With Local Storage",
+      "href": "/guide/best-video-doorbell-with-local-storage"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/31Y7yllXshL._SL500_.jpg"
+}

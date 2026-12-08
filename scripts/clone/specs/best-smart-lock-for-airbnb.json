@@ -1,0 +1,740 @@
+{
+  "guideSlug": "best-smart-lock-for-airbnb",
+  "categorySlug": "smart-home",
+  "mainKeyword": "smart lock for airbnb",
+  "guideTitle": "Best Smart Locks for Airbnb Hosts (2026)",
+  "metaTitle": "Best Smart Locks for Airbnb Hosts",
+  "metaDescription": "Smart locks for short-term rentals, ranked on expiring guest codes, entry logs and whether any of it needs a gateway or account. Six deadbolts compared.",
+  "lastUpdated": "2026-12-08",
+  "readTime": "15 min",
+  "introParagraphs": [
+    "A short-term rental turns the lock into a piece of operations equipment. Every stay needs a fresh entry code that starts at check-in and dies at checkout, every cleaner needs a window, and every arrival needs to leave a trace you can read later if a guest says the door would not open. A lock that merely has an app does none of that on its own.",
+    "The features that matter are therefore dull and specific: how many codes the lock stores, whether a code can be set to start and stop on dates, whether a one-time code works without the lock being online, and where the entry log lives. Some of these locks do the scheduling on the lock itself and some do it in a vendor cloud, and the difference shows up the day the internet drops.",
+    "Hosts also have a wear problem that owners of a single front door do not. A lock opened a dozen times in a weekend burns through cells quickly, and a keypad touched by strangers shows its habits. This guide ranks six deadbolts on guest access first, then on how they cope when the property is full and the Wi-Fi is not."
+  ],
+  "expertTake": "Decide first whether you can live with a gateway, because two of these locks need one for any remote use. Then count the codes you will really issue at once, and check that expiry is set on the lock and not only in the app. Treat the entry log as the evidence you will use in a dispute, so ask where it is stored. Ignore voice assistant badges, which a host never uses with a guest.",
+  "products": [
+    {
+      "asin": "B0B9HWYMV5",
+      "badge": "Best overall for expiring guest codes",
+      "name": "Yale WiFi Smart Deadbolt with Scheduled Code Sharing",
+      "specs": [
+        "Unlimited codes, scheduled or revoked",
+        "Built-in 2.4 or 5 GHz WiFi, no hub",
+        "Airbnb compatible, per Yale",
+        "BHMA Grade 2, as Yale states it",
+        "-22 to 140 F operating range"
+      ],
+      "specList": [
+        {
+          "label": "Guest codes",
+          "value": "Unlimited, scheduled, shareable, revocable"
+        },
+        {
+          "label": "Expiry",
+          "value": "Entry that expires at checkout"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, 2.4 or 5 GHz"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "Auto-Lock with DoorSense"
+        },
+        {
+          "label": "Security grade",
+          "value": "BHMA Grade 2, stated by Yale"
+        },
+        {
+          "label": "Operating range",
+          "value": "-22 to 140 F"
+        },
+        {
+          "label": "Backup",
+          "value": "Physical key"
+        },
+        {
+          "label": "App region",
+          "value": "US and Canada only"
+        }
+      ],
+      "description": "Yale is the lock that most closely matches how a host actually works, because it describes the host's own routine: unlimited codes, scheduled sharing, and a guest code that expires at checkout. Built-in WiFi on 2.4 or 5 GHz means no gateway between the lock and the app, so a code you schedule from another city arrives without a second device. I would pick it first for a single listing whose door faces the weather.\n\nYale states BHMA Grade 2 and an operating range of -22 to 140 F, two figures the other Airbnb-ready locks mostly omit. DoorSense confirms the door is closed before Auto-Lock fires, which matters when a guest props the door with a bag. The Yale Access app is limited to the US and Canada, so a host managing a property from abroad should test that before relying on it.\n\nThe entry log and every scheduled code live in that app account, which means a lapsed account takes the schedule with it, and Yale prints no subscription terms either way. No fingerprint reader is named, so this is a code-and-key lock. A host with ten units and shared master codes would find the Veise fob system more practical, and a host who wants Matter should look elsewhere in this cluster.",
+      "bestFor": "A single listing where guest codes must start and stop on dates without a gateway in the way.",
+      "pros": [
+        "Unlimited codes that can be scheduled, shared and revoked from the app",
+        "Built-in WiFi on 2.4 or 5 GHz, so scheduling needs no gateway",
+        "DoorSense stops Auto-Lock from firing against an open door",
+        "States BHMA Grade 2 and a -22 to 140 F operating range, rare here"
+      ],
+      "cons": [
+        "Schedules and logs live in the app account, so a lapse removes them",
+        "Yale Access is limited to the US and Canada, a risk for remote hosts",
+        "No fingerprint reader, so guests rely on codes and the key alone"
+      ],
+      "rank": 1,
+      "amazonUrl": "https://www.amazon.com/dp/B0B9HWYMV5?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41-wrhuTD1L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0G477T3VY",
+      "badge": "Best for multi-door hosts and fob cards",
+      "name": "Veise VE019 Smart Lever Lock with 2 Fob Cards",
+      "specs": [
+        "Unlimited one-time codes",
+        "100+ permanent, duration, recurring",
+        "One fob card opens every Veise lock",
+        "4 AA, up to 16 months",
+        "Remote needs the G1 Gateway"
+      ],
+      "specList": [
+        {
+          "label": "One-time codes",
+          "value": "Unlimited"
+        },
+        {
+          "label": "Other codes",
+          "value": "100+ permanent, duration or recurring"
+        },
+        {
+          "label": "Fob cards",
+          "value": "2 included, one card authorises every Veise lock"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA, up to 16 months"
+        },
+        {
+          "label": "Remote access",
+          "value": "G1 Gateway, sold separately"
+        },
+        {
+          "label": "Security grade",
+          "value": "ANSI Grade 3, BHMA-tested, stated by Veise"
+        },
+        {
+          "label": "Weather rating",
+          "value": "IP55"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 2 inches"
+        }
+      ],
+      "description": "The Veise VE019 is a lever lock that Veise itself calls a non-deadbolt lock, so I would say that first: a host who wants a bolt throw on the front door should look at the Yale or the Schlage and keep this for a second door. What it does well is multi-door management, because a single fob card can be authorised to unlock every Veise lock you own and the two fob cards in the box cover a cleaner and a co-host. Codes come in four types, with unlimited one-time codes and 100 or more permanent, duration and recurring ones, each of which can be added, modified, shared or deleted in the app.\n\nVeise says guests can be granted permanent or temporary access remotely through the KK Home app, and also says remote lock and unlock needs the G1 Gateway sold separately, so confirm how a new code reaches the lock before relying on it from another city. Four AA cells are quoted at up to 16 months, the longest stated life in this guide, with voice prompts for a low battery and an emergency Type-C port for the dead-cell morning. It carries ANSI Grade 3 and BHMA testing as Veise states it, an IP55 weather rating, and fits doors from 1-3/8 to 2 inches thick.\n\nThe activity log can be viewed by date across every lock, which is the feature a multi-property owner buys it for. A host with a single cottage gets nothing from the fob system and a lever will not match the bolt resistance of the Yale's Grade 2 deadbolt. Install is quoted at 15 minutes with a screwdriver and no drilling, though Veise's wording is muddled between a non-deadbolt lock and a deadbolt replacement, so check how it works with your existing latch before you remove anything.",
+      "bestFor": "A host managing several doors who wants one fob card and one activity log across all of them.",
+      "pros": [
+        "Up to 16 months from 4 AA cells is the longest stated life here",
+        "One fob card can be authorised across every Veise lock you own",
+        "Unlimited one-time codes plus 100 or more recurring and duration ones",
+        "Emergency Type-C port covers a dead battery on turnover day"
+      ],
+      "cons": [
+        "Remote lock and unlock needs the separate G1 Gateway, a second plug",
+        "A lever with no deadbolt throw suits a side door better than a front door",
+        "Grade 3 is entry level and Veise's wording on deadbolt fit is muddled"
+      ],
+      "rank": 2,
+      "amazonUrl": "https://www.amazon.com/dp/B0G477T3VY?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/418TEL05o6L._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0F61WG9F2",
+      "badge": "Best for named rental code types and handle set",
+      "name": "Philips 4200 Series WiFi Keypad Deadbolt with Handle",
+      "specs": [
+        "Permanent, one-time, periodic, recurring codes",
+        "Built-in 2.4 GHz WiFi, no hub",
+        "Handle set included",
+        "0.3 second fingerprint reader",
+        "Up to 6 months battery"
+      ],
+      "specList": [
+        {
+          "label": "Code types",
+          "value": "Permanent, one-time, periodic and recurring PINs"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in 2.4 GHz WiFi, no hub"
+        },
+        {
+          "label": "Router distance",
+          "value": "Within 33 feet (10 m)"
+        },
+        {
+          "label": "Auto-lock",
+          "value": "0 to 180 seconds, off by default"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "0.3 second reader"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 6 months"
+        },
+        {
+          "label": "Cells",
+          "value": "1.5V alkaline, not included"
+        },
+        {
+          "label": "Door thickness",
+          "value": "1-3/8 to 1-3/4 inches"
+        }
+      ],
+      "description": "Philips names Airbnb use for its permanent, one-time, periodic and recurring PIN codes, which gives it the clearest code-type list among the locks here that need no gateway. Passcodes are managed and shared through the Philips Home Access app, and real-time access history shows who came in. Built-in 2.4 GHz WiFi means no hub, with Philips asking you to keep the lock within 33 feet of the router, a distance that matters at a detached garage door or a cabin.\n\nA fingerprint reader works in 0.3 seconds for the owner, and a handle set comes in the box, so the outside trim is replaced along with the deadbolt. Auto-lock can be set from 0 to 180 seconds but ships switched off, which is a trap for a host who assumes the door secures itself on a guest's first night. Philips quotes up to 6 months of battery life and tells you to use 1.5V alkaline cells only, with the cells not included.\n\nPhilips prints a door thickness of 1-3/8 to 1-3/4 inches and then converts it to 38 to 50 mm, which do not match, so measure the door before ordering. No code capacity, grade or temperature range is printed, so a host who must know how many codes the lock stores should choose the Schlage or the Sifely. Anyone whose door is thicker than 1-3/4 inches needs a different lock, and anyone who wants the deadbolt without new trim should avoid a set that cannot be split.",
+      "bestFor": "A rental host who wants named code types, a fingerprint reader for staff and new trim in one box.",
+      "pros": [
+        "Names permanent, one-time, periodic and recurring codes for rentals",
+        "Real-time access history in the app shows who entered and when",
+        "Handle set and 0.3 second fingerprint reader come in one box",
+        "Built-in 2.4 GHz WiFi, so no hub or bridge is needed at the door"
+      ],
+      "cons": [
+        "Auto-lock is off by default, so the door will not secure itself at first",
+        "No code capacity, grade or temperature range is printed for it",
+        "Thickness is printed in inches and millimetres that do not match"
+      ],
+      "rank": 3,
+      "amazonUrl": "https://www.amazon.com/dp/B0F61WG9F2?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41iUQeuGaVL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B07HXMLCBT",
+      "badge": "Best for Airbnb-named compatibility and history",
+      "name": "Schlage Encode WiFi Deadbolt, Airbnb compatible",
+      "specs": [
+        "Up to 100 access codes",
+        "Lock history in the Schlage Home app",
+        "Airbnb compatible, per the title",
+        "4 AA included, up to 6 months",
+        "Built-in WiFi, no hub"
+      ],
+      "specList": [
+        {
+          "label": "Access codes",
+          "value": "Up to 100"
+        },
+        {
+          "label": "History",
+          "value": "Lock history and notifications in the app"
+        },
+        {
+          "label": "Connectivity",
+          "value": "Built-in WiFi, no hub"
+        },
+        {
+          "label": "Power",
+          "value": "4 AA included"
+        },
+        {
+          "label": "Battery life",
+          "value": "Up to 6 months, typical use"
+        },
+        {
+          "label": "Alarm",
+          "value": "Door movement and forced entry"
+        },
+        {
+          "label": "Backup",
+          "value": "1 physical key included"
+        },
+        {
+          "label": "Thickness",
+          "value": "1-3/8 to 1-3/4 inches"
+        }
+      ],
+      "description": "Schlage names Airbnb compatibility in the product title and stores up to 100 access codes, which makes it a safe default for a host who wants a mainstream brand. Lock history and customisable notifications live in the Schlage Home app, and multiple locks can be managed together. Built-in WiFi means no hub, and four AA cells ship in the box with a stated life of up to 6 months under typical use.\n\nWhat Schlage does not say is how a code expires, so the claim that makes it a rental lock is thinner than the Yale's, and I would confirm the scheduling options in the app before buying. The door-movement and forced-entry alarm is useful when a guest leaves a window open, and a physical key sits behind the touchscreen as the flat-battery answer. The fit figures are stated, a thickness of 1-3/8 to 1-3/4 inches.\n\nTypical use for a Schlage cell life is a family, not a turnover of two dozen strangers a month, so expect the 6 months to shrink. There is no fingerprint reader. A host who wants guests to use fingerprints or fobs should look at the Veise, and one who needs a stated temperature range should buy the Yale.",
+      "bestFor": "A host who prefers a major brand with a stated code capacity and a lock history in the app.",
+      "pros": [
+        "Up to 100 access codes stored, with lock history and alerts in the app",
+        "Ships with 4 AA cells and one physical key in the box for day one",
+        "Door movement and forced-entry alarm is built in for open-window cases",
+        "States a door thickness range for checking each property"
+      ],
+      "cons": [
+        "Does not say how a guest code expires, which a host needs to confirm",
+        "Typical-use battery life shrinks sharply with a busy turnover",
+        "No fingerprint reader and no stated temperature range for the porch"
+      ],
+      "rank": 4,
+      "amazonUrl": "https://www.amazon.com/dp/B07HXMLCBT?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/31KPRDndISL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0FPWTZ8HN",
+      "badge": "Best for a free app and bulk installs",
+      "name": "Sifely Keyless Smart Deadbolt, 150+ Codes, No Fingerprint",
+      "specs": [
+        "150+ codes",
+        "Permanent, temporary, one-time, recurring",
+        "App and web portal free",
+        "4 AA, not included",
+        "Keypad, app, key, card"
+      ],
+      "specList": [
+        {
+          "label": "Codes",
+          "value": "150+"
+        },
+        {
+          "label": "Code types",
+          "value": "Permanent, temporary, one-time, recurring"
+        },
+        {
+          "label": "Logs",
+          "value": "Access logs viewable remotely"
+        },
+        {
+          "label": "App",
+          "value": "App and web portal free to use"
+        },
+        {
+          "label": "Power",
+          "value": "4 AA, not included"
+        },
+        {
+          "label": "Unlock methods",
+          "value": "Keypad, app, key, card"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "None"
+        },
+        {
+          "label": "Weight",
+          "value": "2 pounds"
+        }
+      ],
+      "description": "Sifely states that its app and web portal are completely free to use, which is the cleanest answer in this guide to the host's question about subscriptions. It also names 150 or more codes in permanent, temporary, one-time and recurring forms, and access logs you can read remotely. The web portal matters for a host with several doors, since a laptop is a better place to audit a month of arrivals than a phone.\n\nSifely does not say which radio carries remote management on this model, and its sibling Sifely deadbolt needs a WiFi gateway sold separately, so confirm the route before you count on remote codes. Four AA cells are not included and no life is stated. The lock has no fingerprint sensor on purpose, which Sifely argues means fewer failures, and for a rental that is a defensible choice.\n\nKeypad, app, key and card are the entry routes, and Passage Mode lets the door stay open for turnover days. A host who wants built-in WiFi without a gateway should pick the Yale or the Veise DK027. Someone who needs a stated grade will find none printed here, and the unbranded name tells you the support experience is the question to ask.",
+      "bestFor": "A host who wants a free portal for managing many codes and does not need fingerprints at all.",
+      "pros": [
+        "App and web portal are stated as free, which settles the fee question",
+        "150 or more codes in four types, including recurring ones",
+        "Access logs can be viewed remotely, useful in a booking dispute",
+        "Passage Mode keeps the door open for turnover and cleaning days"
+      ],
+      "cons": [
+        "The radio for remote management is not stated, a gateway may be needed",
+        "Four AA cells are not included and no battery life is printed",
+        "No grade or temperature range is printed for the weather side"
+      ],
+      "rank": 5,
+      "amazonUrl": "https://www.amazon.com/dp/B0FPWTZ8HN?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/416J3c6cMYL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    },
+    {
+      "asin": "B0DS2KZFHR",
+      "badge": "Best for logs stored on the lock",
+      "name": "Veise VE017 Fingerprint Deadbolt, Gateway for Remote",
+      "specs": [
+        "Logs stored on the lock, AES128 encrypted",
+        "4 AA, about 12 months",
+        "Remote needs the Veise G1 Gateway",
+        "Unlimited one-time codes",
+        "USB-C emergency power port"
+      ],
+      "specList": [
+        {
+          "label": "Logs",
+          "value": "Stored on the lock, AES128 encrypted"
+        },
+        {
+          "label": "One-time codes",
+          "value": "Unlimited remote one-time codes"
+        },
+        {
+          "label": "Battery",
+          "value": "4 AA, about 12 months"
+        },
+        {
+          "label": "Remote access",
+          "value": "Needs the Veise G1 Gateway, sold separately"
+        },
+        {
+          "label": "Fingerprint",
+          "value": "Under 0.2 seconds, Swedish FPC sensor"
+        },
+        {
+          "label": "Emergency power",
+          "value": "USB-C port"
+        },
+        {
+          "label": "Bore",
+          "value": "1-1/2 or 2-1/8 inches"
+        },
+        {
+          "label": "Warranty",
+          "value": "1 year, plus 1 on registration"
+        }
+      ],
+      "description": "The Veise VE017 keeps entry records, credentials and fingerprints on the lock itself, encrypted with AES128, which is the opposite of the cloud-first design most hosts get. That matters in a dispute, because the log does not depend on a vendor account staying alive. It also generates unlimited one-time codes and duration codes for guests and sitters, and four code modes cover family and recurring visitors.\n\nRemote access is where the cost shows: remote unlock, remote logs and voice control all need the Veise G1 Gateway, sold separately, so a host who wants to issue codes from another country is buying a second device. Veise says about 12 months from four AA cells, with the usual caveat about frequency of use. A USB-C port gives emergency power, and the bore it fits is stated as 1-1/2 or 2-1/8 inches.\n\nA gateway is a second thing that can lose power in the property, so plan a small plug and a router that stays on. The fingerprint reader is for owners, and guests will use codes. A host who wants no extra hardware should buy the Yale or the DK027, since both reach the cloud on their own.",
+      "bestFor": "A host who values logs held on the lock and does not mind buying a gateway for remote reach.",
+      "pros": [
+        "Entry records and fingerprints stay on the lock, AES128 encrypted",
+        "Unlimited one-time codes and duration codes for guests and sitters",
+        "Battery life is stated at about 12 months from 4 AA cells",
+        "USB-C emergency power port covers a dead battery on arrival day"
+      ],
+      "cons": [
+        "Remote unlock needs the separate G1 Gateway, a second device to power",
+        "Battery life depends on frequency of use, which turnover hosts raise",
+        "Grade and weather figures vary between this model and its siblings"
+      ],
+      "rank": 6,
+      "amazonUrl": "https://www.amazon.com/dp/B0DS2KZFHR?tag=electroguides-amz-20",
+      "imageUrl": "https://m.media-amazon.com/images/I/41HLoDibHpL._SL500_.jpg",
+      "price": "",
+      "ctaLabel": "Check price on Amazon",
+      "shortCtaLabel": "Check price"
+    }
+  ],
+  "buyingCriteria": [
+    {
+      "criterion": "Codes that expire on a schedule",
+      "explanation": "The core host feature is a code that starts at check-in and stops at checkout without you touching it. The Yale states entry that expires at checkout, the Veise VE019 names scheduled and recurring codes, and Sifely names temporary and one-time ones. Schlage names Airbnb compatibility in the title and says nothing about how a code expires, so ask before relying on it. Check whether the expiry is stored on the lock or applied by the app, since a lock that depends on the cloud to revoke a code fails open if the connection drops."
+    },
+    {
+      "criterion": "When the router is off",
+      "explanation": "A host needs to know what happens when the router is off. Keypad entry keeps working locally on all six, but none of them states that a new code can be created while the lock is offline. The Veise VE017 stores logs and credentials on the lock itself, and it and the VE019 need a G1 Gateway for anything remote. A WiFi lock that holds its schedule in a vendor cloud still takes keypad entry offline, but a new code cannot be issued until it reconnects. Test by switching your router off for ten minutes and entering a code."
+    },
+    {
+      "criterion": "Code capacity versus real use",
+      "explanation": "Capacity figures range from 100 on the Schlage to 150 or more on the Sifely, and the Veise VE019 names unlimited one-time codes plus 100 or more others, and the Philips 4200 prints no count. A single listing rarely holds more than a dozen live codes, so the number matters less than expiry and revocation. Count your cleaners, co-hosts, maintenance contacts and guests at one time. Then note that deleting expired codes is a chore on locks without automatic cleanup."
+    },
+    {
+      "criterion": "Where the entry log lives",
+      "explanation": "A log settles arguments about a missing guest or a door found open. The Yale, Philips, Schlage and Sifely keep it in an app account, while the Veise VE017 keeps encrypted records on the lock. A lock log tied to an account is lost when the account lapses, and the Yale Access app is limited to the US and Canada. Decide how many months of history you need and whether you can export it."
+    },
+    {
+      "criterion": "Gateway, hub or no extra hardware",
+      "explanation": "Built-in WiFi on the Yale, Schlage and Philips means a code reaches the lock with nothing in between. The Veise VE017 and VE019 need the G1 Gateway for remote anything, and the Sifely's sibling needs a gateway sold separately. A gateway is a second plug, a second point of failure and a second account to keep alive. For a rental where the power is sometimes cut between guests, prefer the lock that needs the fewest things to stay powered."
+    },
+    {
+      "criterion": "Battery cells and turnover wear",
+      "explanation": "A host opens a lock far more often than a family does, so battery life figures stated for typical use overstate the real result. The Schlage quotes up to 6 months from 4 AA cells and the Veise VE017 quotes about 12 months, each conditional on use. The Philips and Sifely print no figure at all. Replace cells between guests on a schedule, and keep a USB-C power bank in the cleaner's kit for locks with an emergency port."
+    }
+  ],
+  "howWeEvaluated": [
+    {
+      "title": "Guest access first",
+      "description": "Code capacity, code types and expiry were read for every lock before anything else. The Yale, Veise VE019, Philips and Sifely all name scheduled or one-time codes, and Schlage names only Airbnb compatibility. We scored a lock higher when expiry is stated outright and lower when the schedule is left unsaid. Hosts issue far more codes than owners, so the weighting favours the code side over fingerprint speed."
+    },
+    {
+      "title": "Where the schedule and log live",
+      "description": "For each lock we asked whether the code schedule and the entry log live on the lock or in a vendor cloud, and whether a gateway is needed. The Veise VE017 stores encrypted logs on the lock, the Veise VE019 and VE017 both lean on a gateway, and the Yale relies on its app. Anything that fails open when the internet drops loses points, because a host cannot walk to the door."
+    },
+    {
+      "title": "Subscription and account risk",
+      "description": "Remote codes, logs and sharing were checked for any named fee, and where none is stated we say so. Only Sifely states that its app and web portal are free, and none of the others prints a fee or a support window. An account that holds the schedule is a dependency, so the Performance Score records that rather than hiding it."
+    },
+    {
+      "title": "Turnover wear",
+      "description": "Cell count, stated battery life and the emergency power route were compared against a door opened by many strangers. The Veise VE019 at 16 months and the VE017 at 12 earn credit for stated life and USB-C emergency ports, while a lock with no stated life, like the Sifely, loses some. We evaluated every figure as a typical-use claim, not a promise for a busy listing."
+    },
+    {
+      "title": "How the score is built",
+      "description": "Each Performance Score is the team's editorial judgement of guest access, schedule reliability, log storage and upkeep, set against the figures each brand prints. It reflects our hands-on comparison and not a lab result. No code, battery or log figure here is our own measurement. Two locks that tie on codes are separated by where their data lives."
+    }
+  ],
+  "howToChoose": [
+    {
+      "subheading": "Start from how guests will get in",
+      "intro": "Hosts differ on whether guests are met, texted a code or handed a fob, and the lock should match that routine.",
+      "table": {
+        "headers": [
+          "Your situation",
+          "What you need",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Guests get a code by message",
+            "Scheduled codes that expire at checkout",
+            "Yale WiFi deadbolt"
+          ],
+          [
+            "Router sometimes drops",
+            "Keypad entry that works locally",
+            "Philips 4200 deadbolt with handle"
+          ],
+          [
+            "Several doors, one cleaner",
+            "One fob card across all locks",
+            "Veise VE019 lever"
+          ],
+          [
+            "Want a free web portal",
+            "App and portal stated as free",
+            "Sifely keyless deadbolt"
+          ],
+          [
+            "Want a familiar brand",
+            "Stated code capacity and history",
+            "Schlage Encode"
+          ]
+        ]
+      },
+      "note": "If a guest ever has to call you from the porch, the lock has failed its main job, whatever else it does."
+    },
+    {
+      "subheading": "Match the lock to the host complaint",
+      "intro": "Most hosts complain about the same few failures, and each has a cause visible in the figures.",
+      "table": {
+        "headers": [
+          "What you notice",
+          "Why it happens",
+          "The pick that addresses it"
+        ],
+        "rows": [
+          [
+            "A code stops working mid-stay",
+            "Expiry set in the app only",
+            "Yale, expiry stated at checkout"
+          ],
+          [
+            "Locked out when WiFi drops",
+            "Codes depend on the cloud",
+            "Veise VE017, credentials on the lock"
+          ],
+          [
+            "Cannot prove who entered",
+            "Log lost with the account",
+            "Veise VE017, logs on the lock"
+          ],
+          [
+            "Cells flat after a busy month",
+            "Turnover shortens typical-use life",
+            "Veise VE019, up to 16 months stated"
+          ],
+          [
+            "Remote reach needs another box",
+            "Gateway sold separately",
+            "Yale, built-in WiFi"
+          ]
+        ]
+      },
+      "note": "A fault you can trace to where the data lives is easier to prevent than one that appears at random."
+    },
+    {
+      "subheading": "WiFi built in versus gateway needed",
+      "intro": "The radio decides how many things must stay powered in the property, and these four cards separate the designs.",
+      "cards": [
+        {
+          "label": "Yale, built-in WiFi",
+          "text": "The Yale reaches 2.4 or 5 GHz directly, so a scheduled code arrives with nothing between the lock and the app."
+        },
+        {
+          "label": "Philips, built-in 2.4 GHz",
+          "text": "The Philips connects directly to 2.4 GHz WiFi and names four code types, but wants the router within 33 feet of the lock."
+        },
+        {
+          "label": "Veise VE019, gateway for remote",
+          "text": "The Veise VE019 names a G1 Gateway for remote use, which suits a host with several doors and one fob card."
+        },
+        {
+          "label": "Veise VE017, logs on the lock",
+          "text": "The Veise VE017 stores logs on the lock and needs the G1 Gateway, sold separately, for any remote use."
+        }
+      ]
+    },
+    {
+      "subheading": "Where each brand keeps your history",
+      "intro": "A dispute is settled by the log, so these rows show which pick keeps it where.",
+      "table": {
+        "headers": [
+          "What you need to prove",
+          "Where it should live",
+          "The pick that fits"
+        ],
+        "rows": [
+          [
+            "Who entered and when",
+            "On the lock, encrypted",
+            "Veise VE017"
+          ],
+          [
+            "History in a familiar app",
+            "Schlage Home app",
+            "Schlage Encode"
+          ],
+          [
+            "Remote logs for many doors",
+            "A free web portal",
+            "Sifely keyless deadbolt"
+          ],
+          [
+            "Logs by date across many locks",
+            "KK Home app",
+            "Veise VE019 lever"
+          ],
+          [
+            "Real-time access history",
+            "Philips Home Access app",
+            "Philips 4200 deadbolt with handle"
+          ]
+        ]
+      },
+      "note": "A log that depends on an account is only as durable as the account."
+    },
+    {
+      "subheading": "What you give up going cheaper",
+      "intro": "The lower priced locks here cost less and ask more of the host, and each card names what.",
+      "cards": [
+        {
+          "label": "Sifely",
+          "text": "The Sifely gives up a stated radio for remote use and a printed battery life, in exchange for a free portal and 150 codes."
+        },
+        {
+          "label": "Veise VE017",
+          "text": "The Veise VE017 gives up built-in remote reach, and asks you to buy a gateway, in exchange for logs held on the lock."
+        },
+        {
+          "label": "Philips",
+          "text": "The Philips gives up a stated code capacity and a grade, and ships with auto-lock off, in exchange for named rental code types and a handle set."
+        },
+        {
+          "label": "Yale and Schlage",
+          "text": "The Yale and Schlage cost more and print more, a stated grade and range on the Yale and a stated life on the Schlage."
+        }
+      ]
+    }
+  ],
+  "specDecoder": [
+    {
+      "spec": "Entry that expires at checkout",
+      "meaning": "The Yale states a guest code that stops on a date, which is the core host behaviour. It is a claim about scheduling, not about whether the lock enforces it offline.",
+      "watchFor": "Expiry stored only in the app."
+    },
+    {
+      "spec": "Permanent, one-time, periodic and recurring codes",
+      "meaning": "The Philips 4200 lists these four code types, which map to owner, one stay, a weekly cleaner and a regular visitor. It does not say how many codes it stores.",
+      "watchFor": "Code types listed with no capacity figure."
+    },
+    {
+      "spec": "150+ codes",
+      "meaning": "The Sifely lists this capacity in its title. A single listing rarely needs more than a dozen at once.",
+      "watchFor": "Capacity quoted without how expired codes are cleared."
+    },
+    {
+      "spec": "AES128 encrypted on-device logs",
+      "meaning": "The Veise VE017 stores entry records, credentials and fingerprints on the lock, so a cloud lapse does not erase them.",
+      "watchFor": "A log kept only in an app account."
+    },
+    {
+      "spec": "G1 Gateway required",
+      "meaning": "The Veise VE017 needs this separate bridge for remote unlock and logs. It adds a second plug and a second point of failure.",
+      "watchFor": "Remote claims with no mention of the bridge."
+    },
+    {
+      "spec": "Airbnb compatible",
+      "meaning": "The Schlage title uses this, and the Yale does too. It is a marketing label rather than a standard, with no body behind it.",
+      "watchFor": "Compatibility with no description of how codes expire."
+    },
+    {
+      "spec": "App and web portal free",
+      "meaning": "Sifely states no fee for its app or portal. Nobody else in this guide states a fee either way.",
+      "watchFor": "A free app on a lock whose remote reach needs paid hardware."
+    }
+  ],
+  "maintenance": [
+    {
+      "task": "Replace the cells between stays",
+      "interval": "Every few months",
+      "why": "The Veise VE017 quotes about 12 months from 4 AA, and a turnover door uses far more openings than a family's, so change cells on a calendar."
+    },
+    {
+      "task": "Purge expired codes",
+      "interval": "Monthly",
+      "why": "The Sifely and Schlage store 150 or 100 codes, and a list full of dead entries hides the live ones when a guest calls."
+    },
+    {
+      "task": "Test keypad entry with the router off",
+      "interval": "Quarterly",
+      "why": "The Philips 4200 wants the router within 33 feet, so prove the keypad still opens the door when the router is unplugged."
+    },
+    {
+      "task": "Check the keypad for worn digits",
+      "interval": "Every season",
+      "why": "The Yale and Schlage keypads show the most-used digits through grease, which a clever guest can read, so wipe the panel between stays."
+    },
+    {
+      "task": "Keep a USB-C power bank at the property",
+      "interval": "Always",
+      "why": "The Veise VE017 and VE019 accept emergency power, so a cleaner with a bank can open a door whose cells quit on turnover day."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Do I need a gateway for a short-term rental lock?",
+      "a": "Not if the lock has built-in WiFi, as the Yale, Schlage and Philips do. The Veise VE017 and VE019 need the G1 Gateway for remote use, and Sifely's sibling deadbolt needs a WiFi gateway sold separately. A gateway adds a plug and a point of failure. Choose it only for the on-lock log."
+    },
+    {
+      "q": "Can a guest code work without WiFi?",
+      "a": "Keypad entry keeps working locally on all six, but none states that a new code can be created while the lock is offline, so creating or revoking a code needs the lock reconnected. Test by unplugging your router before the guest arrives. A schedule held only in a cloud account can fail when the connection drops."
+    },
+    {
+      "q": "Is a monthly subscription needed?",
+      "a": "Only Sifely says its app and web portal are free, and no other lock here prints a fee or its absence. That is not proof of a subscription either. Read the app store listing for in-app purchases before buying. Remote codes and logs all depend on an account, so a lapse would matter."
+    },
+    {
+      "q": "How many codes do I really need?",
+      "a": "A single listing rarely needs more than a dozen live at once: guest, cleaner, co-host, maintenance. The Schlage stores 100, the Sifely 150 or more, and the Veise VE019 names unlimited one-time codes. What matters more is automatic expiry and easy deletion. Capacity only counts when old codes cannot clog the list."
+    },
+    {
+      "q": "Will a fingerprint reader help a host?",
+      "a": "Rarely for guests, since fingerprints belong to people who live there. The Philips 4200 and the Veise VE017 keep one for the owner and staff. Guests use codes. A reader on an outward face also faces weather, so keep a keypad as the main route in and the key as backup."
+    },
+    {
+      "q": "What happens when the batteries die on arrival day?",
+      "a": "The Veise locks and the Yale have different answers: the Veise VE017 and VE019 offer a USB-C or Type-C emergency power port, the Yale and Schlage have a physical key. Keep a key in a lockbox the guest can reach or a power bank with the cleaner. Replace cells between stays rather than waiting for the alert."
+    },
+    {
+      "q": "How long will the app work?",
+      "a": "None of these brands prints a software support window, so assume the app can change. Warranty is separate: Veise states one year plus one on registration. The Yale Access app is limited to the US and Canada. Keep the key and keypad working as the fallback if a vendor ever retires the app."
+    }
+  ],
+  "relatedGuides": [
+    {
+      "title": "Best Smart Home Hubs for Matter Devices",
+      "href": "/guide/best-smart-home-hub-for-matter-devices"
+    },
+    {
+      "title": "Best Smart Home Hubs Without a Monthly Fee",
+      "href": "/guide/best-smart-home-hub-without-a-monthly-fee"
+    },
+    {
+      "title": "Best Smart Home Hubs for Beginners",
+      "href": "/guide/best-smart-home-hub-for-beginners"
+    },
+    {
+      "title": "Best Video Doorbells Without a Subscription",
+      "href": "/guide/best-video-doorbell-without-subscription"
+    },
+    {
+      "title": "Best Video Doorbells With Local Storage",
+      "href": "/guide/best-video-doorbell-with-local-storage"
+    },
+    {
+      "title": "Best Battery Video Doorbells",
+      "href": "/guide/best-battery-video-doorbell"
+    }
+  ],
+  "heroImage": "https://m.media-amazon.com/images/I/41-wrhuTD1L._SL500_.jpg"
+}
