@@ -706,6 +706,20 @@ const ACCESSORY_EXEMPT = {
   // toaster-oven profile with a comment saying it can never be global. This is
   // the later kitchen wave that comment anticipated.
   "microwave": [],
+
+  // ── Wave 9 profiles. Both predicted from the phrase list before the fetch,
+  // by both questions: what the class is CALLED and WHAT SHIPS IN ITS BOX.
+  //
+  // An LED strip kit ships an AC adapter, in-line connectors and mounting
+  // clips, and its title says so. "mounting bracket", "ac adapter for" and
+  // "extension cord" are all global, and "extension" is the word these kits
+  // use for the extra strip you join on.
+  "led-strip-lights": ["mounting bracket", "wall mount bracket", "ac adapter for", "extension cord"],
+  // A handheld vacuum ships a crevice tool, a brush head and a washable
+  // filter, and the house style is "with HEPA filter for pet hair". That
+  // contains the global phrase "filter for", which names a filter sold alone.
+  // Same shape as the Roku "extension cord" bug: the bundle names the part.
+  "handheld-vacuum": ["filter for", "replacement brush", "charger for", "mounting bracket"],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.
@@ -732,6 +746,8 @@ const PROFILE_CATEGORY = {
   "mini-pc": "computers-laptops",
   "smart-smoke-detector": "smart-home",
   "microwave": "kitchen-electronics",
+  "led-strip-lights": "smart-home",
+  "handheld-vacuum": "home-appliances",
 };
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
