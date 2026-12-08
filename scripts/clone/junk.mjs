@@ -634,6 +634,20 @@ const ACCESSORY_EXEMPT = {
   // no real stick calls itself an extender.
   "streaming-device": ["extension cord"],
   "smart-lock": [],
+
+  // ── Wave 8 profiles. ───────────────────────────────────────────────────────
+  // All three predicted from the phrase list BEFORE the fetch, and two of them
+  // by the question wave 7 added to the procedure: not only what the class is
+  // CALLED, but WHAT SHIPS IN ITS BOX. "mounting bracket" and "wall mount
+  // bracket" are global, and a mini PC ships a VESA bracket and says so in its
+  // own title, as does a smoke alarm with its mounting plate. Left alone this
+  // is the Roku "extension cord" bug again.
+  "mini-pc": ["mounting bracket", "wall mount bracket"],
+  "smart-smoke-detector": ["mounting bracket", "wall mount bracket"],
+  // A microwave is an oven, and "microwave" is already a reject term in the
+  // toaster-oven profile with a comment saying it can never be global. This is
+  // the later kitchen wave that comment anticipated.
+  "microwave": [],
 };
 
 // A profile inherits its wrong-category list from the real category it serves.
@@ -657,6 +671,9 @@ const PROFILE_CATEGORY = {
   "smart-home-hub": "smart-home",
   "streaming-device": "audio-video",
   "smart-lock": "smart-home",
+  "mini-pc": "computers-laptops",
+  "smart-smoke-detector": "smart-home",
+  "microwave": "kitchen-electronics",
 };
 
 const norm = (s) => String(s || "").toLowerCase().replace(/\s+/g, " ");
