@@ -27,7 +27,8 @@
 // delete every such figure: it is a reason to prefer the bullets, to drop the
 // figure where it carries the guide's argument, and to never present a field
 // figure as a measured body size. Read the record before acting on a hit: this
-// gate names a RISK, not a fabrication.
+// gate names a RISK, not a fabrication. It reads the record's TITLE as well as
+// its bullets, because a title figure is published by the maker too.
 import fs from "fs";
 const listfile = process.argv[2];
 if (!listfile) { console.error("Usage: node scripts/clone/dimension-source.mjs <listfile>"); process.exit(1); }
@@ -44,7 +45,13 @@ for (const slug of list) {
   for (const p of spec.products || []) {
     const rec = pool.get(p.asin);
     if (!rec) continue;
-    const bullets = JSON.stringify(rec.features || []);
+    // The TITLE is part of the record and a legitimate source. Wave 9 caught
+    // this gate flagging a screen-size range that the record's own title
+    // states ("LED Lights for 32-65 Inch TV") because only the bullets were
+    // read. Seventh time a check of mine has produced a first number that was
+    // a false positive, and always the same mechanism: the record says it
+    // somewhere the pattern does not look.
+    const bullets = JSON.stringify([rec.title || "", ...(rec.features || [])]);
     const dims = JSON.stringify(rec.dimensions || {});
     const fields = [p.name, ...(p.specs || []), ...((p.specList || []).map((x) => `${x.label}: ${x.value}`))];
     for (const field of fields) {
